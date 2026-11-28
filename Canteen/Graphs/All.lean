@@ -90,6 +90,7 @@ import Canteen.ITA.S96.Partnership
 import Canteen.ITA.S96.TransferToPartnership
 import Canteen.ITA.S100.PartnershipInterestSale
 import Canteen.ITA.S55.SafeIncome
+import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -295,6 +296,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S96.TransferToPartnership, "97(2) transferring property to a partnership"),
    (`Canteen.ITA.S100.PartnershipInterestSale, "100(1) a partnership interest sold to an exempt or non-resident person"),
    (`Canteen.ITA.S55.SafeIncome, "55(5)(a)-(e) safe income, and who is related for section 55"),
+   (`Canteen.ITA.S55.Butterfly, "55(3)(b), (3.1)-(3.5), (6) butterfly reorganizations"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
@@ -388,6 +390,7 @@ def actMindmap : String := Id.run do
     (3, "listed personal property"),
     (2, "s. 55"), (3, "55(2), (2.1): dividends over safe income"), (3, "55(3): related parties, butterflies"),
     (3, "55(5)(a)-(e): safe income, relationships"),
+    (3, "55(3)(b), (3.1): butterflies"),
     (2, "ss. 67.2, 67.3"), (3, "vehicle interest and lease limits"),
     (2, "s. 67.1"), (3, "67.1(1): 50% of food and entertainment"), (3, "67.1(2): the exceptions"), (3, "67.1(3): conference fees"),
     (2, "s. 69"), (3, "69(1): not at arm's length, gifts"),
@@ -487,6 +490,7 @@ def pages : List Page := [
       ("Paragraph 251.2(2)(a), with 256(7)(a): loss restriction events", flowchart LossRestrictionEvent.lossRestrictionEvent.outline),
       ("Subsections 74.1(1) and (2): income attribution", flowchart IncomeAttribution.applies.outline),
       ("Subsection 55(2): dividends over safe income", flowchart IntercorporateDividends.subsection55_2.outline),
+      ("Paragraph 55(3)(b): butterfly reorganizations", flowchart Butterfly.paragraph55_3_b.outline),
       ("Subsection 86(1): share exchanges", flowchart ShareExchange.applies.outline),
       ("Subsection 44(1): replacement property", flowchart ReplacementProperty.applies.outline),
       ("Subsection 186(4): connected corporations", flowchart Connected.connected.outline),

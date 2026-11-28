@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 144 statements:** 125 proven, 16 encoded, 3 not formalized.
+**Status of the 145 statements:** 126 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -144,16 +144,17 @@ graph TD
   n131["R102 · Transferring property to a partnership"]:::proven
   n132["R103 · Selling a partnership interest to an exempt or non-resident person"]:::proven
   n133["R104 · Safe income, and who is related for section 55"]:::proven
-  n134["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n135["R87 · The student loan interest credit"]:::proven
-  n136["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n137["R35 · An individual's year, to taxable income and tax"]:::proven
-  n138["R48 · The minimum tax"]:::proven
-  n139["R11 · The principal residence exemption"]:::proven
-  n140["R2 · Cost of the substituted property"]:::proven
-  n141["N1 · Inputs decided by other provisions"]:::notFormalized
-  n142["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n143["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n134["R105 · Butterfly reorganizations"]:::proven
+  n135["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n136["R87 · The student loan interest credit"]:::proven
+  n137["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n138["R35 · An individual's year, to taxable income and tax"]:::proven
+  n139["R48 · The minimum tax"]:::proven
+  n140["R11 · The principal residence exemption"]:::proven
+  n141["R2 · Cost of the substituted property"]:::proven
+  n142["N1 · Inputs decided by other provisions"]:::notFormalized
+  n143["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n144["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -289,59 +290,60 @@ graph TD
   n88 --> n129
   n51 --> n131
   n57 --> n133
-  n44 --> n134
-  n45 --> n134
   n57 --> n134
-  n60 --> n134
-  n77 --> n134
-  n78 --> n134
-  n80 --> n134
-  n101 --> n134
-  n102 --> n134
-  n103 --> n134
-  n44 --> n137
-  n45 --> n137
-  n53 --> n137
-  n55 --> n137
-  n56 --> n137
-  n58 --> n137
-  n73 --> n137
-  n74 --> n137
-  n75 --> n137
-  n76 --> n137
-  n81 --> n137
-  n82 --> n137
-  n83 --> n137
-  n84 --> n137
-  n85 --> n137
-  n87 --> n137
-  n88 --> n137
-  n89 --> n137
-  n90 --> n137
-  n91 --> n137
-  n92 --> n137
-  n93 --> n137
-  n94 --> n137
-  n97 --> n137
-  n100 --> n137
-  n135 --> n137
-  n136 --> n137
+  n44 --> n135
+  n45 --> n135
+  n57 --> n135
+  n60 --> n135
+  n77 --> n135
+  n78 --> n135
+  n80 --> n135
+  n101 --> n135
+  n102 --> n135
+  n103 --> n135
+  n44 --> n138
+  n45 --> n138
+  n53 --> n138
+  n55 --> n138
+  n56 --> n138
+  n58 --> n138
+  n73 --> n138
+  n74 --> n138
+  n75 --> n138
+  n76 --> n138
+  n81 --> n138
+  n82 --> n138
+  n83 --> n138
+  n84 --> n138
+  n85 --> n138
+  n87 --> n138
+  n88 --> n138
+  n89 --> n138
+  n90 --> n138
+  n91 --> n138
+  n92 --> n138
+  n93 --> n138
+  n94 --> n138
+  n97 --> n138
+  n100 --> n138
+  n136 --> n138
   n137 --> n138
-  n44 --> n139
-  n50 --> n139
-  n11 --> n140
-  n1 --> n141
-  n5 --> n141
-  n6 --> n141
-  n8 --> n141
-  n37 --> n141
-  n140 --> n141
-  n38 --> n141
-  n30 --> n142
-  n32 --> n143
-  n34 --> n143
-  n39 --> n143
-  n42 --> n143
+  n138 --> n139
+  n44 --> n140
+  n50 --> n140
+  n11 --> n141
+  n1 --> n142
+  n5 --> n142
+  n6 --> n142
+  n8 --> n142
+  n37 --> n142
+  n141 --> n142
+  n38 --> n142
+  n30 --> n143
+  n32 --> n144
+  n34 --> n144
+  n39 --> n144
+  n42 --> n144
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -492,16 +494,17 @@ graph TD
   n131["R102"]:::proven
   n132["R103"]:::proven
   n133["R104"]:::proven
-  n134["R70"]:::proven
-  n135["R87"]:::proven
-  n136["R94"]:::proven
-  n137["R35"]:::proven
-  n138["R48"]:::proven
-  n139["R11"]:::proven
-  n140["R2"]:::proven
-  n141["N1"]:::notFormalized
-  n142["N2"]:::notFormalized
-  n143["N4"]:::notFormalized
+  n134["R105"]:::proven
+  n135["R70"]:::proven
+  n136["R87"]:::proven
+  n137["R94"]:::proven
+  n138["R35"]:::proven
+  n139["R48"]:::proven
+  n140["R11"]:::proven
+  n141["R2"]:::proven
+  n142["N1"]:::notFormalized
+  n143["N2"]:::notFormalized
+  n144["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -717,68 +720,69 @@ graph TD
   n88 --> n129
   n51 -.-> n131
   n57 -.-> n133
-  n44 --> n134
   n57 --> n134
-  n45 --> n134
-  n101 --> n134
-  n102 --> n134
-  n103 --> n134
-  n78 --> n134
-  n77 --> n134
-  n80 --> n134
-  n60 -.-> n134
-  n93 --> n137
-  n55 --> n137
-  n94 --> n137
-  n81 --> n137
-  n91 --> n137
-  n84 --> n137
-  n58 --> n137
-  n97 --> n137
-  n136 --> n137
-  n44 --> n137
-  n87 --> n137
-  n73 --> n137
-  n56 --> n137
-  n100 --> n137
-  n92 --> n137
-  n85 --> n137
-  n45 --> n137
-  n53 --> n137
-  n89 --> n137
-  n90 --> n137
-  n135 --> n137
-  n82 --> n137
-  n74 --> n137
-  n83 --> n137
-  n76 --> n137
-  n75 --> n137
-  n88 -.-> n137
+  n44 --> n135
+  n57 --> n135
+  n45 --> n135
+  n101 --> n135
+  n102 --> n135
+  n103 --> n135
+  n78 --> n135
+  n77 --> n135
+  n80 --> n135
+  n60 -.-> n135
+  n93 --> n138
   n55 --> n138
-  n137 --> n138
+  n94 --> n138
   n81 --> n138
   n91 --> n138
   n84 --> n138
   n58 --> n138
-  n45 --> n138
+  n97 --> n138
+  n137 --> n138
+  n44 --> n138
   n87 --> n138
   n73 --> n138
+  n56 --> n138
   n100 --> n138
-  n44 -.-> n139
-  n50 -.-> n139
-  n11 -.-> n140
-  n1 -.-> n141
-  n5 -.-> n141
-  n6 -.-> n141
-  n8 -.-> n141
-  n37 -.-> n141
-  n140 -.-> n141
-  n38 -.-> n141
-  n30 -.-> n142
-  n32 -.-> n143
-  n34 -.-> n143
-  n39 -.-> n143
-  n42 -.-> n143
+  n92 --> n138
+  n85 --> n138
+  n45 --> n138
+  n53 --> n138
+  n89 --> n138
+  n90 --> n138
+  n136 --> n138
+  n82 --> n138
+  n74 --> n138
+  n83 --> n138
+  n76 --> n138
+  n75 --> n138
+  n88 -.-> n138
+  n55 --> n139
+  n138 --> n139
+  n81 --> n139
+  n91 --> n139
+  n84 --> n139
+  n58 --> n139
+  n45 --> n139
+  n87 --> n139
+  n73 --> n139
+  n100 --> n139
+  n44 -.-> n140
+  n50 -.-> n140
+  n11 -.-> n141
+  n1 -.-> n142
+  n5 -.-> n142
+  n6 -.-> n142
+  n8 -.-> n142
+  n37 -.-> n142
+  n141 -.-> n142
+  n38 -.-> n142
+  n30 -.-> n143
+  n32 -.-> n144
+  n34 -.-> n144
+  n39 -.-> n144
+  n42 -.-> n144
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1869,6 +1873,14 @@ When a partnership interest goes to a tax-exempt person or a non-resident, only 
 Safe income is the income earned or realized after 1971 and before the safe-income determination time that could reasonably be considered to contribute to the gain on the share: income plus untaxed capital gains while public (55(5)(b)), income without 113 deductions in the capital dividend account while private ((c)), and the lesser of tax-free surplus and value for a foreign affiliate ((d)); expected income is not income ((a)). For section 55, siblings, trusts and 251(3) are read differently ((e)). Proven: nothing after the determination time or before 1972, a foreign affiliate never above its shares' value, a private corporation's untaxed gains left out, a share's portion never above what was earned, and the relationships of (e).
 
 **Lean:** [`Canteen.ITA.SafeIncome.Period.earned`](../../Canteen/ITA/S55/SafeIncome.lean#L121), [`Canteen.ITA.SafeIncome.Period.safeIncome`](../../Canteen/ITA/S55/SafeIncome.lean#L133), [`Canteen.ITA.SafeIncome.total`](../../Canteen/ITA/S55/SafeIncome.lean#L145), [`Canteen.ITA.SafeIncome.withSafeIncome`](../../Canteen/ITA/S55/SafeIncome.lean#L149), [`Canteen.ITA.SafeIncome.Relationship.related`](../../Canteen/ITA/S55/SafeIncome.lean#L204), [`Canteen.ITA.SafeIncome.after_determination_time`](../../Canteen/ITA/S55/SafeIncome.lean#L212), [`Canteen.ITA.SafeIncome.before_1972`](../../Canteen/ITA/S55/SafeIncome.lean#L216), [`Canteen.ITA.SafeIncome.foreign_le_value`](../../Canteen/ITA/S55/SafeIncome.lean#L220), [`Canteen.ITA.SafeIncome.private_untaxed_gains`](../../Canteen/ITA/S55/SafeIncome.lean#L224), [`Canteen.ITA.SafeIncome.private_le`](../../Canteen/ITA/S55/SafeIncome.lean#L229), [`Canteen.ITA.SafeIncome.safeIncome_le`](../../Canteen/ITA/S55/SafeIncome.lean#L239), [`Canteen.ITA.SafeIncome.siblings_not_related`](../../Canteen/ITA/S55/SafeIncome.lean#L245), [`Canteen.ITA.SafeIncome.trust_not_related`](../../Canteen/ITA/S55/SafeIncome.lean#L251), [`Canteen.ITA.SafeIncome.withSafeIncome_safeIncome`](../../Canteen/ITA/S55/SafeIncome.lean#L257)
+
+### R105. Butterfly reorganizations
+
+**Status:** proven · **Citation:** ITA 55(1); 55(3)(b), (3.02), (3.1) to (3.5), (6) · **Uses:** R23
+
+A dividend on a permitted redemption or winding-up in a reorganization where the distributing corporation transfers to each transferee its pro-rata share of each type of property (55(1) "distribution") escapes 55(2) (55(3)(b)), unless property came in beforehand in contemplation, a specified shareholder's interest or control went to an unrelated person, shares were bought in contemplation, or more than 10% of the property went to unrelated persons afterwards (55(3.1)). Proven: an exact pro-rata split is a distribution, a qualified person's sale and specified-class shares never take it away, 10% exactly is not more than 10%, related corporations are not tested, (3.1)(a) does not reach a specified corporation, and a qualifying butterfly dividend is never caught by 55(2).
+
+**Lean:** [`Canteen.ITA.Butterfly.Distribution.holds`](../../Canteen/ITA/S55/Butterfly.lean#L139), [`Canteen.ITA.Butterfly.Exchange.permitted`](../../Canteen/ITA/S55/Butterfly.lean#L188), [`Canteen.ITA.Butterfly.Redemption.permitted`](../../Canteen/ITA/S55/Butterfly.lean#L204), [`Canteen.ITA.Butterfly.ShareClass.specified`](../../Canteen/ITA/S55/Butterfly.lean#L225), [`Canteen.ITA.Butterfly.QualifiedPersonFacts.qualified`](../../Canteen/ITA/S55/Butterfly.lean#L249), [`Canteen.ITA.Butterfly.SpecifiedCorporationFacts.specified`](../../Canteen/ITA/S55/Butterfly.lean#L270), [`Canteen.ITA.Butterfly.specifiedShareholder`](../../Canteen/ITA/S55/Butterfly.lean#L286), [`Canteen.ITA.Butterfly.paragraph55_3_b`](../../Canteen/ITA/S55/Butterfly.lean#L474), [`Canteen.ITA.Butterfly.qualifies`](../../Canteen/ITA/S55/Butterfly.lean#L503), [`Canteen.ITA.Butterfly.withButterfly`](../../Canteen/ITA/S55/Butterfly.lean#L506), [`Canteen.ITA.Butterfly.ReorganizationShare.deemedListed`](../../Canteen/ITA/S55/Butterfly.lean#L529), [`Canteen.ITA.Butterfly.exact_pro_rata`](../../Canteen/ITA/S55/Butterfly.lean#L536), [`Canteen.ITA.Butterfly.qualified_vendor`](../../Canteen/ITA/S55/Butterfly.lean#L544), [`Canteen.ITA.Butterfly.specified_class_only`](../../Canteen/ITA/S55/Butterfly.lean#L548), [`Canteen.ITA.Butterfly.related_after`](../../Canteen/ITA/S55/Butterfly.lean#L555), [`Canteen.ITA.Butterfly.ten_percent`](../../Canteen/ITA/S55/Butterfly.lean#L559), [`Canteen.ITA.Butterfly.specified_corporation_prior`](../../Canteen/ITA/S55/Butterfly.lean#L563), [`Canteen.ITA.Butterfly.butterfly_not_caught`](../../Canteen/ITA/S55/Butterfly.lean#L567)
 
 ### R70. A corporation's year, to taxable income and tax
 

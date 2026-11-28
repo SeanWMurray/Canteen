@@ -105,6 +105,7 @@ import Canteen.ITA.S96.Partnership
 import Canteen.ITA.S96.TransferToPartnership
 import Canteen.ITA.S100.PartnershipInterestSale
 import Canteen.ITA.S55.SafeIncome
+import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1027,6 +1028,22 @@ def blueprint : Blueprint where
             ``SafeIncome.Relationship.related, ``SafeIncome.after_determination_time, ``SafeIncome.before_1972,
             ``SafeIncome.foreign_le_value, ``SafeIncome.private_untaxed_gains, ``SafeIncome.private_le, ``SafeIncome.safeIncome_le,
             ``SafeIncome.siblings_not_related, ``SafeIncome.trust_not_related, ``SafeIncome.withSafeIncome_safeIncome],
+          uses := ["R23"] },
+        { id := "R105", kind := .law, title := "Butterfly reorganizations", citation := "ITA 55(1); 55(3)(b), (3.02), (3.1) to (3.5), (6)"
+          statement := "A dividend on a permitted redemption or winding-up in a reorganization where the distributing " ++
+            "corporation transfers to each transferee its pro-rata share of each type of property (55(1) \"distribution\") " ++
+            "escapes 55(2) (55(3)(b)), unless property came in beforehand in contemplation, a specified shareholder's interest " ++
+            "or control went to an unrelated person, shares were bought in contemplation, or more than 10% of the property " ++
+            "went to unrelated persons afterwards (55(3.1)). Proven: an exact pro-rata split is a distribution, a qualified " ++
+            "person's sale and specified-class shares never take it away, 10% exactly is not more than 10%, related " ++
+            "corporations are not tested, (3.1)(a) does not reach a specified corporation, and a qualifying butterfly " ++
+            "dividend is never caught by 55(2)."
+          lean := [``Butterfly.Distribution.holds, ``Butterfly.Exchange.permitted, ``Butterfly.Redemption.permitted,
+            ``Butterfly.ShareClass.specified, ``Butterfly.QualifiedPersonFacts.qualified, ``Butterfly.SpecifiedCorporationFacts.specified,
+            ``Butterfly.specifiedShareholder, ``Butterfly.paragraph55_3_b, ``Butterfly.qualifies, ``Butterfly.withButterfly,
+            ``Butterfly.ReorganizationShare.deemedListed, ``Butterfly.exact_pro_rata, ``Butterfly.qualified_vendor,
+            ``Butterfly.specified_class_only, ``Butterfly.related_after, ``Butterfly.ten_percent,
+            ``Butterfly.specified_corporation_prior, ``Butterfly.butterfly_not_caught],
           uses := ["R23"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

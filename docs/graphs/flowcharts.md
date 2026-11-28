@@ -595,6 +595,46 @@ flowchart TD
   classDef start fill:#ffffff,stroke:#212121,color:#212121
 ```
 
+## Paragraph 55(3)(b): butterfly reorganizations
+
+```mermaid
+flowchart TD
+  S(["paragraph 55(3)(b) · ITA 55(3)(b)"]):::start
+  C0["<b>(1) distribution</b> (1) distribution applies<br/>[ITA 55(1) #quot;distribution#quot;; 55(3.02)]"]:::rule
+  C1["<b>(3)(b)(i)(B)</b> (3)(b)(i)(B) applies<br/>[ITA 55(3)(b)(i)(B)]"]:::rule
+  C2["<b>(3)(b)(ii)</b> (3)(b)(ii) applies<br/>[ITA 55(3)(b)(ii); 55(1) #quot;permitted redemption#quot;]"]:::rule
+  E0["<b>(3.1)(a)</b> (3.1)(a) applies<br/>[ITA 55(3.1)(a)]"]:::rule
+  E1["<b>(3.1)(b)(i)</b> (3.1)(b)(i) applies<br/>[ITA 55(3.1)(b)(i); 55(3.2)(a), (3.3), (3.4)]"]:::rule
+  E2["<b>(3.1)(b)(ii)</b> (3.1)(b)(ii) applies<br/>[ITA 55(3.1)(b)(ii); 55(3.2)(g)]"]:::rule
+  E3["<b>(3.1)(b)(iii)</b> (3.1)(b)(iii) applies<br/>[ITA 55(3.1)(b)(iii); 55(3.2)(c), (d)]"]:::rule
+  E4["<b>(3.1)(c), (d)</b> (3.1)(c), (d) applies<br/>[ITA 55(3.1)(c), (d); 55(3.5)]"]:::rule
+  Y(["paragraph 55(3)(b) applies"]):::yes
+  N(["paragraph 55(3)(b) does not apply"]):::no
+  S --> C0
+  C0 -->|met| C1
+  C0 -->|not met| N
+  C1 -->|met| C2
+  C1 -->|not met| N
+  C2 -->|met| E0
+  C2 -->|not met| N
+  E0 -->|does not apply| E1
+  E0 -->|applies| N
+  E1 -->|does not apply| E2
+  E1 -->|applies| N
+  E2 -->|does not apply| E3
+  E2 -->|applies| N
+  E3 -->|does not apply| E4
+  E3 -->|applies| N
+  E4 -->|does not apply| Y
+  E4 -->|applies| N
+  classDef fact fill:#eeeeee,stroke:#616161,color:#212121
+  classDef judgment fill:#ffe0b2,stroke:#ef6c00,color:#e65100
+  classDef rule fill:#bbdefb,stroke:#1565c0,color:#0d47a1
+  classDef yes fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
+  classDef no fill:#ffcdd2,stroke:#c62828,color:#b71c1c
+  classDef start fill:#ffffff,stroke:#212121,color:#212121
+```
+
 ## Subsection 86(1): share exchanges
 
 ```mermaid
