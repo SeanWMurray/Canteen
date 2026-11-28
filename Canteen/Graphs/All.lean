@@ -94,6 +94,7 @@ import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S98.PartnershipWindUp
 import Canteen.ITA.S98.ResidualInterest
 import Canteen.ITA.S85.PartnershipToCorporation
+import Canteen.ITA.S111.LossRestriction
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -303,6 +304,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S98.PartnershipWindUp, "98(2) to (7) a partnership that ceases to exist"),
    (`Canteen.ITA.S98.ResidualInterest, "98.1 a residual interest in a partnership"),
    (`Canteen.ITA.S85.PartnershipToCorporation, "85(2), (3) a partnership's property to a corporation, and the wind-up"),
+   (`Canteen.ITA.S111.LossRestriction, "111(4) to (5.5) losses after a loss restriction event"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
@@ -423,7 +425,7 @@ def actMindmap : String := Id.run do
     (2, "s. 110.6"), (3, "qualified small business corporation share"), (3, "annual and cumulative gains limits"),
     (3, "110.6(2.1): the deduction"),
     (2, "s. 110"), (3, "110(1)(d), (d.1): the option deduction"),
-    (2, "s. 111"), (3, "111(8): net capital loss"), (3, "111(1)(b), (1.1): deduction"), (3, "111(8): non-capital loss"), (3, "111(1)(a), (3): its deduction, oldest first"),
+    (2, "s. 111"), (3, "111(8): net capital loss"), (3, "111(1)(b), (1.1): deduction"), (3, "111(8): non-capital loss"), (3, "111(1)(a), (3): its deduction, oldest first"), (3, "111(4) to (5.5): after a loss restriction event"),
     (2, "s. 112"), (3, "112(1): intercorporate dividend deduction"), (3, "112(3), (3.01): the stop-loss on shares"),
     (2, "ss. 56, 56.1, 60"), (3, "56.1(4): support amount, child support"), (3, "56(1)(b), 60(b): included and deducted"),
     (2, "s. 62"), (3, "62(1): moving expenses"), (3, "248(1): eligible relocation, the 40 km test"),

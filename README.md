@@ -138,6 +138,7 @@ Canteen/
     S84_1/SurplusStripping.lean   84.1: shares sold to a non-arm's length corporation; the deemed dividend
     S110_1/CorporateDonations.lean   110.1(1)(a): a corporation's charitable gifts
     S111/NonCapitalLoss.lean   111(1)(a), (3), (8): non-capital losses, and their deduction oldest first
+    S111/LossRestriction.lean   111(4) to (5.5): losses after a loss restriction event
     S125/BusinessLimit.lean    125(2), (3), (5)(b), (5.1): the business limit, shared, prorated and ground
     S256/Associated.lean       256(1), (2): associated corporations, directly and through a third
     S67_1/MealsEntertainment.lean   67.1: meals and entertainment, the 50% limit and its exceptions

@@ -24,7 +24,7 @@ preceding years have been deducted.
 Losses are in half-cents (an allowable business investment loss can be an odd half). Each loss is given
 with what is left of it after earlier years (111(3)(a)). Years are counted as calendar years. A claim
 is applied to the losses oldest first, which 111(3)(b) requires. Losses of taxation years ending before
-2006 (carried forward 7 or 10 years) and 111(4) to (5.5) (an acquisition of control) are not encoded.
+2006 (carried forward 7 or 10 years) are not encoded; 111(4) to (5.5) (an acquisition of control) are in `LossRestriction`.
 -/
 
 namespace Canteen.ITA.NonCapitalLoss

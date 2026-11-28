@@ -122,8 +122,9 @@ flowchart BT
   v113["98(2) to (7) a partnership that ceases to exist"]:::prov
   v114["98.1 a residual interest in a partnership"]:::prov
   v115["85(2), (3) a partnership's property to a corporation, and the wind-up"]:::prov
-  v116["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v117["50(2) bad personal-use debts"]:::prov
+  v116["111(4) to (5.5) losses after a loss restriction event"]:::prov
+  v117["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v118["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -227,13 +228,13 @@ flowchart BT
   v32 --> v111
   v32 --> v112
   v26 --> v115
-  v19 --> v116
-  v20 --> v116
-  v32 --> v116
-  v80 --> v116
-  v71 --> v116
-  v81 --> v116
-  v73 --> v116
-  v35 --> v116
+  v19 --> v117
+  v20 --> v117
+  v32 --> v117
+  v80 --> v117
+  v71 --> v117
+  v81 --> v117
+  v73 --> v117
+  v35 --> v117
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

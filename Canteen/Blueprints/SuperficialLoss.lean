@@ -107,6 +107,7 @@ import Canteen.ITA.S100.PartnershipInterestSale
 import Canteen.ITA.S98.PartnershipWindUp
 import Canteen.ITA.S98.ResidualInterest
 import Canteen.ITA.S85.PartnershipToCorporation
+import Canteen.ITA.S111.LossRestriction
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1091,6 +1092,20 @@ def blueprint : Blueprint where
             ``PartnershipToCorporation.foreign_real_property, ``PartnershipToCorporation.preferred_le_value,
             ``PartnershipToCorporation.no_gain, ``PartnershipToCorporation.shares_nil],
           uses := ["R17"] },
+        { id := "R109", kind := .law, title := "Losses after a loss restriction event", citation := "ITA 111(4) to (5.5)"
+          statement := "On a loss restriction event, net capital losses cannot cross it (111(4)(a), (b)); accrued losses on " ++
+            "capital property are realized in the year ending then ((c), (d)); gains may be elected on other capital property " ++
+            "to use expiring losses ((e)); undepreciated capital cost over value is deducted (5.1); doubtful debts become bad " ++
+            "debts (5.3); and earlier business losses are deductible only against the same or a similar business's income, " ++
+            "while it is carried on for profit (5)(a), all subject to (5.5). Proven: elected proceeds within value and not " ++
+            "below cost, the deduction within the business's income, none without the profit test or for property losses, " ++
+            "no write-downs on becoming or ceasing to be exempt, and no (4)(c) write-down of depreciable property."
+          lean := [``LossRestriction.netCapitalLossesLost, ``LossRestriction.capitalLossDeemed, ``LossRestriction.designatedGains,
+            ``LossRestriction.CapitalProperty.deemedProceeds, ``LossRestriction.CapitalProperty.deemedAllowed,
+            ``LossRestriction.uccWriteDown, ``LossRestriction.badDebts, ``LossRestriction.nonCapitalDeductible,
+            ``LossRestriction.deemed_proceeds_bounds, ``LossRestriction.deduction_le_income, ``LossRestriction.not_for_profit,
+            ``LossRestriction.property_loss_lost, ``LossRestriction.exempt_change, ``LossRestriction.depreciable_no_writeDown],
+          uses := ["R20", "R71"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -39,8 +39,7 @@ group controls the corporation after and did not before. Related persons are dec
 than because of a right referred to in paragraph 251(5)(b)" is read as relatedness on the controls
 given. Not encoded: 251.2(2)(b) and (3) (trusts), 256(7)(a)(i)(E) (55(3)(b) reorganizations),
 256(7)(a)(ii)(B), 256(7)(b) to (g) (amalgamations, share exchanges and the rest), 256(8), and the
-consequences in 111(4) to (5.5) beyond the event's date, which `SuperficialLoss`, `SuspendedLoss`
-and `NetCapitalLoss` take.
+consequences, which `LossRestriction` (111(4) to (5.5)), `SuperficialLoss` and `SuspendedLoss` take.
 -/
 
 namespace Canteen.ITA.LossRestrictionEvent

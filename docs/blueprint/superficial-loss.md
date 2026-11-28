@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 148 statements:** 129 proven, 16 encoded, 3 not formalized.
+**Status of the 149 statements:** 130 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -148,16 +148,17 @@ graph TD
   n135["R106 · A partnership that ceases to exist"]:::proven
   n136["R107 · A residual interest in a partnership"]:::proven
   n137["R108 · A partnership's property to a corporation, and the wind-up after"]:::proven
-  n138["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n139["R87 · The student loan interest credit"]:::proven
-  n140["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n141["R35 · An individual's year, to taxable income and tax"]:::proven
-  n142["R48 · The minimum tax"]:::proven
-  n143["R11 · The principal residence exemption"]:::proven
-  n144["R2 · Cost of the substituted property"]:::proven
-  n145["N1 · Inputs decided by other provisions"]:::notFormalized
-  n146["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n147["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n138["R109 · Losses after a loss restriction event"]:::proven
+  n139["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n140["R87 · The student loan interest credit"]:::proven
+  n141["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n142["R35 · An individual's year, to taxable income and tax"]:::proven
+  n143["R48 · The minimum tax"]:::proven
+  n144["R11 · The principal residence exemption"]:::proven
+  n145["R2 · Cost of the substituted property"]:::proven
+  n146["N1 · Inputs decided by other provisions"]:::notFormalized
+  n147["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n148["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -297,59 +298,61 @@ graph TD
   n130 --> n135
   n130 --> n136
   n51 --> n137
-  n44 --> n138
-  n45 --> n138
-  n57 --> n138
-  n60 --> n138
-  n77 --> n138
-  n78 --> n138
-  n80 --> n138
-  n101 --> n138
+  n54 --> n138
   n102 --> n138
-  n103 --> n138
-  n44 --> n141
-  n45 --> n141
-  n53 --> n141
-  n55 --> n141
-  n56 --> n141
-  n58 --> n141
-  n73 --> n141
-  n74 --> n141
-  n75 --> n141
-  n76 --> n141
-  n81 --> n141
-  n82 --> n141
-  n83 --> n141
-  n84 --> n141
-  n85 --> n141
-  n87 --> n141
-  n88 --> n141
-  n89 --> n141
-  n90 --> n141
-  n91 --> n141
-  n92 --> n141
-  n93 --> n141
-  n94 --> n141
-  n97 --> n141
-  n100 --> n141
-  n139 --> n141
-  n140 --> n141
+  n44 --> n139
+  n45 --> n139
+  n57 --> n139
+  n60 --> n139
+  n77 --> n139
+  n78 --> n139
+  n80 --> n139
+  n101 --> n139
+  n102 --> n139
+  n103 --> n139
+  n44 --> n142
+  n45 --> n142
+  n53 --> n142
+  n55 --> n142
+  n56 --> n142
+  n58 --> n142
+  n73 --> n142
+  n74 --> n142
+  n75 --> n142
+  n76 --> n142
+  n81 --> n142
+  n82 --> n142
+  n83 --> n142
+  n84 --> n142
+  n85 --> n142
+  n87 --> n142
+  n88 --> n142
+  n89 --> n142
+  n90 --> n142
+  n91 --> n142
+  n92 --> n142
+  n93 --> n142
+  n94 --> n142
+  n97 --> n142
+  n100 --> n142
+  n140 --> n142
   n141 --> n142
-  n44 --> n143
-  n50 --> n143
-  n11 --> n144
-  n1 --> n145
-  n5 --> n145
-  n6 --> n145
-  n8 --> n145
-  n37 --> n145
-  n144 --> n145
-  n38 --> n145
-  n30 --> n146
-  n32 --> n147
-  n34 --> n147
-  n39 --> n147
-  n42 --> n147
+  n142 --> n143
+  n44 --> n144
+  n50 --> n144
+  n11 --> n145
+  n1 --> n146
+  n5 --> n146
+  n6 --> n146
+  n8 --> n146
+  n37 --> n146
+  n145 --> n146
+  n38 --> n146
+  n30 --> n147
+  n32 --> n148
+  n34 --> n148
+  n39 --> n148
+  n42 --> n148
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -504,16 +507,17 @@ graph TD
   n135["R106"]:::proven
   n136["R107"]:::proven
   n137["R108"]:::proven
-  n138["R70"]:::proven
-  n139["R87"]:::proven
-  n140["R94"]:::proven
-  n141["R35"]:::proven
-  n142["R48"]:::proven
-  n143["R11"]:::proven
-  n144["R2"]:::proven
-  n145["N1"]:::notFormalized
-  n146["N2"]:::notFormalized
-  n147["N4"]:::notFormalized
+  n138["R109"]:::proven
+  n139["R70"]:::proven
+  n140["R87"]:::proven
+  n141["R94"]:::proven
+  n142["R35"]:::proven
+  n143["R48"]:::proven
+  n144["R11"]:::proven
+  n145["R2"]:::proven
+  n146["N1"]:::notFormalized
+  n147["N2"]:::notFormalized
+  n148["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -733,68 +737,70 @@ graph TD
   n130 -.-> n135
   n130 -.-> n136
   n51 --> n137
-  n44 --> n138
-  n57 --> n138
-  n45 --> n138
-  n101 --> n138
-  n102 --> n138
-  n103 --> n138
-  n78 --> n138
-  n77 --> n138
-  n80 --> n138
-  n60 -.-> n138
-  n93 --> n141
-  n55 --> n141
-  n94 --> n141
-  n81 --> n141
-  n91 --> n141
-  n84 --> n141
-  n58 --> n141
-  n97 --> n141
-  n140 --> n141
-  n44 --> n141
-  n87 --> n141
-  n73 --> n141
-  n56 --> n141
-  n100 --> n141
-  n92 --> n141
-  n85 --> n141
-  n45 --> n141
-  n53 --> n141
-  n89 --> n141
-  n90 --> n141
-  n139 --> n141
-  n82 --> n141
-  n74 --> n141
-  n83 --> n141
-  n76 --> n141
-  n75 --> n141
-  n88 -.-> n141
+  n54 -.-> n138
+  n102 -.-> n138
+  n44 --> n139
+  n57 --> n139
+  n45 --> n139
+  n101 --> n139
+  n102 --> n139
+  n103 --> n139
+  n78 --> n139
+  n77 --> n139
+  n80 --> n139
+  n60 -.-> n139
+  n93 --> n142
   n55 --> n142
-  n141 --> n142
+  n94 --> n142
   n81 --> n142
   n91 --> n142
   n84 --> n142
   n58 --> n142
-  n45 --> n142
+  n97 --> n142
+  n141 --> n142
+  n44 --> n142
   n87 --> n142
   n73 --> n142
+  n56 --> n142
   n100 --> n142
-  n44 -.-> n143
-  n50 -.-> n143
-  n11 -.-> n144
-  n1 -.-> n145
-  n5 -.-> n145
-  n6 -.-> n145
-  n8 -.-> n145
-  n37 -.-> n145
-  n144 -.-> n145
-  n38 -.-> n145
-  n30 -.-> n146
-  n32 -.-> n147
-  n34 -.-> n147
-  n39 -.-> n147
-  n42 -.-> n147
+  n92 --> n142
+  n85 --> n142
+  n45 --> n142
+  n53 --> n142
+  n89 --> n142
+  n90 --> n142
+  n140 --> n142
+  n82 --> n142
+  n74 --> n142
+  n83 --> n142
+  n76 --> n142
+  n75 --> n142
+  n88 -.-> n142
+  n55 --> n143
+  n142 --> n143
+  n81 --> n143
+  n91 --> n143
+  n84 --> n143
+  n58 --> n143
+  n45 --> n143
+  n87 --> n143
+  n73 --> n143
+  n100 --> n143
+  n44 -.-> n144
+  n50 -.-> n144
+  n11 -.-> n145
+  n1 -.-> n146
+  n5 -.-> n146
+  n6 -.-> n146
+  n8 -.-> n146
+  n37 -.-> n146
+  n145 -.-> n146
+  n38 -.-> n146
+  n30 -.-> n147
+  n32 -.-> n148
+  n34 -.-> n148
+  n39 -.-> n148
+  n42 -.-> n148
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1252,7 +1258,7 @@ A resident individual who disposes of qualified small business corporation share
 
 A corporation is subject to a loss restriction event when a person or group acquires control of it (de jure); but not solely because shares are acquired from a related person, by a person related to the corporation, by or from an estate on a death, on a redemption leaving only related persons in control, or by a related group each related to the corporation. The event's date feeds paragraph (f) of the definition.
 
-**Lean:** [`Canteen.ITA.LossRestrictionEvent.lossRestrictionEvent`](../../Canteen/ITA/S251_2/LossRestrictionEvent.lean#L139), [`Canteen.ITA.LossRestrictionEvent.eventDate`](../../Canteen/ITA/S251_2/LossRestrictionEvent.lean#L169), [`Canteen.ITA.LossRestrictionEvent.related_sale`](../../Canteen/ITA/S251_2/LossRestrictionEvent.lean#L180), [`Canteen.ITA.LossRestrictionEvent.no_new_controller`](../../Canteen/ITA/S251_2/LossRestrictionEvent.lean#L176), [`Canteen.ITA.LossRestrictionEvent.to_estate`](../../Canteen/ITA/S251_2/LossRestrictionEvent.lean#L185)
+**Lean:** [`Canteen.ITA.LossRestrictionEvent.lossRestrictionEvent`](../../Canteen/ITA/S251_2/LossRestrictionEvent.lean#L138), [`Canteen.ITA.LossRestrictionEvent.eventDate`](../../Canteen/ITA/S251_2/LossRestrictionEvent.lean#L168), [`Canteen.ITA.LossRestrictionEvent.related_sale`](../../Canteen/ITA/S251_2/LossRestrictionEvent.lean#L179), [`Canteen.ITA.LossRestrictionEvent.no_new_controller`](../../Canteen/ITA/S251_2/LossRestrictionEvent.lean#L175), [`Canteen.ITA.LossRestrictionEvent.to_estate`](../../Canteen/ITA/S251_2/LossRestrictionEvent.lean#L184)
 
 ### R21. Attribution of income to the transferor or lender
 
@@ -1917,6 +1923,14 @@ A former partner keeps its interest, as a residual interest, until its rights to
 A partnership may roll eligible property into a taxable Canadian corporation for shares, as under 85(1), if the corporation and all the partners elect (85(2)). Wound up within 60 days holding only money and the consideration, each partner takes other property at value and the shares at its interest's adjusted cost base less that property, preferred first (capped at value where it also takes common), and its proceeds are their total cost plus money (85(3)). Proven: no rollover of a foreign partnership's real property, preferred shares within value where common are taken too, no gain or loss where common shares absorb the cost, and shares at nil where money and property exceed it.
 
 **Lean:** [`Canteen.ITA.PartnershipToCorporation.eligible`](../../Canteen/ITA/S85/PartnershipToCorporation.lean#L57), [`Canteen.ITA.PartnershipToCorporation.applies`](../../Canteen/ITA/S85/PartnershipToCorporation.lean#L68), [`Canteen.ITA.PartnershipToCorporation.proceeds`](../../Canteen/ITA/S85/PartnershipToCorporation.lean#L70), [`Canteen.ITA.PartnershipToCorporation.WindUp.applies`](../../Canteen/ITA/S85/PartnershipToCorporation.lean#L127), [`Canteen.ITA.PartnershipToCorporation.Member.preferredCost`](../../Canteen/ITA/S85/PartnershipToCorporation.lean#L101), [`Canteen.ITA.PartnershipToCorporation.Member.commonCost`](../../Canteen/ITA/S85/PartnershipToCorporation.lean#L108), [`Canteen.ITA.PartnershipToCorporation.Member.proceeds`](../../Canteen/ITA/S85/PartnershipToCorporation.lean#L113), [`Canteen.ITA.PartnershipToCorporation.foreign_real_property`](../../Canteen/ITA/S85/PartnershipToCorporation.lean#L149), [`Canteen.ITA.PartnershipToCorporation.preferred_le_value`](../../Canteen/ITA/S85/PartnershipToCorporation.lean#L158), [`Canteen.ITA.PartnershipToCorporation.no_gain`](../../Canteen/ITA/S85/PartnershipToCorporation.lean#L162), [`Canteen.ITA.PartnershipToCorporation.shares_nil`](../../Canteen/ITA/S85/PartnershipToCorporation.lean#L176)
+
+### R109. Losses after a loss restriction event
+
+**Status:** proven · **Citation:** ITA 111(4) to (5.5) · **Uses:** R20, R71
+
+On a loss restriction event, net capital losses cannot cross it (111(4)(a), (b)); accrued losses on capital property are realized in the year ending then ((c), (d)); gains may be elected on other capital property to use expiring losses ((e)); undepreciated capital cost over value is deducted (5.1); doubtful debts become bad debts (5.3); and earlier business losses are deductible only against the same or a similar business's income, while it is carried on for profit (5)(a), all subject to (5.5). Proven: elected proceeds within value and not below cost, the deduction within the business's income, none without the profit test or for property losses, no write-downs on becoming or ceasing to be exempt, and no (4)(c) write-down of depreciable property.
+
+**Lean:** [`Canteen.ITA.LossRestriction.netCapitalLossesLost`](../../Canteen/ITA/S111/LossRestriction.lean#L144), [`Canteen.ITA.LossRestriction.capitalLossDeemed`](../../Canteen/ITA/S111/LossRestriction.lean#L147), [`Canteen.ITA.LossRestriction.designatedGains`](../../Canteen/ITA/S111/LossRestriction.lean#L150), [`Canteen.ITA.LossRestriction.CapitalProperty.deemedProceeds`](../../Canteen/ITA/S111/LossRestriction.lean#L66), [`Canteen.ITA.LossRestriction.CapitalProperty.deemedAllowed`](../../Canteen/ITA/S111/LossRestriction.lean#L77), [`Canteen.ITA.LossRestriction.uccWriteDown`](../../Canteen/ITA/S111/LossRestriction.lean#L153), [`Canteen.ITA.LossRestriction.badDebts`](../../Canteen/ITA/S111/LossRestriction.lean#L156), [`Canteen.ITA.LossRestriction.nonCapitalDeductible`](../../Canteen/ITA/S111/LossRestriction.lean#L166), [`Canteen.ITA.LossRestriction.deemed_proceeds_bounds`](../../Canteen/ITA/S111/LossRestriction.lean#L190), [`Canteen.ITA.LossRestriction.deduction_le_income`](../../Canteen/ITA/S111/LossRestriction.lean#L202), [`Canteen.ITA.LossRestriction.not_for_profit`](../../Canteen/ITA/S111/LossRestriction.lean#L208), [`Canteen.ITA.LossRestriction.property_loss_lost`](../../Canteen/ITA/S111/LossRestriction.lean#L212), [`Canteen.ITA.LossRestriction.exempt_change`](../../Canteen/ITA/S111/LossRestriction.lean#L220), [`Canteen.ITA.LossRestriction.depreciable_no_writeDown`](../../Canteen/ITA/S111/LossRestriction.lean#L225)
 
 ### R70. A corporation's year, to taxable income and tax
 
