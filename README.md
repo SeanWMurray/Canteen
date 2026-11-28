@@ -120,6 +120,7 @@ Canteen/
     S84/WindingUpDividend.lean   84(2): a distribution on winding-up, discontinuance or reorganization
     S84/ReturnOfCapital.lean   84(4), (4.1), 53(2)(a)(ii), 40(3): returns of capital, negative cost
     S89/CapitalDividendAccount.lean   83(2), 89(1): the capital dividend account, and capital dividends
+    S83/CapitalDividendRules.lean   83(2.1) to (4): capital dividends on shares bought for them, and late elections
     S184/ExcessiveElection.lean   184(2) to (5): Part III tax on an excessive capital dividend election
     S86/ShareExchange.lean     86(1) to (3): share exchanges in a reorganization, estate freezes
     S88/WindingUp.lean         88(1): winding up a subsidiary into its parent, and the bump

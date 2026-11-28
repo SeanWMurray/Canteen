@@ -111,6 +111,7 @@ import Canteen.ITA.S111.LossRestriction
 import Canteen.ITA.S100.InterestDisposition
 import Canteen.ITA.S87.AmalgamationContinuity
 import Canteen.ITA.S184.ExcessiveElection
+import Canteen.ITA.S83.CapitalDividendRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1151,6 +1152,17 @@ def blueprint : Blueprint where
             ``ExcessiveElection.identifiedCapital, ``ExcessiveElection.taxablePart, ``ExcessiveElection.portion,
             ``ExcessiveElection.elected_no_tax, ``ExcessiveElection.within_account, ``ExcessiveElection.parts_sum,
             ``ExcessiveElection.exempt_only_time],
+          uses := ["R26"] },
+        { id := "R113", kind := .law, title := "Capital dividends on shares bought for them, and late elections", citation := "ITA 83(2.1) to (4)"
+          statement := "A capital dividend on a share acquired with a main purpose of receiving it is a taxable dividend " ++
+            "(83(2.1)), unless it distributes life insurance proceeds (2.3), or goes to an individual (2.2) or a related " ++
+            "corporation (2.4) from an account substantially all of which is untainted; a late election is deemed in time " ++
+            "on paying the lesser of 1% a year of the dividend and $500 a year, by months or parts (83(3), (4)). Proven: " ++
+            "never taxable without the purpose or on a life insurance distribution, always so for other recipients, and the " ++
+            "penalty never more than $500 a year."
+          lean := [``CapitalDividendRules.taxable, ``CapitalDividendRules.excepted, ``CapitalDividendRules.monthsOrParts,
+            ``CapitalDividendRules.LateElection.penalty, ``CapitalDividendRules.LateElection.valid, ``CapitalDividendRules.no_purpose,
+            ``CapitalDividendRules.life_insurance, ``CapitalDividendRules.other_recipient, ``CapitalDividendRules.penalty_le],
           uses := ["R26"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

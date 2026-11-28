@@ -98,6 +98,7 @@ import Canteen.ITA.S111.LossRestriction
 import Canteen.ITA.S100.InterestDisposition
 import Canteen.ITA.S87.AmalgamationContinuity
 import Canteen.ITA.S184.ExcessiveElection
+import Canteen.ITA.S83.CapitalDividendRules
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -311,6 +312,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S100.InterestDisposition, "100(2) to (5) disposing of a partnership interest"),
    (`Canteen.ITA.S87.AmalgamationContinuity, "87(2), (2.1), (2.11), (11) what an amalgamated corporation inherits"),
    (`Canteen.ITA.S184.ExcessiveElection, "184(2) to (5) Part III tax on an excessive capital dividend election"),
+   (`Canteen.ITA.S83.CapitalDividendRules, "83(2.1) to (4) capital dividends on shares bought for them, late elections"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
@@ -421,6 +423,8 @@ def actMindmap : String := Id.run do
     (2, "s. 86"), (3, "86(1): share exchange in a reorganization"), (3, "86(2): benefit to a related person"),
     (2, "s. 87"), (3, "87(1): amalgamation"), (3, "87(2)(e): cost of capital property"), (3, "87(4): shareholders"), (3, "87(2), (2.1), (11): continuity, vertical amalgamations"),
     (2, "s. 88"), (3, "88(1): winding up a subsidiary"), (3, "88(1)(c), (d): the bump"),
+    (2, "s. 83"), (3, "83(2.1) to (2.4): shares bought for the dividend"), (3, "83(3), (4): late elections"),
+    (2, "s. 184"), (3, "184(2) to (5): Part III tax"),
     (2, "s. 89"), (3, "89(1): capital dividend account"), (3, "89(1): general rate income pool"),
     (2, "s. 125"), (3, "125(2), (3): the business limit, shared"), (3, "125(5.1): the capital and passive income grinds"), (3, "125(7): adjusted aggregate investment income"),
     (2, "s. 96"), (3, "96(1): partnership income allocated"), (3, "40(3.1): a limited partner's negative cost"), (3, "97(2): the partnership rollover"), (3, "100(1): sale to an exempt or non-resident person"), (3, "100(2) to (5): the gain, an heir, the stop-loss, later payments"),
