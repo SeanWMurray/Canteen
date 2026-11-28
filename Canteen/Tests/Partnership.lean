@@ -54,4 +54,7 @@ example : ({ windingUp with windingUp := false } : Member).deemedGain {} = 0 := 
 def ltdPro : Member := { windingUp with limited := true, professional := true }
 example : ltdPro.deemedGain { income := 50000000 } = 2000000 ∧ ({ ltdPro with windingUp := false } : Member).deemedGain { income := 50000000 } = 0 := by decide
 
+-- 98.1(1)(c): a retired partner's residual interest, overdrawn by $20,000 at a period's end: a $20,000 gain.
+example : ({ windingUp with windingUp := false, residual := true } : Member).deemedGain {} = 2000000 := by decide
+
 end Canteen.Tests.Partnership

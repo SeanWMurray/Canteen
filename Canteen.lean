@@ -134,6 +134,7 @@ import Canteen.ITA.S100.PartnershipInterestSale
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S98.PartnershipWindUp
+import Canteen.ITA.S98.ResidualInterest
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -313,3 +314,4 @@ import Canteen.Tests.PartnershipInterestSale
 import Canteen.Tests.SafeIncome
 import Canteen.Tests.Butterfly
 import Canteen.Tests.PartnershipWindUp
+import Canteen.Tests.ResidualInterest

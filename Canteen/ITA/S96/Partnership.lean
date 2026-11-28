@@ -5,7 +5,7 @@ import Canteen.Core.Finding
 # Partnerships: 96(1) allocation, 53(1)(e) and 53(2)(c) cost adjustments, 40(3.1) and (3.12), 98(1)
 
 *Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-96-1-40-3.1-3.12.txt` and
-`statute/ITA-96-2.1-2.3.txt`; 98(1) in `statute/ITA-98-1-7.txt`):
+`statute/ITA-96-2.1-2.3.txt`; 98(1) in `statute/ITA-98-1-7.txt`; 98.1 in `statute/ITA-98.1.txt`):
 
 **96(1)** A member's income is computed as if the partnership were a separate person resident in Canada,
 its fiscal period its taxation year, each income, loss, taxable capital gain and allowable capital loss
@@ -33,6 +33,8 @@ fiscal period the excess of the 53(2) deductions over the cost and the 53(1) add
 is a gain from its disposition. **40(3.2)** 40(3.1) does not apply where 98(1)(c) does; **53(1)(e)(vii)**
 the gain is added back to the cost. Under 98(1)(c), the period's own income and losses are not yet in
 the cost, for a professional partnership too (53(1)(e)(i), 53(2)(c)(i), without the 40(3.11) rule).
+**98.1(1)(c)** The same for a residual interest (a former member's interest until its rights are satisfied,
+`ResidualInterest`).
 
 The partnership's incomes and losses by kind, and each member's share (by the agreement; 103 is not
 encoded) are given; so are contributions, drawings, and whether the member is a limited or specified
@@ -73,6 +75,8 @@ structure Member where
   lossesCarried : Cents := 0
   /-- 98(1): the partnership would otherwise have ceased to exist, and its property is not yet all distributed. -/
   windingUp : Bool := false
+  /-- 98.1(1): the interest is a residual interest of a former member. -/
+  residual : Bool := false
   deriving Repr, DecidableEq, Inhabited
 
 def share (m : Member) (x : Cents) : Cents := x * m.shareBp / 10000
@@ -93,9 +97,9 @@ def Member.acbBefore (m : Member) (y : Year) : Int :=
 /-- 98(1)(c): the excess of the 53(2) deductions over the cost and 53(1) additions at the end of the period. -/
 def Member.windingUpGain (m : Member) : Cents := (-(m.openingACB + m.contributions - m.drawings)).toNat
 
-/-- 98(1)(c), or else (40(3.2)) the 40(3.1) gain. -/
+/-- 98(1)(c) or 98.1(1)(c), or else (40(3.2)) the 40(3.1) gain. -/
 def Member.deemedGain (m : Member) (y : Year) : Cents :=
-  if m.windingUp then m.windingUpGain else if m.limited then (-(m.acbBefore y)).toNat else 0
+  if m.windingUp || m.residual then m.windingUpGain else if m.limited then (-(m.acbBefore y)).toNat else 0
 
 /-- The adjusted cost base after the 40(3.1) gain (53(1)(a)). -/
 def Member.acbAfter (m : Member) (y : Year) : Int := m.acbBefore y + m.deemedGain y
@@ -139,18 +143,26 @@ def explain (m : Member) (y : Year) : Finding :=
 /-! ## Truths -/
 
 /-- A limited partner's adjusted cost base is never negative after 40(3.1). -/
-theorem Member.limited_nonneg (m : Member) (y : Year) (h : m.limited = true) (hw : m.windingUp = false) : 0 ≤ m.acbAfter y := by
-  unfold Member.acbAfter Member.deemedGain; rw [h, hw]; simp only [Bool.false_eq_true, ite_true, ite_false]; omega
+theorem Member.limited_nonneg (m : Member) (y : Year) (h : m.limited = true) (hw : m.windingUp = false) (hr : m.residual = false) :
+    0 ≤ m.acbAfter y := by
+  unfold Member.acbAfter Member.deemedGain; rw [h, hw, hr]; simp only [Bool.or_false, Bool.false_eq_true, ite_true, ite_false]; omega
 
 /-- 98(1)(c): while the partnership winds up, no partner's adjusted cost base stays negative at the end of a
 period (outside a professional partnership, whose period income 40(3.11) would otherwise count). -/
 theorem Member.winding_up_nonneg (m : Member) (y : Year) (h : m.windingUp = true) (hp : m.professional = false) :
     0 ≤ m.acbAfter y := by
-  unfold Member.acbAfter Member.deemedGain Member.windingUpGain Member.acbBefore; rw [h, hp]; simp only [Bool.false_eq_true, ite_true, ite_false]; omega
+  unfold Member.acbAfter Member.deemedGain Member.windingUpGain Member.acbBefore; rw [h, hp]; simp only [Bool.true_or, Bool.false_eq_true, ite_true, ite_false]; omega
+
+/-- 98.1(1)(c): the same for a residual interest. -/
+theorem Member.residual_nonneg (m : Member) (y : Year) (h : m.residual = true) (hp : m.professional = false) :
+    0 ≤ m.acbAfter y := by
+  unfold Member.acbAfter Member.deemedGain Member.windingUpGain Member.acbBefore; rw [h, hp]
+  simp only [Bool.or_true, Bool.false_eq_true, ite_true, ite_false]; omega
 
 /-- A general partner has no 40(3.1) gain, and its losses are all deductible. -/
-theorem Member.general_no_gain (m : Member) (y : Year) (h : m.limited = false) (hw : m.windingUp = false) : m.deemedGain y = 0 := by
-  simp [Member.deemedGain, h, hw]
+theorem Member.general_no_gain (m : Member) (y : Year) (h : m.limited = false) (hw : m.windingUp = false) (hr : m.residual = false) :
+    m.deemedGain y = 0 := by
+  simp [Member.deemedGain, h, hw, hr]
 
 /-- A limited partner deducts no more than its at-risk amount; the rest carries forward. -/
 theorem Member.at_risk_limit (m : Member) (y : Year) : m.deductibleLoss y + m.limitedPartnershipLoss y = m.losses y := by

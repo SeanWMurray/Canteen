@@ -105,6 +105,7 @@ import Canteen.ITA.S96.Partnership
 import Canteen.ITA.S96.TransferToPartnership
 import Canteen.ITA.S100.PartnershipInterestSale
 import Canteen.ITA.S98.PartnershipWindUp
+import Canteen.ITA.S98.ResidualInterest
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -989,20 +990,20 @@ def blueprint : Blueprint where
           lean := [``GstCredit.amount, ``GstCredit.paraA, ``GstCredit.paraB, ``GstCredit.annual, ``GstCredit.quarterly,
             ``GstCredit.annual_le],
           uses := ["R56"] },
-        { id := "R101", kind := .law, title := "Partnerships, the at-risk rules and a limited partner's negative cost", citation := "ITA 96(1), (2.1), (2.2); 111(1)(e); 53(1)(e); 53(2)(c); 40(3.1), (3.11), (3.12), (3.2); 98(1)"
+        { id := "R101", kind := .law, title := "Partnerships, the at-risk rules and a limited partner's negative cost", citation := "ITA 96(1), (2.1), (2.2); 111(1)(e); 53(1)(e); 53(2)(c); 40(3.1), (3.11), (3.12), (3.2); 98(1); 98.1(1)(c)"
           statement := "A partner includes its share of each of the partnership's incomes, losses and capital gains and losses; " ++
             "the interest's cost goes up by income (with whole capital gains) and contributions and down by losses and " ++
             "drawings (the period's own income and losses only after its end); a limited partner deducts losses only up " ++
             "to its at-risk amount, the rest a limited partnership loss; its negative cost at a period's end is a gain, " ++
             "later reversible as a loss; while the partnership winds up, any partner's negative cost is a gain (98(1)(c)), " ++
-            "in place of 40(3.1). Proven: a limited partner's cost is never negative after 40(3.1), nor any partner's in a " ++
+            "in place of 40(3.1), and so for a former member's residual interest (98.1(1)(c)). Proven: a limited partner's cost is never negative after 40(3.1), nor any partner's in a " ++
             "wind-up outside a professional partnership, a general partner outside a wind-up has no such gain, and " ++
             "deductible plus limited partnership loss is the share of losses."
           lean := [``Partnership.Member.income, ``Partnership.Member.taxableCapitalGains, ``Partnership.Member.acbBefore,
             ``Partnership.Member.deemedGain, ``Partnership.Member.acbAfter, ``Partnership.Member.electableLoss,
             ``Partnership.Member.atRisk, ``Partnership.Member.deductibleLoss, ``Partnership.Member.limitedPartnershipLoss,
             ``Partnership.Member.nextOpening, ``Partnership.Member.lplDeduction, ``Partnership.Member.lplDeduction_le, ``Partnership.Member.limited_nonneg, ``Partnership.Member.general_no_gain,
-            ``Partnership.Member.at_risk_limit, ``Partnership.Member.windingUpGain, ``Partnership.Member.winding_up_nonneg] },
+            ``Partnership.Member.at_risk_limit, ``Partnership.Member.windingUpGain, ``Partnership.Member.winding_up_nonneg, ``Partnership.Member.residual_nonneg] },
         { id := "R102", kind := .law, title := "Transferring property to a partnership", citation := "ITA 97(2)"
           statement := "By joint election, a member transfers capital property, resource property or inventory to a Canadian " ++
             "partnership at an agreed amount, as under section 85: at least the non-interest consideration and the lesser of " ++
@@ -1064,6 +1065,16 @@ def blueprint : Blueprint where
             ``PartnershipWindUp.no_excess, ``PartnershipWindUp.partnership_no_gain, ``PartnershipWindUp.not_with_85_3,
             ``PartnershipWindUp.Member.costs98_2, ``PartnershipWindUp.gain98_2, ``PartnershipWindUp.leasehold_no_bump,
             ``PartnershipWindUp.at_value, ``PartnershipWindUp.Continuation.continues, ``PartnershipWindUp.newcomer],
+          uses := ["R101"] },
+        { id := "R107", kind := .law, title := "A residual interest in a partnership", citation := "ITA 98.1(1), (2)"
+          statement := "A former partner keeps its interest, as a residual interest, until its rights to be paid out are " ++
+            "satisfied in full, and in any case to the end of the fiscal period in which it left, unless death, emigration or " ++
+            "110.6 deem a disposition sooner; meanwhile it is not a member, except for 85(3) (or, after being paid, for gifts). " ++
+            "Proven: never disposed of before that period's end otherwise, the interest continues while rights remain, and " ++
+            "not a member for other purposes."
+          lean := [``ResidualInterest.disposedOn, ``ResidualInterest.hasResidualInterest, ``ResidualInterest.member,
+            ``ResidualInterest.continuation, ``ResidualInterest.not_before_period_end, ``ResidualInterest.continues,
+            ``ResidualInterest.not_member],
           uses := ["R101"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

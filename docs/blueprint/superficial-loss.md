@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 146 statements:** 127 proven, 16 encoded, 3 not formalized.
+**Status of the 147 statements:** 128 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -146,16 +146,17 @@ graph TD
   n133["R104 · Safe income, and who is related for section 55"]:::proven
   n134["R105 · Butterfly reorganizations"]:::proven
   n135["R106 · A partnership that ceases to exist"]:::proven
-  n136["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n137["R87 · The student loan interest credit"]:::proven
-  n138["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n139["R35 · An individual's year, to taxable income and tax"]:::proven
-  n140["R48 · The minimum tax"]:::proven
-  n141["R11 · The principal residence exemption"]:::proven
-  n142["R2 · Cost of the substituted property"]:::proven
-  n143["N1 · Inputs decided by other provisions"]:::notFormalized
-  n144["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n145["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n136["R107 · A residual interest in a partnership"]:::proven
+  n137["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n138["R87 · The student loan interest credit"]:::proven
+  n139["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n140["R35 · An individual's year, to taxable income and tax"]:::proven
+  n141["R48 · The minimum tax"]:::proven
+  n142["R11 · The principal residence exemption"]:::proven
+  n143["R2 · Cost of the substituted property"]:::proven
+  n144["N1 · Inputs decided by other provisions"]:::notFormalized
+  n145["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n146["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -293,59 +294,60 @@ graph TD
   n57 --> n133
   n57 --> n134
   n130 --> n135
-  n44 --> n136
-  n45 --> n136
-  n57 --> n136
-  n60 --> n136
-  n77 --> n136
-  n78 --> n136
-  n80 --> n136
-  n101 --> n136
-  n102 --> n136
-  n103 --> n136
-  n44 --> n139
-  n45 --> n139
-  n53 --> n139
-  n55 --> n139
-  n56 --> n139
-  n58 --> n139
-  n73 --> n139
-  n74 --> n139
-  n75 --> n139
-  n76 --> n139
-  n81 --> n139
-  n82 --> n139
-  n83 --> n139
-  n84 --> n139
-  n85 --> n139
-  n87 --> n139
-  n88 --> n139
-  n89 --> n139
-  n90 --> n139
-  n91 --> n139
-  n92 --> n139
-  n93 --> n139
-  n94 --> n139
-  n97 --> n139
-  n100 --> n139
-  n137 --> n139
-  n138 --> n139
+  n130 --> n136
+  n44 --> n137
+  n45 --> n137
+  n57 --> n137
+  n60 --> n137
+  n77 --> n137
+  n78 --> n137
+  n80 --> n137
+  n101 --> n137
+  n102 --> n137
+  n103 --> n137
+  n44 --> n140
+  n45 --> n140
+  n53 --> n140
+  n55 --> n140
+  n56 --> n140
+  n58 --> n140
+  n73 --> n140
+  n74 --> n140
+  n75 --> n140
+  n76 --> n140
+  n81 --> n140
+  n82 --> n140
+  n83 --> n140
+  n84 --> n140
+  n85 --> n140
+  n87 --> n140
+  n88 --> n140
+  n89 --> n140
+  n90 --> n140
+  n91 --> n140
+  n92 --> n140
+  n93 --> n140
+  n94 --> n140
+  n97 --> n140
+  n100 --> n140
+  n138 --> n140
   n139 --> n140
-  n44 --> n141
-  n50 --> n141
-  n11 --> n142
-  n1 --> n143
-  n5 --> n143
-  n6 --> n143
-  n8 --> n143
-  n37 --> n143
-  n142 --> n143
-  n38 --> n143
-  n30 --> n144
-  n32 --> n145
-  n34 --> n145
-  n39 --> n145
-  n42 --> n145
+  n140 --> n141
+  n44 --> n142
+  n50 --> n142
+  n11 --> n143
+  n1 --> n144
+  n5 --> n144
+  n6 --> n144
+  n8 --> n144
+  n37 --> n144
+  n143 --> n144
+  n38 --> n144
+  n30 --> n145
+  n32 --> n146
+  n34 --> n146
+  n39 --> n146
+  n42 --> n146
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -498,16 +500,17 @@ graph TD
   n133["R104"]:::proven
   n134["R105"]:::proven
   n135["R106"]:::proven
-  n136["R70"]:::proven
-  n137["R87"]:::proven
-  n138["R94"]:::proven
-  n139["R35"]:::proven
-  n140["R48"]:::proven
-  n141["R11"]:::proven
-  n142["R2"]:::proven
-  n143["N1"]:::notFormalized
-  n144["N2"]:::notFormalized
-  n145["N4"]:::notFormalized
+  n136["R107"]:::proven
+  n137["R70"]:::proven
+  n138["R87"]:::proven
+  n139["R94"]:::proven
+  n140["R35"]:::proven
+  n141["R48"]:::proven
+  n142["R11"]:::proven
+  n143["R2"]:::proven
+  n144["N1"]:::notFormalized
+  n145["N2"]:::notFormalized
+  n146["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -725,68 +728,69 @@ graph TD
   n57 -.-> n133
   n57 --> n134
   n130 -.-> n135
-  n44 --> n136
-  n57 --> n136
-  n45 --> n136
-  n101 --> n136
-  n102 --> n136
-  n103 --> n136
-  n78 --> n136
-  n77 --> n136
-  n80 --> n136
-  n60 -.-> n136
-  n93 --> n139
-  n55 --> n139
-  n94 --> n139
-  n81 --> n139
-  n91 --> n139
-  n84 --> n139
-  n58 --> n139
-  n97 --> n139
-  n138 --> n139
-  n44 --> n139
-  n87 --> n139
-  n73 --> n139
-  n56 --> n139
-  n100 --> n139
-  n92 --> n139
-  n85 --> n139
-  n45 --> n139
-  n53 --> n139
-  n89 --> n139
-  n90 --> n139
-  n137 --> n139
-  n82 --> n139
-  n74 --> n139
-  n83 --> n139
-  n76 --> n139
-  n75 --> n139
-  n88 -.-> n139
+  n130 -.-> n136
+  n44 --> n137
+  n57 --> n137
+  n45 --> n137
+  n101 --> n137
+  n102 --> n137
+  n103 --> n137
+  n78 --> n137
+  n77 --> n137
+  n80 --> n137
+  n60 -.-> n137
+  n93 --> n140
   n55 --> n140
-  n139 --> n140
+  n94 --> n140
   n81 --> n140
   n91 --> n140
   n84 --> n140
   n58 --> n140
-  n45 --> n140
+  n97 --> n140
+  n139 --> n140
+  n44 --> n140
   n87 --> n140
   n73 --> n140
+  n56 --> n140
   n100 --> n140
-  n44 -.-> n141
-  n50 -.-> n141
-  n11 -.-> n142
-  n1 -.-> n143
-  n5 -.-> n143
-  n6 -.-> n143
-  n8 -.-> n143
-  n37 -.-> n143
-  n142 -.-> n143
-  n38 -.-> n143
-  n30 -.-> n144
-  n32 -.-> n145
-  n34 -.-> n145
-  n39 -.-> n145
-  n42 -.-> n145
+  n92 --> n140
+  n85 --> n140
+  n45 --> n140
+  n53 --> n140
+  n89 --> n140
+  n90 --> n140
+  n138 --> n140
+  n82 --> n140
+  n74 --> n140
+  n83 --> n140
+  n76 --> n140
+  n75 --> n140
+  n88 -.-> n140
+  n55 --> n141
+  n140 --> n141
+  n81 --> n141
+  n91 --> n141
+  n84 --> n141
+  n58 --> n141
+  n45 --> n141
+  n87 --> n141
+  n73 --> n141
+  n100 --> n141
+  n44 -.-> n142
+  n50 -.-> n142
+  n11 -.-> n143
+  n1 -.-> n144
+  n5 -.-> n144
+  n6 -.-> n144
+  n8 -.-> n144
+  n37 -.-> n144
+  n143 -.-> n144
+  n38 -.-> n144
+  n30 -.-> n145
+  n32 -.-> n146
+  n34 -.-> n146
+  n39 -.-> n146
+  n42 -.-> n146
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1848,11 +1852,11 @@ A lower-income individual is paid, quarterly from July of the next year, a credi
 
 ### R101. Partnerships, the at-risk rules and a limited partner's negative cost
 
-**Status:** proven · **Citation:** ITA 96(1), (2.1), (2.2); 111(1)(e); 53(1)(e); 53(2)(c); 40(3.1), (3.11), (3.12), (3.2); 98(1)
+**Status:** proven · **Citation:** ITA 96(1), (2.1), (2.2); 111(1)(e); 53(1)(e); 53(2)(c); 40(3.1), (3.11), (3.12), (3.2); 98(1); 98.1(1)(c)
 
-A partner includes its share of each of the partnership's incomes, losses and capital gains and losses; the interest's cost goes up by income (with whole capital gains) and contributions and down by losses and drawings (the period's own income and losses only after its end); a limited partner deducts losses only up to its at-risk amount, the rest a limited partnership loss; its negative cost at a period's end is a gain, later reversible as a loss; while the partnership winds up, any partner's negative cost is a gain (98(1)(c)), in place of 40(3.1). Proven: a limited partner's cost is never negative after 40(3.1), nor any partner's in a wind-up outside a professional partnership, a general partner outside a wind-up has no such gain, and deductible plus limited partnership loss is the share of losses.
+A partner includes its share of each of the partnership's incomes, losses and capital gains and losses; the interest's cost goes up by income (with whole capital gains) and contributions and down by losses and drawings (the period's own income and losses only after its end); a limited partner deducts losses only up to its at-risk amount, the rest a limited partnership loss; its negative cost at a period's end is a gain, later reversible as a loss; while the partnership winds up, any partner's negative cost is a gain (98(1)(c)), in place of 40(3.1), and so for a former member's residual interest (98.1(1)(c)). Proven: a limited partner's cost is never negative after 40(3.1), nor any partner's in a wind-up outside a professional partnership, a general partner outside a wind-up has no such gain, and deductible plus limited partnership loss is the share of losses.
 
-**Lean:** [`Canteen.ITA.Partnership.Member.income`](../../Canteen/ITA/S96/Partnership.lean#L80), [`Canteen.ITA.Partnership.Member.taxableCapitalGains`](../../Canteen/ITA/S96/Partnership.lean#L83), [`Canteen.ITA.Partnership.Member.acbBefore`](../../Canteen/ITA/S96/Partnership.lean#L86), [`Canteen.ITA.Partnership.Member.deemedGain`](../../Canteen/ITA/S96/Partnership.lean#L96), [`Canteen.ITA.Partnership.Member.acbAfter`](../../Canteen/ITA/S96/Partnership.lean#L100), [`Canteen.ITA.Partnership.Member.electableLoss`](../../Canteen/ITA/S96/Partnership.lean#L125), [`Canteen.ITA.Partnership.Member.atRisk`](../../Canteen/ITA/S96/Partnership.lean#L103), [`Canteen.ITA.Partnership.Member.deductibleLoss`](../../Canteen/ITA/S96/Partnership.lean#L108), [`Canteen.ITA.Partnership.Member.limitedPartnershipLoss`](../../Canteen/ITA/S96/Partnership.lean#L111), [`Canteen.ITA.Partnership.Member.nextOpening`](../../Canteen/ITA/S96/Partnership.lean#L118), [`Canteen.ITA.Partnership.Member.lplDeduction`](../../Canteen/ITA/S96/Partnership.lean#L114), [`Canteen.ITA.Partnership.Member.lplDeduction_le`](../../Canteen/ITA/S96/Partnership.lean#L160), [`Canteen.ITA.Partnership.Member.limited_nonneg`](../../Canteen/ITA/S96/Partnership.lean#L141), [`Canteen.ITA.Partnership.Member.general_no_gain`](../../Canteen/ITA/S96/Partnership.lean#L151), [`Canteen.ITA.Partnership.Member.at_risk_limit`](../../Canteen/ITA/S96/Partnership.lean#L155), [`Canteen.ITA.Partnership.Member.windingUpGain`](../../Canteen/ITA/S96/Partnership.lean#L93), [`Canteen.ITA.Partnership.Member.winding_up_nonneg`](../../Canteen/ITA/S96/Partnership.lean#L145)
+**Lean:** [`Canteen.ITA.Partnership.Member.income`](../../Canteen/ITA/S96/Partnership.lean#L84), [`Canteen.ITA.Partnership.Member.taxableCapitalGains`](../../Canteen/ITA/S96/Partnership.lean#L87), [`Canteen.ITA.Partnership.Member.acbBefore`](../../Canteen/ITA/S96/Partnership.lean#L90), [`Canteen.ITA.Partnership.Member.deemedGain`](../../Canteen/ITA/S96/Partnership.lean#L100), [`Canteen.ITA.Partnership.Member.acbAfter`](../../Canteen/ITA/S96/Partnership.lean#L104), [`Canteen.ITA.Partnership.Member.electableLoss`](../../Canteen/ITA/S96/Partnership.lean#L129), [`Canteen.ITA.Partnership.Member.atRisk`](../../Canteen/ITA/S96/Partnership.lean#L107), [`Canteen.ITA.Partnership.Member.deductibleLoss`](../../Canteen/ITA/S96/Partnership.lean#L112), [`Canteen.ITA.Partnership.Member.limitedPartnershipLoss`](../../Canteen/ITA/S96/Partnership.lean#L115), [`Canteen.ITA.Partnership.Member.nextOpening`](../../Canteen/ITA/S96/Partnership.lean#L122), [`Canteen.ITA.Partnership.Member.lplDeduction`](../../Canteen/ITA/S96/Partnership.lean#L118), [`Canteen.ITA.Partnership.Member.lplDeduction_le`](../../Canteen/ITA/S96/Partnership.lean#L172), [`Canteen.ITA.Partnership.Member.limited_nonneg`](../../Canteen/ITA/S96/Partnership.lean#L145), [`Canteen.ITA.Partnership.Member.general_no_gain`](../../Canteen/ITA/S96/Partnership.lean#L162), [`Canteen.ITA.Partnership.Member.at_risk_limit`](../../Canteen/ITA/S96/Partnership.lean#L167), [`Canteen.ITA.Partnership.Member.windingUpGain`](../../Canteen/ITA/S96/Partnership.lean#L97), [`Canteen.ITA.Partnership.Member.winding_up_nonneg`](../../Canteen/ITA/S96/Partnership.lean#L150), [`Canteen.ITA.Partnership.Member.residual_nonneg`](../../Canteen/ITA/S96/Partnership.lean#L156)
 
 ### R102. Transferring property to a partnership
 
@@ -1893,6 +1897,14 @@ A dividend on a permitted redemption or winding-up in a reorganization where the
 When a Canadian partnership winds up, distributing undivided interests in the same percentage of every property by joint election (98(3)), or leaving one member to carry on the business alone within 3 months (98(5)), each member's proceeds for its interest are the greater of its adjusted cost base and its money plus its share of cost amount; it takes the property at its share of cost amount, any excess of adjusted cost base designated onto capital properties within their unrealized gain; a depreciable property keeps its capital cost. Proven: no loss on the interest, the bumps never exceed the excess, no bump without capital property, no excess where money and cost amount cover the adjusted cost base, no gain to the partnership, no bump for a leasehold interest or option on depreciable property (98(7)), and no 98(3) where 85(3) applies; otherwise property goes to a partner at value (98(2)). A new partnership of only the old members, holding all the old property, continues it (98(6)); a newcomer breaks it.
 
 **Lean:** [`Canteen.ITA.PartnershipWindUp.applies`](../../Canteen/ITA/S98/PartnershipWindUp.lean#L130), [`Canteen.ITA.PartnershipWindUp.Member.proceeds`](../../Canteen/ITA/S98/PartnershipWindUp.lean#L137), [`Canteen.ITA.PartnershipWindUp.Member.bumps`](../../Canteen/ITA/S98/PartnershipWindUp.lean#L155), [`Canteen.ITA.PartnershipWindUp.Member.costs`](../../Canteen/ITA/S98/PartnershipWindUp.lean#L157), [`Canteen.ITA.PartnershipWindUp.Member.capitalCost`](../../Canteen/ITA/S98/PartnershipWindUp.lean#L164), [`Canteen.ITA.PartnershipWindUp.threeMonthsAfter`](../../Canteen/ITA/S98/PartnershipWindUp.lean#L115), [`Canteen.ITA.PartnershipWindUp.acb_le_proceeds`](../../Canteen/ITA/S98/PartnershipWindUp.lean#L222), [`Canteen.ITA.PartnershipWindUp.bumps_le_excess`](../../Canteen/ITA/S98/PartnershipWindUp.lean#L238), [`Canteen.ITA.PartnershipWindUp.no_capital_no_bump`](../../Canteen/ITA/S98/PartnershipWindUp.lean#L249), [`Canteen.ITA.PartnershipWindUp.no_excess`](../../Canteen/ITA/S98/PartnershipWindUp.lean#L253), [`Canteen.ITA.PartnershipWindUp.partnership_no_gain`](../../Canteen/ITA/S98/PartnershipWindUp.lean#L257), [`Canteen.ITA.PartnershipWindUp.not_with_85_3`](../../Canteen/ITA/S98/PartnershipWindUp.lean#L277), [`Canteen.ITA.PartnershipWindUp.Member.costs98_2`](../../Canteen/ITA/S98/PartnershipWindUp.lean#L171), [`Canteen.ITA.PartnershipWindUp.gain98_2`](../../Canteen/ITA/S98/PartnershipWindUp.lean#L175), [`Canteen.ITA.PartnershipWindUp.leasehold_no_bump`](../../Canteen/ITA/S98/PartnershipWindUp.lean#L260), [`Canteen.ITA.PartnershipWindUp.at_value`](../../Canteen/ITA/S98/PartnershipWindUp.lean#L265), [`Canteen.ITA.PartnershipWindUp.Continuation.continues`](../../Canteen/ITA/S98/PartnershipWindUp.lean#L216), [`Canteen.ITA.PartnershipWindUp.newcomer`](../../Canteen/ITA/S98/PartnershipWindUp.lean#L269)
+
+### R107. A residual interest in a partnership
+
+**Status:** proven · **Citation:** ITA 98.1(1), (2) · **Uses:** R101
+
+A former partner keeps its interest, as a residual interest, until its rights to be paid out are satisfied in full, and in any case to the end of the fiscal period in which it left, unless death, emigration or 110.6 deem a disposition sooner; meanwhile it is not a member, except for 85(3) (or, after being paid, for gifts). Proven: never disposed of before that period's end otherwise, the interest continues while rights remain, and not a member for other purposes.
+
+**Lean:** [`Canteen.ITA.ResidualInterest.disposedOn`](../../Canteen/ITA/S98/ResidualInterest.lean#L43), [`Canteen.ITA.ResidualInterest.hasResidualInterest`](../../Canteen/ITA/S98/ResidualInterest.lean#L52), [`Canteen.ITA.ResidualInterest.member`](../../Canteen/ITA/S98/ResidualInterest.lean#L72), [`Canteen.ITA.ResidualInterest.continuation`](../../Canteen/ITA/S98/ResidualInterest.lean#L77), [`Canteen.ITA.ResidualInterest.not_before_period_end`](../../Canteen/ITA/S98/ResidualInterest.lean#L85), [`Canteen.ITA.ResidualInterest.continues`](../../Canteen/ITA/S98/ResidualInterest.lean#L97), [`Canteen.ITA.ResidualInterest.not_member`](../../Canteen/ITA/S98/ResidualInterest.lean#L102)
 
 ### R70. A corporation's year, to taxable income and tax
 
