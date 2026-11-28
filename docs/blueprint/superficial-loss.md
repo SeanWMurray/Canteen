@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 143 statements:** 124 proven, 16 encoded, 3 not formalized.
+**Status of the 144 statements:** 125 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -143,16 +143,17 @@ graph TD
   n130["R101 · Partnerships, the at-risk rules and a limited partner's negative cost"]:::proven
   n131["R102 · Transferring property to a partnership"]:::proven
   n132["R103 · Selling a partnership interest to an exempt or non-resident person"]:::proven
-  n133["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n134["R87 · The student loan interest credit"]:::proven
-  n135["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n136["R35 · An individual's year, to taxable income and tax"]:::proven
-  n137["R48 · The minimum tax"]:::proven
-  n138["R11 · The principal residence exemption"]:::proven
-  n139["R2 · Cost of the substituted property"]:::proven
-  n140["N1 · Inputs decided by other provisions"]:::notFormalized
-  n141["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n142["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n133["R104 · Safe income, and who is related for section 55"]:::proven
+  n134["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n135["R87 · The student loan interest credit"]:::proven
+  n136["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n137["R35 · An individual's year, to taxable income and tax"]:::proven
+  n138["R48 · The minimum tax"]:::proven
+  n139["R11 · The principal residence exemption"]:::proven
+  n140["R2 · Cost of the substituted property"]:::proven
+  n141["N1 · Inputs decided by other provisions"]:::notFormalized
+  n142["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n143["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -287,59 +288,60 @@ graph TD
   n88 --> n128
   n88 --> n129
   n51 --> n131
-  n44 --> n133
-  n45 --> n133
   n57 --> n133
-  n60 --> n133
-  n77 --> n133
-  n78 --> n133
-  n80 --> n133
-  n101 --> n133
-  n102 --> n133
-  n103 --> n133
-  n44 --> n136
-  n45 --> n136
-  n53 --> n136
-  n55 --> n136
-  n56 --> n136
-  n58 --> n136
-  n73 --> n136
-  n74 --> n136
-  n75 --> n136
-  n76 --> n136
-  n81 --> n136
-  n82 --> n136
-  n83 --> n136
-  n84 --> n136
-  n85 --> n136
-  n87 --> n136
-  n88 --> n136
-  n89 --> n136
-  n90 --> n136
-  n91 --> n136
-  n92 --> n136
-  n93 --> n136
-  n94 --> n136
-  n97 --> n136
-  n100 --> n136
-  n134 --> n136
-  n135 --> n136
+  n44 --> n134
+  n45 --> n134
+  n57 --> n134
+  n60 --> n134
+  n77 --> n134
+  n78 --> n134
+  n80 --> n134
+  n101 --> n134
+  n102 --> n134
+  n103 --> n134
+  n44 --> n137
+  n45 --> n137
+  n53 --> n137
+  n55 --> n137
+  n56 --> n137
+  n58 --> n137
+  n73 --> n137
+  n74 --> n137
+  n75 --> n137
+  n76 --> n137
+  n81 --> n137
+  n82 --> n137
+  n83 --> n137
+  n84 --> n137
+  n85 --> n137
+  n87 --> n137
+  n88 --> n137
+  n89 --> n137
+  n90 --> n137
+  n91 --> n137
+  n92 --> n137
+  n93 --> n137
+  n94 --> n137
+  n97 --> n137
+  n100 --> n137
+  n135 --> n137
   n136 --> n137
-  n44 --> n138
-  n50 --> n138
-  n11 --> n139
-  n1 --> n140
-  n5 --> n140
-  n6 --> n140
-  n8 --> n140
-  n37 --> n140
-  n139 --> n140
-  n38 --> n140
-  n30 --> n141
-  n32 --> n142
-  n34 --> n142
-  n39 --> n142
-  n42 --> n142
+  n137 --> n138
+  n44 --> n139
+  n50 --> n139
+  n11 --> n140
+  n1 --> n141
+  n5 --> n141
+  n6 --> n141
+  n8 --> n141
+  n37 --> n141
+  n140 --> n141
+  n38 --> n141
+  n30 --> n142
+  n32 --> n143
+  n34 --> n143
+  n39 --> n143
+  n42 --> n143
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -489,16 +491,17 @@ graph TD
   n130["R101"]:::proven
   n131["R102"]:::proven
   n132["R103"]:::proven
-  n133["R70"]:::proven
-  n134["R87"]:::proven
-  n135["R94"]:::proven
-  n136["R35"]:::proven
-  n137["R48"]:::proven
-  n138["R11"]:::proven
-  n139["R2"]:::proven
-  n140["N1"]:::notFormalized
-  n141["N2"]:::notFormalized
-  n142["N4"]:::notFormalized
+  n133["R104"]:::proven
+  n134["R70"]:::proven
+  n135["R87"]:::proven
+  n136["R94"]:::proven
+  n137["R35"]:::proven
+  n138["R48"]:::proven
+  n139["R11"]:::proven
+  n140["R2"]:::proven
+  n141["N1"]:::notFormalized
+  n142["N2"]:::notFormalized
+  n143["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -713,68 +716,69 @@ graph TD
   n88 --> n128
   n88 --> n129
   n51 -.-> n131
-  n44 --> n133
-  n57 --> n133
-  n45 --> n133
-  n101 --> n133
-  n102 --> n133
-  n103 --> n133
-  n78 --> n133
-  n77 --> n133
-  n80 --> n133
-  n60 -.-> n133
-  n93 --> n136
-  n55 --> n136
-  n94 --> n136
-  n81 --> n136
-  n91 --> n136
-  n84 --> n136
-  n58 --> n136
-  n97 --> n136
-  n135 --> n136
-  n44 --> n136
-  n87 --> n136
-  n73 --> n136
-  n56 --> n136
-  n100 --> n136
-  n92 --> n136
-  n85 --> n136
-  n45 --> n136
-  n53 --> n136
-  n89 --> n136
-  n90 --> n136
-  n134 --> n136
-  n82 --> n136
-  n74 --> n136
-  n83 --> n136
-  n76 --> n136
-  n75 --> n136
-  n88 -.-> n136
+  n57 -.-> n133
+  n44 --> n134
+  n57 --> n134
+  n45 --> n134
+  n101 --> n134
+  n102 --> n134
+  n103 --> n134
+  n78 --> n134
+  n77 --> n134
+  n80 --> n134
+  n60 -.-> n134
+  n93 --> n137
   n55 --> n137
-  n136 --> n137
+  n94 --> n137
   n81 --> n137
   n91 --> n137
   n84 --> n137
   n58 --> n137
-  n45 --> n137
+  n97 --> n137
+  n136 --> n137
+  n44 --> n137
   n87 --> n137
   n73 --> n137
+  n56 --> n137
   n100 --> n137
-  n44 -.-> n138
-  n50 -.-> n138
-  n11 -.-> n139
-  n1 -.-> n140
-  n5 -.-> n140
-  n6 -.-> n140
-  n8 -.-> n140
-  n37 -.-> n140
-  n139 -.-> n140
-  n38 -.-> n140
-  n30 -.-> n141
-  n32 -.-> n142
-  n34 -.-> n142
-  n39 -.-> n142
-  n42 -.-> n142
+  n92 --> n137
+  n85 --> n137
+  n45 --> n137
+  n53 --> n137
+  n89 --> n137
+  n90 --> n137
+  n135 --> n137
+  n82 --> n137
+  n74 --> n137
+  n83 --> n137
+  n76 --> n137
+  n75 --> n137
+  n88 -.-> n137
+  n55 --> n138
+  n137 --> n138
+  n81 --> n138
+  n91 --> n138
+  n84 --> n138
+  n58 --> n138
+  n45 --> n138
+  n87 --> n138
+  n73 --> n138
+  n100 --> n138
+  n44 -.-> n139
+  n50 -.-> n139
+  n11 -.-> n140
+  n1 -.-> n141
+  n5 -.-> n141
+  n6 -.-> n141
+  n8 -.-> n141
+  n37 -.-> n141
+  n140 -.-> n141
+  n38 -.-> n141
+  n30 -.-> n142
+  n32 -.-> n143
+  n34 -.-> n143
+  n39 -.-> n143
+  n42 -.-> n143
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1857,6 +1861,14 @@ By joint election, a member transfers capital property, resource property or inv
 When a partnership interest goes to a tax-exempt person or a non-resident, only the part of the gain from the partnership's non-depreciable capital property is half taxable; the rest is fully taxable. Proven: never less than the ordinary half, never more than the whole gain, unchanged when all the gain is from capital property.
 
 **Lean:** [`Canteen.ITA.PartnershipInterestSale.applies`](../../Canteen/ITA/S100/PartnershipInterestSale.lean#L34), [`Canteen.ITA.PartnershipInterestSale.taxableGain`](../../Canteen/ITA/S100/PartnershipInterestSale.lean#L39), [`Canteen.ITA.PartnershipInterestSale.half_le`](../../Canteen/ITA/S100/PartnershipInterestSale.lean#L54), [`Canteen.ITA.PartnershipInterestSale.le_gain`](../../Canteen/ITA/S100/PartnershipInterestSale.lean#L60), [`Canteen.ITA.PartnershipInterestSale.all_capital`](../../Canteen/ITA/S100/PartnershipInterestSale.lean#L65)
+
+### R104. Safe income, and who is related for section 55
+
+**Status:** proven · **Citation:** ITA 55(5)(a) to (e); 55(2.1)(c) · **Uses:** R23
+
+Safe income is the income earned or realized after 1971 and before the safe-income determination time that could reasonably be considered to contribute to the gain on the share: income plus untaxed capital gains while public (55(5)(b)), income without 113 deductions in the capital dividend account while private ((c)), and the lesser of tax-free surplus and value for a foreign affiliate ((d)); expected income is not income ((a)). For section 55, siblings, trusts and 251(3) are read differently ((e)). Proven: nothing after the determination time or before 1972, a foreign affiliate never above its shares' value, a private corporation's untaxed gains left out, a share's portion never above what was earned, and the relationships of (e).
+
+**Lean:** [`Canteen.ITA.SafeIncome.Period.earned`](../../Canteen/ITA/S55/SafeIncome.lean#L121), [`Canteen.ITA.SafeIncome.Period.safeIncome`](../../Canteen/ITA/S55/SafeIncome.lean#L133), [`Canteen.ITA.SafeIncome.total`](../../Canteen/ITA/S55/SafeIncome.lean#L145), [`Canteen.ITA.SafeIncome.withSafeIncome`](../../Canteen/ITA/S55/SafeIncome.lean#L149), [`Canteen.ITA.SafeIncome.Relationship.related`](../../Canteen/ITA/S55/SafeIncome.lean#L204), [`Canteen.ITA.SafeIncome.after_determination_time`](../../Canteen/ITA/S55/SafeIncome.lean#L212), [`Canteen.ITA.SafeIncome.before_1972`](../../Canteen/ITA/S55/SafeIncome.lean#L216), [`Canteen.ITA.SafeIncome.foreign_le_value`](../../Canteen/ITA/S55/SafeIncome.lean#L220), [`Canteen.ITA.SafeIncome.private_untaxed_gains`](../../Canteen/ITA/S55/SafeIncome.lean#L224), [`Canteen.ITA.SafeIncome.private_le`](../../Canteen/ITA/S55/SafeIncome.lean#L229), [`Canteen.ITA.SafeIncome.safeIncome_le`](../../Canteen/ITA/S55/SafeIncome.lean#L239), [`Canteen.ITA.SafeIncome.siblings_not_related`](../../Canteen/ITA/S55/SafeIncome.lean#L245), [`Canteen.ITA.SafeIncome.trust_not_related`](../../Canteen/ITA/S55/SafeIncome.lean#L251), [`Canteen.ITA.SafeIncome.withSafeIncome_safeIncome`](../../Canteen/ITA/S55/SafeIncome.lean#L257)
 
 ### R70. A corporation's year, to taxable income and tax
 

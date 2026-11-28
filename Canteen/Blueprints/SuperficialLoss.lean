@@ -104,6 +104,7 @@ import Canteen.ITA.S122_5.GstCredit
 import Canteen.ITA.S96.Partnership
 import Canteen.ITA.S96.TransferToPartnership
 import Canteen.ITA.S100.PartnershipInterestSale
+import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
