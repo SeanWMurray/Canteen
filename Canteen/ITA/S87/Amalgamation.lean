@@ -26,9 +26,8 @@ adjusted cost base plus the gift portion and the old shares' value, (d) any capi
 (e) the new shares' cost is the lesser of the adjusted cost base and the new shares' value plus the
 loss denied, shared by value.
 
-Whether a merger meets 87(1)(a) to (c) is a fact. Proportions are rounded down to the cent. Not
-encoded: the rest of 87(2) (depreciable property, reserves, inventory and the many continuity
-rules), 87(1.1) to (3), and 87(4.1) onward.
+Whether a merger meets 87(1)(a) to (c) is a fact. Proportions are rounded down to the cent. 87(2)(b), (d), (g), (z.1), (aa), 87(2.1), (2.11) and (11) are in `AmalgamationContinuity`. Not encoded:
+the rest of 87(2), 87(1.1), (1.2), (3), and 87(4.1) to (10).
 -/
 
 namespace Canteen.ITA.Amalgamation87

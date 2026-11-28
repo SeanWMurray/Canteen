@@ -109,6 +109,7 @@ import Canteen.ITA.S98.ResidualInterest
 import Canteen.ITA.S85.PartnershipToCorporation
 import Canteen.ITA.S111.LossRestriction
 import Canteen.ITA.S100.InterestDisposition
+import Canteen.ITA.S87.AmalgamationContinuity
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1125,6 +1126,20 @@ def blueprint : Blueprint where
             ``InterestDisposition.negative_taxed, ``InterestDisposition.positive_cost, ``InterestDisposition.loss_le,
             ``InterestDisposition.no_loss_with_negative],
           uses := ["R101"] },
+        { id := "R111", kind := .law, title := "What an amalgamated corporation inherits", citation := "ITA 87(2)(b), (d), (g), (z.1), (aa); 87(2.1), (2.11), (11)"
+          statement := "The new corporation takes inventory at the predecessors' values, each class of depreciable property " ++
+            "at their capital cost and undepreciated capital cost, their reserves back into income, their capital dividend " ++
+            "accounts (unless 83(2.1) would reach one), their refundable dividend tax on hand if private, and their losses; on " ++
+            "a vertical amalgamation it continues the parent for losses, and the parent's shares and the subsidiary's property " ++
+            "are treated as on an 88(1) winding-up. Proven: each class continues at its undepreciated capital cost, a tainted " ++
+            "account is left out, a public corporation inherits no refundable tax, and the parent has no loss on the shares."
+          lean := [``AmalgamationContinuity.inventoryCost, ``AmalgamationContinuity.capitalCost, ``AmalgamationContinuity.ucc,
+            ``AmalgamationContinuity.reservesIncluded, ``AmalgamationContinuity.cda, ``AmalgamationContinuity.eligibleRDTOH,
+            ``AmalgamationContinuity.nonEligibleRDTOH, ``AmalgamationContinuity.nonCapitalLosses,
+            ``AmalgamationContinuity.verticalShareProceeds, ``AmalgamationContinuity.verticalCosts,
+            ``AmalgamationContinuity.ucc_continues, ``AmalgamationContinuity.tainted_excluded,
+            ``AmalgamationContinuity.public_no_rdtoh, ``AmalgamationContinuity.vertical_no_loss],
+          uses := ["R32", "R33"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

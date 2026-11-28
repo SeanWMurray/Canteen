@@ -96,6 +96,7 @@ import Canteen.ITA.S98.ResidualInterest
 import Canteen.ITA.S85.PartnershipToCorporation
 import Canteen.ITA.S111.LossRestriction
 import Canteen.ITA.S100.InterestDisposition
+import Canteen.ITA.S87.AmalgamationContinuity
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -307,6 +308,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S85.PartnershipToCorporation, "85(2), (3) a partnership's property to a corporation, and the wind-up"),
    (`Canteen.ITA.S111.LossRestriction, "111(4) to (5.5) losses after a loss restriction event"),
    (`Canteen.ITA.S100.InterestDisposition, "100(2) to (5) disposing of a partnership interest"),
+   (`Canteen.ITA.S87.AmalgamationContinuity, "87(2), (2.1), (2.11), (11) what an amalgamated corporation inherits"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
@@ -415,7 +417,7 @@ def actMindmap : String := Id.run do
     (2, "s. 84.1"), (3, "84.1(1): paid-up capital, and the deemed dividend"), (3, "84.1(2): hard cost, arm's length"),
     (2, "s. 85"), (3, "85(1): the elected amount, and the cost of the consideration"), (3, "85(2.1): paid-up capital"), (3, "85(2), (3): from a partnership, and its wind-up"),
     (2, "s. 86"), (3, "86(1): share exchange in a reorganization"), (3, "86(2): benefit to a related person"),
-    (2, "s. 87"), (3, "87(1): amalgamation"), (3, "87(2)(e): cost of capital property"), (3, "87(4): shareholders"),
+    (2, "s. 87"), (3, "87(1): amalgamation"), (3, "87(2)(e): cost of capital property"), (3, "87(4): shareholders"), (3, "87(2), (2.1), (11): continuity, vertical amalgamations"),
     (2, "s. 88"), (3, "88(1): winding up a subsidiary"), (3, "88(1)(c), (d): the bump"),
     (2, "s. 89"), (3, "89(1): capital dividend account"), (3, "89(1): general rate income pool"),
     (2, "s. 125"), (3, "125(2), (3): the business limit, shared"), (3, "125(5.1): the capital and passive income grinds"), (3, "125(7): adjusted aggregate investment income"),

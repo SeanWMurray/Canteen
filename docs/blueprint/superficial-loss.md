@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 150 statements:** 131 proven, 16 encoded, 3 not formalized.
+**Status of the 151 statements:** 132 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -150,16 +150,17 @@ graph TD
   n137["R108 · A partnership's property to a corporation, and the wind-up after"]:::proven
   n138["R109 · Losses after a loss restriction event"]:::proven
   n139["R110 · Disposing of a partnership interest"]:::proven
-  n140["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n141["R87 · The student loan interest credit"]:::proven
-  n142["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n143["R35 · An individual's year, to taxable income and tax"]:::proven
-  n144["R48 · The minimum tax"]:::proven
-  n145["R11 · The principal residence exemption"]:::proven
-  n146["R2 · Cost of the substituted property"]:::proven
-  n147["N1 · Inputs decided by other provisions"]:::notFormalized
-  n148["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n149["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n140["R111 · What an amalgamated corporation inherits"]:::proven
+  n141["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n142["R87 · The student loan interest credit"]:::proven
+  n143["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n144["R35 · An individual's year, to taxable income and tax"]:::proven
+  n145["R48 · The minimum tax"]:::proven
+  n146["R11 · The principal residence exemption"]:::proven
+  n147["R2 · Cost of the substituted property"]:::proven
+  n148["N1 · Inputs decided by other provisions"]:::notFormalized
+  n149["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n150["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -302,59 +303,61 @@ graph TD
   n54 --> n138
   n102 --> n138
   n130 --> n139
-  n44 --> n140
-  n45 --> n140
-  n57 --> n140
-  n60 --> n140
-  n77 --> n140
-  n78 --> n140
-  n80 --> n140
-  n101 --> n140
-  n102 --> n140
-  n103 --> n140
-  n44 --> n143
-  n45 --> n143
-  n53 --> n143
-  n55 --> n143
-  n56 --> n143
-  n58 --> n143
-  n73 --> n143
-  n74 --> n143
-  n75 --> n143
-  n76 --> n143
-  n81 --> n143
-  n82 --> n143
-  n83 --> n143
-  n84 --> n143
-  n85 --> n143
-  n87 --> n143
-  n88 --> n143
-  n89 --> n143
-  n90 --> n143
-  n91 --> n143
-  n92 --> n143
-  n93 --> n143
-  n94 --> n143
-  n97 --> n143
-  n100 --> n143
-  n141 --> n143
-  n142 --> n143
+  n66 --> n140
+  n67 --> n140
+  n44 --> n141
+  n45 --> n141
+  n57 --> n141
+  n60 --> n141
+  n77 --> n141
+  n78 --> n141
+  n80 --> n141
+  n101 --> n141
+  n102 --> n141
+  n103 --> n141
+  n44 --> n144
+  n45 --> n144
+  n53 --> n144
+  n55 --> n144
+  n56 --> n144
+  n58 --> n144
+  n73 --> n144
+  n74 --> n144
+  n75 --> n144
+  n76 --> n144
+  n81 --> n144
+  n82 --> n144
+  n83 --> n144
+  n84 --> n144
+  n85 --> n144
+  n87 --> n144
+  n88 --> n144
+  n89 --> n144
+  n90 --> n144
+  n91 --> n144
+  n92 --> n144
+  n93 --> n144
+  n94 --> n144
+  n97 --> n144
+  n100 --> n144
+  n142 --> n144
   n143 --> n144
-  n44 --> n145
-  n50 --> n145
-  n11 --> n146
-  n1 --> n147
-  n5 --> n147
-  n6 --> n147
-  n8 --> n147
-  n37 --> n147
-  n146 --> n147
-  n38 --> n147
-  n30 --> n148
-  n32 --> n149
-  n34 --> n149
-  n39 --> n149
-  n42 --> n149
+  n144 --> n145
+  n44 --> n146
+  n50 --> n146
+  n11 --> n147
+  n1 --> n148
+  n5 --> n148
+  n6 --> n148
+  n8 --> n148
+  n37 --> n148
+  n147 --> n148
+  n38 --> n148
+  n30 --> n149
+  n32 --> n150
+  n34 --> n150
+  n39 --> n150
+  n42 --> n150
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -511,16 +514,17 @@ graph TD
   n137["R108"]:::proven
   n138["R109"]:::proven
   n139["R110"]:::proven
-  n140["R70"]:::proven
-  n141["R87"]:::proven
-  n142["R94"]:::proven
-  n143["R35"]:::proven
-  n144["R48"]:::proven
-  n145["R11"]:::proven
-  n146["R2"]:::proven
-  n147["N1"]:::notFormalized
-  n148["N2"]:::notFormalized
-  n149["N4"]:::notFormalized
+  n140["R111"]:::proven
+  n141["R70"]:::proven
+  n142["R87"]:::proven
+  n143["R94"]:::proven
+  n144["R35"]:::proven
+  n145["R48"]:::proven
+  n146["R11"]:::proven
+  n147["R2"]:::proven
+  n148["N1"]:::notFormalized
+  n149["N2"]:::notFormalized
+  n150["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -743,68 +747,70 @@ graph TD
   n54 -.-> n138
   n102 -.-> n138
   n130 -.-> n139
-  n44 --> n140
-  n57 --> n140
-  n45 --> n140
-  n101 --> n140
-  n102 --> n140
-  n103 --> n140
-  n78 --> n140
-  n77 --> n140
-  n80 --> n140
-  n60 -.-> n140
-  n93 --> n143
-  n55 --> n143
-  n94 --> n143
-  n81 --> n143
-  n91 --> n143
-  n84 --> n143
-  n58 --> n143
-  n97 --> n143
-  n142 --> n143
-  n44 --> n143
-  n87 --> n143
-  n73 --> n143
-  n56 --> n143
-  n100 --> n143
-  n92 --> n143
-  n85 --> n143
-  n45 --> n143
-  n53 --> n143
-  n89 --> n143
-  n90 --> n143
-  n141 --> n143
-  n82 --> n143
-  n74 --> n143
-  n83 --> n143
-  n76 --> n143
-  n75 --> n143
-  n88 -.-> n143
+  n66 --> n140
+  n67 -.-> n140
+  n44 --> n141
+  n57 --> n141
+  n45 --> n141
+  n101 --> n141
+  n102 --> n141
+  n103 --> n141
+  n78 --> n141
+  n77 --> n141
+  n80 --> n141
+  n60 -.-> n141
+  n93 --> n144
   n55 --> n144
-  n143 --> n144
+  n94 --> n144
   n81 --> n144
   n91 --> n144
   n84 --> n144
   n58 --> n144
-  n45 --> n144
+  n97 --> n144
+  n143 --> n144
+  n44 --> n144
   n87 --> n144
   n73 --> n144
+  n56 --> n144
   n100 --> n144
-  n44 -.-> n145
-  n50 -.-> n145
-  n11 -.-> n146
-  n1 -.-> n147
-  n5 -.-> n147
-  n6 -.-> n147
-  n8 -.-> n147
-  n37 -.-> n147
-  n146 -.-> n147
-  n38 -.-> n147
-  n30 -.-> n148
-  n32 -.-> n149
-  n34 -.-> n149
-  n39 -.-> n149
-  n42 -.-> n149
+  n92 --> n144
+  n85 --> n144
+  n45 --> n144
+  n53 --> n144
+  n89 --> n144
+  n90 --> n144
+  n142 --> n144
+  n82 --> n144
+  n74 --> n144
+  n83 --> n144
+  n76 --> n144
+  n75 --> n144
+  n88 -.-> n144
+  n55 --> n145
+  n144 --> n145
+  n81 --> n145
+  n91 --> n145
+  n84 --> n145
+  n58 --> n145
+  n45 --> n145
+  n87 --> n145
+  n73 --> n145
+  n100 --> n145
+  n44 -.-> n146
+  n50 -.-> n146
+  n11 -.-> n147
+  n1 -.-> n148
+  n5 -.-> n148
+  n6 -.-> n148
+  n8 -.-> n148
+  n37 -.-> n148
+  n147 -.-> n148
+  n38 -.-> n148
+  n30 -.-> n149
+  n32 -.-> n150
+  n34 -.-> n150
+  n39 -.-> n150
+  n42 -.-> n150
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1366,7 +1372,7 @@ When a 90%-owned taxable Canadian subsidiary is wound up into its parent, its pr
 
 In an amalgamation of taxable Canadian corporations, the new corporation takes the predecessors' capital property at their adjusted cost base (87(2)(e)); a shareholder receiving only new shares disposes of the old shares at their cost and takes the new shares at that cost, unless a benefit is conferred on a related person (87(4)). Proven: the shareholder rolls over with no gain or loss, and a gift portion never makes a loss.
 
-**Lean:** [`Canteen.ITA.Amalgamation87.amalgamation`](../../Canteen/ITA/S87/Amalgamation.lean#L52), [`Canteen.ITA.Amalgamation87.newCorporationCost`](../../Canteen/ITA/S87/Amalgamation.lean#L71), [`Canteen.ITA.Amalgamation87.Shareholder.proceeds`](../../Canteen/ITA/S87/Amalgamation.lean#L96), [`Canteen.ITA.Amalgamation87.shareholder_rollover`](../../Canteen/ITA/S87/Amalgamation.lean#L118), [`Canteen.ITA.Amalgamation87.no_loss_on_gift`](../../Canteen/ITA/S87/Amalgamation.lean#L126)
+**Lean:** [`Canteen.ITA.Amalgamation87.amalgamation`](../../Canteen/ITA/S87/Amalgamation.lean#L51), [`Canteen.ITA.Amalgamation87.newCorporationCost`](../../Canteen/ITA/S87/Amalgamation.lean#L70), [`Canteen.ITA.Amalgamation87.Shareholder.proceeds`](../../Canteen/ITA/S87/Amalgamation.lean#L95), [`Canteen.ITA.Amalgamation87.shareholder_rollover`](../../Canteen/ITA/S87/Amalgamation.lean#L117), [`Canteen.ITA.Amalgamation87.no_loss_on_gift`](../../Canteen/ITA/S87/Amalgamation.lean#L125)
 
 ### R34. Convertible property
 
@@ -1943,6 +1949,14 @@ On a loss restriction event, net capital losses cannot cross it (111(4)(a), (b))
 On disposing of a partnership interest, the gain includes any excess of the cost deductions over the cost and additions (100(2)); the capital loss is reduced by what 112(3.1) would deny on the partnership's shares (100(4)); an heir who is not a member holds a right to the partnership's property at the deceased's proceeds (100(3)); a later payment restoring capital is a capital loss (100(5)). Proven: a negative cost is taxed in full, a positive cost leaves the ordinary gain, the stop-loss never increases a loss, and a negative cost leaves no loss.
 
 **Lean:** [`Canteen.ITA.InterestDisposition.acb`](../../Canteen/ITA/S100/InterestDisposition.lean#L48), [`Canteen.ITA.InterestDisposition.negative`](../../Canteen/ITA/S100/InterestDisposition.lean#L51), [`Canteen.ITA.InterestDisposition.gain`](../../Canteen/ITA/S100/InterestDisposition.lean#L57), [`Canteen.ITA.InterestDisposition.loss`](../../Canteen/ITA/S100/InterestDisposition.lean#L60), [`Canteen.ITA.InterestDisposition.Inherited.cost`](../../Canteen/ITA/S100/InterestDisposition.lean#L76), [`Canteen.ITA.InterestDisposition.Payment.capitalLoss`](../../Canteen/ITA/S100/InterestDisposition.lean#L90), [`Canteen.ITA.InterestDisposition.amalgamationProceeds`](../../Canteen/ITA/S100/InterestDisposition.lean#L93), [`Canteen.ITA.InterestDisposition.negative_taxed`](../../Canteen/ITA/S100/InterestDisposition.lean#L110), [`Canteen.ITA.InterestDisposition.positive_cost`](../../Canteen/ITA/S100/InterestDisposition.lean#L117), [`Canteen.ITA.InterestDisposition.loss_le`](../../Canteen/ITA/S100/InterestDisposition.lean#L122), [`Canteen.ITA.InterestDisposition.no_loss_with_negative`](../../Canteen/ITA/S100/InterestDisposition.lean#L131)
+
+### R111. What an amalgamated corporation inherits
+
+**Status:** proven · **Citation:** ITA 87(2)(b), (d), (g), (z.1), (aa); 87(2.1), (2.11), (11) · **Uses:** R32, R33
+
+The new corporation takes inventory at the predecessors' values, each class of depreciable property at their capital cost and undepreciated capital cost, their reserves back into income, their capital dividend accounts (unless 83(2.1) would reach one), their refundable dividend tax on hand if private, and their losses; on a vertical amalgamation it continues the parent for losses, and the parent's shares and the subsidiary's property are treated as on an 88(1) winding-up. Proven: each class continues at its undepreciated capital cost, a tainted account is left out, a public corporation inherits no refundable tax, and the parent has no loss on the shares.
+
+**Lean:** [`Canteen.ITA.AmalgamationContinuity.inventoryCost`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L77), [`Canteen.ITA.AmalgamationContinuity.capitalCost`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L82), [`Canteen.ITA.AmalgamationContinuity.ucc`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L88), [`Canteen.ITA.AmalgamationContinuity.reservesIncluded`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L94), [`Canteen.ITA.AmalgamationContinuity.cda`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L97), [`Canteen.ITA.AmalgamationContinuity.eligibleRDTOH`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L100), [`Canteen.ITA.AmalgamationContinuity.nonEligibleRDTOH`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L103), [`Canteen.ITA.AmalgamationContinuity.nonCapitalLosses`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L106), [`Canteen.ITA.AmalgamationContinuity.verticalShareProceeds`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L113), [`Canteen.ITA.AmalgamationContinuity.verticalCosts`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L116), [`Canteen.ITA.AmalgamationContinuity.ucc_continues`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L134), [`Canteen.ITA.AmalgamationContinuity.tainted_excluded`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L138), [`Canteen.ITA.AmalgamationContinuity.public_no_rdtoh`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L143), [`Canteen.ITA.AmalgamationContinuity.vertical_no_loss`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L147)
 
 ### R70. A corporation's year, to taxable income and tax
 
