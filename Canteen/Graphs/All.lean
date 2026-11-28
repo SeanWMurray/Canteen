@@ -260,7 +260,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S63.ChildCare, "63 child care expenses"),
    (`Canteen.ITA.S62.MovingExpenses, "62(1), 248(1) moving expenses"),
    (`Canteen.ITA.S6.StandbyCharge, "6(1)(e), 6(2) the standby charge"),
-   (`Canteen.ITA.S112.StopLoss, "112(3), (3.01), (3.1), (4), (6.1) the stop-loss on shares"),
+   (`Canteen.ITA.S112.StopLoss, "112(3) to (3.32), (4), (6.1) the stop-loss on shares"),
    (`Canteen.ITA.S84.WindingUpDividend, "84(2) a distribution on winding-up"),
    (`Canteen.ITA.S15.ShareholderBenefit, "15(1) shareholder benefits"),
    (`Canteen.ITA.S44_1.SmallBusinessRollover, "44.1 the small business investment rollover"),

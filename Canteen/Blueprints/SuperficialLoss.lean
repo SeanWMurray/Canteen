@@ -714,17 +714,21 @@ def blueprint : Blueprint where
             "used primarily for work, less what the employee pays for its use. Proven: an owned car available all year " ++
             "gives 24% of its cost."
           lean := [``StandbyCharge.months, ``StandbyCharge.charge, ``StandbyCharge.benefit, ``StandbyCharge.full_year] },
-        { id := "R63", kind := .law, title := "The stop-loss on shares", citation := "ITA 112(3), (3.01), (3.1), (4), (6.1)"
+        { id := "R63", kind := .law, title := "The stop-loss on shares", citation := "ITA 112(3) to (3.32), (4), (6.1)"
           statement := "A loss on a share is reduced: for an individual, by the capital dividends received on it, but only " ++
             "down to the loss less the taxable dividends; for a corporation, by the taxable dividends it deducted under " ++
             "section 112, the capital dividends and the life insurance capital dividends; except qualified dividends on a " ++
             "holding of 5% or less owned 365 days. The same for a partner's share of a partnership's loss on a share " ++
             "(112(3.1), without the small-holding exception, and for a trust partner by the dividends it designated to " ++
             "corporations, partnerships or trusts); and a loss on a share that is not capital property by all dividends " ++
-            "(112(4)). Proven: never more than the loss, an individual with no capital dividends keeps it all, the " ++
-            "small-holding exception never reaches a partner, and an individual's inventory share loss falls by all its dividends."
+            "(112(4)). A trust's loss is reduced by its capital dividends (down to the loss less taxable dividends), less " ++
+            "an estate's relief for the deceased's gain, plus the dividends it designated to corporations, partnerships or " ++
+            "trusts (112(3.2) to (3.32)). Proven: never more than the loss, an individual with no capital dividends keeps it all, the " ++
+            "small-holding exception never reaches a partner, an individual's inventory share loss falls by all its dividends, " ++
+            "and an estate's relief never increases the reduction."
           lean := [``StopLoss.qualified, ``StopLoss.reduction, ``StopLoss.apply, ``StopLoss.reduction_le,
-            ``StopLoss.individual_taxable_only, ``StopLoss.counted4, ``StopLoss.partner_not_excluded, ``StopLoss.inventory_individual] },
+            ``StopLoss.individual_taxable_only, ``StopLoss.counted4, ``StopLoss.partner_not_excluded, ``StopLoss.inventory_individual, ``StopLoss.trustReduction,
+            ``StopLoss.relief_helps] },
         { id := "R64", kind := .law, title := "A distribution on winding-up", citation := "ITA 84(2); 54 \"proceeds of disposition\" (j)"
           statement := "Funds or property a Canadian corporation distributes to shareholders on the winding-up, discontinuance " ++
             "or reorganization of its business are a dividend to the extent they exceed the paid-up capital reduction; the " ++

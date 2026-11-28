@@ -1,7 +1,7 @@
 import Canteen.ITA.S112.StopLoss
 
 /-!
-# Tests: the stop-loss on shares (112(3), (3.01), (3.1), (4), (6.1))
+# Tests: the stop-loss on shares (112(3) to (3.32), (4), (6.1))
 
 Shares that cost $100,000, sold for $40,000: a $60,000 loss before 112(3). Constructed examples.
 -/
@@ -55,5 +55,20 @@ example : reduction { individual := true, capitalProperty := false, payerResiden
 example : reduction { individual := false, partnership := true, capitalProperty := false, dividends := [{ amount := 4000000, kind := .taxable }] } sale.loss = 4000000 := by decide
 -- 112(4)(c): a corporation: $20,000 deducted under 112 and $10,000 under 113 of a $50,000 dividend: $30,000.
 example : reduction { individual := false, capitalProperty := false, dividends := [{ amount := 5000000, kind := .taxable 2000000, deducted113 := 1000000 }] } sale.loss = 3000000 := by decide
+
+-- 112(3.2): a trust with $30,000 of capital dividends and $10,000 of taxable dividends on the share: the lesser of
+-- $30,000 and $60,000 - $10,000: $30,000.
+def trust : Facts := { individual := false, trustHolder := true, dividends := [capitalDiv, { amount := 1000000, kind := .taxable }] }
+example : reduction trust sale.loss = 3000000 := by decide
+-- (3.2)(a)(iii): a graduated rate estate, the deceased's gain $20,000: $10,000 less, $20,000.
+example : reduction { trust with relief := some 2000000 } sale.loss = 2000000 := by decide
+-- (3.2)(b): a $15,000 taxable dividend designated to a corporate beneficiary counts too: $45,000.
+def designated : Facts := { trust with dividends := trust.dividends ++ [{ amount := 1500000, kind := .taxable, designatedToNonIndividual := true }] }
+example : reduction designated sale.loss = 4500000 := by decide
+-- (3.31): the capital dividends on a small holding owned 365 days are left out: only the designated $15,000.
+example : reduction { designated with held365 := true, dividends := [{ capitalDiv with smallHolding := true }, { amount := 1500000, kind := .taxable, designatedToNonIndividual := true }] } sale.loss = 1500000 := by decide
+-- (3.3)(b): after 104(4), a designated life insurance capital dividend does not count; before, it does.
+example : reduction { trust with dividends := [{ amount := 1500000, kind := .lifeInsuranceCapital, designatedToNonIndividual := true }], after104_4 := true } sale.loss = 0 := by decide
+example : reduction { trust with dividends := [{ amount := 1500000, kind := .lifeInsuranceCapital, designatedToNonIndividual := true }] } sale.loss = 1500000 := by decide
 
 end Canteen.Tests.StopLoss

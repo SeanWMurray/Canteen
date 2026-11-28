@@ -82,7 +82,7 @@ flowchart BT
   v73["89(1), 185.1 the general rate income pool"]:::prov
   v74["127.5 to 127.531, 120.2 the minimum tax"]:::prov
   v75["84(1), 53(1)(b) an increase in paid-up capital"]:::prov
-  v76["112(3), (3.01), (3.1), (4), (6.1) the stop-loss on shares"]:::prov
+  v76["112(3) to (3.32), (4), (6.1) the stop-loss on shares"]:::prov
   v77["84(2) a distribution on winding-up"]:::prov
   v78["44.1 the small business investment rollover"]:::prov
   v79["46 personal-use property, the $1,000 rule"]:::prov
