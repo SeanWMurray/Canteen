@@ -95,6 +95,7 @@ import Canteen.ITA.S98.PartnershipWindUp
 import Canteen.ITA.S98.ResidualInterest
 import Canteen.ITA.S85.PartnershipToCorporation
 import Canteen.ITA.S111.LossRestriction
+import Canteen.ITA.S100.InterestDisposition
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -305,6 +306,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S98.ResidualInterest, "98.1 a residual interest in a partnership"),
    (`Canteen.ITA.S85.PartnershipToCorporation, "85(2), (3) a partnership's property to a corporation, and the wind-up"),
    (`Canteen.ITA.S111.LossRestriction, "111(4) to (5.5) losses after a loss restriction event"),
+   (`Canteen.ITA.S100.InterestDisposition, "100(2) to (5) disposing of a partnership interest"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
@@ -417,7 +419,7 @@ def actMindmap : String := Id.run do
     (2, "s. 88"), (3, "88(1): winding up a subsidiary"), (3, "88(1)(c), (d): the bump"),
     (2, "s. 89"), (3, "89(1): capital dividend account"), (3, "89(1): general rate income pool"),
     (2, "s. 125"), (3, "125(2), (3): the business limit, shared"), (3, "125(5.1): the capital and passive income grinds"), (3, "125(7): adjusted aggregate investment income"),
-    (2, "s. 96"), (3, "96(1): partnership income allocated"), (3, "40(3.1): a limited partner's negative cost"), (3, "97(2): the partnership rollover"), (3, "100(1): sale to an exempt or non-resident person"),
+    (2, "s. 96"), (3, "96(1): partnership income allocated"), (3, "40(3.1): a limited partner's negative cost"), (3, "97(2): the partnership rollover"), (3, "100(1): sale to an exempt or non-resident person"), (3, "100(2) to (5): the gain, an heir, the stop-loss, later payments"),
     (3, "98(1): a partnership winding up"), (3, "98(2): property to a partner at value"), (3, "98(3), (5): a partnership wound up"), (3, "98(6): a continuing partnership"), (3, "98.1: a residual interest"),
     (2, "s. 104"), (3, "104(4): the 21-year deemed disposition"), (3, "104(6), (13): income paid out"), (3, "104(19), (21): designations"),
     (2, "s. 107"), (3, "107(2): the rollover to a beneficiary"), (3, "107(4.1): not after 75(2)"),

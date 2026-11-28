@@ -15,7 +15,7 @@ and (d) a trust (other than a mutual fund trust), to the extent of such persons 
 
 Whether the acquirer is such a person, the 100(1.2) exceptions (for a non-resident, where the
 partnership's property is used in a business carried on in Canada, and the 10% thresholds), and the part
-of the gain attributable to non-depreciable capital property are given. 100(2) to (5) are not encoded.
+of the gain attributable to non-depreciable capital property are given. 100(2) to (5) are in `InterestDisposition`.
 -/
 
 namespace Canteen.ITA.PartnershipInterestSale

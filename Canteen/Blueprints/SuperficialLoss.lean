@@ -108,6 +108,7 @@ import Canteen.ITA.S98.PartnershipWindUp
 import Canteen.ITA.S98.ResidualInterest
 import Canteen.ITA.S85.PartnershipToCorporation
 import Canteen.ITA.S111.LossRestriction
+import Canteen.ITA.S100.InterestDisposition
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1106,6 +1107,17 @@ def blueprint : Blueprint where
             ``LossRestriction.deemed_proceeds_bounds, ``LossRestriction.deduction_le_income, ``LossRestriction.not_for_profit,
             ``LossRestriction.property_loss_lost, ``LossRestriction.exempt_change, ``LossRestriction.depreciable_no_writeDown],
           uses := ["R20", "R71"] },
+        { id := "R110", kind := .law, title := "Disposing of a partnership interest", citation := "ITA 100(2) to (5)"
+          statement := "On disposing of a partnership interest, the gain includes any excess of the cost deductions over the " ++
+            "cost and additions (100(2)); the capital loss is reduced by what 112(3.1) would deny on the partnership's shares " ++
+            "(100(4)); an heir who is not a member holds a right to the partnership's property at the deceased's proceeds " ++
+            "(100(3)); a later payment restoring capital is a capital loss (100(5)). Proven: a negative cost is taxed in full, " ++
+            "a positive cost leaves the ordinary gain, the stop-loss never increases a loss, and a negative cost leaves no loss."
+          lean := [``InterestDisposition.acb, ``InterestDisposition.negative, ``InterestDisposition.gain, ``InterestDisposition.loss,
+            ``InterestDisposition.Inherited.cost, ``InterestDisposition.Payment.capitalLoss, ``InterestDisposition.amalgamationProceeds,
+            ``InterestDisposition.negative_taxed, ``InterestDisposition.positive_cost, ``InterestDisposition.loss_le,
+            ``InterestDisposition.no_loss_with_negative],
+          uses := ["R101"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
