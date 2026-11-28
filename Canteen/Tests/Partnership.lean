@@ -44,4 +44,14 @@ example : later.lplDeduction goodYear = 4000000 ∧ later.nextOpening goodYear =
 -- A year with losses too: the period's losses come first.
 example : later.lplDeduction { income := 16000000, losses := 8000000 } = 2000000 := by decide
 
+-- 98(1)(c): a general partner overdrawn by $20,000 while the partnership winds up has a $20,000 gain, and the cost is
+-- reset to nil (53(1)(e)(vii)); outside a wind-up, a general partner has none.
+def windingUp : Member := { name := "Dee", shareBp := 1000, openingACB := 1000000, drawings := 3000000, windingUp := true }
+example : windingUp.deemedGain {} = 2000000 ∧ windingUp.acbAfter {} = 0 := by decide
+example : ({ windingUp with windingUp := false } : Member).deemedGain {} = 0 := by decide
+-- 40(3.2): for a limited partner in a professional partnership with period income, 98(1)(c) counts no period income:
+-- a $20,000 gain, though 40(3.1) would have found none.
+def ltdPro : Member := { windingUp with limited := true, professional := true }
+example : ltdPro.deemedGain { income := 50000000 } = 2000000 ∧ ({ ltdPro with windingUp := false } : Member).deemedGain { income := 50000000 } = 0 := by decide
+
 end Canteen.Tests.Partnership

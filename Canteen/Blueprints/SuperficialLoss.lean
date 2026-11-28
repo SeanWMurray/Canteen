@@ -989,18 +989,20 @@ def blueprint : Blueprint where
           lean := [``GstCredit.amount, ``GstCredit.paraA, ``GstCredit.paraB, ``GstCredit.annual, ``GstCredit.quarterly,
             ``GstCredit.annual_le],
           uses := ["R56"] },
-        { id := "R101", kind := .law, title := "Partnerships, the at-risk rules and a limited partner's negative cost", citation := "ITA 96(1), (2.1), (2.2); 111(1)(e); 53(1)(e); 53(2)(c); 40(3.1), (3.11), (3.12)"
+        { id := "R101", kind := .law, title := "Partnerships, the at-risk rules and a limited partner's negative cost", citation := "ITA 96(1), (2.1), (2.2); 111(1)(e); 53(1)(e); 53(2)(c); 40(3.1), (3.11), (3.12), (3.2); 98(1)"
           statement := "A partner includes its share of each of the partnership's incomes, losses and capital gains and losses; " ++
             "the interest's cost goes up by income (with whole capital gains) and contributions and down by losses and " ++
             "drawings (the period's own income and losses only after its end); a limited partner deducts losses only up " ++
             "to its at-risk amount, the rest a limited partnership loss; its negative cost at a period's end is a gain, " ++
-            "later reversible as a loss. Proven: a limited partner's cost is never negative after 40(3.1), a general " ++
-            "partner has no such gain, and deductible plus limited partnership loss is the share of losses."
+            "later reversible as a loss; while the partnership winds up, any partner's negative cost is a gain (98(1)(c)), " ++
+            "in place of 40(3.1). Proven: a limited partner's cost is never negative after 40(3.1), nor any partner's in a " ++
+            "wind-up outside a professional partnership, a general partner outside a wind-up has no such gain, and " ++
+            "deductible plus limited partnership loss is the share of losses."
           lean := [``Partnership.Member.income, ``Partnership.Member.taxableCapitalGains, ``Partnership.Member.acbBefore,
             ``Partnership.Member.deemedGain, ``Partnership.Member.acbAfter, ``Partnership.Member.electableLoss,
             ``Partnership.Member.atRisk, ``Partnership.Member.deductibleLoss, ``Partnership.Member.limitedPartnershipLoss,
             ``Partnership.Member.nextOpening, ``Partnership.Member.lplDeduction, ``Partnership.Member.lplDeduction_le, ``Partnership.Member.limited_nonneg, ``Partnership.Member.general_no_gain,
-            ``Partnership.Member.at_risk_limit] },
+            ``Partnership.Member.at_risk_limit, ``Partnership.Member.windingUpGain, ``Partnership.Member.winding_up_nonneg] },
         { id := "R102", kind := .law, title := "Transferring property to a partnership", citation := "ITA 97(2)"
           statement := "By joint election, a member transfers capital property, resource property or inventory to a Canadian " ++
             "partnership at an agreed amount, as under section 85: at least the non-interest consideration and the lesser of " ++
@@ -1046,18 +1048,21 @@ def blueprint : Blueprint where
             ``Butterfly.specified_class_only, ``Butterfly.related_after, ``Butterfly.ten_percent,
             ``Butterfly.specified_corporation_prior, ``Butterfly.butterfly_not_caught],
           uses := ["R23"] },
-        { id := "R106", kind := .law, title := "A partnership that ceases to exist", citation := "ITA 98(3), (4), (5)"
+        { id := "R106", kind := .law, title := "A partnership that ceases to exist", citation := "ITA 98(2) to (5), (7)"
           statement := "When a Canadian partnership winds up, distributing undivided interests in the same percentage of every " ++
             "property by joint election (98(3)), or leaving one member to carry on the business alone within 3 months (98(5)), " ++
             "each member's proceeds for its interest are the greater of its adjusted cost base and its money plus its share of " ++
             "cost amount; it takes the property at its share of cost amount, any excess of adjusted cost base designated onto " ++
             "capital properties within their unrealized gain; a depreciable property keeps its capital cost. Proven: no loss " ++
             "on the interest, the bumps never exceed the excess, no bump without capital property, no excess where money and " ++
-            "cost amount cover the adjusted cost base, no gain to the partnership, and no 98(3) where 85(3) applies."
+            "cost amount cover the adjusted cost base, no gain to the partnership, no bump for a leasehold interest or option " ++
+            "on depreciable property (98(7)), and no 98(3) where 85(3) applies; otherwise property goes to a partner at value (98(2))."
           lean := [``PartnershipWindUp.applies, ``PartnershipWindUp.Member.proceeds, ``PartnershipWindUp.Member.bumps,
             ``PartnershipWindUp.Member.costs, ``PartnershipWindUp.Member.capitalCost, ``PartnershipWindUp.threeMonthsAfter,
             ``PartnershipWindUp.acb_le_proceeds, ``PartnershipWindUp.bumps_le_excess, ``PartnershipWindUp.no_capital_no_bump,
-            ``PartnershipWindUp.no_excess, ``PartnershipWindUp.partnership_no_gain, ``PartnershipWindUp.not_with_85_3],
+            ``PartnershipWindUp.no_excess, ``PartnershipWindUp.partnership_no_gain, ``PartnershipWindUp.not_with_85_3,
+            ``PartnershipWindUp.Member.costs98_2, ``PartnershipWindUp.gain98_2, ``PartnershipWindUp.leasehold_no_bump,
+            ``PartnershipWindUp.at_value],
           uses := ["R101"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

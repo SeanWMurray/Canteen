@@ -59,4 +59,10 @@ example : threeMonthsAfter ⟨2025, 11, 15⟩ = ⟨2026, 2, 15⟩ := by decide
 -- Three months after November 30 is February 28 (29 in a leap year).
 example : threeMonthsAfter ⟨2025, 11, 30⟩ = ⟨2026, 2, 28⟩ ∧ threeMonthsAfter ⟨2027, 11, 30⟩ = ⟨2028, 2, 29⟩ := by decide
 
+-- 98(2): without the election, the partnership disposes of each property at its value: $300,000 of gain on the land,
+-- and A's half of the land costs $250,000.
+example : gain98_2 land = 30000000 ∧ a.costs98_2 [land] = [25000000] := by decide
+-- 98(7): a leasehold interest in depreciable property takes none of the excess.
+example : a.costs [{ land with leaseholdOrOption := true }, building, inventory] = [10000000, 5000000, 5000000] := by decide
+
 end Canteen.Tests.PartnershipWindUp

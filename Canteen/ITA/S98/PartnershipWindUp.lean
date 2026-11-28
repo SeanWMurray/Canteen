@@ -3,9 +3,9 @@ import Canteen.Core.Finding
 import Canteen.Core.Date
 
 /-!
-# Subsections 98(3), (4) and (5): a Canadian partnership that ceases to exist
+# Subsections 98(2) to (5) and (7): a partnership that ceases to exist
 
-*Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-98-1-3-4-5.txt`):
+*Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-98-1-5-7.txt`):
 
 **98(3)** Where a Canadian partnership has ceased to exist and all its property has been distributed to
 its members so that each has the same percentage of undivided interest in each property, and they
@@ -22,7 +22,10 @@ capital cost (by percentage) exceeds the cost under (b), the capital cost is the
 the difference is deemed already allowed as capital cost allowance; (f) the partnership disposes of
 each property at its cost amount.
 
-**98(4)** Not where 98(5) or 85(3) applies.
+**98(4)** Not where 98(5) or 85(3) applies. **98(2)** Otherwise (subject to 98(3), (5) and 85(3)), property a
+partnership disposes of to a member is disposed of at its fair market value, and the member acquires
+it at that value. **98(7)** For (3)(c) and (5)(c), a leasehold interest in, or an option to acquire,
+depreciable property is depreciable property.
 
 **98(5)** The same where, within 3 months, one member (the proprietor) carries on the partnership's
 business alone and uses property it received for its interest: (a) the proceeds are the greater of
@@ -37,7 +40,8 @@ excess attributable to the other partnership's property is given, as an amount f
 Designations are applied in the order the properties are listed, each capped by (c)(i), and then by
 what remains of the excess ((c)(ii)). Values in cents are shared by the percentage rounded down.
 Whether the partnership is a Canadian partnership, has ceased to exist, and whether 85(3) applies are
-facts; the 3 months end on the same day three months later (or the last day of a shorter month). 98(1) and (2), (6) are not encoded.
+facts; the 3 months end on the same day three months later (or the last day of a shorter month). Under 98(2), the value immediately after the distribution is taken as the value at the time. 98(1)
+is in `Partnership`; 98(6) (a continuing partnership) is not encoded.
 -/
 
 namespace Canteen.ITA.PartnershipWindUp
@@ -63,6 +67,8 @@ structure Property where
   lookThrough : Cents := 0
   /-- (e): the partnership's capital cost. -/
   capitalCost : Cents := 0
+  /-- 98(7): a leasehold interest in, or an option to acquire, depreciable property (no (c) designation). -/
+  leaseholdOrOption : Bool := false
   deriving Repr, DecidableEq, Inhabited
 
 inductive Provision where
@@ -138,7 +144,7 @@ def Member.room (m : Member) (p : Property) : Cents := m.share (p.valueAfter - p
 def allocate (m : Member) : List Property → List Cents → Cents → List Cents
   | [], _, _ => []
   | p :: ps, ds, left =>
-    if p.kind == .capital then
+    if p.kind == .capital && !p.leaseholdOrOption then
       let b := min (min (ds.headD 0) (m.room p)) left
       b :: allocate m ps ds.tail (left - b)
     else 0 :: allocate m ps ds left
@@ -158,6 +164,13 @@ def Member.capitalCost (m : Member) (p : Property) (cost : Cents) : Cents × Cen
 
 /-- (f): the partnership's proceeds for each property. -/
 def partnershipProceeds (p : Property) : Cents := p.costAmount
+
+/-- 98(2): without 98(3) or (5), the partnership disposes of each property at its value, and the member's share
+of each costs its share of that value. -/
+def Member.costs98_2 (m : Member) (ps : List Property) : List Cents := ps.map (m.share ·.valueAfter)
+
+/-- 98(2): the partnership's gain (or income) on each property, value over cost amount. -/
+def gain98_2 (p : Property) : Cents := p.valueAfter - p.costAmount
 
 def cite (f : Facts) : String := match f.provision with
   | .undividedInterests => "ITA 98(3)"
@@ -210,7 +223,7 @@ private theorem allocate_noncapital (m : Member) : ∀ (ps : List Property) (ds 
   | [], _, _, _ => by simp [allocate]
   | p :: ps, ds, left, h => by
     have hp : (p.kind == .capital) = false := by simpa using h p (List.mem_cons_self ..)
-    simp only [allocate, hp, Bool.false_eq_true, ite_false, List.sum_cons]
+    simp only [allocate, hp, Bool.false_and, Bool.false_eq_true, ite_false, List.sum_cons]
     simpa using allocate_noncapital m ps ds left (fun q hq => h q (List.mem_cons_of_mem _ hq))
 
 /-- Without capital property, no bump: the cost is the share of the cost amount. -/
@@ -223,6 +236,15 @@ theorem no_excess (m : Member) (ps : List Property) (h : m.acb ≤ m.money + m.c
 
 /-- (f): the partnership has no gain. -/
 theorem partnership_no_gain (p : Property) : partnershipProceeds p - p.costAmount = 0 := Nat.sub_self _
+
+/-- 98(7): a leasehold interest or option on depreciable property takes no bump. -/
+theorem leasehold_no_bump (m : Member) (p : Property) (ds : List Cents) (left : Cents) (h : p.leaseholdOrOption = true) :
+    (allocate m [p] ds left).sum = 0 := by
+  simp [allocate, h]
+
+/-- 98(2): at value, the members' costs are their shares of the value, and the partnership's gain is the
+value over cost amount. -/
+theorem at_value (m : Member) (p : Property) : m.costs98_2 [p] = [m.share p.valueAfter] := rfl
 
 /-- 98(4): never 98(3) where 85(3) applies. -/
 theorem not_with_85_3 (f : Facts) (h : f.section85_3 = true) : undividedInterests f = false := by

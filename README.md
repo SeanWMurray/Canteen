@@ -166,12 +166,12 @@ Canteen/
     Reg4301/PrescribedRate.lean   Reg. 4301: the prescribed rate of interest, from the T-bill auctions
     S122_7/WorkersBenefit.lean   122.7(2), (3): the Canada workers benefit, indexed
     S122_5/GstCredit.lean      122.5(3), (4): the GST/HST credit, indexed
-    S96/Partnership.lean       96(1), (2.1), (2.2), 53(1)(e), 53(2)(c), 40(3.1): partnerships, the at-risk rules, negative ACB
+    S96/Partnership.lean       96(1), (2.1), (2.2), 53(1)(e), 53(2)(c), 40(3.1), 98(1): partnerships, the at-risk rules, negative ACB
     S96/TransferToPartnership.lean   97(2): the rollover of property to a Canadian partnership
     S100/PartnershipInterestSale.lean   100(1), (1.1): a partnership interest sold to an exempt or non-resident person
     S55/SafeIncome.lean   55(5)(a) to (e): safe income, and who is related for section 55
     S55/Butterfly.lean   55(1), (3)(b), (3.02), (3.1) to (3.5), (6): butterfly reorganizations
-    S98/PartnershipWindUp.lean   98(3), (4), (5): a partnership that ceases to exist
+    S98/PartnershipWindUp.lean   98(2) to (5), (7): a partnership that ceases to exist
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

@@ -97,12 +97,12 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `Reg4301/PrescribedRate.lean`: Income Tax Regulations section 4301
 - `S122_7/WorkersBenefit.lean`: subsections 122.7(2) and (3)
 - `S122_5/GstCredit.lean`: subsections 122.5(3) and (4)
-- `S96/Partnership.lean`: subsections 96(1), (2.1), (2.2), 40(3.1), (3.11) and (3.12), and paragraphs 53(1)(e) and 53(2)(c)
+- `S96/Partnership.lean`: subsections 96(1), (2.1), (2.2), 40(3.1), (3.11), (3.12) and 98(1), and paragraphs 53(1)(e) and 53(2)(c)
 - `S96/TransferToPartnership.lean`: subsection 97(2)
 - `S100/PartnershipInterestSale.lean`: subsections 100(1) and (1.1)
 - `S55/SafeIncome.lean`: paragraphs 55(5)(a) to (e)
 - `S55/Butterfly.lean`: the butterfly definitions in 55(1), and 55(3)(b), (3.02), (3.1) to (3.5) and (6)
-- `S98/PartnershipWindUp.lean`: subsections 98(3), (4) and (5)
+- `S98/PartnershipWindUp.lean`: subsections 98(2) to (5) and (7)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3), (3.01) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
