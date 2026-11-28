@@ -194,7 +194,7 @@ A private corporation's elected dividend is a capital dividend to the extent of 
 
 A corporation deducts taxable dividends from taxable Canadian corporations, but the part over safe income, paid with a purpose of reducing a capital gain, is a capital gain instead.
 
-**Lean:** [`Canteen.ITA.IntercorporateDividends.subsection55_2`](../../Canteen/ITA/S55/IntercorporateDividends.lean#L113), [`Canteen.ITA.IntercorporateDividends.gain`](../../Canteen/ITA/S55/IntercorporateDividends.lean#L143), [`Canteen.ITA.IntercorporateDividends.deduction`](../../Canteen/ITA/S55/IntercorporateDividends.lean#L146)
+**Lean:** [`Canteen.ITA.IntercorporateDividends.subsection55_2`](../../Canteen/ITA/S55/IntercorporateDividends.lean#L217), [`Canteen.ITA.IntercorporateDividends.gain`](../../Canteen/ITA/S55/IntercorporateDividends.lean#L256), [`Canteen.ITA.IntercorporateDividends.deduction`](../../Canteen/ITA/S55/IntercorporateDividends.lean#L259)
 
 ### L3. Capital gains
 

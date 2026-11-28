@@ -431,15 +431,20 @@ def blueprint : Blueprint where
             "gross-up (15% for non-eligible dividends after 2018, 38% for eligible dividends after 2011) and deducts a credit " ++
             "from tax (9/13 and 6/11 of the gross-up). Proven: the credit never exceeds the gross-up."
           lean := [``Dividends.inclusion, ``Dividends.credit, ``Dividends.credit_le_grossUp, ``Dividends.non_eligible_2025] },
-        { id := "R23", kind := .law, title := "Intercorporate dividends, and when they are gains", citation := "ITA 112(1); 55(2), (2.1), (3), (5)(f)"
+        { id := "R23", kind := .law, title := "Intercorporate dividends, and when they are gains", citation := "ITA 112(1); 55(1) \"safe-income determination time\", (2) to (2.5), (3)(a), (3.01), (4), (5)(f)"
           statement := "A corporation deducts taxable dividends from taxable Canadian corporations (112(1)); but the part of a " ++
             "dividend over safe income, paid with a purpose of reducing a capital gain (or a share's value, or increasing " ++
             "cost), is a capital gain or proceeds of disposition instead (55(2)), unless it is a redemption in a series " ++
-            "with no unrelated person (55(3)(a)) or a butterfly. Proven: nothing within safe income is caught, and what is " ++
-            "caught moves from the deduction to proceeds or a gain."
+            "with no unrelated person (55(3)(a), with the (3.01) exemptions and 55(4)) or a butterfly. Unrefunded Part IV tax " ++
+            "stays out (55(2)); a stock dividend counts at the greater of its paid-up capital and its value (55(2.2) to (2.4)). " ++
+            "Proven: nothing within safe income is caught, never more than the excess, nothing where Part IV tax covers the " ++
+            "excess, an exempt event does not count, and what is caught moves from the deduction to proceeds or a gain."
           lean := [``IntercorporateDividends.subsection55_2, ``IntercorporateDividends.caught, ``IntercorporateDividends.deduction,
             ``IntercorporateDividends.within_safe_income, ``IntercorporateDividends.related_redemption,
-            ``IntercorporateDividends.conserved] },
+            ``IntercorporateDividends.conserved, ``IntercorporateDividends.amount55, ``IntercorporateDividends.safeIncomeAfter,
+            ``IntercorporateDividends.countedEvents, ``IntercorporateDividends.safeIncomeDeterminationTime,
+            ``IntercorporateDividends.caught_le_excess, ``IntercorporateDividends.part_iv_kept,
+            ``IntercorporateDividends.exempt_event] },
         { id := "R24", kind := .law, title := "Depreciable property: recapture and terminal losses", citation := "ITA 13(1), (21); 20(16)"
           statement := "A class's undepreciated capital cost is its capital cost (plus earlier recapture) less the capital cost " ++
             "allowance claimed and, for each disposition, the lesser of net proceeds and capital cost. If negative at year " ++

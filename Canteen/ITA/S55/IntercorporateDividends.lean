@@ -1,11 +1,12 @@
 import Canteen.Core.StatuteSyntax
 import Canteen.Core.Answer
 import Canteen.Core.Money
+import Canteen.Core.Date
 
 /-!
 # Subsection 112(1) and subsection 55(2): intercorporate dividends, and when they are gains
 
-*Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-112-1-55-2.txt`):
+*Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-112-1-55-2.txt`, and all of section 55 in `statute/ITA-55.txt`):
 
 **112(1)** A corporation that receives a taxable dividend from (a) a taxable Canadian corporation,
 or (b) a corporation resident in Canada (other than a non-resident-owned investment corporation or
@@ -27,7 +28,22 @@ share ("safe income").
 **55(2)** The dividend is then deemed (a) not to be a dividend received by the recipient, (b) if
 received on a redemption, acquisition or cancellation to which 84(2) or (3) applies, to be
 proceeds of disposition of the share, and (c) otherwise, to be a gain from the disposition of a
-capital property. (Part IV tax not refunded is excluded.)
+capital property; other than the portion subject to Part IV tax that is not refunded as a consequence
+of a dividend paid as part of the series. A dividend is caught only if the recipient may deduct it under 112(1) or another provision.
+
+**55(2.2)** For (2), (2.1), (2.3) and (2.4), the amount of a stock dividend is the greater of the
+paid-up capital increase and the fair market value of the shares issued. **(2.3)** Where it applies, a
+stock dividend is a separate dividend to the extent of safe income, and that separate dividend reduces
+safe income. **(2.4)** It applies where the shares issued are worth more than the paid-up capital increase,
+and (2) would apply if (2.1) were read without (c). **(2.5)** For (2.1)(b)(ii)(A), the share's value
+immediately before the dividend is increased by any excess of the dividend's value over the share's.
+
+**55(3.01)(f) to (h)**: certain events are ignored for 55(3)(a): (f) an increase in interest from shares
+issued solely for money and redeemed before the dividend; (g) a related-group reorganization; (h) a wind-up or amalgamation
+of a wholly-owned subsidiary. **55(4)** Where one of the main purposes of transactions was to make persons related (or one
+corporation control another) so that (2) would not apply, they are deemed not. **55(1)
+"safe-income determination time"**: the earlier of immediately after the earliest (3)(a) event resulting
+from the series, and immediately before the earliest dividend in it.
 
 **55(3)(a)** Subsection (2) does not apply to a dividend on a redemption, acquisition or
 cancellation to which 84(2) or (3) applies if, as part of the series, there was not (i) a
@@ -42,11 +58,13 @@ or (v) a significant increase in unrelated persons' direct interests in the divi
 **55(5)(f)** The dividend is split into two separate dividends: the lesser of it and safe income,
 and the rest.
 
-The purposes in (2.1)(b) are judgment calls (or facts). Each of the events in 55(3)(a)(i) to (v) is
-given as a fact, with "unrelated person" (55(3.01)(a)) decided by the caller. Safe income is given.
-After 55(5)(f), (2.1)(c) is read as reaching the excess portion and not the safe-income portion.
-Not encoded: 112(2) to (2.9), 138(6), 55(2.2) to (2.5), 55(3.01)(b) to (g), the conditions of
-55(3)(b) (a fact), 55(3.1) to (3.2), and Part IV tax.
+The purposes in (2.1)(b) are judgment calls (or facts), each kept separately. Each of the events in
+55(3)(a)(i) to (v) is given as a fact, with "unrelated person" (55(3.01)(a)) decided by the caller, and
+with the (3.01)(f) to (h) exemption that reaches it, if any. Safe income, and the Part IV tax not
+refunded, are given. After 55(5)(f), (2) is read as applying to the excess dividend, and the Part IV
+tax as reducing it. "Significant" and "reasonably" stay with the caller. Not encoded: 112(2) to (2.9),
+138(6), 55(3.01)(b) to (e) (relationships as facts), the conditions of 55(3)(b) (a fact), 55(3.1) to
+(3.5), and 55(6).
 -/
 
 namespace Canteen.ITA.IntercorporateDividends
@@ -71,6 +89,46 @@ inductive UnrelatedEvent where
   | increaseInPayerInterest
   deriving Repr, DecidableEq, Inhabited
 
+/-- 55(3.01)(f) to (h): the deeming rules that take an event out of 55(3)(a). -/
+inductive Exemption where
+  /-- (f): an increase in interest from shares issued solely for money and redeemed before the dividend. -/
+  | issuedForMoneyAndRedeemed
+  /-- (g): a disposition or increase before the dividend, by a disposition of shares to or acquisition of shares
+  of a corporation that, with its controller and controlled corporations, owned all the shares of the recipient
+  and payer, the payer being related to the recipient before and throughout. -/
+  | relatedGroupReorganization
+  /-- (h): a winding-up of a subsidiary wholly-owned corporation under 88(1), or an 87(11) amalgamation. -/
+  | whollyOwnedWindUpOrAmalgamation
+  deriving Repr, DecidableEq, Inhabited
+
+/-- Whether the exemption can reach the event: (f) only increases in direct interest (3)(a)(ii); (g)
+dispositions and increases ((i), (ii)); (h) increases in direct interest ((ii), (v)). -/
+def Exemption.reaches : Exemption → UnrelatedEvent → Bool
+  | .issuedForMoneyAndRedeemed, .increaseInInterest => true
+  | .relatedGroupReorganization, .dispositionOfProperty => true
+  | .relatedGroupReorganization, .increaseInInterest => true
+  | .whollyOwnedWindUpOrAmalgamation, .increaseInInterest => true
+  | .whollyOwnedWindUpOrAmalgamation, .increaseInPayerInterest => true
+  | _, _ => false
+
+/-- An event of the series, with the date it occurred and any 55(3.01) exemption claimed for it. -/
+structure Event where
+  kind : UnrelatedEvent
+  date : Date := ⟨2025, 1, 1⟩
+  exemption : Option Exemption := none
+  deriving Repr, DecidableEq, Inhabited
+
+/-- The event counts for 55(3)(a), unless an exemption that reaches it applies. -/
+def Event.counts (e : Event) : Bool := match e.exemption with
+  | some x => !x.reaches e.kind
+  | none => true
+
+/-- 55(2.2): a stock dividend, for 55: the greater of the paid-up capital increase and the value of the shares. -/
+structure StockDividend where
+  pucIncrease : Cents
+  fairMarketValue : Cents
+  deriving Repr, DecidableEq, Inhabited
+
 structure Facts where
   /-- The dividend, e.g. `"the dividend on the redemption of Opco's preferred shares"`. -/
   description : String
@@ -84,8 +142,27 @@ structure Facts where
   reduction in the capital gain on a share. -/
   reducesGain : Answer
   /-- (2.1)(b)(ii): on a share held as capital property, one of the purposes is a significant
-  reduction in a share's value or a significant increase in the cost of property. -/
+  reduction in a share's value or a significant increase in the cost of property (both together). -/
   reducesValueOrIncreasesCost : Answer := .fact false
+  /-- (2.1)(b)(ii)(A) and (B) separately: a significant reduction in the value of a share (judged with
+  (2.5)), or a significant increase in the total cost amounts of the recipient's properties. -/
+  reducesValue : Answer := .fact false
+  increasesCost : Answer := .fact false
+  /-- (2.5): the share's value immediately before and after the dividend, and the dividend's value, if known. -/
+  valueBefore : Option Cents := none
+  valueAfter : Option Cents := none
+  /-- (2.1)(a): entitled to a deduction under 112(2) or 138(6), if not 112(1). -/
+  otherDeduction : Bool := false
+  /-- 55(2): the portion of the dividend 55(2) would apply to (the separate dividend over safe income, 55(5)(f)(ii))
+  that is subject to Part IV tax not refunded on a dividend in the series. -/
+  partIVUnrefunded : Cents := 0
+  /-- 55(2.2) to (2.4): a stock dividend. -/
+  stock : Option StockDividend := none
+  /-- 55(3)(a) events with their dates and 55(3.01) exemptions (with `unrelatedEvents`, which have none). -/
+  events : List Event := []
+  /-- 55(4): one of the main purposes of a transaction was to make persons related or give control, so that
+  55(2) would not apply: they are deemed not related. Usually a judgment call. -/
+  arrangedRelationship : Answer := .fact false
   /-- (2.1)(c), 55(5)(f): the safe income contributing to the gain on the share. -/
   safeIncome : Cents
   /-- 55(3)(a): the events in the series, each involving an unrelated person. -/
@@ -94,21 +171,48 @@ structure Facts where
   butterfly : Bool := false
   deriving Repr, Inhabited
 
-/-- 112(1): the dividend may be deducted, but for 55(2). -/
-def deductible (f : Facts) : Bool := f.payer != .other
+/-- (2.1)(a): a deduction under 112(1) (from a taxable Canadian corporation or a controlled resident one),
+112(2) or 138(6), but for 55(2). -/
+def deductible (f : Facts) : Bool := f.payer != .other || f.otherDeduction
 
-/-- (2.1)(b). -/
+/-- (2.1)(b): (i), or for a dividend on a share held as capital property other than a redemption, (ii)(A) or (B). -/
 def purposeTest (f : Facts) : Bool :=
-  f.reducesGain.value || (!f.onRedemption && f.reducesValueOrIncreasesCost.value)
+  f.reducesGain.value || (!f.onRedemption && (f.reducesValueOrIncreasesCost.value || f.reducesValue.value || f.increasesCost.value))
 
 def purposeJudgments (f : Facts) : List String :=
-  mergeIds f.reducesGain.judgments (if f.onRedemption then [] else f.reducesValueOrIncreasesCost.judgments)
+  mergeIds f.reducesGain.judgments
+    (if f.onRedemption then [] else mergeIds f.reducesValueOrIncreasesCost.judgments (mergeIds f.reducesValue.judgments f.increasesCost.judgments))
 
-/-- 55(5)(f)(ii): the portion over safe income, a separate dividend. -/
-def excessPortion (f : Facts) : Cents := f.amount - f.safeIncome
+/-- 55(2.5): the reduction in the share's value, with its value before deemed increased by any excess of the
+dividend over that value. -/
+def valueReduction (f : Facts) : Option Cents := do
+  let b ← f.valueBefore
+  let a ← f.valueAfter
+  some ((b + (f.amount - b)) - a)
 
-/-- 55(3)(a): a redemption dividend in a series with no event involving an unrelated person. -/
-def relatedPartyException (f : Facts) : Bool := f.onRedemption && f.unrelatedEvents.isEmpty
+/-- 55(2.2): the amount of the dividend for 55 (a stock dividend at the greater of the paid-up capital
+increase and the shares' value). -/
+def amount55 (f : Facts) : Cents := match f.stock with
+  | some s => max s.pucIncrease s.fairMarketValue
+  | none => f.amount
+
+/-- 55(2.4): (2.3) applies to a stock dividend worth more than its paid-up capital increase, if 55(2) would
+apply but for (2.1)(c). -/
+def stockRule (f : Facts) : Bool := match f.stock with
+  | some s => s.pucIncrease < s.fairMarketValue
+  | none => false
+
+/-- 55(5)(f)(ii), or 55(2.3) for a stock dividend: the portion over safe income, a separate dividend. -/
+def excessPortion (f : Facts) : Cents := amount55 f - f.safeIncome
+
+/-- 55(2.3)(b): the safe income left after a stock dividend (2.3) applies to. -/
+def safeIncomeAfter (f : Facts) : Cents := if stockRule f then f.safeIncome - min (amount55 f) f.safeIncome else f.safeIncome
+
+/-- The 55(3)(a) events that count. -/
+def countedEvents (f : Facts) : List UnrelatedEvent := f.unrelatedEvents ++ (f.events.filter (·.counts)).map (·.kind)
+
+/-- 55(3)(a): a redemption dividend in a series with no event involving an unrelated person (55(4) takes it away). -/
+def relatedPartyException (f : Facts) : Bool := f.onRedemption && (countedEvents f).isEmpty && !f.arrangedRelationship.value
 
 /-- Subsection 55(2), with (2.1), (3) and (5)(f), for the portion of the dividend over safe income. -/
 statute subsection55_2 (f : Facts) named "subsection 55(2)" cites "ITA 55(2)"
@@ -134,8 +238,17 @@ statute subsection55_2 (f : Facts) named "subsection 55(2)" cites "ITA 55(2)"
         "The dividend is received on a qualifying butterfly reorganization."
         "The dividend is not received on a butterfly reorganization.")
 
-/-- The amount 55(2) recharacterizes. -/
-def caught (f : Facts) : Cents := if subsection55_2.holds f then excessPortion f else 0
+/-- The amount 55(2) recharacterizes: the excess over safe income, but not the portion subject to unrefunded
+Part IV tax. -/
+def caught (f : Facts) : Cents := if subsection55_2.holds f then excessPortion f - f.partIVUnrefunded else 0
+
+/-- 55(1) "safe-income determination time": the earlier of immediately after the earliest 55(3)(a)(i) to (v)
+event resulting from the series and immediately before the earliest dividend in it. Returns the date and
+whether it is immediately after an event (true) or immediately before a dividend (false). -/
+def safeIncomeDeterminationTime (eventDates : List Date) (firstDividend : Date) : Date × Bool :=
+  match eventDates.foldl (fun acc d => match acc with | none => some d | some e => if d.before e then some d else some e) none with
+  | some e => if e.before firstDividend then (e, true) else (firstDividend, false)
+  | none => (firstDividend, false)
 
 /-- 55(2)(b): added to the proceeds of disposition of the redeemed share. -/
 def proceedsAddition (f : Facts) : Cents := if f.onRedemption then caught f else 0
@@ -171,20 +284,31 @@ def rule : Rule Facts where
 /-! ## Truths about 55(2) -/
 
 /-- A dividend within safe income is never recharacterized, and is fully deductible. -/
-theorem within_safe_income (f : Facts) (h : f.amount ≤ f.safeIncome) (hd : deductible f = true) :
+theorem within_safe_income (f : Facts) (h : amount55 f ≤ f.safeIncome) (hd : deductible f = true) :
     caught f = 0 ∧ deduction f = f.amount := by
   have : excessPortion f = 0 := Nat.sub_eq_zero_of_le h
   simp [caught, deduction, hd, this]
 
 /-- The recharacterized amount never exceeds the excess over safe income. -/
-theorem caught_le_excess (f : Facts) : caught f ≤ f.amount - f.safeIncome := by
+theorem caught_le_excess (f : Facts) : caught f ≤ amount55 f - f.safeIncome := by
   unfold caught excessPortion; split
-  · exact Nat.le_refl _
+  · exact Nat.sub_le _ _
   · exact Nat.zero_le _
 
 /-- **55(3)(a).** A redemption dividend in a series involving no unrelated person is never caught. -/
-theorem related_redemption (f : Facts) (hr : f.onRedemption = true) (he : f.unrelatedEvents = []) : caught f = 0 := by
-  simp [caught, subsection55_2, relatedPartyException, hr, he]
+theorem related_redemption (f : Facts) (hr : f.onRedemption = true) (he : f.unrelatedEvents = []) (he' : f.events = [])
+    (ha : f.arrangedRelationship.value = false) : caught f = 0 := by
+  simp [caught, subsection55_2, relatedPartyException, countedEvents, hr, he, he', ha]
+
+/-- 55(2): where unrefunded Part IV tax covers the whole excess over safe income, nothing is recharacterized. -/
+theorem part_iv_kept (f : Facts) (h : excessPortion f ≤ f.partIVUnrefunded) : caught f = 0 := by
+  unfold caught; split
+  · exact Nat.sub_eq_zero_of_le h
+  · rfl
+
+/-- An exemption that reaches its event takes it out of 55(3)(a). -/
+theorem exempt_event (e : Event) (x : Exemption) (h : e.exemption = some x) (hr : x.reaches e.kind = true) : e.counts = false := by
+  simp [Event.counts, h, hr]
 
 /-- Nothing is lost: what 55(2) takes out of the deduction becomes proceeds or a gain. -/
 theorem conserved (f : Facts) (hd : deductible f = true) (h : caught f ≤ f.amount) :

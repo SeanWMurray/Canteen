@@ -51,4 +51,38 @@ example : deduction { preSale with payer := .residentControlled, amount := 20000
    "8. So $700,000.00, the excess over safe income of $300,000.00, is deemed not to be a dividend, but a gain from the disposition of a capital property. [ITA 55(2)(a), (c)]",
    "9. The recipient deducts the remaining $300,000.00 under subsection 112(1). [ITA 112(1)]"]
 
+/-! ## The rest of section 55 -/
+
+-- 55(2): if Part IV tax on $200,000 of the dividend is not refunded in the series, that part stays a dividend:
+-- $500,000 is caught, not $700,000.
+example : caught { preSale with partIVUnrefunded := 20000000 } = 50000000 := by decide
+-- (2.1)(a): a 112(2) deduction (a dividend from a non-resident corporation carrying on business in Canada) brings
+-- 55(2) in too.
+example : caught { preSale with payer := .other, otherDeduction := true } = 70000000 := by decide
+-- (2.1)(b)(ii)(A) and (B) separately.
+example : caught { preSale with reducesGain := .fact false, reducesValue := .judged "J-VAL" true } = 70000000 := by decide
+example : caught { preSale with reducesGain := .fact false, increasesCost := .fact true } = 70000000 := by decide
+-- (2.5): a $1,000,000 dividend on a share worth $800,000 that is worth $50,000 after: the value before is deemed
+-- $1,000,000, a $950,000 reduction.
+example : valueReduction { preSale with valueBefore := some 80000000, valueAfter := some 5000000 } = some 95000000 := by decide
+-- 55(2.2): a stock dividend of shares worth $1,000,000 with a $10 paid-up capital increase counts at $1,000,000;
+-- (2.3) takes the $300,000 of safe income out as a separate dividend and uses it up.
+def stockDiv : Facts := { preSale with amount := 1000, stock := some ⟨1000, 100000000⟩ }
+example : amount55 stockDiv = 100000000 ∧ caught stockDiv = 70000000 ∧ safeIncomeAfter stockDiv = 0 := by decide
+-- 55(3.01)(f): an unrelated person's subscription for shares for money, redeemed before the dividend, is not an
+-- increase in interest for 55(3)(a): the redemption dividend stays within the related-party exception.
+def subscribed : Facts := { redemption with events := [⟨.increaseInInterest, ⟨2025, 3, 1⟩, some .issuedForMoneyAndRedeemed⟩] }
+example : caught subscribed = 0 := by decide
+-- But the same exemption cannot reach a disposition of the payer's shares.
+example : caught { redemption with events := [⟨.dispositionOfPayerShares, ⟨2025, 3, 1⟩, some .issuedForMoneyAndRedeemed⟩] } = 70000000 := by decide
+-- 55(3.01)(h): a wind-up of a wholly-owned subsidiary under 88(1) is not an increase in interest.
+example : caught { redemption with events := [⟨.increaseInPayerInterest, ⟨2025, 3, 1⟩, some .whollyOwnedWindUpOrAmalgamation⟩] } = 0 := by decide
+-- 55(4): related only by an arrangement made so that 55(2) would not apply: no related-party exception.
+example : caught { redemption with arrangedRelationship := .judged "J-55(4)" true } = 70000000 := by decide
+#guard (rule.explain { redemption with arrangedRelationship := .judged "J-55(4)" true }).reliesOn.contains "J-55"
+-- 55(1) "safe-income determination time": an unrelated sale agreed on 2025-03-01, the dividend on 2025-04-15: immediately
+-- after the agreement; with no such event, immediately before the dividend.
+example : safeIncomeDeterminationTime [⟨2025, 5, 1⟩, ⟨2025, 3, 1⟩] ⟨2025, 4, 15⟩ = (⟨2025, 3, 1⟩, true) := by decide +kernel
+example : safeIncomeDeterminationTime [] ⟨2025, 4, 15⟩ = (⟨2025, 4, 15⟩, false) := by decide +kernel
+
 end Canteen.Tests.IntercorporateDividends
