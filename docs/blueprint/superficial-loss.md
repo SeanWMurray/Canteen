@@ -1586,11 +1586,11 @@ An employee includes 2% a month of the cost of an employer's car (or 2/3 of the 
 
 ### R63. The stop-loss on shares
 
-**Status:** proven · **Citation:** ITA 112(3), (3.01), (6.1)
+**Status:** proven · **Citation:** ITA 112(3), (3.01), (3.1), (4), (6.1)
 
-A loss on a share is reduced: for an individual, by the capital dividends received on it, but only down to the loss less the taxable dividends; for a corporation, by the taxable dividends it deducted under section 112, the capital dividends and the life insurance capital dividends; except qualified dividends on a holding of 5% or less owned 365 days. Proven: never more than the loss, and an individual with no capital dividends keeps it all.
+A loss on a share is reduced: for an individual, by the capital dividends received on it, but only down to the loss less the taxable dividends; for a corporation, by the taxable dividends it deducted under section 112, the capital dividends and the life insurance capital dividends; except qualified dividends on a holding of 5% or less owned 365 days. The same for a partner's share of a partnership's loss on a share (112(3.1), without the small-holding exception, and for a trust partner by the dividends it designated to corporations, partnerships or trusts); and a loss on a share that is not capital property by all dividends (112(4)). Proven: never more than the loss, an individual with no capital dividends keeps it all, the small-holding exception never reaches a partner, and an individual's inventory share loss falls by all its dividends.
 
-**Lean:** [`Canteen.ITA.StopLoss.qualified`](../../Canteen/ITA/S112/StopLoss.lean#L55), [`Canteen.ITA.StopLoss.reduction`](../../Canteen/ITA/S112/StopLoss.lean#L74), [`Canteen.ITA.StopLoss.apply`](../../Canteen/ITA/S112/StopLoss.lean#L79), [`Canteen.ITA.StopLoss.reduction_le`](../../Canteen/ITA/S112/StopLoss.lean#L85), [`Canteen.ITA.StopLoss.individual_taxable_only`](../../Canteen/ITA/S112/StopLoss.lean#L96)
+**Lean:** [`Canteen.ITA.StopLoss.qualified`](../../Canteen/ITA/S112/StopLoss.lean#L79), [`Canteen.ITA.StopLoss.reduction`](../../Canteen/ITA/S112/StopLoss.lean#L110), [`Canteen.ITA.StopLoss.apply`](../../Canteen/ITA/S112/StopLoss.lean#L116), [`Canteen.ITA.StopLoss.reduction_le`](../../Canteen/ITA/S112/StopLoss.lean#L122), [`Canteen.ITA.StopLoss.individual_taxable_only`](../../Canteen/ITA/S112/StopLoss.lean#L133), [`Canteen.ITA.StopLoss.counted4`](../../Canteen/ITA/S112/StopLoss.lean#L87), [`Canteen.ITA.StopLoss.partner_not_excluded`](../../Canteen/ITA/S112/StopLoss.lean#L148), [`Canteen.ITA.StopLoss.inventory_individual`](../../Canteen/ITA/S112/StopLoss.lean#L152)
 
 ### R64. A distribution on winding-up
 

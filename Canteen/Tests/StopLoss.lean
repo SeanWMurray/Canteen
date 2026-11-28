@@ -1,7 +1,7 @@
 import Canteen.ITA.S112.StopLoss
 
 /-!
-# Tests: the stop-loss on shares (112(3), (3.01), (6.1))
+# Tests: the stop-loss on shares (112(3), (3.01), (3.1), (4), (6.1))
 
 Shares that cost $100,000, sold for $40,000: a $60,000 loss before 112(3). Constructed examples.
 -/
@@ -39,5 +39,21 @@ example : reduction { individual := false, held365 := true, dividends := [{ publ
   decide
 -- A gain is untouched.
 example : (apply corporation { sale with proceeds := 12000000 }).gain = 2000000 := by decide
+
+-- 112(3.1): a partner's share of the partnership's $60,000 loss, with $30,000 of capital dividends allocated to it:
+-- reduced to $30,000; 112(3.01) does not exclude them.
+example : reduction { individual := true, partnershipMember := true, held365 := true, dividends := [{ capitalDiv with smallHolding := true }] } sale.loss = 3000000 := by decide
+-- (3.1)(c): a trust partner: its $50,000 taxable dividend designated to a corporate beneficiary counts; kept by
+-- the trust or designated to an individual, it does not.
+example : reduction { individual := false, partnershipMember := true, trust := true, dividends := [{ amount := 5000000, kind := .taxable, designatedToNonIndividual := true }] } sale.loss = 5000000 := by decide
+example : reduction { individual := false, partnershipMember := true, trust := true, dividends := [{ amount := 5000000, kind := .taxable }] } sale.loss = 0 := by decide
+-- 112(4)(a): inventory shares of an individual: all $40,000 of taxable dividends reduce the loss, to $20,000.
+example : reduction { individual := true, capitalProperty := false, dividends := [{ amount := 4000000, kind := .taxable }] } sale.loss = 4000000 := by decide
+-- From a non-resident corporation: no reduction.
+example : reduction { individual := true, capitalProperty := false, payerResident := false, dividends := [{ amount := 4000000, kind := .taxable }] } sale.loss = 0 := by decide
+-- 112(4)(b): a partnership: all its dividends.
+example : reduction { individual := false, partnership := true, capitalProperty := false, dividends := [{ amount := 4000000, kind := .taxable }] } sale.loss = 4000000 := by decide
+-- 112(4)(c): a corporation: $20,000 deducted under 112 and $10,000 under 113 of a $50,000 dividend: $30,000.
+example : reduction { individual := false, capitalProperty := false, dividends := [{ amount := 5000000, kind := .taxable 2000000, deducted113 := 1000000 }] } sale.loss = 3000000 := by decide
 
 end Canteen.Tests.StopLoss
