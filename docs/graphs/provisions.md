@@ -125,8 +125,9 @@ flowchart BT
   v116["111(4) to (5.5) losses after a loss restriction event"]:::prov
   v117["100(2) to (5) disposing of a partnership interest"]:::prov
   v118["87(2), (2.1), (2.11), (11) what an amalgamated corporation inherits"]:::prov
-  v119["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v120["50(2) bad personal-use debts"]:::prov
+  v119["184(2) to (5) Part III tax on an excessive capital dividend election"]:::prov
+  v120["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v121["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -231,13 +232,14 @@ flowchart BT
   v32 --> v112
   v26 --> v115
   v41 --> v118
-  v19 --> v119
-  v20 --> v119
-  v32 --> v119
-  v80 --> v119
-  v71 --> v119
-  v81 --> v119
-  v73 --> v119
   v35 --> v119
+  v19 --> v120
+  v20 --> v120
+  v32 --> v120
+  v80 --> v120
+  v71 --> v120
+  v81 --> v120
+  v73 --> v120
+  v35 --> v120
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

@@ -22,8 +22,8 @@ The account is kept in half-cents, since the untaxed half of an odd number of ce
 For each disposition, the untaxed part of a gain is the gain less its taxable capital gain (so a
 gift of listed securities under 38(a.1)(i), taxed at nil, adds the whole gain), and likewise for
 losses. The (C) amounts, (b), (d) and the other paragraphs are given. The excess of an elected
-dividend over the account is subject to Part III tax (184(2)) unless the 184(3) election is made;
-neither is encoded.
+dividend over the account is subject to Part III tax (184(2)) unless the 184(3) election is made:
+`ExcessiveElection`.
 -/
 
 namespace Canteen.ITA.CapitalDividendAccount
@@ -67,7 +67,7 @@ def account (f : Facts) : HalfCents :=
 def capitalDividend (f : Facts) (dividend : Cents) : HalfCents :=
   if f.privateCorporation then min (2 * dividend) (account f) else 0
 
-/-- The excess of an elected dividend over the account, in half-cents (Part III tax, not encoded). -/
+/-- The excess of an elected dividend over the account, in half-cents (Part III tax: `ExcessiveElection`). -/
 def excessElection (f : Facts) (dividend : Cents) : HalfCents :=
   if f.privateCorporation then 2 * dividend - account f else 0
 

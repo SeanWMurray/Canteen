@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 151 statements:** 132 proven, 16 encoded, 3 not formalized.
+**Status of the 152 statements:** 133 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -151,16 +151,17 @@ graph TD
   n138["R109 · Losses after a loss restriction event"]:::proven
   n139["R110 · Disposing of a partnership interest"]:::proven
   n140["R111 · What an amalgamated corporation inherits"]:::proven
-  n141["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n142["R87 · The student loan interest credit"]:::proven
-  n143["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n144["R35 · An individual's year, to taxable income and tax"]:::proven
-  n145["R48 · The minimum tax"]:::proven
-  n146["R11 · The principal residence exemption"]:::proven
-  n147["R2 · Cost of the substituted property"]:::proven
-  n148["N1 · Inputs decided by other provisions"]:::notFormalized
-  n149["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n150["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n141["R112 · Part III tax on an excessive capital dividend election"]:::proven
+  n142["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n143["R87 · The student loan interest credit"]:::proven
+  n144["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n145["R35 · An individual's year, to taxable income and tax"]:::proven
+  n146["R48 · The minimum tax"]:::proven
+  n147["R11 · The principal residence exemption"]:::proven
+  n148["R2 · Cost of the substituted property"]:::proven
+  n149["N1 · Inputs decided by other provisions"]:::notFormalized
+  n150["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n151["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -305,59 +306,60 @@ graph TD
   n130 --> n139
   n66 --> n140
   n67 --> n140
-  n44 --> n141
-  n45 --> n141
-  n57 --> n141
   n60 --> n141
-  n77 --> n141
-  n78 --> n141
-  n80 --> n141
-  n101 --> n141
-  n102 --> n141
-  n103 --> n141
-  n44 --> n144
-  n45 --> n144
-  n53 --> n144
-  n55 --> n144
-  n56 --> n144
-  n58 --> n144
-  n73 --> n144
-  n74 --> n144
-  n75 --> n144
-  n76 --> n144
-  n81 --> n144
-  n82 --> n144
-  n83 --> n144
-  n84 --> n144
-  n85 --> n144
-  n87 --> n144
-  n88 --> n144
-  n89 --> n144
-  n90 --> n144
-  n91 --> n144
-  n92 --> n144
-  n93 --> n144
-  n94 --> n144
-  n97 --> n144
-  n100 --> n144
-  n142 --> n144
-  n143 --> n144
+  n44 --> n142
+  n45 --> n142
+  n57 --> n142
+  n60 --> n142
+  n77 --> n142
+  n78 --> n142
+  n80 --> n142
+  n101 --> n142
+  n102 --> n142
+  n103 --> n142
+  n44 --> n145
+  n45 --> n145
+  n53 --> n145
+  n55 --> n145
+  n56 --> n145
+  n58 --> n145
+  n73 --> n145
+  n74 --> n145
+  n75 --> n145
+  n76 --> n145
+  n81 --> n145
+  n82 --> n145
+  n83 --> n145
+  n84 --> n145
+  n85 --> n145
+  n87 --> n145
+  n88 --> n145
+  n89 --> n145
+  n90 --> n145
+  n91 --> n145
+  n92 --> n145
+  n93 --> n145
+  n94 --> n145
+  n97 --> n145
+  n100 --> n145
+  n143 --> n145
   n144 --> n145
-  n44 --> n146
-  n50 --> n146
-  n11 --> n147
-  n1 --> n148
-  n5 --> n148
-  n6 --> n148
-  n8 --> n148
-  n37 --> n148
-  n147 --> n148
-  n38 --> n148
-  n30 --> n149
-  n32 --> n150
-  n34 --> n150
-  n39 --> n150
-  n42 --> n150
+  n145 --> n146
+  n44 --> n147
+  n50 --> n147
+  n11 --> n148
+  n1 --> n149
+  n5 --> n149
+  n6 --> n149
+  n8 --> n149
+  n37 --> n149
+  n148 --> n149
+  n38 --> n149
+  n30 --> n150
+  n32 --> n151
+  n34 --> n151
+  n39 --> n151
+  n42 --> n151
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -515,16 +517,17 @@ graph TD
   n138["R109"]:::proven
   n139["R110"]:::proven
   n140["R111"]:::proven
-  n141["R70"]:::proven
-  n142["R87"]:::proven
-  n143["R94"]:::proven
-  n144["R35"]:::proven
-  n145["R48"]:::proven
-  n146["R11"]:::proven
-  n147["R2"]:::proven
-  n148["N1"]:::notFormalized
-  n149["N2"]:::notFormalized
-  n150["N4"]:::notFormalized
+  n141["R112"]:::proven
+  n142["R70"]:::proven
+  n143["R87"]:::proven
+  n144["R94"]:::proven
+  n145["R35"]:::proven
+  n146["R48"]:::proven
+  n147["R11"]:::proven
+  n148["R2"]:::proven
+  n149["N1"]:::notFormalized
+  n150["N2"]:::notFormalized
+  n151["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -749,68 +752,69 @@ graph TD
   n130 -.-> n139
   n66 --> n140
   n67 -.-> n140
-  n44 --> n141
-  n57 --> n141
-  n45 --> n141
-  n101 --> n141
-  n102 --> n141
-  n103 --> n141
-  n78 --> n141
-  n77 --> n141
-  n80 --> n141
-  n60 -.-> n141
-  n93 --> n144
-  n55 --> n144
-  n94 --> n144
-  n81 --> n144
-  n91 --> n144
-  n84 --> n144
-  n58 --> n144
-  n97 --> n144
-  n143 --> n144
-  n44 --> n144
-  n87 --> n144
-  n73 --> n144
-  n56 --> n144
-  n100 --> n144
-  n92 --> n144
-  n85 --> n144
-  n45 --> n144
-  n53 --> n144
-  n89 --> n144
-  n90 --> n144
-  n142 --> n144
-  n82 --> n144
-  n74 --> n144
-  n83 --> n144
-  n76 --> n144
-  n75 --> n144
-  n88 -.-> n144
+  n60 --> n141
+  n44 --> n142
+  n57 --> n142
+  n45 --> n142
+  n101 --> n142
+  n102 --> n142
+  n103 --> n142
+  n78 --> n142
+  n77 --> n142
+  n80 --> n142
+  n60 -.-> n142
+  n93 --> n145
   n55 --> n145
-  n144 --> n145
+  n94 --> n145
   n81 --> n145
   n91 --> n145
   n84 --> n145
   n58 --> n145
-  n45 --> n145
+  n97 --> n145
+  n144 --> n145
+  n44 --> n145
   n87 --> n145
   n73 --> n145
+  n56 --> n145
   n100 --> n145
-  n44 -.-> n146
-  n50 -.-> n146
-  n11 -.-> n147
-  n1 -.-> n148
-  n5 -.-> n148
-  n6 -.-> n148
-  n8 -.-> n148
-  n37 -.-> n148
-  n147 -.-> n148
-  n38 -.-> n148
-  n30 -.-> n149
-  n32 -.-> n150
-  n34 -.-> n150
-  n39 -.-> n150
-  n42 -.-> n150
+  n92 --> n145
+  n85 --> n145
+  n45 --> n145
+  n53 --> n145
+  n89 --> n145
+  n90 --> n145
+  n143 --> n145
+  n82 --> n145
+  n74 --> n145
+  n83 --> n145
+  n76 --> n145
+  n75 --> n145
+  n88 -.-> n145
+  n55 --> n146
+  n145 --> n146
+  n81 --> n146
+  n91 --> n146
+  n84 --> n146
+  n58 --> n146
+  n45 --> n146
+  n87 --> n146
+  n73 --> n146
+  n100 --> n146
+  n44 -.-> n147
+  n50 -.-> n147
+  n11 -.-> n148
+  n1 -.-> n149
+  n5 -.-> n149
+  n6 -.-> n149
+  n8 -.-> n149
+  n37 -.-> n149
+  n148 -.-> n149
+  n38 -.-> n149
+  n30 -.-> n150
+  n32 -.-> n151
+  n34 -.-> n151
+  n39 -.-> n151
+  n42 -.-> n151
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1957,6 +1961,14 @@ On disposing of a partnership interest, the gain includes any excess of the cost
 The new corporation takes inventory at the predecessors' values, each class of depreciable property at their capital cost and undepreciated capital cost, their reserves back into income, their capital dividend accounts (unless 83(2.1) would reach one), their refundable dividend tax on hand if private, and their losses; on a vertical amalgamation it continues the parent for losses, and the parent's shares and the subsidiary's property are treated as on an 88(1) winding-up. Proven: each class continues at its undepreciated capital cost, a tainted account is left out, a public corporation inherits no refundable tax, and the parent has no loss on the shares.
 
 **Lean:** [`Canteen.ITA.AmalgamationContinuity.inventoryCost`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L77), [`Canteen.ITA.AmalgamationContinuity.capitalCost`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L82), [`Canteen.ITA.AmalgamationContinuity.ucc`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L88), [`Canteen.ITA.AmalgamationContinuity.reservesIncluded`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L94), [`Canteen.ITA.AmalgamationContinuity.cda`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L97), [`Canteen.ITA.AmalgamationContinuity.eligibleRDTOH`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L100), [`Canteen.ITA.AmalgamationContinuity.nonEligibleRDTOH`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L103), [`Canteen.ITA.AmalgamationContinuity.nonCapitalLosses`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L106), [`Canteen.ITA.AmalgamationContinuity.verticalShareProceeds`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L113), [`Canteen.ITA.AmalgamationContinuity.verticalCosts`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L116), [`Canteen.ITA.AmalgamationContinuity.ucc_continues`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L134), [`Canteen.ITA.AmalgamationContinuity.tainted_excluded`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L138), [`Canteen.ITA.AmalgamationContinuity.public_no_rdtoh`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L143), [`Canteen.ITA.AmalgamationContinuity.vertical_no_loss`](../../Canteen/ITA/S87/AmalgamationContinuity.lean#L147)
+
+### R112. Part III tax on an excessive capital dividend election
+
+**Status:** proven · **Citation:** ITA 184(2) to (5) · **Uses:** R26
+
+A capital dividend elected beyond the capital dividend account bears Part III tax of 3/5 of the excess (184(2)), unless the corporation elects, with its shareholders' concurrence and within 30 months (or all concurring), to treat the excess as a separate taxable dividend, part of which it may elect on again (184(3) to (5)). Proven: a valid election removes the tax, there is none within the account, the separate dividends make up the excess, and for exempt shareholders only the time limit matters.
+
+**Lean:** [`Canteen.ITA.ExcessiveElection.Election.valid`](../../Canteen/ITA/S184/ExcessiveElection.lean#L50), [`Canteen.ITA.ExcessiveElection.tax`](../../Canteen/ITA/S184/ExcessiveElection.lean#L66), [`Canteen.ITA.ExcessiveElection.identifiedPart`](../../Canteen/ITA/S184/ExcessiveElection.lean#L69), [`Canteen.ITA.ExcessiveElection.identifiedCapital`](../../Canteen/ITA/S184/ExcessiveElection.lean#L74), [`Canteen.ITA.ExcessiveElection.taxablePart`](../../Canteen/ITA/S184/ExcessiveElection.lean#L80), [`Canteen.ITA.ExcessiveElection.portion`](../../Canteen/ITA/S184/ExcessiveElection.lean#L83), [`Canteen.ITA.ExcessiveElection.elected_no_tax`](../../Canteen/ITA/S184/ExcessiveElection.lean#L98), [`Canteen.ITA.ExcessiveElection.within_account`](../../Canteen/ITA/S184/ExcessiveElection.lean#L101), [`Canteen.ITA.ExcessiveElection.parts_sum`](../../Canteen/ITA/S184/ExcessiveElection.lean#L111), [`Canteen.ITA.ExcessiveElection.exempt_only_time`](../../Canteen/ITA/S184/ExcessiveElection.lean#L129)
 
 ### R70. A corporation's year, to taxable income and tax
 

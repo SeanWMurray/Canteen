@@ -110,6 +110,7 @@ import Canteen.ITA.S85.PartnershipToCorporation
 import Canteen.ITA.S111.LossRestriction
 import Canteen.ITA.S100.InterestDisposition
 import Canteen.ITA.S87.AmalgamationContinuity
+import Canteen.ITA.S184.ExcessiveElection
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1140,6 +1141,17 @@ def blueprint : Blueprint where
             ``AmalgamationContinuity.ucc_continues, ``AmalgamationContinuity.tainted_excluded,
             ``AmalgamationContinuity.public_no_rdtoh, ``AmalgamationContinuity.vertical_no_loss],
           uses := ["R32", "R33"] },
+        { id := "R112", kind := .law, title := "Part III tax on an excessive capital dividend election", citation := "ITA 184(2) to (5)"
+          statement := "A capital dividend elected beyond the capital dividend account bears Part III tax of 3/5 of the excess " ++
+            "(184(2)), unless the corporation elects, with its shareholders' concurrence and within 30 months (or all " ++
+            "concurring), to treat the excess as a separate taxable dividend, part of which it may elect on again (184(3) to " ++
+            "(5)). Proven: a valid election removes the tax, there is none within the account, the separate dividends make " ++
+            "up the excess, and for exempt shareholders only the time limit matters."
+          lean := [``ExcessiveElection.Election.valid, ``ExcessiveElection.tax, ``ExcessiveElection.identifiedPart,
+            ``ExcessiveElection.identifiedCapital, ``ExcessiveElection.taxablePart, ``ExcessiveElection.portion,
+            ``ExcessiveElection.elected_no_tax, ``ExcessiveElection.within_account, ``ExcessiveElection.parts_sum,
+            ``ExcessiveElection.exempt_only_time],
+          uses := ["R26"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

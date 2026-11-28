@@ -97,6 +97,7 @@ import Canteen.ITA.S85.PartnershipToCorporation
 import Canteen.ITA.S111.LossRestriction
 import Canteen.ITA.S100.InterestDisposition
 import Canteen.ITA.S87.AmalgamationContinuity
+import Canteen.ITA.S184.ExcessiveElection
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -309,6 +310,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S111.LossRestriction, "111(4) to (5.5) losses after a loss restriction event"),
    (`Canteen.ITA.S100.InterestDisposition, "100(2) to (5) disposing of a partnership interest"),
    (`Canteen.ITA.S87.AmalgamationContinuity, "87(2), (2.1), (2.11), (11) what an amalgamated corporation inherits"),
+   (`Canteen.ITA.S184.ExcessiveElection, "184(2) to (5) Part III tax on an excessive capital dividend election"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

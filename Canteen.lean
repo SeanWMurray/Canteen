@@ -139,6 +139,7 @@ import Canteen.ITA.S85.PartnershipToCorporation
 import Canteen.ITA.S111.LossRestriction
 import Canteen.ITA.S100.InterestDisposition
 import Canteen.ITA.S87.AmalgamationContinuity
+import Canteen.ITA.S184.ExcessiveElection
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -323,3 +324,4 @@ import Canteen.Tests.PartnershipToCorporation
 import Canteen.Tests.LossRestriction
 import Canteen.Tests.InterestDisposition
 import Canteen.Tests.AmalgamationContinuity
+import Canteen.Tests.ExcessiveElection
