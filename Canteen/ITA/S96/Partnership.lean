@@ -5,7 +5,7 @@ import Canteen.Core.Finding
 # Partnerships: 96(1) allocation, 53(1)(e) and 53(2)(c) cost adjustments, 40(3.1) and (3.12), 98(1)
 
 *Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-96-1-40-3.1-3.12.txt` and
-`statute/ITA-96-2.1-2.3.txt`; 98(1) in `statute/ITA-98-1-5-7.txt`):
+`statute/ITA-96-2.1-2.3.txt`; 98(1) in `statute/ITA-98-1-7.txt`):
 
 **96(1)** A member's income is computed as if the partnership were a separate person resident in Canada,
 its fiscal period its taxation year, each income, loss, taxable capital gain and allowable capital loss

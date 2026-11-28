@@ -1048,7 +1048,7 @@ def blueprint : Blueprint where
             ``Butterfly.specified_class_only, ``Butterfly.related_after, ``Butterfly.ten_percent,
             ``Butterfly.specified_corporation_prior, ``Butterfly.butterfly_not_caught],
           uses := ["R23"] },
-        { id := "R106", kind := .law, title := "A partnership that ceases to exist", citation := "ITA 98(2) to (5), (7)"
+        { id := "R106", kind := .law, title := "A partnership that ceases to exist", citation := "ITA 98(2) to (7)"
           statement := "When a Canadian partnership winds up, distributing undivided interests in the same percentage of every " ++
             "property by joint election (98(3)), or leaving one member to carry on the business alone within 3 months (98(5)), " ++
             "each member's proceeds for its interest are the greater of its adjusted cost base and its money plus its share of " ++
@@ -1056,13 +1056,14 @@ def blueprint : Blueprint where
             "capital properties within their unrealized gain; a depreciable property keeps its capital cost. Proven: no loss " ++
             "on the interest, the bumps never exceed the excess, no bump without capital property, no excess where money and " ++
             "cost amount cover the adjusted cost base, no gain to the partnership, no bump for a leasehold interest or option " ++
-            "on depreciable property (98(7)), and no 98(3) where 85(3) applies; otherwise property goes to a partner at value (98(2))."
+            "on depreciable property (98(7)), and no 98(3) where 85(3) applies; otherwise property goes to a partner at value (98(2)). " ++
+            "A new partnership of only the old members, holding all the old property, continues it (98(6)); a newcomer breaks it."
           lean := [``PartnershipWindUp.applies, ``PartnershipWindUp.Member.proceeds, ``PartnershipWindUp.Member.bumps,
             ``PartnershipWindUp.Member.costs, ``PartnershipWindUp.Member.capitalCost, ``PartnershipWindUp.threeMonthsAfter,
             ``PartnershipWindUp.acb_le_proceeds, ``PartnershipWindUp.bumps_le_excess, ``PartnershipWindUp.no_capital_no_bump,
             ``PartnershipWindUp.no_excess, ``PartnershipWindUp.partnership_no_gain, ``PartnershipWindUp.not_with_85_3,
             ``PartnershipWindUp.Member.costs98_2, ``PartnershipWindUp.gain98_2, ``PartnershipWindUp.leasehold_no_bump,
-            ``PartnershipWindUp.at_value],
+            ``PartnershipWindUp.at_value, ``PartnershipWindUp.Continuation.continues, ``PartnershipWindUp.newcomer],
           uses := ["R101"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

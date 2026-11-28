@@ -3,9 +3,9 @@ import Canteen.Core.Finding
 import Canteen.Core.Date
 
 /-!
-# Subsections 98(2) to (5) and (7): a partnership that ceases to exist
+# Subsections 98(2) to (7): a partnership that ceases to exist
 
-*Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-98-1-5-7.txt`):
+*Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-98-1-7.txt`):
 
 **98(3)** Where a Canadian partnership has ceased to exist and all its property has been distributed to
 its members so that each has the same percentage of undivided interest in each property, and they
@@ -25,7 +25,10 @@ each property at its cost amount.
 **98(4)** Not where 98(5) or 85(3) applies. **98(2)** Otherwise (subject to 98(3), (5) and 85(3)), property a
 partnership disposes of to a member is disposed of at its fair market value, and the member acquires
 it at that value. **98(7)** For (3)(c) and (5)(c), a leasehold interest in, or an option to acquire,
-depreciable property is depreciable property.
+depreciable property is depreciable property. **98(6)** Where a Canadian partnership has ceased to
+exist and, at or before then, all its property was transferred to another Canadian partnership whose only
+members were members of the first, the new partnership is a continuation of the first, and each
+member's interest in it a continuation of its interest in the first.
 
 **98(5)** The same where, within 3 months, one member (the proprietor) carries on the partnership's
 business alone and uses property it received for its interest: (a) the proceeds are the greater of
@@ -41,7 +44,7 @@ Designations are applied in the order the properties are listed, each capped by 
 what remains of the excess ((c)(ii)). Values in cents are shared by the percentage rounded down.
 Whether the partnership is a Canadian partnership, has ceased to exist, and whether 85(3) applies are
 facts; the 3 months end on the same day three months later (or the last day of a shorter month). Under 98(2), the value immediately after the distribution is taken as the value at the time. 98(1)
-is in `Partnership`; 98(6) (a continuing partnership) is not encoded.
+is in `Partnership`. For 98(6), members are named, and the same name is the same person.
 -/
 
 namespace Canteen.ITA.PartnershipWindUp
@@ -197,6 +200,23 @@ def explain (f : Facts) : Finding :=
           if cca > 0 then cite f ++ "(b), (e)" else cite f ++ "(b)"⟩)
     ⟨true, steps ++ [⟨"The partnership disposes of each property at its cost amount.", cite f ++ "(f)"⟩], []⟩
 
+/-! ## 98(6): a new partnership continuing the old -/
+
+structure Continuation where
+  /-- The predecessor is a Canadian partnership that ceased to exist after 1971. -/
+  predecessorCeased : Bool
+  /-- At or before then, all its property was transferred to the new partnership. -/
+  allPropertyTransferred : Bool
+  /-- The new partnership is a Canadian partnership. -/
+  newCanadian : Bool
+  predecessorMembers : List String
+  newMembers : List String
+  deriving Repr, DecidableEq, Inhabited
+
+/-- 98(6): the new partnership, and each interest in it, continue the predecessor's. -/
+def Continuation.continues (c : Continuation) : Bool :=
+  c.predecessorCeased && c.allPropertyTransferred && c.newCanadian && c.newMembers.all c.predecessorMembers.contains
+
 /-! ## Truths -/
 
 /-- (a): never a loss on the partnership interest. -/
@@ -245,6 +265,14 @@ theorem leasehold_no_bump (m : Member) (p : Property) (ds : List Cents) (left : 
 /-- 98(2): at value, the members' costs are their shares of the value, and the partnership's gain is the
 value over cost amount. -/
 theorem at_value (m : Member) (p : Property) : m.costs98_2 [p] = [m.share p.valueAfter] := rfl
+
+/-- 98(6): a newcomer among the members means no continuation. -/
+theorem newcomer (c : Continuation) (x : String) (hx : x ∈ c.newMembers) (h : c.predecessorMembers.contains x = false) :
+    c.continues = false := by
+  unfold Continuation.continues
+  have : c.newMembers.all c.predecessorMembers.contains = false := by
+    rw [List.all_eq_false]; exact ⟨x, hx, by rw [h]; decide⟩
+  simp [this]
 
 /-- 98(4): never 98(3) where 85(3) applies. -/
 theorem not_with_85_3 (f : Facts) (h : f.section85_3 = true) : undividedInterests f = false := by

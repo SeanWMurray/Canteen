@@ -65,4 +65,12 @@ example : gain98_2 land = 30000000 ∧ a.costs98_2 [land] = [25000000] := by dec
 -- 98(7): a leasehold interest in depreciable property takes none of the excess.
 example : a.costs [{ land with leaseholdOrOption := true }, building, inventory] = [10000000, 5000000, 5000000] := by decide
 
+-- 98(6): A and B move everything into a new Canadian partnership of A and B: a continuation; with C joining, not.
+def cont : Continuation :=
+  { predecessorCeased := true, allPropertyTransferred := true, newCanadian := true, predecessorMembers := ["A", "B"], newMembers := ["A", "B"] }
+example : cont.continues = true ∧ ({ cont with newMembers := ["A", "B", "C"] } : Continuation).continues = false := by decide
+-- Only A carries on in the new partnership: still a continuation (its only members were members of the old).
+example : ({ cont with newMembers := ["A"] } : Continuation).continues = true := by decide
+example : ({ cont with allPropertyTransferred := false } : Continuation).continues = false := by decide
+
 end Canteen.Tests.PartnershipWindUp
