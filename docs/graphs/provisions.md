@@ -119,8 +119,9 @@ flowchart BT
   v110["100(1) a partnership interest sold to an exempt or non-resident person"]:::prov
   v111["55(5)(a)-(e) safe income, and who is related for section 55"]:::prov
   v112["55(3)(b), (3.1)-(3.5), (6) butterfly reorganizations"]:::prov
-  v113["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v114["50(2) bad personal-use debts"]:::prov
+  v113["98(3), (4), (5) a partnership that ceases to exist"]:::prov
+  v114["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v115["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -223,13 +224,13 @@ flowchart BT
   v26 --> v109
   v32 --> v111
   v32 --> v112
-  v19 --> v113
-  v20 --> v113
-  v32 --> v113
-  v80 --> v113
-  v71 --> v113
-  v81 --> v113
-  v73 --> v113
-  v35 --> v113
+  v19 --> v114
+  v20 --> v114
+  v32 --> v114
+  v80 --> v114
+  v71 --> v114
+  v81 --> v114
+  v73 --> v114
+  v35 --> v114
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

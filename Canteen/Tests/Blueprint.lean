@@ -203,6 +203,7 @@ R102: proven
 R103: proven
 R104: proven
 R105: proven
+R106: proven
 R70: proven
 R87: proven
 R94: proven
