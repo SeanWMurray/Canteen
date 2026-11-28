@@ -1014,6 +1014,19 @@ def blueprint : Blueprint where
             "capital property."
           lean := [``PartnershipInterestSale.applies, ``PartnershipInterestSale.taxableGain, ``PartnershipInterestSale.half_le,
             ``PartnershipInterestSale.le_gain, ``PartnershipInterestSale.all_capital] },
+        { id := "R104", kind := .law, title := "Safe income, and who is related for section 55", citation := "ITA 55(5)(a) to (e); 55(2.1)(c)"
+          statement := "Safe income is the income earned or realized after 1971 and before the safe-income determination time " ++
+            "that could reasonably be considered to contribute to the gain on the share: income plus untaxed capital gains " ++
+            "while public (55(5)(b)), income without 113 deductions in the capital dividend account while private ((c)), and " ++
+            "the lesser of tax-free surplus and value for a foreign affiliate ((d)); expected income is not income ((a)). " ++
+            "For section 55, siblings, trusts and 251(3) are read differently ((e)). Proven: nothing after the determination " ++
+            "time or before 1972, a foreign affiliate never above its shares' value, a private corporation's untaxed gains " ++
+            "left out, a share's portion never above what was earned, and the relationships of (e)."
+          lean := [``SafeIncome.Period.earned, ``SafeIncome.Period.safeIncome, ``SafeIncome.total, ``SafeIncome.withSafeIncome,
+            ``SafeIncome.Relationship.related, ``SafeIncome.after_determination_time, ``SafeIncome.before_1972,
+            ``SafeIncome.foreign_le_value, ``SafeIncome.private_untaxed_gains, ``SafeIncome.private_le, ``SafeIncome.safeIncome_le,
+            ``SafeIncome.siblings_not_related, ``SafeIncome.trust_not_related, ``SafeIncome.withSafeIncome_safeIncome],
+          uses := ["R23"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

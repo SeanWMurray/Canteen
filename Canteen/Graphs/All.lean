@@ -89,6 +89,7 @@ import Canteen.ITA.S122_5.GstCredit
 import Canteen.ITA.S96.Partnership
 import Canteen.ITA.S96.TransferToPartnership
 import Canteen.ITA.S100.PartnershipInterestSale
+import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -293,6 +294,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S96.Partnership, "96(1), 53(1)(e), 53(2)(c), 40(3.1) partnerships"),
    (`Canteen.ITA.S96.TransferToPartnership, "97(2) transferring property to a partnership"),
    (`Canteen.ITA.S100.PartnershipInterestSale, "100(1) a partnership interest sold to an exempt or non-resident person"),
+   (`Canteen.ITA.S55.SafeIncome, "55(5)(a)-(e) safe income, and who is related for section 55"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
@@ -385,6 +387,7 @@ def actMindmap : String := Id.run do
     (2, "s. 54"), (3, "superficial loss"), (3, "principal residence"), (3, "personal-use property"),
     (3, "listed personal property"),
     (2, "s. 55"), (3, "55(2), (2.1): dividends over safe income"), (3, "55(3): related parties, butterflies"),
+    (3, "55(5)(a)-(e): safe income, relationships"),
     (2, "ss. 67.2, 67.3"), (3, "vehicle interest and lease limits"),
     (2, "s. 67.1"), (3, "67.1(1): 50% of food and entertainment"), (3, "67.1(2): the exceptions"), (3, "67.1(3): conference fees"),
     (2, "s. 69"), (3, "69(1): not at arm's length, gifts"),
