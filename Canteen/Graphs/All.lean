@@ -93,6 +93,7 @@ import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S98.PartnershipWindUp
 import Canteen.ITA.S98.ResidualInterest
+import Canteen.ITA.S85.PartnershipToCorporation
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -301,6 +302,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S55.Butterfly, "55(3)(b), (3.1)-(3.5), (6) butterfly reorganizations"),
    (`Canteen.ITA.S98.PartnershipWindUp, "98(2) to (7) a partnership that ceases to exist"),
    (`Canteen.ITA.S98.ResidualInterest, "98.1 a residual interest in a partnership"),
+   (`Canteen.ITA.S85.PartnershipToCorporation, "85(2), (3) a partnership's property to a corporation, and the wind-up"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
@@ -407,7 +409,7 @@ def actMindmap : String := Id.run do
     (2, "s. 83"), (3, "83(2): capital dividends"),
     (2, "s. 84"), (3, "84(1): paid-up capital increased"), (3, "84(2): distributions on winding-up"), (3, "84(3): redemptions, the deemed dividend"), (3, "84(4), (4.1): returns of capital"),
     (2, "s. 84.1"), (3, "84.1(1): paid-up capital, and the deemed dividend"), (3, "84.1(2): hard cost, arm's length"),
-    (2, "s. 85"), (3, "85(1): the elected amount, and the cost of the consideration"), (3, "85(2.1): paid-up capital"),
+    (2, "s. 85"), (3, "85(1): the elected amount, and the cost of the consideration"), (3, "85(2.1): paid-up capital"), (3, "85(2), (3): from a partnership, and its wind-up"),
     (2, "s. 86"), (3, "86(1): share exchange in a reorganization"), (3, "86(2): benefit to a related person"),
     (2, "s. 87"), (3, "87(1): amalgamation"), (3, "87(2)(e): cost of capital property"), (3, "87(4): shareholders"),
     (2, "s. 88"), (3, "88(1): winding up a subsidiary"), (3, "88(1)(c), (d): the bump"),

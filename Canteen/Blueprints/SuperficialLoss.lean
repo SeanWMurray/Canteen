@@ -106,6 +106,7 @@ import Canteen.ITA.S96.TransferToPartnership
 import Canteen.ITA.S100.PartnershipInterestSale
 import Canteen.ITA.S98.PartnershipWindUp
 import Canteen.ITA.S98.ResidualInterest
+import Canteen.ITA.S85.PartnershipToCorporation
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1076,6 +1077,20 @@ def blueprint : Blueprint where
             ``ResidualInterest.continuation, ``ResidualInterest.not_before_period_end, ``ResidualInterest.continues,
             ``ResidualInterest.not_member],
           uses := ["R101"] },
+        { id := "R108", kind := .law, title := "A partnership's property to a corporation, and the wind-up after", citation := "ITA 85(2), (3)"
+          statement := "A partnership may roll eligible property into a taxable Canadian corporation for shares, as under 85(1), " ++
+            "if the corporation and all the partners elect (85(2)). Wound up within 60 days holding only money and the " ++
+            "consideration, each partner takes other property at value and the shares at its interest's adjusted cost base " ++
+            "less that property, preferred first (capped at value where it also takes common), and its proceeds are their " ++
+            "total cost plus money (85(3)). Proven: no rollover of a foreign partnership's real property, preferred shares " ++
+            "within value where common are taken too, no gain or loss where common shares absorb the cost, and shares at " ++
+            "nil where money and property exceed it."
+          lean := [``PartnershipToCorporation.eligible, ``PartnershipToCorporation.applies, ``PartnershipToCorporation.proceeds,
+            ``PartnershipToCorporation.WindUp.applies, ``PartnershipToCorporation.Member.preferredCost,
+            ``PartnershipToCorporation.Member.commonCost, ``PartnershipToCorporation.Member.proceeds,
+            ``PartnershipToCorporation.foreign_real_property, ``PartnershipToCorporation.preferred_le_value,
+            ``PartnershipToCorporation.no_gain, ``PartnershipToCorporation.shares_nil],
+          uses := ["R17"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

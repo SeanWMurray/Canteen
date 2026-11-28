@@ -134,6 +134,7 @@ Canteen/
     S46/PersonalUse.lean       46: personal-use property, the $1,000 rule
     S45/ChangeInUse.lean       45(1) to (4): change in use, and the 45(2) and (3) elections
     S85/TransferToCorporation.lean   85(1), (2.1): the section 85 rollover, and paid-up capital
+    S85/PartnershipToCorporation.lean   85(2), (3): a partnership's property to a corporation, and the wind-up
     S84_1/SurplusStripping.lean   84.1: shares sold to a non-arm's length corporation; the deemed dividend
     S110_1/CorporateDonations.lean   110.1(1)(a): a corporation's charitable gifts
     S111/NonCapitalLoss.lean   111(1)(a), (3), (8): non-capital losses, and their deduction oldest first
