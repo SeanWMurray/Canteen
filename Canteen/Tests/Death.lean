@@ -55,4 +55,15 @@ example (as : List SuperficialLoss.Acquisition) :
   "2. Therefore subsection 70(6) does not apply. [ITA 70(6)]\n" ++
   "3. So the cottage is deemed disposed of immediately before death for its fair market value, $800,000.00, and acquired at that cost. [ITA 70(5)(a), (b)]"
 
+-- 70(5)(c): a rental building (capital cost $300,000, undepreciated $180,000) left to a child, worth $250,000: the
+-- child's capital cost stays $300,000, with $50,000 deemed already allowed (recapture is preserved).
+def building : Property := { description := "the rental building", fairMarketValue := 25000000, adjustedCostBase := 30000000, recipient := .other "child", capitalCost := some 30000000, prescribedClassAmount := some 18000000 }
+example : recipientCapitalCost (q building) = some (30000000, 5000000) := by decide
+-- (6)(e): to the spouse, at $180,000 under (6)(d)(i): capital cost $300,000, $120,000 deemed allowed.
+example : recipientCapitalCost (q { building with recipient := .spouse true }) = some (30000000, 12000000) := by decide
+-- (5)(d): 13(21.1) redetermines the deceased's proceeds of the land to $90,000: the child's land costs $90,000.
+example : recipientCost (q { cottage with redetermined := some 9000000 }) = 9000000 := by decide
+-- (6)(d.1): a partnership interest rolled to the spouse is not disposed of at death.
+example : terminalDispositions true [{ shares with recipient := .spouse true, partnershipInterest := true }] = [] := by decide
+
 end Canteen.Tests.Death

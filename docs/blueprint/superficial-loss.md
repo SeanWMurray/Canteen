@@ -1250,11 +1250,11 @@ Capital property of an individual transferred to a spouse or common-law partner,
 
 ### R14. Death
 
-**Status:** proven · **Citation:** ITA 70(5), (6), (6.2) · **Uses:** R8, Pc
+**Status:** proven · **Citation:** ITA 70(5)(a) to (d), (6), (6.2) · **Uses:** R8, Pc
 
-On death, each capital property is deemed disposed of at fair market value (70(5)); property passing to a resident spouse or a qualifying spousal trust, vested within 36 months, rolls over at its adjusted cost base (70(6)), unless the representative elects out (70(6.2)). The deemed disposition is excepted from the superficial loss definition by its paragraph (c).
+On death, each capital property is deemed disposed of at fair market value (70(5)); property passing to a resident spouse or a qualifying spousal trust, vested within 36 months, rolls over at its adjusted cost base (70(6)), unless the representative elects out (70(6.2)). Depreciable property keeps the deceased's capital cost, the difference deemed allowance already taken (70(5)(c), (6)(e)); proceeds redetermined under 13(21.1) set the cost (70(5)(d)); a partnership interest rolled to the spouse is not disposed of (70(6)(d.1)). The deemed disposition is excepted from the superficial loss definition by its paragraph (c).
 
-**Lean:** [`Canteen.ITA.Death.rollover`](../../Canteen/ITA/S70/Death.lean#L71), [`Canteen.ITA.Death.proceeds`](../../Canteen/ITA/S70/Death.lean#L88), [`Canteen.ITA.Death.terminalDispositions`](../../Canteen/ITA/S70/Death.lean#L100), [`Canteen.ITA.Death.rollover_no_gain`](../../Canteen/ITA/S70/Death.lean#L138), [`Canteen.ITA.Death.to_child_at_fair_market_value`](../../Canteen/ITA/S70/Death.lean#L132), [`Canteen.ITA.Death.slDisposition`](../../Canteen/ITA/S70/Death.lean#L104)
+**Lean:** [`Canteen.ITA.Death.rollover`](../../Canteen/ITA/S70/Death.lean#L83), [`Canteen.ITA.Death.proceeds`](../../Canteen/ITA/S70/Death.lean#L100), [`Canteen.ITA.Death.terminalDispositions`](../../Canteen/ITA/S70/Death.lean#L120), [`Canteen.ITA.Death.rollover_no_gain`](../../Canteen/ITA/S70/Death.lean#L158), [`Canteen.ITA.Death.to_child_at_fair_market_value`](../../Canteen/ITA/S70/Death.lean#L152), [`Canteen.ITA.Death.slDisposition`](../../Canteen/ITA/S70/Death.lean#L124), [`Canteen.ITA.Death.recipientCapitalCost`](../../Canteen/ITA/S70/Death.lean#L108), [`Canteen.ITA.Death.disposedOf`](../../Canteen/ITA/S70/Death.lean#L113), [`Canteen.ITA.Death.capital_cost_kept`](../../Canteen/ITA/S70/Death.lean#L170), [`Canteen.ITA.Death.partnership_not_disposed`](../../Canteen/ITA/S70/Death.lean#L180)
 
 ### R15. Attribution of capital gains to the transferor
 

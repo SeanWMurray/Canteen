@@ -24,7 +24,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S40/PrincipalResidence.lean`: 40(2)(b) and 54 "principal residence"
 - `S69/NonArmsLength.lean`: subsection 69(1)
 - `S73/SpousalRollover.lean`: subsections 73(1) and (1.01)
-- `S70/Death.lean`: subsections 70(5), (6) and (6.2)
+- `S70/Death.lean`: subsections 70(5), (6) and (6.2), with 70(5)(c), (d) and 70(6)(d.1), (e)
 - `S74/Attribution.lean`: subsection 74.2(1), and 74.5(1) and (3)
 - `S45/ChangeInUse.lean`: subsections 45(1) to (4)
 - `S85/TransferToCorporation.lean`: subsections 85(1), (1.1) and (2.1)

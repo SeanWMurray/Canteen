@@ -82,7 +82,7 @@ Canteen/
     S111/NetCapitalLoss.lean   111(8), (1)(b), (1.1): net capital losses, and taxable income
     S69/NonArmsLength.lean     69(1): transfers not at arm's length, and gifts
     S73/SpousalRollover.lean   73(1), (1.01): the spousal rollover, displacing 69(1)
-    S70/Death.lean             70(5), (6), (6.2): deemed disposition on death, and the spousal rollover
+    S70/Death.lean             70(5), (6), (6.2): deemed disposition on death, the spousal rollover, depreciable property
     S74/Attribution.lean       74.2(1), 74.5(1), (3): capital gains attributed back to the transferor
     S74/IncomeAttribution.lean   74.1(1) to (3), 74.5(2), (3)(a): income attributed back to the transferor or lender
     S74/CorporateAttribution.lean   74.4(2): corporate attribution, at the prescribed rate

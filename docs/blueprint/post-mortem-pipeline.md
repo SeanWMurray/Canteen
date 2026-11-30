@@ -131,7 +131,7 @@ flowchart TD
 
 Capital property is deemed disposed of at fair market value immediately before death, and acquired at that cost by whoever receives it.
 
-**Lean:** [`Canteen.ITA.Death.proceeds`](../../Canteen/ITA/S70/Death.lean#L88), [`Canteen.ITA.Death.recipientCost`](../../Canteen/ITA/S70/Death.lean#L93), [`Canteen.ITA.Death.disposition`](../../Canteen/ITA/S70/Death.lean#L96)
+**Lean:** [`Canteen.ITA.Death.proceeds`](../../Canteen/ITA/S70/Death.lean#L100), [`Canteen.ITA.Death.recipientCost`](../../Canteen/ITA/S70/Death.lean#L105), [`Canteen.ITA.Death.disposition`](../../Canteen/ITA/S70/Death.lean#L116)
 
 ### L2. Shares sold to a non-arm's length corporation
 

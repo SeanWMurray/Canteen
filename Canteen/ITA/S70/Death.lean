@@ -4,7 +4,7 @@ import Canteen.ITA.S38.CapitalGains
 /-!
 # Subsections 70(5) and (6): death
 
-*Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-70-5-6.txt`):
+*Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-70-5-6.txt` and `statute/ITA-70-5-c-d-6-d-e.txt`):
 
 > **70(5)** Where in a taxation year a taxpayer dies, (a) the taxpayer shall be deemed to have,
 > immediately before the taxpayer's death, disposed of each capital property … and received
@@ -25,9 +25,15 @@ import Canteen.ITA.S38.CapitalGains
 > of capital cost and cost amount] and (ii) in any other case, its adjusted cost base …, and the
 > spouse … or trust … shall be deemed to have acquired the property … at a cost equal to those proceeds.
 
-70(6.2) lets the legal representative elect that 70(6) not apply to a property (a fact here).
-Not encoded: 70(5)(c), (d), 70(6)(d.1), (e) (depreciable property and partnership interests
-beyond the proceeds amount), and the Minister's extension of the 36-month period.
+**70(5)(c)** For depreciable property of a prescribed class whose capital cost to the deceased exceeds the
+recipient's cost, the recipient's capital cost is the deceased's, and the excess is deemed capital cost allowance
+already allowed; **(d)** where 13(21.1) redetermines the deceased's proceeds (a building sold with land, say), the
+same for depreciable property against the redetermined amount, and land costs the redetermined proceeds.
+**70(6)(d.1)** A partnership interest rolled to the spouse or trust is not disposed of; the spouse or trust takes
+the deceased's cost and its adjustments. **(6)(e)** 70(5)(c) applies to depreciable property rolled under (6)(d).
+
+70(6.2) lets the legal representative elect that 70(6) not apply to a property (a fact here). The 13(21.1)
+redetermined proceeds are given. Not encoded: the Minister's extension of the 36-month period.
 -/
 
 namespace Canteen.ITA.Death
@@ -55,6 +61,12 @@ structure Property where
   electedOut : Bool := false
   /-- (6)(d)(i): for depreciable property of a prescribed class, the lesser of capital cost and cost amount. -/
   prescribedClassAmount : Option Cents := none
+  /-- (5)(c), (6)(e): for depreciable property of a prescribed class, the deceased's capital cost. -/
+  capitalCost : Option Cents := none
+  /-- (5)(d): the deceased's proceeds as redetermined under 13(21.1), if they are. -/
+  redetermined : Option Cents := none
+  /-- (6)(d.1): an interest in a partnership (not one 100(3) applies to). -/
+  partnershipInterest : Bool := false
   deriving Repr, DecidableEq, Inhabited
 
 /-- The deceased and one property. -/
@@ -88,10 +100,18 @@ statute rollover (q : Query) named "subsection 70(6)" cites "ITA 70(6)"
 /-- The deceased's proceeds: 70(6)(d) where 70(6) applies, otherwise fair market value (70(5)(a)). -/
 def proceeds (q : Query) : Cents :=
   if rollover.holds q then q.property.prescribedClassAmount.getD q.property.adjustedCostBase
-  else q.property.fairMarketValue
+  else q.property.redetermined.getD q.property.fairMarketValue
 
 /-- The recipient's cost: equal to the deceased's proceeds (70(5)(b), 70(6)(d)). -/
 def recipientCost (q : Query) : Cents := proceeds q
+
+/-- 70(5)(c), (d)(i), (6)(e): for depreciable property, the recipient's capital cost and the capital cost allowance
+deemed already allowed. -/
+def recipientCapitalCost (q : Query) : Option (Cents × Cents) :=
+  q.property.capitalCost.map fun cc => if recipientCost q < cc then (cc, cc - recipientCost q) else (recipientCost q, 0)
+
+/-- 70(6)(d.1): a partnership interest rolled to the spouse or trust is not disposed of. -/
+def disposedOf (q : Query) : Bool := !(rollover.holds q && q.property.partnershipInterest)
 
 /-- The deemed disposition, for the terminal year's capital gains computation. -/
 def disposition (q : Query) : CapitalGains.Disposition :=
@@ -99,7 +119,7 @@ def disposition (q : Query) : CapitalGains.Disposition :=
 
 /-- Every capital property of the deceased, as the terminal year's deemed dispositions. -/
 def terminalDispositions (residentBeforeDeath : Bool) (ps : List Property) : List CapitalGains.Disposition :=
-  ps.map fun p => disposition ⟨residentBeforeDeath, p⟩
+  (ps.filter fun p => disposedOf ⟨residentBeforeDeath, p⟩).map fun p => disposition ⟨residentBeforeDeath, p⟩
 
 /-- The deemed disposition, for the superficial loss definition: deemed by section 70, so excepted
 by its paragraph (c). -/
@@ -130,10 +150,10 @@ def rule : Rule Query where
 /-! ## Truths about death -/
 
 /-- Property left to a child is deemed disposed of at fair market value: the growth is taxed. -/
-theorem to_child_at_fair_market_value (b : Bool) (p : Property) (h : ∃ w, p.recipient = .other w) :
+theorem to_child_at_fair_market_value (b : Bool) (p : Property) (h : ∃ w, p.recipient = .other w) (hr : p.redetermined = none) :
     proceeds ⟨b, p⟩ = p.fairMarketValue := by
   obtain ⟨w, hw⟩ := h
-  simp [proceeds, rollover, toSpouseOrTrust, hw]
+  simp [proceeds, rollover, toSpouseOrTrust, hw, hr]
 
 /-- Property rolled to the spouse (other than prescribed depreciable property) has no gain or loss. -/
 theorem rollover_no_gain (q : Query) (h : rollover.holds q = true) (hd : q.property.prescribedClassAmount = none) :
@@ -143,5 +163,22 @@ theorem rollover_no_gain (q : Query) (h : rollover.holds q = true) (hd : q.prope
 
 /-- The recipient's cost always equals the deceased's proceeds. -/
 theorem cost_eq_proceeds (q : Query) : recipientCost q = proceeds q := rfl
+
+private theorem kept1 (c r : Nat) (h : r < c) : c = r + (c - r) := by omega
+private theorem kept2 (c r : Nat) (h : ¬ r < c) : c ≤ r := by omega
+
+/-- 70(5)(c), (6)(e): the recipient never takes a capital cost below the deceased's; the difference is allowance
+already taken, so recapture is preserved. -/
+theorem capital_cost_kept (q : Query) (cc : Cents) (h : q.property.capitalCost = some cc) :
+    ∃ x y, recipientCapitalCost q = some (x, y) ∧ cc ≤ x ∧ x = recipientCost q + y := by
+  unfold recipientCapitalCost; rw [h]
+  simp only [Option.map_some]
+  split
+  · rename_i hl; exact ⟨cc, cc - recipientCost q, rfl, Nat.le_refl _, kept1 _ _ hl⟩
+  · rename_i hl; exact ⟨recipientCost q, 0, rfl, kept2 _ _ hl, (Nat.add_zero _).symm⟩
+
+/-- 70(6)(d.1): a rolled partnership interest is left out of the terminal dispositions. -/
+theorem partnership_not_disposed (q : Query) (h : rollover.holds q = true) (hp : q.property.partnershipInterest = true) :
+    disposedOf q = false := by simp [disposedOf, h, hp]
 
 end Canteen.ITA.Death

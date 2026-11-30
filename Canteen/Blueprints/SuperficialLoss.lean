@@ -374,13 +374,16 @@ def blueprint : Blueprint where
             "unless the individual elects out; then 69(1) governs. Proven: no gain, and the cost carries over."
           lean := [``SpousalRollover.rollover, ``SpousalRollover.proceeds, ``SpousalRollover.transfereeCost,
             ``SpousalRollover.no_gain_on_rollover, ``SpousalRollover.elect_out], uses := ["R12"] },
-        { id := "R14", kind := .law, title := "Death", citation := "ITA 70(5), (6), (6.2)"
+        { id := "R14", kind := .law, title := "Death", citation := "ITA 70(5)(a) to (d), (6), (6.2)"
           statement := "On death, each capital property is deemed disposed of at fair market value (70(5)); property passing " ++
             "to a resident spouse or a qualifying spousal trust, vested within 36 months, rolls over at its adjusted cost " ++
-            "base (70(6)), unless the representative elects out (70(6.2)). The deemed disposition is excepted from the " ++
-            "superficial loss definition by its paragraph (c)."
+            "base (70(6)), unless the representative elects out (70(6.2)). Depreciable property keeps the deceased's " ++
+            "capital cost, the difference deemed allowance already taken (70(5)(c), (6)(e)); proceeds redetermined under " ++
+            "13(21.1) set the cost (70(5)(d)); a partnership interest rolled to the spouse is not disposed of (70(6)(d.1)). " ++
+            "The deemed disposition is excepted from the superficial loss definition by its paragraph (c)."
           lean := [``Death.rollover, ``Death.proceeds, ``Death.terminalDispositions, ``Death.rollover_no_gain,
-            ``Death.to_child_at_fair_market_value, ``Death.slDisposition], uses := ["R8", "Pc"] },
+            ``Death.to_child_at_fair_market_value, ``Death.slDisposition, ``Death.recipientCapitalCost, ``Death.disposedOf,
+            ``Death.capital_cost_kept, ``Death.partnership_not_disposed], uses := ["R8", "Pc"] },
         { id := "R15", kind := .law, title := "Attribution of capital gains to the transferor", citation := "ITA 74.2(1); 74.5(1), (3)"
           statement := "After property is lent or transferred to a spouse or common-law partner, the net taxable capital " ++
             "gains (or allowable capital losses) on the spouse's dispositions of it in the attribution period are the " ++
