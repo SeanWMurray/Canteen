@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 163 statements:** 144 proven, 16 encoded, 3 not formalized.
+**Status of the 164 statements:** 145 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -163,16 +163,17 @@ graph TD
   n150["R121 · Change of use, mixed use and non-arm's length transfers of depreciable property"]:::proven
   n151["R122 · Replacing depreciable property, and when an involuntary disposition happens"]:::proven
   n152["R123 · The eligible amount of a gift, and split receipting"]:::proven
-  n153["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n154["R87 · The student loan interest credit"]:::proven
-  n155["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n156["R35 · An individual's year, to taxable income and tax"]:::proven
-  n157["R48 · The minimum tax"]:::proven
-  n158["R11 · The principal residence exemption"]:::proven
-  n159["R2 · Cost of the substituted property"]:::proven
-  n160["N1 · Inputs decided by other provisions"]:::notFormalized
-  n161["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n162["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n153["R124 · Designating the proceeds of a gift of capital property, and gifts of art"]:::proven
+  n154["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n155["R87 · The student loan interest credit"]:::proven
+  n156["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n157["R35 · An individual's year, to taxable income and tax"]:::proven
+  n158["R48 · The minimum tax"]:::proven
+  n159["R11 · The principal residence exemption"]:::proven
+  n160["R2 · Cost of the substituted property"]:::proven
+  n161["N1 · Inputs decided by other provisions"]:::notFormalized
+  n162["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n163["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -331,59 +332,61 @@ graph TD
   n58 --> n151
   n62 --> n151
   n76 --> n152
-  n44 --> n153
-  n45 --> n153
-  n57 --> n153
-  n60 --> n153
-  n77 --> n153
-  n78 --> n153
-  n80 --> n153
-  n101 --> n153
-  n102 --> n153
-  n103 --> n153
-  n44 --> n156
-  n45 --> n156
-  n53 --> n156
-  n55 --> n156
-  n56 --> n156
-  n58 --> n156
-  n73 --> n156
-  n74 --> n156
-  n75 --> n156
-  n76 --> n156
-  n81 --> n156
-  n82 --> n156
-  n83 --> n156
-  n84 --> n156
-  n85 --> n156
-  n87 --> n156
-  n88 --> n156
-  n89 --> n156
-  n90 --> n156
-  n91 --> n156
-  n92 --> n156
-  n93 --> n156
-  n94 --> n156
-  n97 --> n156
-  n100 --> n156
-  n154 --> n156
-  n155 --> n156
+  n76 --> n153
+  n152 --> n153
+  n44 --> n154
+  n45 --> n154
+  n57 --> n154
+  n60 --> n154
+  n77 --> n154
+  n78 --> n154
+  n80 --> n154
+  n101 --> n154
+  n102 --> n154
+  n103 --> n154
+  n44 --> n157
+  n45 --> n157
+  n53 --> n157
+  n55 --> n157
+  n56 --> n157
+  n58 --> n157
+  n73 --> n157
+  n74 --> n157
+  n75 --> n157
+  n76 --> n157
+  n81 --> n157
+  n82 --> n157
+  n83 --> n157
+  n84 --> n157
+  n85 --> n157
+  n87 --> n157
+  n88 --> n157
+  n89 --> n157
+  n90 --> n157
+  n91 --> n157
+  n92 --> n157
+  n93 --> n157
+  n94 --> n157
+  n97 --> n157
+  n100 --> n157
+  n155 --> n157
   n156 --> n157
-  n44 --> n158
-  n50 --> n158
-  n11 --> n159
-  n1 --> n160
-  n5 --> n160
-  n6 --> n160
-  n8 --> n160
-  n37 --> n160
-  n159 --> n160
-  n38 --> n160
-  n30 --> n161
-  n32 --> n162
-  n34 --> n162
-  n39 --> n162
-  n42 --> n162
+  n157 --> n158
+  n44 --> n159
+  n50 --> n159
+  n11 --> n160
+  n1 --> n161
+  n5 --> n161
+  n6 --> n161
+  n8 --> n161
+  n37 --> n161
+  n160 --> n161
+  n38 --> n161
+  n30 --> n162
+  n32 --> n163
+  n34 --> n163
+  n39 --> n163
+  n42 --> n163
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -553,16 +556,17 @@ graph TD
   n150["R121"]:::proven
   n151["R122"]:::proven
   n152["R123"]:::proven
-  n153["R70"]:::proven
-  n154["R87"]:::proven
-  n155["R94"]:::proven
-  n156["R35"]:::proven
-  n157["R48"]:::proven
-  n158["R11"]:::proven
-  n159["R2"]:::proven
-  n160["N1"]:::notFormalized
-  n161["N2"]:::notFormalized
-  n162["N4"]:::notFormalized
+  n153["R124"]:::proven
+  n154["R70"]:::proven
+  n155["R87"]:::proven
+  n156["R94"]:::proven
+  n157["R35"]:::proven
+  n158["R48"]:::proven
+  n159["R11"]:::proven
+  n160["R2"]:::proven
+  n161["N1"]:::notFormalized
+  n162["N2"]:::notFormalized
+  n163["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -801,68 +805,70 @@ graph TD
   n58 -.-> n151
   n62 -.-> n151
   n76 -.-> n152
-  n44 --> n153
-  n57 --> n153
-  n45 --> n153
-  n101 --> n153
-  n102 --> n153
-  n103 --> n153
-  n78 --> n153
-  n77 --> n153
-  n80 --> n153
-  n60 -.-> n153
-  n93 --> n156
-  n55 --> n156
-  n94 --> n156
-  n81 --> n156
-  n91 --> n156
-  n84 --> n156
-  n58 --> n156
-  n97 --> n156
-  n155 --> n156
-  n44 --> n156
-  n87 --> n156
-  n73 --> n156
-  n56 --> n156
-  n100 --> n156
-  n92 --> n156
-  n85 --> n156
-  n45 --> n156
-  n53 --> n156
-  n89 --> n156
-  n90 --> n156
-  n154 --> n156
-  n82 --> n156
-  n74 --> n156
-  n83 --> n156
-  n76 --> n156
-  n75 --> n156
-  n88 -.-> n156
+  n76 -.-> n153
+  n152 -.-> n153
+  n44 --> n154
+  n57 --> n154
+  n45 --> n154
+  n101 --> n154
+  n102 --> n154
+  n103 --> n154
+  n78 --> n154
+  n77 --> n154
+  n80 --> n154
+  n60 -.-> n154
+  n93 --> n157
   n55 --> n157
-  n156 --> n157
+  n94 --> n157
   n81 --> n157
   n91 --> n157
   n84 --> n157
   n58 --> n157
-  n45 --> n157
+  n97 --> n157
+  n156 --> n157
+  n44 --> n157
   n87 --> n157
   n73 --> n157
+  n56 --> n157
   n100 --> n157
-  n44 -.-> n158
-  n50 -.-> n158
-  n11 -.-> n159
-  n1 -.-> n160
-  n5 -.-> n160
-  n6 -.-> n160
-  n8 -.-> n160
-  n37 -.-> n160
-  n159 -.-> n160
-  n38 -.-> n160
-  n30 -.-> n161
-  n32 -.-> n162
-  n34 -.-> n162
-  n39 -.-> n162
-  n42 -.-> n162
+  n92 --> n157
+  n85 --> n157
+  n45 --> n157
+  n53 --> n157
+  n89 --> n157
+  n90 --> n157
+  n155 --> n157
+  n82 --> n157
+  n74 --> n157
+  n83 --> n157
+  n76 --> n157
+  n75 --> n157
+  n88 -.-> n157
+  n55 --> n158
+  n157 --> n158
+  n81 --> n158
+  n91 --> n158
+  n84 --> n158
+  n58 --> n158
+  n45 --> n158
+  n87 --> n158
+  n73 --> n158
+  n100 --> n158
+  n44 -.-> n159
+  n50 -.-> n159
+  n11 -.-> n160
+  n1 -.-> n161
+  n5 -.-> n161
+  n6 -.-> n161
+  n8 -.-> n161
+  n37 -.-> n161
+  n160 -.-> n161
+  n38 -.-> n161
+  n30 -.-> n162
+  n32 -.-> n163
+  n34 -.-> n163
+  n39 -.-> n163
+  n42 -.-> n163
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2105,6 +2111,14 @@ Depreciable property expropriated, destroyed or stolen, or a former business pro
 A gift's eligible amount is the value given less the advantage: the benefits the donor (or a non-arm's length person) receives related to it, and any limited-recourse debt (248(31), (32)); an advantage of up to 80% of the value, or more with an established intention to give, does not disqualify it (248(30)); a benefit received costs its value (248(33)). Proven: never more than the value given, never disqualified within 80%, and the whole value with no advantage.
 
 **Lean:** [`Canteen.ITA.EligibleAmount.Gift.advantage`](../../Canteen/ITA/S248/EligibleAmount.lean#L41), [`Canteen.ITA.EligibleAmount.Gift.qualifies`](../../Canteen/ITA/S248/EligibleAmount.lean#L44), [`Canteen.ITA.EligibleAmount.Gift.eligibleAmount`](../../Canteen/ITA/S248/EligibleAmount.lean#L47), [`Canteen.ITA.EligibleAmount.Benefit.cost`](../../Canteen/ITA/S248/EligibleAmount.lean#L50), [`Canteen.ITA.EligibleAmount.eligible_le`](../../Canteen/ITA/S248/EligibleAmount.lean#L62), [`Canteen.ITA.EligibleAmount.within_80`](../../Canteen/ITA/S248/EligibleAmount.lean#L68), [`Canteen.ITA.EligibleAmount.no_advantage`](../../Canteen/ITA/S248/EligibleAmount.lean#L72)
+
+### R124. Designating the proceeds of a gift of capital property, and gifts of art
+
+**Status:** proven · **Citation:** ITA 118.1(5.4), (6), (7), (7.1) · **Uses:** R43, R123
+
+A donor of capital property worth more than its tax cost designates its proceeds, which are also the gift's value, anywhere from the greater of the advantage and the tax cost up to the value (118.1(5.4), (6)); an artist's cultural gift of a work from inventory is at its cost amount (or the advantage), and a charitable gift of one at a designated amount within the same kind of bounds (118.1(7), (7.1)). Proven: never above the value, never below the tax cost (no designated loss), designating the tax cost gives no gain, and the artist's cultural gift is at cost while the gift keeps its value.
+
+**Lean:** [`Canteen.ITA.GiftDesignation.Gift.taxCost`](../../Canteen/ITA/S118_1/GiftDesignation.lean#L41), [`Canteen.ITA.GiftDesignation.Gift.applies`](../../Canteen/ITA/S118_1/GiftDesignation.lean#L46), [`Canteen.ITA.GiftDesignation.Gift.proceeds`](../../Canteen/ITA/S118_1/GiftDesignation.lean#L52), [`Canteen.ITA.GiftDesignation.Gift.eligibleAmount`](../../Canteen/ITA/S118_1/GiftDesignation.lean#L55), [`Canteen.ITA.GiftDesignation.Art.proceeds`](../../Canteen/ITA/S118_1/GiftDesignation.lean#L73), [`Canteen.ITA.GiftDesignation.Art.giftValue`](../../Canteen/ITA/S118_1/GiftDesignation.lean#L81), [`Canteen.ITA.GiftDesignation.proceeds_le`](../../Canteen/ITA/S118_1/GiftDesignation.lean#L95), [`Canteen.ITA.GiftDesignation.no_loss`](../../Canteen/ITA/S118_1/GiftDesignation.lean#L101), [`Canteen.ITA.GiftDesignation.at_cost`](../../Canteen/ITA/S118_1/GiftDesignation.lean#L107), [`Canteen.ITA.GiftDesignation.cultural_art`](../../Canteen/ITA/S118_1/GiftDesignation.lean#L113)
 
 ### R70. A corporation's year, to taxable income and tax
 

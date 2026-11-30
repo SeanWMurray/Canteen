@@ -189,6 +189,7 @@ Canteen/
     S13/ChangeOfUse.lean       13(7)(a) to (e): change of use, mixed use, non-arm's length transfers
     S13/ReplacementDepreciable.lean   13(4), 44(2), (4) to (6): replacing depreciable property, and when an involuntary disposition happens
     S248/EligibleAmount.lean   248(30) to (33): the eligible amount of a gift, and split receipting
+    S118_1/GiftDesignation.lean   118.1(5.4) to (7.1): designated proceeds of gifts of capital property, and gifts of art
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

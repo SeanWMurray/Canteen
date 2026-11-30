@@ -122,6 +122,7 @@ import Canteen.ITA.S13.BuildingAndLand
 import Canteen.ITA.S13.ChangeOfUse
 import Canteen.ITA.S13.ReplacementDepreciable
 import Canteen.ITA.S248.EligibleAmount
+import Canteen.ITA.S118_1.GiftDesignation
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1305,6 +1306,17 @@ def blueprint : Blueprint where
           lean := [``EligibleAmount.Gift.advantage, ``EligibleAmount.Gift.qualifies, ``EligibleAmount.Gift.eligibleAmount,
             ``EligibleAmount.Benefit.cost, ``EligibleAmount.eligible_le, ``EligibleAmount.within_80, ``EligibleAmount.no_advantage],
           uses := ["R43"] },
+        { id := "R124", kind := .law, title := "Designating the proceeds of a gift of capital property, and gifts of art", citation := "ITA 118.1(5.4), (6), (7), (7.1)"
+          statement := "A donor of capital property worth more than its tax cost designates its proceeds, which are also the " ++
+            "gift's value, anywhere from the greater of the advantage and the tax cost up to the value (118.1(5.4), (6)); an " ++
+            "artist's cultural gift of a work from inventory is at its cost amount (or the advantage), and a charitable gift " ++
+            "of one at a designated amount within the same kind of bounds (118.1(7), (7.1)). Proven: never above the value, " ++
+            "never below the tax cost (no designated loss), designating the tax cost gives no gain, and the artist's cultural " ++
+            "gift is at cost while the gift keeps its value."
+          lean := [``GiftDesignation.Gift.taxCost, ``GiftDesignation.Gift.applies, ``GiftDesignation.Gift.proceeds,
+            ``GiftDesignation.Gift.eligibleAmount, ``GiftDesignation.Art.proceeds, ``GiftDesignation.Art.giftValue,
+            ``GiftDesignation.proceeds_le, ``GiftDesignation.no_loss, ``GiftDesignation.at_cost, ``GiftDesignation.cultural_art],
+          uses := ["R43", "R123"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
