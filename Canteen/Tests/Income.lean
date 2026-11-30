@@ -46,6 +46,9 @@ example : ({ sale "flipped condo" 400000 300000 with capitalAccount := .judged "
 -- 38(a.1)(i): a gift of listed shares to a qualified donee is not taxed.
 example : ({ sale "listed shares" 400000 100000 with giftToQualifiedDonee := true } : Disposition).taxableCapitalGain = 0 := by
   decide
+-- 38(a.2)(i): nor a gift of ecologically sensitive land to a qualified donee other than a private foundation.
+example : ({ sale "conservation land" 400000 100000 with ecologicalGift := true } : Disposition).taxableCapitalGain = 0 := by
+  decide
 
 /-! ## The reserve, 40(1)(a)(iii) -/
 

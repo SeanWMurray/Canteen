@@ -18,7 +18,8 @@ import Canteen.ITA.S40.PrincipalResidence
   included in income (on capital account), from property other than the excluded kinds (and, for
   losses, other than depreciable property);
 * **39(1)(c)** a *business investment loss*, taken as a fact with its reductions;
-* **38(a), (a.1)(i), (b), (c)** the inclusion rate: ½, or nil for a gift of listed securities
+* **38(a), (a.1)(i), (a.2)(i), (b), (c)** the inclusion rate: ½, or nil for a gift of listed securities (or of
+  ecologically sensitive land to a donee other than a private foundation)
   to a qualified donee;
 * **41** listed personal property: its gains and losses are pooled, with carried-over losses.
 
@@ -76,6 +77,9 @@ structure Disposition where
   /-- 38(a.1)(i): a gift to a qualified donee of a listed share, debt obligation or right, a
   mutual fund share or unit, a related segregated fund trust interest, or a prescribed debt obligation. -/
   giftToQualifiedDonee : Bool := false
+  /-- 38(a.2)(i): a gift to a qualified donee (other than a private foundation) of certified ecologically sensitive
+  land (or a covenant, easement or servitude on it), as in 110.1(1)(d) or "total ecological gifts" (118.1(1)). -/
+  ecologicalGift : Bool := false
   /-- 39(1)(c): the capital loss is a business investment loss (a small business corporation
   share or debt, disposed of to an arm's length person or under 50(1)), less `bilReduction`. -/
   businessInvestment : Bool := false
@@ -119,9 +123,9 @@ def capitalLoss (d : Disposition) : Cents :=
 def businessInvestmentLoss (d : Disposition) : Cents :=
   if d.businessInvestment then d.capitalLoss - d.bilReduction else 0
 
-/-- 38(a), (a.1)(i): the taxable capital gain, in half-cents: ½ of the capital gain, or nil. -/
+/-- 38(a), (a.1)(i), (a.2)(i): the taxable capital gain, in half-cents: ½ of the capital gain, or nil. -/
 def taxableCapitalGain (d : Disposition) : HalfCents :=
-  if d.giftToQualifiedDonee then 0 else d.capitalGain
+  if d.giftToQualifiedDonee || d.ecologicalGift then 0 else d.capitalGain
 
 /-- 38(b): the allowable capital loss, in half-cents: ½ of the capital loss. -/
 def allowableCapitalLoss (d : Disposition) : HalfCents := d.capitalLoss
@@ -246,6 +250,11 @@ theorem reserveLimit_after_four (d : Disposition) (h : 4 ≤ d.precedingYears) :
 
 /-- A gift of listed securities to a qualified donee is never taxed. -/
 theorem taxableCapitalGain_of_gift (d : Disposition) (h : d.giftToQualifiedDonee = true) :
+    d.taxableCapitalGain = 0 := by
+  simp [Disposition.taxableCapitalGain, h]
+
+/-- 38(a.2): a gift of ecologically sensitive land is taxed at nil. -/
+theorem taxableCapitalGain_of_ecological (d : Disposition) (h : d.ecologicalGift = true) :
     d.taxableCapitalGain = 0 := by
   simp [Disposition.taxableCapitalGain, h]
 

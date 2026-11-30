@@ -97,11 +97,11 @@ private theorem halves (g l : Nat) : (2 * g - g) - (2 * l - l) = g - l := by ome
 
 /-- **Integration.** A private corporation with one capital gain taxed at ½ (and nothing else) can
 pay out the untaxed half as a capital dividend: the account, in half-cents, equals the gain in cents. -/
-theorem untaxed_half (d : Disposition) (hd : d.giftToQualifiedDonee = false) :
+theorem untaxed_half (d : Disposition) (hd : d.giftToQualifiedDonee = false) (he : d.ecologicalGift = false) :
     account { dispositions := [d] } = d.capitalGain - d.capitalLoss := by
   simp only [account, paraA, sumBy, untaxedGain, unallowedLoss, List.map_cons, List.map_nil, List.sum_cons, List.sum_nil,
     Nat.add_zero, Nat.sub_zero, Nat.mul_zero]
-  simp only [Disposition.taxableCapitalGain, Disposition.allowableCapitalLoss, hd, Bool.false_eq_true, ite_false]
+  simp only [Disposition.taxableCapitalGain, Disposition.allowableCapitalLoss, hd, he, Bool.or_false, Bool.false_eq_true, ite_false]
   exact halves _ _
 
 end Canteen.ITA.CapitalDividendAccount
