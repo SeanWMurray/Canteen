@@ -115,6 +115,7 @@ import Canteen.ITA.S83.CapitalDividendRules
 import Canteen.ITA.S88.WindingUpCanadian
 import Canteen.ITA.S212.NonResidentSurplusStripping
 import Canteen.ITA.S20.LostSource
+import Canteen.ITA.S15.BenefitRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1210,6 +1211,17 @@ def blueprint : Blueprint where
             ``LostSource.deductibleInterest, ``LostSource.continuing_le, ``LostSource.decline, ``LostSource.ineligible,
             ``LostSource.allocated_le, ``LostSource.nothing_disposed],
           uses := ["R49"] },
+        { id := "R117", kind := .law, title := "Stock dividends, forgiven debts, sales tax and relatives of shareholders", citation := "ITA 15(1.1) to (1.4)"
+          statement := "A stock dividend paid to shift value from a specified shareholder is income at its value beyond what " ++
+            "82(1) includes (15(1.1)); a forgiven shareholder debt is a benefit of the forgiven amount (15(1.2), (1.21)); costs " ++
+            "include sales tax (15(1.3)); and a benefit to an individual not at arm's length with, or affiliated with, a " ++
+            "shareholder is the shareholder's, unless included in someone's income or the individual is an excluded trust " ++
+            "(15(1.4)). Proven: never more than the stock dividend's value, nothing without the purpose, nothing forgiven when " ++
+            "paid in full, and no attribution to the shareholder for an excluded trust or an arm's length person."
+          lean := [``BenefitRules.StockDividend.inclusion, ``BenefitRules.Forgiveness.forgiven, ``BenefitRules.costWithTax,
+            ``BenefitRules.Relative.attributed, ``BenefitRules.Relative.forShareholder, ``BenefitRules.stock_le,
+            ``BenefitRules.no_purpose, ``BenefitRules.paid_in_full, ``BenefitRules.excluded_trust, ``BenefitRules.arms_length],
+          uses := ["R65"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

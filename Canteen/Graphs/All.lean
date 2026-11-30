@@ -102,6 +102,7 @@ import Canteen.ITA.S83.CapitalDividendRules
 import Canteen.ITA.S88.WindingUpCanadian
 import Canteen.ITA.S212.NonResidentSurplusStripping
 import Canteen.ITA.S20.LostSource
+import Canteen.ITA.S15.BenefitRules
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -319,6 +320,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S88.WindingUpCanadian, "88(2) winding up a Canadian corporation"),
    (`Canteen.ITA.S212.NonResidentSurplusStripping, "212.1 shares sold by a non-resident to a non-arm's length corporation"),
    (`Canteen.ITA.S20.LostSource, "20.1 borrowed money after the source of income is lost"),
+   (`Canteen.ITA.S15.BenefitRules, "15(1.1) to (1.4) stock dividends, forgiven debts, relatives"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
