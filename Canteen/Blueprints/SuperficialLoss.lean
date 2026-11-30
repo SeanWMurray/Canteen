@@ -120,6 +120,7 @@ import Canteen.ITA.S56.IndirectBenefits
 import Canteen.ITA.S56.ThirdPartySupport
 import Canteen.ITA.S13.BuildingAndLand
 import Canteen.ITA.S13.ChangeOfUse
+import Canteen.ITA.S13.ReplacementDepreciable
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1274,6 +1275,18 @@ def blueprint : Blueprint where
             ``ChangeOfUse.Transfer.capitalCost, ``ChangeOfUse.toIncome_le, ``ChangeOfUse.toIncome_loss, ``ChangeOfUse.mixed_le,
             ``ChangeOfUse.transfer_at_cost, ``ChangeOfUse.transfer_half],
           uses := ["R24"] },
+        { id := "R122", kind := .law, title := "Replacing depreciable property, and when an involuntary disposition happens", citation := "ITA 13(4), (4.1); 44(2), (4) to (6)"
+          statement := "Depreciable property expropriated, destroyed or stolen, or a former business property, that is replaced " ++
+            "in time defers its recapture, up to what was spent on the replacement, by moving that amount to the replacement's " ++
+            "class (13(4)); an involuntary disposition happens at the earliest of agreeing to compensation, its final " ++
+            "determination, two years after the loss without proceedings, death or emigration, and a winding-up (44(2)); the " ++
+            "13(4) and 44(1) elections go together (44(4)); a building's gain may be moved to its land (44(6)). Proven: never " ++
+            "more deferred than the recapture or the amount spent, the total credited unchanged, and the parts' total unchanged."
+          lean := [``ReplacementDepreciable.Replacement.qualifies, ``ReplacementDepreciable.applies, ``ReplacementDepreciable.reduction,
+            ``ReplacementDepreciable.creditedProceeds, ``ReplacementDepreciable.replacementCredit, ``ReplacementDepreciable.Timing.disposedOn,
+            ``ReplacementDepreciable.reallocate, ``ReplacementDepreciable.reduction_le_recapture, ``ReplacementDepreciable.reduction_le_spent,
+            ``ReplacementDepreciable.conserved, ``ReplacementDepreciable.reallocate_total],
+          uses := ["R24", "R28"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

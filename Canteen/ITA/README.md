@@ -118,6 +118,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S56/ThirdPartySupport.lean`: subsections 56.1(1) to (3) and 60.1(1) to (3)
 - `S13/BuildingAndLand.lean`: subsection 13(21.1)
 - `S13/ChangeOfUse.lean`: paragraphs 13(7)(a) to (e)
+- `S13/ReplacementDepreciable.lean`: subsections 13(4), (4.1), 44(2) and (4) to (6)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (3.32), (4) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

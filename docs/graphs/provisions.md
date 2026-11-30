@@ -135,8 +135,9 @@ flowchart BT
   v126["56.1(1) to (3), 60.1(1) to (3) support paid to others, and before the order"]:::prov
   v127["13(21.1) a building sold with its land"]:::prov
   v128["13(7)(a)-(e) change of use, mixed use, non-arm's length transfers"]:::prov
-  v129["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v130["50(2) bad personal-use debts"]:::prov
+  v129["13(4), 44(2), (4)-(6) replacing depreciable property, timing"]:::prov
+  v130["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v131["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -245,13 +246,13 @@ flowchart BT
   v35 --> v121
   v61 --> v124
   v57 --> v126
-  v19 --> v129
-  v20 --> v129
-  v32 --> v129
-  v80 --> v129
-  v71 --> v129
-  v81 --> v129
-  v73 --> v129
-  v35 --> v129
+  v19 --> v130
+  v20 --> v130
+  v32 --> v130
+  v80 --> v130
+  v71 --> v130
+  v81 --> v130
+  v73 --> v130
+  v35 --> v130
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

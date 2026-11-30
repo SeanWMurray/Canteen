@@ -31,7 +31,8 @@ first) taxation year after the initial year, which for a calendar-year taxpayer 
 months after its end. Whether the property is a replacement property (44(5)), whether its proceeds
 are of the kinds in (a), whether it was a former business property (248(1)), and the election, are
 facts. For depreciable property, (e)(i)(A)(I) uses the lesser of proceeds and cost, which gives the
-same excess. Not encoded: the reserve in (e)(ii) and (iii) and 44(1.1), 44(2) to (7), and 13(4).
+same excess. 13(4), 44(2), (4) to (6) are in `ReplacementDepreciable`. Not encoded: the reserve in (e)(ii) and (iii)
+(with 44(1.1)), and 44(7).
 -/
 
 namespace Canteen.ITA.ReplacementProperty

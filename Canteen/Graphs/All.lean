@@ -107,6 +107,7 @@ import Canteen.ITA.S56.IndirectBenefits
 import Canteen.ITA.S56.ThirdPartySupport
 import Canteen.ITA.S13.BuildingAndLand
 import Canteen.ITA.S13.ChangeOfUse
+import Canteen.ITA.S13.ReplacementDepreciable
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -329,6 +330,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S56.ThirdPartySupport, "56.1(1) to (3), 60.1(1) to (3) support paid to others, and before the order"),
    (`Canteen.ITA.S13.BuildingAndLand, "13(21.1) a building sold with its land"),
    (`Canteen.ITA.S13.ChangeOfUse, "13(7)(a)-(e) change of use, mixed use, non-arm's length transfers"),
+   (`Canteen.ITA.S13.ReplacementDepreciable, "13(4), 44(2), (4)-(6) replacing depreciable property, timing"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
@@ -399,7 +401,7 @@ def actMindmap : String := Id.run do
     (2, "ss. 2, 3"), (3, "income for the year: (a) to (f)"), (3, "2(2): taxable income"), (3, "a corporation's year"),
     (2, "s. 6"), (3, "6(1)(e), 6(2): automobile standby charge"),
     (2, "s. 7"), (3, "7(1)(a): the option benefit"), (3, "7(1.1): CCPC deferral"),
-    (2, "s. 13"), (3, "13(21): undepreciated capital cost"), (3, "13(1): recapture"), (3, "13(7): change of use"), (3, "13(21.1): building and land"), (3, "Reg. 1100: rates, half-year rule, AIIP"), (3, "13(7)(g), (i): the passenger vehicle cost limit"),
+    (2, "s. 13"), (3, "13(21): undepreciated capital cost"), (3, "13(1): recapture"), (3, "13(7): change of use"), (3, "13(4): replacement property"), (3, "13(21.1): building and land"), (3, "Reg. 1100: rates, half-year rule, AIIP"), (3, "13(7)(g), (i): the passenger vehicle cost limit"),
     (2, "s. 15"), (3, "15(1): shareholder benefits"), (3, "15(1.1) to (1.4): stock dividends, forgiven debts, relatives"), (3, "15(2), (2.6): shareholder loans"),
     (2, "ss. 8, 18"), (3, "18(12), 8(13): work space in the home"), (3, "18(9): prepaid expenses"), (3, "18(4): thin capitalization"),
     (2, "s. 20"), (3, "20(16): terminal loss"), (3, "20(1)(j): loan repaid"), (3, "20(1)(c): interest"), (3, "20(1)(d), 20(2), (2.2): compound interest, discounts, policies"), (3, "20.1: lost sources"), (3, "20(1)(e), (e.1): financing expenses"), (3, "20(1)(l), (p), 12(1)(d), (i): doubtful and bad debts"), (3, "12(1)(a), 20(1)(m): amounts received in advance"), (3, "20(1)(n), 20(8): unpaid amounts on property sold"), (3, "20(3): refinancing"),

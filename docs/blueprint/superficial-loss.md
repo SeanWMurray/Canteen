@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 161 statements:** 142 proven, 16 encoded, 3 not formalized.
+**Status of the 162 statements:** 143 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -161,16 +161,17 @@ graph TD
   n148["R119 · Support paid to others, and before the order"]:::proven
   n149["R120 · A building sold with its land"]:::proven
   n150["R121 · Change of use, mixed use and non-arm's length transfers of depreciable property"]:::proven
-  n151["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n152["R87 · The student loan interest credit"]:::proven
-  n153["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n154["R35 · An individual's year, to taxable income and tax"]:::proven
-  n155["R48 · The minimum tax"]:::proven
-  n156["R11 · The principal residence exemption"]:::proven
-  n157["R2 · Cost of the substituted property"]:::proven
-  n158["N1 · Inputs decided by other provisions"]:::notFormalized
-  n159["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n160["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n151["R122 · Replacing depreciable property, and when an involuntary disposition happens"]:::proven
+  n152["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n153["R87 · The student loan interest credit"]:::proven
+  n154["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n155["R35 · An individual's year, to taxable income and tax"]:::proven
+  n156["R48 · The minimum tax"]:::proven
+  n157["R11 · The principal residence exemption"]:::proven
+  n158["R2 · Cost of the substituted property"]:::proven
+  n159["N1 · Inputs decided by other provisions"]:::notFormalized
+  n160["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n161["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -326,59 +327,61 @@ graph TD
   n91 --> n148
   n58 --> n149
   n58 --> n150
-  n44 --> n151
-  n45 --> n151
-  n57 --> n151
-  n60 --> n151
-  n77 --> n151
-  n78 --> n151
-  n80 --> n151
-  n101 --> n151
-  n102 --> n151
-  n103 --> n151
-  n44 --> n154
-  n45 --> n154
-  n53 --> n154
-  n55 --> n154
-  n56 --> n154
-  n58 --> n154
-  n73 --> n154
-  n74 --> n154
-  n75 --> n154
-  n76 --> n154
-  n81 --> n154
-  n82 --> n154
-  n83 --> n154
-  n84 --> n154
-  n85 --> n154
-  n87 --> n154
-  n88 --> n154
-  n89 --> n154
-  n90 --> n154
-  n91 --> n154
-  n92 --> n154
-  n93 --> n154
-  n94 --> n154
-  n97 --> n154
-  n100 --> n154
-  n152 --> n154
-  n153 --> n154
+  n58 --> n151
+  n62 --> n151
+  n44 --> n152
+  n45 --> n152
+  n57 --> n152
+  n60 --> n152
+  n77 --> n152
+  n78 --> n152
+  n80 --> n152
+  n101 --> n152
+  n102 --> n152
+  n103 --> n152
+  n44 --> n155
+  n45 --> n155
+  n53 --> n155
+  n55 --> n155
+  n56 --> n155
+  n58 --> n155
+  n73 --> n155
+  n74 --> n155
+  n75 --> n155
+  n76 --> n155
+  n81 --> n155
+  n82 --> n155
+  n83 --> n155
+  n84 --> n155
+  n85 --> n155
+  n87 --> n155
+  n88 --> n155
+  n89 --> n155
+  n90 --> n155
+  n91 --> n155
+  n92 --> n155
+  n93 --> n155
+  n94 --> n155
+  n97 --> n155
+  n100 --> n155
+  n153 --> n155
   n154 --> n155
-  n44 --> n156
-  n50 --> n156
-  n11 --> n157
-  n1 --> n158
-  n5 --> n158
-  n6 --> n158
-  n8 --> n158
-  n37 --> n158
-  n157 --> n158
-  n38 --> n158
-  n30 --> n159
-  n32 --> n160
-  n34 --> n160
-  n39 --> n160
-  n42 --> n160
+  n155 --> n156
+  n44 --> n157
+  n50 --> n157
+  n11 --> n158
+  n1 --> n159
+  n5 --> n159
+  n6 --> n159
+  n8 --> n159
+  n37 --> n159
+  n158 --> n159
+  n38 --> n159
+  n30 --> n160
+  n32 --> n161
+  n34 --> n161
+  n39 --> n161
+  n42 --> n161
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -546,16 +549,17 @@ graph TD
   n148["R119"]:::proven
   n149["R120"]:::proven
   n150["R121"]:::proven
-  n151["R70"]:::proven
-  n152["R87"]:::proven
-  n153["R94"]:::proven
-  n154["R35"]:::proven
-  n155["R48"]:::proven
-  n156["R11"]:::proven
-  n157["R2"]:::proven
-  n158["N1"]:::notFormalized
-  n159["N2"]:::notFormalized
-  n160["N4"]:::notFormalized
+  n151["R122"]:::proven
+  n152["R70"]:::proven
+  n153["R87"]:::proven
+  n154["R94"]:::proven
+  n155["R35"]:::proven
+  n156["R48"]:::proven
+  n157["R11"]:::proven
+  n158["R2"]:::proven
+  n159["N1"]:::notFormalized
+  n160["N2"]:::notFormalized
+  n161["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -791,68 +795,70 @@ graph TD
   n91 -.-> n148
   n58 -.-> n149
   n58 -.-> n150
-  n44 --> n151
-  n57 --> n151
-  n45 --> n151
-  n101 --> n151
-  n102 --> n151
-  n103 --> n151
-  n78 --> n151
-  n77 --> n151
-  n80 --> n151
-  n60 -.-> n151
-  n93 --> n154
-  n55 --> n154
-  n94 --> n154
-  n81 --> n154
-  n91 --> n154
-  n84 --> n154
-  n58 --> n154
-  n97 --> n154
-  n153 --> n154
-  n44 --> n154
-  n87 --> n154
-  n73 --> n154
-  n56 --> n154
-  n100 --> n154
-  n92 --> n154
-  n85 --> n154
-  n45 --> n154
-  n53 --> n154
-  n89 --> n154
-  n90 --> n154
-  n152 --> n154
-  n82 --> n154
-  n74 --> n154
-  n83 --> n154
-  n76 --> n154
-  n75 --> n154
-  n88 -.-> n154
+  n58 -.-> n151
+  n62 -.-> n151
+  n44 --> n152
+  n57 --> n152
+  n45 --> n152
+  n101 --> n152
+  n102 --> n152
+  n103 --> n152
+  n78 --> n152
+  n77 --> n152
+  n80 --> n152
+  n60 -.-> n152
+  n93 --> n155
   n55 --> n155
-  n154 --> n155
+  n94 --> n155
   n81 --> n155
   n91 --> n155
   n84 --> n155
   n58 --> n155
-  n45 --> n155
+  n97 --> n155
+  n154 --> n155
+  n44 --> n155
   n87 --> n155
   n73 --> n155
+  n56 --> n155
   n100 --> n155
-  n44 -.-> n156
-  n50 -.-> n156
-  n11 -.-> n157
-  n1 -.-> n158
-  n5 -.-> n158
-  n6 -.-> n158
-  n8 -.-> n158
-  n37 -.-> n158
-  n157 -.-> n158
-  n38 -.-> n158
-  n30 -.-> n159
-  n32 -.-> n160
-  n34 -.-> n160
-  n39 -.-> n160
-  n42 -.-> n160
+  n92 --> n155
+  n85 --> n155
+  n45 --> n155
+  n53 --> n155
+  n89 --> n155
+  n90 --> n155
+  n153 --> n155
+  n82 --> n155
+  n74 --> n155
+  n83 --> n155
+  n76 --> n155
+  n75 --> n155
+  n88 -.-> n155
+  n55 --> n156
+  n155 --> n156
+  n81 --> n156
+  n91 --> n156
+  n84 --> n156
+  n58 --> n156
+  n45 --> n156
+  n87 --> n156
+  n73 --> n156
+  n100 --> n156
+  n44 -.-> n157
+  n50 -.-> n157
+  n11 -.-> n158
+  n1 -.-> n159
+  n5 -.-> n159
+  n6 -.-> n159
+  n8 -.-> n159
+  n37 -.-> n159
+  n158 -.-> n159
+  n38 -.-> n159
+  n30 -.-> n160
+  n32 -.-> n161
+  n34 -.-> n161
+  n39 -.-> n161
+  n42 -.-> n161
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1374,7 +1380,7 @@ All of a taxpayer's shares of a class exchanged in a reorganization of capital f
 
 Where property (not a share) is expropriated, destroyed or stolen, or a former business property is sold, and a replacement is acquired within two (or one) taxation years after, the taxpayer may elect to recognize only the proceeds not reinvested; the rest of the gain reduces the replacement's cost. Proven: the gain recognized and deferred add up to the gain otherwise, and full reinvestment defers all of it.
 
-**Lean:** [`Canteen.ITA.ReplacementProperty.applies`](../../Canteen/ITA/S44/ReplacementProperty.lean#L79), [`Canteen.ITA.ReplacementProperty.gain`](../../Canteen/ITA/S44/ReplacementProperty.lean#L98), [`Canteen.ITA.ReplacementProperty.replacementCostAfter`](../../Canteen/ITA/S44/ReplacementProperty.lean#L104), [`Canteen.ITA.ReplacementProperty.gain_add_deferred`](../../Canteen/ITA/S44/ReplacementProperty.lean#L135), [`Canteen.ITA.ReplacementProperty.fully_reinvested`](../../Canteen/ITA/S44/ReplacementProperty.lean#L141)
+**Lean:** [`Canteen.ITA.ReplacementProperty.applies`](../../Canteen/ITA/S44/ReplacementProperty.lean#L80), [`Canteen.ITA.ReplacementProperty.gain`](../../Canteen/ITA/S44/ReplacementProperty.lean#L99), [`Canteen.ITA.ReplacementProperty.replacementCostAfter`](../../Canteen/ITA/S44/ReplacementProperty.lean#L105), [`Canteen.ITA.ReplacementProperty.gain_add_deferred`](../../Canteen/ITA/S44/ReplacementProperty.lean#L136), [`Canteen.ITA.ReplacementProperty.fully_reinvested`](../../Canteen/ITA/S44/ReplacementProperty.lean#L142)
 
 ### R29. Identical properties: the average cost
 
@@ -2079,6 +2085,14 @@ A building sold for less than the lesser of its undepreciated cost and capital c
 Depreciable property put to personal use is disposed of and reacquired at value (13(7)(a)); put to income use, it is acquired at the lesser of value and cost plus half the gain (b); mixed use is pro rata (c); a change in the proportion is a further acquisition or a disposition (d); bought from a non-arm's length person at more than its cost, its capital cost is that cost plus half the gain (e), so capital cost allowance is not claimed on the untaxed half. Proven: never more than the value under (b), the value where it is below cost, the income part never exceeds the whole, unchanged at the transferor's cost, and only half the gain added under (e).
 
 **Lean:** [`Canteen.ITA.ChangeOfUse.toPersonal`](../../Canteen/ITA/S13/ChangeOfUse.lean#L29), [`Canteen.ITA.ChangeOfUse.toIncome`](../../Canteen/ITA/S13/ChangeOfUse.lean#L32), [`Canteen.ITA.ChangeOfUse.mixedUse`](../../Canteen/ITA/S13/ChangeOfUse.lean#L44), [`Canteen.ITA.ChangeOfUse.increase`](../../Canteen/ITA/S13/ChangeOfUse.lean#L47), [`Canteen.ITA.ChangeOfUse.decrease`](../../Canteen/ITA/S13/ChangeOfUse.lean#L51), [`Canteen.ITA.ChangeOfUse.Transfer.capitalCost`](../../Canteen/ITA/S13/ChangeOfUse.lean#L68), [`Canteen.ITA.ChangeOfUse.toIncome_le`](../../Canteen/ITA/S13/ChangeOfUse.lean#L83), [`Canteen.ITA.ChangeOfUse.toIncome_loss`](../../Canteen/ITA/S13/ChangeOfUse.lean#L86), [`Canteen.ITA.ChangeOfUse.mixed_le`](../../Canteen/ITA/S13/ChangeOfUse.lean#L90), [`Canteen.ITA.ChangeOfUse.transfer_at_cost`](../../Canteen/ITA/S13/ChangeOfUse.lean#L98), [`Canteen.ITA.ChangeOfUse.transfer_half`](../../Canteen/ITA/S13/ChangeOfUse.lean#L102)
+
+### R122. Replacing depreciable property, and when an involuntary disposition happens
+
+**Status:** proven · **Citation:** ITA 13(4), (4.1); 44(2), (4) to (6) · **Uses:** R24, R28
+
+Depreciable property expropriated, destroyed or stolen, or a former business property, that is replaced in time defers its recapture, up to what was spent on the replacement, by moving that amount to the replacement's class (13(4)); an involuntary disposition happens at the earliest of agreeing to compensation, its final determination, two years after the loss without proceedings, death or emigration, and a winding-up (44(2)); the 13(4) and 44(1) elections go together (44(4)); a building's gain may be moved to its land (44(6)). Proven: never more deferred than the recapture or the amount spent, the total credited unchanged, and the parts' total unchanged.
+
+**Lean:** [`Canteen.ITA.ReplacementDepreciable.Replacement.qualifies`](../../Canteen/ITA/S13/ReplacementDepreciable.lean#L54), [`Canteen.ITA.ReplacementDepreciable.applies`](../../Canteen/ITA/S13/ReplacementDepreciable.lean#L68), [`Canteen.ITA.ReplacementDepreciable.reduction`](../../Canteen/ITA/S13/ReplacementDepreciable.lean#L73), [`Canteen.ITA.ReplacementDepreciable.creditedProceeds`](../../Canteen/ITA/S13/ReplacementDepreciable.lean#L76), [`Canteen.ITA.ReplacementDepreciable.replacementCredit`](../../Canteen/ITA/S13/ReplacementDepreciable.lean#L79), [`Canteen.ITA.ReplacementDepreciable.Timing.disposedOn`](../../Canteen/ITA/S13/ReplacementDepreciable.lean#L101), [`Canteen.ITA.ReplacementDepreciable.reallocate`](../../Canteen/ITA/S13/ReplacementDepreciable.lean#L108), [`Canteen.ITA.ReplacementDepreciable.reduction_le_recapture`](../../Canteen/ITA/S13/ReplacementDepreciable.lean#L124), [`Canteen.ITA.ReplacementDepreciable.reduction_le_spent`](../../Canteen/ITA/S13/ReplacementDepreciable.lean#L130), [`Canteen.ITA.ReplacementDepreciable.conserved`](../../Canteen/ITA/S13/ReplacementDepreciable.lean#L140), [`Canteen.ITA.ReplacementDepreciable.reallocate_total`](../../Canteen/ITA/S13/ReplacementDepreciable.lean#L144)
 
 ### R70. A corporation's year, to taxable income and tax
 

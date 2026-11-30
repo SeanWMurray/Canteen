@@ -149,6 +149,7 @@ import Canteen.ITA.S56.IndirectBenefits
 import Canteen.ITA.S56.ThirdPartySupport
 import Canteen.ITA.S13.BuildingAndLand
 import Canteen.ITA.S13.ChangeOfUse
+import Canteen.ITA.S13.ReplacementDepreciable
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -343,3 +344,4 @@ import Canteen.Tests.IndirectBenefits
 import Canteen.Tests.ThirdPartySupport
 import Canteen.Tests.BuildingAndLand
 import Canteen.Tests.ChangeOfUse
+import Canteen.Tests.ReplacementDepreciable
