@@ -31,8 +31,11 @@ first) taxation year after the initial year, which for a calendar-year taxpayer 
 months after its end. Whether the property is a replacement property (44(5)), whether its proceeds
 are of the kinds in (a), whether it was a former business property (248(1)), and the election, are
 facts. For depreciable property, (e)(i)(A)(I) uses the lesser of proceeds and cost, which gives the
-same excess. 13(4), 44(2), (4) to (6) are in `ReplacementDepreciable`. Not encoded: the reserve in (e)(ii) and (iii)
-(with 44(1.1)), and 44(7).
+same excess. **(e)(ii), (iii)** The gain for the initial year is that gain, and for each later year the reserve
+claimed the year before, less a reserve claimed for the year, at most the lesser of (C) a reasonable reserve for
+proceeds payable after the year and (D) 1/5 of the gain times 4 less the preceding years ending after the
+disposition; **44(1.1)** 1/10 and 9 for real property transferred to a child under 73(3), (3.1). The reasonable
+reserve is given. 13(4), 44(2), (4) to (6) are in `ReplacementDepreciable`. Not encoded: 44(7).
 -/
 
 namespace Canteen.ITA.ReplacementProperty
@@ -129,6 +132,31 @@ def rule : Rule Facts where
   explain := explain
   sound := fun f => by unfold explain; split <;> simp_all
 
+/-! ## (e)(ii), (iii): the reserve, with 44(1.1) -/
+
+structure Reserve where
+  /-- (e)(i): the gain for the initial year, before the reserve. -/
+  initialGain : Cents
+  /-- (C): a reasonable reserve for the proceeds payable after the year. -/
+  reasonable : Cents
+  /-- The amount claimed. -/
+  claimed : Cents
+  /-- (D): the preceding taxation years ending after the disposition. -/
+  yearsAfter : Nat
+  /-- 44(1.1): real property transferred to a child under 73(3), (3.1): tenths over 9 years instead of fifths over 4. -/
+  toChild : Bool := false
+  deriving Repr, DecidableEq, Inhabited
+
+/-- (D): the cap by years. -/
+def Reserve.yearsCap (r : Reserve) : Cents :=
+  if r.toChild then r.initialGain * (9 - r.yearsAfter) / 10 else r.initialGain * (4 - r.yearsAfter) / 5
+
+/-- (iii): the reserve deducted. -/
+def Reserve.allowed (r : Reserve) : Cents := min r.claimed (min r.reasonable r.yearsCap)
+
+/-- (e): the gain for the year, given the reserve claimed the year before (none in the initial year). -/
+def Reserve.yearGain (r : Reserve) (prior : Option Cents) : Cents := prior.getD r.initialGain - r.allowed
+
 /-! ## Truths about replacement property -/
 
 private theorem min_add_sub (a b : Nat) : min a b + (a - b) = a := by omega
@@ -148,5 +176,13 @@ theorem fully_reinvested (f : Facts) (h : applies.holds f = true) (hr : f.procee
 /-- A share is never former property. -/
 theorem not_a_share (f : Facts) (h : f.share = true) : applies.holds f = false := by
   simp [applies, h]
+
+/-- (D): from the fifth year after (the tenth, for a child), no reserve. -/
+theorem reserve_ends (r : Reserve) (h : r.toChild = false) (hy : 4 ≤ r.yearsAfter) : r.allowed = 0 := by
+  have : 4 - r.yearsAfter = 0 := Nat.sub_eq_zero_of_le hy
+  simp [Reserve.allowed, Reserve.yearsCap, h, this]
+
+/-- (iii): never more than claimed. -/
+theorem reserve_le (r : Reserve) : r.allowed ≤ r.claimed := Nat.min_le_left _ _
 
 end Canteen.ITA.ReplacementProperty

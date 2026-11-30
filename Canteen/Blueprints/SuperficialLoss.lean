@@ -499,13 +499,16 @@ def blueprint : Blueprint where
             "proceeds include it and no loss is allowed (86(2)). Proven: an estate freeze has no gain."
           lean := [``ShareExchange.applies, ``ShareExchange.proceeds, ``ShareExchange.newCost, ``ShareExchange.freeze_no_gain,
             ``ShareExchange.benefit_taxed, ``ShareExchange.not_with_85], uses := ["R8", "R17"] },
-        { id := "R28", kind := .law, title := "Replacement property", citation := "ITA 44(1)"
+        { id := "R28", kind := .law, title := "Replacement property", citation := "ITA 44(1), (1.1)"
           statement := "Where property (not a share) is expropriated, destroyed or stolen, or a former business property is " ++
             "sold, and a replacement is acquired within two (or one) taxation years after, the taxpayer may elect to recognize " ++
-            "only the proceeds not reinvested; the rest of the gain reduces the replacement's cost. Proven: the gain recognized " ++
-            "and deferred add up to the gain otherwise, and full reinvestment defers all of it."
+            "only the proceeds not reinvested; the rest of the gain reduces the replacement's cost; a reserve for proceeds " ++
+            "payable later spreads the gain over up to five years (ten for real property to a child, 44(1.1)). Proven: the " ++
+            "gain recognized and deferred add up to the gain otherwise, full reinvestment defers all of it, the reserve is " ++
+            "never more than claimed, and none from the fifth year."
           lean := [``ReplacementProperty.applies, ``ReplacementProperty.gain, ``ReplacementProperty.replacementCostAfter,
-            ``ReplacementProperty.gain_add_deferred, ``ReplacementProperty.fully_reinvested], uses := ["R8"] },
+            ``ReplacementProperty.gain_add_deferred, ``ReplacementProperty.fully_reinvested, ``ReplacementProperty.Reserve.allowed,
+            ``ReplacementProperty.Reserve.yearGain, ``ReplacementProperty.reserve_ends, ``ReplacementProperty.reserve_le], uses := ["R8"] },
         { id := "R29", kind := .law, title := "Identical properties: the average cost", citation := "ITA 47(1)"
           statement := "Identical properties (such as shares of one class) form a pool, each at the average cost; a sale takes " ++
             "its share of the pool's total cost, and additions to cost (such as a 53(1)(f) superficial loss) are averaged in. " ++

@@ -1376,11 +1376,11 @@ All of a taxpayer's shares of a class exchanged in a reorganization of capital f
 
 ### R28. Replacement property
 
-**Status:** proven · **Citation:** ITA 44(1) · **Uses:** R8
+**Status:** proven · **Citation:** ITA 44(1), (1.1) · **Uses:** R8
 
-Where property (not a share) is expropriated, destroyed or stolen, or a former business property is sold, and a replacement is acquired within two (or one) taxation years after, the taxpayer may elect to recognize only the proceeds not reinvested; the rest of the gain reduces the replacement's cost. Proven: the gain recognized and deferred add up to the gain otherwise, and full reinvestment defers all of it.
+Where property (not a share) is expropriated, destroyed or stolen, or a former business property is sold, and a replacement is acquired within two (or one) taxation years after, the taxpayer may elect to recognize only the proceeds not reinvested; the rest of the gain reduces the replacement's cost; a reserve for proceeds payable later spreads the gain over up to five years (ten for real property to a child, 44(1.1)). Proven: the gain recognized and deferred add up to the gain otherwise, full reinvestment defers all of it, the reserve is never more than claimed, and none from the fifth year.
 
-**Lean:** [`Canteen.ITA.ReplacementProperty.applies`](../../Canteen/ITA/S44/ReplacementProperty.lean#L80), [`Canteen.ITA.ReplacementProperty.gain`](../../Canteen/ITA/S44/ReplacementProperty.lean#L99), [`Canteen.ITA.ReplacementProperty.replacementCostAfter`](../../Canteen/ITA/S44/ReplacementProperty.lean#L105), [`Canteen.ITA.ReplacementProperty.gain_add_deferred`](../../Canteen/ITA/S44/ReplacementProperty.lean#L136), [`Canteen.ITA.ReplacementProperty.fully_reinvested`](../../Canteen/ITA/S44/ReplacementProperty.lean#L142)
+**Lean:** [`Canteen.ITA.ReplacementProperty.applies`](../../Canteen/ITA/S44/ReplacementProperty.lean#L83), [`Canteen.ITA.ReplacementProperty.gain`](../../Canteen/ITA/S44/ReplacementProperty.lean#L102), [`Canteen.ITA.ReplacementProperty.replacementCostAfter`](../../Canteen/ITA/S44/ReplacementProperty.lean#L108), [`Canteen.ITA.ReplacementProperty.gain_add_deferred`](../../Canteen/ITA/S44/ReplacementProperty.lean#L164), [`Canteen.ITA.ReplacementProperty.fully_reinvested`](../../Canteen/ITA/S44/ReplacementProperty.lean#L170), [`Canteen.ITA.ReplacementProperty.Reserve.allowed`](../../Canteen/ITA/S44/ReplacementProperty.lean#L154), [`Canteen.ITA.ReplacementProperty.Reserve.yearGain`](../../Canteen/ITA/S44/ReplacementProperty.lean#L157), [`Canteen.ITA.ReplacementProperty.reserve_ends`](../../Canteen/ITA/S44/ReplacementProperty.lean#L180), [`Canteen.ITA.ReplacementProperty.reserve_le`](../../Canteen/ITA/S44/ReplacementProperty.lean#L185)
 
 ### R29. Identical properties: the average cost
 

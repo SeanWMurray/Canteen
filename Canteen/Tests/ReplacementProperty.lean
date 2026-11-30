@@ -40,4 +40,15 @@ example : gain { warehouse with kind := .other } = 60000000 := by decide
    "5. The gain otherwise would be $600,000.00; the proceeds exceed the replacement property's cost of $900,000.00 (and outlays) by $100,000.00. The gain is the lesser, $100,000.00. [ITA 44(1)(e)(i)]",
    "6. The $500,000.00 deferred reduces the replacement property's cost to $400,000.00. [ITA 44(1)(f)]"]
 
+-- (e)(ii), (iii): a $50,000 gain, most of the proceeds payable later: a $40,000 reserve claimed in the initial year
+-- (the cap is 4/5, $40,000): $10,000 gained; next year, $30,000 claimed (cap 3/5): the $40,000 less $30,000, $10,000.
+def res : Reserve := { initialGain := 5000000, reasonable := 4500000, claimed := 4000000, yearsAfter := 0 }
+example : res.allowed = 4000000 ∧ res.yearGain none = 1000000 := by decide
+example : ({ res with claimed := 3500000, yearsAfter := 1 } : Reserve).allowed = 3000000 ∧
+    ({ res with claimed := 3500000, yearsAfter := 1 } : Reserve).yearGain (some 4000000) = 1000000 := by decide
+-- 44(1.1): real property to a child: tenths over 9 years: up to 9/10, $45,000.
+example : ({ res with claimed := 5000000, reasonable := 5000000, toChild := true } : Reserve).allowed = 4500000 := by decide
+-- Four years after: no reserve.
+example : ({ res with yearsAfter := 4 } : Reserve).allowed = 0 := by decide
+
 end Canteen.Tests.ReplacementProperty
