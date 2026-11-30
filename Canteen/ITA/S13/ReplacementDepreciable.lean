@@ -4,7 +4,7 @@ import Canteen.Core.Answer
 import Canteen.Core.Date
 
 /-!
-# Subsections 13(4), (4.1) and 44(1.1), (2), (4) to (6): replacement of depreciable property, and its timing
+# Subsections 13(4), (4.1) and 44(2), (4) to (6): replacement of depreciable property, and its timing
 
 *Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-13-4-44-2-6.txt`):
 
@@ -19,8 +19,7 @@ of the replacement's acquisition and the former property's disposition. **13(4.1
 acquired to replace the former property, (a.1) put to the same or a similar use, (b) for the same or a similar
 business, and (c), (d) taxable Canadian property where the former property was (not treaty-protected, if it was not).
 
-**44(1.1)** For property transferred to a child under 73(3), the 44(1)(e)(iii) reserve is read with 1/10 and 9 for 1/5
-and 4. **44(2)** For involuntary dispositions, the property is disposed of, and the proceeds receivable, at the earliest
+(44(1.1), the reserve on a transfer to a child, is in `ReplacementProperty`.) **44(2)** For involuntary dispositions, the property is disposed of, and the proceeds receivable, at the earliest
 of (a) agreeing to full compensation, (b) the compensation being finally determined, (c) two years after the loss
 without proceedings, (d) a disposition deemed by 70 or 128.1(4)(b), and (e) for a corporation (not an 88(1)
 subsidiary), immediately before its winding-up. **44(4)** An election under 44(1) is one under 13(4), and the reverse.
