@@ -1492,11 +1492,11 @@ An individual deducts 14% of the basic personal amount ($12,298 plus an enhancem
 
 ### R43. The charitable donation credit
 
-**Status:** proven · **Citation:** ITA 118.1(1), (3) · **Uses:** R41
+**Status:** proven · **Citation:** ITA 118.1(1) "total gifts" (a), (c), (d), (3) · **Uses:** R41
 
-Gifts to qualified donees (of the year and five before) count up to 75% of income plus 25% of the gains on gifted property (all of income in the year of death); the credit is 14% of the first $200, 33% of gifts matched by income in the top bracket, and 29% of the rest. Proven: total gifts never exceed income.
+Gifts to qualified donees (of the year and five before) count up to 75% of income plus 25% of the gains on gifted property (all of income in the year of death); the credit is 14% of the first $200, 33% of gifts matched by income in the top bracket, and 29% of the rest; certified cultural and ecological gifts count beyond the income limit. Proven: the charitable gifts counted never exceed income, nor total gifts without cultural or ecological gifts, which count in full.
 
-**Lean:** [`Canteen.ITA.Donations.totalGifts`](../../Canteen/ITA/S118_1/Donations.lean#L43), [`Canteen.ITA.Donations.credit`](../../Canteen/ITA/S118_1/Donations.lean#L53), [`Canteen.ITA.Donations.totalGifts_le_income`](../../Canteen/ITA/S118_1/Donations.lean#L71), [`Canteen.ITA.Donations.death_year`](../../Canteen/ITA/S118_1/Donations.lean#L77)
+**Lean:** [`Canteen.ITA.Donations.totalGifts`](../../Canteen/ITA/S118_1/Donations.lean#L53), [`Canteen.ITA.Donations.credit`](../../Canteen/ITA/S118_1/Donations.lean#L61), [`Canteen.ITA.Donations.totalGifts_le_income`](../../Canteen/ITA/S118_1/Donations.lean#L89), [`Canteen.ITA.Donations.death_year`](../../Canteen/ITA/S118_1/Donations.lean#L85), [`Canteen.ITA.Donations.limitedGifts`](../../Canteen/ITA/S118_1/Donations.lean#L48), [`Canteen.ITA.Donations.limitedGifts_le_income`](../../Canteen/ITA/S118_1/Donations.lean#L79), [`Canteen.ITA.Donations.cultural_ecological_uncapped`](../../Canteen/ITA/S118_1/Donations.lean#L96)
 
 ### R44. Corporate rates
 

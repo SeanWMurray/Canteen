@@ -603,11 +603,14 @@ def blueprint : Blueprint where
           lean := [``PersonalCredits.basicPersonalAmount, ``PersonalCredits.eligibleDependant, ``PersonalCredits.credit,
             ``PersonalCredits.bpa_between, ``PersonalCredits.full_below, ``PersonalCredits.dependant_le,
             ``PersonalCredits.caregiverAmounts, ``PersonalCredits.caregiver_le], uses := ["R41"] },
-        { id := "R43", kind := .law, title := "The charitable donation credit", citation := "ITA 118.1(1), (3)"
+        { id := "R43", kind := .law, title := "The charitable donation credit", citation := "ITA 118.1(1) \"total gifts\" (a), (c), (d), (3)"
           statement := "Gifts to qualified donees (of the year and five before) count up to 75% of income plus 25% of the gains " ++
             "on gifted property (all of income in the year of death); the credit is 14% of the first $200, 33% of gifts matched " ++
-            "by income in the top bracket, and 29% of the rest. Proven: total gifts never exceed income."
-          lean := [``Donations.totalGifts, ``Donations.credit, ``Donations.totalGifts_le_income, ``Donations.death_year],
+            "by income in the top bracket, and 29% of the rest; certified cultural and ecological gifts count beyond the " ++
+            "income limit. Proven: the charitable gifts counted never exceed income, nor total gifts without cultural or " ++
+            "ecological gifts, which count in full."
+          lean := [``Donations.totalGifts, ``Donations.credit, ``Donations.totalGifts_le_income, ``Donations.death_year,
+            ``Donations.limitedGifts, ``Donations.limitedGifts_le_income, ``Donations.cultural_ecological_uncapped],
           uses := ["R41"] },
         { id := "R44", kind := .law, title := "Corporate rates", citation := "ITA 123(1); 124(1); 123.4(2); 125(1)"
           statement := "A corporation pays 38%, less the 10% provincial abatement, less 13% of its full rate taxable income, less " ++

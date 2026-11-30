@@ -22,4 +22,11 @@ example : totalGifts { big with giftGains := 2000000 } = 8000000 := by decide
 -- In the year of death, up to all of the income.
 example : totalGifts { big with deathYear := true } = 10000000 := by decide
 
+-- "total gifts" (c), (d): a $150,000 painting certified as cultural property, given to a designated gallery by someone
+-- with $100,000 of income: it counts in full, beyond the income; ecological land likewise.
+example : totalGifts { big with charitableGifts := 0, culturalGifts := 15000000 } = 15000000 := by decide
+example : totalGifts { big with ecologicalGifts := 5000000 } = 12500000 := by decide
+-- The charitable gifts are still limited to 75% of income, and carried forward.
+example : limitedGifts { big with culturalGifts := 15000000 } = 7500000 ∧ carriedForward { big with culturalGifts := 15000000 } = 2500000 := by decide
+
 end Canteen.Tests.Donations
