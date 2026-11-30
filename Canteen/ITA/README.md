@@ -114,6 +114,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S212/NonResidentSurplusStripping.lean`: subsections 212.1(1), (1.1), (1.2), (3)(a) and (4)
 - `S20/LostSource.lean`: section 20.1
 - `S15/BenefitRules.lean`: subsections 15(1.1) to (1.4)
+- `S56/IndirectBenefits.lean`: subsection 56(2) and section 246
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (3.32), (4) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

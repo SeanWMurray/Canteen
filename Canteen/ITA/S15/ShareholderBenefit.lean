@@ -18,8 +18,8 @@ shareholders; or (d) by an action to which 84(1)(c.1) to (c.3) applies.
 
 Whether the benefit was conferred on the person in their capacity as shareholder (rather than, for
 example, as an employee, where 6(1)(a) applies instead) is often a judgment call. The benefit is its
-value less what the shareholder paid for it. 15(1.1) to (1.4) are in `BenefitRules`. Not encoded: 15(7), (9), 56(2) and 246(1)
-(benefits to others), 80.4 (in `ShareholderLoans`), and the corporation's side (no deduction, 18(1)(a)).
+value less what the shareholder paid for it. 15(1.1) to (1.4) are in `BenefitRules`. 56(2) and 246(1) (benefits to others) are in
+`IndirectBenefits`. Not encoded: 15(7), (9), 80.4 (in `ShareholderLoans`), and the corporation's side (no deduction, 18(1)(a)).
 -/
 
 namespace Canteen.ITA.ShareholderBenefit

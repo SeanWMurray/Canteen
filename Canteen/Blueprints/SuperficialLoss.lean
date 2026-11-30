@@ -116,6 +116,7 @@ import Canteen.ITA.S88.WindingUpCanadian
 import Canteen.ITA.S212.NonResidentSurplusStripping
 import Canteen.ITA.S20.LostSource
 import Canteen.ITA.S15.BenefitRules
+import Canteen.ITA.S56.IndirectBenefits
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1222,6 +1223,16 @@ def blueprint : Blueprint where
             ``BenefitRules.Relative.attributed, ``BenefitRules.Relative.forShareholder, ``BenefitRules.stock_le,
             ``BenefitRules.no_purpose, ``BenefitRules.paid_in_full, ``BenefitRules.excluded_trust, ``BenefitRules.arms_length],
           uses := ["R65"] },
+        { id := "R118", kind := .law, title := "Indirect payments and conferred benefits", citation := "ITA 56(2); 246(1), (2)"
+          statement := "A payment made at a taxpayer's direction to someone else, for the taxpayer's benefit or as a benefit it " ++
+            "wished to confer, is the taxpayer's income to the extent it would be if paid to the taxpayer (56(2)); a benefit " ++
+            "conferred by any means is income (or, for a non-resident, a Part XIII payment) to the extent not otherwise " ++
+            "included and that it would be as a direct payment, except in a bona fide arm's length bargain (246). Proven: " ++
+            "never more than would be income if paid directly, nothing that would not be, no benefit at arm's length, and " ++
+            "no double counting."
+          lean := [``IndirectBenefits.Payment.applies, ``IndirectBenefits.Payment.inclusion, ``IndirectBenefits.Benefit.amount246,
+            ``IndirectBenefits.Benefit.inclusion, ``IndirectBenefits.Benefit.partXIIIPayment, ``IndirectBenefits.payment_le,
+            ``IndirectBenefits.not_income, ``IndirectBenefits.arms_length, ``IndirectBenefits.no_double] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

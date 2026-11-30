@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 157 statements:** 138 proven, 16 encoded, 3 not formalized.
+**Status of the 158 statements:** 139 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -157,16 +157,17 @@ graph TD
   n144["R115 · Shares sold by a non-resident to a non-arm's length Canadian corporation"]:::proven
   n145["R116 · Borrowed money after the source of income is lost"]:::proven
   n146["R117 · Stock dividends, forgiven debts, sales tax and relatives of shareholders"]:::proven
-  n147["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n148["R87 · The student loan interest credit"]:::proven
-  n149["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n150["R35 · An individual's year, to taxable income and tax"]:::proven
-  n151["R48 · The minimum tax"]:::proven
-  n152["R11 · The principal residence exemption"]:::proven
-  n153["R2 · Cost of the substituted property"]:::proven
-  n154["N1 · Inputs decided by other provisions"]:::notFormalized
-  n155["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n156["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n147["R118 · Indirect payments and conferred benefits"]:::proven
+  n148["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n149["R87 · The student loan interest credit"]:::proven
+  n150["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n151["R35 · An individual's year, to taxable income and tax"]:::proven
+  n152["R48 · The minimum tax"]:::proven
+  n153["R11 · The principal residence exemption"]:::proven
+  n154["R2 · Cost of the substituted property"]:::proven
+  n155["N1 · Inputs decided by other provisions"]:::notFormalized
+  n156["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n157["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -319,59 +320,59 @@ graph TD
   n113 --> n144
   n81 --> n145
   n97 --> n146
-  n44 --> n147
-  n45 --> n147
-  n57 --> n147
-  n60 --> n147
-  n77 --> n147
-  n78 --> n147
-  n80 --> n147
-  n101 --> n147
-  n102 --> n147
-  n103 --> n147
-  n44 --> n150
-  n45 --> n150
-  n53 --> n150
-  n55 --> n150
-  n56 --> n150
-  n58 --> n150
-  n73 --> n150
-  n74 --> n150
-  n75 --> n150
-  n76 --> n150
-  n81 --> n150
-  n82 --> n150
-  n83 --> n150
-  n84 --> n150
-  n85 --> n150
-  n87 --> n150
-  n88 --> n150
-  n89 --> n150
-  n90 --> n150
-  n91 --> n150
-  n92 --> n150
-  n93 --> n150
-  n94 --> n150
-  n97 --> n150
-  n100 --> n150
-  n148 --> n150
-  n149 --> n150
+  n44 --> n148
+  n45 --> n148
+  n57 --> n148
+  n60 --> n148
+  n77 --> n148
+  n78 --> n148
+  n80 --> n148
+  n101 --> n148
+  n102 --> n148
+  n103 --> n148
+  n44 --> n151
+  n45 --> n151
+  n53 --> n151
+  n55 --> n151
+  n56 --> n151
+  n58 --> n151
+  n73 --> n151
+  n74 --> n151
+  n75 --> n151
+  n76 --> n151
+  n81 --> n151
+  n82 --> n151
+  n83 --> n151
+  n84 --> n151
+  n85 --> n151
+  n87 --> n151
+  n88 --> n151
+  n89 --> n151
+  n90 --> n151
+  n91 --> n151
+  n92 --> n151
+  n93 --> n151
+  n94 --> n151
+  n97 --> n151
+  n100 --> n151
+  n149 --> n151
   n150 --> n151
-  n44 --> n152
-  n50 --> n152
-  n11 --> n153
-  n1 --> n154
-  n5 --> n154
-  n6 --> n154
-  n8 --> n154
-  n37 --> n154
-  n153 --> n154
-  n38 --> n154
-  n30 --> n155
-  n32 --> n156
-  n34 --> n156
-  n39 --> n156
-  n42 --> n156
+  n151 --> n152
+  n44 --> n153
+  n50 --> n153
+  n11 --> n154
+  n1 --> n155
+  n5 --> n155
+  n6 --> n155
+  n8 --> n155
+  n37 --> n155
+  n154 --> n155
+  n38 --> n155
+  n30 --> n156
+  n32 --> n157
+  n34 --> n157
+  n39 --> n157
+  n42 --> n157
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -535,16 +536,17 @@ graph TD
   n144["R115"]:::proven
   n145["R116"]:::proven
   n146["R117"]:::proven
-  n147["R70"]:::proven
-  n148["R87"]:::proven
-  n149["R94"]:::proven
-  n150["R35"]:::proven
-  n151["R48"]:::proven
-  n152["R11"]:::proven
-  n153["R2"]:::proven
-  n154["N1"]:::notFormalized
-  n155["N2"]:::notFormalized
-  n156["N4"]:::notFormalized
+  n147["R118"]:::proven
+  n148["R70"]:::proven
+  n149["R87"]:::proven
+  n150["R94"]:::proven
+  n151["R35"]:::proven
+  n152["R48"]:::proven
+  n153["R11"]:::proven
+  n154["R2"]:::proven
+  n155["N1"]:::notFormalized
+  n156["N2"]:::notFormalized
+  n157["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -777,68 +779,68 @@ graph TD
   n113 -.-> n144
   n81 -.-> n145
   n97 --> n146
-  n44 --> n147
-  n57 --> n147
-  n45 --> n147
-  n101 --> n147
-  n102 --> n147
-  n103 --> n147
-  n78 --> n147
-  n77 --> n147
-  n80 --> n147
-  n60 -.-> n147
-  n93 --> n150
-  n55 --> n150
-  n94 --> n150
-  n81 --> n150
-  n91 --> n150
-  n84 --> n150
-  n58 --> n150
-  n97 --> n150
-  n149 --> n150
-  n44 --> n150
-  n87 --> n150
-  n73 --> n150
-  n56 --> n150
-  n100 --> n150
-  n92 --> n150
-  n85 --> n150
-  n45 --> n150
-  n53 --> n150
-  n89 --> n150
-  n90 --> n150
-  n148 --> n150
-  n82 --> n150
-  n74 --> n150
-  n83 --> n150
-  n76 --> n150
-  n75 --> n150
-  n88 -.-> n150
+  n44 --> n148
+  n57 --> n148
+  n45 --> n148
+  n101 --> n148
+  n102 --> n148
+  n103 --> n148
+  n78 --> n148
+  n77 --> n148
+  n80 --> n148
+  n60 -.-> n148
+  n93 --> n151
   n55 --> n151
-  n150 --> n151
+  n94 --> n151
   n81 --> n151
   n91 --> n151
   n84 --> n151
   n58 --> n151
-  n45 --> n151
+  n97 --> n151
+  n150 --> n151
+  n44 --> n151
   n87 --> n151
   n73 --> n151
+  n56 --> n151
   n100 --> n151
-  n44 -.-> n152
-  n50 -.-> n152
-  n11 -.-> n153
-  n1 -.-> n154
-  n5 -.-> n154
-  n6 -.-> n154
-  n8 -.-> n154
-  n37 -.-> n154
-  n153 -.-> n154
-  n38 -.-> n154
-  n30 -.-> n155
-  n32 -.-> n156
-  n34 -.-> n156
-  n39 -.-> n156
-  n42 -.-> n156
+  n92 --> n151
+  n85 --> n151
+  n45 --> n151
+  n53 --> n151
+  n89 --> n151
+  n90 --> n151
+  n149 --> n151
+  n82 --> n151
+  n74 --> n151
+  n83 --> n151
+  n76 --> n151
+  n75 --> n151
+  n88 -.-> n151
+  n55 --> n152
+  n151 --> n152
+  n81 --> n152
+  n91 --> n152
+  n84 --> n152
+  n58 --> n152
+  n45 --> n152
+  n87 --> n152
+  n73 --> n152
+  n100 --> n152
+  n44 -.-> n153
+  n50 -.-> n153
+  n11 -.-> n154
+  n1 -.-> n155
+  n5 -.-> n155
+  n6 -.-> n155
+  n8 -.-> n155
+  n37 -.-> n155
+  n154 -.-> n155
+  n38 -.-> n155
+  n30 -.-> n156
+  n32 -.-> n157
+  n34 -.-> n157
+  n39 -.-> n157
+  n42 -.-> n157
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2033,6 +2035,14 @@ Borrowed money used for capital property (not real or depreciable property) that
 A stock dividend paid to shift value from a specified shareholder is income at its value beyond what 82(1) includes (15(1.1)); a forgiven shareholder debt is a benefit of the forgiven amount (15(1.2), (1.21)); costs include sales tax (15(1.3)); and a benefit to an individual not at arm's length with, or affiliated with, a shareholder is the shareholder's, unless included in someone's income or the individual is an excluded trust (15(1.4)). Proven: never more than the stock dividend's value, nothing without the purpose, nothing forgiven when paid in full, and no attribution to the shareholder for an excluded trust or an arm's length person.
 
 **Lean:** [`Canteen.ITA.BenefitRules.StockDividend.inclusion`](../../Canteen/ITA/S15/BenefitRules.lean#L43), [`Canteen.ITA.BenefitRules.Forgiveness.forgiven`](../../Canteen/ITA/S15/BenefitRules.lean#L55), [`Canteen.ITA.BenefitRules.costWithTax`](../../Canteen/ITA/S15/BenefitRules.lean#L60), [`Canteen.ITA.BenefitRules.Relative.attributed`](../../Canteen/ITA/S15/BenefitRules.lean#L73), [`Canteen.ITA.BenefitRules.Relative.forShareholder`](../../Canteen/ITA/S15/BenefitRules.lean#L76), [`Canteen.ITA.BenefitRules.stock_le`](../../Canteen/ITA/S15/BenefitRules.lean#L82), [`Canteen.ITA.BenefitRules.no_purpose`](../../Canteen/ITA/S15/BenefitRules.lean#L88), [`Canteen.ITA.BenefitRules.paid_in_full`](../../Canteen/ITA/S15/BenefitRules.lean#L92), [`Canteen.ITA.BenefitRules.excluded_trust`](../../Canteen/ITA/S15/BenefitRules.lean#L96), [`Canteen.ITA.BenefitRules.arms_length`](../../Canteen/ITA/S15/BenefitRules.lean#L100)
+
+### R118. Indirect payments and conferred benefits
+
+**Status:** proven · **Citation:** ITA 56(2); 246(1), (2)
+
+A payment made at a taxpayer's direction to someone else, for the taxpayer's benefit or as a benefit it wished to confer, is the taxpayer's income to the extent it would be if paid to the taxpayer (56(2)); a benefit conferred by any means is income (or, for a non-resident, a Part XIII payment) to the extent not otherwise included and that it would be as a direct payment, except in a bona fide arm's length bargain (246). Proven: never more than would be income if paid directly, nothing that would not be, no benefit at arm's length, and no double counting.
+
+**Lean:** [`Canteen.ITA.IndirectBenefits.Payment.applies`](../../Canteen/ITA/S56/IndirectBenefits.lean#L44), [`Canteen.ITA.IndirectBenefits.Payment.inclusion`](../../Canteen/ITA/S56/IndirectBenefits.lean#L46), [`Canteen.ITA.IndirectBenefits.Benefit.amount246`](../../Canteen/ITA/S56/IndirectBenefits.lean#L64), [`Canteen.ITA.IndirectBenefits.Benefit.inclusion`](../../Canteen/ITA/S56/IndirectBenefits.lean#L68), [`Canteen.ITA.IndirectBenefits.Benefit.partXIIIPayment`](../../Canteen/ITA/S56/IndirectBenefits.lean#L69), [`Canteen.ITA.IndirectBenefits.payment_le`](../../Canteen/ITA/S56/IndirectBenefits.lean#L84), [`Canteen.ITA.IndirectBenefits.not_income`](../../Canteen/ITA/S56/IndirectBenefits.lean#L90), [`Canteen.ITA.IndirectBenefits.arms_length`](../../Canteen/ITA/S56/IndirectBenefits.lean#L94), [`Canteen.ITA.IndirectBenefits.no_double`](../../Canteen/ITA/S56/IndirectBenefits.lean#L98)
 
 ### R70. A corporation's year, to taxable income and tax
 

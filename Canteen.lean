@@ -145,6 +145,7 @@ import Canteen.ITA.S88.WindingUpCanadian
 import Canteen.ITA.S212.NonResidentSurplusStripping
 import Canteen.ITA.S20.LostSource
 import Canteen.ITA.S15.BenefitRules
+import Canteen.ITA.S56.IndirectBenefits
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -335,3 +336,4 @@ import Canteen.Tests.WindingUpCanadian
 import Canteen.Tests.NonResidentSurplusStripping
 import Canteen.Tests.LostSource
 import Canteen.Tests.BenefitRules
+import Canteen.Tests.IndirectBenefits

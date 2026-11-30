@@ -1,0 +1,11 @@
+Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), subsections 56(2) and 246(1), (2)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+56(2) A payment or transfer of property made pursuant to the direction of, or with the concurrence of, a taxpayer to another person for the benefit of the taxpayer or as a benefit that the taxpayer desired to have conferred on the other person (other than by an assignment of any portion of a retirement pension under section 65.1 of the Canada Pension Plan or a comparable provision of a provincial pension plan as defined in section 3 of that Act) shall be included in computing the taxpayer’s income to the extent that it would be if the payment or transfer had been made to the taxpayer.
+
+246(1) Where at any time a person confers a benefit, either directly or indirectly, by any means whatever, on a taxpayer, the amount of the benefit shall, to the extent that it is not otherwise included in the taxpayer’s income or taxable income earned in Canada under Part I and would be included in the taxpayer’s income if the amount of the benefit were a payment made directly by the person to the taxpayer and if the taxpayer were resident in Canada, be(a)included in computing the taxpayer’s income or taxable income earned in Canada under Part I for the taxation year that includes that time; or(b)where the taxpayer is a non-resident person, deemed for the purposes of Part XIII to be a payment made at that time to the taxpayer in respect of property, services or otherwise, depending on the nature of the benefit.
+
+246(2) Where it is established that a transaction was entered into by persons dealing at arm’s length, bona fide and not pursuant to, or as part of, any other transaction and not to effect payment, in whole or in part, of an existing or future obligation, no party thereto shall be regarded, for the purpose of this section, as having conferred a benefit on a party with whom the first-mentioned party was so dealing.

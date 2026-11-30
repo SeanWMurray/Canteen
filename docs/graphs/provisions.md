@@ -131,8 +131,9 @@ flowchart BT
   v122["212.1 shares sold by a non-resident to a non-arm's length corporation"]:::prov
   v123["20.1 borrowed money after the source of income is lost"]:::prov
   v124["15(1.1) to (1.4) stock dividends, forgiven debts, relatives"]:::prov
-  v125["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v126["50(2) bad personal-use debts"]:::prov
+  v125["56(2), 246 indirect payments and conferred benefits"]:::prov
+  v126["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v127["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -240,13 +241,13 @@ flowchart BT
   v35 --> v119
   v35 --> v121
   v61 --> v124
-  v19 --> v125
-  v20 --> v125
-  v32 --> v125
-  v80 --> v125
-  v71 --> v125
-  v81 --> v125
-  v73 --> v125
-  v35 --> v125
+  v19 --> v126
+  v20 --> v126
+  v32 --> v126
+  v80 --> v126
+  v71 --> v126
+  v81 --> v126
+  v73 --> v126
+  v35 --> v126
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
