@@ -1504,11 +1504,11 @@ A CCPC's pool grows by 72% of its income taxed at the general rate (taxable inco
 
 ### R49. Interest on borrowed money
 
-**Status:** proven · **Citation:** ITA 20(1)(c)(i); 20(3)
+**Status:** proven · **Citation:** ITA 20(1)(c)(i) to (iii), (d); 20(2), (2.2), (3)
 
-Interest under a legal obligation on money borrowed and used for the purpose of earning income from a business or property is deductible, apportioned to the part traced to that use and capped at a reasonable amount; not for property with exempt income or life insurance; money borrowed to repay a borrowing takes its use. Proven: never more than the interest, nil for a personal use, and a refinancing inherits the original use.
+Interest under a legal obligation on money borrowed and used for the purpose of earning income from a business or property is deductible, apportioned to the part traced to that use and capped at a reasonable amount; not for property with exempt income or life insurance; money borrowed to repay a borrowing takes its use; compound interest paid is deductible too (20(1)(d)); a larger amount promised is the amount borrowed (20(2)); policies under registered plans are not life insurance (20(2.2)). Proven: never more than the interest and compound interest, nil for a personal use, a refinancing inherits the original use, and a registered policy is not barred.
 
-**Lean:** [`Canteen.ITA.InterestDeductibility.deductible`](../../Canteen/ITA/S20/InterestDeductibility.lean#L61), [`Canteen.ITA.InterestDeductibility.deduction`](../../Canteen/ITA/S20/InterestDeductibility.lean#L84), [`Canteen.ITA.InterestDeductibility.deduction_le`](../../Canteen/ITA/S20/InterestDeductibility.lean#L102), [`Canteen.ITA.InterestDeductibility.personal_nil`](../../Canteen/ITA/S20/InterestDeductibility.lean#L122), [`Canteen.ITA.InterestDeductibility.refinancing_inherits`](../../Canteen/ITA/S20/InterestDeductibility.lean#L114)
+**Lean:** [`Canteen.ITA.InterestDeductibility.deductible`](../../Canteen/ITA/S20/InterestDeductibility.lean#L83), [`Canteen.ITA.InterestDeductibility.deduction`](../../Canteen/ITA/S20/InterestDeductibility.lean#L113), [`Canteen.ITA.InterestDeductibility.deduction_le`](../../Canteen/ITA/S20/InterestDeductibility.lean#L132), [`Canteen.ITA.InterestDeductibility.personal_nil`](../../Canteen/ITA/S20/InterestDeductibility.lean#L152), [`Canteen.ITA.InterestDeductibility.refinancing_inherits`](../../Canteen/ITA/S20/InterestDeductibility.lean#L144), [`Canteen.ITA.InterestDeductibility.lifeInsurancePolicy`](../../Canteen/ITA/S20/InterestDeductibility.lean#L80), [`Canteen.ITA.InterestDeductibility.deemedBorrowed`](../../Canteen/ITA/S20/InterestDeductibility.lean#L106), [`Canteen.ITA.InterestDeductibility.deemedUsed`](../../Canteen/ITA/S20/InterestDeductibility.lean#L108), [`Canteen.ITA.InterestDeductibility.registered_policy`](../../Canteen/ITA/S20/InterestDeductibility.lean#L156)
 
 ### R50. The medical expense credit
 

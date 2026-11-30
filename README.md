@@ -98,7 +98,7 @@ Canteen/
     S15/ShareholderLoans.lean  15(2), (2.6), 80.4, 20(1)(j): shareholder loans
     S89/GeneralRateIncomePool.lean   89(1), 185.1: the general rate income pool, excessive eligible dividends, the election
     S127_5/MinimumTax.lean     127.5 to 127.531, 120.2: the minimum tax, and recovering it
-    S20/InterestDeductibility.lean   20(1)(c), 20(3): interest on borrowed money
+    S20/InterestDeductibility.lean   20(1)(c), (d), 20(2), (2.2), (3): interest on borrowed money
     S118_2/MedicalExpenses.lean   118.2(1): the medical expense credit
     S118_3/Disability.lean     118.3(1), (2): the disability tax credit, and its transfer
     S56/Support.lean           56(1)(b), 56.1(4), 60(b): support payments, child support first

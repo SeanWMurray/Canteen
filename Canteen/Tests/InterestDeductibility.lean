@@ -36,4 +36,16 @@ example : deduction { loan with interest := 3000000, reasonable := some 1200000 
 example : total [loan, { loan with use := .business }, { loan with use := .personal }] = 2000000 ∧
     propertyPart [loan, { loan with use := .business }] = 1000000 := by decide
 
+-- 20(1)(d): $500 of interest paid this year on last year's unpaid interest: deductible too.
+example : deduction { loan with compoundPaid := 50000 } = 1050000 := by decide
+-- 20(2.2): borrowed to fund an RRSP annuity policy: not a "life insurance policy", so not barred.
+example : deduction { loan with use := .lifeInsurance, excludedPolicy := true } = 1000000 := by decide
+example : deduction { loan with use := .lifeInsurance } = 0 := by decide
+-- 20(1)(c)(iii): interest on an assistance payment under an appropriation Act, without an income purpose.
+example : deduction { loan with use := .assistance, incomePurpose := .fact false } = 1000000 := by decide
+-- 20(2): $190,000 actually borrowed for a promise to pay $200,000, $95,000 of it used for the property: $100,000 of
+-- the larger amount is deemed so used.
+example : deemedBorrowed { loan with principal := 19000000, promised := some 20000000, traced := some 9500000 } = 20000000 ∧
+    deemedUsed { loan with principal := 19000000, promised := some 20000000, traced := some 9500000 } = 10000000 := by decide
+
 end Canteen.Tests.InterestDeductibility
