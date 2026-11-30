@@ -104,6 +104,7 @@ import Canteen.ITA.S212.NonResidentSurplusStripping
 import Canteen.ITA.S20.LostSource
 import Canteen.ITA.S15.BenefitRules
 import Canteen.ITA.S56.IndirectBenefits
+import Canteen.ITA.S56.ThirdPartySupport
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -323,6 +324,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S20.LostSource, "20.1 borrowed money after the source of income is lost"),
    (`Canteen.ITA.S15.BenefitRules, "15(1.1) to (1.4) stock dividends, forgiven debts, relatives"),
    (`Canteen.ITA.S56.IndirectBenefits, "56(2), 246 indirect payments and conferred benefits"),
+   (`Canteen.ITA.S56.ThirdPartySupport, "56.1(1) to (3), 60.1(1) to (3) support paid to others, and before the order"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

@@ -132,8 +132,9 @@ flowchart BT
   v123["20.1 borrowed money after the source of income is lost"]:::prov
   v124["15(1.1) to (1.4) stock dividends, forgiven debts, relatives"]:::prov
   v125["56(2), 246 indirect payments and conferred benefits"]:::prov
-  v126["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v127["50(2) bad personal-use debts"]:::prov
+  v126["56.1(1) to (3), 60.1(1) to (3) support paid to others, and before the order"]:::prov
+  v127["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v128["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -241,13 +242,14 @@ flowchart BT
   v35 --> v119
   v35 --> v121
   v61 --> v124
-  v19 --> v126
-  v20 --> v126
-  v32 --> v126
-  v80 --> v126
-  v71 --> v126
-  v81 --> v126
-  v73 --> v126
-  v35 --> v126
+  v57 --> v126
+  v19 --> v127
+  v20 --> v127
+  v32 --> v127
+  v80 --> v127
+  v71 --> v127
+  v81 --> v127
+  v73 --> v127
+  v35 --> v127
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

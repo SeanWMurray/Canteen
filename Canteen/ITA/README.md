@@ -115,6 +115,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S20/LostSource.lean`: section 20.1
 - `S15/BenefitRules.lean`: subsections 15(1.1) to (1.4), (7) and (9)
 - `S56/IndirectBenefits.lean`: subsection 56(2) and section 246
+- `S56/ThirdPartySupport.lean`: subsections 56.1(1) to (3) and 60.1(1) to (3)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (3.32), (4) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

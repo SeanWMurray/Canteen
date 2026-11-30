@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 158 statements:** 139 proven, 16 encoded, 3 not formalized.
+**Status of the 159 statements:** 140 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -158,16 +158,17 @@ graph TD
   n145["R116 · Borrowed money after the source of income is lost"]:::proven
   n146["R117 · Stock dividends, forgiven debts, sales tax and relatives of shareholders"]:::proven
   n147["R118 · Indirect payments and conferred benefits"]:::proven
-  n148["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n149["R87 · The student loan interest credit"]:::proven
-  n150["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n151["R35 · An individual's year, to taxable income and tax"]:::proven
-  n152["R48 · The minimum tax"]:::proven
-  n153["R11 · The principal residence exemption"]:::proven
-  n154["R2 · Cost of the substituted property"]:::proven
-  n155["N1 · Inputs decided by other provisions"]:::notFormalized
-  n156["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n157["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n148["R119 · Support paid to others, and before the order"]:::proven
+  n149["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n150["R87 · The student loan interest credit"]:::proven
+  n151["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n152["R35 · An individual's year, to taxable income and tax"]:::proven
+  n153["R48 · The minimum tax"]:::proven
+  n154["R11 · The principal residence exemption"]:::proven
+  n155["R2 · Cost of the substituted property"]:::proven
+  n156["N1 · Inputs decided by other provisions"]:::notFormalized
+  n157["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n158["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -320,59 +321,60 @@ graph TD
   n113 --> n144
   n81 --> n145
   n97 --> n146
-  n44 --> n148
-  n45 --> n148
-  n57 --> n148
-  n60 --> n148
-  n77 --> n148
-  n78 --> n148
-  n80 --> n148
-  n101 --> n148
-  n102 --> n148
-  n103 --> n148
-  n44 --> n151
-  n45 --> n151
-  n53 --> n151
-  n55 --> n151
-  n56 --> n151
-  n58 --> n151
-  n73 --> n151
-  n74 --> n151
-  n75 --> n151
-  n76 --> n151
-  n81 --> n151
-  n82 --> n151
-  n83 --> n151
-  n84 --> n151
-  n85 --> n151
-  n87 --> n151
-  n88 --> n151
-  n89 --> n151
-  n90 --> n151
-  n91 --> n151
-  n92 --> n151
-  n93 --> n151
-  n94 --> n151
-  n97 --> n151
-  n100 --> n151
-  n149 --> n151
-  n150 --> n151
+  n91 --> n148
+  n44 --> n149
+  n45 --> n149
+  n57 --> n149
+  n60 --> n149
+  n77 --> n149
+  n78 --> n149
+  n80 --> n149
+  n101 --> n149
+  n102 --> n149
+  n103 --> n149
+  n44 --> n152
+  n45 --> n152
+  n53 --> n152
+  n55 --> n152
+  n56 --> n152
+  n58 --> n152
+  n73 --> n152
+  n74 --> n152
+  n75 --> n152
+  n76 --> n152
+  n81 --> n152
+  n82 --> n152
+  n83 --> n152
+  n84 --> n152
+  n85 --> n152
+  n87 --> n152
+  n88 --> n152
+  n89 --> n152
+  n90 --> n152
+  n91 --> n152
+  n92 --> n152
+  n93 --> n152
+  n94 --> n152
+  n97 --> n152
+  n100 --> n152
+  n150 --> n152
   n151 --> n152
-  n44 --> n153
-  n50 --> n153
-  n11 --> n154
-  n1 --> n155
-  n5 --> n155
-  n6 --> n155
-  n8 --> n155
-  n37 --> n155
-  n154 --> n155
-  n38 --> n155
-  n30 --> n156
-  n32 --> n157
-  n34 --> n157
-  n39 --> n157
-  n42 --> n157
+  n152 --> n153
+  n44 --> n154
+  n50 --> n154
+  n11 --> n155
+  n1 --> n156
+  n5 --> n156
+  n6 --> n156
+  n8 --> n156
+  n37 --> n156
+  n155 --> n156
+  n38 --> n156
+  n30 --> n157
+  n32 --> n158
+  n34 --> n158
+  n39 --> n158
+  n42 --> n158
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -537,16 +539,17 @@ graph TD
   n145["R116"]:::proven
   n146["R117"]:::proven
   n147["R118"]:::proven
-  n148["R70"]:::proven
-  n149["R87"]:::proven
-  n150["R94"]:::proven
-  n151["R35"]:::proven
-  n152["R48"]:::proven
-  n153["R11"]:::proven
-  n154["R2"]:::proven
-  n155["N1"]:::notFormalized
-  n156["N2"]:::notFormalized
-  n157["N4"]:::notFormalized
+  n148["R119"]:::proven
+  n149["R70"]:::proven
+  n150["R87"]:::proven
+  n151["R94"]:::proven
+  n152["R35"]:::proven
+  n153["R48"]:::proven
+  n154["R11"]:::proven
+  n155["R2"]:::proven
+  n156["N1"]:::notFormalized
+  n157["N2"]:::notFormalized
+  n158["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -779,68 +782,69 @@ graph TD
   n113 -.-> n144
   n81 -.-> n145
   n97 --> n146
-  n44 --> n148
-  n57 --> n148
-  n45 --> n148
-  n101 --> n148
-  n102 --> n148
-  n103 --> n148
-  n78 --> n148
-  n77 --> n148
-  n80 --> n148
-  n60 -.-> n148
-  n93 --> n151
-  n55 --> n151
-  n94 --> n151
-  n81 --> n151
-  n91 --> n151
-  n84 --> n151
-  n58 --> n151
-  n97 --> n151
-  n150 --> n151
-  n44 --> n151
-  n87 --> n151
-  n73 --> n151
-  n56 --> n151
-  n100 --> n151
-  n92 --> n151
-  n85 --> n151
-  n45 --> n151
-  n53 --> n151
-  n89 --> n151
-  n90 --> n151
-  n149 --> n151
-  n82 --> n151
-  n74 --> n151
-  n83 --> n151
-  n76 --> n151
-  n75 --> n151
-  n88 -.-> n151
+  n91 -.-> n148
+  n44 --> n149
+  n57 --> n149
+  n45 --> n149
+  n101 --> n149
+  n102 --> n149
+  n103 --> n149
+  n78 --> n149
+  n77 --> n149
+  n80 --> n149
+  n60 -.-> n149
+  n93 --> n152
   n55 --> n152
-  n151 --> n152
+  n94 --> n152
   n81 --> n152
   n91 --> n152
   n84 --> n152
   n58 --> n152
-  n45 --> n152
+  n97 --> n152
+  n151 --> n152
+  n44 --> n152
   n87 --> n152
   n73 --> n152
+  n56 --> n152
   n100 --> n152
-  n44 -.-> n153
-  n50 -.-> n153
-  n11 -.-> n154
-  n1 -.-> n155
-  n5 -.-> n155
-  n6 -.-> n155
-  n8 -.-> n155
-  n37 -.-> n155
-  n154 -.-> n155
-  n38 -.-> n155
-  n30 -.-> n156
-  n32 -.-> n157
-  n34 -.-> n157
-  n39 -.-> n157
-  n42 -.-> n157
+  n92 --> n152
+  n85 --> n152
+  n45 --> n152
+  n53 --> n152
+  n89 --> n152
+  n90 --> n152
+  n150 --> n152
+  n82 --> n152
+  n74 --> n152
+  n83 --> n152
+  n76 --> n152
+  n75 --> n152
+  n88 -.-> n152
+  n55 --> n153
+  n152 --> n153
+  n81 --> n153
+  n91 --> n153
+  n84 --> n153
+  n58 --> n153
+  n45 --> n153
+  n87 --> n153
+  n73 --> n153
+  n100 --> n153
+  n44 -.-> n154
+  n50 -.-> n154
+  n11 -.-> n155
+  n1 -.-> n156
+  n5 -.-> n156
+  n6 -.-> n156
+  n8 -.-> n156
+  n37 -.-> n156
+  n155 -.-> n156
+  n38 -.-> n156
+  n30 -.-> n157
+  n32 -.-> n158
+  n34 -.-> n158
+  n39 -.-> n158
+  n42 -.-> n158
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1594,7 +1598,7 @@ Each specified amount is last year's (unrounded) amount increased by the change 
 
 A periodic allowance for maintenance, at the recipient's discretion, to a spouse living apart under an order or written agreement (or by a legal parent under a provincial order) is deducted by the payer and included by the recipient, less child support payable since the commencement day and amounts deducted before. Proven: nothing until child support payable is paid, and never more than what was paid.
 
-**Lean:** [`Canteen.ITA.Support.supportAmount`](../../Canteen/ITA/S56/Support.lean#L51), [`Canteen.ITA.Support.amount`](../../Canteen/ITA/S56/Support.lean#L64), [`Canteen.ITA.Support.child_support_first`](../../Canteen/ITA/S56/Support.lean#L79), [`Canteen.ITA.Support.amount_le`](../../Canteen/ITA/S56/Support.lean#L85)
+**Lean:** [`Canteen.ITA.Support.supportAmount`](../../Canteen/ITA/S56/Support.lean#L52), [`Canteen.ITA.Support.amount`](../../Canteen/ITA/S56/Support.lean#L65), [`Canteen.ITA.Support.child_support_first`](../../Canteen/ITA/S56/Support.lean#L80), [`Canteen.ITA.Support.amount_le`](../../Canteen/ITA/S56/Support.lean#L86)
 
 ### R60. Child care expenses
 
@@ -2043,6 +2047,14 @@ A stock dividend paid to shift value from a specified shareholder is income at i
 A payment made at a taxpayer's direction to someone else, for the taxpayer's benefit or as a benefit it wished to confer, is the taxpayer's income to the extent it would be if paid to the taxpayer (56(2)); a benefit conferred by any means is income (or, for a non-resident, a Part XIII payment) to the extent not otherwise included and that it would be as a direct payment, except in a bona fide arm's length bargain (246). Proven: never more than would be income if paid directly, nothing that would not be, no benefit at arm's length, and no double counting.
 
 **Lean:** [`Canteen.ITA.IndirectBenefits.Payment.applies`](../../Canteen/ITA/S56/IndirectBenefits.lean#L44), [`Canteen.ITA.IndirectBenefits.Payment.inclusion`](../../Canteen/ITA/S56/IndirectBenefits.lean#L46), [`Canteen.ITA.IndirectBenefits.Benefit.amount246`](../../Canteen/ITA/S56/IndirectBenefits.lean#L64), [`Canteen.ITA.IndirectBenefits.Benefit.inclusion`](../../Canteen/ITA/S56/IndirectBenefits.lean#L68), [`Canteen.ITA.IndirectBenefits.Benefit.partXIIIPayment`](../../Canteen/ITA/S56/IndirectBenefits.lean#L69), [`Canteen.ITA.IndirectBenefits.payment_le`](../../Canteen/ITA/S56/IndirectBenefits.lean#L84), [`Canteen.ITA.IndirectBenefits.not_income`](../../Canteen/ITA/S56/IndirectBenefits.lean#L90), [`Canteen.ITA.IndirectBenefits.arms_length`](../../Canteen/ITA/S56/IndirectBenefits.lean#L94), [`Canteen.ITA.IndirectBenefits.no_double`](../../Canteen/ITA/S56/IndirectBenefits.lean#L98)
+
+### R119. Support paid to others, and before the order
+
+**Status:** proven · **Citation:** ITA 56.1(1) to (3); 60.1(1) to (3) · **Uses:** R59
+
+Support paid to a third party for the recipient or the recipient's children is paid to the recipient (56.1(1), 60.1(1)); where the order or agreement says so, expenses paid for their maintenance (not the payer's home or other tangible property), less home costs over a fifth of the home loans, are a periodic allowance at the recipient's discretion (56.1(2), 60.1(2)); amounts paid in the year or the year before that the order or agreement covers are paid under it, and it is deemed made when the first was (56.1(3), 60.1(3)). Proven: never more than the qualifying expenses, nothing without the clause, the payer's home and other property excluded, and never deemed made later than it was.
+
+**Lean:** [`Canteen.ITA.ThirdPartySupport.Expense.inA`](../../Canteen/ITA/S56/ThirdPartySupport.lean#L61), [`Canteen.ITA.ThirdPartySupport.paraA`](../../Canteen/ITA/S56/ThirdPartySupport.lean#L63), [`Canteen.ITA.ThirdPartySupport.paraB`](../../Canteen/ITA/S56/ThirdPartySupport.lean#L67), [`Canteen.ITA.ThirdPartySupport.deemedAllowance`](../../Canteen/ITA/S56/ThirdPartySupport.lean#L70), [`Canteen.ITA.ThirdPartySupport.Prior.deemedPaid`](../../Canteen/ITA/S56/ThirdPartySupport.lean#L87), [`Canteen.ITA.ThirdPartySupport.Prior.deemedMade`](../../Canteen/ITA/S56/ThirdPartySupport.lean#L90), [`Canteen.ITA.ThirdPartySupport.allowance_le`](../../Canteen/ITA/S56/ThirdPartySupport.lean#L105), [`Canteen.ITA.ThirdPartySupport.needs_provision`](../../Canteen/ITA/S56/ThirdPartySupport.lean#L111), [`Canteen.ITA.ThirdPartySupport.excluded_kinds`](../../Canteen/ITA/S56/ThirdPartySupport.lean#L114), [`Canteen.ITA.ThirdPartySupport.deemed_not_later`](../../Canteen/ITA/S56/ThirdPartySupport.lean#L118)
 
 ### R70. A corporation's year, to taxable income and tax
 

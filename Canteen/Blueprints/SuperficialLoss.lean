@@ -117,6 +117,7 @@ import Canteen.ITA.S212.NonResidentSurplusStripping
 import Canteen.ITA.S20.LostSource
 import Canteen.ITA.S15.BenefitRules
 import Canteen.ITA.S56.IndirectBenefits
+import Canteen.ITA.S56.ThirdPartySupport
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1235,6 +1236,18 @@ def blueprint : Blueprint where
           lean := [``IndirectBenefits.Payment.applies, ``IndirectBenefits.Payment.inclusion, ``IndirectBenefits.Benefit.amount246,
             ``IndirectBenefits.Benefit.inclusion, ``IndirectBenefits.Benefit.partXIIIPayment, ``IndirectBenefits.payment_le,
             ``IndirectBenefits.not_income, ``IndirectBenefits.arms_length, ``IndirectBenefits.no_double] },
+        { id := "R119", kind := .law, title := "Support paid to others, and before the order", citation := "ITA 56.1(1) to (3); 60.1(1) to (3)"
+          statement := "Support paid to a third party for the recipient or the recipient's children is paid to the recipient " ++
+            "(56.1(1), 60.1(1)); where the order or agreement says so, expenses paid for their maintenance (not the payer's " ++
+            "home or other tangible property), less home costs over a fifth of the home loans, are a periodic allowance at the " ++
+            "recipient's discretion (56.1(2), 60.1(2)); amounts paid in the year or the year before that the order or " ++
+            "agreement covers are paid under it, and it is deemed made when the first was (56.1(3), 60.1(3)). Proven: never " ++
+            "more than the qualifying expenses, nothing without the clause, the payer's home and other property excluded, " ++
+            "and never deemed made later than it was."
+          lean := [``ThirdPartySupport.Expense.inA, ``ThirdPartySupport.paraA, ``ThirdPartySupport.paraB, ``ThirdPartySupport.deemedAllowance,
+            ``ThirdPartySupport.Prior.deemedPaid, ``ThirdPartySupport.Prior.deemedMade, ``ThirdPartySupport.allowance_le,
+            ``ThirdPartySupport.needs_provision, ``ThirdPartySupport.excluded_kinds, ``ThirdPartySupport.deemed_not_later],
+          uses := ["R59"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

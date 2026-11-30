@@ -25,8 +25,9 @@ import Canteen.Core.Money
 Because B counts child support payable, not paid, a payment goes to child support first: a payer behind
 on child support deducts nothing until it is caught up. The amounts are totals since 1997 for one payer
 and one recipient. Whether an amount is an allowance on a periodic basis, and whether the recipient has
-discretion as to its use, are often judgment calls. Not encoded: 56.1(1) to (3), 60.1 (third-party
-payments and prior payments), and the commencement day's election rules (the day is given).
+discretion as to its use, are often judgment calls. 56.1(1) to (3) and 60.1(1) to (3) (third-party
+payments and prior payments) are in `ThirdPartySupport`. Not encoded: the commencement day's election rules
+(the day is given).
 -/
 
 namespace Canteen.ITA.Support
