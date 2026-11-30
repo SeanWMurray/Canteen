@@ -134,8 +134,9 @@ flowchart BT
   v125["56(2), 246 indirect payments and conferred benefits"]:::prov
   v126["56.1(1) to (3), 60.1(1) to (3) support paid to others, and before the order"]:::prov
   v127["13(21.1) a building sold with its land"]:::prov
-  v128["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v129["50(2) bad personal-use debts"]:::prov
+  v128["13(7)(a)-(e) change of use, mixed use, non-arm's length transfers"]:::prov
+  v129["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v130["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -244,13 +245,13 @@ flowchart BT
   v35 --> v121
   v61 --> v124
   v57 --> v126
-  v19 --> v128
-  v20 --> v128
-  v32 --> v128
-  v80 --> v128
-  v71 --> v128
-  v81 --> v128
-  v73 --> v128
-  v35 --> v128
+  v19 --> v129
+  v20 --> v129
+  v32 --> v129
+  v80 --> v129
+  v71 --> v129
+  v81 --> v129
+  v73 --> v129
+  v35 --> v129
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

@@ -119,6 +119,7 @@ import Canteen.ITA.S15.BenefitRules
 import Canteen.ITA.S56.IndirectBenefits
 import Canteen.ITA.S56.ThirdPartySupport
 import Canteen.ITA.S13.BuildingAndLand
+import Canteen.ITA.S13.ChangeOfUse
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1261,6 +1262,17 @@ def blueprint : Blueprint where
             "reallocated, and half denied under (b)."
           lean := [``BuildingAndLand.taxValue, ``BuildingAndLand.applies, ``BuildingAndLand.buildingProceeds, ``BuildingAndLand.landProceeds,
             ``BuildingAndLand.not_applies, ``BuildingAndLand.building_le, ``BuildingAndLand.total_kept, ``BuildingAndLand.half_denied],
+          uses := ["R24"] },
+        { id := "R121", kind := .law, title := "Change of use, mixed use and non-arm's length transfers of depreciable property", citation := "ITA 13(7)(a) to (e)"
+          statement := "Depreciable property put to personal use is disposed of and reacquired at value (13(7)(a)); put to " ++
+            "income use, it is acquired at the lesser of value and cost plus half the gain (b); mixed use is pro rata (c); a " ++
+            "change in the proportion is a further acquisition or a disposition (d); bought from a non-arm's length person at " ++
+            "more than its cost, its capital cost is that cost plus half the gain (e), so capital cost allowance is not claimed " ++
+            "on the untaxed half. Proven: never more than the value under (b), the value where it is below cost, the income " ++
+            "part never exceeds the whole, unchanged at the transferor's cost, and only half the gain added under (e)."
+          lean := [``ChangeOfUse.toPersonal, ``ChangeOfUse.toIncome, ``ChangeOfUse.mixedUse, ``ChangeOfUse.increase, ``ChangeOfUse.decrease,
+            ``ChangeOfUse.Transfer.capitalCost, ``ChangeOfUse.toIncome_le, ``ChangeOfUse.toIncome_loss, ``ChangeOfUse.mixed_le,
+            ``ChangeOfUse.transfer_at_cost, ``ChangeOfUse.transfer_half],
           uses := ["R24"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

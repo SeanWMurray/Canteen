@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 160 statements:** 141 proven, 16 encoded, 3 not formalized.
+**Status of the 161 statements:** 142 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -160,16 +160,17 @@ graph TD
   n147["R118 · Indirect payments and conferred benefits"]:::proven
   n148["R119 · Support paid to others, and before the order"]:::proven
   n149["R120 · A building sold with its land"]:::proven
-  n150["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n151["R87 · The student loan interest credit"]:::proven
-  n152["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n153["R35 · An individual's year, to taxable income and tax"]:::proven
-  n154["R48 · The minimum tax"]:::proven
-  n155["R11 · The principal residence exemption"]:::proven
-  n156["R2 · Cost of the substituted property"]:::proven
-  n157["N1 · Inputs decided by other provisions"]:::notFormalized
-  n158["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n159["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n150["R121 · Change of use, mixed use and non-arm's length transfers of depreciable property"]:::proven
+  n151["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n152["R87 · The student loan interest credit"]:::proven
+  n153["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n154["R35 · An individual's year, to taxable income and tax"]:::proven
+  n155["R48 · The minimum tax"]:::proven
+  n156["R11 · The principal residence exemption"]:::proven
+  n157["R2 · Cost of the substituted property"]:::proven
+  n158["N1 · Inputs decided by other provisions"]:::notFormalized
+  n159["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n160["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -324,59 +325,60 @@ graph TD
   n97 --> n146
   n91 --> n148
   n58 --> n149
-  n44 --> n150
-  n45 --> n150
-  n57 --> n150
-  n60 --> n150
-  n77 --> n150
-  n78 --> n150
-  n80 --> n150
-  n101 --> n150
-  n102 --> n150
-  n103 --> n150
-  n44 --> n153
-  n45 --> n153
-  n53 --> n153
-  n55 --> n153
-  n56 --> n153
-  n58 --> n153
-  n73 --> n153
-  n74 --> n153
-  n75 --> n153
-  n76 --> n153
-  n81 --> n153
-  n82 --> n153
-  n83 --> n153
-  n84 --> n153
-  n85 --> n153
-  n87 --> n153
-  n88 --> n153
-  n89 --> n153
-  n90 --> n153
-  n91 --> n153
-  n92 --> n153
-  n93 --> n153
-  n94 --> n153
-  n97 --> n153
-  n100 --> n153
-  n151 --> n153
-  n152 --> n153
+  n58 --> n150
+  n44 --> n151
+  n45 --> n151
+  n57 --> n151
+  n60 --> n151
+  n77 --> n151
+  n78 --> n151
+  n80 --> n151
+  n101 --> n151
+  n102 --> n151
+  n103 --> n151
+  n44 --> n154
+  n45 --> n154
+  n53 --> n154
+  n55 --> n154
+  n56 --> n154
+  n58 --> n154
+  n73 --> n154
+  n74 --> n154
+  n75 --> n154
+  n76 --> n154
+  n81 --> n154
+  n82 --> n154
+  n83 --> n154
+  n84 --> n154
+  n85 --> n154
+  n87 --> n154
+  n88 --> n154
+  n89 --> n154
+  n90 --> n154
+  n91 --> n154
+  n92 --> n154
+  n93 --> n154
+  n94 --> n154
+  n97 --> n154
+  n100 --> n154
+  n152 --> n154
   n153 --> n154
-  n44 --> n155
-  n50 --> n155
-  n11 --> n156
-  n1 --> n157
-  n5 --> n157
-  n6 --> n157
-  n8 --> n157
-  n37 --> n157
-  n156 --> n157
-  n38 --> n157
-  n30 --> n158
-  n32 --> n159
-  n34 --> n159
-  n39 --> n159
-  n42 --> n159
+  n154 --> n155
+  n44 --> n156
+  n50 --> n156
+  n11 --> n157
+  n1 --> n158
+  n5 --> n158
+  n6 --> n158
+  n8 --> n158
+  n37 --> n158
+  n157 --> n158
+  n38 --> n158
+  n30 --> n159
+  n32 --> n160
+  n34 --> n160
+  n39 --> n160
+  n42 --> n160
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -543,16 +545,17 @@ graph TD
   n147["R118"]:::proven
   n148["R119"]:::proven
   n149["R120"]:::proven
-  n150["R70"]:::proven
-  n151["R87"]:::proven
-  n152["R94"]:::proven
-  n153["R35"]:::proven
-  n154["R48"]:::proven
-  n155["R11"]:::proven
-  n156["R2"]:::proven
-  n157["N1"]:::notFormalized
-  n158["N2"]:::notFormalized
-  n159["N4"]:::notFormalized
+  n150["R121"]:::proven
+  n151["R70"]:::proven
+  n152["R87"]:::proven
+  n153["R94"]:::proven
+  n154["R35"]:::proven
+  n155["R48"]:::proven
+  n156["R11"]:::proven
+  n157["R2"]:::proven
+  n158["N1"]:::notFormalized
+  n159["N2"]:::notFormalized
+  n160["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -787,68 +790,69 @@ graph TD
   n97 --> n146
   n91 -.-> n148
   n58 -.-> n149
-  n44 --> n150
-  n57 --> n150
-  n45 --> n150
-  n101 --> n150
-  n102 --> n150
-  n103 --> n150
-  n78 --> n150
-  n77 --> n150
-  n80 --> n150
-  n60 -.-> n150
-  n93 --> n153
-  n55 --> n153
-  n94 --> n153
-  n81 --> n153
-  n91 --> n153
-  n84 --> n153
-  n58 --> n153
-  n97 --> n153
-  n152 --> n153
-  n44 --> n153
-  n87 --> n153
-  n73 --> n153
-  n56 --> n153
-  n100 --> n153
-  n92 --> n153
-  n85 --> n153
-  n45 --> n153
-  n53 --> n153
-  n89 --> n153
-  n90 --> n153
-  n151 --> n153
-  n82 --> n153
-  n74 --> n153
-  n83 --> n153
-  n76 --> n153
-  n75 --> n153
-  n88 -.-> n153
+  n58 -.-> n150
+  n44 --> n151
+  n57 --> n151
+  n45 --> n151
+  n101 --> n151
+  n102 --> n151
+  n103 --> n151
+  n78 --> n151
+  n77 --> n151
+  n80 --> n151
+  n60 -.-> n151
+  n93 --> n154
   n55 --> n154
-  n153 --> n154
+  n94 --> n154
   n81 --> n154
   n91 --> n154
   n84 --> n154
   n58 --> n154
-  n45 --> n154
+  n97 --> n154
+  n153 --> n154
+  n44 --> n154
   n87 --> n154
   n73 --> n154
+  n56 --> n154
   n100 --> n154
-  n44 -.-> n155
-  n50 -.-> n155
-  n11 -.-> n156
-  n1 -.-> n157
-  n5 -.-> n157
-  n6 -.-> n157
-  n8 -.-> n157
-  n37 -.-> n157
-  n156 -.-> n157
-  n38 -.-> n157
-  n30 -.-> n158
-  n32 -.-> n159
-  n34 -.-> n159
-  n39 -.-> n159
-  n42 -.-> n159
+  n92 --> n154
+  n85 --> n154
+  n45 --> n154
+  n53 --> n154
+  n89 --> n154
+  n90 --> n154
+  n152 --> n154
+  n82 --> n154
+  n74 --> n154
+  n83 --> n154
+  n76 --> n154
+  n75 --> n154
+  n88 -.-> n154
+  n55 --> n155
+  n154 --> n155
+  n81 --> n155
+  n91 --> n155
+  n84 --> n155
+  n58 --> n155
+  n45 --> n155
+  n87 --> n155
+  n73 --> n155
+  n100 --> n155
+  n44 -.-> n156
+  n50 -.-> n156
+  n11 -.-> n157
+  n1 -.-> n158
+  n5 -.-> n158
+  n6 -.-> n158
+  n8 -.-> n158
+  n37 -.-> n158
+  n157 -.-> n158
+  n38 -.-> n158
+  n30 -.-> n159
+  n32 -.-> n160
+  n34 -.-> n160
+  n39 -.-> n160
+  n42 -.-> n160
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2067,6 +2071,14 @@ Support paid to a third party for the recipient or the recipient's children is p
 A building sold for less than the lesser of its undepreciated cost and capital cost, with its land, has its proceeds raised (to at most the greater of its value and that tax value) by the land's gain, and the land's proceeds lowered to match, so a terminal loss on the building is set against the gain on the land (13(21.1)(a)); if the land was owned before but not sold with it, half the shortfall is added to the building's proceeds (b). Proven: nothing changes when not triggered, the building's proceeds within the cap, the total proceeds only reallocated, and half denied under (b).
 
 **Lean:** [`Canteen.ITA.BuildingAndLand.taxValue`](../../Canteen/ITA/S13/BuildingAndLand.lean#L47), [`Canteen.ITA.BuildingAndLand.applies`](../../Canteen/ITA/S13/BuildingAndLand.lean#L50), [`Canteen.ITA.BuildingAndLand.buildingProceeds`](../../Canteen/ITA/S13/BuildingAndLand.lean#L59), [`Canteen.ITA.BuildingAndLand.landProceeds`](../../Canteen/ITA/S13/BuildingAndLand.lean#L66), [`Canteen.ITA.BuildingAndLand.not_applies`](../../Canteen/ITA/S13/BuildingAndLand.lean#L82), [`Canteen.ITA.BuildingAndLand.building_le`](../../Canteen/ITA/S13/BuildingAndLand.lean#L86), [`Canteen.ITA.BuildingAndLand.total_kept`](../../Canteen/ITA/S13/BuildingAndLand.lean#L93), [`Canteen.ITA.BuildingAndLand.half_denied`](../../Canteen/ITA/S13/BuildingAndLand.lean#L100)
+
+### R121. Change of use, mixed use and non-arm's length transfers of depreciable property
+
+**Status:** proven · **Citation:** ITA 13(7)(a) to (e) · **Uses:** R24
+
+Depreciable property put to personal use is disposed of and reacquired at value (13(7)(a)); put to income use, it is acquired at the lesser of value and cost plus half the gain (b); mixed use is pro rata (c); a change in the proportion is a further acquisition or a disposition (d); bought from a non-arm's length person at more than its cost, its capital cost is that cost plus half the gain (e), so capital cost allowance is not claimed on the untaxed half. Proven: never more than the value under (b), the value where it is below cost, the income part never exceeds the whole, unchanged at the transferor's cost, and only half the gain added under (e).
+
+**Lean:** [`Canteen.ITA.ChangeOfUse.toPersonal`](../../Canteen/ITA/S13/ChangeOfUse.lean#L29), [`Canteen.ITA.ChangeOfUse.toIncome`](../../Canteen/ITA/S13/ChangeOfUse.lean#L32), [`Canteen.ITA.ChangeOfUse.mixedUse`](../../Canteen/ITA/S13/ChangeOfUse.lean#L44), [`Canteen.ITA.ChangeOfUse.increase`](../../Canteen/ITA/S13/ChangeOfUse.lean#L47), [`Canteen.ITA.ChangeOfUse.decrease`](../../Canteen/ITA/S13/ChangeOfUse.lean#L51), [`Canteen.ITA.ChangeOfUse.Transfer.capitalCost`](../../Canteen/ITA/S13/ChangeOfUse.lean#L68), [`Canteen.ITA.ChangeOfUse.toIncome_le`](../../Canteen/ITA/S13/ChangeOfUse.lean#L83), [`Canteen.ITA.ChangeOfUse.toIncome_loss`](../../Canteen/ITA/S13/ChangeOfUse.lean#L86), [`Canteen.ITA.ChangeOfUse.mixed_le`](../../Canteen/ITA/S13/ChangeOfUse.lean#L90), [`Canteen.ITA.ChangeOfUse.transfer_at_cost`](../../Canteen/ITA/S13/ChangeOfUse.lean#L98), [`Canteen.ITA.ChangeOfUse.transfer_half`](../../Canteen/ITA/S13/ChangeOfUse.lean#L102)
 
 ### R70. A corporation's year, to taxable income and tax
 
