@@ -114,6 +114,7 @@ import Canteen.ITA.S184.ExcessiveElection
 import Canteen.ITA.S83.CapitalDividendRules
 import Canteen.ITA.S88.WindingUpCanadian
 import Canteen.ITA.S212.NonResidentSurplusStripping
+import Canteen.ITA.S20.LostSource
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1194,6 +1195,17 @@ def blueprint : Blueprint where
             ``NonResidentSurplusStripping.within_puc, ``NonResidentSurplusStripping.small_group,
             ``NonResidentSurplusStripping.controlled_vendor, ``NonResidentSurplusStripping.reduction_le],
           uses := ["R18", "R82"] },
+        { id := "R116", kind := .law, title := "Borrowed money after the source of income is lost", citation := "ITA 20.1(1) to (4), (6)"
+          statement := "Borrowed money used for capital property (not real or depreciable property) that is sold or stops earning " ++
+            "income is deemed still used to earn income to the extent it exceeds what the consideration (or value) accounts " ++
+            "for (20.1(1)); when a business ceases, its borrowing is deemed used for each property later disposed of, up to its " ++
+            "value, and the rest still used in the business (20.1(2), (3)); the interest on what is deemed used stays " ++
+            "deductible. Proven: never more than was borrowed, a kept property's lost value stays deductible, real and " ++
+            "depreciable property get nothing, and never more allocated than was outstanding."
+          lean := [``LostSource.Property.accountedFor, ``LostSource.Property.continuing, ``LostSource.allocate, ``LostSource.remaining,
+            ``LostSource.deductibleInterest, ``LostSource.continuing_le, ``LostSource.decline, ``LostSource.ineligible,
+            ``LostSource.allocated_le, ``LostSource.nothing_disposed],
+          uses := ["R49"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

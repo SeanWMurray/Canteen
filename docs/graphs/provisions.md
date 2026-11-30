@@ -129,8 +129,9 @@ flowchart BT
   v120["83(2.1) to (4) capital dividends on shares bought for them, late elections"]:::prov
   v121["88(2) winding up a Canadian corporation"]:::prov
   v122["212.1 shares sold by a non-resident to a non-arm's length corporation"]:::prov
-  v123["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v124["50(2) bad personal-use debts"]:::prov
+  v123["20.1 borrowed money after the source of income is lost"]:::prov
+  v124["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v125["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -237,13 +238,13 @@ flowchart BT
   v41 --> v118
   v35 --> v119
   v35 --> v121
-  v19 --> v123
-  v20 --> v123
-  v32 --> v123
-  v80 --> v123
-  v71 --> v123
-  v81 --> v123
-  v73 --> v123
-  v35 --> v123
+  v19 --> v124
+  v20 --> v124
+  v32 --> v124
+  v80 --> v124
+  v71 --> v124
+  v81 --> v124
+  v73 --> v124
+  v35 --> v124
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
