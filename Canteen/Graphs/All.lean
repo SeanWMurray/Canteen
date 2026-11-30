@@ -100,6 +100,7 @@ import Canteen.ITA.S87.AmalgamationContinuity
 import Canteen.ITA.S184.ExcessiveElection
 import Canteen.ITA.S83.CapitalDividendRules
 import Canteen.ITA.S88.WindingUpCanadian
+import Canteen.ITA.S212.NonResidentSurplusStripping
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -315,6 +316,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S184.ExcessiveElection, "184(2) to (5) Part III tax on an excessive capital dividend election"),
    (`Canteen.ITA.S83.CapitalDividendRules, "83(2.1) to (4) capital dividends on shares bought for them, late elections"),
    (`Canteen.ITA.S88.WindingUpCanadian, "88(2) winding up a Canadian corporation"),
+   (`Canteen.ITA.S212.NonResidentSurplusStripping, "212.1 shares sold by a non-resident to a non-arm's length corporation"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
@@ -443,7 +445,7 @@ def actMindmap : String := Id.run do
     (2, "s. 62"), (3, "62(1): moving expenses"), (3, "248(1): eligible relocation, the 40 km test"),
     (2, "s. 63"), (3, "63(1): child care expenses"), (3, "63(2): the higher-income spouse"),
     (2, "s. 60.03"), (3, "60.03(1): split-pension amount"), (3, "60(c), 56(1)(a.2): deducted and included"),
-    (2, "s. 212"), (3, "212(1)(a), (4): management fees"), (3, "212(1)(b): non-arm's length and participating interest"), (3, "212(2): dividends"), (3, "214(16): thin cap interest as a dividend"), (3, "212(1)(d), 216(1): rent, and the election to file"), (3, "120(1): the 48% for income not earned in a province"),
+    (2, "s. 212"), (3, "212(1)(a), (4): management fees"), (3, "212(1)(b): non-arm's length and participating interest"), (3, "212(2): dividends"), (3, "212.1: surplus stripping by non-residents"), (3, "214(16): thin cap interest as a dividend"), (3, "212(1)(d), 216(1): rent, and the election to file"), (3, "120(1): the 48% for income not earned in a province"),
     (2, "s. 256"), (3, "256(1): associated corporations, (a) to (e)"), (3, "256(1.2)(b)(i): a member's control is the group's"), (3, "256(5.1): de facto control"), (3, "256(2): through a third corporation"),
     (2, "s. 116"), (3, "116(5): 25% without a certificate"), (3, "116(5.3): 50% for depreciable and similar property"),
     (2, "s. 117"), (3, "117(2): the federal rates"),

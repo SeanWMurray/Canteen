@@ -113,6 +113,7 @@ import Canteen.ITA.S87.AmalgamationContinuity
 import Canteen.ITA.S184.ExcessiveElection
 import Canteen.ITA.S83.CapitalDividendRules
 import Canteen.ITA.S88.WindingUpCanadian
+import Canteen.ITA.S212.NonResidentSurplusStripping
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1180,6 +1181,19 @@ def blueprint : Blueprint where
             ``WindingUpCanadian.notDividend, ``WindingUpCanadian.taxablePart, ``WindingUpCanadian.portion,
             ``WindingUpCanadian.parts_sum, ``WindingUpCanadian.capital_le_account, ``WindingUpCanadian.no_election],
           uses := ["R26", "R64"] },
+        { id := "R115", kind := .law, title := "Shares sold by a non-resident to a non-arm's length Canadian corporation", citation := "ITA 212.1(1), (1.1), (1.2), (3)(a), (4); 212(2)"
+          statement := "When a non-resident sells shares of a Canadian corporation to a non-arm's length Canadian corporation " ++
+            "connected with it, consideration other than the purchaser's shares above the shares' paid-up capital is a " ++
+            "dividend (from the purchaser, or from the subject corporation where the purchaser controlled the vendor), with " ++
+            "Part XIII tax; the paid-up capital of the purchaser's new shares is ground down; with no consideration, the " ++
+            "value not reflected in the purchaser's shares is deemed received; not where the purchaser buys from a " ++
+            "non-resident corporation it controls. Proven: no dividend within paid-up capital, a small controlling group is " ++
+            "never at arm's length, the (4) exception, and no class ground down by more than its increase."
+          lean := [``NonResidentSurplusStripping.applies, ``NonResidentSurplusStripping.consideration, ``NonResidentSurplusStripping.dividend,
+            ``NonResidentSurplusStripping.payer, ``NonResidentSurplusStripping.pucReduction, ``NonResidentSurplusStripping.partXIII,
+            ``NonResidentSurplusStripping.within_puc, ``NonResidentSurplusStripping.small_group,
+            ``NonResidentSurplusStripping.controlled_vendor, ``NonResidentSurplusStripping.reduction_le],
+          uses := ["R18", "R82"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
