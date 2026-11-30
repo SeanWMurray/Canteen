@@ -108,6 +108,7 @@ import Canteen.ITA.S56.ThirdPartySupport
 import Canteen.ITA.S13.BuildingAndLand
 import Canteen.ITA.S13.ChangeOfUse
 import Canteen.ITA.S13.ReplacementDepreciable
+import Canteen.ITA.S248.EligibleAmount
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -331,6 +332,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S13.BuildingAndLand, "13(21.1) a building sold with its land"),
    (`Canteen.ITA.S13.ChangeOfUse, "13(7)(a)-(e) change of use, mixed use, non-arm's length transfers"),
    (`Canteen.ITA.S13.ReplacementDepreciable, "13(4), 44(2), (4)-(6) replacing depreciable property, timing"),
+   (`Canteen.ITA.S248.EligibleAmount, "248(30)-(33) the eligible amount of a gift"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

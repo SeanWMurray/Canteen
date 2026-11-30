@@ -122,6 +122,7 @@ import Canteen.ITA.S13.BuildingAndLand
 import Canteen.ITA.S13.ChangeOfUse
 import Canteen.ITA.S13.ReplacementDepreciable
 import Canteen.ITA.S248.EligibleAmount
+import Canteen.ITA.S248.EligibleAmount
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1293,6 +1294,15 @@ def blueprint : Blueprint where
             ``ReplacementDepreciable.reallocate, ``ReplacementDepreciable.reduction_le_recapture, ``ReplacementDepreciable.reduction_le_spent,
             ``ReplacementDepreciable.conserved, ``ReplacementDepreciable.reallocate_total],
           uses := ["R24", "R28"] },
+        { id := "R123", kind := .law, title := "The eligible amount of a gift, and split receipting", citation := "ITA 248(30) to (33)"
+          statement := "A gift's eligible amount is the value given less the advantage: the benefits the donor (or a " ++
+            "non-arm's length person) receives related to it, and any limited-recourse debt (248(31), (32)); an advantage of " ++
+            "up to 80% of the value, or more with an established intention to give, does not disqualify it (248(30)); a " ++
+            "benefit received costs its value (248(33)). Proven: never more than the value given, never disqualified within " ++
+            "80%, and the whole value with no advantage."
+          lean := [``EligibleAmount.Gift.advantage, ``EligibleAmount.Gift.qualifies, ``EligibleAmount.Gift.eligibleAmount,
+            ``EligibleAmount.Benefit.cost, ``EligibleAmount.eligible_le, ``EligibleAmount.within_80, ``EligibleAmount.no_advantage],
+          uses := ["R43"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

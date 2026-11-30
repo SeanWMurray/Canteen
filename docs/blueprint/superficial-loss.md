@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 162 statements:** 143 proven, 16 encoded, 3 not formalized.
+**Status of the 163 statements:** 144 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -162,16 +162,17 @@ graph TD
   n149["R120 · A building sold with its land"]:::proven
   n150["R121 · Change of use, mixed use and non-arm's length transfers of depreciable property"]:::proven
   n151["R122 · Replacing depreciable property, and when an involuntary disposition happens"]:::proven
-  n152["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n153["R87 · The student loan interest credit"]:::proven
-  n154["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n155["R35 · An individual's year, to taxable income and tax"]:::proven
-  n156["R48 · The minimum tax"]:::proven
-  n157["R11 · The principal residence exemption"]:::proven
-  n158["R2 · Cost of the substituted property"]:::proven
-  n159["N1 · Inputs decided by other provisions"]:::notFormalized
-  n160["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n161["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n152["R123 · The eligible amount of a gift, and split receipting"]:::proven
+  n153["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n154["R87 · The student loan interest credit"]:::proven
+  n155["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n156["R35 · An individual's year, to taxable income and tax"]:::proven
+  n157["R48 · The minimum tax"]:::proven
+  n158["R11 · The principal residence exemption"]:::proven
+  n159["R2 · Cost of the substituted property"]:::proven
+  n160["N1 · Inputs decided by other provisions"]:::notFormalized
+  n161["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n162["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -329,59 +330,60 @@ graph TD
   n58 --> n150
   n58 --> n151
   n62 --> n151
-  n44 --> n152
-  n45 --> n152
-  n57 --> n152
-  n60 --> n152
-  n77 --> n152
-  n78 --> n152
-  n80 --> n152
-  n101 --> n152
-  n102 --> n152
-  n103 --> n152
-  n44 --> n155
-  n45 --> n155
-  n53 --> n155
-  n55 --> n155
-  n56 --> n155
-  n58 --> n155
-  n73 --> n155
-  n74 --> n155
-  n75 --> n155
-  n76 --> n155
-  n81 --> n155
-  n82 --> n155
-  n83 --> n155
-  n84 --> n155
-  n85 --> n155
-  n87 --> n155
-  n88 --> n155
-  n89 --> n155
-  n90 --> n155
-  n91 --> n155
-  n92 --> n155
-  n93 --> n155
-  n94 --> n155
-  n97 --> n155
-  n100 --> n155
-  n153 --> n155
-  n154 --> n155
+  n76 --> n152
+  n44 --> n153
+  n45 --> n153
+  n57 --> n153
+  n60 --> n153
+  n77 --> n153
+  n78 --> n153
+  n80 --> n153
+  n101 --> n153
+  n102 --> n153
+  n103 --> n153
+  n44 --> n156
+  n45 --> n156
+  n53 --> n156
+  n55 --> n156
+  n56 --> n156
+  n58 --> n156
+  n73 --> n156
+  n74 --> n156
+  n75 --> n156
+  n76 --> n156
+  n81 --> n156
+  n82 --> n156
+  n83 --> n156
+  n84 --> n156
+  n85 --> n156
+  n87 --> n156
+  n88 --> n156
+  n89 --> n156
+  n90 --> n156
+  n91 --> n156
+  n92 --> n156
+  n93 --> n156
+  n94 --> n156
+  n97 --> n156
+  n100 --> n156
+  n154 --> n156
   n155 --> n156
-  n44 --> n157
-  n50 --> n157
-  n11 --> n158
-  n1 --> n159
-  n5 --> n159
-  n6 --> n159
-  n8 --> n159
-  n37 --> n159
-  n158 --> n159
-  n38 --> n159
-  n30 --> n160
-  n32 --> n161
-  n34 --> n161
-  n39 --> n161
-  n42 --> n161
+  n156 --> n157
+  n44 --> n158
+  n50 --> n158
+  n11 --> n159
+  n1 --> n160
+  n5 --> n160
+  n6 --> n160
+  n8 --> n160
+  n37 --> n160
+  n159 --> n160
+  n38 --> n160
+  n30 --> n161
+  n32 --> n162
+  n34 --> n162
+  n39 --> n162
+  n42 --> n162
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -550,16 +552,17 @@ graph TD
   n149["R120"]:::proven
   n150["R121"]:::proven
   n151["R122"]:::proven
-  n152["R70"]:::proven
-  n153["R87"]:::proven
-  n154["R94"]:::proven
-  n155["R35"]:::proven
-  n156["R48"]:::proven
-  n157["R11"]:::proven
-  n158["R2"]:::proven
-  n159["N1"]:::notFormalized
-  n160["N2"]:::notFormalized
-  n161["N4"]:::notFormalized
+  n152["R123"]:::proven
+  n153["R70"]:::proven
+  n154["R87"]:::proven
+  n155["R94"]:::proven
+  n156["R35"]:::proven
+  n157["R48"]:::proven
+  n158["R11"]:::proven
+  n159["R2"]:::proven
+  n160["N1"]:::notFormalized
+  n161["N2"]:::notFormalized
+  n162["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -797,68 +800,69 @@ graph TD
   n58 -.-> n150
   n58 -.-> n151
   n62 -.-> n151
-  n44 --> n152
-  n57 --> n152
-  n45 --> n152
-  n101 --> n152
-  n102 --> n152
-  n103 --> n152
-  n78 --> n152
-  n77 --> n152
-  n80 --> n152
-  n60 -.-> n152
-  n93 --> n155
-  n55 --> n155
-  n94 --> n155
-  n81 --> n155
-  n91 --> n155
-  n84 --> n155
-  n58 --> n155
-  n97 --> n155
-  n154 --> n155
-  n44 --> n155
-  n87 --> n155
-  n73 --> n155
-  n56 --> n155
-  n100 --> n155
-  n92 --> n155
-  n85 --> n155
-  n45 --> n155
-  n53 --> n155
-  n89 --> n155
-  n90 --> n155
-  n153 --> n155
-  n82 --> n155
-  n74 --> n155
-  n83 --> n155
-  n76 --> n155
-  n75 --> n155
-  n88 -.-> n155
+  n76 -.-> n152
+  n44 --> n153
+  n57 --> n153
+  n45 --> n153
+  n101 --> n153
+  n102 --> n153
+  n103 --> n153
+  n78 --> n153
+  n77 --> n153
+  n80 --> n153
+  n60 -.-> n153
+  n93 --> n156
   n55 --> n156
-  n155 --> n156
+  n94 --> n156
   n81 --> n156
   n91 --> n156
   n84 --> n156
   n58 --> n156
-  n45 --> n156
+  n97 --> n156
+  n155 --> n156
+  n44 --> n156
   n87 --> n156
   n73 --> n156
+  n56 --> n156
   n100 --> n156
-  n44 -.-> n157
-  n50 -.-> n157
-  n11 -.-> n158
-  n1 -.-> n159
-  n5 -.-> n159
-  n6 -.-> n159
-  n8 -.-> n159
-  n37 -.-> n159
-  n158 -.-> n159
-  n38 -.-> n159
-  n30 -.-> n160
-  n32 -.-> n161
-  n34 -.-> n161
-  n39 -.-> n161
-  n42 -.-> n161
+  n92 --> n156
+  n85 --> n156
+  n45 --> n156
+  n53 --> n156
+  n89 --> n156
+  n90 --> n156
+  n154 --> n156
+  n82 --> n156
+  n74 --> n156
+  n83 --> n156
+  n76 --> n156
+  n75 --> n156
+  n88 -.-> n156
+  n55 --> n157
+  n156 --> n157
+  n81 --> n157
+  n91 --> n157
+  n84 --> n157
+  n58 --> n157
+  n45 --> n157
+  n87 --> n157
+  n73 --> n157
+  n100 --> n157
+  n44 -.-> n158
+  n50 -.-> n158
+  n11 -.-> n159
+  n1 -.-> n160
+  n5 -.-> n160
+  n6 -.-> n160
+  n8 -.-> n160
+  n37 -.-> n160
+  n159 -.-> n160
+  n38 -.-> n160
+  n30 -.-> n161
+  n32 -.-> n162
+  n34 -.-> n162
+  n39 -.-> n162
+  n42 -.-> n162
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2093,6 +2097,14 @@ Depreciable property put to personal use is disposed of and reacquired at value 
 Depreciable property expropriated, destroyed or stolen, or a former business property, that is replaced in time defers its recapture, up to what was spent on the replacement, by moving that amount to the replacement's class (13(4)); an involuntary disposition happens at the earliest of agreeing to compensation, its final determination, two years after the loss without proceedings, death or emigration, and a winding-up (44(2)); the 13(4) and 44(1) elections go together (44(4)); a building's gain may be moved to its land (44(6)). Proven: never more deferred than the recapture or the amount spent, the total credited unchanged, and the parts' total unchanged.
 
 **Lean:** [`Canteen.ITA.ReplacementDepreciable.Replacement.qualifies`](../../Canteen/ITA/S13/ReplacementDepreciable.lean#L53), [`Canteen.ITA.ReplacementDepreciable.applies`](../../Canteen/ITA/S13/ReplacementDepreciable.lean#L67), [`Canteen.ITA.ReplacementDepreciable.reduction`](../../Canteen/ITA/S13/ReplacementDepreciable.lean#L72), [`Canteen.ITA.ReplacementDepreciable.creditedProceeds`](../../Canteen/ITA/S13/ReplacementDepreciable.lean#L75), [`Canteen.ITA.ReplacementDepreciable.replacementCredit`](../../Canteen/ITA/S13/ReplacementDepreciable.lean#L78), [`Canteen.ITA.ReplacementDepreciable.Timing.disposedOn`](../../Canteen/ITA/S13/ReplacementDepreciable.lean#L100), [`Canteen.ITA.ReplacementDepreciable.reallocate`](../../Canteen/ITA/S13/ReplacementDepreciable.lean#L107), [`Canteen.ITA.ReplacementDepreciable.reduction_le_recapture`](../../Canteen/ITA/S13/ReplacementDepreciable.lean#L123), [`Canteen.ITA.ReplacementDepreciable.reduction_le_spent`](../../Canteen/ITA/S13/ReplacementDepreciable.lean#L129), [`Canteen.ITA.ReplacementDepreciable.conserved`](../../Canteen/ITA/S13/ReplacementDepreciable.lean#L139), [`Canteen.ITA.ReplacementDepreciable.reallocate_total`](../../Canteen/ITA/S13/ReplacementDepreciable.lean#L143)
+
+### R123. The eligible amount of a gift, and split receipting
+
+**Status:** proven · **Citation:** ITA 248(30) to (33) · **Uses:** R43
+
+A gift's eligible amount is the value given less the advantage: the benefits the donor (or a non-arm's length person) receives related to it, and any limited-recourse debt (248(31), (32)); an advantage of up to 80% of the value, or more with an established intention to give, does not disqualify it (248(30)); a benefit received costs its value (248(33)). Proven: never more than the value given, never disqualified within 80%, and the whole value with no advantage.
+
+**Lean:** [`Canteen.ITA.EligibleAmount.Gift.advantage`](../../Canteen/ITA/S248/EligibleAmount.lean#L41), [`Canteen.ITA.EligibleAmount.Gift.qualifies`](../../Canteen/ITA/S248/EligibleAmount.lean#L44), [`Canteen.ITA.EligibleAmount.Gift.eligibleAmount`](../../Canteen/ITA/S248/EligibleAmount.lean#L47), [`Canteen.ITA.EligibleAmount.Benefit.cost`](../../Canteen/ITA/S248/EligibleAmount.lean#L50), [`Canteen.ITA.EligibleAmount.eligible_le`](../../Canteen/ITA/S248/EligibleAmount.lean#L62), [`Canteen.ITA.EligibleAmount.within_80`](../../Canteen/ITA/S248/EligibleAmount.lean#L68), [`Canteen.ITA.EligibleAmount.no_advantage`](../../Canteen/ITA/S248/EligibleAmount.lean#L72)
 
 ### R70. A corporation's year, to taxable income and tax
 
