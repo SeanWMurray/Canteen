@@ -35,7 +35,10 @@ same excess. **(e)(ii), (iii)** The gain for the initial year is that gain, and 
 claimed the year before, less a reserve claimed for the year, at most the lesser of (C) a reasonable reserve for
 proceeds payable after the year and (D) 1/5 of the gain times 4 less the preceding years ending after the
 disposition; **44(1.1)** 1/10 and 9 for real property transferred to a child under 73(3), (3.1). The reasonable
-reserve is given. 13(4), 44(2), (4) to (6) are in `ReplacementDepreciable`. Not encoded: 44(7).
+reserve is given. **44(7)** No reserve where (a) the taxpayer was non-resident or exempt at the end of the year or
+in the next, (b) the buyer was a corporation the taxpayer controlled, controlled by those controlling the taxpayer,
+or (for a corporate taxpayer) controlling it, or (c) a partnership in which the taxpayer is a majority-interest
+partner (verbatim in `statute/ITA-13-4-44-2-6.txt`). 13(4), 44(2), (4) to (6) are in `ReplacementDepreciable`.
 -/
 
 namespace Canteen.ITA.ReplacementProperty
@@ -145,6 +148,11 @@ structure Reserve where
   yearsAfter : Nat
   /-- 44(1.1): real property transferred to a child under 73(3), (3.1): tenths over 9 years instead of fifths over 4. -/
   toChild : Bool := false
+  /-- 44(7)(a): non-resident or exempt at the end of the year or in the next. -/
+  nonResidentOrExempt : Bool := false
+  /-- 44(7)(b), (c): sold to a controlled or controlling corporation, or a partnership in which the taxpayer is a
+  majority-interest partner. -/
+  relatedBuyer : Bool := false
   deriving Repr, DecidableEq, Inhabited
 
 /-- (D): the cap by years. -/
@@ -152,7 +160,8 @@ def Reserve.yearsCap (r : Reserve) : Cents :=
   if r.toChild then r.initialGain * (9 - r.yearsAfter) / 10 else r.initialGain * (4 - r.yearsAfter) / 5
 
 /-- (iii): the reserve deducted. -/
-def Reserve.allowed (r : Reserve) : Cents := min r.claimed (min r.reasonable r.yearsCap)
+def Reserve.allowed (r : Reserve) : Cents :=
+  if r.nonResidentOrExempt || r.relatedBuyer then 0 else min r.claimed (min r.reasonable r.yearsCap)
 
 /-- (e): the gain for the year, given the reserve claimed the year before (none in the initial year). -/
 def Reserve.yearGain (r : Reserve) (prior : Option Cents) : Cents := prior.getD r.initialGain - r.allowed
@@ -180,9 +189,17 @@ theorem not_a_share (f : Facts) (h : f.share = true) : applies.holds f = false :
 /-- (D): from the fifth year after (the tenth, for a child), no reserve. -/
 theorem reserve_ends (r : Reserve) (h : r.toChild = false) (hy : 4 ≤ r.yearsAfter) : r.allowed = 0 := by
   have : 4 - r.yearsAfter = 0 := Nat.sub_eq_zero_of_le hy
-  simp [Reserve.allowed, Reserve.yearsCap, h, this]
+  unfold Reserve.allowed; split
+  · rfl
+  · simp [Reserve.yearsCap, h, this]
 
 /-- (iii): never more than claimed. -/
-theorem reserve_le (r : Reserve) : r.allowed ≤ r.claimed := Nat.min_le_left _ _
+theorem reserve_le (r : Reserve) : r.allowed ≤ r.claimed := by
+  unfold Reserve.allowed; split
+  · exact Nat.zero_le _
+  · exact Nat.min_le_left _ _
+
+/-- 44(7)(b), (c): no reserve on a sale to a controlled corporation or a majority-owned partnership. -/
+theorem related_no_reserve (r : Reserve) (h : r.relatedBuyer = true) : r.allowed = 0 := by simp [Reserve.allowed, h]
 
 end Canteen.ITA.ReplacementProperty

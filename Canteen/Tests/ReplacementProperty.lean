@@ -51,4 +51,7 @@ example : ({ res with claimed := 5000000, reasonable := 5000000, toChild := true
 -- Four years after: no reserve.
 example : ({ res with yearsAfter := 4 } : Reserve).allowed = 0 := by decide
 
+-- 44(7): sold to the taxpayer's own corporation, or the taxpayer emigrating: no reserve.
+example : ({ res with relatedBuyer := true } : Reserve).allowed = 0 ∧ ({ res with nonResidentOrExempt := true } : Reserve).allowed = 0 := by decide
+
 end Canteen.Tests.ReplacementProperty
