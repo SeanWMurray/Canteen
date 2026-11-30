@@ -138,8 +138,9 @@ flowchart BT
   v129["13(4), 44(2), (4)-(6) replacing depreciable property, timing"]:::prov
   v130["248(30)-(33) the eligible amount of a gift"]:::prov
   v131["118.1(5.4)-(7.1) designated proceeds of gifts, and art"]:::prov
-  v132["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v133["50(2) bad personal-use debts"]:::prov
+  v132["118.1(4.1)-(5.2) gifts on death"]:::prov
+  v133["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v134["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -248,13 +249,13 @@ flowchart BT
   v35 --> v121
   v61 --> v124
   v57 --> v126
-  v19 --> v132
-  v20 --> v132
-  v32 --> v132
-  v80 --> v132
-  v71 --> v132
-  v81 --> v132
-  v73 --> v132
-  v35 --> v132
+  v19 --> v133
+  v20 --> v133
+  v32 --> v133
+  v80 --> v133
+  v71 --> v133
+  v81 --> v133
+  v73 --> v133
+  v35 --> v133
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

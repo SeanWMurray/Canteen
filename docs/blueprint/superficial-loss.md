@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 164 statements:** 145 proven, 16 encoded, 3 not formalized.
+**Status of the 165 statements:** 146 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -164,16 +164,17 @@ graph TD
   n151["R122 · Replacing depreciable property, and when an involuntary disposition happens"]:::proven
   n152["R123 · The eligible amount of a gift, and split receipting"]:::proven
   n153["R124 · Designating the proceeds of a gift of capital property, and gifts of art"]:::proven
-  n154["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n155["R87 · The student loan interest credit"]:::proven
-  n156["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n157["R35 · An individual's year, to taxable income and tax"]:::proven
-  n158["R48 · The minimum tax"]:::proven
-  n159["R11 · The principal residence exemption"]:::proven
-  n160["R2 · Cost of the substituted property"]:::proven
-  n161["N1 · Inputs decided by other provisions"]:::notFormalized
-  n162["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n163["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n154["R125 · Gifts on death, and when a gift can be claimed"]:::proven
+  n155["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n156["R87 · The student loan interest credit"]:::proven
+  n157["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n158["R35 · An individual's year, to taxable income and tax"]:::proven
+  n159["R48 · The minimum tax"]:::proven
+  n160["R11 · The principal residence exemption"]:::proven
+  n161["R2 · Cost of the substituted property"]:::proven
+  n162["N1 · Inputs decided by other provisions"]:::notFormalized
+  n163["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n164["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -334,59 +335,60 @@ graph TD
   n76 --> n152
   n76 --> n153
   n152 --> n153
-  n44 --> n154
-  n45 --> n154
-  n57 --> n154
-  n60 --> n154
-  n77 --> n154
-  n78 --> n154
-  n80 --> n154
-  n101 --> n154
-  n102 --> n154
-  n103 --> n154
-  n44 --> n157
-  n45 --> n157
-  n53 --> n157
-  n55 --> n157
-  n56 --> n157
-  n58 --> n157
-  n73 --> n157
-  n74 --> n157
-  n75 --> n157
-  n76 --> n157
-  n81 --> n157
-  n82 --> n157
-  n83 --> n157
-  n84 --> n157
-  n85 --> n157
-  n87 --> n157
-  n88 --> n157
-  n89 --> n157
-  n90 --> n157
-  n91 --> n157
-  n92 --> n157
-  n93 --> n157
-  n94 --> n157
-  n97 --> n157
-  n100 --> n157
-  n155 --> n157
-  n156 --> n157
+  n76 --> n154
+  n44 --> n155
+  n45 --> n155
+  n57 --> n155
+  n60 --> n155
+  n77 --> n155
+  n78 --> n155
+  n80 --> n155
+  n101 --> n155
+  n102 --> n155
+  n103 --> n155
+  n44 --> n158
+  n45 --> n158
+  n53 --> n158
+  n55 --> n158
+  n56 --> n158
+  n58 --> n158
+  n73 --> n158
+  n74 --> n158
+  n75 --> n158
+  n76 --> n158
+  n81 --> n158
+  n82 --> n158
+  n83 --> n158
+  n84 --> n158
+  n85 --> n158
+  n87 --> n158
+  n88 --> n158
+  n89 --> n158
+  n90 --> n158
+  n91 --> n158
+  n92 --> n158
+  n93 --> n158
+  n94 --> n158
+  n97 --> n158
+  n100 --> n158
+  n156 --> n158
   n157 --> n158
-  n44 --> n159
-  n50 --> n159
-  n11 --> n160
-  n1 --> n161
-  n5 --> n161
-  n6 --> n161
-  n8 --> n161
-  n37 --> n161
-  n160 --> n161
-  n38 --> n161
-  n30 --> n162
-  n32 --> n163
-  n34 --> n163
-  n39 --> n163
-  n42 --> n163
+  n158 --> n159
+  n44 --> n160
+  n50 --> n160
+  n11 --> n161
+  n1 --> n162
+  n5 --> n162
+  n6 --> n162
+  n8 --> n162
+  n37 --> n162
+  n161 --> n162
+  n38 --> n162
+  n30 --> n163
+  n32 --> n164
+  n34 --> n164
+  n39 --> n164
+  n42 --> n164
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -557,16 +559,17 @@ graph TD
   n151["R122"]:::proven
   n152["R123"]:::proven
   n153["R124"]:::proven
-  n154["R70"]:::proven
-  n155["R87"]:::proven
-  n156["R94"]:::proven
-  n157["R35"]:::proven
-  n158["R48"]:::proven
-  n159["R11"]:::proven
-  n160["R2"]:::proven
-  n161["N1"]:::notFormalized
-  n162["N2"]:::notFormalized
-  n163["N4"]:::notFormalized
+  n154["R125"]:::proven
+  n155["R70"]:::proven
+  n156["R87"]:::proven
+  n157["R94"]:::proven
+  n158["R35"]:::proven
+  n159["R48"]:::proven
+  n160["R11"]:::proven
+  n161["R2"]:::proven
+  n162["N1"]:::notFormalized
+  n163["N2"]:::notFormalized
+  n164["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -807,68 +810,69 @@ graph TD
   n76 -.-> n152
   n76 -.-> n153
   n152 -.-> n153
-  n44 --> n154
-  n57 --> n154
-  n45 --> n154
-  n101 --> n154
-  n102 --> n154
-  n103 --> n154
-  n78 --> n154
-  n77 --> n154
-  n80 --> n154
-  n60 -.-> n154
-  n93 --> n157
-  n55 --> n157
-  n94 --> n157
-  n81 --> n157
-  n91 --> n157
-  n84 --> n157
-  n58 --> n157
-  n97 --> n157
-  n156 --> n157
-  n44 --> n157
-  n87 --> n157
-  n73 --> n157
-  n56 --> n157
-  n100 --> n157
-  n92 --> n157
-  n85 --> n157
-  n45 --> n157
-  n53 --> n157
-  n89 --> n157
-  n90 --> n157
-  n155 --> n157
-  n82 --> n157
-  n74 --> n157
-  n83 --> n157
-  n76 --> n157
-  n75 --> n157
-  n88 -.-> n157
+  n76 -.-> n154
+  n44 --> n155
+  n57 --> n155
+  n45 --> n155
+  n101 --> n155
+  n102 --> n155
+  n103 --> n155
+  n78 --> n155
+  n77 --> n155
+  n80 --> n155
+  n60 -.-> n155
+  n93 --> n158
   n55 --> n158
-  n157 --> n158
+  n94 --> n158
   n81 --> n158
   n91 --> n158
   n84 --> n158
   n58 --> n158
-  n45 --> n158
+  n97 --> n158
+  n157 --> n158
+  n44 --> n158
   n87 --> n158
   n73 --> n158
+  n56 --> n158
   n100 --> n158
-  n44 -.-> n159
-  n50 -.-> n159
-  n11 -.-> n160
-  n1 -.-> n161
-  n5 -.-> n161
-  n6 -.-> n161
-  n8 -.-> n161
-  n37 -.-> n161
-  n160 -.-> n161
-  n38 -.-> n161
-  n30 -.-> n162
-  n32 -.-> n163
-  n34 -.-> n163
-  n39 -.-> n163
-  n42 -.-> n163
+  n92 --> n158
+  n85 --> n158
+  n45 --> n158
+  n53 --> n158
+  n89 --> n158
+  n90 --> n158
+  n156 --> n158
+  n82 --> n158
+  n74 --> n158
+  n83 --> n158
+  n76 --> n158
+  n75 --> n158
+  n88 -.-> n158
+  n55 --> n159
+  n158 --> n159
+  n81 --> n159
+  n91 --> n159
+  n84 --> n159
+  n58 --> n159
+  n45 --> n159
+  n87 --> n159
+  n73 --> n159
+  n100 --> n159
+  n44 -.-> n160
+  n50 -.-> n160
+  n11 -.-> n161
+  n1 -.-> n162
+  n5 -.-> n162
+  n6 -.-> n162
+  n8 -.-> n162
+  n37 -.-> n162
+  n161 -.-> n162
+  n38 -.-> n162
+  n30 -.-> n163
+  n32 -.-> n164
+  n34 -.-> n164
+  n39 -.-> n164
+  n42 -.-> n164
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1502,7 +1506,7 @@ An individual deducts 14% of the basic personal amount ($12,298 plus an enhancem
 
 Gifts to qualified donees (of the year and five before) count up to 75% of income plus 25% of the gains on gifted property (all of income in the year of death); the credit is 14% of the first $200, 33% of gifts matched by income in the top bracket, and 29% of the rest; certified cultural and ecological gifts count beyond the income limit. Proven: the charitable gifts counted never exceed income, nor total gifts without cultural or ecological gifts, which count in full.
 
-**Lean:** [`Canteen.ITA.Donations.totalGifts`](../../Canteen/ITA/S118_1/Donations.lean#L53), [`Canteen.ITA.Donations.credit`](../../Canteen/ITA/S118_1/Donations.lean#L61), [`Canteen.ITA.Donations.totalGifts_le_income`](../../Canteen/ITA/S118_1/Donations.lean#L89), [`Canteen.ITA.Donations.death_year`](../../Canteen/ITA/S118_1/Donations.lean#L85), [`Canteen.ITA.Donations.limitedGifts`](../../Canteen/ITA/S118_1/Donations.lean#L48), [`Canteen.ITA.Donations.limitedGifts_le_income`](../../Canteen/ITA/S118_1/Donations.lean#L79), [`Canteen.ITA.Donations.cultural_ecological_uncapped`](../../Canteen/ITA/S118_1/Donations.lean#L96)
+**Lean:** [`Canteen.ITA.Donations.totalGifts`](../../Canteen/ITA/S118_1/Donations.lean#L54), [`Canteen.ITA.Donations.credit`](../../Canteen/ITA/S118_1/Donations.lean#L62), [`Canteen.ITA.Donations.totalGifts_le_income`](../../Canteen/ITA/S118_1/Donations.lean#L90), [`Canteen.ITA.Donations.death_year`](../../Canteen/ITA/S118_1/Donations.lean#L86), [`Canteen.ITA.Donations.limitedGifts`](../../Canteen/ITA/S118_1/Donations.lean#L49), [`Canteen.ITA.Donations.limitedGifts_le_income`](../../Canteen/ITA/S118_1/Donations.lean#L80), [`Canteen.ITA.Donations.cultural_ecological_uncapped`](../../Canteen/ITA/S118_1/Donations.lean#L97)
 
 ### R44. Corporate rates
 
@@ -2119,6 +2123,14 @@ A gift's eligible amount is the value given less the advantage: the benefits the
 A donor of capital property worth more than its tax cost designates its proceeds, which are also the gift's value, anywhere from the greater of the advantage and the tax cost up to the value (118.1(5.4), (6)); an artist's cultural gift of a work from inventory is at its cost amount (or the advantage), and a charitable gift of one at a designated amount within the same kind of bounds (118.1(7), (7.1)). Proven: never above the value, never below the tax cost (no designated loss), designating the tax cost gives no gain, and the artist's cultural gift is at cost while the gift keeps its value.
 
 **Lean:** [`Canteen.ITA.GiftDesignation.Gift.taxCost`](../../Canteen/ITA/S118_1/GiftDesignation.lean#L41), [`Canteen.ITA.GiftDesignation.Gift.applies`](../../Canteen/ITA/S118_1/GiftDesignation.lean#L46), [`Canteen.ITA.GiftDesignation.Gift.proceeds`](../../Canteen/ITA/S118_1/GiftDesignation.lean#L52), [`Canteen.ITA.GiftDesignation.Gift.eligibleAmount`](../../Canteen/ITA/S118_1/GiftDesignation.lean#L55), [`Canteen.ITA.GiftDesignation.Art.proceeds`](../../Canteen/ITA/S118_1/GiftDesignation.lean#L73), [`Canteen.ITA.GiftDesignation.Art.giftValue`](../../Canteen/ITA/S118_1/GiftDesignation.lean#L81), [`Canteen.ITA.GiftDesignation.proceeds_le`](../../Canteen/ITA/S118_1/GiftDesignation.lean#L95), [`Canteen.ITA.GiftDesignation.no_loss`](../../Canteen/ITA/S118_1/GiftDesignation.lean#L101), [`Canteen.ITA.GiftDesignation.at_cost`](../../Canteen/ITA/S118_1/GiftDesignation.lean#L107), [`Canteen.ITA.GiftDesignation.cultural_art`](../../Canteen/ITA/S118_1/GiftDesignation.lean#L113)
+
+### R125. Gifts on death, and when a gift can be claimed
+
+**Status:** proven · **Citation:** ITA 118.1(1) "total charitable gifts" (c); 118.1(4.1) to (5.2) · **Uses:** R43
+
+A gift by will, a designated-beneficiary payment of insurance or a registered plan to a charity, and a gift by the estate are made by the estate when transferred (118.1(4.1), (5), (5.2)); within 60 months, of property from the death, they are graduated rate estate gifts, claimable on the deceased's last two returns or by the estate (118.1(5.1)); a living gift is claimable in its year and the next five, and in the year of death also the year before. Proven: a bequest can be claimed in the year of death, designated payments are graduated rate estate gifts, none after 60 months on the deceased's return, and none before the year given.
+
+**Lean:** [`Canteen.ITA.GiftsOnDeath.Gift.byEstate`](../../Canteen/ITA/S118_1/GiftsOnDeath.lean#L52), [`Canteen.ITA.GiftsOnDeath.Gift.greGift`](../../Canteen/ITA/S118_1/GiftsOnDeath.lean#L55), [`Canteen.ITA.GiftsOnDeath.Gift.individualMayClaim`](../../Canteen/ITA/S118_1/GiftsOnDeath.lean#L58), [`Canteen.ITA.GiftsOnDeath.Gift.estateMayClaim`](../../Canteen/ITA/S118_1/GiftsOnDeath.lean#L63), [`Canteen.ITA.GiftsOnDeath.will_in_death_year`](../../Canteen/ITA/S118_1/GiftsOnDeath.lean#L79), [`Canteen.ITA.GiftsOnDeath.designated_gre`](../../Canteen/ITA/S118_1/GiftsOnDeath.lean#L84), [`Canteen.ITA.GiftsOnDeath.after_60_months`](../../Canteen/ITA/S118_1/GiftsOnDeath.lean#L88), [`Canteen.ITA.GiftsOnDeath.not_before`](../../Canteen/ITA/S118_1/GiftsOnDeath.lean#L93)
 
 ### R70. A corporation's year, to taxable income and tax
 

@@ -123,6 +123,7 @@ import Canteen.ITA.S13.ChangeOfUse
 import Canteen.ITA.S13.ReplacementDepreciable
 import Canteen.ITA.S248.EligibleAmount
 import Canteen.ITA.S118_1.GiftDesignation
+import Canteen.ITA.S118_1.GiftsOnDeath
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1317,6 +1318,17 @@ def blueprint : Blueprint where
             ``GiftDesignation.Gift.eligibleAmount, ``GiftDesignation.Art.proceeds, ``GiftDesignation.Art.giftValue,
             ``GiftDesignation.proceeds_le, ``GiftDesignation.no_loss, ``GiftDesignation.at_cost, ``GiftDesignation.cultural_art],
           uses := ["R43", "R123"] },
+        { id := "R125", kind := .law, title := "Gifts on death, and when a gift can be claimed", citation := "ITA 118.1(1) \"total charitable gifts\" (c); 118.1(4.1) to (5.2)"
+          statement := "A gift by will, a designated-beneficiary payment of insurance or a registered plan to a charity, and a " ++
+            "gift by the estate are made by the estate when transferred (118.1(4.1), (5), (5.2)); within 60 months, of " ++
+            "property from the death, they are graduated rate estate gifts, claimable on the deceased's last two returns or by " ++
+            "the estate (118.1(5.1)); a living gift is claimable in its year and the next five, and in the year of death also " ++
+            "the year before. Proven: a bequest can be claimed in the year of death, designated payments are graduated rate " ++
+            "estate gifts, none after 60 months on the deceased's return, and none before the year given."
+          lean := [``GiftsOnDeath.Gift.byEstate, ``GiftsOnDeath.Gift.greGift, ``GiftsOnDeath.Gift.individualMayClaim,
+            ``GiftsOnDeath.Gift.estateMayClaim, ``GiftsOnDeath.will_in_death_year, ``GiftsOnDeath.designated_gre,
+            ``GiftsOnDeath.after_60_months, ``GiftsOnDeath.not_before],
+          uses := ["R43"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
