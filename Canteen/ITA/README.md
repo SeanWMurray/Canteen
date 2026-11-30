@@ -36,7 +36,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S82/Dividends.lean`: subsection 82(1) and section 121
 - `S55/IntercorporateDividends.lean`: subsection 112(1), and 55(2), (2.1), (3) and (5)(f)
 - `S13/Depreciable.lean`: subsections 13(1) and (21) "undepreciated capital cost", and 20(16)
-- `S84/Redemption.lean`: subsection 84(3), and 54 "proceeds of disposition" (j)
+- `S84/Redemption.lean`: subsections 84(3) and (5) to (9), and 54 "proceeds of disposition" (j)
 - `S89/CapitalDividendAccount.lean`: subsection 83(2) and 89(1) "capital dividend account"
 - `S83/CapitalDividendRules.lean`: subsections 83(2.1) to (4)
 - `S184/ExcessiveElection.lean`: subsections 184(2) to (5)
@@ -123,5 +123,5 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S118_01/SmallCredits.lean`: subsections 118.01(2), (3), 118.041(3), 118.05(3), (4), 118.06(2) and 118.07(2)
 - `S118_5/Tuition.lean`: paragraph 118.5(1)(a), sections 118.61, 118.81 and 118.9
 - `S118_7/EmploymentCredits.lean`: subsection 118(10), section 118.7 and paragraph 60(e.1)
-- `S84/WindingUpDividend.lean`: subsection 84(2)
+- `S84/WindingUpDividend.lean`: subsection 84(2), with 84(5)(a), (c) and (6)(a)
 - `S180_2/OasRecovery.lean`: subsections 180.2(1) ("adjusted income") and (2), and paragraph 60(w)

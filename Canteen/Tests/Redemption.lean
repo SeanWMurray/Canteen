@@ -43,4 +43,14 @@ example : (corporateDisposition prefs (asIntercorporate prefs (.judged "J-55" tr
    "2. The holder held 1000 of the 1000 shares, so it is deemed to receive a dividend of $499,000.00. [ITA 84(3)(b)]",
    "3. The holder's proceeds of disposition are $1,000.00: the $500,000.00 received, less the dividend. [ITA 54 \"proceeds of disposition\" (j)]"]
 
+-- 84(5)(d): $200,000 of the $500,000 paid in new shares of Opco, adding $50,000 of paid-up capital: they count at
+-- $50,000, so the dividend is $350,000 - $1,000.
+example : dividend { prefs with sharesPaidValue := 20000000, sharesPaidPUC := 5000000 } = 34900000 := by decide
+-- 84(6)(b): bought on the open market: no dividend, and the proceeds are the whole $500,000.
+example : dividend { prefs with openMarket := true } = 0 ∧ proceeds { prefs with openMarket := true } = 50000000 := by decide
+-- 84(6)(a): 84(1) applies instead: no 84(3) dividend.
+example : dividend { prefs with section84_1 := true } = 0 := by decide
+-- 84(8): an arm's length individual, prescribed shares of a public corporation: no dividend.
+example : dividend { prefs with prescribed := true } = 0 ∧ proceeds { prefs with prescribed := true } = 50000000 := by decide
+
 end Canteen.Tests.Redemption

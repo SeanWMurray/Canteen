@@ -464,13 +464,16 @@ def blueprint : Blueprint where
           lean := [``Depreciable.ClassFacts.ucc, ``Depreciable.ClassFacts.recapture, ``Depreciable.ClassFacts.terminalLoss,
             ``Depreciable.recapture_or_ucc, ``Depreciable.recapture_le_depreciation, ``Depreciable.sold_above_cost],
           uses := ["R8"] },
-        { id := "R25", kind := .law, title := "Redemptions of shares", citation := "ITA 84(3); 54 \"proceeds of disposition\" (j)"
+        { id := "R25", kind := .law, title := "Redemptions of shares", citation := "ITA 84(3), (5)(b), (d), (6) to (9); 54 \"proceeds of disposition\" (j)"
           statement := "A resident corporation that redeems its shares is deemed to pay a dividend of the amount paid over their " ++
             "paid-up capital, shared among the holders by number of shares; the dividend is not proceeds, except to the extent " ++
-            "55(2)(b) makes it so. Proven: a sole holder's dividend and proceeds add up to the amount paid, the proceeds " ++
-            "being the paid-up capital."
+            "55(2)(b) makes it so. Shares paid count at their paid-up capital increase (84(5)); no dividend where 84(1) " ++
+            "applies or on an open-market purchase (84(6)), or for an arm's length individual on prescribed shares (84(8)). " ++
+            "Proven: a sole holder's dividend and proceeds add up to the amount paid, the proceeds being the paid-up " ++
+            "capital; no dividend on an open-market purchase; and on prescribed shares the proceeds are all that was received."
           lean := [``Redemption.dividend, ``Redemption.proceeds, ``Redemption.sole_holder, ``Redemption.no_dividend_within_puc,
-            ``Redemption.corporateDisposition], uses := ["R8", "R22", "R23"] },
+            ``Redemption.corporateDisposition, ``Redemption.amountPaid, ``Redemption.open_market, ``Redemption.prescribed_proceeds],
+          uses := ["R8", "R22", "R23"] },
         { id := "R26", kind := .law, title := "The capital dividend account", citation := "ITA 83(2); 89(1) \"capital dividend account\""
           statement := "A private corporation's untaxed half of its capital gains (less the unallowed half of its losses), " ++
             "capital dividends received and life insurance proceeds, less capital dividends paid, can be paid out as capital " ++
@@ -733,13 +736,15 @@ def blueprint : Blueprint where
           lean := [``StopLoss.qualified, ``StopLoss.reduction, ``StopLoss.apply, ``StopLoss.reduction_le,
             ``StopLoss.individual_taxable_only, ``StopLoss.counted4, ``StopLoss.partner_not_excluded, ``StopLoss.inventory_individual, ``StopLoss.trustReduction,
             ``StopLoss.relief_helps] },
-        { id := "R64", kind := .law, title := "A distribution on winding-up", citation := "ITA 84(2); 54 \"proceeds of disposition\" (j)"
+        { id := "R64", kind := .law, title := "A distribution on winding-up", citation := "ITA 84(2), (5)(a), (c), (6)(a); 54 \"proceeds of disposition\" (j)"
           statement := "Funds or property a Canadian corporation distributes to shareholders on the winding-up, discontinuance " ++
             "or reorganization of its business are a dividend to the extent they exceed the paid-up capital reduction; the " ++
-            "holders' proceeds exclude it. Proven: never more than what was distributed, and a sole shareholder's proceeds " ++
-            "are the paid-up capital returned."
+            "holders' proceeds exclude it; the corporation's own shares distributed count at their paid-up capital (84(5)), " ++
+            "and 84(2) gives way to 84(1) (84(6)(a)). Proven: never more than what was distributed, a sole shareholder's " ++
+            "proceeds are the paid-up capital returned, and none where 84(1) applies."
           lean := [``WindingUpDividend.applies, ``WindingUpDividend.dividendPaid, ``WindingUpDividend.proceeds,
-            ``WindingUpDividend.dividendPaid_le, ``WindingUpDividend.sole_proceeds] },
+            ``WindingUpDividend.dividendPaid_le, ``WindingUpDividend.sole_proceeds, ``WindingUpDividend.distributedAmount,
+            ``WindingUpDividend.with_84_1] },
         { id := "R65", kind := .law, title := "Shareholder benefits", citation := "ITA 15(1)"
           statement := "The value of a benefit a corporation confers on a shareholder as shareholder, less what was paid for " ++
             "it and any part section 84 deems a dividend, is income, unless conferred by a return of capital, a redemption, " ++

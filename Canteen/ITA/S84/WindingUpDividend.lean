@@ -5,7 +5,7 @@ import Canteen.ITA.S82.Dividends
 /-!
 # Subsection 84(2): a distribution on winding-up, discontinuance or reorganization
 
-*Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-84-2.txt`):
+*Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-84-2.txt` and `statute/ITA-84-5-9.txt`):
 
 **84(2)** Where funds or property of a corporation resident in Canada have been distributed or otherwise
 appropriated in any manner whatever to or for the benefit of the shareholders of a class, on the
@@ -17,7 +17,10 @@ Section 54 "proceeds of disposition" (j) excludes an amount deemed by 84(2) to b
 holder's proceeds are its share of what was distributed less its dividend. Whether a distribution is
 "on the winding-up, discontinuance or reorganization" of the business, "in any manner whatever", is
 often a judgment call (the surplus-stripping cases, for example MacDonald, 2013 FCA 110, and Pomerleau,
-2018 TCC 89). Shares are rounded down to the cent. 88(2) (the split into capital, pre-1972 and taxable dividends) is in `WindingUpCanadian`. Not encoded: 84(2)'s
+2018 TCC 89). Shares are rounded down to the cent. **84(5)(a), (c)** Shares of the corporation among the property distributed count at their paid-up capital.
+**84(6)(a)** 84(2) does not apply to the extent 84(1) does (whether it does wholly is a fact).
+
+88(2) (the split into capital, pre-1972 and taxable dividends) is in `WindingUpCanadian`. Not encoded: 84(2)'s
 interaction with 84.1.
 -/
 
@@ -36,6 +39,11 @@ structure Facts where
   sharesOutstanding : Nat
   /-- The holder's adjusted cost base of its shares. -/
   adjustedCostBase : Cents
+  /-- 84(5)(c): the value, within what was distributed, of the corporation's own shares, and their paid-up capital. -/
+  ownSharesValue : Cents := 0
+  ownSharesPUC : Cents := 0
+  /-- 84(6)(a): 84(1) applies to the transaction. -/
+  section84_1 : Bool := false
   deriving Repr, Inhabited
 
 /-- Subsection 84(2). -/
@@ -47,9 +55,16 @@ statute applies (f : Facts) named "subsection 84(2)" cites "ITA 84(2)"
     | "winding-up" judgments f.onWindingUp.judgments f.onWindingUp.value
         => "Its funds or property were distributed or appropriated to the shareholders on the winding-up, discontinuance or reorganization of its business."
         else "The distribution was not on the winding-up, discontinuance or reorganization of its business."
+  except where
+    | "84(6)(a)" f.section84_1
+        => "Subsection 84(1) applies to the transaction, so 84(2) does not (84(6)(a))."
+        else "Subsection 84(1) does not apply to the transaction."
+
+/-- 84(5)(c): what was distributed, with the corporation's own shares at their paid-up capital. -/
+def distributedAmount (f : Facts) : Cents := f.distributed - f.ownSharesValue + f.ownSharesPUC
 
 /-- The dividend the corporation is deemed to pay: (a) − (b). -/
-def dividendPaid (f : Facts) : Cents := if applies.holds f then f.distributed - f.pucReduction else 0
+def dividendPaid (f : Facts) : Cents := if applies.holds f then distributedAmount f - f.pucReduction else 0
 
 def share (f : Facts) (x : Cents) : Cents := if f.sharesOutstanding = 0 then 0 else x * f.sharesHeld / f.sharesOutstanding
 
@@ -81,15 +96,21 @@ def explain (f : Facts) : Finding :=
 
 /-- A sole shareholder's proceeds are the paid-up capital returned (when no more than what was distributed). -/
 theorem sole_proceeds (f : Facts) (h : applies.holds f = true) (hs : f.sharesHeld = f.sharesOutstanding)
-    (hp : 0 < f.sharesOutstanding) (hr : f.pucReduction ≤ f.distributed) : proceeds f = f.pucReduction := by
+    (hp : 0 < f.sharesOutstanding) (hr : f.pucReduction ≤ f.distributed) (hv : f.ownSharesValue = 0) (hpp : f.ownSharesPUC = 0) :
+    proceeds f = f.pucReduction := by
   have hne : f.sharesOutstanding ≠ 0 := Nat.pos_iff_ne_zero.mp hp
-  simp only [proceeds, received, dividend, share, dividendPaid, h, ite_true, hs, hne, ite_false, Nat.mul_div_cancel _ hp]
+  simp only [proceeds, received, dividend, share, dividendPaid, distributedAmount, hv, hpp, Nat.sub_zero, Nat.add_zero, h, ite_true, hs,
+    hne, ite_false, Nat.mul_div_cancel _ hp]
   exact Nat.sub_sub_self hr
 
 /-- The dividend never exceeds what was distributed. -/
-theorem dividendPaid_le (f : Facts) : dividendPaid f ≤ f.distributed := by
+theorem dividendPaid_le (f : Facts) : dividendPaid f ≤ distributedAmount f := by
   unfold dividendPaid; split
   · exact Nat.sub_le _ _
   · exact Nat.zero_le _
+
+/-- 84(6)(a): where 84(1) applies, no 84(2) dividend. -/
+theorem with_84_1 (f : Facts) (h : f.section84_1 = true) : dividendPaid f = 0 := by
+  simp [dividendPaid, applies, h]
 
 end Canteen.ITA.WindingUpDividend

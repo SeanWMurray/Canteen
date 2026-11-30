@@ -1,0 +1,15 @@
+Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), subsections 84(5) to (9)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+84(5) Where(a)the amount of property distributed by a corporation or otherwise appropriated to or for the benefit of its shareholders as described in paragraph 84(2)(a), or(b)the amount paid by a corporation as described in paragraph 84(3)(a) or (4)(a),includes a share of the capital stock of the corporation, for the purposes of subsections 84(2) to (4) the following rules apply:(c)in computing the amount referred to in paragraph 84(5)(a) at any time, the share shall be valued at an amount equal to its paid-up capital at that time, and(d)in computing the amount referred to in paragraph 84(5)(b) at any time, the share shall be valued at an amount equal to the amount by which the paid-up capital in respect of the class of shares to which it belongs has increased by virtue of its issue.
+
+84(6) Subsection 84(2) or (3), as the case may be, is not applicable(a)in respect of any transaction or event, to the extent that subsection 84(1) is applicable in respect of that transaction or event; and(b)in respect of any purchase by a corporation of any of its shares in the open market, if the corporation acquired those shares in the manner in which shares would normally be purchased by any member of the public in the open market.
+
+84(7) A dividend that is deemed by this section or section 84.1, 128.1 or 212.1 to have been paid at a particular time is deemed, for the purposes of this Subdivision and sections 131 and 133, to have become payable at that time.
+
+84(8) Subsection 84(3) does not apply to deem a dividend to have been received by a shareholder of a public corporation where the shareholder is an individual resident in Canada who deals at arm’s length with the corporation and the shares redeemed, acquired or cancelled are prescribed shares of the capital stock of the corporation.
+
+84(9) For greater certainty it is declared that where a shareholder of a corporation has disposed of a share of the capital stock of the corporation as a result of the redemption, acquisition or cancellation of the share by the corporation, the shareholder shall, for the purposes of this Act, be deemed to have disposed of the share to the corporation.

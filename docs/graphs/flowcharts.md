@@ -982,13 +982,16 @@ flowchart TD
   S(["subsection 84(2) · ITA 84(2)"]):::start
   C0["<b>resident</b> The corporation is resident in Canada<br/>[ITA 84(2) resident]"]:::fact
   C1["<b>winding-up</b> Its funds or property were distributed or<br/>appropriated to the shareholders on the<br/>winding-up, discontinuance or reorganization<br/>of its business<br/><i>judgment call: judgment calls computed from the facts</i><br/>[ITA 84(2) winding-up]"]:::judgment
+  E0["<b>84(6)(a)</b> Subsection 84(1) applies to the transaction,<br/>so 84(2) does not (84(6)(a))<br/>[ITA 84(2) 84(6)(a)]"]:::fact
   Y(["subsection 84(2) applies"]):::yes
   N(["subsection 84(2) does not apply"]):::no
   S --> C0
   C0 -->|met| C1
   C0 -->|not met| N
-  C1 -->|met| Y
+  C1 -->|met| E0
   C1 -->|not met| N
+  E0 -->|does not apply| Y
+  E0 -->|applies| N
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
   classDef judgment fill:#ffe0b2,stroke:#ef6c00,color:#e65100
   classDef rule fill:#bbdefb,stroke:#1565c0,color:#0d47a1

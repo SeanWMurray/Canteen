@@ -1318,11 +1318,11 @@ A class's undepreciated capital cost is its capital cost (plus earlier recapture
 
 ### R25. Redemptions of shares
 
-**Status:** proven · **Citation:** ITA 84(3); 54 "proceeds of disposition" (j) · **Uses:** R8, R22, R23
+**Status:** proven · **Citation:** ITA 84(3), (5)(b), (d), (6) to (9); 54 "proceeds of disposition" (j) · **Uses:** R8, R22, R23
 
-A resident corporation that redeems its shares is deemed to pay a dividend of the amount paid over their paid-up capital, shared among the holders by number of shares; the dividend is not proceeds, except to the extent 55(2)(b) makes it so. Proven: a sole holder's dividend and proceeds add up to the amount paid, the proceeds being the paid-up capital.
+A resident corporation that redeems its shares is deemed to pay a dividend of the amount paid over their paid-up capital, shared among the holders by number of shares; the dividend is not proceeds, except to the extent 55(2)(b) makes it so. Shares paid count at their paid-up capital increase (84(5)); no dividend where 84(1) applies or on an open-market purchase (84(6)), or for an arm's length individual on prescribed shares (84(8)). Proven: a sole holder's dividend and proceeds add up to the amount paid, the proceeds being the paid-up capital; no dividend on an open-market purchase; and on prescribed shares the proceeds are all that was received.
 
-**Lean:** [`Canteen.ITA.Redemption.dividend`](../../Canteen/ITA/S84/Redemption.lean#L56), [`Canteen.ITA.Redemption.proceeds`](../../Canteen/ITA/S84/Redemption.lean#L62), [`Canteen.ITA.Redemption.sole_holder`](../../Canteen/ITA/S84/Redemption.lean#L103), [`Canteen.ITA.Redemption.no_dividend_within_puc`](../../Canteen/ITA/S84/Redemption.lean#L99), [`Canteen.ITA.Redemption.corporateDisposition`](../../Canteen/ITA/S84/Redemption.lean#L80)
+**Lean:** [`Canteen.ITA.Redemption.dividend`](../../Canteen/ITA/S84/Redemption.lean#L79), [`Canteen.ITA.Redemption.proceeds`](../../Canteen/ITA/S84/Redemption.lean#L85), [`Canteen.ITA.Redemption.sole_holder`](../../Canteen/ITA/S84/Redemption.lean#L132), [`Canteen.ITA.Redemption.no_dividend_within_puc`](../../Canteen/ITA/S84/Redemption.lean#L122), [`Canteen.ITA.Redemption.corporateDisposition`](../../Canteen/ITA/S84/Redemption.lean#L103), [`Canteen.ITA.Redemption.amountPaid`](../../Canteen/ITA/S84/Redemption.lean#L69), [`Canteen.ITA.Redemption.open_market`](../../Canteen/ITA/S84/Redemption.lean#L154), [`Canteen.ITA.Redemption.prescribed_proceeds`](../../Canteen/ITA/S84/Redemption.lean#L158)
 
 ### R26. The capital dividend account
 
@@ -1614,11 +1614,11 @@ A loss on a share is reduced: for an individual, by the capital dividends receiv
 
 ### R64. A distribution on winding-up
 
-**Status:** proven · **Citation:** ITA 84(2); 54 "proceeds of disposition" (j)
+**Status:** proven · **Citation:** ITA 84(2), (5)(a), (c), (6)(a); 54 "proceeds of disposition" (j)
 
-Funds or property a Canadian corporation distributes to shareholders on the winding-up, discontinuance or reorganization of its business are a dividend to the extent they exceed the paid-up capital reduction; the holders' proceeds exclude it. Proven: never more than what was distributed, and a sole shareholder's proceeds are the paid-up capital returned.
+Funds or property a Canadian corporation distributes to shareholders on the winding-up, discontinuance or reorganization of its business are a dividend to the extent they exceed the paid-up capital reduction; the holders' proceeds exclude it; the corporation's own shares distributed count at their paid-up capital (84(5)), and 84(2) gives way to 84(1) (84(6)(a)). Proven: never more than what was distributed, a sole shareholder's proceeds are the paid-up capital returned, and none where 84(1) applies.
 
-**Lean:** [`Canteen.ITA.WindingUpDividend.applies`](../../Canteen/ITA/S84/WindingUpDividend.lean#L41), [`Canteen.ITA.WindingUpDividend.dividendPaid`](../../Canteen/ITA/S84/WindingUpDividend.lean#L51), [`Canteen.ITA.WindingUpDividend.proceeds`](../../Canteen/ITA/S84/WindingUpDividend.lean#L60), [`Canteen.ITA.WindingUpDividend.dividendPaid_le`](../../Canteen/ITA/S84/WindingUpDividend.lean#L89), [`Canteen.ITA.WindingUpDividend.sole_proceeds`](../../Canteen/ITA/S84/WindingUpDividend.lean#L82)
+**Lean:** [`Canteen.ITA.WindingUpDividend.applies`](../../Canteen/ITA/S84/WindingUpDividend.lean#L49), [`Canteen.ITA.WindingUpDividend.dividendPaid`](../../Canteen/ITA/S84/WindingUpDividend.lean#L66), [`Canteen.ITA.WindingUpDividend.proceeds`](../../Canteen/ITA/S84/WindingUpDividend.lean#L75), [`Canteen.ITA.WindingUpDividend.dividendPaid_le`](../../Canteen/ITA/S84/WindingUpDividend.lean#L106), [`Canteen.ITA.WindingUpDividend.sole_proceeds`](../../Canteen/ITA/S84/WindingUpDividend.lean#L97), [`Canteen.ITA.WindingUpDividend.distributedAmount`](../../Canteen/ITA/S84/WindingUpDividend.lean#L63), [`Canteen.ITA.WindingUpDividend.with_84_1`](../../Canteen/ITA/S84/WindingUpDividend.lean#L112)
 
 ### R65. Shareholder benefits
 

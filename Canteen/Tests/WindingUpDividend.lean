@@ -28,4 +28,10 @@ example : dividendPaid { windUp with corporationResident := false } = 0 := by de
 -- For an individual, a taxable dividend grossed up 15%.
 example : Dividends.inclusion { taxationYear := 2025, dividends := [asDividend windUp] } = 57488500 := by decide
 
+-- 84(5)(c): $100,000 of what is distributed is shares of the corporation itself, with $10 of paid-up capital: they
+-- count at $10.
+example : dividendPaid { windUp with ownSharesValue := 10000000, ownSharesPUC := 1000 } = dividendPaid windUp - 10000000 + 1000 := by decide
+-- 84(6)(a): 84(1) applies: no 84(2) dividend.
+example : dividendPaid { windUp with section84_1 := true } = 0 := by decide
+
 end Canteen.Tests.WindingUpDividend

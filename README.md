@@ -115,9 +115,9 @@ Canteen/
     S82/Dividends.lean         82(1), 121: taxable dividends, the gross-up, and the dividend tax credit
     S55/IntercorporateDividends.lean   112(1), 55(2): intercorporate dividends, and when they are capital gains
     S13/Depreciable.lean       13(1), (21), 20(16): undepreciated capital cost, recapture, terminal loss
-    S84/Redemption.lean        84(3): redemptions, the deemed dividend, and the proceeds
+    S84/Redemption.lean        84(3), (5) to (9): redemptions, the deemed dividend, and the proceeds
     S84/PaidUpCapitalIncrease.lean   84(1), 53(1)(b): an increase in paid-up capital, the deemed dividend
-    S84/WindingUpDividend.lean   84(2): a distribution on winding-up, discontinuance or reorganization
+    S84/WindingUpDividend.lean   84(2), (5), (6)(a): a distribution on winding-up, discontinuance or reorganization
     S84/ReturnOfCapital.lean   84(4), (4.1), 53(2)(a)(ii), 40(3): returns of capital, negative cost
     S89/CapitalDividendAccount.lean   83(2), 89(1): the capital dividend account, and capital dividends
     S83/CapitalDividendRules.lean   83(2.1) to (4): capital dividends on shares bought for them, and late elections
