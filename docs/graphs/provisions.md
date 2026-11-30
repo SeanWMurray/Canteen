@@ -133,8 +133,9 @@ flowchart BT
   v124["15(1.1) to (1.4) stock dividends, forgiven debts, relatives"]:::prov
   v125["56(2), 246 indirect payments and conferred benefits"]:::prov
   v126["56.1(1) to (3), 60.1(1) to (3) support paid to others, and before the order"]:::prov
-  v127["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v128["50(2) bad personal-use debts"]:::prov
+  v127["13(21.1) a building sold with its land"]:::prov
+  v128["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v129["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -243,13 +244,13 @@ flowchart BT
   v35 --> v121
   v61 --> v124
   v57 --> v126
-  v19 --> v127
-  v20 --> v127
-  v32 --> v127
-  v80 --> v127
-  v71 --> v127
-  v81 --> v127
-  v73 --> v127
-  v35 --> v127
+  v19 --> v128
+  v20 --> v128
+  v32 --> v128
+  v80 --> v128
+  v71 --> v128
+  v81 --> v128
+  v73 --> v128
+  v35 --> v128
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

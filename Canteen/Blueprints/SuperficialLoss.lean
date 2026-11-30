@@ -118,6 +118,7 @@ import Canteen.ITA.S20.LostSource
 import Canteen.ITA.S15.BenefitRules
 import Canteen.ITA.S56.IndirectBenefits
 import Canteen.ITA.S56.ThirdPartySupport
+import Canteen.ITA.S13.BuildingAndLand
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1251,6 +1252,16 @@ def blueprint : Blueprint where
             ``ThirdPartySupport.Prior.deemedPaid, ``ThirdPartySupport.Prior.deemedMade, ``ThirdPartySupport.allowance_le,
             ``ThirdPartySupport.needs_provision, ``ThirdPartySupport.excluded_kinds, ``ThirdPartySupport.deemed_not_later],
           uses := ["R59"] },
+        { id := "R120", kind := .law, title := "A building sold with its land", citation := "ITA 13(21.1)"
+          statement := "A building sold for less than the lesser of its undepreciated cost and capital cost, with its land, has " ++
+            "its proceeds raised (to at most the greater of its value and that tax value) by the land's gain, and the land's " ++
+            "proceeds lowered to match, so a terminal loss on the building is set against the gain on the land (13(21.1)(a)); " ++
+            "if the land was owned before but not sold with it, half the shortfall is added to the building's proceeds (b). " ++
+            "Proven: nothing changes when not triggered, the building's proceeds within the cap, the total proceeds only " ++
+            "reallocated, and half denied under (b)."
+          lean := [``BuildingAndLand.taxValue, ``BuildingAndLand.applies, ``BuildingAndLand.buildingProceeds, ``BuildingAndLand.landProceeds,
+            ``BuildingAndLand.not_applies, ``BuildingAndLand.building_le, ``BuildingAndLand.total_kept, ``BuildingAndLand.half_denied],
+          uses := ["R24"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

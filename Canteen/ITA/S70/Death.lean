@@ -33,7 +33,7 @@ same for depreciable property against the redetermined amount, and land costs th
 the deceased's cost and its adjustments. **(6)(e)** 70(5)(c) applies to depreciable property rolled under (6)(d).
 
 70(6.2) lets the legal representative elect that 70(6) not apply to a property (a fact here). The 13(21.1)
-redetermined proceeds are given. Not encoded: the Minister's extension of the 36-month period.
+redetermined proceeds are given (computed by `BuildingAndLand`). Not encoded: the Minister's extension of the 36-month period.
 -/
 
 namespace Canteen.ITA.Death
