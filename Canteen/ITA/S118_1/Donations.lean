@@ -18,8 +18,8 @@ $200 and total gifts; C the highest individual percentage (33%), D the lesser of
 $200 and the amount taxable over the 117(2)(e) threshold; E 29%, F total gifts over $200 and D.
 
 The gains and recapture in B to D are given, and E is nil. The credit is rounded down to the cent.
-Not encoded: the eligible amount (248(31)) and the split-receipting rules, cultural and ecological
-gifts, and 118.1(5) to (13).
+The eligible amount and split receipting (248(30) to (33)) are in `EligibleAmount`. Not encoded: cultural and
+ecological gifts, and 118.1(5) to (13).
 -/
 
 namespace Canteen.ITA.Donations

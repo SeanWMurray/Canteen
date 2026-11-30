@@ -1,0 +1,13 @@
+Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), subsections 248(30) to (33)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+248(30) The existence of an amount of an advantage in respect of a transfer of property does not in and by itself disqualify the transfer from being a gift to a qualified donee if(a)the amount of the advantage does not exceed 80% of the fair market value of the transferred property; or(b)the transferor of the property establishes to the satisfaction of the Minister that the transfer was made with the intention to make a gift.
+
+248(31) The eligible amount of a gift or monetary contribution is the amount by which the fair market value of the property that is the subject of the gift or monetary contribution exceeds the amount of the advantage, if any, in respect of the gift or monetary contribution.
+
+248(32) The amount of the advantage in respect of a gift or monetary contribution by a taxpayer is the total of(a)the total of all amounts, other than an amount referred to in paragraph (b), each of which is the value, at the time the gift or monetary contribution is made, of any property, service, compensation, use or other benefit that the taxpayer, or a person or partnership who does not deal at arm’s length with the taxpayer, has received, obtained or enjoyed, or is entitled, either immediately or in the future and either absolutely or contingently, to receive, obtain, or enjoy(i)that is consideration for the gift or monetary contribution,(ii)that is in gratitude for the gift or monetary contribution, or(iii)that is in any other way related to the gift or monetary contribution, and(b)the limited-recourse debt, determined under subsection 143.2(6.1), in respect of the gift or monetary contribution at the time the gift or monetary contribution is made.
+
+248(33) The cost to a taxpayer of a property, acquired by the taxpayer in circumstances where subsection (32) applies to include the value of the property in computing the amount of the advantage in respect of a gift or monetary contribution, is equal to the fair market value of the property at the time the gift or monetary contribution is made.

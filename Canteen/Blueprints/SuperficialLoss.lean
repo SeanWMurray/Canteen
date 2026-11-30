@@ -121,6 +121,7 @@ import Canteen.ITA.S56.ThirdPartySupport
 import Canteen.ITA.S13.BuildingAndLand
 import Canteen.ITA.S13.ChangeOfUse
 import Canteen.ITA.S13.ReplacementDepreciable
+import Canteen.ITA.S248.EligibleAmount
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
