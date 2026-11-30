@@ -17,7 +17,8 @@ Section 54 "proceeds of disposition" (j) excludes an amount deemed by 84(2) to b
 holder's proceeds are its share of what was distributed less its dividend. Whether a distribution is
 "on the winding-up, discontinuance or reorganization" of the business, "in any manner whatever", is
 often a judgment call (the surplus-stripping cases, for example MacDonald, 2013 FCA 110, and Pomerleau,
-2018 TCC 89). Shares are rounded down to the cent. Not encoded: 84(2)'s interaction with 84.1 and 88(2).
+2018 TCC 89). Shares are rounded down to the cent. 88(2) (the split into capital, pre-1972 and taxable dividends) is in `WindingUpCanadian`. Not encoded: 84(2)'s
+interaction with 84.1.
 -/
 
 namespace Canteen.ITA.WindingUpDividend

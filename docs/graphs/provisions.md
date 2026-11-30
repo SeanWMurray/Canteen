@@ -127,8 +127,9 @@ flowchart BT
   v118["87(2), (2.1), (2.11), (11) what an amalgamated corporation inherits"]:::prov
   v119["184(2) to (5) Part III tax on an excessive capital dividend election"]:::prov
   v120["83(2.1) to (4) capital dividends on shares bought for them, late elections"]:::prov
-  v121["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v122["50(2) bad personal-use debts"]:::prov
+  v121["88(2) winding up a Canadian corporation"]:::prov
+  v122["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v123["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -234,13 +235,14 @@ flowchart BT
   v26 --> v115
   v41 --> v118
   v35 --> v119
-  v19 --> v121
-  v20 --> v121
-  v32 --> v121
-  v80 --> v121
-  v71 --> v121
-  v81 --> v121
-  v73 --> v121
   v35 --> v121
+  v19 --> v122
+  v20 --> v122
+  v32 --> v122
+  v80 --> v122
+  v71 --> v122
+  v81 --> v122
+  v73 --> v122
+  v35 --> v122
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

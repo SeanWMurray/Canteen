@@ -112,6 +112,7 @@ import Canteen.ITA.S100.InterestDisposition
 import Canteen.ITA.S87.AmalgamationContinuity
 import Canteen.ITA.S184.ExcessiveElection
 import Canteen.ITA.S83.CapitalDividendRules
+import Canteen.ITA.S88.WindingUpCanadian
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1164,6 +1165,16 @@ def blueprint : Blueprint where
             ``CapitalDividendRules.LateElection.penalty, ``CapitalDividendRules.LateElection.valid, ``CapitalDividendRules.no_purpose,
             ``CapitalDividendRules.life_insurance, ``CapitalDividendRules.other_recipient, ``CapitalDividendRules.penalty_le],
           uses := ["R26"] },
+        { id := "R114", kind := .law, title := "Winding up a Canadian corporation", citation := "ITA 88(2), (2.1)"
+          statement := "When a Canadian corporation (not under 88(1)) distributes all or substantially all its property on " ++
+            "winding up, the property is deemed sold at value for its capital dividend account, and the 84(2) dividend splits " ++
+            "into a capital dividend up to that account (if elected), a part not a dividend up to its pre-1972 capital surplus, " ++
+            "and a taxable dividend, shared by shares held. Proven: the parts make up the dividend, the capital dividend " ++
+            "never exceeds the account, and without an election none of it is a capital dividend."
+          lean := [``WindingUpCanadian.applies, ``WindingUpCanadian.accountBefore, ``WindingUpCanadian.capitalPart,
+            ``WindingUpCanadian.notDividend, ``WindingUpCanadian.taxablePart, ``WindingUpCanadian.portion,
+            ``WindingUpCanadian.parts_sum, ``WindingUpCanadian.capital_le_account, ``WindingUpCanadian.no_election],
+          uses := ["R26", "R64"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

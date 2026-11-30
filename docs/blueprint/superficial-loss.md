@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 153 statements:** 134 proven, 16 encoded, 3 not formalized.
+**Status of the 154 statements:** 135 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -153,16 +153,17 @@ graph TD
   n140["R111 · What an amalgamated corporation inherits"]:::proven
   n141["R112 · Part III tax on an excessive capital dividend election"]:::proven
   n142["R113 · Capital dividends on shares bought for them, and late elections"]:::proven
-  n143["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n144["R87 · The student loan interest credit"]:::proven
-  n145["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n146["R35 · An individual's year, to taxable income and tax"]:::proven
-  n147["R48 · The minimum tax"]:::proven
-  n148["R11 · The principal residence exemption"]:::proven
-  n149["R2 · Cost of the substituted property"]:::proven
-  n150["N1 · Inputs decided by other provisions"]:::notFormalized
-  n151["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n152["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n143["R114 · Winding up a Canadian corporation"]:::proven
+  n144["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n145["R87 · The student loan interest credit"]:::proven
+  n146["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n147["R35 · An individual's year, to taxable income and tax"]:::proven
+  n148["R48 · The minimum tax"]:::proven
+  n149["R11 · The principal residence exemption"]:::proven
+  n150["R2 · Cost of the substituted property"]:::proven
+  n151["N1 · Inputs decided by other provisions"]:::notFormalized
+  n152["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n153["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -309,59 +310,61 @@ graph TD
   n67 --> n140
   n60 --> n141
   n60 --> n142
-  n44 --> n143
-  n45 --> n143
-  n57 --> n143
   n60 --> n143
-  n77 --> n143
-  n78 --> n143
-  n80 --> n143
-  n101 --> n143
-  n102 --> n143
-  n103 --> n143
-  n44 --> n146
-  n45 --> n146
-  n53 --> n146
-  n55 --> n146
-  n56 --> n146
-  n58 --> n146
-  n73 --> n146
-  n74 --> n146
-  n75 --> n146
-  n76 --> n146
-  n81 --> n146
-  n82 --> n146
-  n83 --> n146
-  n84 --> n146
-  n85 --> n146
-  n87 --> n146
-  n88 --> n146
-  n89 --> n146
-  n90 --> n146
-  n91 --> n146
-  n92 --> n146
-  n93 --> n146
-  n94 --> n146
-  n97 --> n146
-  n100 --> n146
-  n144 --> n146
-  n145 --> n146
+  n96 --> n143
+  n44 --> n144
+  n45 --> n144
+  n57 --> n144
+  n60 --> n144
+  n77 --> n144
+  n78 --> n144
+  n80 --> n144
+  n101 --> n144
+  n102 --> n144
+  n103 --> n144
+  n44 --> n147
+  n45 --> n147
+  n53 --> n147
+  n55 --> n147
+  n56 --> n147
+  n58 --> n147
+  n73 --> n147
+  n74 --> n147
+  n75 --> n147
+  n76 --> n147
+  n81 --> n147
+  n82 --> n147
+  n83 --> n147
+  n84 --> n147
+  n85 --> n147
+  n87 --> n147
+  n88 --> n147
+  n89 --> n147
+  n90 --> n147
+  n91 --> n147
+  n92 --> n147
+  n93 --> n147
+  n94 --> n147
+  n97 --> n147
+  n100 --> n147
+  n145 --> n147
   n146 --> n147
-  n44 --> n148
-  n50 --> n148
-  n11 --> n149
-  n1 --> n150
-  n5 --> n150
-  n6 --> n150
-  n8 --> n150
-  n37 --> n150
-  n149 --> n150
-  n38 --> n150
-  n30 --> n151
-  n32 --> n152
-  n34 --> n152
-  n39 --> n152
-  n42 --> n152
+  n147 --> n148
+  n44 --> n149
+  n50 --> n149
+  n11 --> n150
+  n1 --> n151
+  n5 --> n151
+  n6 --> n151
+  n8 --> n151
+  n37 --> n151
+  n150 --> n151
+  n38 --> n151
+  n30 --> n152
+  n32 --> n153
+  n34 --> n153
+  n39 --> n153
+  n42 --> n153
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -521,16 +524,17 @@ graph TD
   n140["R111"]:::proven
   n141["R112"]:::proven
   n142["R113"]:::proven
-  n143["R70"]:::proven
-  n144["R87"]:::proven
-  n145["R94"]:::proven
-  n146["R35"]:::proven
-  n147["R48"]:::proven
-  n148["R11"]:::proven
-  n149["R2"]:::proven
-  n150["N1"]:::notFormalized
-  n151["N2"]:::notFormalized
-  n152["N4"]:::notFormalized
+  n143["R114"]:::proven
+  n144["R70"]:::proven
+  n145["R87"]:::proven
+  n146["R94"]:::proven
+  n147["R35"]:::proven
+  n148["R48"]:::proven
+  n149["R11"]:::proven
+  n150["R2"]:::proven
+  n151["N1"]:::notFormalized
+  n152["N2"]:::notFormalized
+  n153["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -757,68 +761,70 @@ graph TD
   n67 -.-> n140
   n60 --> n141
   n60 -.-> n142
-  n44 --> n143
-  n57 --> n143
-  n45 --> n143
-  n101 --> n143
-  n102 --> n143
-  n103 --> n143
-  n78 --> n143
-  n77 --> n143
-  n80 --> n143
-  n60 -.-> n143
-  n93 --> n146
-  n55 --> n146
-  n94 --> n146
-  n81 --> n146
-  n91 --> n146
-  n84 --> n146
-  n58 --> n146
-  n97 --> n146
-  n145 --> n146
-  n44 --> n146
-  n87 --> n146
-  n73 --> n146
-  n56 --> n146
-  n100 --> n146
-  n92 --> n146
-  n85 --> n146
-  n45 --> n146
-  n53 --> n146
-  n89 --> n146
-  n90 --> n146
-  n144 --> n146
-  n82 --> n146
-  n74 --> n146
-  n83 --> n146
-  n76 --> n146
-  n75 --> n146
-  n88 -.-> n146
+  n60 --> n143
+  n96 -.-> n143
+  n44 --> n144
+  n57 --> n144
+  n45 --> n144
+  n101 --> n144
+  n102 --> n144
+  n103 --> n144
+  n78 --> n144
+  n77 --> n144
+  n80 --> n144
+  n60 -.-> n144
+  n93 --> n147
   n55 --> n147
-  n146 --> n147
+  n94 --> n147
   n81 --> n147
   n91 --> n147
   n84 --> n147
   n58 --> n147
-  n45 --> n147
+  n97 --> n147
+  n146 --> n147
+  n44 --> n147
   n87 --> n147
   n73 --> n147
+  n56 --> n147
   n100 --> n147
-  n44 -.-> n148
-  n50 -.-> n148
-  n11 -.-> n149
-  n1 -.-> n150
-  n5 -.-> n150
-  n6 -.-> n150
-  n8 -.-> n150
-  n37 -.-> n150
-  n149 -.-> n150
-  n38 -.-> n150
-  n30 -.-> n151
-  n32 -.-> n152
-  n34 -.-> n152
-  n39 -.-> n152
-  n42 -.-> n152
+  n92 --> n147
+  n85 --> n147
+  n45 --> n147
+  n53 --> n147
+  n89 --> n147
+  n90 --> n147
+  n145 --> n147
+  n82 --> n147
+  n74 --> n147
+  n83 --> n147
+  n76 --> n147
+  n75 --> n147
+  n88 -.-> n147
+  n55 --> n148
+  n147 --> n148
+  n81 --> n148
+  n91 --> n148
+  n84 --> n148
+  n58 --> n148
+  n45 --> n148
+  n87 --> n148
+  n73 --> n148
+  n100 --> n148
+  n44 -.-> n149
+  n50 -.-> n149
+  n11 -.-> n150
+  n1 -.-> n151
+  n5 -.-> n151
+  n6 -.-> n151
+  n8 -.-> n151
+  n37 -.-> n151
+  n150 -.-> n151
+  n38 -.-> n151
+  n30 -.-> n152
+  n32 -.-> n153
+  n34 -.-> n153
+  n39 -.-> n153
+  n42 -.-> n153
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1612,7 +1618,7 @@ A loss on a share is reduced: for an individual, by the capital dividends receiv
 
 Funds or property a Canadian corporation distributes to shareholders on the winding-up, discontinuance or reorganization of its business are a dividend to the extent they exceed the paid-up capital reduction; the holders' proceeds exclude it. Proven: never more than what was distributed, and a sole shareholder's proceeds are the paid-up capital returned.
 
-**Lean:** [`Canteen.ITA.WindingUpDividend.applies`](../../Canteen/ITA/S84/WindingUpDividend.lean#L40), [`Canteen.ITA.WindingUpDividend.dividendPaid`](../../Canteen/ITA/S84/WindingUpDividend.lean#L50), [`Canteen.ITA.WindingUpDividend.proceeds`](../../Canteen/ITA/S84/WindingUpDividend.lean#L59), [`Canteen.ITA.WindingUpDividend.dividendPaid_le`](../../Canteen/ITA/S84/WindingUpDividend.lean#L88), [`Canteen.ITA.WindingUpDividend.sole_proceeds`](../../Canteen/ITA/S84/WindingUpDividend.lean#L81)
+**Lean:** [`Canteen.ITA.WindingUpDividend.applies`](../../Canteen/ITA/S84/WindingUpDividend.lean#L41), [`Canteen.ITA.WindingUpDividend.dividendPaid`](../../Canteen/ITA/S84/WindingUpDividend.lean#L51), [`Canteen.ITA.WindingUpDividend.proceeds`](../../Canteen/ITA/S84/WindingUpDividend.lean#L60), [`Canteen.ITA.WindingUpDividend.dividendPaid_le`](../../Canteen/ITA/S84/WindingUpDividend.lean#L89), [`Canteen.ITA.WindingUpDividend.sole_proceeds`](../../Canteen/ITA/S84/WindingUpDividend.lean#L82)
 
 ### R65. Shareholder benefits
 
@@ -1981,6 +1987,14 @@ A capital dividend elected beyond the capital dividend account bears Part III ta
 A capital dividend on a share acquired with a main purpose of receiving it is a taxable dividend (83(2.1)), unless it distributes life insurance proceeds (2.3), or goes to an individual (2.2) or a related corporation (2.4) from an account substantially all of which is untainted; a late election is deemed in time on paying the lesser of 1% a year of the dividend and $500 a year, by months or parts (83(3), (4)). Proven: never taxable without the purpose or on a life insurance distribution, always so for other recipients, and the penalty never more than $500 a year.
 
 **Lean:** [`Canteen.ITA.CapitalDividendRules.taxable`](../../Canteen/ITA/S83/CapitalDividendRules.lean#L65), [`Canteen.ITA.CapitalDividendRules.excepted`](../../Canteen/ITA/S83/CapitalDividendRules.lean#L57), [`Canteen.ITA.CapitalDividendRules.monthsOrParts`](../../Canteen/ITA/S83/CapitalDividendRules.lean#L80), [`Canteen.ITA.CapitalDividendRules.LateElection.penalty`](../../Canteen/ITA/S83/CapitalDividendRules.lean#L100), [`Canteen.ITA.CapitalDividendRules.LateElection.valid`](../../Canteen/ITA/S83/CapitalDividendRules.lean#L105), [`Canteen.ITA.CapitalDividendRules.no_purpose`](../../Canteen/ITA/S83/CapitalDividendRules.lean#L110), [`Canteen.ITA.CapitalDividendRules.life_insurance`](../../Canteen/ITA/S83/CapitalDividendRules.lean#L113), [`Canteen.ITA.CapitalDividendRules.other_recipient`](../../Canteen/ITA/S83/CapitalDividendRules.lean#L117), [`Canteen.ITA.CapitalDividendRules.penalty_le`](../../Canteen/ITA/S83/CapitalDividendRules.lean#L122)
+
+### R114. Winding up a Canadian corporation
+
+**Status:** proven · **Citation:** ITA 88(2), (2.1) · **Uses:** R26, R64
+
+When a Canadian corporation (not under 88(1)) distributes all or substantially all its property on winding up, the property is deemed sold at value for its capital dividend account, and the 84(2) dividend splits into a capital dividend up to that account (if elected), a part not a dividend up to its pre-1972 capital surplus, and a taxable dividend, shared by shares held. Proven: the parts make up the dividend, the capital dividend never exceeds the account, and without an election none of it is a capital dividend.
+
+**Lean:** [`Canteen.ITA.WindingUpCanadian.applies`](../../Canteen/ITA/S88/WindingUpCanadian.lean#L48), [`Canteen.ITA.WindingUpCanadian.accountBefore`](../../Canteen/ITA/S88/WindingUpCanadian.lean#L50), [`Canteen.ITA.WindingUpCanadian.capitalPart`](../../Canteen/ITA/S88/WindingUpCanadian.lean#L53), [`Canteen.ITA.WindingUpCanadian.notDividend`](../../Canteen/ITA/S88/WindingUpCanadian.lean#L57), [`Canteen.ITA.WindingUpCanadian.taxablePart`](../../Canteen/ITA/S88/WindingUpCanadian.lean#L60), [`Canteen.ITA.WindingUpCanadian.portion`](../../Canteen/ITA/S88/WindingUpCanadian.lean#L63), [`Canteen.ITA.WindingUpCanadian.parts_sum`](../../Canteen/ITA/S88/WindingUpCanadian.lean#L83), [`Canteen.ITA.WindingUpCanadian.capital_le_account`](../../Canteen/ITA/S88/WindingUpCanadian.lean#L95), [`Canteen.ITA.WindingUpCanadian.no_election`](../../Canteen/ITA/S88/WindingUpCanadian.lean#L101)
 
 ### R70. A corporation's year, to taxable income and tax
 
