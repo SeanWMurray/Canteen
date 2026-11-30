@@ -1,7 +1,7 @@
 import Canteen.ITA.S15.ShareholderBenefit
 
 /-!
-# Subsections 15(1.1) to (1.4): stock dividends, forgiven debts, sales tax, and relatives of shareholders
+# Subsections 15(1.1) to (1.4), (7) and (9): stock dividends, forgiven debts, sales tax, relatives, and 80.4
 
 *Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-15-1.1-1.4.txt`):
 
@@ -22,6 +22,10 @@ members of it; (c) a benefit conferred on an individual who does not deal at arm
 with, a shareholder (or such a partner, or contemplated shareholder) is conferred on the shareholder, except to the
 extent included in anyone's income, unless the individual is (d) an excluded trust (one in which no such
 individual is beneficially interested).
+
+**15(7)** 15(1), (2) and (5) apply whether or not the corporation (or lender) was resident or carried on business in
+Canada. **15(9)** An amount 80.4 deems a benefit on a loan or debt is a benefit conferred on a shareholder for 15(1),
+unless 6(9) or 12(1)(w) applies to it.
 
 The purpose in (1.1) is a judgment call or a fact. The forgiven amount is computed here as the principal less
 what was paid to settle it (80(1) A less B (a) to (e)), the other terms of B being given as a total. Being at
@@ -77,6 +81,13 @@ def Relative.attributed (r : Relative) : Bool := r.connected && !r.excludedTrust
 def Relative.forShareholder (r : Relative) (b : ShareholderBenefit.Facts) : ShareholderBenefit.Facts :=
   { b with shareholder := r.attributed, paid := b.paid + r.includedElsewhere }
 
+/-! ## 15(9): the 80.4 benefit -/
+
+/-- 15(9): the 15(1) facts for an 80.4 deemed interest benefit (from `ShareholderLoans.deemedInterest`), unless 6(9)
+(employment) or 12(1)(w) (a partnership's or other's) applies. With 15(7), the corporation's residence does not matter. -/
+def from80_4 (deemed : Cents) (employmentOr12w : Bool := false) : ShareholderBenefit.Facts :=
+  { description := "the 80.4 deemed interest benefit", shareholder := !employmentOr12w, value := deemed }
+
 /-! ## Truths -/
 
 /-- (1.1): never more than the stock dividend's value. -/
@@ -101,5 +112,13 @@ theorem excluded_trust (r : Relative) (h : r.excludedTrust = true) : r.attribute
 theorem arms_length (r : Relative) (b : ShareholderBenefit.Facts) (h : r.connected = false) :
     ShareholderBenefit.inclusion (r.forShareholder b) = 0 := by
   simp [Relative.forShareholder, Relative.attributed, h, ShareholderBenefit.inclusion, ShareholderBenefit.applies]
+
+/-- 15(9): the 80.4 benefit is included under 15(1), in full. -/
+theorem benefit_80_4 (d : Cents) : ShareholderBenefit.inclusion (from80_4 d) = d := by
+  simp [from80_4, ShareholderBenefit.inclusion, ShareholderBenefit.applies, ShareholderBenefit.excepted]
+
+/-- 15(9): not where 6(9) or 12(1)(w) applies. -/
+theorem employment_80_4 (d : Cents) : ShareholderBenefit.inclusion (from80_4 d true) = 0 := by
+  simp [from80_4, ShareholderBenefit.inclusion, ShareholderBenefit.applies]
 
 end Canteen.ITA.BenefitRules

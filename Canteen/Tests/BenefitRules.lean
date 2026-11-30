@@ -29,4 +29,9 @@ example : ShareholderBenefit.inclusion ({ son with includedElsewhere := 300000 }
 example : ShareholderBenefit.inclusion ({ son with excludedTrust := true }.forShareholder tuition) = 0 := by decide
 example : ShareholderBenefit.inclusion (({ connected := false } : Relative).forShareholder tuition) = 0 := by decide
 
+-- 15(9): $2,400 of deemed interest under 80.4 on a shareholder loan is a 15(1) benefit; for an employee, 6(9) instead.
+example : ShareholderBenefit.inclusion (from80_4 240000) = 240000 ∧ ShareholderBenefit.inclusion (from80_4 240000 true) = 0 := by decide
+-- 15(7): a non-resident corporation's benefit to a Canadian shareholder is still included.
+example : ShareholderBenefit.inclusion { tuition with shareholder := true, corporationResident := false } = 800000 := by decide
+
 end Canteen.Tests.BenefitRules

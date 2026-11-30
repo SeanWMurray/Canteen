@@ -1212,16 +1212,18 @@ def blueprint : Blueprint where
             ``LostSource.deductibleInterest, ``LostSource.continuing_le, ``LostSource.decline, ``LostSource.ineligible,
             ``LostSource.allocated_le, ``LostSource.nothing_disposed],
           uses := ["R49"] },
-        { id := "R117", kind := .law, title := "Stock dividends, forgiven debts, sales tax and relatives of shareholders", citation := "ITA 15(1.1) to (1.4)"
+        { id := "R117", kind := .law, title := "Stock dividends, forgiven debts, sales tax and relatives of shareholders", citation := "ITA 15(1.1) to (1.4), (7), (9)"
           statement := "A stock dividend paid to shift value from a specified shareholder is income at its value beyond what " ++
             "82(1) includes (15(1.1)); a forgiven shareholder debt is a benefit of the forgiven amount (15(1.2), (1.21)); costs " ++
             "include sales tax (15(1.3)); and a benefit to an individual not at arm's length with, or affiliated with, a " ++
             "shareholder is the shareholder's, unless included in someone's income or the individual is an excluded trust " ++
-            "(15(1.4)). Proven: never more than the stock dividend's value, nothing without the purpose, nothing forgiven when " ++
+            "(15(1.4)); an 80.4 deemed interest benefit is a 15(1) benefit, unless 6(9) or 12(1)(w) applies (15(9)), whatever " ++
+            "the corporation's residence (15(7)). Proven: never more than the stock dividend's value, nothing without the purpose, nothing forgiven when " ++
             "paid in full, and no attribution to the shareholder for an excluded trust or an arm's length person."
           lean := [``BenefitRules.StockDividend.inclusion, ``BenefitRules.Forgiveness.forgiven, ``BenefitRules.costWithTax,
             ``BenefitRules.Relative.attributed, ``BenefitRules.Relative.forShareholder, ``BenefitRules.stock_le,
-            ``BenefitRules.no_purpose, ``BenefitRules.paid_in_full, ``BenefitRules.excluded_trust, ``BenefitRules.arms_length],
+            ``BenefitRules.no_purpose, ``BenefitRules.paid_in_full, ``BenefitRules.excluded_trust, ``BenefitRules.arms_length,
+            ``BenefitRules.from80_4, ``BenefitRules.benefit_80_4, ``BenefitRules.employment_80_4],
           uses := ["R65"] },
         { id := "R118", kind := .law, title := "Indirect payments and conferred benefits", citation := "ITA 56(2); 246(1), (2)"
           statement := "A payment made at a taxpayer's direction to someone else, for the taxpayer's benefit or as a benefit it " ++
