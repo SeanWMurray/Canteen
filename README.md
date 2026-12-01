@@ -229,6 +229,7 @@ Canteen/
     S110_6/DeductionDenials.lean   110.6(6)-(11): capital gains deduction denials
     S110_6/Additional2024.lean   110.6(2.2), (2.3): the additional 2024 deduction
     S96/PartnershipAllocations.lean   103, 96(1.1), (2.4), (2.5): partnership allocations, retired and limited partners
+    S84_1/IntergenerationalTransfer.lean   84.1(2.3)-(2.32), 40(1.2): intergenerational business transfers
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 203 statements:** 184 proven, 16 encoded, 3 not formalized.
+**Status of the 204 statements:** 185 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -203,16 +203,17 @@ graph TD
   n190["R161 · When the capital gains deduction is denied"]:::proven
   n191["R162 · The additional capital gains deduction for 2024"]:::proven
   n192["R163 · Partnership allocations, retired partners and limited partners"]:::proven
-  n193["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n194["R87 · The student loan interest credit"]:::proven
-  n195["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n196["R35 · An individual's year, to taxable income and tax"]:::proven
-  n197["R48 · The minimum tax"]:::proven
-  n198["R11 · The principal residence exemption"]:::proven
-  n199["R2 · Cost of the substituted property"]:::proven
-  n200["N1 · Inputs decided by other provisions"]:::notFormalized
-  n201["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n202["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n193["R164 · Intergenerational business transfers"]:::proven
+  n194["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n195["R87 · The student loan interest credit"]:::proven
+  n196["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n197["R35 · An individual's year, to taxable income and tax"]:::proven
+  n198["R48 · The minimum tax"]:::proven
+  n199["R11 · The principal residence exemption"]:::proven
+  n200["R2 · Cost of the substituted property"]:::proven
+  n201["N1 · Inputs decided by other provisions"]:::notFormalized
+  n202["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n203["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -393,58 +394,60 @@ graph TD
   n66 --> n187
   n80 --> n188
   n44 --> n193
-  n45 --> n193
-  n57 --> n193
-  n60 --> n193
-  n77 --> n193
-  n78 --> n193
-  n80 --> n193
-  n101 --> n193
-  n102 --> n193
-  n103 --> n193
-  n44 --> n196
-  n45 --> n196
-  n53 --> n196
-  n55 --> n196
-  n56 --> n196
-  n58 --> n196
-  n73 --> n196
-  n74 --> n196
-  n75 --> n196
-  n76 --> n196
-  n81 --> n196
-  n82 --> n196
-  n83 --> n196
-  n84 --> n196
-  n85 --> n196
-  n87 --> n196
-  n88 --> n196
-  n89 --> n196
-  n90 --> n196
-  n91 --> n196
-  n92 --> n196
-  n93 --> n196
-  n94 --> n196
-  n97 --> n196
-  n100 --> n196
-  n194 --> n196
-  n195 --> n196
+  n52 --> n193
+  n44 --> n194
+  n45 --> n194
+  n57 --> n194
+  n60 --> n194
+  n77 --> n194
+  n78 --> n194
+  n80 --> n194
+  n101 --> n194
+  n102 --> n194
+  n103 --> n194
+  n44 --> n197
+  n45 --> n197
+  n53 --> n197
+  n55 --> n197
+  n56 --> n197
+  n58 --> n197
+  n73 --> n197
+  n74 --> n197
+  n75 --> n197
+  n76 --> n197
+  n81 --> n197
+  n82 --> n197
+  n83 --> n197
+  n84 --> n197
+  n85 --> n197
+  n87 --> n197
+  n88 --> n197
+  n89 --> n197
+  n90 --> n197
+  n91 --> n197
+  n92 --> n197
+  n93 --> n197
+  n94 --> n197
+  n97 --> n197
+  n100 --> n197
+  n195 --> n197
   n196 --> n197
-  n44 --> n198
-  n50 --> n198
-  n11 --> n199
-  n1 --> n200
-  n5 --> n200
-  n6 --> n200
-  n8 --> n200
-  n37 --> n200
-  n199 --> n200
-  n38 --> n200
-  n30 --> n201
-  n32 --> n202
-  n34 --> n202
-  n39 --> n202
-  n42 --> n202
+  n197 --> n198
+  n44 --> n199
+  n50 --> n199
+  n11 --> n200
+  n1 --> n201
+  n5 --> n201
+  n6 --> n201
+  n8 --> n201
+  n37 --> n201
+  n200 --> n201
+  n38 --> n201
+  n30 --> n202
+  n32 --> n203
+  n34 --> n203
+  n39 --> n203
+  n42 --> n203
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -654,16 +657,17 @@ graph TD
   n190["R161"]:::proven
   n191["R162"]:::proven
   n192["R163"]:::proven
-  n193["R70"]:::proven
-  n194["R87"]:::proven
-  n195["R94"]:::proven
-  n196["R35"]:::proven
-  n197["R48"]:::proven
-  n198["R11"]:::proven
-  n199["R2"]:::proven
-  n200["N1"]:::notFormalized
-  n201["N2"]:::notFormalized
-  n202["N4"]:::notFormalized
+  n193["R164"]:::proven
+  n194["R70"]:::proven
+  n195["R87"]:::proven
+  n196["R94"]:::proven
+  n197["R35"]:::proven
+  n198["R48"]:::proven
+  n199["R11"]:::proven
+  n200["R2"]:::proven
+  n201["N1"]:::notFormalized
+  n202["N2"]:::notFormalized
+  n203["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -923,68 +927,70 @@ graph TD
   n185 -.-> n186
   n66 -.-> n187
   n80 -.-> n188
-  n44 --> n193
-  n57 --> n193
-  n45 --> n193
-  n101 --> n193
-  n102 --> n193
-  n103 --> n193
-  n78 --> n193
-  n77 --> n193
-  n80 --> n193
-  n60 -.-> n193
-  n93 --> n196
-  n55 --> n196
-  n94 --> n196
-  n81 --> n196
-  n91 --> n196
-  n84 --> n196
-  n58 --> n196
-  n87 --> n196
-  n97 --> n196
-  n195 --> n196
-  n44 --> n196
-  n73 --> n196
-  n56 --> n196
-  n100 --> n196
-  n92 --> n196
-  n85 --> n196
-  n53 --> n196
-  n45 --> n196
-  n89 --> n196
-  n90 --> n196
-  n194 --> n196
-  n82 --> n196
-  n74 --> n196
-  n83 --> n196
-  n76 --> n196
-  n75 --> n196
-  n88 -.-> n196
+  n52 --> n193
+  n44 -.-> n193
+  n44 --> n194
+  n57 --> n194
+  n45 --> n194
+  n101 --> n194
+  n102 --> n194
+  n103 --> n194
+  n78 --> n194
+  n77 --> n194
+  n80 --> n194
+  n60 -.-> n194
+  n93 --> n197
   n55 --> n197
-  n196 --> n197
+  n94 --> n197
   n81 --> n197
   n91 --> n197
   n84 --> n197
   n58 --> n197
   n87 --> n197
+  n97 --> n197
+  n196 --> n197
+  n44 --> n197
   n73 --> n197
-  n45 --> n197
+  n56 --> n197
   n100 --> n197
-  n44 -.-> n198
-  n50 -.-> n198
-  n11 -.-> n199
-  n1 -.-> n200
-  n5 -.-> n200
-  n6 -.-> n200
-  n8 -.-> n200
-  n37 -.-> n200
-  n199 -.-> n200
-  n38 -.-> n200
-  n30 -.-> n201
-  n32 -.-> n202
-  n34 -.-> n202
-  n39 -.-> n202
-  n42 -.-> n202
+  n92 --> n197
+  n85 --> n197
+  n53 --> n197
+  n45 --> n197
+  n89 --> n197
+  n90 --> n197
+  n195 --> n197
+  n82 --> n197
+  n74 --> n197
+  n83 --> n197
+  n76 --> n197
+  n75 --> n197
+  n88 -.-> n197
+  n55 --> n198
+  n197 --> n198
+  n81 --> n198
+  n91 --> n198
+  n84 --> n198
+  n58 --> n198
+  n87 --> n198
+  n73 --> n198
+  n45 --> n198
+  n100 --> n198
+  n44 -.-> n199
+  n50 -.-> n199
+  n11 -.-> n200
+  n1 -.-> n201
+  n5 -.-> n201
+  n6 -.-> n201
+  n8 -.-> n201
+  n37 -.-> n201
+  n200 -.-> n201
+  n38 -.-> n201
+  n30 -.-> n202
+  n32 -.-> n203
+  n34 -.-> n203
+  n39 -.-> n203
+  n42 -.-> n203
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1362,7 +1368,7 @@ The counterpart of the superficial loss rule for corporations, trusts and partne
 
 A loss made nil by 40(2)(g) or 40(3.4) is no capital loss (39(1)(b)), so no allowable capital loss (38(b)) reduces the year's taxable capital gains in 3(b). Capital losses reduce only capital gains; an allowable business investment loss reduces any income (3(d)). Amounts are exact, in half-cents.
 
-**Lean:** [`Canteen.ITA.CapitalGains.ofParagraph40_2_g`](../../Canteen/ITA/S38/CapitalGains.lean#L208), [`Canteen.ITA.CapitalGains.ofSuspendedLoss`](../../Canteen/ITA/S38/CapitalGains.lean#L214), [`Canteen.ITA.CapitalGains.capitalLoss_of_lossNil`](../../Canteen/ITA/S38/CapitalGains.lean#L238), [`Canteen.ITA.Income.income`](../../Canteen/ITA/S3/Income.lean#L52), [`Canteen.ITA.Income.capital_losses_only_offset_gains`](../../Canteen/ITA/S3/Income.lean#L105), [`Canteen.ITA.Income.abil_reduces_income`](../../Canteen/ITA/S3/Income.lean#L114)
+**Lean:** [`Canteen.ITA.CapitalGains.ofParagraph40_2_g`](../../Canteen/ITA/S38/CapitalGains.lean#L215), [`Canteen.ITA.CapitalGains.ofSuspendedLoss`](../../Canteen/ITA/S38/CapitalGains.lean#L221), [`Canteen.ITA.CapitalGains.capitalLoss_of_lossNil`](../../Canteen/ITA/S38/CapitalGains.lean#L245), [`Canteen.ITA.Income.income`](../../Canteen/ITA/S3/Income.lean#L52), [`Canteen.ITA.Income.capital_losses_only_offset_gains`](../../Canteen/ITA/S3/Income.lean#L105), [`Canteen.ITA.Income.abil_reduces_income`](../../Canteen/ITA/S3/Income.lean#L114)
 
 ### R9. Net capital losses and taxable income
 
@@ -1426,7 +1432,7 @@ Eligible property transferred to a taxable Canadian corporation for consideratio
 
 An individual resident in Canada who disposes of shares to a corporation not at arm's length, connected with the subject corporation after, has the new shares' paid-up capital ground down, and is deemed to receive a dividend for what comes out above the greater of the shares' paid-up capital and their hard adjusted cost base; the dividend is not proceeds. Proven: boot above that amount is a dividend, dollar for dollar.
 
-**Lean:** [`Canteen.ITA.SurplusStripping.applies`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L102), [`Canteen.ITA.SurplusStripping.dividend`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L142), [`Canteen.ITA.SurplusStripping.proceeds`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L145), [`Canteen.ITA.SurplusStripping.boot_over_e_is_dividend`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L199), [`Canteen.ITA.SurplusStripping.no_dividend_within_e`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L187), [`Canteen.ITA.SurplusStripping.ofTransfer`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L153)
+**Lean:** [`Canteen.ITA.SurplusStripping.applies`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L103), [`Canteen.ITA.SurplusStripping.dividend`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L143), [`Canteen.ITA.SurplusStripping.proceeds`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L146), [`Canteen.ITA.SurplusStripping.boot_over_e_is_dividend`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L200), [`Canteen.ITA.SurplusStripping.no_dividend_within_e`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L188), [`Canteen.ITA.SurplusStripping.ofTransfer`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L154)
 
 ### R19. The capital gains deduction
 
@@ -2548,6 +2554,14 @@ A partnership's agreed sharing is replaced by a reasonable one where its princip
 
 **Lean:** [`Canteen.ITA.PartnershipAllocations.allocated`](../../Canteen/ITA/S96/PartnershipAllocations.lean#L52), [`Canteen.ITA.PartnershipAllocations.retiredInclusion`](../../Canteen/ITA/S96/PartnershipAllocations.lean#L56), [`Canteen.ITA.PartnershipAllocations.MemberFacts.limitedPartner`](../../Canteen/ITA/S96/PartnershipAllocations.lean#L75), [`Canteen.ITA.PartnershipAllocations.agreement_stands`](../../Canteen/ITA/S96/PartnershipAllocations.lean#L86), [`Canteen.ITA.PartnershipAllocations.tax_motivated`](../../Canteen/ITA/S96/PartnershipAllocations.lean#L90), [`Canteen.ITA.PartnershipAllocations.arms_length_member`](../../Canteen/ITA/S96/PartnershipAllocations.lean#L94), [`Canteen.ITA.PartnershipAllocations.exempt_not_limited`](../../Canteen/ITA/S96/PartnershipAllocations.lean#L98)
 
+### R164. Intergenerational business transfers
+
+**Status:** proven · **Citation:** ITA 84.1(2)(e), (2.3)-(2.32); 40(1.1), (1.2); 152(4)(b.9); 160(1.5) · **Uses:** R8, R18
+
+A sale of qualified small business or family farm or fishing corporation shares to a corporation controlled by adult children is at arm's length, outside 84.1(1), where the parent gives up control (for an immediate transfer, in any manner whatever), majority and then common ownership, the children keep control, engagement and the active business for 36 months (or, for a gradual transfer, until the later of 60 months and a final sale within 10 years that leaves at most 50% or 30% of the value), management passes, and all elect. Proven: other shares and minor children never qualify, common shares kept beyond 36 months defeat it, a gradual transfer tests only de jure control, a qualifying transfer leaves no 84.1 dividend and takes the ten-year reserve, which ends after nine years, and the joint liability is at most the tax.
+
+**Lean:** [`Canteen.ITA.IntergenerationalTransfer.qualifies`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L260), [`Canteen.ITA.IntergenerationalTransfer.conditions`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L249), [`Canteen.ITA.IntergenerationalTransfer.deemedShares`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L170), [`Canteen.ITA.IntergenerationalTransfer.toChild`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L280), [`Canteen.ITA.IntergenerationalTransfer.extraReassessmentYears`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L291), [`Canteen.ITA.IntergenerationalTransfer.jointLiability`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L297), [`Canteen.ITA.IntergenerationalTransfer.gradual_de_jure`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L319), [`Canteen.ITA.IntergenerationalTransfer.other_shares`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L323), [`Canteen.ITA.IntergenerationalTransfer.minor_child`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L328), [`Canteen.ITA.IntergenerationalTransfer.kept_common`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L337), [`Canteen.ITA.IntergenerationalTransfer.outside_84_1`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L342), [`Canteen.ITA.IntergenerationalTransfer.ten_year`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L347), [`Canteen.ITA.IntergenerationalTransfer.jointLiability_le`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L351), [`Canteen.ITA.CapitalGains.reserveLimit_after_nine`](../../Canteen/ITA/S38/CapitalGains.lean#L259)
+
 ### R70. A corporation's year, to taxable income and tax
 
 **Status:** proven · **Citation:** ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4) · **Uses:** R8, R9, R23, R26, R44, R45, R47, R69, R71, R72
@@ -2594,7 +2608,7 @@ An individual pays at least 20.5% of adjusted taxable income over the 117(2)(d) 
 
 A home is the principal residence for a year if owned, ordinarily inhabited by the family (or covered by a 45(2) or (3) election, for at most four years: (d)), designated, and not blocked by another family-unit designation; the gain is A − A × B / C − D, so with the "plus one" a home designated for all but one of its years is fully exempt (proven).
 
-**Lean:** [`Canteen.ITA.PrincipalResidence.principalResidence`](../../Canteen/ITA/S40/PrincipalResidence.lean#L120), [`Canteen.ITA.PrincipalResidence.gain`](../../Canteen/ITA/S40/PrincipalResidence.lean#L158), [`Canteen.ITA.PrincipalResidence.exempt_of_b_ge_c`](../../Canteen/ITA/S40/PrincipalResidence.lean#L192), [`Canteen.ITA.PrincipalResidence.exempt_le`](../../Canteen/ITA/S40/PrincipalResidence.lean#L186), [`Canteen.ITA.PrincipalResidence.paraD`](../../Canteen/ITA/S40/PrincipalResidence.lean#L108), [`Canteen.ITA.CapitalGains.ofPrincipalResidence`](../../Canteen/ITA/S38/CapitalGains.lean#L232)
+**Lean:** [`Canteen.ITA.PrincipalResidence.principalResidence`](../../Canteen/ITA/S40/PrincipalResidence.lean#L120), [`Canteen.ITA.PrincipalResidence.gain`](../../Canteen/ITA/S40/PrincipalResidence.lean#L158), [`Canteen.ITA.PrincipalResidence.exempt_of_b_ge_c`](../../Canteen/ITA/S40/PrincipalResidence.lean#L192), [`Canteen.ITA.PrincipalResidence.exempt_le`](../../Canteen/ITA/S40/PrincipalResidence.lean#L186), [`Canteen.ITA.PrincipalResidence.paraD`](../../Canteen/ITA/S40/PrincipalResidence.lean#L108), [`Canteen.ITA.CapitalGains.ofPrincipalResidence`](../../Canteen/ITA/S38/CapitalGains.lean#L239)
 
 ### R2. Cost of the substituted property
 

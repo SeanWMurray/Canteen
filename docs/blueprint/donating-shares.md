@@ -122,7 +122,7 @@ graph TD
 
 The taxable capital gain on a gift of a listed security to a qualified donee is nil.
 
-**Lean:** [`Canteen.ITA.CapitalGains.Disposition.taxableCapitalGain`](../../Canteen/ITA/S38/CapitalGains.lean#L126)
+**Lean:** [`Canteen.ITA.CapitalGains.Disposition.taxableCapitalGain`](../../Canteen/ITA/S38/CapitalGains.lean#L133)
 
 ### L2. The individual's year and federal tax
 

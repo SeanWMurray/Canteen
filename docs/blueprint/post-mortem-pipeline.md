@@ -139,7 +139,7 @@ Capital property is deemed disposed of at fair market value immediately before d
 
 Boot above the greater of paid-up capital and hard cost is a dividend; hard cost excludes earlier gains of non-arm's length individuals only to the extent the capital gains deduction sheltered them.
 
-**Lean:** [`Canteen.ITA.SurplusStripping.applies`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L102), [`Canteen.ITA.SurplusStripping.hardCost`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L120), [`Canteen.ITA.SurplusStripping.dividend`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L142)
+**Lean:** [`Canteen.ITA.SurplusStripping.applies`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L103), [`Canteen.ITA.SurplusStripping.hardCost`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L121), [`Canteen.ITA.SurplusStripping.dividend`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L143)
 
 ### L3. Taxable dividends
 

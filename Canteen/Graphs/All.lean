@@ -149,6 +149,7 @@ import Canteen.ITA.S110_6.QualifiedShares
 import Canteen.ITA.S110_6.DeductionDenials
 import Canteen.ITA.S110_6.Additional2024
 import Canteen.ITA.S96.PartnershipAllocations
+import Canteen.ITA.S84_1.IntergenerationalTransfer
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -413,6 +414,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S110_6.DeductionDenials, "110.6(6)-(11) capital gains deduction denials"),
    (`Canteen.ITA.S110_6.Additional2024, "110.6(2.2), (2.3) the additional 2024 deduction"),
    (`Canteen.ITA.S96.PartnershipAllocations, "103, 96(1.1), (2.4) partnership allocations, retired and limited partners"),
+   (`Canteen.ITA.S84_1.IntergenerationalTransfer, "84.1(2.3)-(2.32), 40(1.2) intergenerational business transfers"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

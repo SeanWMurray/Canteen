@@ -48,7 +48,8 @@ subject shares' paid-up capital and their "hard" adjusted cost base (after (2)(a
 dividend, not a capital gain. Whether the subject corporation is connected with the purchaser
 corporation (186(4)) is a fact; arm's length is a fact or a judgment call, unless (2)(b) or (d)
 deems it, or (2)(e) does the opposite. The (2)(a.1) reduction is given as an amount, and 84.1(2)(a)
-(shares acquired before 1972) is not encoded, nor are the conditions of (2.31) and (2.32).
+(shares acquired before 1972) is not encoded, and the conditions of (2.31) and (2.32) are in
+`IntergenerationalTransfer` (`deemedArmsLength` fills `intergenerational`).
 -/
 
 namespace Canteen.ITA.SurplusStripping

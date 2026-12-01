@@ -13,7 +13,10 @@ import Canteen.ITA.S40.PrincipalResidence
 
 * **40(1)(a), (b)** a taxpayer's *gain* or *loss* from the disposition of a property: proceeds
   less adjusted cost base and outlays and expenses, less any reserve claimed under 40(1)(a)(iii)
-  (at most a reasonable reserve and ⅕ of the gain for each of the years remaining in four);
+  (at most a reasonable reserve and ⅕ of the gain for each of the years remaining in four; by **40(1.1)** and
+  **(1.2)**, ⅒ for each remaining in nine, for farm or fishing property, a family farm or fishing corporation share or
+  a qualified small business corporation share disposed of to a child resident in Canada, or a share in an
+  intergenerational business transfer meeting 84.1(2.31) or (2.32): `IntergenerationalTransfer`);
 * **39(1)(a), (b)** which gains and losses are *capital* gains and losses: those not otherwise
   included in income (on capital account), from property other than the excluded kinds (and, for
   losses, other than depreciable property);
@@ -72,6 +75,9 @@ structure Disposition where
   reasonableReserve : Cents := 0
   /-- 40(1)(a)(iii)(D): the number of preceding taxation years ending after the disposition. -/
   precedingYears : Nat := 0
+  /-- 40(1.1), (1.2): "1/5" and "4" read as "1/10" and "9" (a transfer to a child, or an intergenerational business
+  transfer). -/
+  tenYearReserve : Bool := false
   /-- The loss is nil under paragraph 40(2)(g) or (e.1), or subsection 40(3.4) or (3.6). -/
   lossNil : Bool := false
   /-- 38(a.1)(i): a gift to a qualified donee of a listed share, debt obligation or right, a
@@ -94,9 +100,10 @@ def excess (d : Disposition) : Cents :=
   d.proceeds - (d.adjustedCostBase + d.outlaysAndExpenses)
 
 /-- 40(1)(a)(iii): the most the reserve can be: the lesser of a reasonable reserve (C) and
-⅕ of the gain times the number of years by which 4 exceeds the preceding years (D). -/
+⅕ of the gain times the number of years by which 4 exceeds the preceding years (D); 40(1.1), (1.2): ⅒ and 9. -/
 def reserveLimit (d : Disposition) : Cents :=
-  min d.reasonableReserve (d.excess * (4 - d.precedingYears) / 5)
+  if d.tenYearReserve then min d.reasonableReserve (d.excess * (9 - d.precedingYears) / 10)
+  else min d.reasonableReserve (d.excess * (4 - d.precedingYears) / 5)
 
 /-- 40(1)(a): the gain for the year. -/
 def gain (d : Disposition) : Cents :=
@@ -245,8 +252,13 @@ theorem capitalLoss_of_depreciable (d : Disposition) (h : d.propertyClass = .dep
 
 /-- The reserve never exceeds ⅕ of the gain for each year remaining of four, so after four
 preceding years none is allowed. -/
-theorem reserveLimit_after_four (d : Disposition) (h : 4 ≤ d.precedingYears) : d.reserveLimit = 0 := by
-  simp [Disposition.reserveLimit, Nat.sub_eq_zero_of_le h]
+theorem reserveLimit_after_four (d : Disposition) (ht : d.tenYearReserve = false) (h : 4 ≤ d.precedingYears) :
+    d.reserveLimit = 0 := by
+  simp [Disposition.reserveLimit, ht, Nat.sub_eq_zero_of_le h]
+
+/-- 40(1.1), (1.2): with the ten-year reserve, none is allowed after nine preceding years. -/
+theorem reserveLimit_after_nine (d : Disposition) (h : 9 ≤ d.precedingYears) : d.reserveLimit = 0 := by
+  unfold Disposition.reserveLimit; split <;> simp [Nat.sub_eq_zero_of_le h, Nat.sub_eq_zero_of_le (Nat.le_trans (by decide : 4 ≤ 9) h)]
 
 /-- A gift of listed securities to a qualified donee is never taxed. -/
 theorem taxableCapitalGain_of_gift (d : Disposition) (h : d.giftToQualifiedDonee = true) :

@@ -232,7 +232,7 @@ The elected amount is the transferor's proceeds and the corporation's cost; the 
 
 Paid-up capital is ground down, and what comes out above the greater of paid-up capital and hard cost is a dividend, not proceeds.
 
-**Lean:** [`Canteen.ITA.SurplusStripping.applies`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L102), [`Canteen.ITA.SurplusStripping.dividend`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L142), [`Canteen.ITA.SurplusStripping.proceeds`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L145), [`Canteen.ITA.SurplusStripping.paidUpCapital`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L139)
+**Lean:** [`Canteen.ITA.SurplusStripping.applies`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L103), [`Canteen.ITA.SurplusStripping.dividend`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L143), [`Canteen.ITA.SurplusStripping.proceeds`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L146), [`Canteen.ITA.SurplusStripping.paidUpCapital`](../../Canteen/ITA/S84_1/SurplusStripping.lean#L140)
 
 ### L3. The capital gains deduction
 

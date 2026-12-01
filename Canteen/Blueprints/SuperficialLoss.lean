@@ -162,6 +162,7 @@ import Canteen.ITA.S110_6.QualifiedShares
 import Canteen.ITA.S110_6.DeductionDenials
 import Canteen.ITA.S110_6.Additional2024
 import Canteen.ITA.S96.PartnershipAllocations
+import Canteen.ITA.S84_1.IntergenerationalTransfer
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1860,6 +1861,20 @@ def blueprint : Blueprint where
           lean := [``PartnershipAllocations.allocated, ``PartnershipAllocations.retiredInclusion, ``PartnershipAllocations.MemberFacts.limitedPartner,
             ``PartnershipAllocations.agreement_stands, ``PartnershipAllocations.tax_motivated, ``PartnershipAllocations.arms_length_member,
             ``PartnershipAllocations.exempt_not_limited] },
+        { id := "R164", kind := .law, title := "Intergenerational business transfers", citation := "ITA 84.1(2)(e), (2.3)-(2.32); 40(1.1), (1.2); 152(4)(b.9); 160(1.5)"
+          statement := "A sale of qualified small business or family farm or fishing corporation shares to a corporation " ++
+            "controlled by adult children is at arm's length, outside 84.1(1), where the parent gives up control (for an " ++
+            "immediate transfer, in any manner whatever), majority and then common ownership, the children keep control, " ++
+            "engagement and the active business for 36 months (or, for a gradual transfer, until the later of 60 months and " ++
+            "a final sale within 10 years that leaves at most 50% or 30% of the value), management passes, and all elect. " ++
+            "Proven: other shares and minor children never qualify, common shares kept beyond 36 months defeat it, a " ++
+            "gradual transfer tests only de jure control, a qualifying transfer leaves no 84.1 dividend and takes the " ++
+            "ten-year reserve, which ends after nine years, and the joint liability is at most the tax."
+          lean := [``IntergenerationalTransfer.qualifies, ``IntergenerationalTransfer.conditions, ``IntergenerationalTransfer.deemedShares,
+            ``IntergenerationalTransfer.toChild, ``IntergenerationalTransfer.extraReassessmentYears, ``IntergenerationalTransfer.jointLiability,
+            ``IntergenerationalTransfer.gradual_de_jure, ``IntergenerationalTransfer.other_shares, ``IntergenerationalTransfer.minor_child,
+            ``IntergenerationalTransfer.kept_common, ``IntergenerationalTransfer.outside_84_1, ``IntergenerationalTransfer.ten_year,
+            ``IntergenerationalTransfer.jointLiability_le, ``CapitalGains.reserveLimit_after_nine], uses := ["R8", "R18"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

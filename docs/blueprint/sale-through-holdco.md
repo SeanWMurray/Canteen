@@ -202,7 +202,7 @@ A corporation deducts taxable dividends from taxable Canadian corporations, but 
 
 Half of a capital gain is a taxable capital gain.
 
-**Lean:** [`Canteen.ITA.CapitalGains.Year.paragraph3b`](../../Canteen/ITA/S38/CapitalGains.lean#L194)
+**Lean:** [`Canteen.ITA.CapitalGains.Year.paragraph3b`](../../Canteen/ITA/S38/CapitalGains.lean#L201)
 
 ## Facts
 
