@@ -142,6 +142,7 @@ import Canteen.ITA.S80.DeemedSettlements
 import Canteen.ITA.S88.BumpDenial
 import Canteen.ITA.S112.DividendDeductionDenial
 import Canteen.ITA.S34_1.OffCalendarFiscalPeriod
+import Canteen.ITA.S18.InterestLimitation
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1645,6 +1646,19 @@ def blueprint : Blueprint where
             ``OffCalendarFiscalPeriod.FirstYear.addition, ``OffCalendarFiscalPeriod.DeathYear.addition,
             ``OffCalendarFiscalPeriod.addition_le, ``OffCalendarFiscalPeriod.steady, ``OffCalendarFiscalPeriod.ending_year,
             ``OffCalendarFiscalPeriod.calendar] },
+        { id := "R144", kind := .law, title := "The excessive interest and financing expenses limitation", citation := "ITA 18.2(1), (2), (4); 111(1)(a.1), (8); 257"
+          statement := "A corporation that is not an excluded entity (a small CCPC, a group with $1 million or less of net " ++
+            "interest expense, or a domestic group) deducts interest and financing expenses only up to 30% of its adjusted " ++
+            "taxable income (EBITDA for tax purposes) plus its interest and financing revenues, capacity received from its " ++
+            "group, and excess capacity of the three preceding years; the rest is carried forward and deducted in a later " ++
+            "year with excess capacity. Proven: never more denied than the expenses, what is allowed and denied add up, " ++
+            "an excluded entity is not limited, nothing is denied within capacity, and a small CCPC is excluded."
+          lean := [``InterestLimitation.excluded, ``InterestLimitation.atiRaw, ``InterestLimitation.ati, ``InterestLimitation.permitted,
+            ``InterestLimitation.absorbed, ``InterestLimitation.negativeAti, ``InterestLimitation.fTerm,
+            ``InterestLimitation.carriedDeduction, ``InterestLimitation.denied, ``InterestLimitation.excessCapacity,
+            ``InterestLimitation.cumulativeCapacity, ``InterestLimitation.allowed, ``InterestLimitation.denied_le,
+            ``InterestLimitation.allowed_add, ``InterestLimitation.excluded_nil, ``InterestLimitation.within_capacity,
+            ``InterestLimitation.small_ccpc] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

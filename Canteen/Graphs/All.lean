@@ -129,6 +129,7 @@ import Canteen.ITA.S80.DeemedSettlements
 import Canteen.ITA.S88.BumpDenial
 import Canteen.ITA.S112.DividendDeductionDenial
 import Canteen.ITA.S34_1.OffCalendarFiscalPeriod
+import Canteen.ITA.S18.InterestLimitation
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -373,6 +374,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S88.BumpDenial, "88(1)(c), (c.2)-(c.9) the bump denial"),
    (`Canteen.ITA.S112.DividendDeductionDenial, "112(2)-(2.9) the dividend deduction from non-residents, and its denials"),
    (`Canteen.ITA.S34_1.OffCalendarFiscalPeriod, "34.1, 249.1 a proprietor's off-calendar fiscal period"),
+   (`Canteen.ITA.S18.InterestLimitation, "18.2 the excessive interest and financing expenses limitation"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

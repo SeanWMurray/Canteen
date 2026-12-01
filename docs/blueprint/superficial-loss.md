@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 183 statements:** 164 proven, 16 encoded, 3 not formalized.
+**Status of the 184 statements:** 165 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -183,16 +183,17 @@ graph TD
   n170["R141 · The bump denial"]:::proven
   n171["R142 · The dividend deduction from non-residents, and its denials"]:::proven
   n172["R143 · A proprietor's off-calendar fiscal period"]:::proven
-  n173["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n174["R87 · The student loan interest credit"]:::proven
-  n175["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n176["R35 · An individual's year, to taxable income and tax"]:::proven
-  n177["R48 · The minimum tax"]:::proven
-  n178["R11 · The principal residence exemption"]:::proven
-  n179["R2 · Cost of the substituted property"]:::proven
-  n180["N1 · Inputs decided by other provisions"]:::notFormalized
-  n181["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n182["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n173["R144 · The excessive interest and financing expenses limitation"]:::proven
+  n174["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n175["R87 · The student loan interest credit"]:::proven
+  n176["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n177["R35 · An individual's year, to taxable income and tax"]:::proven
+  n178["R48 · The minimum tax"]:::proven
+  n179["R11 · The principal residence exemption"]:::proven
+  n180["R2 · Cost of the substituted property"]:::proven
+  n181["N1 · Inputs decided by other provisions"]:::notFormalized
+  n182["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n183["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -367,59 +368,59 @@ graph TD
   n166 --> n168
   n166 --> n169
   n66 --> n170
-  n44 --> n173
-  n45 --> n173
-  n57 --> n173
-  n60 --> n173
-  n77 --> n173
-  n78 --> n173
-  n80 --> n173
-  n101 --> n173
-  n102 --> n173
-  n103 --> n173
-  n44 --> n176
-  n45 --> n176
-  n53 --> n176
-  n55 --> n176
-  n56 --> n176
-  n58 --> n176
-  n73 --> n176
-  n74 --> n176
-  n75 --> n176
-  n76 --> n176
-  n81 --> n176
-  n82 --> n176
-  n83 --> n176
-  n84 --> n176
-  n85 --> n176
-  n87 --> n176
-  n88 --> n176
-  n89 --> n176
-  n90 --> n176
-  n91 --> n176
-  n92 --> n176
-  n93 --> n176
-  n94 --> n176
-  n97 --> n176
-  n100 --> n176
-  n174 --> n176
-  n175 --> n176
+  n44 --> n174
+  n45 --> n174
+  n57 --> n174
+  n60 --> n174
+  n77 --> n174
+  n78 --> n174
+  n80 --> n174
+  n101 --> n174
+  n102 --> n174
+  n103 --> n174
+  n44 --> n177
+  n45 --> n177
+  n53 --> n177
+  n55 --> n177
+  n56 --> n177
+  n58 --> n177
+  n73 --> n177
+  n74 --> n177
+  n75 --> n177
+  n76 --> n177
+  n81 --> n177
+  n82 --> n177
+  n83 --> n177
+  n84 --> n177
+  n85 --> n177
+  n87 --> n177
+  n88 --> n177
+  n89 --> n177
+  n90 --> n177
+  n91 --> n177
+  n92 --> n177
+  n93 --> n177
+  n94 --> n177
+  n97 --> n177
+  n100 --> n177
+  n175 --> n177
   n176 --> n177
-  n44 --> n178
-  n50 --> n178
-  n11 --> n179
-  n1 --> n180
-  n5 --> n180
-  n6 --> n180
-  n8 --> n180
-  n37 --> n180
-  n179 --> n180
-  n38 --> n180
-  n30 --> n181
-  n32 --> n182
-  n34 --> n182
-  n39 --> n182
-  n42 --> n182
+  n177 --> n178
+  n44 --> n179
+  n50 --> n179
+  n11 --> n180
+  n1 --> n181
+  n5 --> n181
+  n6 --> n181
+  n8 --> n181
+  n37 --> n181
+  n180 --> n181
+  n38 --> n181
+  n30 --> n182
+  n32 --> n183
+  n34 --> n183
+  n39 --> n183
+  n42 --> n183
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -609,16 +610,17 @@ graph TD
   n170["R141"]:::proven
   n171["R142"]:::proven
   n172["R143"]:::proven
-  n173["R70"]:::proven
-  n174["R87"]:::proven
-  n175["R94"]:::proven
-  n176["R35"]:::proven
-  n177["R48"]:::proven
-  n178["R11"]:::proven
-  n179["R2"]:::proven
-  n180["N1"]:::notFormalized
-  n181["N2"]:::notFormalized
-  n182["N4"]:::notFormalized
+  n173["R144"]:::proven
+  n174["R70"]:::proven
+  n175["R87"]:::proven
+  n176["R94"]:::proven
+  n177["R35"]:::proven
+  n178["R48"]:::proven
+  n179["R11"]:::proven
+  n180["R2"]:::proven
+  n181["N1"]:::notFormalized
+  n182["N2"]:::notFormalized
+  n183["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -873,68 +875,68 @@ graph TD
   n166 --> n168
   n166 --> n169
   n66 -.-> n170
-  n44 --> n173
-  n57 --> n173
-  n45 --> n173
-  n101 --> n173
-  n102 --> n173
-  n103 --> n173
-  n78 --> n173
-  n77 --> n173
-  n80 --> n173
-  n60 -.-> n173
-  n93 --> n176
-  n55 --> n176
-  n94 --> n176
-  n81 --> n176
-  n91 --> n176
-  n84 --> n176
-  n58 --> n176
-  n87 --> n176
-  n97 --> n176
-  n175 --> n176
-  n44 --> n176
-  n73 --> n176
-  n56 --> n176
-  n100 --> n176
-  n92 --> n176
-  n85 --> n176
-  n53 --> n176
-  n45 --> n176
-  n89 --> n176
-  n90 --> n176
-  n174 --> n176
-  n82 --> n176
-  n74 --> n176
-  n83 --> n176
-  n76 --> n176
-  n75 --> n176
-  n88 -.-> n176
+  n44 --> n174
+  n57 --> n174
+  n45 --> n174
+  n101 --> n174
+  n102 --> n174
+  n103 --> n174
+  n78 --> n174
+  n77 --> n174
+  n80 --> n174
+  n60 -.-> n174
+  n93 --> n177
   n55 --> n177
-  n176 --> n177
+  n94 --> n177
   n81 --> n177
   n91 --> n177
   n84 --> n177
   n58 --> n177
   n87 --> n177
+  n97 --> n177
+  n176 --> n177
+  n44 --> n177
   n73 --> n177
-  n45 --> n177
+  n56 --> n177
   n100 --> n177
-  n44 -.-> n178
-  n50 -.-> n178
-  n11 -.-> n179
-  n1 -.-> n180
-  n5 -.-> n180
-  n6 -.-> n180
-  n8 -.-> n180
-  n37 -.-> n180
-  n179 -.-> n180
-  n38 -.-> n180
-  n30 -.-> n181
-  n32 -.-> n182
-  n34 -.-> n182
-  n39 -.-> n182
-  n42 -.-> n182
+  n92 --> n177
+  n85 --> n177
+  n53 --> n177
+  n45 --> n177
+  n89 --> n177
+  n90 --> n177
+  n175 --> n177
+  n82 --> n177
+  n74 --> n177
+  n83 --> n177
+  n76 --> n177
+  n75 --> n177
+  n88 -.-> n177
+  n55 --> n178
+  n177 --> n178
+  n81 --> n178
+  n91 --> n178
+  n84 --> n178
+  n58 --> n178
+  n87 --> n178
+  n73 --> n178
+  n45 --> n178
+  n100 --> n178
+  n44 -.-> n179
+  n50 -.-> n179
+  n11 -.-> n180
+  n1 -.-> n181
+  n5 -.-> n181
+  n6 -.-> n181
+  n8 -.-> n181
+  n37 -.-> n181
+  n180 -.-> n181
+  n38 -.-> n181
+  n30 -.-> n182
+  n32 -.-> n183
+  n34 -.-> n183
+  n39 -.-> n183
+  n42 -.-> n183
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2337,6 +2339,14 @@ A dividend from a non-resident corporation with a long-standing Canadian branch 
 An individual's business must end its fiscal period by December 31 unless the individual (alone, or in a partnership of individuals) elects the alternative method; then each year includes, besides the income of the period ending in it, that income (less qualifying gains sheltered by 110.6) prorated for the days of the next period falling in the year, and deducts last year's such amount; a new business may designate up to the first period's prorated income; nothing is added in the year the business ends; and on death a short period may be added the same way. Proven: the addition is at most the prorated income, the additions cancel when income is steady, the ending year only deducts, and without the election the period ends in its calendar year.
 
 **Lean:** [`Canteen.ITA.OffCalendarFiscalPeriod.Taxpayer.alternative`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L50), [`Canteen.ITA.OffCalendarFiscalPeriod.Taxpayer.mayEndIn`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L53), [`Canteen.ITA.OffCalendarFiscalPeriod.Year.b`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L73), [`Canteen.ITA.OffCalendarFiscalPeriod.Year.addition`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L76), [`Canteen.ITA.OffCalendarFiscalPeriod.Year.businessIncome`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L80), [`Canteen.ITA.OffCalendarFiscalPeriod.FirstYear.addition`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L97), [`Canteen.ITA.OffCalendarFiscalPeriod.DeathYear.addition`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L115), [`Canteen.ITA.OffCalendarFiscalPeriod.addition_le`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L125), [`Canteen.ITA.OffCalendarFiscalPeriod.steady`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L131), [`Canteen.ITA.OffCalendarFiscalPeriod.ending_year`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L136), [`Canteen.ITA.OffCalendarFiscalPeriod.calendar`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L140)
+
+### R144. The excessive interest and financing expenses limitation
+
+**Status:** proven · **Citation:** ITA 18.2(1), (2), (4); 111(1)(a.1), (8); 257
+
+A corporation that is not an excluded entity (a small CCPC, a group with $1 million or less of net interest expense, or a domestic group) deducts interest and financing expenses only up to 30% of its adjusted taxable income (EBITDA for tax purposes) plus its interest and financing revenues, capacity received from its group, and excess capacity of the three preceding years; the rest is carried forward and deducted in a later year with excess capacity. Proven: never more denied than the expenses, what is allowed and denied add up, an excluded entity is not limited, nothing is denied within capacity, and a small CCPC is excluded.
+
+**Lean:** [`Canteen.ITA.InterestLimitation.excluded`](../../Canteen/ITA/S18/InterestLimitation.lean#L73), [`Canteen.ITA.InterestLimitation.atiRaw`](../../Canteen/ITA/S18/InterestLimitation.lean#L77), [`Canteen.ITA.InterestLimitation.ati`](../../Canteen/ITA/S18/InterestLimitation.lean#L80), [`Canteen.ITA.InterestLimitation.permitted`](../../Canteen/ITA/S18/InterestLimitation.lean#L83), [`Canteen.ITA.InterestLimitation.absorbed`](../../Canteen/ITA/S18/InterestLimitation.lean#L86), [`Canteen.ITA.InterestLimitation.negativeAti`](../../Canteen/ITA/S18/InterestLimitation.lean#L89), [`Canteen.ITA.InterestLimitation.fTerm`](../../Canteen/ITA/S18/InterestLimitation.lean#L92), [`Canteen.ITA.InterestLimitation.carriedDeduction`](../../Canteen/ITA/S18/InterestLimitation.lean#L95), [`Canteen.ITA.InterestLimitation.denied`](../../Canteen/ITA/S18/InterestLimitation.lean#L99), [`Canteen.ITA.InterestLimitation.excessCapacity`](../../Canteen/ITA/S18/InterestLimitation.lean#L103), [`Canteen.ITA.InterestLimitation.cumulativeCapacity`](../../Canteen/ITA/S18/InterestLimitation.lean#L106), [`Canteen.ITA.InterestLimitation.allowed`](../../Canteen/ITA/S18/InterestLimitation.lean#L109), [`Canteen.ITA.InterestLimitation.denied_le`](../../Canteen/ITA/S18/InterestLimitation.lean#L124), [`Canteen.ITA.InterestLimitation.allowed_add`](../../Canteen/ITA/S18/InterestLimitation.lean#L130), [`Canteen.ITA.InterestLimitation.excluded_nil`](../../Canteen/ITA/S18/InterestLimitation.lean#L132), [`Canteen.ITA.InterestLimitation.within_capacity`](../../Canteen/ITA/S18/InterestLimitation.lean#L135), [`Canteen.ITA.InterestLimitation.small_ccpc`](../../Canteen/ITA/S18/InterestLimitation.lean#L141)
 
 ### R70. A corporation's year, to taxable income and tax
 

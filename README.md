@@ -209,6 +209,7 @@ Canteen/
     S88/BumpDenial.lean   88(1)(c), (c.2)-(c.9): the bump denial
     S112/DividendDeductionDenial.lean   112(2)-(2.9): the dividend deduction from non-residents, and its denials
     S34_1/OffCalendarFiscalPeriod.lean   34.1, 249.1: a proprietor's off-calendar fiscal period
+    S18/InterestLimitation.lean   18.2: the excessive interest and financing expenses limitation
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not
