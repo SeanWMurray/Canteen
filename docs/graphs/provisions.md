@@ -152,8 +152,9 @@ flowchart BT
   v143["125(1) the small business deduction, partnerships, specified corporate income"]:::prov
   v144["80 debt forgiveness"]:::prov
   v145["61.2-61.4 relief from the debt forgiveness inclusion"]:::prov
-  v146["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v147["50(2) bad personal-use debts"]:::prov
+  v146["80.03, 80.04 surrender gains and transferred forgiven amounts"]:::prov
+  v147["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v148["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -262,13 +263,14 @@ flowchart BT
   v35 --> v121
   v61 --> v124
   v57 --> v126
-  v19 --> v146
-  v20 --> v146
-  v32 --> v146
-  v80 --> v146
-  v71 --> v146
-  v81 --> v146
-  v73 --> v146
-  v35 --> v146
+  v144 --> v146
+  v19 --> v147
+  v20 --> v147
+  v32 --> v147
+  v80 --> v147
+  v71 --> v147
+  v81 --> v147
+  v73 --> v147
+  v35 --> v147
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

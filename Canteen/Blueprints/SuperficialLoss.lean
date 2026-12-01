@@ -137,6 +137,7 @@ import Canteen.ITA.S56.LoanAttribution
 import Canteen.ITA.S125.SmallBusinessDeduction
 import Canteen.ITA.S80.DebtForgiveness
 import Canteen.ITA.S61.DebtForgivenessRelief
+import Canteen.ITA.S80.ForgivenAmountTransfers
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1570,6 +1571,21 @@ def blueprint : Blueprint where
             ``DebtForgivenessRelief.individual_low_income, ``DebtForgivenessRelief.deduction_le,
             ``DebtForgivenessRelief.insolvent, ``DebtForgivenessRelief.solvent, ``DebtForgivenessRelief.reserve_first_year],
           uses := ["R137"] },
+        { id := "R139", kind := .law, title := "The deferred gain on surrender, and transferring a forgiven amount", citation := "ITA 80.03; 80.04"
+          statement := "Where shares or an interest whose cost was reduced by forgiven amounts are surrendered on a winding-up, " ++
+            "amalgamation or trust or partnership distribution, the reductions beyond the gain are a capital gain, unless " ++
+            "designated as forgiven debt; and a debtor that has used its own pools to the maximum may, by a filed agreement, " ++
+            "transfer a forgiven amount to a related corporation or partnership, which is treated as forgiven it, the debtor " ++
+            "staying liable for 30% of it in the transferee's taxes. Proven: the designation and the gain add up to the " ++
+            "excess, no gain where the reductions are covered, the transferee is forgiven what the debtor takes out, and " ++
+            "the liability limit."
+          lean := [``ForgivenAmountTransfers.Surrender.excess, ``ForgivenAmountTransfers.Surrender.deemedGain,
+            ``ForgivenAmountTransfers.Surrender.forgiven, ``ForgivenAmountTransfers.Surrender.settlement,
+            ``ForgivenAmountTransfers.Surrender.deemedQualified, ``ForgivenAmountTransfers.Agreement.effective,
+            ``ForgivenAmountTransfers.Agreement.c, ``ForgivenAmountTransfers.Agreement.transferee,
+            ``ForgivenAmountTransfers.Agreement.liabilityCap, ``ForgivenAmountTransfers.designate_split,
+            ``ForgivenAmountTransfers.covered, ``ForgivenAmountTransfers.transferred_forgiven,
+            ``ForgivenAmountTransfers.liability_le], uses := ["R137"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

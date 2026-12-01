@@ -166,6 +166,7 @@ import Canteen.ITA.S56.LoanAttribution
 import Canteen.ITA.S125.SmallBusinessDeduction
 import Canteen.ITA.S80.DebtForgiveness
 import Canteen.ITA.S61.DebtForgivenessRelief
+import Canteen.ITA.S80.ForgivenAmountTransfers
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -377,3 +378,4 @@ import Canteen.Tests.LoanAttribution
 import Canteen.Tests.SmallBusinessDeduction
 import Canteen.Tests.DebtForgiveness
 import Canteen.Tests.DebtForgivenessRelief
+import Canteen.Tests.ForgivenAmountTransfers
