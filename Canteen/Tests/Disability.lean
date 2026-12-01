@@ -67,4 +67,12 @@ example : IndividualYear.federalTax { parent with disabilityTransferred := 0 } -
 
 end Transfer
 
+-- 118.3(3): two siblings supporting their mother each claim the $1,500 transfer: together at most $1,500; without
+-- agreement, in proportion, $750 each; agreed $1,200 and $300, as agreed; claims within $1,500 stand.
+example : Disability.shares 150000 [150000, 150000] = [75000, 75000] := by decide
+example : Disability.shares 150000 [150000, 150000] (some [120000, 30000]) = [120000, 30000] := by decide
+example : Disability.shares 150000 [100000, 50000] = [100000, 50000] := by decide
+-- An agreement for more than $1,500 is not followed: in proportion.
+example : Disability.shares 150000 [150000, 150000] (some [150000, 100000]) = [75000, 75000] := by decide
+
 end Canteen.Tests.Disability

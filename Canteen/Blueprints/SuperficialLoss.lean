@@ -669,14 +669,15 @@ def blueprint : Blueprint where
             "receipted expenses, paid in a 12-month period ending in the year, not claimed elsewhere. Proven: nothing below " ++
             "the floor."
           lean := [``MedicalExpenses.amount, ``MedicalExpenses.credit, ``MedicalExpenses.reduction_le, ``MedicalExpenses.below_floor] },
-        { id := "R51", kind := .law, title := "The disability tax credit", citation := "ITA 118.3(1), (2)"
+        { id := "R51", kind := .law, title := "The disability tax credit", citation := "ITA 118.3(1) to (3)"
           statement := "14% of $10,138 (2025), plus for a minor $5,914 less care expenses over $3,464, for a severe and " ++
             "prolonged impairment markedly restricting a basic activity of daily living, certified and filed, where no " ++
             "attendant or nursing home care for the individual is claimed as a medical expense; what the person cannot use " ++
             "transfers to a supporting relative. Proven: the supplement never exceeds its amount, claiming attendant care " ++
             "rules the credit out, and the person and supporter never use more than the credit between them."
           lean := [``Disability.eligible, ``Disability.amount, ``Disability.credit, ``Disability.supplement_le,
-            ``Disability.not_with_attendant_care, ``Disability.transfer, ``Disability.transfer_le] },
+            ``Disability.not_with_attendant_care, ``Disability.transfer, ``Disability.transfer_le, ``Disability.shares,
+            ``Disability.shares_le] },
         { id := "R52", kind := .law, title := "Pension income, the age and pension credits, and pension splitting",
           citation := "ITA 118(2), (3), (7), (8); 60.03; 60(c); 56(1)(a.2)"
           statement := "Eligible pension income (pension income at 65, qualified pension income before; never OAS or CPP); the " ++

@@ -1588,11 +1588,11 @@ Interest under a legal obligation on money borrowed and used for the purpose of 
 
 ### R51. The disability tax credit
 
-**Status:** proven · **Citation:** ITA 118.3(1), (2)
+**Status:** proven · **Citation:** ITA 118.3(1) to (3)
 
 14% of $10,138 (2025), plus for a minor $5,914 less care expenses over $3,464, for a severe and prolonged impairment markedly restricting a basic activity of daily living, certified and filed, where no attendant or nursing home care for the individual is claimed as a medical expense; what the person cannot use transfers to a supporting relative. Proven: the supplement never exceeds its amount, claiming attendant care rules the credit out, and the person and supporter never use more than the credit between them.
 
-**Lean:** [`Canteen.ITA.Disability.eligible`](../../Canteen/ITA/S118_3/Disability.lean#L59), [`Canteen.ITA.Disability.amount`](../../Canteen/ITA/S118_3/Disability.lean#L80), [`Canteen.ITA.Disability.credit`](../../Canteen/ITA/S118_3/Disability.lean#L83), [`Canteen.ITA.Disability.supplement_le`](../../Canteen/ITA/S118_3/Disability.lean#L110), [`Canteen.ITA.Disability.not_with_attendant_care`](../../Canteen/ITA/S118_3/Disability.lean#L116), [`Canteen.ITA.Disability.transfer`](../../Canteen/ITA/S118_3/Disability.lean#L103), [`Canteen.ITA.Disability.transfer_le`](../../Canteen/ITA/S118_3/Disability.lean#L124)
+**Lean:** [`Canteen.ITA.Disability.eligible`](../../Canteen/ITA/S118_3/Disability.lean#L60), [`Canteen.ITA.Disability.amount`](../../Canteen/ITA/S118_3/Disability.lean#L81), [`Canteen.ITA.Disability.credit`](../../Canteen/ITA/S118_3/Disability.lean#L84), [`Canteen.ITA.Disability.supplement_le`](../../Canteen/ITA/S118_3/Disability.lean#L119), [`Canteen.ITA.Disability.not_with_attendant_care`](../../Canteen/ITA/S118_3/Disability.lean#L125), [`Canteen.ITA.Disability.transfer`](../../Canteen/ITA/S118_3/Disability.lean#L104), [`Canteen.ITA.Disability.transfer_le`](../../Canteen/ITA/S118_3/Disability.lean#L133), [`Canteen.ITA.Disability.shares`](../../Canteen/ITA/S118_3/Disability.lean#L109), [`Canteen.ITA.Disability.shares_le`](../../Canteen/ITA/S118_3/Disability.lean#L157)
 
 ### R52. Pension income, the age and pension credits, and pension splitting
 

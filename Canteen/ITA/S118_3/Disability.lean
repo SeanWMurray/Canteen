@@ -27,8 +27,9 @@ Division E, other than under 118 to 118.07 and 118.7.
 
 The amounts default to their 2025 indexed values: $10,138, $5,914 and $3,464. In an individual's year, the amounts are the taxation year's, from `YearAmounts` (117.1). Whether the impairment
 meets (a) and (a.1) is usually a judgment call; the certificate, by the right practitioner for the
-impairment, is a fact. Amounts are credits (the deduction from tax), not the underlying amounts. Not
-encoded: 118.3(3) (sharing between supporting persons). Rounded
+impairment, is a fact. Amounts are credits (the deduction from tax), not the underlying amounts. **118.3(3)** Where more than one individual may deduct a 118.3(2) amount for the same person, the total may not
+exceed what one individual alone could deduct; if they cannot agree on the portions, the Minister may fix them
+(taken here as in proportion to their claims). Rounded
 down to the cent.
 -/
 
@@ -105,6 +106,14 @@ deduction ((d): tax at the rates, less credits under 118 to 118.07 and 118.7). -
 def transfer (s : Supporter) (f : Facts) (taxBefore : Cents) : Cents :=
   if s.supports && s.resident && !s.spouseClaims && !f.attendantCareClaimed then credit f - taxBefore else 0
 
+/-- 118.3(3): the portions of supporters sharing a transfer of at most `max`: their claims if within it, otherwise
+an agreed split (if it is within it), otherwise in proportion to the claims. -/
+def shares (max : Cents) (claims : List Cents) (agreed : Option (List Cents) := none) : List Cents :=
+  if claims.sum ≤ max then claims
+  else match agreed with
+    | some a => if a.sum ≤ max then a else claims.map fun c => c * max / claims.sum
+    | none => claims.map fun c => c * max / claims.sum
+
 /-! ## Truths about the credit -/
 
 /-- The supplement never exceeds its indexed amount, and is nil for an adult. -/
@@ -126,5 +135,36 @@ theorem transfer_le (s : Supporter) (f : Facts) (taxBefore : Cents) :
   unfold transfer; split
   · exact min_add_sub _ _
   · exact Nat.min_le_left _ _
+
+private theorem addDiv (a b s : Nat) : a / s + b / s ≤ (a + b) / s := by
+  rcases Nat.eq_zero_or_pos s with h | h
+  · simp [h]
+  · apply (Nat.le_div_iff_mul_le h).mpr
+    rw [Nat.add_mul]
+    exact Nat.add_le_add (Nat.div_mul_le_self a s) (Nat.div_mul_le_self b s)
+
+private theorem sum_div_le (m s : Nat) : ∀ (l : List Nat), (l.map fun c => c * m / s).sum ≤ l.sum * m / s
+  | [] => by simp
+  | c :: cs => by
+    simp only [List.map_cons, List.sum_cons]
+    calc c * m / s + (cs.map fun c => c * m / s).sum ≤ c * m / s + cs.sum * m / s := Nat.add_le_add_left (sum_div_le m s cs) _
+      _ ≤ (c * m + cs.sum * m) / s := addDiv _ _ _
+      _ = (c + cs.sum) * m / s := by rw [Nat.add_mul]
+
+private theorem prop_le (m : Nat) (l : List Nat) (h : 0 < l.sum) : (l.map fun c => c * m / l.sum).sum ≤ m :=
+  Nat.le_trans (sum_div_le m l.sum l) (by rw [Nat.mul_comm]; exact Nat.le_of_eq (Nat.mul_div_cancel _ h))
+
+/-- 118.3(3): the supporters together never deduct more than one could alone. -/
+theorem shares_le (max : Cents) (claims : List Cents) (agreed : Option (List Cents)) : (shares max claims agreed).sum ≤ max := by
+  unfold shares
+  split
+  · assumption
+  · rename_i h
+    have hp : 0 < claims.sum := Nat.lt_of_le_of_lt (Nat.zero_le _) (Nat.lt_of_not_le h)
+    split
+    · split
+      · assumption
+      · exact prop_le _ _ hp
+    · exact prop_le _ _ hp
 
 end Canteen.ITA.Disability

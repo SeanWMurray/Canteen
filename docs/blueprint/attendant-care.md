@@ -96,7 +96,7 @@ graph TD
 
 14% of $10,138, unless attendant care for the individual is claimed as a medical expense other than under 118.2(2)(b.1).
 
-**Lean:** [`Canteen.ITA.Disability.eligible`](../../Canteen/ITA/S118_3/Disability.lean#L59), [`Canteen.ITA.Disability.credit`](../../Canteen/ITA/S118_3/Disability.lean#L83), [`Canteen.ITA.IndividualYear.disabilityCredit`](../../Canteen/ITA/S3/IndividualYear.lean#L337)
+**Lean:** [`Canteen.ITA.Disability.eligible`](../../Canteen/ITA/S118_3/Disability.lean#L60), [`Canteen.ITA.Disability.credit`](../../Canteen/ITA/S118_3/Disability.lean#L84), [`Canteen.ITA.IndividualYear.disabilityCredit`](../../Canteen/ITA/S3/IndividualYear.lean#L337)
 
 ### L3. Federal tax
 
