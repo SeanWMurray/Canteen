@@ -170,6 +170,7 @@ import Canteen.ITA.S80.ForgivenAmountTransfers
 import Canteen.ITA.S80.DeemedSettlements
 import Canteen.ITA.S88.BumpDenial
 import Canteen.ITA.S112.DividendDeductionDenial
+import Canteen.ITA.S34_1.OffCalendarFiscalPeriod
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -385,3 +386,4 @@ import Canteen.Tests.ForgivenAmountTransfers
 import Canteen.Tests.DeemedSettlements
 import Canteen.Tests.BumpDenial
 import Canteen.Tests.DividendDeductionDenial
+import Canteen.Tests.OffCalendarFiscalPeriod

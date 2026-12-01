@@ -141,6 +141,7 @@ import Canteen.ITA.S80.ForgivenAmountTransfers
 import Canteen.ITA.S80.DeemedSettlements
 import Canteen.ITA.S88.BumpDenial
 import Canteen.ITA.S112.DividendDeductionDenial
+import Canteen.ITA.S34_1.OffCalendarFiscalPeriod
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1631,6 +1632,19 @@ def blueprint : Blueprint where
             ``DividendDeductionDenial.denied, ``DividendDeductionDenial.deduction, ``DividendDeductionDenial.deduction_le,
             ``DividendDeductionDenial.rental_nil, ``DividendDeductionDenial.distress_excepted, ``DividendDeductionDenial.no_reduction,
             ``DividendDeductionDenial.all_in_canada] },
+        { id := "R143", kind := .law, title := "A proprietor's off-calendar fiscal period", citation := "ITA 34.1; 249.1(1)-(7)"
+          statement := "An individual's business must end its fiscal period by December 31 unless the individual (alone, or " ++
+            "in a partnership of individuals) elects the alternative method; then each year includes, besides the income " ++
+            "of the period ending in it, that income (less qualifying gains sheltered by 110.6) prorated for the days of the " ++
+            "next period falling in the year, and deducts last year's such amount; a new business may designate up to the " ++
+            "first period's prorated income; nothing is added in the year the business ends; and on death a short period " ++
+            "may be added the same way. Proven: the addition is at most the prorated income, the additions cancel when " ++
+            "income is steady, the ending year only deducts, and without the election the period ends in its calendar year."
+          lean := [``OffCalendarFiscalPeriod.Taxpayer.alternative, ``OffCalendarFiscalPeriod.Taxpayer.mayEndIn,
+            ``OffCalendarFiscalPeriod.Year.b, ``OffCalendarFiscalPeriod.Year.addition, ``OffCalendarFiscalPeriod.Year.businessIncome,
+            ``OffCalendarFiscalPeriod.FirstYear.addition, ``OffCalendarFiscalPeriod.DeathYear.addition,
+            ``OffCalendarFiscalPeriod.addition_le, ``OffCalendarFiscalPeriod.steady, ``OffCalendarFiscalPeriod.ending_year,
+            ``OffCalendarFiscalPeriod.calendar] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
