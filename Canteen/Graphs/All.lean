@@ -120,6 +120,7 @@ import Canteen.ITA.S122_51.MedicalSupplement
 import Canteen.ITA.S64.DisabilitySupports
 import Canteen.ITA.S118_2.MedicalExpenseList
 import Canteen.ITA.S74.TrustAttribution
+import Canteen.ITA.S56.LoanAttribution
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -355,6 +356,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S64.DisabilitySupports, "64 the disability supports deduction"),
    (`Canteen.ITA.S118_2.MedicalExpenseList, "118.2(2) the list of medical expenses"),
    (`Canteen.ITA.S74.TrustAttribution, "74.3 property lent or transferred to a trust"),
+   (`Canteen.ITA.S56.LoanAttribution, "56(4.1)-(4.3) low-interest loans"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

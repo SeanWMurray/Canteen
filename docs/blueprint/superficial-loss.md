@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 174 statements:** 155 proven, 16 encoded, 3 not formalized.
+**Status of the 175 statements:** 156 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -174,16 +174,17 @@ graph TD
   n161["R132 · The disability supports deduction"]:::proven
   n162["R133 · What a medical expense is"]:::proven
   n163["R134 · Property lent or transferred to a trust"]:::proven
-  n164["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n165["R87 · The student loan interest credit"]:::proven
-  n166["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n167["R35 · An individual's year, to taxable income and tax"]:::proven
-  n168["R48 · The minimum tax"]:::proven
-  n169["R11 · The principal residence exemption"]:::proven
-  n170["R2 · Cost of the substituted property"]:::proven
-  n171["N1 · Inputs decided by other provisions"]:::notFormalized
-  n172["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n173["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n164["R135 · Interest-free and low-interest loans"]:::proven
+  n165["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n166["R87 · The student loan interest credit"]:::proven
+  n167["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n168["R35 · An individual's year, to taxable income and tax"]:::proven
+  n169["R48 · The minimum tax"]:::proven
+  n170["R11 · The principal residence exemption"]:::proven
+  n171["R2 · Cost of the substituted property"]:::proven
+  n172["N1 · Inputs decided by other provisions"]:::notFormalized
+  n173["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n174["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -354,59 +355,59 @@ graph TD
   n82 --> n160
   n88 --> n160
   n82 --> n162
-  n44 --> n164
-  n45 --> n164
-  n57 --> n164
-  n60 --> n164
-  n77 --> n164
-  n78 --> n164
-  n80 --> n164
-  n101 --> n164
-  n102 --> n164
-  n103 --> n164
-  n44 --> n167
-  n45 --> n167
-  n53 --> n167
-  n55 --> n167
-  n56 --> n167
-  n58 --> n167
-  n73 --> n167
-  n74 --> n167
-  n75 --> n167
-  n76 --> n167
-  n81 --> n167
-  n82 --> n167
-  n83 --> n167
-  n84 --> n167
-  n85 --> n167
-  n87 --> n167
-  n88 --> n167
-  n89 --> n167
-  n90 --> n167
-  n91 --> n167
-  n92 --> n167
-  n93 --> n167
-  n94 --> n167
-  n97 --> n167
-  n100 --> n167
-  n165 --> n167
-  n166 --> n167
+  n44 --> n165
+  n45 --> n165
+  n57 --> n165
+  n60 --> n165
+  n77 --> n165
+  n78 --> n165
+  n80 --> n165
+  n101 --> n165
+  n102 --> n165
+  n103 --> n165
+  n44 --> n168
+  n45 --> n168
+  n53 --> n168
+  n55 --> n168
+  n56 --> n168
+  n58 --> n168
+  n73 --> n168
+  n74 --> n168
+  n75 --> n168
+  n76 --> n168
+  n81 --> n168
+  n82 --> n168
+  n83 --> n168
+  n84 --> n168
+  n85 --> n168
+  n87 --> n168
+  n88 --> n168
+  n89 --> n168
+  n90 --> n168
+  n91 --> n168
+  n92 --> n168
+  n93 --> n168
+  n94 --> n168
+  n97 --> n168
+  n100 --> n168
+  n166 --> n168
   n167 --> n168
-  n44 --> n169
-  n50 --> n169
-  n11 --> n170
-  n1 --> n171
-  n5 --> n171
-  n6 --> n171
-  n8 --> n171
-  n37 --> n171
-  n170 --> n171
-  n38 --> n171
-  n30 --> n172
-  n32 --> n173
-  n34 --> n173
-  n39 --> n173
-  n42 --> n173
+  n168 --> n169
+  n44 --> n170
+  n50 --> n170
+  n11 --> n171
+  n1 --> n172
+  n5 --> n172
+  n6 --> n172
+  n8 --> n172
+  n37 --> n172
+  n171 --> n172
+  n38 --> n172
+  n30 --> n173
+  n32 --> n174
+  n34 --> n174
+  n39 --> n174
+  n42 --> n174
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -587,16 +588,17 @@ graph TD
   n161["R132"]:::proven
   n162["R133"]:::proven
   n163["R134"]:::proven
-  n164["R70"]:::proven
-  n165["R87"]:::proven
-  n166["R94"]:::proven
-  n167["R35"]:::proven
-  n168["R48"]:::proven
-  n169["R11"]:::proven
-  n170["R2"]:::proven
-  n171["N1"]:::notFormalized
-  n172["N2"]:::notFormalized
-  n173["N4"]:::notFormalized
+  n164["R135"]:::proven
+  n165["R70"]:::proven
+  n166["R87"]:::proven
+  n167["R94"]:::proven
+  n168["R35"]:::proven
+  n169["R48"]:::proven
+  n170["R11"]:::proven
+  n171["R2"]:::proven
+  n172["N1"]:::notFormalized
+  n173["N2"]:::notFormalized
+  n174["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -847,68 +849,68 @@ graph TD
   n88 --> n160
   n82 -.-> n160
   n82 -.-> n162
-  n44 --> n164
-  n57 --> n164
-  n45 --> n164
-  n101 --> n164
-  n102 --> n164
-  n103 --> n164
-  n78 --> n164
-  n77 --> n164
-  n80 --> n164
-  n60 -.-> n164
-  n93 --> n167
-  n55 --> n167
-  n94 --> n167
-  n81 --> n167
-  n91 --> n167
-  n84 --> n167
-  n58 --> n167
-  n97 --> n167
-  n166 --> n167
-  n44 --> n167
-  n87 --> n167
-  n73 --> n167
-  n56 --> n167
-  n100 --> n167
-  n92 --> n167
-  n85 --> n167
-  n53 --> n167
-  n45 --> n167
-  n89 --> n167
-  n90 --> n167
-  n165 --> n167
-  n82 --> n167
-  n74 --> n167
-  n83 --> n167
-  n76 --> n167
-  n75 --> n167
-  n88 -.-> n167
+  n44 --> n165
+  n57 --> n165
+  n45 --> n165
+  n101 --> n165
+  n102 --> n165
+  n103 --> n165
+  n78 --> n165
+  n77 --> n165
+  n80 --> n165
+  n60 -.-> n165
+  n93 --> n168
   n55 --> n168
-  n167 --> n168
+  n94 --> n168
   n81 --> n168
   n91 --> n168
   n84 --> n168
   n58 --> n168
+  n97 --> n168
+  n167 --> n168
+  n44 --> n168
   n87 --> n168
   n73 --> n168
-  n45 --> n168
+  n56 --> n168
   n100 --> n168
-  n44 -.-> n169
-  n50 -.-> n169
-  n11 -.-> n170
-  n1 -.-> n171
-  n5 -.-> n171
-  n6 -.-> n171
-  n8 -.-> n171
-  n37 -.-> n171
-  n170 -.-> n171
-  n38 -.-> n171
-  n30 -.-> n172
-  n32 -.-> n173
-  n34 -.-> n173
-  n39 -.-> n173
-  n42 -.-> n173
+  n92 --> n168
+  n85 --> n168
+  n53 --> n168
+  n45 --> n168
+  n89 --> n168
+  n90 --> n168
+  n166 --> n168
+  n82 --> n168
+  n74 --> n168
+  n83 --> n168
+  n76 --> n168
+  n75 --> n168
+  n88 -.-> n168
+  n55 --> n169
+  n168 --> n169
+  n81 --> n169
+  n91 --> n169
+  n84 --> n169
+  n58 --> n169
+  n87 --> n169
+  n73 --> n169
+  n45 --> n169
+  n100 --> n169
+  n44 -.-> n170
+  n50 -.-> n170
+  n11 -.-> n171
+  n1 -.-> n172
+  n5 -.-> n172
+  n6 -.-> n172
+  n8 -.-> n172
+  n37 -.-> n172
+  n171 -.-> n172
+  n38 -.-> n172
+  n30 -.-> n173
+  n32 -.-> n174
+  n34 -.-> n174
+  n39 -.-> n174
+  n42 -.-> n174
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2239,6 +2241,14 @@ A medical expense is an amount paid for one of the purposes the paragraphs list,
 Where an individual lends or transfers property to a trust in which a spouse, or a minor child, niece or nephew, is beneficially interested, the income that person receives from the trust is attributed back up to their share of the trust's income from the property, and the capital gains the trust designates to them up to its net gains from the property. Proven: never more than the person received or was designated, never more than the trust's net gain, and, where all are designated persons throughout, never more in total than the trust's income from the property.
 
 **Lean:** [`Canteen.ITA.TrustAttribution.denominator`](../../Canteen/ITA/S74/TrustAttribution.lean#L49), [`Canteen.ITA.TrustAttribution.income`](../../Canteen/ITA/S74/TrustAttribution.lean#L53), [`Canteen.ITA.TrustAttribution.gain`](../../Canteen/ITA/S74/TrustAttribution.lean#L58), [`Canteen.ITA.TrustAttribution.income_le`](../../Canteen/ITA/S74/TrustAttribution.lean#L70), [`Canteen.ITA.TrustAttribution.gain_le`](../../Canteen/ITA/S74/TrustAttribution.lean#L73), [`Canteen.ITA.TrustAttribution.total_le`](../../Canteen/ITA/S74/TrustAttribution.lean#L102)
+
+### R135. Interest-free and low-interest loans
+
+**Status:** proven · **Citation:** ITA 56(4.1)-(4.3)
+
+Income from property lent, or bought with a loan, by a non-arm's length individual (or a trust one funded) is the lender's, where one of the main reasons for the loan was to shift income to reduce tax, unless interest was charged at the prescribed or an arm's length rate and paid within 30 days after each year; income 74.1 or 75(2) already attributes is left to them. Proven: never more than the income, nothing on a commercial loan, nothing twice with 74.1, and a repayment's share never more than the other property's income.
+
+**Lean:** [`Canteen.ITA.LoanAttribution.applies`](../../Canteen/ITA/S56/LoanAttribution.lean#L67), [`Canteen.ITA.LoanAttribution.attributed`](../../Canteen/ITA/S56/LoanAttribution.lean#L81), [`Canteen.ITA.LoanAttribution.repaymentShare`](../../Canteen/ITA/S56/LoanAttribution.lean#L84), [`Canteen.ITA.LoanAttribution.attributed_le`](../../Canteen/ITA/S56/LoanAttribution.lean#L98), [`Canteen.ITA.LoanAttribution.commercial_loan`](../../Canteen/ITA/S56/LoanAttribution.lean#L104), [`Canteen.ITA.LoanAttribution.no_double`](../../Canteen/ITA/S56/LoanAttribution.lean#L108), [`Canteen.ITA.LoanAttribution.repaymentShare_le`](../../Canteen/ITA/S56/LoanAttribution.lean#L114)
 
 ### R70. A corporation's year, to taxable income and tax
 

@@ -47,8 +47,8 @@ the property (interest, dividends, rent), not business income, is what is attrib
 amounts are income from the property or substituted property, and which fall in the period, are
 given. Income earned on attributed income ("second-generation" income) is not income from the
 property and is left with the recipient. 74.3 (through a trust) is in `TrustAttribution`, 74.4 in
-`CorporateAttribution`. Not encoded: 74.1(1)'s exclusion for pension assignments (a fact the caller excludes) and
-56(4.1).
+`CorporateAttribution`. 56(4.1) (loans from others not at arm's length) is in `LoanAttribution`. Not encoded: 74.1(1)'s exclusion for
+pension assignments (a fact the caller excludes).
 -/
 
 namespace Canteen.ITA.IncomeAttribution

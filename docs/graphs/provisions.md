@@ -148,8 +148,9 @@ flowchart BT
   v139["64 the disability supports deduction"]:::prov
   v140["118.2(2) the list of medical expenses"]:::prov
   v141["74.3 property lent or transferred to a trust"]:::prov
-  v142["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v143["50(2) bad personal-use debts"]:::prov
+  v142["56(4.1)-(4.3) low-interest loans"]:::prov
+  v143["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v144["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -258,13 +259,13 @@ flowchart BT
   v35 --> v121
   v61 --> v124
   v57 --> v126
-  v19 --> v142
-  v20 --> v142
-  v32 --> v142
-  v80 --> v142
-  v71 --> v142
-  v81 --> v142
-  v73 --> v142
-  v35 --> v142
+  v19 --> v143
+  v20 --> v143
+  v32 --> v143
+  v80 --> v143
+  v71 --> v143
+  v81 --> v143
+  v73 --> v143
+  v35 --> v143
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

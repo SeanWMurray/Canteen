@@ -162,6 +162,7 @@ import Canteen.ITA.S122_51.MedicalSupplement
 import Canteen.ITA.S64.DisabilitySupports
 import Canteen.ITA.S118_2.MedicalExpenseList
 import Canteen.ITA.S74.TrustAttribution
+import Canteen.ITA.S56.LoanAttribution
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -369,3 +370,4 @@ import Canteen.Tests.MedicalSupplement
 import Canteen.Tests.DisabilitySupports
 import Canteen.Tests.MedicalExpenseList
 import Canteen.Tests.TrustAttribution
+import Canteen.Tests.LoanAttribution

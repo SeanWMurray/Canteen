@@ -133,6 +133,7 @@ import Canteen.ITA.S122_51.MedicalSupplement
 import Canteen.ITA.S64.DisabilitySupports
 import Canteen.ITA.S118_2.MedicalExpenseList
 import Canteen.ITA.S74.TrustAttribution
+import Canteen.ITA.S56.LoanAttribution
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1498,6 +1499,15 @@ def blueprint : Blueprint where
             "the trust's income from the property."
           lean := [``TrustAttribution.denominator, ``TrustAttribution.income, ``TrustAttribution.gain,
             ``TrustAttribution.income_le, ``TrustAttribution.gain_le, ``TrustAttribution.total_le] },
+        { id := "R135", kind := .law, title := "Interest-free and low-interest loans", citation := "ITA 56(4.1)-(4.3)"
+          statement := "Income from property lent, or bought with a loan, by a non-arm's length individual (or a trust one " ++
+            "funded) is the lender's, where one of the main reasons for the loan was to shift income to reduce tax, unless " ++
+            "interest was charged at the prescribed or an arm's length rate and paid within 30 days after each year; " ++
+            "income 74.1 or 75(2) already attributes is left to them. Proven: never more than the income, nothing on a " ++
+            "commercial loan, nothing twice with 74.1, and a repayment's share never more than the other property's income."
+          lean := [``LoanAttribution.applies, ``LoanAttribution.attributed, ``LoanAttribution.repaymentShare,
+            ``LoanAttribution.attributed_le, ``LoanAttribution.commercial_loan, ``LoanAttribution.no_double,
+            ``LoanAttribution.repaymentShare_le] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
