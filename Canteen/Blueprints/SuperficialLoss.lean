@@ -156,6 +156,7 @@ import Canteen.ITA.S69.ShelteredDisposition
 import Canteen.ITA.S129.DividendRefundRules
 import Canteen.ITA.S191.PreferredShareTax
 import Canteen.ITA.S187.PartIV1
+import Canteen.ITA.S88.ControlTime
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1804,6 +1805,13 @@ def blueprint : Blueprint where
             "the dividend, and nothing on an elected class."
           lean := [``PartIV1.Received.tax, ``PartIV1.tax, ``PartIV1.rfiTax, ``PartIV1.psbTax, ``PartIV1.tax_le, ``PartIV1.elected_nil],
           uses := ["R156"] },
+        { id := "R158", kind := .law, title := "When the parent last acquired control, for the bump", citation := "ITA 88(1)(d.1)-(d.3)"
+          statement := "Control acquired from a non-arm's length vendor is deemed acquired when the vendor (or its own related " ++
+            "vendor) last acquired it; control acquired on a death is acquired afresh just after the death; and an 88(1) " ++
+            "winding-up gives no 84(2) dividend. Proven: an arm's length acquisition is its own time, a death starts " ++
+            "afresh, and the deemed time is never later than the actual one."
+          lean := [``ControlTime.deemedTime, ``ControlTime.lastAcquired, ``ControlTime.windingUpDividend, ``ControlTime.arms_length,
+            ``ControlTime.death, ``ControlTime.not_later], uses := ["R32"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

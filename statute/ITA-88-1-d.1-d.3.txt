@@ -1,0 +1,11 @@
+Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), paragraphs 88(1)(d.1) to (d.3)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+88(1)(d.1) subsection 84(2) and section 21 of the Income Tax Application Rules do not apply to the winding-up of the subsidiary, and subsection 13(21.2) does not apply to the winding-up of the subsidiary with respect to property acquired by the parent on the winding-up;
+
+88(1)(d.2) in determining, for the purposes of this paragraph and paragraphs 88(1)(c) and 88(1)(d), the time at which a person or group of persons (in this paragraph and paragraph 88(1)(d.3) referred to as the “acquirer”) last acquired control of the subsidiary, where control of the subsidiary was acquired from another person or group of persons (in this paragraph referred to as the “vendor”) with whom the acquirer was not (otherwise than solely because of a right referred to in paragraph 251(5)(b)) dealing at arm’s length, the acquirer is deemed to have last acquired control of the subsidiary at the earlier of(i)the time at which the vendor last acquired control (within the meaning that would be assigned by subsection 186(2) if the reference in that subsection to “another corporation” were read as “a person” and the references in that subsection to “the other corporation” were read as “the person”) of the subsidiary, and(ii)the time at which the vendor was deemed for the purpose of this paragraph to have last acquired control of the subsidiary;
+
+88(1)(d.3) for the purposes of paragraphs 88(1)(c), 88(1)(d) and 88(1)(d.2), where at any time control of a corporation is last acquired by an acquirer because of an acquisition of shares of the capital stock of the corporation as a consequence of the death of an individual, the acquirer is deemed to have last acquired control of the corporation immediately after the death from a person who dealt at arm’s length with the acquirer;

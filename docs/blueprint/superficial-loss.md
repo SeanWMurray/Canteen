@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 197 statements:** 178 proven, 16 encoded, 3 not formalized.
+**Status of the 198 statements:** 179 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -197,16 +197,17 @@ graph TD
   n184["R155 · Conditions on the dividend refund, and associated corporations' payments"]:::proven
   n185["R156 · The tax on taxable preferred share dividends"]:::proven
   n186["R157 · Part IV.1, and the tax on personal services business income"]:::proven
-  n187["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n188["R87 · The student loan interest credit"]:::proven
-  n189["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n190["R35 · An individual's year, to taxable income and tax"]:::proven
-  n191["R48 · The minimum tax"]:::proven
-  n192["R11 · The principal residence exemption"]:::proven
-  n193["R2 · Cost of the substituted property"]:::proven
-  n194["N1 · Inputs decided by other provisions"]:::notFormalized
-  n195["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n196["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n187["R158 · When the parent last acquired control, for the bump"]:::proven
+  n188["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n189["R87 · The student loan interest credit"]:::proven
+  n190["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n191["R35 · An individual's year, to taxable income and tax"]:::proven
+  n192["R48 · The minimum tax"]:::proven
+  n193["R11 · The principal residence exemption"]:::proven
+  n194["R2 · Cost of the substituted property"]:::proven
+  n195["N1 · Inputs decided by other provisions"]:::notFormalized
+  n196["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n197["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -384,59 +385,60 @@ graph TD
   n165 --> n182
   n78 --> n184
   n185 --> n186
-  n44 --> n187
-  n45 --> n187
-  n57 --> n187
-  n60 --> n187
-  n77 --> n187
-  n78 --> n187
-  n80 --> n187
-  n101 --> n187
-  n102 --> n187
-  n103 --> n187
-  n44 --> n190
-  n45 --> n190
-  n53 --> n190
-  n55 --> n190
-  n56 --> n190
-  n58 --> n190
-  n73 --> n190
-  n74 --> n190
-  n75 --> n190
-  n76 --> n190
-  n81 --> n190
-  n82 --> n190
-  n83 --> n190
-  n84 --> n190
-  n85 --> n190
-  n87 --> n190
-  n88 --> n190
-  n89 --> n190
-  n90 --> n190
-  n91 --> n190
-  n92 --> n190
-  n93 --> n190
-  n94 --> n190
-  n97 --> n190
-  n100 --> n190
-  n188 --> n190
-  n189 --> n190
+  n66 --> n187
+  n44 --> n188
+  n45 --> n188
+  n57 --> n188
+  n60 --> n188
+  n77 --> n188
+  n78 --> n188
+  n80 --> n188
+  n101 --> n188
+  n102 --> n188
+  n103 --> n188
+  n44 --> n191
+  n45 --> n191
+  n53 --> n191
+  n55 --> n191
+  n56 --> n191
+  n58 --> n191
+  n73 --> n191
+  n74 --> n191
+  n75 --> n191
+  n76 --> n191
+  n81 --> n191
+  n82 --> n191
+  n83 --> n191
+  n84 --> n191
+  n85 --> n191
+  n87 --> n191
+  n88 --> n191
+  n89 --> n191
+  n90 --> n191
+  n91 --> n191
+  n92 --> n191
+  n93 --> n191
+  n94 --> n191
+  n97 --> n191
+  n100 --> n191
+  n189 --> n191
   n190 --> n191
-  n44 --> n192
-  n50 --> n192
-  n11 --> n193
-  n1 --> n194
-  n5 --> n194
-  n6 --> n194
-  n8 --> n194
-  n37 --> n194
-  n193 --> n194
-  n38 --> n194
-  n30 --> n195
-  n32 --> n196
-  n34 --> n196
-  n39 --> n196
-  n42 --> n196
+  n191 --> n192
+  n44 --> n193
+  n50 --> n193
+  n11 --> n194
+  n1 --> n195
+  n5 --> n195
+  n6 --> n195
+  n8 --> n195
+  n37 --> n195
+  n194 --> n195
+  n38 --> n195
+  n30 --> n196
+  n32 --> n197
+  n34 --> n197
+  n39 --> n197
+  n42 --> n197
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -640,16 +642,17 @@ graph TD
   n184["R155"]:::proven
   n185["R156"]:::proven
   n186["R157"]:::proven
-  n187["R70"]:::proven
-  n188["R87"]:::proven
-  n189["R94"]:::proven
-  n190["R35"]:::proven
-  n191["R48"]:::proven
-  n192["R11"]:::proven
-  n193["R2"]:::proven
-  n194["N1"]:::notFormalized
-  n195["N2"]:::notFormalized
-  n196["N4"]:::notFormalized
+  n187["R158"]:::proven
+  n188["R70"]:::proven
+  n189["R87"]:::proven
+  n190["R94"]:::proven
+  n191["R35"]:::proven
+  n192["R48"]:::proven
+  n193["R11"]:::proven
+  n194["R2"]:::proven
+  n195["N1"]:::notFormalized
+  n196["N2"]:::notFormalized
+  n197["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -907,68 +910,69 @@ graph TD
   n165 -.-> n182
   n78 -.-> n184
   n185 -.-> n186
-  n44 --> n187
-  n57 --> n187
-  n45 --> n187
-  n101 --> n187
-  n102 --> n187
-  n103 --> n187
-  n78 --> n187
-  n77 --> n187
-  n80 --> n187
-  n60 -.-> n187
-  n93 --> n190
-  n55 --> n190
-  n94 --> n190
-  n81 --> n190
-  n91 --> n190
-  n84 --> n190
-  n58 --> n190
-  n87 --> n190
-  n97 --> n190
-  n189 --> n190
-  n44 --> n190
-  n73 --> n190
-  n56 --> n190
-  n100 --> n190
-  n92 --> n190
-  n85 --> n190
-  n53 --> n190
-  n45 --> n190
-  n89 --> n190
-  n90 --> n190
-  n188 --> n190
-  n82 --> n190
-  n74 --> n190
-  n83 --> n190
-  n76 --> n190
-  n75 --> n190
-  n88 -.-> n190
+  n66 -.-> n187
+  n44 --> n188
+  n57 --> n188
+  n45 --> n188
+  n101 --> n188
+  n102 --> n188
+  n103 --> n188
+  n78 --> n188
+  n77 --> n188
+  n80 --> n188
+  n60 -.-> n188
+  n93 --> n191
   n55 --> n191
-  n190 --> n191
+  n94 --> n191
   n81 --> n191
   n91 --> n191
   n84 --> n191
   n58 --> n191
   n87 --> n191
+  n97 --> n191
+  n190 --> n191
+  n44 --> n191
   n73 --> n191
-  n45 --> n191
+  n56 --> n191
   n100 --> n191
-  n44 -.-> n192
-  n50 -.-> n192
-  n11 -.-> n193
-  n1 -.-> n194
-  n5 -.-> n194
-  n6 -.-> n194
-  n8 -.-> n194
-  n37 -.-> n194
-  n193 -.-> n194
-  n38 -.-> n194
-  n30 -.-> n195
-  n32 -.-> n196
-  n34 -.-> n196
-  n39 -.-> n196
-  n42 -.-> n196
+  n92 --> n191
+  n85 --> n191
+  n53 --> n191
+  n45 --> n191
+  n89 --> n191
+  n90 --> n191
+  n189 --> n191
+  n82 --> n191
+  n74 --> n191
+  n83 --> n191
+  n76 --> n191
+  n75 --> n191
+  n88 -.-> n191
+  n55 --> n192
+  n191 --> n192
+  n81 --> n192
+  n91 --> n192
+  n84 --> n192
+  n58 --> n192
+  n87 --> n192
+  n73 --> n192
+  n45 --> n192
+  n100 --> n192
+  n44 -.-> n193
+  n50 -.-> n193
+  n11 -.-> n194
+  n1 -.-> n195
+  n5 -.-> n195
+  n6 -.-> n195
+  n8 -.-> n195
+  n37 -.-> n195
+  n194 -.-> n195
+  n38 -.-> n195
+  n30 -.-> n196
+  n32 -.-> n197
+  n34 -.-> n197
+  n39 -.-> n197
+  n42 -.-> n197
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2483,6 +2487,14 @@ A taxable Canadian corporation paying dividends on taxable preferred shares beyo
 A corporation receiving deductible dividends on taxable preferred shares (unless the payer elected, or the dividend is excepted) pays 10% of them, as does a restricted financial institution on taxable RFI shares; a corporation's personal services business income bears 5% more Part I tax. Proven: never more than 10% of the dividend, and nothing on an elected class.
 
 **Lean:** [`Canteen.ITA.PartIV1.Received.tax`](../../Canteen/ITA/S187/PartIV1.lean#L33), [`Canteen.ITA.PartIV1.tax`](../../Canteen/ITA/S187/PartIV1.lean#L36), [`Canteen.ITA.PartIV1.rfiTax`](../../Canteen/ITA/S187/PartIV1.lean#L38), [`Canteen.ITA.PartIV1.psbTax`](../../Canteen/ITA/S187/PartIV1.lean#L41), [`Canteen.ITA.PartIV1.tax_le`](../../Canteen/ITA/S187/PartIV1.lean#L49), [`Canteen.ITA.PartIV1.elected_nil`](../../Canteen/ITA/S187/PartIV1.lean#L55)
+
+### R158. When the parent last acquired control, for the bump
+
+**Status:** proven · **Citation:** ITA 88(1)(d.1)-(d.3) · **Uses:** R32
+
+Control acquired from a non-arm's length vendor is deemed acquired when the vendor (or its own related vendor) last acquired it; control acquired on a death is acquired afresh just after the death; and an 88(1) winding-up gives no 84(2) dividend. Proven: an arm's length acquisition is its own time, a death starts afresh, and the deemed time is never later than the actual one.
+
+**Lean:** [`Canteen.ITA.ControlTime.deemedTime`](../../Canteen/ITA/S88/ControlTime.lean#L32), [`Canteen.ITA.ControlTime.lastAcquired`](../../Canteen/ITA/S88/ControlTime.lean#L37), [`Canteen.ITA.ControlTime.windingUpDividend`](../../Canteen/ITA/S88/ControlTime.lean#L41), [`Canteen.ITA.ControlTime.arms_length`](../../Canteen/ITA/S88/ControlTime.lean#L46), [`Canteen.ITA.ControlTime.death`](../../Canteen/ITA/S88/ControlTime.lean#L50), [`Canteen.ITA.ControlTime.not_later`](../../Canteen/ITA/S88/ControlTime.lean#L54)
 
 ### R70. A corporation's year, to taxable income and tax
 

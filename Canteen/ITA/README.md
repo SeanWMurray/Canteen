@@ -154,6 +154,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S129/DividendRefundRules.lean`: subsections 129(1) to (1.2), (4.1), (4.2) and (6)
 - `S191/PreferredShareTax.lean`: sections 191.1 and 191.2, paragraph 110(1)(k)
 - `S187/PartIV1.lean`: sections 123.5 and 187.2, subsection 187.3(1)
+- `S88/ControlTime.lean`: paragraphs 88(1)(d.1) to (d.3)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
