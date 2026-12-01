@@ -76,7 +76,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S125/BusinessLimit.lean`: subsections 125(2), (3) and (5.1), paragraph 125(5)(b), and the 125(7) definition "adjusted aggregate investment income" (computed in `CorporateYear`)
 - `S256/Associated.lean`: subsections 256(1), (1.1), (1.2), (1.3), (1.4), (1.5), (2), (2.1) and (5.1)
 - `S67_1/MealsEntertainment.lean`: section 67.1
-- `S20/FinancingExpenses.lean`: paragraphs 20(1)(e) and (e.1)
+- `S20/FinancingExpenses.lean`: paragraphs 20(1)(e), (e.1) and (f)
 - `S18/WorkSpace.lean`: subsections 18(12) and 8(13)
 - `S20/DoubtfulDebts.lean`: subparagraphs 20(1)(l)(i) and (p)(i), and paragraphs 12(1)(d) and (i)
 - `S20/AdvancePayments.lean`: paragraphs 12(1)(a), 12(1)(e) (for 20(1)(m)) and 20(1)(m)

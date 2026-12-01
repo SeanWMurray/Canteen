@@ -294,7 +294,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S125.BusinessLimit, "125(2), (3), (5)(b), (5.1) the business limit, shared and ground"),
    (`Canteen.ITA.S256.Associated, "256(1), (2) associated corporations"),
    (`Canteen.ITA.S67_1.MealsEntertainment, "67.1 meals and entertainment"),
-   (`Canteen.ITA.S20.FinancingExpenses, "20(1)(e), (e.1) financing expenses"),
+   (`Canteen.ITA.S20.FinancingExpenses, "20(1)(e), (e.1), (f) financing expenses and discounts"),
    (`Canteen.ITA.S18.WorkSpace, "18(12), 8(13) work space in the home"),
    (`Canteen.ITA.S20.DoubtfulDebts, "12(1)(d), (i), 20(1)(l), (p) doubtful and bad debts"),
    (`Canteen.ITA.S20.AdvancePayments, "12(1)(a), (e), 20(1)(m) amounts received in advance"),

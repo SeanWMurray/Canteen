@@ -29,7 +29,7 @@ import Canteen.Core.Money
 The use is the current, direct use of the borrowed money, traced to it (Bronfman Trust, Singleton);
 the purpose of earning income is a judgment call (Ludco: a reasonable expectation of income, gross
 not net). Where only part of a borrowing is traced to an eligible use, interest is apportioned.
-Not encoded: 20(1)(c)(iv) (annuity contracts), 20(1)(e), (f), 20(3.1),
+20(1)(e), (e.1) and (f) are in `FinancingExpenses`. Not encoded: 20(1)(c)(iv) (annuity contracts), 20(3.1),
 18(9) and 18(3.1) (prepaid and construction interest), and the thin capitalization rules. 20.1 (lost sources) is in `LostSource`.
 -/
 

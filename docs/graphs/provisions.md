@@ -90,7 +90,7 @@ flowchart BT
   v81["125(2), (3), (5)(b), (5.1) the business limit, shared and ground"]:::prov
   v82["256(1), (2) associated corporations"]:::prov
   v83["67.1 meals and entertainment"]:::prov
-  v84["20(1)(e), (e.1) financing expenses"]:::prov
+  v84["20(1)(e), (e.1), (f) financing expenses and discounts"]:::prov
   v85["18(12), 8(13) work space in the home"]:::prov
   v86["12(1)(d), (i), 20(1)(l), (p) doubtful and bad debts"]:::prov
   v87["12(1)(a), (e), 20(1)(m) amounts received in advance"]:::prov

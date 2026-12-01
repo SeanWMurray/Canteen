@@ -30,4 +30,28 @@ example : ({ loanFees with exemptUse := true } : Expense).deduction = 0 := by de
 example : deduction { expenses := [loanFees], fees := [⟨"the standby charge", 120000, true, false⟩] } = 620000 := by decide
 example : deduction { fees := [⟨"a three-year guarantee fee", 360000, false, false⟩] } = 0 := by decide
 
+/-! ## 20(1)(e)(vi), (f) -/
+
+-- (e)(vi): the partnership's last fiscal period: nothing under (e), but the standby charge still under (e.1).
+example : deduction { expenses := [loanFees], fees := [⟨"the standby charge", 120000, true, false⟩], ceasedPartnership := true } = 120000 := by
+  decide
+-- A member with 30% of the value of the interests takes 30% of the $5,000 the partnership would have deducted.
+example : memberShare 500000 30 100 = 150000 := by decide
+
+-- (f)(i): a $100,000 bond issued for $98,000, yielding 5.2% against 5% stipulated: the $2,000 discount on repayment.
+def bond : Obligation := { description := "the 5% bond", principal := 10000000, issuedFor := 9800000, yieldBp := 520, interestBp := 500, paidInYear := 10000000 }
+example : bond.shallow = true ∧ bond.deduction = 200000 := by decide
+-- Repaid in two halves: nothing on the first, the $2,000 on the second.
+example : ({ bond with paidInYear := 5000000 } : Obligation).deduction = 0 ∧
+    ({ bond with paidBefore := 5000000, paidInYear := 5000000 } : Obligation).deduction = 200000 := by decide
+-- (f)(ii): issued for $90,000, a deep discount: half of the $10,000.
+example : ({ bond with issuedFor := 9000000, yieldBp := 700 } : Obligation).shallow = false ∧
+    ({ bond with issuedFor := 9000000, yieldBp := 700 } : Obligation).deduction = 500000 := by decide
+-- At 98% but yielding 7% on 5% interest (more than 4/3): still half.
+example : ({ bond with yieldBp := 700 } : Obligation).deduction = 100000 := by decide
+-- No interest stipulated (or issued before June 19, 1971): nothing.
+example : ({ bond with qualifies := false } : Obligation).deduction = 0 := by decide
+-- With the year's other financing expenses.
+example : deduction { expenses := [loanFees], obligations := [bond] } = 700000 := by decide
+
 end Canteen.Tests.FinancingExpenses

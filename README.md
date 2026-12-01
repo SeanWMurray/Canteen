@@ -145,7 +145,7 @@ Canteen/
     S125/BusinessLimit.lean    125(2), (3), (5)(b), (5.1): the business limit, shared, prorated and ground
     S256/Associated.lean       256(1), (2): associated corporations, directly and through a third
     S67_1/MealsEntertainment.lean   67.1: meals and entertainment, the 50% limit and its exceptions
-    S20/FinancingExpenses.lean   20(1)(e), (e.1): financing expenses, over five years
+    S20/FinancingExpenses.lean   20(1)(e), (e.1), (f): financing expenses over five years, and discounts
     S18/WorkSpace.lean         18(12), 8(13): work space in the home, and its carryforward
     S20/DoubtfulDebts.lean     20(1)(l), (p), 12(1)(d), (i): doubtful debt reserves, bad debts, recoveries
     S20/AdvancePayments.lean   12(1)(a), (e), 20(1)(m): amounts received in advance, and the reserve

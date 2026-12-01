@@ -899,13 +899,20 @@ def blueprint : Blueprint where
           lean := [``MealsEntertainment.specifiedPercentage, ``MealsEntertainment.Expense.deemed, ``MealsEntertainment.Conference.deemed,
             ``MealsEntertainment.deductible, ``MealsEntertainment.Expense.deemed_le, ``MealsEntertainment.Expense.half,
             ``MealsEntertainment.Expense.seventh_event] },
-        { id := "R75", kind := .law, title := "Financing expenses", citation := "ITA 20(1)(e), (e.1)"
+        { id := "R75", kind := .law, title := "Financing expenses", citation := "ITA 20(1)(e), (e.1), (f)"
           statement := "The costs of issuing shares or of borrowing for a business or property are deducted at 20% a year " ++
             "(prorated for a short year), up to what is left; when the debt is repaid at arm's length, the rest. Annual " ++
             "standby and similar fees are deducted in their year. Principal, interest and profit-based amounts are " ++
-            "excluded. Proven: never more than what is left, and a fifth in a full year."
+            "excluded. A partnership that ceases passes what is left to its members by value. A discount on the taxpayer's " ++
+            "own debt is deducted as the principal is paid: in full if issued at 97% or more at a yield within 4/3 of the " ++
+            "stipulated interest, otherwise half. Proven: never more than what is left, a fifth in a full year, a discount " ++
+            "deduction never more than what was paid or the discount, and a member's share never more than the whole."
           lean := [``FinancingExpenses.Expense.deduction, ``FinancingExpenses.Expense.schedule, ``FinancingExpenses.Fee.deduction,
-            ``FinancingExpenses.deduction, ``FinancingExpenses.Expense.deduction_le_remaining, ``FinancingExpenses.Expense.full_year] },
+            ``FinancingExpenses.deduction, ``FinancingExpenses.Expense.deduction_le_remaining, ``FinancingExpenses.Expense.full_year,
+            ``FinancingExpenses.Obligation.shallow, ``FinancingExpenses.Obligation.discountPaid,
+            ``FinancingExpenses.Obligation.deduction, ``FinancingExpenses.expenseDeduction, ``FinancingExpenses.memberShare,
+            ``FinancingExpenses.Obligation.deduction_le_paid, ``FinancingExpenses.Obligation.deduction_le_discount,
+            ``FinancingExpenses.ceased_nil, ``FinancingExpenses.memberShare_le] },
         { id := "R76", kind := .law, title := "Work space in the home", citation := "ITA 18(12); 8(13)"
           statement := "A home work space is deductible only if it is the principal place of business (or where an employee " ++
             "principally works), or used exclusively and regularly for meeting clients; then at most the income from the " ++
