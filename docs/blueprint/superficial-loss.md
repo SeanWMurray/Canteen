@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 204 statements:** 185 proven, 16 encoded, 3 not formalized.
+**Status of the 205 statements:** 186 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -204,16 +204,17 @@ graph TD
   n191["R162 · The additional capital gains deduction for 2024"]:::proven
   n192["R163 · Partnership allocations, retired partners and limited partners"]:::proven
   n193["R164 · Intergenerational business transfers"]:::proven
-  n194["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n195["R87 · The student loan interest credit"]:::proven
-  n196["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n197["R35 · An individual's year, to taxable income and tax"]:::proven
-  n198["R48 · The minimum tax"]:::proven
-  n199["R11 · The principal residence exemption"]:::proven
-  n200["R2 · Cost of the substituted property"]:::proven
-  n201["N1 · Inputs decided by other provisions"]:::notFormalized
-  n202["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n203["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n194["R165 · The group ratio"]:::proven
+  n195["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n196["R87 · The student loan interest credit"]:::proven
+  n197["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n198["R35 · An individual's year, to taxable income and tax"]:::proven
+  n199["R48 · The minimum tax"]:::proven
+  n200["R11 · The principal residence exemption"]:::proven
+  n201["R2 · Cost of the substituted property"]:::proven
+  n202["N1 · Inputs decided by other provisions"]:::notFormalized
+  n203["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n204["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -395,59 +396,60 @@ graph TD
   n80 --> n188
   n44 --> n193
   n52 --> n193
-  n44 --> n194
-  n45 --> n194
-  n57 --> n194
-  n60 --> n194
-  n77 --> n194
-  n78 --> n194
-  n80 --> n194
-  n101 --> n194
-  n102 --> n194
-  n103 --> n194
-  n44 --> n197
-  n45 --> n197
-  n53 --> n197
-  n55 --> n197
-  n56 --> n197
-  n58 --> n197
-  n73 --> n197
-  n74 --> n197
-  n75 --> n197
-  n76 --> n197
-  n81 --> n197
-  n82 --> n197
-  n83 --> n197
-  n84 --> n197
-  n85 --> n197
-  n87 --> n197
-  n88 --> n197
-  n89 --> n197
-  n90 --> n197
-  n91 --> n197
-  n92 --> n197
-  n93 --> n197
-  n94 --> n197
-  n97 --> n197
-  n100 --> n197
-  n195 --> n197
-  n196 --> n197
+  n173 --> n194
+  n44 --> n195
+  n45 --> n195
+  n57 --> n195
+  n60 --> n195
+  n77 --> n195
+  n78 --> n195
+  n80 --> n195
+  n101 --> n195
+  n102 --> n195
+  n103 --> n195
+  n44 --> n198
+  n45 --> n198
+  n53 --> n198
+  n55 --> n198
+  n56 --> n198
+  n58 --> n198
+  n73 --> n198
+  n74 --> n198
+  n75 --> n198
+  n76 --> n198
+  n81 --> n198
+  n82 --> n198
+  n83 --> n198
+  n84 --> n198
+  n85 --> n198
+  n87 --> n198
+  n88 --> n198
+  n89 --> n198
+  n90 --> n198
+  n91 --> n198
+  n92 --> n198
+  n93 --> n198
+  n94 --> n198
+  n97 --> n198
+  n100 --> n198
+  n196 --> n198
   n197 --> n198
-  n44 --> n199
-  n50 --> n199
-  n11 --> n200
-  n1 --> n201
-  n5 --> n201
-  n6 --> n201
-  n8 --> n201
-  n37 --> n201
-  n200 --> n201
-  n38 --> n201
-  n30 --> n202
-  n32 --> n203
-  n34 --> n203
-  n39 --> n203
-  n42 --> n203
+  n198 --> n199
+  n44 --> n200
+  n50 --> n200
+  n11 --> n201
+  n1 --> n202
+  n5 --> n202
+  n6 --> n202
+  n8 --> n202
+  n37 --> n202
+  n201 --> n202
+  n38 --> n202
+  n30 --> n203
+  n32 --> n204
+  n34 --> n204
+  n39 --> n204
+  n42 --> n204
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -658,16 +660,17 @@ graph TD
   n191["R162"]:::proven
   n192["R163"]:::proven
   n193["R164"]:::proven
-  n194["R70"]:::proven
-  n195["R87"]:::proven
-  n196["R94"]:::proven
-  n197["R35"]:::proven
-  n198["R48"]:::proven
-  n199["R11"]:::proven
-  n200["R2"]:::proven
-  n201["N1"]:::notFormalized
-  n202["N2"]:::notFormalized
-  n203["N4"]:::notFormalized
+  n194["R165"]:::proven
+  n195["R70"]:::proven
+  n196["R87"]:::proven
+  n197["R94"]:::proven
+  n198["R35"]:::proven
+  n199["R48"]:::proven
+  n200["R11"]:::proven
+  n201["R2"]:::proven
+  n202["N1"]:::notFormalized
+  n203["N2"]:::notFormalized
+  n204["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -929,68 +932,69 @@ graph TD
   n80 -.-> n188
   n52 --> n193
   n44 -.-> n193
-  n44 --> n194
-  n57 --> n194
-  n45 --> n194
-  n101 --> n194
-  n102 --> n194
-  n103 --> n194
-  n78 --> n194
-  n77 --> n194
-  n80 --> n194
-  n60 -.-> n194
-  n93 --> n197
-  n55 --> n197
-  n94 --> n197
-  n81 --> n197
-  n91 --> n197
-  n84 --> n197
-  n58 --> n197
-  n87 --> n197
-  n97 --> n197
-  n196 --> n197
-  n44 --> n197
-  n73 --> n197
-  n56 --> n197
-  n100 --> n197
-  n92 --> n197
-  n85 --> n197
-  n53 --> n197
-  n45 --> n197
-  n89 --> n197
-  n90 --> n197
-  n195 --> n197
-  n82 --> n197
-  n74 --> n197
-  n83 --> n197
-  n76 --> n197
-  n75 --> n197
-  n88 -.-> n197
+  n173 --> n194
+  n44 --> n195
+  n57 --> n195
+  n45 --> n195
+  n101 --> n195
+  n102 --> n195
+  n103 --> n195
+  n78 --> n195
+  n77 --> n195
+  n80 --> n195
+  n60 -.-> n195
+  n93 --> n198
   n55 --> n198
-  n197 --> n198
+  n94 --> n198
   n81 --> n198
   n91 --> n198
   n84 --> n198
   n58 --> n198
   n87 --> n198
+  n97 --> n198
+  n197 --> n198
+  n44 --> n198
   n73 --> n198
-  n45 --> n198
+  n56 --> n198
   n100 --> n198
-  n44 -.-> n199
-  n50 -.-> n199
-  n11 -.-> n200
-  n1 -.-> n201
-  n5 -.-> n201
-  n6 -.-> n201
-  n8 -.-> n201
-  n37 -.-> n201
-  n200 -.-> n201
-  n38 -.-> n201
-  n30 -.-> n202
-  n32 -.-> n203
-  n34 -.-> n203
-  n39 -.-> n203
-  n42 -.-> n203
+  n92 --> n198
+  n85 --> n198
+  n53 --> n198
+  n45 --> n198
+  n89 --> n198
+  n90 --> n198
+  n196 --> n198
+  n82 --> n198
+  n74 --> n198
+  n83 --> n198
+  n76 --> n198
+  n75 --> n198
+  n88 -.-> n198
+  n55 --> n199
+  n198 --> n199
+  n81 --> n199
+  n91 --> n199
+  n84 --> n199
+  n58 --> n199
+  n87 --> n199
+  n73 --> n199
+  n45 --> n199
+  n100 --> n199
+  n44 -.-> n200
+  n50 -.-> n200
+  n11 -.-> n201
+  n1 -.-> n202
+  n5 -.-> n202
+  n6 -.-> n202
+  n8 -.-> n202
+  n37 -.-> n202
+  n201 -.-> n202
+  n38 -.-> n202
+  n30 -.-> n203
+  n32 -.-> n204
+  n34 -.-> n204
+  n39 -.-> n204
+  n42 -.-> n204
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2400,7 +2404,7 @@ An individual's business must end its fiscal period by December 31 unless the in
 
 A corporation that is not an excluded entity (a small CCPC, a group with $1 million or less of net interest expense, or a domestic group) deducts interest and financing expenses only up to 30% of its adjusted taxable income (EBITDA for tax purposes) plus its interest and financing revenues, capacity received from its group, and excess capacity of the three preceding years; the rest is carried forward and deducted in a later year with excess capacity. Proven: never more denied than the expenses, what is allowed and denied add up, an excluded entity is not limited, nothing is denied within capacity, and a small CCPC is excluded.
 
-**Lean:** [`Canteen.ITA.InterestLimitation.excluded`](../../Canteen/ITA/S18/InterestLimitation.lean#L73), [`Canteen.ITA.InterestLimitation.atiRaw`](../../Canteen/ITA/S18/InterestLimitation.lean#L77), [`Canteen.ITA.InterestLimitation.ati`](../../Canteen/ITA/S18/InterestLimitation.lean#L80), [`Canteen.ITA.InterestLimitation.permitted`](../../Canteen/ITA/S18/InterestLimitation.lean#L83), [`Canteen.ITA.InterestLimitation.absorbed`](../../Canteen/ITA/S18/InterestLimitation.lean#L86), [`Canteen.ITA.InterestLimitation.negativeAti`](../../Canteen/ITA/S18/InterestLimitation.lean#L89), [`Canteen.ITA.InterestLimitation.fTerm`](../../Canteen/ITA/S18/InterestLimitation.lean#L92), [`Canteen.ITA.InterestLimitation.carriedDeduction`](../../Canteen/ITA/S18/InterestLimitation.lean#L95), [`Canteen.ITA.InterestLimitation.denied`](../../Canteen/ITA/S18/InterestLimitation.lean#L99), [`Canteen.ITA.InterestLimitation.excessCapacity`](../../Canteen/ITA/S18/InterestLimitation.lean#L103), [`Canteen.ITA.InterestLimitation.cumulativeCapacity`](../../Canteen/ITA/S18/InterestLimitation.lean#L106), [`Canteen.ITA.InterestLimitation.allowed`](../../Canteen/ITA/S18/InterestLimitation.lean#L109), [`Canteen.ITA.InterestLimitation.denied_le`](../../Canteen/ITA/S18/InterestLimitation.lean#L124), [`Canteen.ITA.InterestLimitation.allowed_add`](../../Canteen/ITA/S18/InterestLimitation.lean#L130), [`Canteen.ITA.InterestLimitation.excluded_nil`](../../Canteen/ITA/S18/InterestLimitation.lean#L132), [`Canteen.ITA.InterestLimitation.within_capacity`](../../Canteen/ITA/S18/InterestLimitation.lean#L135), [`Canteen.ITA.InterestLimitation.small_ccpc`](../../Canteen/ITA/S18/InterestLimitation.lean#L141)
+**Lean:** [`Canteen.ITA.InterestLimitation.excluded`](../../Canteen/ITA/S18/InterestLimitation.lean#L76), [`Canteen.ITA.InterestLimitation.atiRaw`](../../Canteen/ITA/S18/InterestLimitation.lean#L80), [`Canteen.ITA.InterestLimitation.ati`](../../Canteen/ITA/S18/InterestLimitation.lean#L83), [`Canteen.ITA.InterestLimitation.permitted`](../../Canteen/ITA/S18/InterestLimitation.lean#L86), [`Canteen.ITA.InterestLimitation.absorbed`](../../Canteen/ITA/S18/InterestLimitation.lean#L91), [`Canteen.ITA.InterestLimitation.negativeAti`](../../Canteen/ITA/S18/InterestLimitation.lean#L94), [`Canteen.ITA.InterestLimitation.fTerm`](../../Canteen/ITA/S18/InterestLimitation.lean#L97), [`Canteen.ITA.InterestLimitation.carriedDeduction`](../../Canteen/ITA/S18/InterestLimitation.lean#L100), [`Canteen.ITA.InterestLimitation.denied`](../../Canteen/ITA/S18/InterestLimitation.lean#L105), [`Canteen.ITA.InterestLimitation.excessCapacity`](../../Canteen/ITA/S18/InterestLimitation.lean#L109), [`Canteen.ITA.InterestLimitation.cumulativeCapacity`](../../Canteen/ITA/S18/InterestLimitation.lean#L113), [`Canteen.ITA.InterestLimitation.allowed`](../../Canteen/ITA/S18/InterestLimitation.lean#L116), [`Canteen.ITA.InterestLimitation.denied_le`](../../Canteen/ITA/S18/InterestLimitation.lean#L131), [`Canteen.ITA.InterestLimitation.allowed_add`](../../Canteen/ITA/S18/InterestLimitation.lean#L137), [`Canteen.ITA.InterestLimitation.excluded_nil`](../../Canteen/ITA/S18/InterestLimitation.lean#L139), [`Canteen.ITA.InterestLimitation.within_capacity`](../../Canteen/ITA/S18/InterestLimitation.lean#L142), [`Canteen.ITA.InterestLimitation.small_ccpc`](../../Canteen/ITA/S18/InterestLimitation.lean#L152)
 
 ### R145. Restricted farm losses
 
@@ -2561,6 +2565,14 @@ A partnership's agreed sharing is replaced by a reasonable one where its princip
 A sale of qualified small business or family farm or fishing corporation shares to a corporation controlled by adult children is at arm's length, outside 84.1(1), where the parent gives up control (for an immediate transfer, in any manner whatever), majority and then common ownership, the children keep control, engagement and the active business for 36 months (or, for a gradual transfer, until the later of 60 months and a final sale within 10 years that leaves at most 50% or 30% of the value), management passes, and all elect. Proven: other shares and minor children never qualify, common shares kept beyond 36 months defeat it, a gradual transfer tests only de jure control, a qualifying transfer leaves no 84.1 dividend and takes the ten-year reserve, which ends after nine years, and the joint liability is at most the tax.
 
 **Lean:** [`Canteen.ITA.IntergenerationalTransfer.qualifies`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L260), [`Canteen.ITA.IntergenerationalTransfer.conditions`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L249), [`Canteen.ITA.IntergenerationalTransfer.deemedShares`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L170), [`Canteen.ITA.IntergenerationalTransfer.toChild`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L280), [`Canteen.ITA.IntergenerationalTransfer.extraReassessmentYears`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L291), [`Canteen.ITA.IntergenerationalTransfer.jointLiability`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L297), [`Canteen.ITA.IntergenerationalTransfer.gradual_de_jure`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L319), [`Canteen.ITA.IntergenerationalTransfer.other_shares`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L323), [`Canteen.ITA.IntergenerationalTransfer.minor_child`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L328), [`Canteen.ITA.IntergenerationalTransfer.kept_common`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L337), [`Canteen.ITA.IntergenerationalTransfer.outside_84_1`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L342), [`Canteen.ITA.IntergenerationalTransfer.ten_year`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L347), [`Canteen.ITA.IntergenerationalTransfer.jointLiability_le`](../../Canteen/ITA/S84_1/IntergenerationalTransfer.lean#L351), [`Canteen.ITA.CapitalGains.reserveLimit_after_nine`](../../Canteen/ITA/S38/CapitalGains.lean#L259)
+
+### R165. The group ratio
+
+**Status:** proven · **Citation:** ITA 18.21; 18.2(1) "excess capacity" (a), 18.2(2) B · **Uses:** R144
+
+A consolidated group's ratio is 1.1 times its net interest expense (less that with specified non-members) over its adjusted net book income (net income, tax, interest and depreciation added back); its Canadian members may jointly elect to allocate, in all, up to the least of the ratio times their adjusted taxable incomes, the group net interest expense, and their adjusted taxable incomes before section 257; each allocation then replaces the fixed-ratio amount, and the member has no excess capacity. Proven: a nil book income gives a nil ratio, an effective election allocates no more than the net interest expense or the incomes, unaudited statements give no election, and interest to a specified non-member is left out.
+
+**Lean:** [`Canteen.ITA.GroupRatio.Statements.netInterestExpense`](../../Canteen/ITA/S18/GroupRatio.lean#L87), [`Canteen.ITA.GroupRatio.Statements.adjustedNetBookIncome`](../../Canteen/ITA/S18/GroupRatio.lean#L102), [`Canteen.ITA.GroupRatio.Statements.times`](../../Canteen/ITA/S18/GroupRatio.lean#L109), [`Canteen.ITA.GroupRatio.Election.limit`](../../Canteen/ITA/S18/GroupRatio.lean#L148), [`Canteen.ITA.GroupRatio.Election.valid`](../../Canteen/ITA/S18/GroupRatio.lean#L153), [`Canteen.ITA.GroupRatio.Election.apply`](../../Canteen/ITA/S18/GroupRatio.lean#L161), [`Canteen.ITA.GroupRatio.nil_book`](../../Canteen/ITA/S18/GroupRatio.lean#L180), [`Canteen.ITA.GroupRatio.total_le_net`](../../Canteen/ITA/S18/GroupRatio.lean#L184), [`Canteen.ITA.GroupRatio.total_le_ati`](../../Canteen/ITA/S18/GroupRatio.lean#L189), [`Canteen.ITA.GroupRatio.unaudited`](../../Canteen/ITA/S18/GroupRatio.lean#L194), [`Canteen.ITA.GroupRatio.non_member`](../../Canteen/ITA/S18/GroupRatio.lean#L198), [`Canteen.ITA.GroupRatio.applied`](../../Canteen/ITA/S18/GroupRatio.lean#L204), [`Canteen.ITA.InterestLimitation.group_no_capacity`](../../Canteen/ITA/S18/InterestLimitation.lean#L148)
 
 ### R70. A corporation's year, to taxable income and tax
 

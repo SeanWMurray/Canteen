@@ -36,7 +36,8 @@ the received capacity of the year. **257** A formula that would be negative is n
 
 The IFE and IFR (each as its A − B), the parts of adjusted taxable income, the earlier years' remaining excess capacity
 and the received capacity are given; the 18.21 group ratio, controlled foreign affiliates and partnerships' shares are
-not computed. Products and proportions are rounded down to the cent.
+not computed here (the group ratio is in `GroupRatio`: where 18.21(2) applies, its allocated amount is 18.2(2)'s B and absorbed
+capacity's, and the excess capacity, and so 111(1)(a.1)'s A, is nil). Products and proportions are rounded down to the cent.
 -/
 
 namespace Canteen.ITA.InterestLimitation
@@ -68,6 +69,8 @@ structure Facts where
   received : Cents := 0
   /-- Restricted interest and financing expenses carried forward from earlier years (111(8)). -/
   restrictedCarried : Cents := 0
+  /-- 18.21(2): the amount allocated to the taxpayer under a group ratio election (`GroupRatio`), if one applies. -/
+  groupRatioAmount : Option Cents := none
   deriving Repr, DecidableEq, Inhabited
 
 /-- "excluded entity". -/
@@ -80,8 +83,10 @@ def atiRaw (f : Facts) : Int := f.taxableIncome + (f.ife + f.addBacks : Nat) - (
 /-- "adjusted taxable income" (257: nil if negative). -/
 def ati (f : Facts) : Cents := (atiRaw f).toNat
 
-/-- B: the ratio times adjusted taxable income. -/
-def permitted (f : Facts) : Cents := f.ratioBp * ati f / 10000
+/-- B: the ratio times adjusted taxable income, or (a) the 18.21(2) amount where the group ratio applies. -/
+def permitted (f : Facts) : Cents := match f.groupRatioAmount with
+  | some a => a
+  | none => f.ratioBp * ati f / 10000
 
 /-- "absorbed capacity": the lesser of the cumulative unused excess capacity of earlier years and IFE − (B + IFR). -/
 def absorbed (f : Facts) : Cents := min f.priorCapacity.sum (f.ife - (permitted f + f.ifr))
@@ -94,14 +99,16 @@ def fTerm (f : Facts) : Cents := f.ifr - f.ratioBp * min (f.ifr - f.ife) (negati
 
 /-- 111(1)(a.1): the restricted amounts of earlier years deducted this year: up to the excess capacity (with no
 111(1)(a.1) deduction) and the received capacity. -/
-def carriedDeduction (f : Facts) : Cents := min f.restrictedCarried ((permitted f + fTerm f - f.ife) + f.received)
+def carriedDeduction (f : Facts) : Cents :=
+  min f.restrictedCarried ((if f.groupRatioAmount.isSome then 0 else permitted f + fTerm f - f.ife) + f.received)
 
 /-- 18.2(2): the IFE denied (with F = A, the proportion applies to the whole IFE). -/
 def denied (f : Facts) : Cents :=
   if excluded f then 0 else f.ife - (permitted f + f.ifr + (f.received - carriedDeduction f) + absorbed f)
 
-/-- "excess capacity": ratio × ATI + F − IFE − the 111(1)(a.1) deduction. -/
-def excessCapacity (f : Facts) : Cents := permitted f + fTerm f - (f.ife + carriedDeduction f)
+/-- "excess capacity": (a) nil where 18.21(2) applies; (b) ratio × ATI + F − IFE − the 111(1)(a.1) deduction. -/
+def excessCapacity (f : Facts) : Cents :=
+  if f.groupRatioAmount.isSome then 0 else permitted f + fTerm f - (f.ife + carriedDeduction f)
 
 /-- "cumulative unused excess capacity". -/
 def cumulativeCapacity (f : Facts) : Cents := excessCapacity f + f.priorCapacity.sum
@@ -137,6 +144,10 @@ theorem within_capacity (f : Facts) (h : f.ife ≤ permitted f + f.ifr) : denied
   unfold denied; split
   · rfl
   · exact Nat.sub_eq_zero_of_le (Nat.le_trans h (Nat.le_trans (Nat.le_add_right _ _) (Nat.le_add_right _ _)))
+
+/-- 18.2(1) "excess capacity" (a): none under a group ratio election. -/
+theorem group_no_capacity (f : Facts) (h : f.groupRatioAmount.isSome = true) : excessCapacity f = 0 := by
+  simp [excessCapacity, h]
 
 /-- A small CCPC is an excluded entity. -/
 theorem small_ccpc (f : Facts) (h : f.smallCcpc = true) : excluded f = true := by simp [excluded, h]

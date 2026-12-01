@@ -163,6 +163,7 @@ import Canteen.ITA.S110_6.DeductionDenials
 import Canteen.ITA.S110_6.Additional2024
 import Canteen.ITA.S96.PartnershipAllocations
 import Canteen.ITA.S84_1.IntergenerationalTransfer
+import Canteen.ITA.S18.GroupRatio
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1875,6 +1876,18 @@ def blueprint : Blueprint where
             ``IntergenerationalTransfer.gradual_de_jure, ``IntergenerationalTransfer.other_shares, ``IntergenerationalTransfer.minor_child,
             ``IntergenerationalTransfer.kept_common, ``IntergenerationalTransfer.outside_84_1, ``IntergenerationalTransfer.ten_year,
             ``IntergenerationalTransfer.jointLiability_le, ``CapitalGains.reserveLimit_after_nine], uses := ["R8", "R18"] },
+        { id := "R165", kind := .law, title := "The group ratio", citation := "ITA 18.21; 18.2(1) \"excess capacity\" (a), 18.2(2) B"
+          statement := "A consolidated group's ratio is 1.1 times its net interest expense (less that with specified " ++
+            "non-members) over its adjusted net book income (net income, tax, interest and depreciation added back); its " ++
+            "Canadian members may jointly elect to allocate, in all, up to the least of the ratio times their adjusted " ++
+            "taxable incomes, the group net interest expense, and their adjusted taxable incomes before section 257; each " ++
+            "allocation then replaces the fixed-ratio amount, and the member has no excess capacity. Proven: a nil book " ++
+            "income gives a nil ratio, an effective election allocates no more than the net interest expense or the " ++
+            "incomes, unaudited statements give no election, and interest to a specified non-member is left out."
+          lean := [``GroupRatio.Statements.netInterestExpense, ``GroupRatio.Statements.adjustedNetBookIncome, ``GroupRatio.Statements.times,
+            ``GroupRatio.Election.limit, ``GroupRatio.Election.valid, ``GroupRatio.Election.apply, ``GroupRatio.nil_book,
+            ``GroupRatio.total_le_net, ``GroupRatio.total_le_ati, ``GroupRatio.unaudited, ``GroupRatio.non_member, ``GroupRatio.applied,
+            ``InterestLimitation.group_no_capacity], uses := ["R144"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

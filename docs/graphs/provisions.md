@@ -178,8 +178,9 @@ flowchart BT
   v169["110.6(2.2), (2.3) the additional 2024 deduction"]:::prov
   v170["103, 96(1.1), (2.4) partnership allocations, retired and limited partners"]:::prov
   v171["84.1(2.3)-(2.32), 40(1.2) intergenerational business transfers"]:::prov
-  v172["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v173["50(2) bad personal-use debts"]:::prov
+  v172["18.21 the EIFEL group ratio"]:::prov
+  v173["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v174["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -293,13 +294,14 @@ flowchart BT
   v41 --> v148
   v17 --> v169
   v27 --> v171
-  v19 --> v172
-  v20 --> v172
-  v32 --> v172
-  v80 --> v172
-  v71 --> v172
-  v81 --> v172
-  v73 --> v172
-  v35 --> v172
+  v151 --> v172
+  v19 --> v173
+  v20 --> v173
+  v32 --> v173
+  v80 --> v173
+  v71 --> v173
+  v81 --> v173
+  v73 --> v173
+  v35 --> v173
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
