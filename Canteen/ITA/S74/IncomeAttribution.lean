@@ -46,8 +46,9 @@ import Canteen.ITA.S74.Attribution
 the property (interest, dividends, rent), not business income, is what is attributed; which
 amounts are income from the property or substituted property, and which fall in the period, are
 given. Income earned on attributed income ("second-generation" income) is not income from the
-property and is left with the recipient. Not encoded: 74.1(1)'s exclusion for pension assignments
-(a fact the caller excludes), 74.3, 74.4 (corporate attribution) and 56(4.1).
+property and is left with the recipient. 74.3 (through a trust) is in `TrustAttribution`, 74.4 in
+`CorporateAttribution`. Not encoded: 74.1(1)'s exclusion for pension assignments (a fact the caller excludes) and
+56(4.1).
 -/
 
 namespace Canteen.ITA.IncomeAttribution

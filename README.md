@@ -199,6 +199,7 @@ Canteen/
     S122_51/MedicalSupplement.lean   122.51: the refundable medical expense supplement
     S64/DisabilitySupports.lean   64: the disability supports deduction
     S118_2/MedicalExpenseList.lean   118.2(2)(a) to (v): the list of medical expenses
+    S74/TrustAttribution.lean   74.3: property lent or transferred to a trust
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

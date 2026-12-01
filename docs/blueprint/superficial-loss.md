@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 173 statements:** 154 proven, 16 encoded, 3 not formalized.
+**Status of the 174 statements:** 155 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -173,16 +173,17 @@ graph TD
   n160["R131 · The refundable medical expense supplement"]:::proven
   n161["R132 · The disability supports deduction"]:::proven
   n162["R133 · What a medical expense is"]:::proven
-  n163["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n164["R87 · The student loan interest credit"]:::proven
-  n165["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n166["R35 · An individual's year, to taxable income and tax"]:::proven
-  n167["R48 · The minimum tax"]:::proven
-  n168["R11 · The principal residence exemption"]:::proven
-  n169["R2 · Cost of the substituted property"]:::proven
-  n170["N1 · Inputs decided by other provisions"]:::notFormalized
-  n171["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n172["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n163["R134 · Property lent or transferred to a trust"]:::proven
+  n164["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n165["R87 · The student loan interest credit"]:::proven
+  n166["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n167["R35 · An individual's year, to taxable income and tax"]:::proven
+  n168["R48 · The minimum tax"]:::proven
+  n169["R11 · The principal residence exemption"]:::proven
+  n170["R2 · Cost of the substituted property"]:::proven
+  n171["N1 · Inputs decided by other provisions"]:::notFormalized
+  n172["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n173["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -353,59 +354,59 @@ graph TD
   n82 --> n160
   n88 --> n160
   n82 --> n162
-  n44 --> n163
-  n45 --> n163
-  n57 --> n163
-  n60 --> n163
-  n77 --> n163
-  n78 --> n163
-  n80 --> n163
-  n101 --> n163
-  n102 --> n163
-  n103 --> n163
-  n44 --> n166
-  n45 --> n166
-  n53 --> n166
-  n55 --> n166
-  n56 --> n166
-  n58 --> n166
-  n73 --> n166
-  n74 --> n166
-  n75 --> n166
-  n76 --> n166
-  n81 --> n166
-  n82 --> n166
-  n83 --> n166
-  n84 --> n166
-  n85 --> n166
-  n87 --> n166
-  n88 --> n166
-  n89 --> n166
-  n90 --> n166
-  n91 --> n166
-  n92 --> n166
-  n93 --> n166
-  n94 --> n166
-  n97 --> n166
-  n100 --> n166
-  n164 --> n166
-  n165 --> n166
+  n44 --> n164
+  n45 --> n164
+  n57 --> n164
+  n60 --> n164
+  n77 --> n164
+  n78 --> n164
+  n80 --> n164
+  n101 --> n164
+  n102 --> n164
+  n103 --> n164
+  n44 --> n167
+  n45 --> n167
+  n53 --> n167
+  n55 --> n167
+  n56 --> n167
+  n58 --> n167
+  n73 --> n167
+  n74 --> n167
+  n75 --> n167
+  n76 --> n167
+  n81 --> n167
+  n82 --> n167
+  n83 --> n167
+  n84 --> n167
+  n85 --> n167
+  n87 --> n167
+  n88 --> n167
+  n89 --> n167
+  n90 --> n167
+  n91 --> n167
+  n92 --> n167
+  n93 --> n167
+  n94 --> n167
+  n97 --> n167
+  n100 --> n167
+  n165 --> n167
   n166 --> n167
-  n44 --> n168
-  n50 --> n168
-  n11 --> n169
-  n1 --> n170
-  n5 --> n170
-  n6 --> n170
-  n8 --> n170
-  n37 --> n170
-  n169 --> n170
-  n38 --> n170
-  n30 --> n171
-  n32 --> n172
-  n34 --> n172
-  n39 --> n172
-  n42 --> n172
+  n167 --> n168
+  n44 --> n169
+  n50 --> n169
+  n11 --> n170
+  n1 --> n171
+  n5 --> n171
+  n6 --> n171
+  n8 --> n171
+  n37 --> n171
+  n170 --> n171
+  n38 --> n171
+  n30 --> n172
+  n32 --> n173
+  n34 --> n173
+  n39 --> n173
+  n42 --> n173
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -585,16 +586,17 @@ graph TD
   n160["R131"]:::proven
   n161["R132"]:::proven
   n162["R133"]:::proven
-  n163["R70"]:::proven
-  n164["R87"]:::proven
-  n165["R94"]:::proven
-  n166["R35"]:::proven
-  n167["R48"]:::proven
-  n168["R11"]:::proven
-  n169["R2"]:::proven
-  n170["N1"]:::notFormalized
-  n171["N2"]:::notFormalized
-  n172["N4"]:::notFormalized
+  n163["R134"]:::proven
+  n164["R70"]:::proven
+  n165["R87"]:::proven
+  n166["R94"]:::proven
+  n167["R35"]:::proven
+  n168["R48"]:::proven
+  n169["R11"]:::proven
+  n170["R2"]:::proven
+  n171["N1"]:::notFormalized
+  n172["N2"]:::notFormalized
+  n173["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -845,68 +847,68 @@ graph TD
   n88 --> n160
   n82 -.-> n160
   n82 -.-> n162
-  n44 --> n163
-  n57 --> n163
-  n45 --> n163
-  n101 --> n163
-  n102 --> n163
-  n103 --> n163
-  n78 --> n163
-  n77 --> n163
-  n80 --> n163
-  n60 -.-> n163
-  n93 --> n166
-  n55 --> n166
-  n94 --> n166
-  n81 --> n166
-  n91 --> n166
-  n84 --> n166
-  n58 --> n166
-  n97 --> n166
-  n165 --> n166
-  n44 --> n166
-  n87 --> n166
-  n73 --> n166
-  n56 --> n166
-  n100 --> n166
-  n92 --> n166
-  n85 --> n166
-  n53 --> n166
-  n45 --> n166
-  n89 --> n166
-  n90 --> n166
-  n164 --> n166
-  n82 --> n166
-  n74 --> n166
-  n83 --> n166
-  n76 --> n166
-  n75 --> n166
-  n88 -.-> n166
+  n44 --> n164
+  n57 --> n164
+  n45 --> n164
+  n101 --> n164
+  n102 --> n164
+  n103 --> n164
+  n78 --> n164
+  n77 --> n164
+  n80 --> n164
+  n60 -.-> n164
+  n93 --> n167
   n55 --> n167
-  n166 --> n167
+  n94 --> n167
   n81 --> n167
   n91 --> n167
   n84 --> n167
   n58 --> n167
+  n97 --> n167
+  n166 --> n167
+  n44 --> n167
   n87 --> n167
   n73 --> n167
-  n45 --> n167
+  n56 --> n167
   n100 --> n167
-  n44 -.-> n168
-  n50 -.-> n168
-  n11 -.-> n169
-  n1 -.-> n170
-  n5 -.-> n170
-  n6 -.-> n170
-  n8 -.-> n170
-  n37 -.-> n170
-  n169 -.-> n170
-  n38 -.-> n170
-  n30 -.-> n171
-  n32 -.-> n172
-  n34 -.-> n172
-  n39 -.-> n172
-  n42 -.-> n172
+  n92 --> n167
+  n85 --> n167
+  n53 --> n167
+  n45 --> n167
+  n89 --> n167
+  n90 --> n167
+  n165 --> n167
+  n82 --> n167
+  n74 --> n167
+  n83 --> n167
+  n76 --> n167
+  n75 --> n167
+  n88 -.-> n167
+  n55 --> n168
+  n167 --> n168
+  n81 --> n168
+  n91 --> n168
+  n84 --> n168
+  n58 --> n168
+  n87 --> n168
+  n73 --> n168
+  n45 --> n168
+  n100 --> n168
+  n44 -.-> n169
+  n50 -.-> n169
+  n11 -.-> n170
+  n1 -.-> n171
+  n5 -.-> n171
+  n6 -.-> n171
+  n8 -.-> n171
+  n37 -.-> n171
+  n170 -.-> n171
+  n38 -.-> n171
+  n30 -.-> n172
+  n32 -.-> n173
+  n34 -.-> n173
+  n39 -.-> n173
+  n42 -.-> n173
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1372,7 +1374,7 @@ A corporation is subject to a loss restriction event when a person or group acqu
 
 Income or loss from property transferred or lent to a spouse or common-law partner (in the period of residence and marriage), or to a minor not at arm's length or a niece or nephew (until the year the minor turns 18), is the individual's and not the recipient's; including a share of the income of other property whose debt the property paid down. Not for a transfer at fair market value (74.5(1)), a loan at the prescribed rate with interest paid on time (74.5(2)), or a period of separation (74.5(3)(a)).
 
-**Lean:** [`Canteen.ITA.IncomeAttribution.applies`](../../Canteen/ITA/S74/IncomeAttribution.lean#L113), [`Canteen.ITA.IncomeAttribution.attributedIncome`](../../Canteen/ITA/S74/IncomeAttribution.lean#L139), [`Canteen.ITA.IncomeAttribution.prescribed_rate_loan`](../../Canteen/ITA/S74/IncomeAttribution.lean#L174), [`Canteen.ITA.IncomeAttribution.adult_by_year_end`](../../Canteen/ITA/S74/IncomeAttribution.lean#L178), [`Canteen.ITA.IncomeAttribution.income_split`](../../Canteen/ITA/S74/IncomeAttribution.lean#L202), [`Canteen.ITA.IncomeAttribution.repayment_share_le`](../../Canteen/ITA/S74/IncomeAttribution.lean#L186)
+**Lean:** [`Canteen.ITA.IncomeAttribution.applies`](../../Canteen/ITA/S74/IncomeAttribution.lean#L114), [`Canteen.ITA.IncomeAttribution.attributedIncome`](../../Canteen/ITA/S74/IncomeAttribution.lean#L140), [`Canteen.ITA.IncomeAttribution.prescribed_rate_loan`](../../Canteen/ITA/S74/IncomeAttribution.lean#L175), [`Canteen.ITA.IncomeAttribution.adult_by_year_end`](../../Canteen/ITA/S74/IncomeAttribution.lean#L179), [`Canteen.ITA.IncomeAttribution.income_split`](../../Canteen/ITA/S74/IncomeAttribution.lean#L203), [`Canteen.ITA.IncomeAttribution.repayment_share_le`](../../Canteen/ITA/S74/IncomeAttribution.lean#L187)
 
 ### R22. Taxable dividends: the gross-up and credit
 
@@ -2229,6 +2231,14 @@ A taxpayer deducts the disability supports paid to work, run a business, study o
 A medical expense is an amount paid for one of the purposes the paragraphs list, where that paragraph's conditions are met: practitioners and hospitals, attendants and nursing homes, devices, drugs, travel, renovations, therapy and the rest. Most count in full; a move counts up to $2,000 for all claimants, an adapted van up to the lesser of $5,000 and 20 percent of its price, a prescribed device up to the prescribed amount, health plan premiums net of any business deduction, and gluten-free food only for its extra cost; attendant care under (b.1) is capped for the year. Proven: never more than was paid, a move within $2,000 less what others claim, a van within $5,000, attendant care within $20,000, and nothing when the conditions are not met.
 
 **Lean:** [`Canteen.ITA.MedicalExpenseList.Kind`](../../Canteen/ITA/S118_2/MedicalExpenseList.lean#L24), [`Canteen.ITA.MedicalExpenseList.Expense.amount`](../../Canteen/ITA/S118_2/MedicalExpenseList.lean#L190), [`Canteen.ITA.MedicalExpenseList.attendantCareTotal`](../../Canteen/ITA/S118_2/MedicalExpenseList.lean#L201), [`Canteen.ITA.MedicalExpenseList.total`](../../Canteen/ITA/S118_2/MedicalExpenseList.lean#L205), [`Canteen.ITA.MedicalExpenseList.excludesDisabilityCredit`](../../Canteen/ITA/S118_2/MedicalExpenseList.lean#L209), [`Canteen.ITA.MedicalExpenseList.amount_le`](../../Canteen/ITA/S118_2/MedicalExpenseList.lean#L225), [`Canteen.ITA.MedicalExpenseList.moving_le`](../../Canteen/ITA/S118_2/MedicalExpenseList.lean#L238), [`Canteen.ITA.MedicalExpenseList.van_le`](../../Canteen/ITA/S118_2/MedicalExpenseList.lean#L245), [`Canteen.ITA.MedicalExpenseList.attendant_le`](../../Canteen/ITA/S118_2/MedicalExpenseList.lean#L252), [`Canteen.ITA.MedicalExpenseList.not_met`](../../Canteen/ITA/S118_2/MedicalExpenseList.lean#L258)
+
+### R134. Property lent or transferred to a trust
+
+**Status:** proven · **Citation:** ITA 74.3
+
+Where an individual lends or transfers property to a trust in which a spouse, or a minor child, niece or nephew, is beneficially interested, the income that person receives from the trust is attributed back up to their share of the trust's income from the property, and the capital gains the trust designates to them up to its net gains from the property. Proven: never more than the person received or was designated, never more than the trust's net gain, and, where all are designated persons throughout, never more in total than the trust's income from the property.
+
+**Lean:** [`Canteen.ITA.TrustAttribution.denominator`](../../Canteen/ITA/S74/TrustAttribution.lean#L49), [`Canteen.ITA.TrustAttribution.income`](../../Canteen/ITA/S74/TrustAttribution.lean#L53), [`Canteen.ITA.TrustAttribution.gain`](../../Canteen/ITA/S74/TrustAttribution.lean#L58), [`Canteen.ITA.TrustAttribution.income_le`](../../Canteen/ITA/S74/TrustAttribution.lean#L70), [`Canteen.ITA.TrustAttribution.gain_le`](../../Canteen/ITA/S74/TrustAttribution.lean#L73), [`Canteen.ITA.TrustAttribution.total_le`](../../Canteen/ITA/S74/TrustAttribution.lean#L102)
 
 ### R70. A corporation's year, to taxable income and tax
 

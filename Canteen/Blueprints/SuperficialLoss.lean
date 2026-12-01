@@ -132,6 +132,7 @@ import Canteen.ITA.S118_2.MedicalExpenseRules
 import Canteen.ITA.S122_51.MedicalSupplement
 import Canteen.ITA.S64.DisabilitySupports
 import Canteen.ITA.S118_2.MedicalExpenseList
+import Canteen.ITA.S74.TrustAttribution
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1488,6 +1489,15 @@ def blueprint : Blueprint where
             ``MedicalExpenseList.moving_le, ``MedicalExpenseList.van_le, ``MedicalExpenseList.attendant_le,
             ``MedicalExpenseList.not_met],
           uses := ["R50"] },
+        { id := "R134", kind := .law, title := "Property lent or transferred to a trust", citation := "ITA 74.3"
+          statement := "Where an individual lends or transfers property to a trust in which a spouse, or a minor child, niece " ++
+            "or nephew, is beneficially interested, the income that person receives from the trust is attributed back up " ++
+            "to their share of the trust's income from the property, and the capital gains the trust designates to them " ++
+            "up to its net gains from the property. Proven: never more than the person received or was designated, never " ++
+            "more than the trust's net gain, and, where all are designated persons throughout, never more in total than " ++
+            "the trust's income from the property."
+          lean := [``TrustAttribution.denominator, ``TrustAttribution.income, ``TrustAttribution.gain,
+            ``TrustAttribution.income_le, ``TrustAttribution.gain_le, ``TrustAttribution.total_le] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
