@@ -1034,6 +1034,7 @@ flowchart TD
   C1["<b>(a)</b> Each share was an eligible small business<br/>corporation share of the individual<br/>[ITA 44.1(1)(a)]"]:::fact
   C2["<b>(b)</b> Throughout the individual's ownership, it<br/>was a share of an active business<br/>corporation<br/><i>judgment call: judgment calls computed from the facts</i><br/>[ITA 44.1(1)(b)]"]:::judgment
   C3["<b>(c)</b> The individual owned it throughout the 185<br/>days before the disposition<br/>[ITA 44.1(1)(c)]"]:::fact
+  C4["<b>(9)</b> The active business was carried on primarily<br/>in Canada for long enough (44.1(9))<br/>[ITA 44.1(1)(9)]"]:::fact
   Y(["#quot;qualifying disposition#quot; (44.1(1)) applies"]):::yes
   N(["#quot;qualifying disposition#quot; (44.1(1)) does not apply"]):::no
   S --> C0
@@ -1043,8 +1044,10 @@ flowchart TD
   C1 -->|not met| N
   C2 -->|met| C3
   C2 -->|not met| N
-  C3 -->|met| Y
+  C3 -->|met| C4
   C3 -->|not met| N
+  C4 -->|met| Y
+  C4 -->|not met| N
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
   classDef judgment fill:#ffe0b2,stroke:#ef6c00,color:#e65100
   classDef rule fill:#bbdefb,stroke:#1565c0,color:#0d47a1

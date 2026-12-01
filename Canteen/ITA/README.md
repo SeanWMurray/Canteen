@@ -68,7 +68,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S118_2/MedicalExpenses.lean`: subsection 118.2(1)
 - `S118_3/Disability.lean`: subsections 118.3(1) to (3)
 - `S56/Support.lean`: paragraphs 56(1)(b) and 60(b), and the 56.1(4) definitions
-- `S44_1/SmallBusinessRollover.lean`: six 44.1(1) definitions and subsection 44.1(2)
+- `S44_1/SmallBusinessRollover.lean`: section 44.1 (six 44.1(1) definitions, and subsections (2) to (12))
 - `S46/PersonalUse.lean`: subsections 46(1) to (5)
 - `S110_1/CorporateDonations.lean`: paragraphs 110.1(1)(a), (c) and (d), and subsections 110.1(1.1) and (1.2)
 - `S111/NonCapitalLoss.lean`: paragraph 111(1)(a), subsection 111(3), and the 111(8) definition "non-capital loss"

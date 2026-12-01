@@ -836,13 +836,19 @@ def blueprint : Blueprint where
             "for in full, and a dividend is never also a 15(1) benefit."
           lean := [``ShareholderBenefit.applies, ``ShareholderBenefit.inclusion, ``ShareholderBenefit.paid_in_full,
             ``ShareholderBenefit.not_dividend] },
-        { id := "R66", kind := .law, title := "The small business investment rollover", citation := "ITA 44.1(1), (2)"
+        { id := "R66", kind := .law, title := "The small business investment rollover", citation := "ITA 44.1"
           statement := "An individual's gain on eligible small business corporation shares, of an active business corporation " ++
             "throughout and held 185 days, is deferred in the proportion of the proceeds reinvested in replacement shares " ++
-            "in the year or the next, whose cost is reduced by the deferral. Proven: never more than the gain, and all of it " ++
-            "when all the proceeds are reinvested."
+            "in the year or the next, whose cost is reduced by the deferral. A holding carries over on a spouse's or " ++
+            "parent's death, a relationship breakdown, or a share exchange; the business must be primarily in Canada; " ++
+            "professional, financial and real property corporations are excluded; and a series to multiply deferrals " ++
+            "gets none. Proven: never more than the gain, all of it when all the proceeds are reinvested, nothing under " ++
+            "the anti-avoidance rule or for an excluded corporation, and the 60-month deeming ends."
           lean := [``SmallBusinessRollover.qualifying, ``SmallBusinessRollover.permittedDeferral, ``SmallBusinessRollover.acbReduction,
-            ``SmallBusinessRollover.deferral_le, ``SmallBusinessRollover.full_reinvestment] },
+            ``SmallBusinessRollover.deferral_le, ``SmallBusinessRollover.full_reinvestment, ``SmallBusinessRollover.acquiredAt,
+            ``SmallBusinessRollover.deemedActive, ``SmallBusinessRollover.ownedDays, ``SmallBusinessRollover.primarilyInCanada,
+            ``SmallBusinessRollover.replacementTCP, ``SmallBusinessRollover.anti_avoidance, ``SmallBusinessRollover.excluded_corp,
+            ``SmallBusinessRollover.tcp_expires] },
         { id := "R67", kind := .law, title := "Personal-use property: the $1,000 rule", citation := "ITA 46(1)-(5)"
           statement := "On a disposition of personal-use property, its cost and the proceeds are each at least $1,000 (a part " ++
             "takes its share of the $1,000), and properties ordinarily sold as a set, sold piecemeal to one buyer or group, " ++
