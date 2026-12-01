@@ -130,6 +130,7 @@ import Canteen.ITA.S118_1.ReturnedProperty
 import Canteen.ITA.S118_1.GiftRules
 import Canteen.ITA.S118_2.MedicalExpenseRules
 import Canteen.ITA.S122_51.MedicalSupplement
+import Canteen.ITA.S64.DisabilitySupports
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1399,6 +1400,13 @@ def blueprint : Blueprint where
             ``MedicalSupplement.eligible, ``MedicalSupplement.paraA, ``MedicalSupplement.paraB, ``MedicalSupplement.supplement,
             ``MedicalSupplement.amounts, ``MedicalSupplement.supplement_le, ``MedicalSupplement.below_threshold],
           uses := ["R50", "R56"] },
+        { id := "R132", kind := .law, title := "The disability supports deduction", citation := "ITA 64"
+          statement := "A taxpayer deducts the disability supports paid to work, run a business, study or do research (less " ++
+            "assistance), up to earned income plus, for a student, the least of $15,000, $375 a week of attendance and the " ++
+            "rest of income. Proven: never more than the supports net of assistance, nor (not a student) than earned income, " ++
+            "and the student allowance never over $15,000."
+          lean := [``DisabilitySupports.studentAmount, ``DisabilitySupports.cap, ``DisabilitySupports.deduction,
+            ``DisabilitySupports.deduction_le_net, ``DisabilitySupports.not_student, ``DisabilitySupports.student_le] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

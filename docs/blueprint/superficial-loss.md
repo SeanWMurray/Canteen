@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 171 statements:** 152 proven, 16 encoded, 3 not formalized.
+**Status of the 172 statements:** 153 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -171,16 +171,17 @@ graph TD
   n158["R129 · Partnership gifts, commuters, certified values, ecological servitudes"]:::proven
   n159["R130 · Medical expenses: attendant care, travel and reimbursements"]:::proven
   n160["R131 · The refundable medical expense supplement"]:::proven
-  n161["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n162["R87 · The student loan interest credit"]:::proven
-  n163["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n164["R35 · An individual's year, to taxable income and tax"]:::proven
-  n165["R48 · The minimum tax"]:::proven
-  n166["R11 · The principal residence exemption"]:::proven
-  n167["R2 · Cost of the substituted property"]:::proven
-  n168["N1 · Inputs decided by other provisions"]:::notFormalized
-  n169["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n170["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n161["R132 · The disability supports deduction"]:::proven
+  n162["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n163["R87 · The student loan interest credit"]:::proven
+  n164["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n165["R35 · An individual's year, to taxable income and tax"]:::proven
+  n166["R48 · The minimum tax"]:::proven
+  n167["R11 · The principal residence exemption"]:::proven
+  n168["R2 · Cost of the substituted property"]:::proven
+  n169["N1 · Inputs decided by other provisions"]:::notFormalized
+  n170["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n171["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -350,59 +351,59 @@ graph TD
   n82 --> n159
   n82 --> n160
   n88 --> n160
-  n44 --> n161
-  n45 --> n161
-  n57 --> n161
-  n60 --> n161
-  n77 --> n161
-  n78 --> n161
-  n80 --> n161
-  n101 --> n161
-  n102 --> n161
-  n103 --> n161
-  n44 --> n164
-  n45 --> n164
-  n53 --> n164
-  n55 --> n164
-  n56 --> n164
-  n58 --> n164
-  n73 --> n164
-  n74 --> n164
-  n75 --> n164
-  n76 --> n164
-  n81 --> n164
-  n82 --> n164
-  n83 --> n164
-  n84 --> n164
-  n85 --> n164
-  n87 --> n164
-  n88 --> n164
-  n89 --> n164
-  n90 --> n164
-  n91 --> n164
-  n92 --> n164
-  n93 --> n164
-  n94 --> n164
-  n97 --> n164
-  n100 --> n164
-  n162 --> n164
-  n163 --> n164
+  n44 --> n162
+  n45 --> n162
+  n57 --> n162
+  n60 --> n162
+  n77 --> n162
+  n78 --> n162
+  n80 --> n162
+  n101 --> n162
+  n102 --> n162
+  n103 --> n162
+  n44 --> n165
+  n45 --> n165
+  n53 --> n165
+  n55 --> n165
+  n56 --> n165
+  n58 --> n165
+  n73 --> n165
+  n74 --> n165
+  n75 --> n165
+  n76 --> n165
+  n81 --> n165
+  n82 --> n165
+  n83 --> n165
+  n84 --> n165
+  n85 --> n165
+  n87 --> n165
+  n88 --> n165
+  n89 --> n165
+  n90 --> n165
+  n91 --> n165
+  n92 --> n165
+  n93 --> n165
+  n94 --> n165
+  n97 --> n165
+  n100 --> n165
+  n163 --> n165
   n164 --> n165
-  n44 --> n166
-  n50 --> n166
-  n11 --> n167
-  n1 --> n168
-  n5 --> n168
-  n6 --> n168
-  n8 --> n168
-  n37 --> n168
-  n167 --> n168
-  n38 --> n168
-  n30 --> n169
-  n32 --> n170
-  n34 --> n170
-  n39 --> n170
-  n42 --> n170
+  n165 --> n166
+  n44 --> n167
+  n50 --> n167
+  n11 --> n168
+  n1 --> n169
+  n5 --> n169
+  n6 --> n169
+  n8 --> n169
+  n37 --> n169
+  n168 --> n169
+  n38 --> n169
+  n30 --> n170
+  n32 --> n171
+  n34 --> n171
+  n39 --> n171
+  n42 --> n171
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -580,16 +581,17 @@ graph TD
   n158["R129"]:::proven
   n159["R130"]:::proven
   n160["R131"]:::proven
-  n161["R70"]:::proven
-  n162["R87"]:::proven
-  n163["R94"]:::proven
-  n164["R35"]:::proven
-  n165["R48"]:::proven
-  n166["R11"]:::proven
-  n167["R2"]:::proven
-  n168["N1"]:::notFormalized
-  n169["N2"]:::notFormalized
-  n170["N4"]:::notFormalized
+  n161["R132"]:::proven
+  n162["R70"]:::proven
+  n163["R87"]:::proven
+  n164["R94"]:::proven
+  n165["R35"]:::proven
+  n166["R48"]:::proven
+  n167["R11"]:::proven
+  n168["R2"]:::proven
+  n169["N1"]:::notFormalized
+  n170["N2"]:::notFormalized
+  n171["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -839,68 +841,68 @@ graph TD
   n82 -.-> n159
   n88 --> n160
   n82 -.-> n160
-  n44 --> n161
-  n57 --> n161
-  n45 --> n161
-  n101 --> n161
-  n102 --> n161
-  n103 --> n161
-  n78 --> n161
-  n77 --> n161
-  n80 --> n161
-  n60 -.-> n161
-  n93 --> n164
-  n55 --> n164
-  n94 --> n164
-  n81 --> n164
-  n91 --> n164
-  n84 --> n164
-  n58 --> n164
-  n97 --> n164
-  n163 --> n164
-  n44 --> n164
-  n87 --> n164
-  n73 --> n164
-  n56 --> n164
-  n100 --> n164
-  n92 --> n164
-  n85 --> n164
-  n45 --> n164
-  n53 --> n164
-  n89 --> n164
-  n90 --> n164
-  n162 --> n164
-  n82 --> n164
-  n74 --> n164
-  n83 --> n164
-  n76 --> n164
-  n75 --> n164
-  n88 -.-> n164
+  n44 --> n162
+  n57 --> n162
+  n45 --> n162
+  n101 --> n162
+  n102 --> n162
+  n103 --> n162
+  n78 --> n162
+  n77 --> n162
+  n80 --> n162
+  n60 -.-> n162
+  n93 --> n165
   n55 --> n165
-  n164 --> n165
+  n94 --> n165
   n81 --> n165
   n91 --> n165
   n84 --> n165
   n58 --> n165
-  n45 --> n165
+  n97 --> n165
+  n164 --> n165
+  n44 --> n165
   n87 --> n165
   n73 --> n165
+  n56 --> n165
   n100 --> n165
-  n44 -.-> n166
-  n50 -.-> n166
-  n11 -.-> n167
-  n1 -.-> n168
-  n5 -.-> n168
-  n6 -.-> n168
-  n8 -.-> n168
-  n37 -.-> n168
-  n167 -.-> n168
-  n38 -.-> n168
-  n30 -.-> n169
-  n32 -.-> n170
-  n34 -.-> n170
-  n39 -.-> n170
-  n42 -.-> n170
+  n92 --> n165
+  n85 --> n165
+  n45 --> n165
+  n53 --> n165
+  n89 --> n165
+  n90 --> n165
+  n163 --> n165
+  n82 --> n165
+  n74 --> n165
+  n83 --> n165
+  n76 --> n165
+  n75 --> n165
+  n88 -.-> n165
+  n55 --> n166
+  n165 --> n166
+  n81 --> n166
+  n91 --> n166
+  n84 --> n166
+  n58 --> n166
+  n45 --> n166
+  n87 --> n166
+  n73 --> n166
+  n100 --> n166
+  n44 -.-> n167
+  n50 -.-> n167
+  n11 -.-> n168
+  n1 -.-> n169
+  n5 -.-> n169
+  n6 -.-> n169
+  n8 -.-> n169
+  n37 -.-> n169
+  n168 -.-> n169
+  n38 -.-> n169
+  n30 -.-> n170
+  n32 -.-> n171
+  n34 -.-> n171
+  n39 -.-> n171
+  n42 -.-> n171
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1582,7 +1584,7 @@ Interest under a legal obligation on money borrowed and used for the purpose of 
 
 14% of medical expenses for the individual, spouse and minor children over the lesser of $2,834 (2025) and 3% of income, plus each other dependant's over the lesser of $2,834 and 3% of the dependant's income; only receipted expenses, paid in a 12-month period ending in the year, not claimed elsewhere. Proven: nothing below the floor.
 
-**Lean:** [`Canteen.ITA.MedicalExpenses.amount`](../../Canteen/ITA/S118_2/MedicalExpenses.lean#L81), [`Canteen.ITA.MedicalExpenses.credit`](../../Canteen/ITA/S118_2/MedicalExpenses.lean#L84), [`Canteen.ITA.MedicalExpenses.reduction_le`](../../Canteen/ITA/S118_2/MedicalExpenses.lean#L98), [`Canteen.ITA.MedicalExpenses.below_floor`](../../Canteen/ITA/S118_2/MedicalExpenses.lean#L101)
+**Lean:** [`Canteen.ITA.MedicalExpenses.amount`](../../Canteen/ITA/S118_2/MedicalExpenses.lean#L80), [`Canteen.ITA.MedicalExpenses.credit`](../../Canteen/ITA/S118_2/MedicalExpenses.lean#L83), [`Canteen.ITA.MedicalExpenses.reduction_le`](../../Canteen/ITA/S118_2/MedicalExpenses.lean#L97), [`Canteen.ITA.MedicalExpenses.below_floor`](../../Canteen/ITA/S118_2/MedicalExpenses.lean#L100)
 
 ### R51. The disability tax credit
 
@@ -2207,6 +2209,14 @@ Attendant care for a patient eligible for the disability credit counts up to $10
 A resident individual 18 or over with enough earned income is paid the lesser of the maximum and a quarter of the medical expenses claimed (and of the section 64 deduction), less 5 percent of family adjusted income over the threshold; the three amounts are indexed. Proven: the 2024 and 2025 indexed amounts, never more than the maximum, and the full amount at or below the threshold.
 
 **Lean:** [`Canteen.ITA.MedicalSupplement.maximum`](../../Canteen/ITA/S122_51/MedicalSupplement.lean#L28), [`Canteen.ITA.MedicalSupplement.threshold`](../../Canteen/ITA/S122_51/MedicalSupplement.lean#L29), [`Canteen.ITA.MedicalSupplement.minimumIncome`](../../Canteen/ITA/S122_51/MedicalSupplement.lean#L30), [`Canteen.ITA.MedicalSupplement.eligible`](../../Canteen/ITA/S122_51/MedicalSupplement.lean#L46), [`Canteen.ITA.MedicalSupplement.paraA`](../../Canteen/ITA/S122_51/MedicalSupplement.lean#L51), [`Canteen.ITA.MedicalSupplement.paraB`](../../Canteen/ITA/S122_51/MedicalSupplement.lean#L55), [`Canteen.ITA.MedicalSupplement.supplement`](../../Canteen/ITA/S122_51/MedicalSupplement.lean#L58), [`Canteen.ITA.MedicalSupplement.amounts`](../../Canteen/ITA/S122_51/MedicalSupplement.lean#L71), [`Canteen.ITA.MedicalSupplement.supplement_le`](../../Canteen/ITA/S122_51/MedicalSupplement.lean#L76), [`Canteen.ITA.MedicalSupplement.below_threshold`](../../Canteen/ITA/S122_51/MedicalSupplement.lean#L82)
+
+### R132. The disability supports deduction
+
+**Status:** proven · **Citation:** ITA 64
+
+A taxpayer deducts the disability supports paid to work, run a business, study or do research (less assistance), up to earned income plus, for a student, the least of $15,000, $375 a week of attendance and the rest of income. Proven: never more than the supports net of assistance, nor (not a student) than earned income, and the student allowance never over $15,000.
+
+**Lean:** [`Canteen.ITA.DisabilitySupports.studentAmount`](../../Canteen/ITA/S64/DisabilitySupports.lean#L37), [`Canteen.ITA.DisabilitySupports.cap`](../../Canteen/ITA/S64/DisabilitySupports.lean#L41), [`Canteen.ITA.DisabilitySupports.deduction`](../../Canteen/ITA/S64/DisabilitySupports.lean#L44), [`Canteen.ITA.DisabilitySupports.deduction_le_net`](../../Canteen/ITA/S64/DisabilitySupports.lean#L54), [`Canteen.ITA.DisabilitySupports.not_student`](../../Canteen/ITA/S64/DisabilitySupports.lean#L57), [`Canteen.ITA.DisabilitySupports.student_le`](../../Canteen/ITA/S64/DisabilitySupports.lean#L62)
 
 ### R70. A corporation's year, to taxable income and tax
 

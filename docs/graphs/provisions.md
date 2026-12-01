@@ -145,8 +145,9 @@ flowchart BT
   v136["118.1(8)-(12), (17) partnership gifts, commuters, certified values"]:::prov
   v137["118.2(2)(b.1), (g), (h), (3), (4) attendant care, travel, reimbursements"]:::prov
   v138["122.51 the refundable medical expense supplement"]:::prov
-  v139["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v140["50(2) bad personal-use debts"]:::prov
+  v139["64 the disability supports deduction"]:::prov
+  v140["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v141["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -255,13 +256,13 @@ flowchart BT
   v35 --> v121
   v61 --> v124
   v57 --> v126
-  v19 --> v139
-  v20 --> v139
-  v32 --> v139
-  v80 --> v139
-  v71 --> v139
-  v81 --> v139
-  v73 --> v139
-  v35 --> v139
+  v19 --> v140
+  v20 --> v140
+  v32 --> v140
+  v80 --> v140
+  v71 --> v140
+  v81 --> v140
+  v73 --> v140
+  v35 --> v140
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
