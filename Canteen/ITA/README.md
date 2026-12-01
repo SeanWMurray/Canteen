@@ -40,7 +40,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S89/CapitalDividendAccount.lean`: subsection 83(2) and 89(1) "capital dividend account"
 - `S83/CapitalDividendRules.lean`: subsections 83(2.1) to (4)
 - `S184/ExcessiveElection.lean`: subsections 184(2) to (5)
-- `S86/ShareExchange.lean`: subsections 86(1) to (3)
+- `S86/ShareExchange.lean`: subsections 86(1) to (4)
 - `S44/ReplacementProperty.lean`: subsections 44(1), (1.1) and (7)
 - `S47/IdenticalProperties.lean`: subsections 47(1) to (3)
 - `S186/Connected.lean`: subsections 186(2), (4) and (7)

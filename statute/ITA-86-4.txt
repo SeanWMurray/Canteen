@@ -1,0 +1,7 @@
+Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), subsection 86(4)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+86(4) Where a taxpayer has disposed of old shares in circumstances described in subsection 86(1),(a)there shall be deducted after the disposition in computing the adjusted cost base to the taxpayer of each new share the amount determined by the formulaA × B/CwhereAis the amount, if any, by which(i)the total of all amounts deducted under paragraph 53(2)(g.1) in computing the adjusted cost base to the taxpayer of the old shares immediately before the dispositionexceeds(ii)the amount that would be the taxpayer’s capital gain for the taxation year that includes the time of the disposition from the disposition of the old shares if paragraph 40(1)(a) were read without reference to subparagraph (iii) of that paragraph,Bis the fair market value of the new share at the time it was acquired by the taxpayer in consideration for the disposition of the old shares, andCis the total of all amounts each of which is the fair market value of a new share at the time it was acquired by the taxpayer in consideration for the disposition of the old shares; and(b)the amount determined under paragraph 86(4)(a) in respect of the acquisition shall be added in computing the adjusted cost base to the taxpayer of the new share after the disposition.

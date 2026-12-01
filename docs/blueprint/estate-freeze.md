@@ -141,7 +141,7 @@ flowchart LR
 
 In a reorganization of capital, old shares exchanged for new shares go at their cost; a benefit to a related person is taxed.
 
-**Lean:** [`Canteen.ITA.ShareExchange.applies`](../../Canteen/ITA/S86/ShareExchange.lean#L73), [`Canteen.ITA.ShareExchange.proceeds`](../../Canteen/ITA/S86/ShareExchange.lean#L110), [`Canteen.ITA.ShareExchange.newCost`](../../Canteen/ITA/S86/ShareExchange.lean#L104), [`Canteen.ITA.ShareExchange.excess`](../../Canteen/ITA/S86/ShareExchange.lean#L93)
+**Lean:** [`Canteen.ITA.ShareExchange.applies`](../../Canteen/ITA/S86/ShareExchange.lean#L84), [`Canteen.ITA.ShareExchange.proceeds`](../../Canteen/ITA/S86/ShareExchange.lean#L121), [`Canteen.ITA.ShareExchange.newCost`](../../Canteen/ITA/S86/ShareExchange.lean#L115), [`Canteen.ITA.ShareExchange.excess`](../../Canteen/ITA/S86/ShareExchange.lean#L104)
 
 ### L2. Corporate attribution
 

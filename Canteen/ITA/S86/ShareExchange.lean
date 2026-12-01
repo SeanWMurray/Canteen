@@ -1,9 +1,9 @@
 import Canteen.ITA.S85.TransferToCorporation
 
 /-!
-# Subsections 86(1) to (3): exchange of shares in a reorganization of capital
+# Section 86: exchange of shares in a reorganization of capital
 
-*Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-86-1-3.txt`):
+*Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-86-1-3.txt` and `statute/ITA-86-4.txt`):
 
 > (1) Where … in the course of a reorganization of the capital of a corporation, a taxpayer has
 > disposed of capital property that was all the shares of any particular class of the capital
@@ -35,12 +35,23 @@ import Canteen.ITA.S85.TransferToCorporation
 > by which the paid-up capital in respect of the old shares exceeds the fair market value of the
 > [non-share consideration] …, and C is the increase for the particular class …
 >
+> (b) there shall be added an amount equal to the lesser of (i) the amount, if any, by which (A) the total of all amounts
+> deemed by subsection 84(3), 84(4) or 84(4.1) to be a dividend on shares of that class paid by the corporation before
+> the particular time exceeds (B) the total that would be determined under clause 86(2.1)(b)(i)(A) if this Act were read
+> without reference to paragraph 86(2.1)(a), and (ii) the total of all amounts required by paragraph 86(2.1)(a) to be
+> deducted in respect of that particular class of shares before the particular time.
+>
 > (3) Subsections 86(1) and 86(2) do not apply in any case where subsection 85(1) or 85(2) applies.
+
+**86(4)** after an exchange under 86(1), A × B / C is deducted from each new share's adjusted cost base, A the 53(2)(g.1)
+amounts deducted from the old shares' adjusted cost base over the capital gain on them (without a 40(1)(a)(iii)
+reserve), B the new share's value when acquired and C all the new shares' value; (b) and the same amount is added back.
 
 Whether there is a reorganization of capital is a fact; whether part of an excess is a benefit to a
 related person is a fact or a judgment call. Proportions are rounded down to the cent. An 84(3)
 dividend on the old shares (where the boot exceeds their paid-up capital) is for `Redemption`.
-Not encoded: 86(2.1)(b), and 86(4) (shares of a foreign affiliate).
+For 86(2.1)(b), the dividends deemed by 84(3), (4) and (4.1) on the class, and what they would have been without
+(2.1)(a), are given. (a) and (b) of 86(4) cancel in the adjusted cost base; they are encoded to show it.
 -/
 
 namespace Canteen.ITA.ShareExchange
@@ -123,6 +134,24 @@ def pucReduction (f : Facts) (s : ShareClass) : Cents :=
   if pucA f = 0 then 0 else (pucA f - pucB f) * s.paidUpCapitalIncrease / pucA f
 def paidUpCapital (f : Facts) (s : ShareClass) : Cents := s.paidUpCapitalIncrease - pucReduction f s
 
+/-- 86(2.1)(b): the paid-up capital added back for a class: the lesser of the dividends deemed by 84(3), (4) and (4.1)
+beyond those that would have been deemed without (2.1)(a), and what (2.1)(a) deducted. -/
+def pucAddBack (f : Facts) (s : ShareClass) (deemed deemedWithoutReduction : Cents) : Cents :=
+  min (deemed - deemedWithoutReduction) (pucReduction f s)
+
+/-- 86(2.1): a class's paid-up capital, with (b)'s addition. -/
+def paidUpCapitalAfter (f : Facts) (s : ShareClass) (deemed deemedWithoutReduction : Cents) : Cents :=
+  paidUpCapital f s + pucAddBack f s deemed deemedWithoutReduction
+
+/-- 86(4) A: the 53(2)(g.1) amounts deducted from the old shares, over the capital gain on them (without a reserve). -/
+def g1Excess (f : Facts) (g1 : Cents) : Cents := g1 - (disposition f).excess
+
+/-- 86(4)(a): the deduction from a new share of value `v`: A × B / C. -/
+def g1Deduction (f : Facts) (g1 v : Cents) : Cents := if newTotal f = 0 then 0 else g1Excess f g1 * v / newTotal f
+
+/-- 86(4)(a), (b): a new share's adjusted cost base after the deduction and the addition. -/
+def afterG1 (f : Facts) (acb g1 v : Cents) : Cents := acb - g1Deduction f g1 v + g1Deduction f g1 v
+
 /-- The judgment calls the result rests on: 86(2)'s, where there is an excess. -/
 def judgments (f : Facts) : List String := if applies.holds f && 0 < excess f then f.benefit.judgments else []
 
@@ -176,5 +205,22 @@ theorem benefit_taxed (f : Facts) (h : benefitConferred f = true) :
 /-- 86(3): never where 85(1) applies. -/
 theorem not_with_85 (f : Facts) (h : f.section85Applies = true) : applies.holds f = false := by
   simp [applies, h]
+
+/-- 86(2.1)(a): the reduction is never more than the class's increase. -/
+theorem pucReduction_le (f : Facts) (s : ShareClass) : pucReduction f s ≤ s.paidUpCapitalIncrease := by
+  unfold pucReduction; split
+  · exact Nat.zero_le _
+  · exact Nat.div_le_of_le_mul (Nat.mul_le_mul_right _ (Nat.sub_le _ _))
+
+private theorem sub_add_min (i r x : Nat) (h : r ≤ i) : i - r + min x r ≤ i := by omega
+
+/-- 86(2.1)(b): never more paid-up capital than the increase without (a). -/
+theorem paidUpCapitalAfter_le (f : Facts) (s : ShareClass) (d w : Cents) :
+    paidUpCapitalAfter f s d w ≤ s.paidUpCapitalIncrease :=
+  sub_add_min _ _ _ (pucReduction_le f s)
+
+/-- 86(4)(a), (b): the deduction and the addition cancel. -/
+theorem g1_cancel (f : Facts) (acb g1 v : Cents) (h : g1Deduction f g1 v ≤ acb) : afterG1 f acb g1 v = acb :=
+  Nat.sub_add_cancel h
 
 end Canteen.ITA.ShareExchange

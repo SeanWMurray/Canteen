@@ -122,7 +122,7 @@ Canteen/
     S89/CapitalDividendAccount.lean   83(2), 89(1): the capital dividend account, and capital dividends
     S83/CapitalDividendRules.lean   83(2.1) to (4): capital dividends on shares bought for them, and late elections
     S184/ExcessiveElection.lean   184(2) to (5): Part III tax on an excessive capital dividend election
-    S86/ShareExchange.lean     86(1) to (3): share exchanges in a reorganization, estate freezes
+    S86/ShareExchange.lean     86: share exchanges in a reorganization, estate freezes
     S88/WindingUp.lean         88(1): winding up a subsidiary into its parent, and the bump
     S87/Amalgamation.lean      87(1), (2)(e), (4): amalgamations, and the shareholder rollover
     S87/AmalgamationContinuity.lean   87(2), (2.1), (2.11), (11): what an amalgamated corporation inherits

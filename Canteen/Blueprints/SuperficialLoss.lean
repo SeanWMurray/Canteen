@@ -507,13 +507,18 @@ def blueprint : Blueprint where
             "one ordinary gain puts exactly its untaxed half in it."
           lean := [``CapitalDividendAccount.account, ``CapitalDividendAccount.capitalDividend,
             ``CapitalDividendAccount.capitalDividend_le_account, ``CapitalDividendAccount.untaxed_half], uses := ["R8"] },
-        { id := "R27", kind := .law, title := "Share exchanges in a reorganization of capital", citation := "ITA 86(1)–(3)"
+        { id := "R27", kind := .law, title := "Share exchanges in a reorganization of capital", citation := "ITA 86(1)–(4)"
           statement := "All of a taxpayer's shares of a class exchanged in a reorganization of capital for other shares (and " ++
             "boot) are disposed of for the cost of what is received: the boot at its value, the new shares at the old cost less " ++
             "the boot. If the old shares are worth more than what is received and the excess benefits a related person, the " ++
-            "proceeds include it and no loss is allowed (86(2)). Proven: an estate freeze has no gain."
+            "proceeds include it and no loss is allowed (86(2)). The new shares' paid-up capital is ground down, and added back " ++
+            "as later deemed dividends make up the grind. Proven: an estate freeze has no gain, the paid-up capital never " ++
+            "exceeds the increase, and the 86(4) deduction and addition cancel."
           lean := [``ShareExchange.applies, ``ShareExchange.proceeds, ``ShareExchange.newCost, ``ShareExchange.freeze_no_gain,
-            ``ShareExchange.benefit_taxed, ``ShareExchange.not_with_85], uses := ["R8", "R17"] },
+            ``ShareExchange.benefit_taxed, ``ShareExchange.not_with_85, ``ShareExchange.pucAddBack,
+            ``ShareExchange.paidUpCapitalAfter, ``ShareExchange.g1Excess, ``ShareExchange.g1Deduction, ``ShareExchange.afterG1,
+            ``ShareExchange.pucReduction_le, ``ShareExchange.paidUpCapitalAfter_le, ``ShareExchange.g1_cancel],
+          uses := ["R8", "R17"] },
         { id := "R28", kind := .law, title := "Replacement property", citation := "ITA 44(1), (1.1), (7)"
           statement := "Where property (not a share) is expropriated, destroyed or stolen, or a former business property is " ++
             "sold, and a replacement is acquired within two (or one) taxation years after, the taxpayer may elect to recognize " ++

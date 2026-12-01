@@ -59,4 +59,17 @@ example : applies.holds { freeze with newShares := [] } = false := by decide
    "6. The new shares cost the old shares' adjusted cost base of $100.00 less the boot of $0.00: $100.00. [ITA 86(1)(a), (b)]",
    "7. So the proceeds for the old shares are $100.00. [ITA 86(1)(c)]"]
 
+/-! ## 86(2.1)(b) and 86(4) -/
+
+-- The stepped-up class lost $999,900 of paid-up capital under (2.1)(a). Redeemed for $1,000,000, the 84(3) dividend is
+-- $999,900 more than it would have been without (a): it is all added back.
+def stepped := { prefs 100000000 with paidUpCapitalIncrease := 100000000 }
+example : pucReduction stepUp stepped = 99990000 ∧ paidUpCapitalAfter stepUp stepped 99990000 0 = 100000000 := by decide
+-- Only $400,000 of such dividends so far: $400,000 added back.
+example : paidUpCapitalAfter stepUp stepped 40000000 0 = 40010000 := by decide
+-- No dividends: no add-back.
+example : paidUpCapitalAfter stepUp stepped 0 0 = 10000 := by decide
+-- 86(4): $5,000 of 53(2)(g.1) amounts on the old shares, no gain on the freeze: $5,000 off the new shares and back on.
+example : g1Deduction freeze 500000 100000000 = 500000 ∧ afterG1 freeze 600000 500000 100000000 = 600000 := by decide
+
 end Canteen.Tests.ShareExchange
