@@ -160,6 +160,7 @@ import Canteen.ITA.S88.ControlTime
 import Canteen.ITA.S89.GripAdditions
 import Canteen.ITA.S110_6.QualifiedShares
 import Canteen.ITA.S110_6.DeductionDenials
+import Canteen.ITA.S110_6.Additional2024
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1841,6 +1842,12 @@ def blueprint : Blueprint where
             "no denial applies."
           lean := [``DeductionDenials.denial, ``DeductionDenials.allowed, ``DeductionDenials.belowNinety,
             ``DeductionDenials.allowed_le, ``DeductionDenials.none_applies] },
+        { id := "R162", kind := .law, title := "The additional capital gains deduction for 2024", citation := "ITA 110.6(2.2), (2.3)"
+          statement := "In 2024, an individual resident all year who, after June 24, disposed of qualified small business " ++
+            "shares or farm or fishing property, and claimed the regular deduction in full, may deduct up to $116,582 more, " ++
+            "within what is left of the cumulative and annual gains limits and the qualifying gains after June 24. Proven: " ++
+            "never more than $116,582, and nothing without the regular deduction claimed in full."
+          lean := [``Additional2024.cap, ``Additional2024.limit, ``Additional2024.limit_le_cap, ``Additional2024.needs_maximum] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

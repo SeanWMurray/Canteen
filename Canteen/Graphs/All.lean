@@ -147,6 +147,7 @@ import Canteen.ITA.S88.ControlTime
 import Canteen.ITA.S89.GripAdditions
 import Canteen.ITA.S110_6.QualifiedShares
 import Canteen.ITA.S110_6.DeductionDenials
+import Canteen.ITA.S110_6.Additional2024
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -409,6 +410,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S89.GripAdditions, "89(4)-(6) additions to the general rate income pool"),
    (`Canteen.ITA.S110_6.QualifiedShares, "110.6(1) qualified small business corporation shares"),
    (`Canteen.ITA.S110_6.DeductionDenials, "110.6(6)-(11) capital gains deduction denials"),
+   (`Canteen.ITA.S110_6.Additional2024, "110.6(2.2), (2.3) the additional 2024 deduction"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
