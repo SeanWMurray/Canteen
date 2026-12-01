@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 167 statements:** 148 proven, 16 encoded, 3 not formalized.
+**Status of the 168 statements:** 149 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -167,16 +167,17 @@ graph TD
   n154["R125 · Gifts on death, and when a gift can be claimed"]:::proven
   n155["R126 · Gifts of non-qualifying securities, and loanbacks"]:::proven
   n156["R127 · Excepted gifts, and options granted to a qualified donee"]:::proven
-  n157["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n158["R87 · The student loan interest credit"]:::proven
-  n159["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n160["R35 · An individual's year, to taxable income and tax"]:::proven
-  n161["R48 · The minimum tax"]:::proven
-  n162["R11 · The principal residence exemption"]:::proven
-  n163["R2 · Cost of the substituted property"]:::proven
-  n164["N1 · Inputs decided by other provisions"]:::notFormalized
-  n165["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n166["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n157["R128 · Property returned to a donor"]:::proven
+  n158["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n159["R87 · The student loan interest credit"]:::proven
+  n160["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n161["R35 · An individual's year, to taxable income and tax"]:::proven
+  n162["R48 · The minimum tax"]:::proven
+  n163["R11 · The principal residence exemption"]:::proven
+  n164["R2 · Cost of the substituted property"]:::proven
+  n165["N1 · Inputs decided by other provisions"]:::notFormalized
+  n166["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n167["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -341,59 +342,60 @@ graph TD
   n76 --> n155
   n152 --> n155
   n76 --> n156
-  n44 --> n157
-  n45 --> n157
-  n57 --> n157
-  n60 --> n157
-  n77 --> n157
-  n78 --> n157
-  n80 --> n157
-  n101 --> n157
-  n102 --> n157
-  n103 --> n157
-  n44 --> n160
-  n45 --> n160
-  n53 --> n160
-  n55 --> n160
-  n56 --> n160
-  n58 --> n160
-  n73 --> n160
-  n74 --> n160
-  n75 --> n160
-  n76 --> n160
-  n81 --> n160
-  n82 --> n160
-  n83 --> n160
-  n84 --> n160
-  n85 --> n160
-  n87 --> n160
-  n88 --> n160
-  n89 --> n160
-  n90 --> n160
-  n91 --> n160
-  n92 --> n160
-  n93 --> n160
-  n94 --> n160
-  n97 --> n160
-  n100 --> n160
-  n158 --> n160
-  n159 --> n160
+  n76 --> n157
+  n44 --> n158
+  n45 --> n158
+  n57 --> n158
+  n60 --> n158
+  n77 --> n158
+  n78 --> n158
+  n80 --> n158
+  n101 --> n158
+  n102 --> n158
+  n103 --> n158
+  n44 --> n161
+  n45 --> n161
+  n53 --> n161
+  n55 --> n161
+  n56 --> n161
+  n58 --> n161
+  n73 --> n161
+  n74 --> n161
+  n75 --> n161
+  n76 --> n161
+  n81 --> n161
+  n82 --> n161
+  n83 --> n161
+  n84 --> n161
+  n85 --> n161
+  n87 --> n161
+  n88 --> n161
+  n89 --> n161
+  n90 --> n161
+  n91 --> n161
+  n92 --> n161
+  n93 --> n161
+  n94 --> n161
+  n97 --> n161
+  n100 --> n161
+  n159 --> n161
   n160 --> n161
-  n44 --> n162
-  n50 --> n162
-  n11 --> n163
-  n1 --> n164
-  n5 --> n164
-  n6 --> n164
-  n8 --> n164
-  n37 --> n164
-  n163 --> n164
-  n38 --> n164
-  n30 --> n165
-  n32 --> n166
-  n34 --> n166
-  n39 --> n166
-  n42 --> n166
+  n161 --> n162
+  n44 --> n163
+  n50 --> n163
+  n11 --> n164
+  n1 --> n165
+  n5 --> n165
+  n6 --> n165
+  n8 --> n165
+  n37 --> n165
+  n164 --> n165
+  n38 --> n165
+  n30 --> n166
+  n32 --> n167
+  n34 --> n167
+  n39 --> n167
+  n42 --> n167
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -567,16 +569,17 @@ graph TD
   n154["R125"]:::proven
   n155["R126"]:::proven
   n156["R127"]:::proven
-  n157["R70"]:::proven
-  n158["R87"]:::proven
-  n159["R94"]:::proven
-  n160["R35"]:::proven
-  n161["R48"]:::proven
-  n162["R11"]:::proven
-  n163["R2"]:::proven
-  n164["N1"]:::notFormalized
-  n165["N2"]:::notFormalized
-  n166["N4"]:::notFormalized
+  n157["R128"]:::proven
+  n158["R70"]:::proven
+  n159["R87"]:::proven
+  n160["R94"]:::proven
+  n161["R35"]:::proven
+  n162["R48"]:::proven
+  n163["R11"]:::proven
+  n164["R2"]:::proven
+  n165["N1"]:::notFormalized
+  n166["N2"]:::notFormalized
+  n167["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -821,68 +824,69 @@ graph TD
   n76 -.-> n155
   n152 -.-> n155
   n76 -.-> n156
-  n44 --> n157
-  n57 --> n157
-  n45 --> n157
-  n101 --> n157
-  n102 --> n157
-  n103 --> n157
-  n78 --> n157
-  n77 --> n157
-  n80 --> n157
-  n60 -.-> n157
-  n93 --> n160
-  n55 --> n160
-  n94 --> n160
-  n81 --> n160
-  n91 --> n160
-  n84 --> n160
-  n58 --> n160
-  n97 --> n160
-  n159 --> n160
-  n44 --> n160
-  n87 --> n160
-  n73 --> n160
-  n56 --> n160
-  n100 --> n160
-  n92 --> n160
-  n85 --> n160
-  n45 --> n160
-  n53 --> n160
-  n89 --> n160
-  n90 --> n160
-  n158 --> n160
-  n82 --> n160
-  n74 --> n160
-  n83 --> n160
-  n76 --> n160
-  n75 --> n160
-  n88 -.-> n160
+  n76 -.-> n157
+  n44 --> n158
+  n57 --> n158
+  n45 --> n158
+  n101 --> n158
+  n102 --> n158
+  n103 --> n158
+  n78 --> n158
+  n77 --> n158
+  n80 --> n158
+  n60 -.-> n158
+  n93 --> n161
   n55 --> n161
-  n160 --> n161
+  n94 --> n161
   n81 --> n161
   n91 --> n161
   n84 --> n161
   n58 --> n161
-  n45 --> n161
+  n97 --> n161
+  n160 --> n161
+  n44 --> n161
   n87 --> n161
   n73 --> n161
+  n56 --> n161
   n100 --> n161
-  n44 -.-> n162
-  n50 -.-> n162
-  n11 -.-> n163
-  n1 -.-> n164
-  n5 -.-> n164
-  n6 -.-> n164
-  n8 -.-> n164
-  n37 -.-> n164
-  n163 -.-> n164
-  n38 -.-> n164
-  n30 -.-> n165
-  n32 -.-> n166
-  n34 -.-> n166
-  n39 -.-> n166
-  n42 -.-> n166
+  n92 --> n161
+  n85 --> n161
+  n45 --> n161
+  n53 --> n161
+  n89 --> n161
+  n90 --> n161
+  n159 --> n161
+  n82 --> n161
+  n74 --> n161
+  n83 --> n161
+  n76 --> n161
+  n75 --> n161
+  n88 -.-> n161
+  n55 --> n162
+  n161 --> n162
+  n81 --> n162
+  n91 --> n162
+  n84 --> n162
+  n58 --> n162
+  n45 --> n162
+  n87 --> n162
+  n73 --> n162
+  n100 --> n162
+  n44 -.-> n163
+  n50 -.-> n163
+  n11 -.-> n164
+  n1 -.-> n165
+  n5 -.-> n165
+  n6 -.-> n165
+  n8 -.-> n165
+  n37 -.-> n165
+  n164 -.-> n165
+  n38 -.-> n165
+  n30 -.-> n166
+  n32 -.-> n167
+  n34 -.-> n167
+  n39 -.-> n167
+  n42 -.-> n167
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1516,7 +1520,7 @@ An individual deducts 14% of the basic personal amount ($12,298 plus an enhancem
 
 Gifts to qualified donees (of the year and five before) count up to 75% of income plus 25% of the gains on gifted property (all of income in the year of death); the credit is 14% of the first $200, 33% of gifts matched by income in the top bracket, and 29% of the rest; certified cultural and ecological gifts count beyond the income limit. Proven: the charitable gifts counted never exceed income, nor total gifts without cultural or ecological gifts, which count in full.
 
-**Lean:** [`Canteen.ITA.Donations.totalGifts`](../../Canteen/ITA/S118_1/Donations.lean#L55), [`Canteen.ITA.Donations.credit`](../../Canteen/ITA/S118_1/Donations.lean#L63), [`Canteen.ITA.Donations.totalGifts_le_income`](../../Canteen/ITA/S118_1/Donations.lean#L91), [`Canteen.ITA.Donations.death_year`](../../Canteen/ITA/S118_1/Donations.lean#L87), [`Canteen.ITA.Donations.limitedGifts`](../../Canteen/ITA/S118_1/Donations.lean#L50), [`Canteen.ITA.Donations.limitedGifts_le_income`](../../Canteen/ITA/S118_1/Donations.lean#L81), [`Canteen.ITA.Donations.cultural_ecological_uncapped`](../../Canteen/ITA/S118_1/Donations.lean#L98)
+**Lean:** [`Canteen.ITA.Donations.totalGifts`](../../Canteen/ITA/S118_1/Donations.lean#L54), [`Canteen.ITA.Donations.credit`](../../Canteen/ITA/S118_1/Donations.lean#L62), [`Canteen.ITA.Donations.totalGifts_le_income`](../../Canteen/ITA/S118_1/Donations.lean#L90), [`Canteen.ITA.Donations.death_year`](../../Canteen/ITA/S118_1/Donations.lean#L86), [`Canteen.ITA.Donations.limitedGifts`](../../Canteen/ITA/S118_1/Donations.lean#L49), [`Canteen.ITA.Donations.limitedGifts_le_income`](../../Canteen/ITA/S118_1/Donations.lean#L80), [`Canteen.ITA.Donations.cultural_ecological_uncapped`](../../Canteen/ITA/S118_1/Donations.lean#L97)
 
 ### R44. Corporate rates
 
@@ -2157,6 +2161,14 @@ A gift of the donor's own unlisted shares or debt (or a non-arm's length person'
 A gift of shares at arm's length to a donee other than a private foundation is an excepted gift (118.1(19)). Granting an option to a donee is not a gift (118.1(21)); if it is exercised for no more than 80 percent of the value (or with an intention to give), the proceeds are the value and the rest a gift (118.1(22), (23)); if the donee sells it, the individual disposes of a deemed property for the lesser of the value and what the donee received, and the excess over what the donee paid is a gift (118.1(24)). Proven: the gift and the consideration make up the value, an exercise within 80 percent is a gift, a sold option's gift is its gain and never above the value, and no gift to a private foundation is excepted.
 
 **Lean:** [`Canteen.ITA.OptionsToDonees.Excepted.holds`](../../Canteen/ITA/S118_1/OptionsToDonees.lean#L40), [`Canteen.ITA.OptionsToDonees.Exercised.applies`](../../Canteen/ITA/S118_1/OptionsToDonees.lean#L56), [`Canteen.ITA.OptionsToDonees.Exercised.proceeds`](../../Canteen/ITA/S118_1/OptionsToDonees.lean#L59), [`Canteen.ITA.OptionsToDonees.Exercised.gift`](../../Canteen/ITA/S118_1/OptionsToDonees.lean#L62), [`Canteen.ITA.OptionsToDonees.Sold.proceeds`](../../Canteen/ITA/S118_1/OptionsToDonees.lean#L76), [`Canteen.ITA.OptionsToDonees.Sold.gift`](../../Canteen/ITA/S118_1/OptionsToDonees.lean#L82), [`Canteen.ITA.OptionsToDonees.exercised_split`](../../Canteen/ITA/S118_1/OptionsToDonees.lean#L96), [`Canteen.ITA.OptionsToDonees.within_80`](../../Canteen/ITA/S118_1/OptionsToDonees.lean#L101), [`Canteen.ITA.OptionsToDonees.sold_gift_le`](../../Canteen/ITA/S118_1/OptionsToDonees.lean#L105), [`Canteen.ITA.OptionsToDonees.private_foundation`](../../Canteen/ITA/S118_1/OptionsToDonees.lean#L109)
+
+### R128. Property returned to a donor
+
+**Status:** proven · **Citation:** ITA 118.1(25) to (27) · **Uses:** R43
+
+When a qualified donee returns receipted property, or compensation or a substitute for it, the original transfer was neither a disposition nor a gift; for other property, the donor disposes of the original then for the greater of the returned property's value and the original's, and the gift is cut to the excess of the original value over the returned value (118.1(25), (26)); above $50, the donee files an information return (118.1(27)). Proven: the property itself returned leaves no gift or disposition, and the surviving gift never exceeds the original value and, with the returned value, covers it.
+
+**Lean:** [`Canteen.ITA.ReturnedProperty.proceeds`](../../Canteen/ITA/S118_1/ReturnedProperty.lean#L41), [`Canteen.ITA.ReturnedProperty.gift`](../../Canteen/ITA/S118_1/ReturnedProperty.lean#L46), [`Canteen.ITA.ReturnedProperty.informationReturn`](../../Canteen/ITA/S118_1/ReturnedProperty.lean#L51), [`Canteen.ITA.ReturnedProperty.same_returned`](../../Canteen/ITA/S118_1/ReturnedProperty.lean#L66), [`Canteen.ITA.ReturnedProperty.gift_le`](../../Canteen/ITA/S118_1/ReturnedProperty.lean#L71)
 
 ### R70. A corporation's year, to taxable income and tax
 

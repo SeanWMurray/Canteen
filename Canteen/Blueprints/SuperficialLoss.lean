@@ -126,6 +126,7 @@ import Canteen.ITA.S118_1.GiftDesignation
 import Canteen.ITA.S118_1.GiftsOnDeath
 import Canteen.ITA.S118_1.NonQualifyingSecurities
 import Canteen.ITA.S118_1.OptionsToDonees
+import Canteen.ITA.S118_1.ReturnedProperty
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1353,6 +1354,16 @@ def blueprint : Blueprint where
             ``OptionsToDonees.Exercised.gift, ``OptionsToDonees.Sold.proceeds, ``OptionsToDonees.Sold.gift,
             ``OptionsToDonees.exercised_split, ``OptionsToDonees.within_80, ``OptionsToDonees.sold_gift_le,
             ``OptionsToDonees.private_foundation],
+          uses := ["R43"] },
+        { id := "R128", kind := .law, title := "Property returned to a donor", citation := "ITA 118.1(25) to (27)"
+          statement := "When a qualified donee returns receipted property, or compensation or a substitute for it, the original " ++
+            "transfer was neither a disposition nor a gift; for other property, the donor disposes of the original then for the " ++
+            "greater of the returned property's value and the original's, and the gift is cut to the excess of the original " ++
+            "value over the returned value (118.1(25), (26)); above $50, the donee files an information return (118.1(27)). " ++
+            "Proven: the property itself returned leaves no gift or disposition, and the surviving gift never exceeds the " ++
+            "original value and, with the returned value, covers it."
+          lean := [``ReturnedProperty.proceeds, ``ReturnedProperty.gift, ``ReturnedProperty.informationReturn,
+            ``ReturnedProperty.same_returned, ``ReturnedProperty.gift_le],
           uses := ["R43"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
