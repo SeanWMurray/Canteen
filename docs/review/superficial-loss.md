@@ -596,6 +596,8 @@ It cannot prove that the definitions match the Act. That is what this review is 
 
 231. **Partnership allocations, retired and limited partners (103, 96(1.1), (2.4), (2.5)).** Each member's reasonable share is given; whether the principal reason is tax (103(1)) or the non-arm's length shares are unreasonable (103(1.1)) is a fact or a judgment call. Under 103(1.1) only the non-arm's length members' shares are replaced. 96(1.1)'s agreement and principal activity are facts; the share is included for the year in which the fiscal period ends. 96(2.4)'s tests within three years and (2.5)'s exempt interest are facts or judgment calls; the 2.4 result feeds `Partnership` (`limited`). 103(2)'s definition of losses is the caller's.
 
+232. **Capital cost allowance in a short year (Regulation 1100(3)).** A year of less than 12 months is given by its days; the maximum (after 1100(2)) is prorated by those days over 365, rounded down once more. The exceptions listed in 1100(3) (1100(0.1) and the paragraphs for resource and similar classes) are not encoded, as those classes are not.
+
 ## Reviewer checklist
 
 - [ ] Each row of the table matches the statute text.

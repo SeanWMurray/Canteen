@@ -1126,7 +1126,8 @@ def blueprint : Blueprint where
             "the general classes available before 2024, half of it added (after 2023, neither). Proven: the half-year rule " ++
             "halves a new addition's claim, and the claim never exceeds the adjusted UCC."
           lean := [``CapitalCostAllowance.rate, ``CapitalCostAllowance.ClassYear.a, ``CapitalCostAllowance.ClassYear.adjusted, ``CapitalCostAllowance.ClassYear.maximum,
-            ``CapitalCostAllowance.ClassYear.closing, ``CapitalCostAllowance.half_year, ``CapitalCostAllowance.maximum_le] },
+            ``CapitalCostAllowance.ClassYear.closing, ``CapitalCostAllowance.half_year, ``CapitalCostAllowance.maximum_le,
+            ``CapitalCostAllowance.short_le] },
         { id := "R97", kind := .law, title := "Passenger vehicle limits", citation := "ITA 13(7)(g), (i); 67.2; 67.3; ITR 7307"
           statement := "A passenger vehicle's capital cost is capped at the prescribed amount for its year ($38,000 after 2024, " ++
             "$61,000 for a zero-emission vehicle, each plus sales taxes); interest on the loan at $300 or $350 per 30 days; " ++

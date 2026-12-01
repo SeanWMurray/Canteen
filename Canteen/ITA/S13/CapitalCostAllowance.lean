@@ -4,7 +4,7 @@ import Canteen.Core.Finding
 /-!
 # Capital cost allowance: Regulation 1100(1)(a) rates, and the 1100(2) half-year rule and AIIP
 
-*Income Tax Regulations*, as consolidated to 2026-10-29 (verbatim in `statute/ITR-1100-1-a-2.txt`):
+*Income Tax Regulations*, as consolidated to 2026-10-29 (verbatim in `statute/ITR-1100-1-a-2.txt` and `statute/ITR-1100-3.txt`):
 
 **1100(1)(a)** A taxpayer may claim, for property of each class in Schedule II, up to the class's rate of
 the undepreciated capital cost at the end of the year: Class 1, 4%; 8, 20%; 10 and 10.1, 30%; 12, 100%;
@@ -17,8 +17,7 @@ any excess of dispositions over the other additions; A, for property of the gene
 became available for use before 2024 and nil after 2023.
 
 The rates are for the classes listed here; A for the classes with their own factor (43.1, 43.2, 44, 46, 50
-after April 15, 2024, 53, 54 to 56, the 1100(1)(v) and Class 43 cases) is given, not computed; A.1 and B.1, the excluded classes in C(b), short taxation years (1100(3))
-and the 13(7) rules for automobiles and change of use are not encoded. Whether property is AIIP
+after April 15, 2024, 53, 54 to 56, the 1100(1)(v) and Class 43 cases) is given, not computed; A.1 and B.1, the excluded classes in C(b), and the 13(7) rules for automobiles and change of use are not encoded. Whether property is AIIP
 (1104(4)) and the year it became available for use (13(26) to (32)) are facts.
 -/
 
@@ -52,6 +51,8 @@ structure ClassYear where
   for property acquired after April 15, 2024, 53, 54 to 56 and the others); if not given, the general
   classes' A(a). -/
   aFactor : Option (Nat × Nat) := none
+  /-- 1100(3): the days in a taxation year of less than 12 months. -/
+  shortYearDays : Option Nat := none
   deriving Repr, DecidableEq, Inhabited
 
 /-- C: the half-year rule's net additions. -/
@@ -69,8 +70,12 @@ def ClassYear.enhancement (y : ClassYear) : Cents := y.b * y.a.1 / max y.a.2 1
 /-- The UCC as adjusted by 1100(2). -/
 def ClassYear.adjusted (y : ClassYear) : Cents := (y.ucc + y.enhancement) - y.c / 2
 
-/-- 1100(1)(a): the most that may be claimed. -/
-def ClassYear.maximum (y : ClassYear) : Cents := y.adjusted * (rate y.cls).getD 0 / 1000
+/-- 1100(1)(a): the most that may be claimed, prorated by days over 365 for a year of less than 12 months (1100(3)). -/
+def ClassYear.maximum (y : ClassYear) : Cents :=
+  let full := y.adjusted * (rate y.cls).getD 0 / 1000
+  match y.shortYearDays with
+  | some d => full * min d 365 / 365
+  | none => full
 
 /-- The UCC after claiming the maximum. -/
 def ClassYear.closing (y : ClassYear) (claim : Cents) : Cents := y.ucc - min claim y.maximum
@@ -91,7 +96,17 @@ theorem half_year (cls : String) (x : Cents) (r : Nat) (h : rate cls = some r) :
   simp [ClassYear.maximum, ClassYear.adjusted, ClassYear.c, ClassYear.b, ClassYear.enhancement, ClassYear.a, h]
 
 /-- Never more than the UCC itself, for rates of 100% or less. -/
-theorem maximum_le (y : ClassYear) (h : (rate y.cls).getD 0 ≤ 1000) : y.maximum ≤ y.adjusted :=
-  Nat.le_trans (Nat.div_le_div_right (Nat.mul_le_mul_left _ h)) (Nat.le_of_eq (Nat.mul_div_cancel _ (by decide)))
+theorem maximum_le (y : ClassYear) (h : (rate y.cls).getD 0 ≤ 1000) : y.maximum ≤ y.adjusted := by
+  have hf : y.adjusted * (rate y.cls).getD 0 / 1000 ≤ y.adjusted :=
+    Nat.le_trans (Nat.div_le_div_right (Nat.mul_le_mul_left _ h)) (Nat.le_of_eq (Nat.mul_div_cancel _ (by decide)))
+  unfold ClassYear.maximum; simp only
+  split
+  · exact Nat.le_trans (Nat.div_le_of_le_mul (Nat.mul_le_mul_left _ (Nat.min_le_right _ _) |> Nat.le_trans <| Nat.le_of_eq (Nat.mul_comm _ _))) hf
+  · exact hf
+
+/-- 1100(3): a short year never allows more than a full one. -/
+theorem short_le (y : ClassYear) (d : Nat) : ({ y with shortYearDays := some d } : ClassYear).maximum ≤ ({ y with shortYearDays := none } : ClassYear).maximum := by
+  simp only [ClassYear.maximum, ClassYear.adjusted, ClassYear.enhancement, ClassYear.b, ClassYear.c, ClassYear.a]
+  exact Nat.div_le_of_le_mul (Nat.le_trans (Nat.mul_le_mul_left _ (Nat.min_le_right _ _)) (Nat.le_of_eq (Nat.mul_comm _ _)))
 
 end Canteen.ITA.CapitalCostAllowance

@@ -35,4 +35,7 @@ example : ({ cls := "1", ucc := 50000000 } : ClassYear).closing 1000000 = 490000
 -- A class not listed: no rate.
 example : rate "13" = none := by decide
 
+-- 1100(3): a first year of 146 days (incorporated August 7): 40% of the maximum. Class 1 at $500,000: $20,000 → $8,000.
+example : ({ cls := "1", ucc := 50000000, shortYearDays := some 146 } : ClassYear).maximum = 800000 := by decide
+
 end Canteen.Tests.CapitalCostAllowance

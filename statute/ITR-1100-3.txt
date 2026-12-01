@@ -1,0 +1,7 @@
+Income Tax Regulations, C.R.C., c. 945, subsection 1100(3)
+
+Source: Justice Canada consolidated regulations (XML), https://github.com/justicecanada/laws-lois-xml, file eng/regulations/C.R.C.,_c._945.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+1100(3) Where a taxation year is less than 12 months, the amount allowed as a deduction under this section, other than under subsection (0.1) and any of paragraphs (1)(c), (e), (f), (g), (m), (w), (x), (y), (ya) and (ze), shall not exceed that proportion of the maximum amount otherwise allowable that the number of days in the taxation year is of 365.
