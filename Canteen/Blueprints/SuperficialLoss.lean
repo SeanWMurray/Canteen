@@ -769,13 +769,18 @@ def blueprint : Blueprint where
             "included by the recipient, less child support payable since the commencement day and amounts deducted before. " ++
             "Proven: nothing until child support payable is paid, and never more than what was paid."
           lean := [``Support.supportAmount, ``Support.amount, ``Support.child_support_first, ``Support.amount_le] },
-        { id := "R60", kind := .law, title := "Child care expenses", citation := "ITA 63(1), (2), (3)"
+        { id := "R60", kind := .law, title := "Child care expenses", citation := "ITA 63"
           statement := "Child care expenses paid for eligible children are deducted, up to $8,000 for each child under 7, " ++
             "$5,000 for older children and $11,000 for a child eligible for the disability credit, and up to two-thirds of " ++
             "earned income; the higher-income supporting person deducts only 1/40 of those amounts a week while the other is " ++
-            "a student, incapacitated, in prison or separated. Proven: never more than paid or two-thirds of earned income, " ++
-            "and nothing for the higher-income spouse while the other is at home."
-          lean := [``ChildCare.Child.annual, ``ChildCare.deduction, ``ChildCare.deduction_le, ``ChildCare.higher_income_nil] },
+            "a student, incapacitated, in prison or separated. A parent who is a student and has the higher income (or no " ++
+            "supporting person) deducts more, by the weeks and months of study. Camps and boarding schools count up to the " ++
+            "weekly amount; medical, clothing, transport, education and board do not count. Proven: never more than paid or " ++
+            "two-thirds of earned income, nothing for the higher-income spouse while the other is at home, the student " ++
+            "deduction never more than what is left, and the camp cap."
+          lean := [``ChildCare.Child.annual, ``ChildCare.deduction, ``ChildCare.deduction_le, ``ChildCare.higher_income_nil,
+            ``ChildCare.Expense.qualifying, ``ChildCare.paidTotal, ``ChildCare.studentAmount, ``ChildCare.studentDeduction,
+            ``ChildCare.total, ``ChildCare.studentDeduction_le, ``ChildCare.total_le, ``ChildCare.camp_le] },
         { id := "R61", kind := .law, title := "Moving expenses", citation := "ITA 62(1)-(3); 248(1) \"eligible relocation\""
           statement := "Moving expenses for a relocation to work (or study full time) in Canada that brings the taxpayer at " ++
             "least 40 km closer to the new work location are deducted, up to the year's income from the new location (or " ++

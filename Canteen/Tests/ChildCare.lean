@@ -27,6 +27,29 @@ example : deduction { paid := 1500000, children := kids, earnedIncome := 9000000
 
 /-! ## In the individual's year -/
 
+/-! ## 63(2.2), (2.3), and "child care expense" -/
+
+-- A single parent at university, earning $6,000, with $10,000 of child care for children of 3 and 9: $4,000 under
+-- 63(1), and the other $6,000 under 63(2.2) (the least of $6,000, $13,333, $9,750, $9,000 and, with no supporting
+-- person, (e) not limiting).
+def single : Facts := { paid := 1000000, children := kids, earnedIncome := 600000, student := true, supportingPerson := false, income := 2000000, studentWeeks := 30 }
+example : deduction single = 400000 ∧ studentDeduction single = 600000 ∧ total single = 1000000 := by decide
+-- Not a student: only the $4,000.
+example : total { single with student := false } = 400000 := by decide
+-- Both parents students for 10 weeks; the higher-income one earned $3,000: $2,000 under 63(1), and under (2.3)(e) the
+-- $3,250 of 63(2)(b) less $2,000: $1,250 more.
+def couple : Facts := { paid := 1000000, children := kids, earnedIncome := 300000, higherIncome := true, weeks := 10, student := true, income := 3000000, studentWeeks := 10 }
+example : deduction couple = 200000 ∧ studentDeduction couple = 125000 ∧ total couple = 325000 := by decide
+-- The lower-income parent cannot use 63(2.2).
+example : studentDeduction { couple with higherIncome := false } = 0 := by decide
+-- (c): two weeks of camp at $800 for the 9-year-old: only $125 a week counts, $250.
+def camp : Expense := { description := "two weeks of camp", amount := 80000, child := { age := 9 }, campWeeks := some 2 }
+example : camp.qualifying = 25000 := by decide
+-- (d): music lessons (education) are not child care expenses.
+example : ({ camp with description := "music lessons", campWeeks := none, qualifies := false } : Expense).qualifying = 0 := by decide
+-- Expenses listed add to what was paid.
+example : paidTotal { single with paid := 0, expenses := [camp, { camp with campWeeks := none }] } = 105000 := by decide
+
 def lower : IndividualYear.Facts :=
   { taxationYear := 2025, employmentAndBusiness := 5000000, claimsPersonal := true,
     childCare := some { paid := 1500000, children := kids, earnedIncome := 0 }, supportingPersonIncome := some 9000000 }

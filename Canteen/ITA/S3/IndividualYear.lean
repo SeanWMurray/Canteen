@@ -256,15 +256,17 @@ def incomeFactsCore (f : Facts) : Income.Facts :=
     capital := f.capital, subdivisionE := f.subdivisionE + otherSubdivisionE f,
     sourceLosses := f.businessLosses + terminalLosses f + attributedLoss f + interestDeduction f }
 
-/-- 63: the child care facts, with the year's earned income and, where the supporting person's income is
-given, 63(2) decided on incomes before section 63 (and 60(w)). -/
+/-- 63: the child care facts, with the year's earned income and income before section 63 (and 60(w)), and, where the
+supporting person's income is given, 63(2) decided on incomes before section 63. -/
 def childCareFacts (f : Facts) (c : ChildCare.Facts) : ChildCare.Facts :=
   { c with earnedIncome := f.employmentAndBusiness + standbyBenefits f + stockOptionBenefits f,
+           income := Income.income (incomeFactsCore f) / 2,
            higherIncome := match f.supportingPersonIncome with
              | some i => decide (i < Income.income (incomeFactsCore f) / 2)
              | none => c.higherIncome }
 
-def childCareDeduction (f : Facts) : Cents := (f.childCare.map fun c => ChildCare.deduction (childCareFacts f c)).getD 0
+/-- 63(1), (2.2): the child care deduction, with a student's. -/
+def childCareDeduction (f : Facts) : Cents := (f.childCare.map fun c => ChildCare.total (childCareFacts f c)).getD 0
 
 /-- Section 3, with the 63 deduction in 3(c), before the 60(w) deduction. -/
 def incomeFactsBase (f : Facts) : Income.Facts :=
