@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 186 statements:** 167 proven, 16 encoded, 3 not formalized.
+**Status of the 187 statements:** 168 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -186,16 +186,17 @@ graph TD
   n173["R144 · The excessive interest and financing expenses limitation"]:::proven
   n174["R145 · Restricted farm losses"]:::proven
   n175["R146 · A corporation's stub period accrual"]:::proven
-  n176["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n177["R87 · The student loan interest credit"]:::proven
-  n178["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n179["R35 · An individual's year, to taxable income and tax"]:::proven
-  n180["R48 · The minimum tax"]:::proven
-  n181["R11 · The principal residence exemption"]:::proven
-  n182["R2 · Cost of the substituted property"]:::proven
-  n183["N1 · Inputs decided by other provisions"]:::notFormalized
-  n184["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n185["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n176["R147 · Amalgamations: paid-up capital, options, obligations and triangular mergers"]:::proven
+  n177["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n178["R87 · The student loan interest credit"]:::proven
+  n179["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n180["R35 · An individual's year, to taxable income and tax"]:::proven
+  n181["R48 · The minimum tax"]:::proven
+  n182["R11 · The principal residence exemption"]:::proven
+  n183["R2 · Cost of the substituted property"]:::proven
+  n184["N1 · Inputs decided by other provisions"]:::notFormalized
+  n185["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n186["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -370,59 +371,59 @@ graph TD
   n166 --> n168
   n166 --> n169
   n66 --> n170
-  n44 --> n176
-  n45 --> n176
-  n57 --> n176
-  n60 --> n176
-  n77 --> n176
-  n78 --> n176
-  n80 --> n176
-  n101 --> n176
-  n102 --> n176
-  n103 --> n176
-  n44 --> n179
-  n45 --> n179
-  n53 --> n179
-  n55 --> n179
-  n56 --> n179
-  n58 --> n179
-  n73 --> n179
-  n74 --> n179
-  n75 --> n179
-  n76 --> n179
-  n81 --> n179
-  n82 --> n179
-  n83 --> n179
-  n84 --> n179
-  n85 --> n179
-  n87 --> n179
-  n88 --> n179
-  n89 --> n179
-  n90 --> n179
-  n91 --> n179
-  n92 --> n179
-  n93 --> n179
-  n94 --> n179
-  n97 --> n179
-  n100 --> n179
-  n177 --> n179
-  n178 --> n179
+  n44 --> n177
+  n45 --> n177
+  n57 --> n177
+  n60 --> n177
+  n77 --> n177
+  n78 --> n177
+  n80 --> n177
+  n101 --> n177
+  n102 --> n177
+  n103 --> n177
+  n44 --> n180
+  n45 --> n180
+  n53 --> n180
+  n55 --> n180
+  n56 --> n180
+  n58 --> n180
+  n73 --> n180
+  n74 --> n180
+  n75 --> n180
+  n76 --> n180
+  n81 --> n180
+  n82 --> n180
+  n83 --> n180
+  n84 --> n180
+  n85 --> n180
+  n87 --> n180
+  n88 --> n180
+  n89 --> n180
+  n90 --> n180
+  n91 --> n180
+  n92 --> n180
+  n93 --> n180
+  n94 --> n180
+  n97 --> n180
+  n100 --> n180
+  n178 --> n180
   n179 --> n180
-  n44 --> n181
-  n50 --> n181
-  n11 --> n182
-  n1 --> n183
-  n5 --> n183
-  n6 --> n183
-  n8 --> n183
-  n37 --> n183
-  n182 --> n183
-  n38 --> n183
-  n30 --> n184
-  n32 --> n185
-  n34 --> n185
-  n39 --> n185
-  n42 --> n185
+  n180 --> n181
+  n44 --> n182
+  n50 --> n182
+  n11 --> n183
+  n1 --> n184
+  n5 --> n184
+  n6 --> n184
+  n8 --> n184
+  n37 --> n184
+  n183 --> n184
+  n38 --> n184
+  n30 --> n185
+  n32 --> n186
+  n34 --> n186
+  n39 --> n186
+  n42 --> n186
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -615,16 +616,17 @@ graph TD
   n173["R144"]:::proven
   n174["R145"]:::proven
   n175["R146"]:::proven
-  n176["R70"]:::proven
-  n177["R87"]:::proven
-  n178["R94"]:::proven
-  n179["R35"]:::proven
-  n180["R48"]:::proven
-  n181["R11"]:::proven
-  n182["R2"]:::proven
-  n183["N1"]:::notFormalized
-  n184["N2"]:::notFormalized
-  n185["N4"]:::notFormalized
+  n176["R147"]:::proven
+  n177["R70"]:::proven
+  n178["R87"]:::proven
+  n179["R94"]:::proven
+  n180["R35"]:::proven
+  n181["R48"]:::proven
+  n182["R11"]:::proven
+  n183["R2"]:::proven
+  n184["N1"]:::notFormalized
+  n185["N2"]:::notFormalized
+  n186["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -879,68 +881,68 @@ graph TD
   n166 --> n168
   n166 --> n169
   n66 -.-> n170
-  n44 --> n176
-  n57 --> n176
-  n45 --> n176
-  n101 --> n176
-  n102 --> n176
-  n103 --> n176
-  n78 --> n176
-  n77 --> n176
-  n80 --> n176
-  n60 -.-> n176
-  n93 --> n179
-  n55 --> n179
-  n94 --> n179
-  n81 --> n179
-  n91 --> n179
-  n84 --> n179
-  n58 --> n179
-  n87 --> n179
-  n97 --> n179
-  n178 --> n179
-  n44 --> n179
-  n73 --> n179
-  n56 --> n179
-  n100 --> n179
-  n92 --> n179
-  n85 --> n179
-  n53 --> n179
-  n45 --> n179
-  n89 --> n179
-  n90 --> n179
-  n177 --> n179
-  n82 --> n179
-  n74 --> n179
-  n83 --> n179
-  n76 --> n179
-  n75 --> n179
-  n88 -.-> n179
+  n44 --> n177
+  n57 --> n177
+  n45 --> n177
+  n101 --> n177
+  n102 --> n177
+  n103 --> n177
+  n78 --> n177
+  n77 --> n177
+  n80 --> n177
+  n60 -.-> n177
+  n93 --> n180
   n55 --> n180
-  n179 --> n180
+  n94 --> n180
   n81 --> n180
   n91 --> n180
   n84 --> n180
   n58 --> n180
   n87 --> n180
+  n97 --> n180
+  n179 --> n180
+  n44 --> n180
   n73 --> n180
-  n45 --> n180
+  n56 --> n180
   n100 --> n180
-  n44 -.-> n181
-  n50 -.-> n181
-  n11 -.-> n182
-  n1 -.-> n183
-  n5 -.-> n183
-  n6 -.-> n183
-  n8 -.-> n183
-  n37 -.-> n183
-  n182 -.-> n183
-  n38 -.-> n183
-  n30 -.-> n184
-  n32 -.-> n185
-  n34 -.-> n185
-  n39 -.-> n185
-  n42 -.-> n185
+  n92 --> n180
+  n85 --> n180
+  n53 --> n180
+  n45 --> n180
+  n89 --> n180
+  n90 --> n180
+  n178 --> n180
+  n82 --> n180
+  n74 --> n180
+  n83 --> n180
+  n76 --> n180
+  n75 --> n180
+  n88 -.-> n180
+  n55 --> n181
+  n180 --> n181
+  n81 --> n181
+  n91 --> n181
+  n84 --> n181
+  n58 --> n181
+  n87 --> n181
+  n73 --> n181
+  n45 --> n181
+  n100 --> n181
+  n44 -.-> n182
+  n50 -.-> n182
+  n11 -.-> n183
+  n1 -.-> n184
+  n5 -.-> n184
+  n6 -.-> n184
+  n8 -.-> n184
+  n37 -.-> n184
+  n183 -.-> n184
+  n38 -.-> n184
+  n30 -.-> n185
+  n32 -.-> n186
+  n34 -.-> n186
+  n39 -.-> n186
+  n42 -.-> n186
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2367,6 +2369,14 @@ A taxpayer whose chief source of income is not farming (alone or with a subordin
 A corporation (not a professional corporation) with more than a 10% interest in a partnership whose fiscal period runs past the corporation's year end accrues the partnership income for the days of that period falling in its year, prorated from the periods ending in the year, less resource and other designations, and deducts it the next year, as income and capital gains in the same proportions; a new member may elect to accrue its first period the same way. Proven: never more than the prorated net income, the reversal gives back what was included, 10% is not significant, and a professional corporation includes nothing.
 
 **Lean:** [`Canteen.ITA.StubPeriodAccrual.significant`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L35), [`Canteen.ITA.StubPeriodAccrual.Facts.a`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L65), [`Canteen.ITA.StubPeriodAccrual.Facts.b`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L67), [`Canteen.ITA.StubPeriodAccrual.accrual`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L70), [`Canteen.ITA.StubPeriodAccrual.applies`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L74), [`Canteen.ITA.StubPeriodAccrual.inclusion`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L78), [`Canteen.ITA.StubPeriodAccrual.gainPart`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L81), [`Canteen.ITA.StubPeriodAccrual.incomePart`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L84), [`Canteen.ITA.StubPeriodAccrual.NewMember.inclusion`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L100), [`Canteen.ITA.StubPeriodAccrual.reversal`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L104), [`Canteen.ITA.StubPeriodAccrual.inclusion_le`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L115), [`Canteen.ITA.StubPeriodAccrual.reversal_total`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L123), [`Canteen.ITA.StubPeriodAccrual.ten_percent`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L132), [`Canteen.ITA.StubPeriodAccrual.professional_nil`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L135)
+
+### R147. Amalgamations: paid-up capital, options, obligations and triangular mergers
+
+**Status:** proven · **Citation:** ITA 87(3), (3.1), (5)-(7), (9)
+
+The new corporation's paid-up capital is ground to the predecessors' (added back as later deemed dividends make it up), unless identical classes are continued on election; options and bonds of a predecessor exchanged for the new corporation's roll over at cost (bonds only at the same maturity amount), and its debts continue as if issued by it; in a triangular merger the parent's shares count as the new corporation's, the parent's paid-up capital is ground the same way, and a parent owning all the new corporation's shares may bump their cost up to the new corporation's net tax cost beyond the predecessor shares' cost. Proven: the grind never exceeds a class's paid-up capital nor raises it, the exchanges give no gain, and the bump never exceeds the room.
+
+**Lean:** [`Canteen.ITA.AmalgamationShares.reduction`](../../Canteen/ITA/S87/AmalgamationShares.lean#L48), [`Canteen.ITA.AmalgamationShares.addBack`](../../Canteen/ITA/S87/AmalgamationShares.lean#L53), [`Canteen.ITA.AmalgamationShares.paidUpCapital`](../../Canteen/ITA/S87/AmalgamationShares.lean#L56), [`Canteen.ITA.AmalgamationShares.Exchange.rolls`](../../Canteen/ITA/S87/AmalgamationShares.lean#L75), [`Canteen.ITA.AmalgamationShares.Exchange.proceeds`](../../Canteen/ITA/S87/AmalgamationShares.lean#L77), [`Canteen.ITA.AmalgamationShares.Exchange.newCost`](../../Canteen/ITA/S87/AmalgamationShares.lean#L80), [`Canteen.ITA.AmalgamationShares.optionTCP`](../../Canteen/ITA/S87/AmalgamationShares.lean#L83), [`Canteen.ITA.AmalgamationShares.afterG1`](../../Canteen/ITA/S87/AmalgamationShares.lean#L86), [`Canteen.ITA.AmalgamationShares.Triangular.room`](../../Canteen/ITA/S87/AmalgamationShares.lean#L102), [`Canteen.ITA.AmalgamationShares.bumps`](../../Canteen/ITA/S87/AmalgamationShares.lean#L105), [`Canteen.ITA.AmalgamationShares.Triangular.costs`](../../Canteen/ITA/S87/AmalgamationShares.lean#L112), [`Canteen.ITA.AmalgamationShares.reduction_le`](../../Canteen/ITA/S87/AmalgamationShares.lean#L118), [`Canteen.ITA.AmalgamationShares.paidUpCapital_le`](../../Canteen/ITA/S87/AmalgamationShares.lean#L126), [`Canteen.ITA.AmalgamationShares.no_gain`](../../Canteen/ITA/S87/AmalgamationShares.lean#L133), [`Canteen.ITA.AmalgamationShares.bumps_le`](../../Canteen/ITA/S87/AmalgamationShares.lean#L139), [`Canteen.ITA.AmalgamationShares.bump_total`](../../Canteen/ITA/S87/AmalgamationShares.lean#L145)
 
 ### R70. A corporation's year, to taxable income and tax
 

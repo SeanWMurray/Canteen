@@ -143,6 +143,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S18/InterestLimitation.lean`: subsection 18.2(2) and its core definitions, 111(1)(a.1)
 - `S31/RestrictedFarmLoss.lean`: section 31, paragraph 111(1)(c)
 - `S34_2/StubPeriodAccrual.lean`: subsections 34.2(2) to (10), two 34.2(1) definitions
+- `S87/AmalgamationShares.lean`: subsections 87(3), (3.1), (5) to (7) and (9)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

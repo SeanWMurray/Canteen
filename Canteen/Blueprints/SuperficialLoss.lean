@@ -145,6 +145,7 @@ import Canteen.ITA.S34_1.OffCalendarFiscalPeriod
 import Canteen.ITA.S18.InterestLimitation
 import Canteen.ITA.S31.RestrictedFarmLoss
 import Canteen.ITA.S34_2.StubPeriodAccrual
+import Canteen.ITA.S87.AmalgamationShares
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1683,6 +1684,21 @@ def blueprint : Blueprint where
             ``StubPeriodAccrual.incomePart, ``StubPeriodAccrual.NewMember.inclusion, ``StubPeriodAccrual.reversal,
             ``StubPeriodAccrual.inclusion_le, ``StubPeriodAccrual.reversal_total, ``StubPeriodAccrual.ten_percent,
             ``StubPeriodAccrual.professional_nil] },
+        { id := "R147", kind := .law, title := "Amalgamations: paid-up capital, options, obligations and triangular mergers", citation := "ITA 87(3), (3.1), (5)-(7), (9)"
+          statement := "The new corporation's paid-up capital is ground to the predecessors' (added back as later deemed " ++
+            "dividends make it up), unless identical classes are continued on election; options and bonds of a predecessor " ++
+            "exchanged for the new corporation's roll over at cost (bonds only at the same maturity amount), and its debts " ++
+            "continue as if issued by it; in a triangular merger the parent's shares count as the new corporation's, the " ++
+            "parent's paid-up capital is ground the same way, and a parent owning all the new corporation's shares may bump " ++
+            "their cost up to the new corporation's net tax cost beyond the predecessor shares' cost. Proven: the grind " ++
+            "never exceeds a class's paid-up capital nor raises it, the exchanges give no gain, and the bump never exceeds " ++
+            "the room."
+          lean := [``AmalgamationShares.reduction, ``AmalgamationShares.addBack, ``AmalgamationShares.paidUpCapital,
+            ``AmalgamationShares.Exchange.rolls, ``AmalgamationShares.Exchange.proceeds, ``AmalgamationShares.Exchange.newCost,
+            ``AmalgamationShares.optionTCP, ``AmalgamationShares.afterG1, ``AmalgamationShares.Triangular.room,
+            ``AmalgamationShares.bumps, ``AmalgamationShares.Triangular.costs, ``AmalgamationShares.reduction_le,
+            ``AmalgamationShares.paidUpCapital_le, ``AmalgamationShares.no_gain, ``AmalgamationShares.bumps_le,
+            ``AmalgamationShares.bump_total] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
