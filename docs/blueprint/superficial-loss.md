@@ -1504,11 +1504,11 @@ The cost of a part disposed of is the portion of the whole's adjusted cost base 
 
 ### R39. Corporate attribution
 
-**Status:** proven · **Citation:** ITA 74.4(2); 74.5(5) · **Uses:** R21, R22
+**Status:** proven · **Citation:** ITA 74.4; 74.5(4), (5) · **Uses:** R21, R22
 
 An individual who transfers or lends property to a corporation, with a main purpose of reducing their income and benefiting a spouse or minor child, niece or nephew who is a specified shareholder, is deemed to receive interest at the prescribed rate on the amount outstanding, less interest received and dividends included on the shares taken back; not while the corporation is a small business corporation. Proven: dividends on the freeze shares at least equal to the prescribed interest leave nothing deemed.
 
-**Lean:** [`Canteen.ITA.CorporateAttribution.applies`](../../Canteen/ITA/S74/CorporateAttribution.lean#L61), [`Canteen.ITA.CorporateAttribution.deemedInterest`](../../Canteen/ITA/S74/CorporateAttribution.lean#L85), [`Canteen.ITA.CorporateAttribution.dividends_cover`](../../Canteen/ITA/S74/CorporateAttribution.lean#L113), [`Canteen.ITA.CorporateAttribution.not_for_small_business`](../../Canteen/ITA/S74/CorporateAttribution.lean#L109)
+**Lean:** [`Canteen.ITA.CorporateAttribution.applies`](../../Canteen/ITA/S74/CorporateAttribution.lean#L96), [`Canteen.ITA.CorporateAttribution.deemedInterest`](../../Canteen/ITA/S74/CorporateAttribution.lean#L126), [`Canteen.ITA.CorporateAttribution.dividends_cover`](../../Canteen/ITA/S74/CorporateAttribution.lean#L154), [`Canteen.ITA.CorporateAttribution.not_for_small_business`](../../Canteen/ITA/S74/CorporateAttribution.lean#L150), [`Canteen.ITA.CorporateAttribution.Advance.outstanding`](../../Canteen/ITA/S74/CorporateAttribution.lean#L60), [`Canteen.ITA.CorporateAttribution.outstandingAmount`](../../Canteen/ITA/S74/CorporateAttribution.lean#L116), [`Canteen.ITA.CorporateAttribution.all_excluded`](../../Canteen/ITA/S74/CorporateAttribution.lean#L161), [`Canteen.ITA.CorporateAttribution.shielded`](../../Canteen/ITA/S74/CorporateAttribution.lean#L164), [`Canteen.ITA.CorporateAttribution.living_apart`](../../Canteen/ITA/S74/CorporateAttribution.lean#L168)
 
 ### R40. Tax on split income
 

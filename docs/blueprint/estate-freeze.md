@@ -97,6 +97,7 @@ flowchart TD
   C1["<b>(a)</b> A designated person (a spouse or common-law<br/>partner, or a minor child, niece or nephew)<br/>is a specified shareholder of the<br/>corporation<br/>[ITA 74.4(2)(a)]"]:::fact
   C2["<b>(b)</b> The individual was resident in Canada<br/>[ITA 74.4(2)(b)]"]:::fact
   E0["<b>(c)</b> The corporation was a small business<br/>corporation throughout the period<br/><i>judgment call: judgment calls computed from the facts</i><br/>[ITA 74.4(2)(c)]"]:::judgment
+  E1["<b>74.5(4)</b> The designated person is the spouse or<br/>common-law partner, living apart throughout<br/>because of a breakdown<br/>[ITA 74.4(2) 74.5(4)]"]:::fact
   Y(["subsection 74.4(2) applies"]):::yes
   N(["subsection 74.4(2) does not apply"]):::no
   S --> C0
@@ -106,8 +107,10 @@ flowchart TD
   C1 -->|not met| N
   C2 -->|met| E0
   C2 -->|not met| N
-  E0 -->|does not apply| Y
+  E0 -->|does not apply| E1
   E0 -->|applies| N
+  E1 -->|does not apply| Y
+  E1 -->|applies| N
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
   classDef judgment fill:#ffe0b2,stroke:#ef6c00,color:#e65100
   classDef rule fill:#bbdefb,stroke:#1565c0,color:#0d47a1
@@ -149,7 +152,7 @@ In a reorganization of capital, old shares exchanged for new shares go at their 
 
 A transfer to a corporation to benefit a spouse or minor child is taxed as prescribed-rate interest, less dividends on the shares taken back, unless the corporation is a small business corporation.
 
-**Lean:** [`Canteen.ITA.CorporateAttribution.applies`](../../Canteen/ITA/S74/CorporateAttribution.lean#L61), [`Canteen.ITA.CorporateAttribution.deemedInterest`](../../Canteen/ITA/S74/CorporateAttribution.lean#L85)
+**Lean:** [`Canteen.ITA.CorporateAttribution.applies`](../../Canteen/ITA/S74/CorporateAttribution.lean#L96), [`Canteen.ITA.CorporateAttribution.deemedInterest`](../../Canteen/ITA/S74/CorporateAttribution.lean#L126)
 
 ## Facts
 
@@ -257,8 +260,9 @@ Relies on no judgment calls.
 2. A designated person (a spouse or common-law partner, or a minor child, niece or nephew) is a specified shareholder of the corporation. [ITA 74.4(2)(a)]
 3. The individual was resident in Canada. [ITA 74.4(2)(b)]
 4. The corporation was not a small business corporation. [ITA 74.4(2)(c)]
-5. Therefore subsection 74.4(2) applies. [ITA 74.4(2)]
-6. Interest at the prescribed rate on $2,000,000.00 for 12 months would be $60,000.00; less interest received of $0.00, dividends included of $0.00, and split income dividends of $0.00, the individual is deemed to receive $60,000.00 of interest. [ITA 74.4(2)(d)–(g)]
+5. The designated person is not a spouse or partner living apart because of a breakdown. [ITA 74.4(2) 74.5(4)]
+6. Therefore subsection 74.4(2) applies. [ITA 74.4(2)]
+7. Interest at the prescribed rate on $2,000,000.00 for 12 months would be $60,000.00; less interest received of $0.00, dividends included of $0.00, and split income dividends of $0.00, the individual is deemed to receive $60,000.00 of interest. [ITA 74.4(2)(d)–(g)]
 Relies on these judgment calls:
 - J-SBC: Is all or substantially all of the fair market value of Opco's assets attributable to assets used principally in an active business carried on primarily in Canada, throughout 2025? Assumed: no. Risk: high.
 Overall risk: high.

@@ -825,6 +825,7 @@ flowchart TD
   C1["<b>(a)</b> A designated person (a spouse or common-law<br/>partner, or a minor child, niece or nephew)<br/>is a specified shareholder of the<br/>corporation<br/>[ITA 74.4(2)(a)]"]:::fact
   C2["<b>(b)</b> The individual was resident in Canada<br/>[ITA 74.4(2)(b)]"]:::fact
   E0["<b>(c)</b> The corporation was a small business<br/>corporation throughout the period<br/><i>judgment call: judgment calls computed from the facts</i><br/>[ITA 74.4(2)(c)]"]:::judgment
+  E1["<b>74.5(4)</b> The designated person is the spouse or<br/>common-law partner, living apart throughout<br/>because of a breakdown<br/>[ITA 74.4(2) 74.5(4)]"]:::fact
   Y(["subsection 74.4(2) applies"]):::yes
   N(["subsection 74.4(2) does not apply"]):::no
   S --> C0
@@ -834,8 +835,10 @@ flowchart TD
   C1 -->|not met| N
   C2 -->|met| E0
   C2 -->|not met| N
-  E0 -->|does not apply| Y
+  E0 -->|does not apply| E1
   E0 -->|applies| N
+  E1 -->|does not apply| Y
+  E1 -->|applies| N
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
   classDef judgment fill:#ffe0b2,stroke:#ef6c00,color:#e65100
   classDef rule fill:#bbdefb,stroke:#1565c0,color:#0d47a1

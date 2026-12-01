@@ -259,7 +259,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S39.CanadianSecurities, "39(4) to (6) the Canadian securities election"),
    (`Canteen.ITA.S50.BadDebtOrShare, "50(1) bad debts and worthless shares"),
    (`Canteen.ITA.S43.PartialDisposition, "43(1) part of a property"),
-   (`Canteen.ITA.S74.CorporateAttribution, "74.4(2) corporate attribution"),
+   (`Canteen.ITA.S74.CorporateAttribution, "74.4 corporate attribution"),
    (`Canteen.ITA.S120_4.SplitIncome, "120.4 tax on split income"),
    (`Canteen.ITA.S117.Rates, "117(2) the federal rates"),
    (`Canteen.ITA.S118.PersonalCredits, "118(1), (1.1) personal amounts"),

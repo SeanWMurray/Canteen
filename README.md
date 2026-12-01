@@ -85,7 +85,7 @@ Canteen/
     S70/Death.lean             70(5), (6), (6.2): deemed disposition on death, the spousal rollover, depreciable property
     S74/Attribution.lean       74.2(1), 74.5(1), (3): capital gains attributed back to the transferor
     S74/IncomeAttribution.lean   74.1(1) to (3), 74.5(2), (3)(a): income attributed back to the transferor or lender
-    S74/CorporateAttribution.lean   74.4(2): corporate attribution, at the prescribed rate
+    S74/CorporateAttribution.lean   74.4: corporate attribution, at the prescribed rate
     S120_4/SplitIncome.lean    120.4: tax on split income, by age, at the highest rate
     S117_1/Indexation.lean     117.1: indexing the dollar amounts, from Statistics Canada's CPI
     S117_1/YearAmounts.lean    every indexed amount for each taxation year, proven equal to the computation

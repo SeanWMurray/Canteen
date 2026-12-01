@@ -75,7 +75,7 @@ flowchart BT
   v66["39(4) to (6) the Canadian securities election"]:::prov
   v67["50(1) bad debts and worthless shares"]:::prov
   v68["43(1) part of a property"]:::prov
-  v69["74.4(2) corporate attribution"]:::prov
+  v69["74.4 corporate attribution"]:::prov
   v70["123 to 125 corporate rates"]:::prov
   v71["123.3, 129, 186 refundable taxes"]:::prov
   v72["15(2), 80.4 shareholder loans"]:::prov

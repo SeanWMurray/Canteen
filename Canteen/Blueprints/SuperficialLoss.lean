@@ -606,14 +606,16 @@ def blueprint : Blueprint where
           statement := "The cost of a part disposed of is the portion of the whole's adjusted cost base reasonably attributable " ++
             "to it (usually by value, which can be a judgment call); the rest stays with the part kept. Proven: the two add up."
           lean := [``PartialDisposition.partCost, ``PartialDisposition.costs_add_up], uses := ["R8"] },
-        { id := "R39", kind := .law, title := "Corporate attribution", citation := "ITA 74.4(2); 74.5(5)"
+        { id := "R39", kind := .law, title := "Corporate attribution", citation := "ITA 74.4; 74.5(4), (5)"
           statement := "An individual who transfers or lends property to a corporation, with a main purpose of reducing their " ++
             "income and benefiting a spouse or minor child, niece or nephew who is a specified shareholder, is deemed to " ++
             "receive interest at the prescribed rate on the amount outstanding, less interest received and dividends included " ++
             "on the shares taken back; not while the corporation is a small business corporation. Proven: dividends on the " ++
             "freeze shares at least equal to the prescribed interest leave nothing deemed."
           lean := [``CorporateAttribution.applies, ``CorporateAttribution.deemedInterest, ``CorporateAttribution.dividends_cover,
-            ``CorporateAttribution.not_for_small_business], uses := ["R21", "R22"] },
+            ``CorporateAttribution.not_for_small_business, ``CorporateAttribution.Advance.outstanding,
+            ``CorporateAttribution.outstandingAmount, ``CorporateAttribution.all_excluded, ``CorporateAttribution.shielded,
+            ``CorporateAttribution.living_apart], uses := ["R21", "R22"] },
         { id := "R40", kind := .law, title := "Tax on split income", citation := "ITA 120.4(1)–(3); 20(1)(ww)"
           statement := "A specified individual's private-company dividends and related-business income, other than excluded " ++
             "amounts (by age: inherited property, exempt gains, no related business or an excluded business, a reasonable " ++

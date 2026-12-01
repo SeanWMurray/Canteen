@@ -34,4 +34,21 @@ example : deemedInterest { freeze with mainPurpose := .judged "J-74.4" false } =
 -- The children are adults (not designated persons): nothing.
 example : deemedInterest { freeze with designatedShareholder := false } = 0 := by decide
 
+/-! ## 74.4(3), (4), 74.5(4) -/
+
+-- (3)(a): the portfolio for preferred shares and $200,000 of cash: $800,000 outstanding, $24,000 deemed.
+example : deemedInterest { freeze with advance := some (.transfer 100000000 20000000 0) } = 2400000 := by decide
+-- Later, $300,000 of the preferred shares redeemed for cash: $700,000 outstanding. A note would not count.
+example : outstandingAmount { freeze with advance := some (.transfer 100000000 0 30000000) } = 70000000 := by decide
+-- (3)(b): a $500,000 loan, $100,000 repaid in cash: $400,000.
+example : outstandingAmount { freeze with advance := some (.loan 50000000 10000000) } = 40000000 := by decide
+-- All in shares and debt: all of the value is outstanding.
+example : outstandingAmount { freeze with advance := some (.transfer 100000000 0 0) } = 100000000 := by decide
+-- (4): the children's only interest is through a trust that cannot pay them until 18, and has not: no attribution,
+-- and no reliance on the main-purpose call.
+example : deemedInterest { freeze with trustShield := true } = 0 ∧ (rule.explain { freeze with trustShield := true }).reliesOn = [] := by
+  decide
+-- 74.5(4): a spouse living apart after a breakdown: none.
+example : deemedInterest { freeze with livingApart := true } = 0 := by decide
+
 end Canteen.Tests.CorporateAttribution
