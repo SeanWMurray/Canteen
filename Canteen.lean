@@ -172,6 +172,7 @@ import Canteen.ITA.S88.BumpDenial
 import Canteen.ITA.S112.DividendDeductionDenial
 import Canteen.ITA.S34_1.OffCalendarFiscalPeriod
 import Canteen.ITA.S18.InterestLimitation
+import Canteen.ITA.S31.RestrictedFarmLoss
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -389,3 +390,4 @@ import Canteen.Tests.BumpDenial
 import Canteen.Tests.DividendDeductionDenial
 import Canteen.Tests.OffCalendarFiscalPeriod
 import Canteen.Tests.InterestLimitation
+import Canteen.Tests.RestrictedFarmLoss

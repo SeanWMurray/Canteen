@@ -158,8 +158,9 @@ flowchart BT
   v149["112(2)-(2.9) the dividend deduction from non-residents, and its denials"]:::prov
   v150["34.1, 249.1 a proprietor's off-calendar fiscal period"]:::prov
   v151["18.2 the excessive interest and financing expenses limitation"]:::prov
-  v152["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v153["50(2) bad personal-use debts"]:::prov
+  v152["31 restricted farm losses"]:::prov
+  v153["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v154["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -271,13 +272,13 @@ flowchart BT
   v144 --> v146
   v144 --> v147
   v41 --> v148
-  v19 --> v152
-  v20 --> v152
-  v32 --> v152
-  v80 --> v152
-  v71 --> v152
-  v81 --> v152
-  v73 --> v152
-  v35 --> v152
+  v19 --> v153
+  v20 --> v153
+  v32 --> v153
+  v80 --> v153
+  v71 --> v153
+  v81 --> v153
+  v73 --> v153
+  v35 --> v153
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

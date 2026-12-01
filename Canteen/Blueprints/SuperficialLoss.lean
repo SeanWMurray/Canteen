@@ -143,6 +143,7 @@ import Canteen.ITA.S88.BumpDenial
 import Canteen.ITA.S112.DividendDeductionDenial
 import Canteen.ITA.S34_1.OffCalendarFiscalPeriod
 import Canteen.ITA.S18.InterestLimitation
+import Canteen.ITA.S31.RestrictedFarmLoss
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1659,6 +1660,16 @@ def blueprint : Blueprint where
             ``InterestLimitation.cumulativeCapacity, ``InterestLimitation.allowed, ``InterestLimitation.denied_le,
             ``InterestLimitation.allowed_add, ``InterestLimitation.excluded_nil, ``InterestLimitation.within_capacity,
             ``InterestLimitation.small_ccpc] },
+        { id := "R145", kind := .law, title := "Restricted farm losses", citation := "ITA 31; 111(1)(c), (8) \"farm loss\""
+          statement := "A taxpayer whose chief source of income is not farming (alone or with a subordinate source) deducts " ++
+            "only $2,500 of a farming loss plus half of the next $30,000, $17,500 at most (research deductions apart); the " ++
+            "rest is a restricted farm loss, deductible only against farming income of the 20 preceding or 3 following " ++
+            "years. Farming combined with processing its output is outside the rule. Proven: the cap never exceeds " ++
+            "$17,500, allowed and restricted cover the loss, a farmer deducts it all, and a loss of $32,500 or more is " ++
+            "allowed at $17,500."
+          lean := [``RestrictedFarmLoss.applies, ``RestrictedFarmLoss.cap, ``RestrictedFarmLoss.allowed, ``RestrictedFarmLoss.restricted,
+            ``RestrictedFarmLoss.carryDeduction, ``RestrictedFarmLoss.inWindow, ``RestrictedFarmLoss.cap_le,
+            ``RestrictedFarmLoss.covers, ``RestrictedFarmLoss.full_farmer, ``RestrictedFarmLoss.large_loss] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
