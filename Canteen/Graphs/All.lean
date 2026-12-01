@@ -125,6 +125,7 @@ import Canteen.ITA.S125.SmallBusinessDeduction
 import Canteen.ITA.S80.DebtForgiveness
 import Canteen.ITA.S61.DebtForgivenessRelief
 import Canteen.ITA.S80.ForgivenAmountTransfers
+import Canteen.ITA.S80.DeemedSettlements
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -365,6 +366,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S80.DebtForgiveness, "80 debt forgiveness"),
    (`Canteen.ITA.S61.DebtForgivenessRelief, "61.2-61.4 relief from the debt forgiveness inclusion"),
    (`Canteen.ITA.S80.ForgivenAmountTransfers, "80.03, 80.04 surrender gains and transferred forgiven amounts"),
+   (`Canteen.ITA.S80.DeemedSettlements, "80.01 deemed settlements"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

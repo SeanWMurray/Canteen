@@ -138,6 +138,7 @@ import Canteen.ITA.S125.SmallBusinessDeduction
 import Canteen.ITA.S80.DebtForgiveness
 import Canteen.ITA.S61.DebtForgivenessRelief
 import Canteen.ITA.S80.ForgivenAmountTransfers
+import Canteen.ITA.S80.DeemedSettlements
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1586,6 +1587,20 @@ def blueprint : Blueprint where
             ``ForgivenAmountTransfers.Agreement.liabilityCap, ``ForgivenAmountTransfers.designate_split,
             ``ForgivenAmountTransfers.covered, ``ForgivenAmountTransfers.transferred_forgiven,
             ``ForgivenAmountTransfers.liability_le], uses := ["R137"] },
+        { id := "R140", kind := .law, title := "Deemed settlements of debts", citation := "ITA 80.01"
+          statement := "A debt between corporations that amalgamate, or between a parent and a subsidiary wound into it (on " ++
+            "election), is settled at the holder's cost; a debt bought by a non-arm's length person (or one with a 25% " ++
+            "interest) for less than 80% of its principal is settled at that price; a debt to an unrelated creditor that " ++
+            "becomes statute-barred is settled for nothing; and half of a later payment beyond what was left unforgiven is " ++
+            "deducted. Proven: a debt bought at 80% or more, or never held at arm's length, is not settled by parking; " ++
+            "the forgiven amount on parking is the principal less the price; and the later deduction is at most half the " ++
+            "payment."
+          lean := [``DeemedSettlements.significantInterest, ``DeemedSettlements.deemedPayment, ``DeemedSettlements.onAmalgamation,
+            ``DeemedSettlements.onWindingUp, ``DeemedSettlements.preferredOnWindingUp, ``DeemedSettlements.Holding.specified,
+            ``DeemedSettlements.Holding.parked, ``DeemedSettlements.Holding.settles, ``DeemedSettlements.Holding.settlement,
+            ``DeemedSettlements.statuteBarred, ``DeemedSettlements.LaterPayment.b, ``DeemedSettlements.LaterPayment.deduction,
+            ``DeemedSettlements.eighty_percent, ``DeemedSettlements.never_specified, ``DeemedSettlements.parking_forgiven,
+            ``DeemedSettlements.later_le], uses := ["R137"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

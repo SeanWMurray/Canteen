@@ -153,8 +153,9 @@ flowchart BT
   v144["80 debt forgiveness"]:::prov
   v145["61.2-61.4 relief from the debt forgiveness inclusion"]:::prov
   v146["80.03, 80.04 surrender gains and transferred forgiven amounts"]:::prov
-  v147["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v148["50(2) bad personal-use debts"]:::prov
+  v147["80.01 deemed settlements"]:::prov
+  v148["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v149["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -264,13 +265,14 @@ flowchart BT
   v61 --> v124
   v57 --> v126
   v144 --> v146
-  v19 --> v147
-  v20 --> v147
-  v32 --> v147
-  v80 --> v147
-  v71 --> v147
-  v81 --> v147
-  v73 --> v147
-  v35 --> v147
+  v144 --> v147
+  v19 --> v148
+  v20 --> v148
+  v32 --> v148
+  v80 --> v148
+  v71 --> v148
+  v81 --> v148
+  v73 --> v148
+  v35 --> v148
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
