@@ -136,6 +136,7 @@ import Canteen.ITA.S74.TrustAttribution
 import Canteen.ITA.S56.LoanAttribution
 import Canteen.ITA.S125.SmallBusinessDeduction
 import Canteen.ITA.S80.DebtForgiveness
+import Canteen.ITA.S61.DebtForgivenessRelief
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1555,6 +1556,20 @@ def blueprint : Blueprint where
           lean := [``DebtForgiveness.forgiven, ``DebtForgiveness.reduceOldest, ``DebtForgiveness.stage, ``DebtForgiveness.run,
             ``DebtForgiveness.nonCapitalLeft, ``DebtForgiveness.inclusion, ``DebtForgiveness.conserved,
             ``DebtForgiveness.within_losses, ``DebtForgiveness.inclusion_le, ``DebtForgiveness.bankrupt_nil] },
+        { id := "R138", kind := .law, title := "Relief from the debt forgiveness inclusion", citation := "ITA 61.2-61.4"
+          statement := "An individual may deduct the 80(13) inclusion except 20% of income over $40,000; an insolvent " ++
+            "corporation deducts all of it except twice its net worth (assets, taxes paid and recent distributions to " ++
+            "insiders, less liabilities, distress preferred shares and half its other income), unless it manufactured the " ++
+            "insolvency; and a corporation or trust may spread the rest over five years by a reserve of 4/5, 3/5, 2/5 and " ++
+            "1/5. Proven: an individual with $40,000 or less of other income deducts it all, the corporate deduction never " ++
+            "exceeds the inclusion and is all of it when insolvent and none of it when worth half, and the first year's " ++
+            "reserve is at most 4/5."
+          lean := [``DebtForgivenessRelief.Individual.limit, ``DebtForgivenessRelief.Corporation.e,
+            ``DebtForgivenessRelief.Corporation.netWorth, ``DebtForgivenessRelief.Corporation.deduction,
+            ``DebtForgivenessRelief.Reserve.paraA, ``DebtForgivenessRelief.Reserve.paraB, ``DebtForgivenessRelief.Reserve.limit,
+            ``DebtForgivenessRelief.individual_low_income, ``DebtForgivenessRelief.deduction_le,
+            ``DebtForgivenessRelief.insolvent, ``DebtForgivenessRelief.solvent, ``DebtForgivenessRelief.reserve_first_year],
+          uses := ["R137"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

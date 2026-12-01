@@ -44,8 +44,8 @@ partnership, otherwise 1/2.
 
 The debtor's balances (the relevant loss balances by year, oldest first; the room under (5), (6), (8), (9), (10) and
 (11)), the designations (none given: the maximum), the B amounts, and the residual balance are given. Losses are
-reduced oldest year first, and the applicable fraction is 1/2. 80(15) to (18), 80.01 to 80.04 and 61.2 to 61.4 are
-not encoded. Amounts are rounded down to the cent.
+reduced oldest year first, and the applicable fraction is 1/2. 80(15) to (18), 80.01 to 80.04 are not encoded; 61.2
+to 61.4 are in `DebtForgivenessRelief`. Amounts are rounded down to the cent.
 -/
 
 namespace Canteen.ITA.DebtForgiveness

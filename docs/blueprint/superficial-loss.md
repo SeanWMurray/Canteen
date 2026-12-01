@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 177 statements:** 158 proven, 16 encoded, 3 not formalized.
+**Status of the 178 statements:** 159 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -177,16 +177,17 @@ graph TD
   n164["R135 · Interest-free and low-interest loans"]:::proven
   n165["R136 · The small business deduction"]:::proven
   n166["R137 · Debt forgiveness"]:::proven
-  n167["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n168["R87 · The student loan interest credit"]:::proven
-  n169["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n170["R35 · An individual's year, to taxable income and tax"]:::proven
-  n171["R48 · The minimum tax"]:::proven
-  n172["R11 · The principal residence exemption"]:::proven
-  n173["R2 · Cost of the substituted property"]:::proven
-  n174["N1 · Inputs decided by other provisions"]:::notFormalized
-  n175["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n176["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n167["R138 · Relief from the debt forgiveness inclusion"]:::proven
+  n168["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n169["R87 · The student loan interest credit"]:::proven
+  n170["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n171["R35 · An individual's year, to taxable income and tax"]:::proven
+  n172["R48 · The minimum tax"]:::proven
+  n173["R11 · The principal residence exemption"]:::proven
+  n174["R2 · Cost of the substituted property"]:::proven
+  n175["N1 · Inputs decided by other provisions"]:::notFormalized
+  n176["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n177["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -357,59 +358,60 @@ graph TD
   n82 --> n160
   n88 --> n160
   n82 --> n162
-  n44 --> n167
-  n45 --> n167
-  n57 --> n167
-  n60 --> n167
-  n77 --> n167
-  n78 --> n167
-  n80 --> n167
-  n101 --> n167
-  n102 --> n167
-  n103 --> n167
-  n44 --> n170
-  n45 --> n170
-  n53 --> n170
-  n55 --> n170
-  n56 --> n170
-  n58 --> n170
-  n73 --> n170
-  n74 --> n170
-  n75 --> n170
-  n76 --> n170
-  n81 --> n170
-  n82 --> n170
-  n83 --> n170
-  n84 --> n170
-  n85 --> n170
-  n87 --> n170
-  n88 --> n170
-  n89 --> n170
-  n90 --> n170
-  n91 --> n170
-  n92 --> n170
-  n93 --> n170
-  n94 --> n170
-  n97 --> n170
-  n100 --> n170
-  n168 --> n170
-  n169 --> n170
+  n166 --> n167
+  n44 --> n168
+  n45 --> n168
+  n57 --> n168
+  n60 --> n168
+  n77 --> n168
+  n78 --> n168
+  n80 --> n168
+  n101 --> n168
+  n102 --> n168
+  n103 --> n168
+  n44 --> n171
+  n45 --> n171
+  n53 --> n171
+  n55 --> n171
+  n56 --> n171
+  n58 --> n171
+  n73 --> n171
+  n74 --> n171
+  n75 --> n171
+  n76 --> n171
+  n81 --> n171
+  n82 --> n171
+  n83 --> n171
+  n84 --> n171
+  n85 --> n171
+  n87 --> n171
+  n88 --> n171
+  n89 --> n171
+  n90 --> n171
+  n91 --> n171
+  n92 --> n171
+  n93 --> n171
+  n94 --> n171
+  n97 --> n171
+  n100 --> n171
+  n169 --> n171
   n170 --> n171
-  n44 --> n172
-  n50 --> n172
-  n11 --> n173
-  n1 --> n174
-  n5 --> n174
-  n6 --> n174
-  n8 --> n174
-  n37 --> n174
-  n173 --> n174
-  n38 --> n174
-  n30 --> n175
-  n32 --> n176
-  n34 --> n176
-  n39 --> n176
-  n42 --> n176
+  n171 --> n172
+  n44 --> n173
+  n50 --> n173
+  n11 --> n174
+  n1 --> n175
+  n5 --> n175
+  n6 --> n175
+  n8 --> n175
+  n37 --> n175
+  n174 --> n175
+  n38 --> n175
+  n30 --> n176
+  n32 --> n177
+  n34 --> n177
+  n39 --> n177
+  n42 --> n177
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -593,16 +595,17 @@ graph TD
   n164["R135"]:::proven
   n165["R136"]:::proven
   n166["R137"]:::proven
-  n167["R70"]:::proven
-  n168["R87"]:::proven
-  n169["R94"]:::proven
-  n170["R35"]:::proven
-  n171["R48"]:::proven
-  n172["R11"]:::proven
-  n173["R2"]:::proven
-  n174["N1"]:::notFormalized
-  n175["N2"]:::notFormalized
-  n176["N4"]:::notFormalized
+  n167["R138"]:::proven
+  n168["R70"]:::proven
+  n169["R87"]:::proven
+  n170["R94"]:::proven
+  n171["R35"]:::proven
+  n172["R48"]:::proven
+  n173["R11"]:::proven
+  n174["R2"]:::proven
+  n175["N1"]:::notFormalized
+  n176["N2"]:::notFormalized
+  n177["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -853,68 +856,69 @@ graph TD
   n88 --> n160
   n82 -.-> n160
   n82 -.-> n162
-  n44 --> n167
-  n57 --> n167
-  n45 --> n167
-  n101 --> n167
-  n102 --> n167
-  n103 --> n167
-  n78 --> n167
-  n77 --> n167
-  n80 --> n167
-  n60 -.-> n167
-  n93 --> n170
-  n55 --> n170
-  n94 --> n170
-  n81 --> n170
-  n91 --> n170
-  n84 --> n170
-  n58 --> n170
-  n87 --> n170
-  n97 --> n170
-  n169 --> n170
-  n44 --> n170
-  n73 --> n170
-  n56 --> n170
-  n100 --> n170
-  n92 --> n170
-  n85 --> n170
-  n53 --> n170
-  n45 --> n170
-  n89 --> n170
-  n90 --> n170
-  n168 --> n170
-  n82 --> n170
-  n74 --> n170
-  n83 --> n170
-  n76 --> n170
-  n75 --> n170
-  n88 -.-> n170
+  n166 -.-> n167
+  n44 --> n168
+  n57 --> n168
+  n45 --> n168
+  n101 --> n168
+  n102 --> n168
+  n103 --> n168
+  n78 --> n168
+  n77 --> n168
+  n80 --> n168
+  n60 -.-> n168
+  n93 --> n171
   n55 --> n171
-  n170 --> n171
+  n94 --> n171
   n81 --> n171
   n91 --> n171
   n84 --> n171
   n58 --> n171
   n87 --> n171
+  n97 --> n171
+  n170 --> n171
+  n44 --> n171
   n73 --> n171
-  n45 --> n171
+  n56 --> n171
   n100 --> n171
-  n44 -.-> n172
-  n50 -.-> n172
-  n11 -.-> n173
-  n1 -.-> n174
-  n5 -.-> n174
-  n6 -.-> n174
-  n8 -.-> n174
-  n37 -.-> n174
-  n173 -.-> n174
-  n38 -.-> n174
-  n30 -.-> n175
-  n32 -.-> n176
-  n34 -.-> n176
-  n39 -.-> n176
-  n42 -.-> n176
+  n92 --> n171
+  n85 --> n171
+  n53 --> n171
+  n45 --> n171
+  n89 --> n171
+  n90 --> n171
+  n169 --> n171
+  n82 --> n171
+  n74 --> n171
+  n83 --> n171
+  n76 --> n171
+  n75 --> n171
+  n88 -.-> n171
+  n55 --> n172
+  n171 --> n172
+  n81 --> n172
+  n91 --> n172
+  n84 --> n172
+  n58 --> n172
+  n87 --> n172
+  n73 --> n172
+  n45 --> n172
+  n100 --> n172
+  n44 -.-> n173
+  n50 -.-> n173
+  n11 -.-> n174
+  n1 -.-> n175
+  n5 -.-> n175
+  n6 -.-> n175
+  n8 -.-> n175
+  n37 -.-> n175
+  n174 -.-> n175
+  n38 -.-> n175
+  n30 -.-> n176
+  n32 -.-> n177
+  n34 -.-> n177
+  n39 -.-> n177
+  n42 -.-> n177
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2269,6 +2273,14 @@ A CCPC deducts 19% (by days, 17.5% before 2018 and 18% in 2018) of the least of 
 When a commercial debt is settled for less than its principal (or issue price), the forgiven amount reduces, in order, the debtor's non-capital, farm and restricted farm losses; then (at the inclusion rate) business investment losses and net capital losses; then, as designated, depreciable property and resource pools; then, each only once the earlier ones are used to the maximum, the cost of capital property, of shares and debts of other corporations, and of related shares and partnership interests; it may give a capital gain against the year's capital losses; and half of what remains (all of it for a partnership) is income, with related-share designations brought back in up to the residual balance. Proven: the steps and what remains add up to the forgiven amount, a debt forgiven within ordinary losses gives no income, a corporation includes at most half, and a bankrupt has nothing forgiven.
 
 **Lean:** [`Canteen.ITA.DebtForgiveness.forgiven`](../../Canteen/ITA/S80/DebtForgiveness.lean#L105), [`Canteen.ITA.DebtForgiveness.reduceOldest`](../../Canteen/ITA/S80/DebtForgiveness.lean#L109), [`Canteen.ITA.DebtForgiveness.stage`](../../Canteen/ITA/S80/DebtForgiveness.lean#L114), [`Canteen.ITA.DebtForgiveness.run`](../../Canteen/ITA/S80/DebtForgiveness.lean#L138), [`Canteen.ITA.DebtForgiveness.nonCapitalLeft`](../../Canteen/ITA/S80/DebtForgiveness.lean#L161), [`Canteen.ITA.DebtForgiveness.inclusion`](../../Canteen/ITA/S80/DebtForgiveness.lean#L164), [`Canteen.ITA.DebtForgiveness.conserved`](../../Canteen/ITA/S80/DebtForgiveness.lean#L204), [`Canteen.ITA.DebtForgiveness.within_losses`](../../Canteen/ITA/S80/DebtForgiveness.lean#L220), [`Canteen.ITA.DebtForgiveness.inclusion_le`](../../Canteen/ITA/S80/DebtForgiveness.lean#L227), [`Canteen.ITA.DebtForgiveness.bankrupt_nil`](../../Canteen/ITA/S80/DebtForgiveness.lean#L233)
+
+### R138. Relief from the debt forgiveness inclusion
+
+**Status:** proven · **Citation:** ITA 61.2-61.4 · **Uses:** R137
+
+An individual may deduct the 80(13) inclusion except 20% of income over $40,000; an insolvent corporation deducts all of it except twice its net worth (assets, taxes paid and recent distributions to insiders, less liabilities, distress preferred shares and half its other income), unless it manufactured the insolvency; and a corporation or trust may spread the rest over five years by a reserve of 4/5, 3/5, 2/5 and 1/5. Proven: an individual with $40,000 or less of other income deducts it all, the corporate deduction never exceeds the inclusion and is all of it when insolvent and none of it when worth half, and the first year's reserve is at most 4/5.
+
+**Lean:** [`Canteen.ITA.DebtForgivenessRelief.Individual.limit`](../../Canteen/ITA/S61/DebtForgivenessRelief.lean#L51), [`Canteen.ITA.DebtForgivenessRelief.Corporation.e`](../../Canteen/ITA/S61/DebtForgivenessRelief.lean#L76), [`Canteen.ITA.DebtForgivenessRelief.Corporation.netWorth`](../../Canteen/ITA/S61/DebtForgivenessRelief.lean#L79), [`Canteen.ITA.DebtForgivenessRelief.Corporation.deduction`](../../Canteen/ITA/S61/DebtForgivenessRelief.lean#L83), [`Canteen.ITA.DebtForgivenessRelief.Reserve.paraA`](../../Canteen/ITA/S61/DebtForgivenessRelief.lean#L102), [`Canteen.ITA.DebtForgivenessRelief.Reserve.paraB`](../../Canteen/ITA/S61/DebtForgivenessRelief.lean#L105), [`Canteen.ITA.DebtForgivenessRelief.Reserve.limit`](../../Canteen/ITA/S61/DebtForgivenessRelief.lean#L108), [`Canteen.ITA.DebtForgivenessRelief.individual_low_income`](../../Canteen/ITA/S61/DebtForgivenessRelief.lean#L119), [`Canteen.ITA.DebtForgivenessRelief.deduction_le`](../../Canteen/ITA/S61/DebtForgivenessRelief.lean#L124), [`Canteen.ITA.DebtForgivenessRelief.insolvent`](../../Canteen/ITA/S61/DebtForgivenessRelief.lean#L130), [`Canteen.ITA.DebtForgivenessRelief.solvent`](../../Canteen/ITA/S61/DebtForgivenessRelief.lean#L137), [`Canteen.ITA.DebtForgivenessRelief.reserve_first_year`](../../Canteen/ITA/S61/DebtForgivenessRelief.lean#L143)
 
 ### R70. A corporation's year, to taxable income and tax
 

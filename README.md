@@ -203,6 +203,7 @@ Canteen/
     S56/LoanAttribution.lean   56(4.1)-(4.3): interest-free and low-interest loans
     S125/SmallBusinessDeduction.lean   125(1), (7): the small business deduction with partnerships and specified corporate income
     S80/DebtForgiveness.lean   80: debt forgiveness
+    S61/DebtForgivenessRelief.lean   61.2-61.4: relief from the debt forgiveness inclusion
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not
