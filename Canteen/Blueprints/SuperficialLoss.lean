@@ -151,6 +151,8 @@ import Canteen.ITA.S89.LowRateIncomePool
 import Canteen.ITA.S56.RestrictiveCovenants
 import Canteen.ITA.S12.Inducements
 import Canteen.ITA.S13.DepreciableLossTransfer
+import Canteen.ITA.S18.PersonalServicesExpenses
+import Canteen.ITA.S69.ShelteredDisposition
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1758,6 +1760,19 @@ def blueprint : Blueprint where
             ``DepreciableLossTransfer.ownerCapitalCost, ``DepreciableLossTransfer.ownerDeemedAllowance,
             ``DepreciableLossTransfer.Release.happened, ``DepreciableLossTransfer.released, ``DepreciableLossTransfer.nothing_lost,
             ``DepreciableLossTransfer.stranger, ``DepreciableLossTransfer.owner_value] },
+        { id := "R153", kind := .law, title := "The expenses of a personal services business", citation := "ITA 18(1)(p)"
+          statement := "A corporation carrying on a personal services business deducts only the incorporated employee's pay and " ++
+            "benefits, selling costs an employee could deduct, and legal costs of collecting fees. Proven: it loses exactly " ++
+            "its other expenses, and an ordinary business loses nothing."
+          lean := [``PersonalServicesExpenses.Expenses.total, ``PersonalServicesExpenses.deduction, ``PersonalServicesExpenses.denied,
+            ``PersonalServicesExpenses.psb_denied, ``PersonalServicesExpenses.ordinary_nil], uses := ["R136"] },
+        { id := "R154", kind := .law, title := "Dispositions below value to use another's deductions", citation := "ITA 69(11)-(13)"
+          statement := "Property disposed of below value in a series one of whose main purposes is to use an unaffiliated " ++
+            "person's deductions or exemption on a later disposition within three years is deemed disposed of at value; on " ++
+            "an amalgamation, property is tested at its cost amount. Proven: the rule only raises proceeds, and without a " ++
+            "later disposition within three years the proceeds stand."
+          lean := [``ShelteredDisposition.withinThreeYears, ``ShelteredDisposition.applies, ``ShelteredDisposition.deemedProceeds,
+            ``ShelteredDisposition.amalgamationProceeds, ``ShelteredDisposition.deemed_ge, ``ShelteredDisposition.late] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

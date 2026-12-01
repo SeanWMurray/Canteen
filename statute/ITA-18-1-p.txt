@@ -1,0 +1,9 @@
+Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), paragraph 18(1)(p)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+18(1) In computing the income of a taxpayer from a business or property no deduction shall be made in respect of
+
+18(1)(p) an outlay or expense to the extent that it was made or incurred by a corporation in a taxation year for the purpose of gaining or producing income from a personal services business, other than(i)the salary, wages or other remuneration paid in the year to an incorporated employee of the corporation,(ii)the cost to the corporation of any benefit or allowance provided to an incorporated employee in the year,(iii)any amount expended by the corporation in connection with the selling of property or the negotiating of contracts by the corporation if the amount would have been deductible in computing the income of an incorporated employee for a taxation year from an office or employment if the amount had been expended by the incorporated employee under a contract of employment that required the employee to pay the amount, and(iv)any amount paid by the corporation in the year as or on account of legal expenses incurred by it in collecting amounts owing to it on account of services renderedthat would, if the income of the corporation were from a business other than a personal services business, be deductible in computing its income;

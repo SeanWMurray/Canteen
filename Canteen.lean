@@ -180,6 +180,8 @@ import Canteen.ITA.S89.LowRateIncomePool
 import Canteen.ITA.S56.RestrictiveCovenants
 import Canteen.ITA.S12.Inducements
 import Canteen.ITA.S13.DepreciableLossTransfer
+import Canteen.ITA.S18.PersonalServicesExpenses
+import Canteen.ITA.S69.ShelteredDisposition
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -405,3 +407,5 @@ import Canteen.Tests.LowRateIncomePool
 import Canteen.Tests.RestrictiveCovenants
 import Canteen.Tests.Inducements
 import Canteen.Tests.DepreciableLossTransfer
+import Canteen.Tests.PersonalServicesExpenses
+import Canteen.Tests.ShelteredDisposition

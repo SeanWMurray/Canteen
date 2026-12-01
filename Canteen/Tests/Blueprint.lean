@@ -250,6 +250,8 @@ R149: proven
 R150: proven
 R151: proven
 R152: proven
+R153: proven
+R154: proven
 R70: proven
 R87: proven
 R94: proven
