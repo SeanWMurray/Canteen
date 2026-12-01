@@ -9,9 +9,9 @@ An overview of the project, drawn from the Lean.
 Every statement in every blueprint, by the status Lean computes for it.
 
 ```mermaid
-pie showData title All 425 statements in the memos and blueprints, by status
+pie showData title All 426 statements in the memos and blueprints, by status
     "encoded" : 62
-    "proven" : 306
+    "proven" : 307
     "not formalized" : 3
     "fact" : 44
     "judgment call" : 10

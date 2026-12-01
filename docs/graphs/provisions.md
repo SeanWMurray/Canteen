@@ -159,8 +159,9 @@ flowchart BT
   v150["34.1, 249.1 a proprietor's off-calendar fiscal period"]:::prov
   v151["18.2 the excessive interest and financing expenses limitation"]:::prov
   v152["31 restricted farm losses"]:::prov
-  v153["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v154["50(2) bad personal-use debts"]:::prov
+  v153["34.2 a corporation's stub period accrual"]:::prov
+  v154["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v155["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -272,13 +273,13 @@ flowchart BT
   v144 --> v146
   v144 --> v147
   v41 --> v148
-  v19 --> v153
-  v20 --> v153
-  v32 --> v153
-  v80 --> v153
-  v71 --> v153
-  v81 --> v153
-  v73 --> v153
-  v35 --> v153
+  v19 --> v154
+  v20 --> v154
+  v32 --> v154
+  v80 --> v154
+  v71 --> v154
+  v81 --> v154
+  v73 --> v154
+  v35 --> v154
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

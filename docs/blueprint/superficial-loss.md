@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 185 statements:** 166 proven, 16 encoded, 3 not formalized.
+**Status of the 186 statements:** 167 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -185,16 +185,17 @@ graph TD
   n172["R143 · A proprietor's off-calendar fiscal period"]:::proven
   n173["R144 · The excessive interest and financing expenses limitation"]:::proven
   n174["R145 · Restricted farm losses"]:::proven
-  n175["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n176["R87 · The student loan interest credit"]:::proven
-  n177["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n178["R35 · An individual's year, to taxable income and tax"]:::proven
-  n179["R48 · The minimum tax"]:::proven
-  n180["R11 · The principal residence exemption"]:::proven
-  n181["R2 · Cost of the substituted property"]:::proven
-  n182["N1 · Inputs decided by other provisions"]:::notFormalized
-  n183["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n184["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n175["R146 · A corporation's stub period accrual"]:::proven
+  n176["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n177["R87 · The student loan interest credit"]:::proven
+  n178["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n179["R35 · An individual's year, to taxable income and tax"]:::proven
+  n180["R48 · The minimum tax"]:::proven
+  n181["R11 · The principal residence exemption"]:::proven
+  n182["R2 · Cost of the substituted property"]:::proven
+  n183["N1 · Inputs decided by other provisions"]:::notFormalized
+  n184["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n185["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -369,59 +370,59 @@ graph TD
   n166 --> n168
   n166 --> n169
   n66 --> n170
-  n44 --> n175
-  n45 --> n175
-  n57 --> n175
-  n60 --> n175
-  n77 --> n175
-  n78 --> n175
-  n80 --> n175
-  n101 --> n175
-  n102 --> n175
-  n103 --> n175
-  n44 --> n178
-  n45 --> n178
-  n53 --> n178
-  n55 --> n178
-  n56 --> n178
-  n58 --> n178
-  n73 --> n178
-  n74 --> n178
-  n75 --> n178
-  n76 --> n178
-  n81 --> n178
-  n82 --> n178
-  n83 --> n178
-  n84 --> n178
-  n85 --> n178
-  n87 --> n178
-  n88 --> n178
-  n89 --> n178
-  n90 --> n178
-  n91 --> n178
-  n92 --> n178
-  n93 --> n178
-  n94 --> n178
-  n97 --> n178
-  n100 --> n178
-  n176 --> n178
-  n177 --> n178
+  n44 --> n176
+  n45 --> n176
+  n57 --> n176
+  n60 --> n176
+  n77 --> n176
+  n78 --> n176
+  n80 --> n176
+  n101 --> n176
+  n102 --> n176
+  n103 --> n176
+  n44 --> n179
+  n45 --> n179
+  n53 --> n179
+  n55 --> n179
+  n56 --> n179
+  n58 --> n179
+  n73 --> n179
+  n74 --> n179
+  n75 --> n179
+  n76 --> n179
+  n81 --> n179
+  n82 --> n179
+  n83 --> n179
+  n84 --> n179
+  n85 --> n179
+  n87 --> n179
+  n88 --> n179
+  n89 --> n179
+  n90 --> n179
+  n91 --> n179
+  n92 --> n179
+  n93 --> n179
+  n94 --> n179
+  n97 --> n179
+  n100 --> n179
+  n177 --> n179
   n178 --> n179
-  n44 --> n180
-  n50 --> n180
-  n11 --> n181
-  n1 --> n182
-  n5 --> n182
-  n6 --> n182
-  n8 --> n182
-  n37 --> n182
-  n181 --> n182
-  n38 --> n182
-  n30 --> n183
-  n32 --> n184
-  n34 --> n184
-  n39 --> n184
-  n42 --> n184
+  n179 --> n180
+  n44 --> n181
+  n50 --> n181
+  n11 --> n182
+  n1 --> n183
+  n5 --> n183
+  n6 --> n183
+  n8 --> n183
+  n37 --> n183
+  n182 --> n183
+  n38 --> n183
+  n30 --> n184
+  n32 --> n185
+  n34 --> n185
+  n39 --> n185
+  n42 --> n185
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -613,16 +614,17 @@ graph TD
   n172["R143"]:::proven
   n173["R144"]:::proven
   n174["R145"]:::proven
-  n175["R70"]:::proven
-  n176["R87"]:::proven
-  n177["R94"]:::proven
-  n178["R35"]:::proven
-  n179["R48"]:::proven
-  n180["R11"]:::proven
-  n181["R2"]:::proven
-  n182["N1"]:::notFormalized
-  n183["N2"]:::notFormalized
-  n184["N4"]:::notFormalized
+  n175["R146"]:::proven
+  n176["R70"]:::proven
+  n177["R87"]:::proven
+  n178["R94"]:::proven
+  n179["R35"]:::proven
+  n180["R48"]:::proven
+  n181["R11"]:::proven
+  n182["R2"]:::proven
+  n183["N1"]:::notFormalized
+  n184["N2"]:::notFormalized
+  n185["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -877,68 +879,68 @@ graph TD
   n166 --> n168
   n166 --> n169
   n66 -.-> n170
-  n44 --> n175
-  n57 --> n175
-  n45 --> n175
-  n101 --> n175
-  n102 --> n175
-  n103 --> n175
-  n78 --> n175
-  n77 --> n175
-  n80 --> n175
-  n60 -.-> n175
-  n93 --> n178
-  n55 --> n178
-  n94 --> n178
-  n81 --> n178
-  n91 --> n178
-  n84 --> n178
-  n58 --> n178
-  n87 --> n178
-  n97 --> n178
-  n177 --> n178
-  n44 --> n178
-  n73 --> n178
-  n56 --> n178
-  n100 --> n178
-  n92 --> n178
-  n85 --> n178
-  n53 --> n178
-  n45 --> n178
-  n89 --> n178
-  n90 --> n178
-  n176 --> n178
-  n82 --> n178
-  n74 --> n178
-  n83 --> n178
-  n76 --> n178
-  n75 --> n178
-  n88 -.-> n178
+  n44 --> n176
+  n57 --> n176
+  n45 --> n176
+  n101 --> n176
+  n102 --> n176
+  n103 --> n176
+  n78 --> n176
+  n77 --> n176
+  n80 --> n176
+  n60 -.-> n176
+  n93 --> n179
   n55 --> n179
-  n178 --> n179
+  n94 --> n179
   n81 --> n179
   n91 --> n179
   n84 --> n179
   n58 --> n179
   n87 --> n179
+  n97 --> n179
+  n178 --> n179
+  n44 --> n179
   n73 --> n179
-  n45 --> n179
+  n56 --> n179
   n100 --> n179
-  n44 -.-> n180
-  n50 -.-> n180
-  n11 -.-> n181
-  n1 -.-> n182
-  n5 -.-> n182
-  n6 -.-> n182
-  n8 -.-> n182
-  n37 -.-> n182
-  n181 -.-> n182
-  n38 -.-> n182
-  n30 -.-> n183
-  n32 -.-> n184
-  n34 -.-> n184
-  n39 -.-> n184
-  n42 -.-> n184
+  n92 --> n179
+  n85 --> n179
+  n53 --> n179
+  n45 --> n179
+  n89 --> n179
+  n90 --> n179
+  n177 --> n179
+  n82 --> n179
+  n74 --> n179
+  n83 --> n179
+  n76 --> n179
+  n75 --> n179
+  n88 -.-> n179
+  n55 --> n180
+  n179 --> n180
+  n81 --> n180
+  n91 --> n180
+  n84 --> n180
+  n58 --> n180
+  n87 --> n180
+  n73 --> n180
+  n45 --> n180
+  n100 --> n180
+  n44 -.-> n181
+  n50 -.-> n181
+  n11 -.-> n182
+  n1 -.-> n183
+  n5 -.-> n183
+  n6 -.-> n183
+  n8 -.-> n183
+  n37 -.-> n183
+  n182 -.-> n183
+  n38 -.-> n183
+  n30 -.-> n184
+  n32 -.-> n185
+  n34 -.-> n185
+  n39 -.-> n185
+  n42 -.-> n185
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2357,6 +2359,14 @@ A corporation that is not an excluded entity (a small CCPC, a group with $1 mill
 A taxpayer whose chief source of income is not farming (alone or with a subordinate source) deducts only $2,500 of a farming loss plus half of the next $30,000, $17,500 at most (research deductions apart); the rest is a restricted farm loss, deductible only against farming income of the 20 preceding or 3 following years. Farming combined with processing its output is outside the rule. Proven: the cap never exceeds $17,500, allowed and restricted cover the loss, a farmer deducts it all, and a loss of $32,500 or more is allowed at $17,500.
 
 **Lean:** [`Canteen.ITA.RestrictedFarmLoss.applies`](../../Canteen/ITA/S31/RestrictedFarmLoss.lean#L41), [`Canteen.ITA.RestrictedFarmLoss.cap`](../../Canteen/ITA/S31/RestrictedFarmLoss.lean#L52), [`Canteen.ITA.RestrictedFarmLoss.allowed`](../../Canteen/ITA/S31/RestrictedFarmLoss.lean#L55), [`Canteen.ITA.RestrictedFarmLoss.restricted`](../../Canteen/ITA/S31/RestrictedFarmLoss.lean#L59), [`Canteen.ITA.RestrictedFarmLoss.carryDeduction`](../../Canteen/ITA/S31/RestrictedFarmLoss.lean#L62), [`Canteen.ITA.RestrictedFarmLoss.inWindow`](../../Canteen/ITA/S31/RestrictedFarmLoss.lean#L65), [`Canteen.ITA.RestrictedFarmLoss.cap_le`](../../Canteen/ITA/S31/RestrictedFarmLoss.lean#L81), [`Canteen.ITA.RestrictedFarmLoss.covers`](../../Canteen/ITA/S31/RestrictedFarmLoss.lean#L86), [`Canteen.ITA.RestrictedFarmLoss.full_farmer`](../../Canteen/ITA/S31/RestrictedFarmLoss.lean#L92), [`Canteen.ITA.RestrictedFarmLoss.large_loss`](../../Canteen/ITA/S31/RestrictedFarmLoss.lean#L100)
+
+### R146. A corporation's stub period accrual
+
+**Status:** proven · **Citation:** ITA 34.2(1)-(10)
+
+A corporation (not a professional corporation) with more than a 10% interest in a partnership whose fiscal period runs past the corporation's year end accrues the partnership income for the days of that period falling in its year, prorated from the periods ending in the year, less resource and other designations, and deducts it the next year, as income and capital gains in the same proportions; a new member may elect to accrue its first period the same way. Proven: never more than the prorated net income, the reversal gives back what was included, 10% is not significant, and a professional corporation includes nothing.
+
+**Lean:** [`Canteen.ITA.StubPeriodAccrual.significant`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L35), [`Canteen.ITA.StubPeriodAccrual.Facts.a`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L65), [`Canteen.ITA.StubPeriodAccrual.Facts.b`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L67), [`Canteen.ITA.StubPeriodAccrual.accrual`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L70), [`Canteen.ITA.StubPeriodAccrual.applies`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L74), [`Canteen.ITA.StubPeriodAccrual.inclusion`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L78), [`Canteen.ITA.StubPeriodAccrual.gainPart`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L81), [`Canteen.ITA.StubPeriodAccrual.incomePart`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L84), [`Canteen.ITA.StubPeriodAccrual.NewMember.inclusion`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L100), [`Canteen.ITA.StubPeriodAccrual.reversal`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L104), [`Canteen.ITA.StubPeriodAccrual.inclusion_le`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L115), [`Canteen.ITA.StubPeriodAccrual.reversal_total`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L123), [`Canteen.ITA.StubPeriodAccrual.ten_percent`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L132), [`Canteen.ITA.StubPeriodAccrual.professional_nil`](../../Canteen/ITA/S34_2/StubPeriodAccrual.lean#L135)
 
 ### R70. A corporation's year, to taxable income and tax
 

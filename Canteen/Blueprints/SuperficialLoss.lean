@@ -144,6 +144,7 @@ import Canteen.ITA.S112.DividendDeductionDenial
 import Canteen.ITA.S34_1.OffCalendarFiscalPeriod
 import Canteen.ITA.S18.InterestLimitation
 import Canteen.ITA.S31.RestrictedFarmLoss
+import Canteen.ITA.S34_2.StubPeriodAccrual
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1670,6 +1671,18 @@ def blueprint : Blueprint where
           lean := [``RestrictedFarmLoss.applies, ``RestrictedFarmLoss.cap, ``RestrictedFarmLoss.allowed, ``RestrictedFarmLoss.restricted,
             ``RestrictedFarmLoss.carryDeduction, ``RestrictedFarmLoss.inWindow, ``RestrictedFarmLoss.cap_le,
             ``RestrictedFarmLoss.covers, ``RestrictedFarmLoss.full_farmer, ``RestrictedFarmLoss.large_loss] },
+        { id := "R146", kind := .law, title := "A corporation's stub period accrual", citation := "ITA 34.2(1)-(10)"
+          statement := "A corporation (not a professional corporation) with more than a 10% interest in a partnership whose " ++
+            "fiscal period runs past the corporation's year end accrues the partnership income for the days of that period " ++
+            "falling in its year, prorated from the periods ending in the year, less resource and other designations, and " ++
+            "deducts it the next year, as income and capital gains in the same proportions; a new member may elect to accrue " ++
+            "its first period the same way. Proven: never more than the prorated net income, the reversal gives back what " ++
+            "was included, 10% is not significant, and a professional corporation includes nothing."
+          lean := [``StubPeriodAccrual.significant, ``StubPeriodAccrual.Facts.a, ``StubPeriodAccrual.Facts.b,
+            ``StubPeriodAccrual.accrual, ``StubPeriodAccrual.applies, ``StubPeriodAccrual.inclusion, ``StubPeriodAccrual.gainPart,
+            ``StubPeriodAccrual.incomePart, ``StubPeriodAccrual.NewMember.inclusion, ``StubPeriodAccrual.reversal,
+            ``StubPeriodAccrual.inclusion_le, ``StubPeriodAccrual.reversal_total, ``StubPeriodAccrual.ten_percent,
+            ``StubPeriodAccrual.professional_nil] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

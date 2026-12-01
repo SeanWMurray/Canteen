@@ -131,6 +131,7 @@ import Canteen.ITA.S112.DividendDeductionDenial
 import Canteen.ITA.S34_1.OffCalendarFiscalPeriod
 import Canteen.ITA.S18.InterestLimitation
 import Canteen.ITA.S31.RestrictedFarmLoss
+import Canteen.ITA.S34_2.StubPeriodAccrual
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -377,6 +378,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S34_1.OffCalendarFiscalPeriod, "34.1, 249.1 a proprietor's off-calendar fiscal period"),
    (`Canteen.ITA.S18.InterestLimitation, "18.2 the excessive interest and financing expenses limitation"),
    (`Canteen.ITA.S31.RestrictedFarmLoss, "31 restricted farm losses"),
+   (`Canteen.ITA.S34_2.StubPeriodAccrual, "34.2 a corporation's stub period accrual"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
