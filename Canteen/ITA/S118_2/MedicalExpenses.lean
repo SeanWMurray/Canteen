@@ -16,7 +16,8 @@ dependant's income.
 
 Whether an amount is a medical expense (the list in 118.2(2), and 118.2(2.1) to (4)) is a fact or a
 judgment call for each expense; the 12-month period is given as a fact. The threshold defaults to its
-2025 indexed amount, $2,834. Not encoded: section 64, 122.51 and 118.2(2), (3). Rounded down to the
+2025 indexed amount, $2,834. 118.2(2)(b.1), (g), (h), (3) and (4) are in `MedicalExpenseRules`. Not encoded: section 64, 122.51, and the rest
+of the 118.2(2) list. Rounded down to the
 cent.
 -/
 

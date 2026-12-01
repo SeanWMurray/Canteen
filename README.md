@@ -195,6 +195,7 @@ Canteen/
     S118_1/OptionsToDonees.lean   118.1(19), (21) to (24): excepted gifts, and options granted to a qualified donee
     S118_1/ReturnedProperty.lean   118.1(25) to (27): property returned to a donor
     S118_1/GiftRules.lean      118.1(8) to (12), (17): partnership gifts, commuters, certified values, ecological servitudes
+    S118_2/MedicalExpenseRules.lean   118.2(2)(b.1), (g), (h), (3), (4): attendant care, medical travel, reimbursements
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

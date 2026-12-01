@@ -88,7 +88,7 @@ graph TD
 
 14% of medical expenses over the lesser of $2,834 and 3% of income. Full-time attendant care is a medical expense under (b); up to $10,000 of attendant care can be claimed under (b.1) instead.
 
-**Lean:** [`Canteen.ITA.MedicalExpenses.credit`](../../Canteen/ITA/S118_2/MedicalExpenses.lean#L83), [`Canteen.ITA.IndividualYear.medicalCredit`](../../Canteen/ITA/S3/IndividualYear.lean#L320)
+**Lean:** [`Canteen.ITA.MedicalExpenses.credit`](../../Canteen/ITA/S118_2/MedicalExpenses.lean#L84), [`Canteen.ITA.IndividualYear.medicalCredit`](../../Canteen/ITA/S3/IndividualYear.lean#L320)
 
 ### L2. The disability credit
 

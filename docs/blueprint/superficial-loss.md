@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 169 statements:** 150 proven, 16 encoded, 3 not formalized.
+**Status of the 170 statements:** 151 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -169,16 +169,17 @@ graph TD
   n156["R127 · Excepted gifts, and options granted to a qualified donee"]:::proven
   n157["R128 · Property returned to a donor"]:::proven
   n158["R129 · Partnership gifts, commuters, certified values, ecological servitudes"]:::proven
-  n159["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n160["R87 · The student loan interest credit"]:::proven
-  n161["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n162["R35 · An individual's year, to taxable income and tax"]:::proven
-  n163["R48 · The minimum tax"]:::proven
-  n164["R11 · The principal residence exemption"]:::proven
-  n165["R2 · Cost of the substituted property"]:::proven
-  n166["N1 · Inputs decided by other provisions"]:::notFormalized
-  n167["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n168["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n159["R130 · Medical expenses: attendant care, travel and reimbursements"]:::proven
+  n160["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n161["R87 · The student loan interest credit"]:::proven
+  n162["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n163["R35 · An individual's year, to taxable income and tax"]:::proven
+  n164["R48 · The minimum tax"]:::proven
+  n165["R11 · The principal residence exemption"]:::proven
+  n166["R2 · Cost of the substituted property"]:::proven
+  n167["N1 · Inputs decided by other provisions"]:::notFormalized
+  n168["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n169["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -345,59 +346,60 @@ graph TD
   n76 --> n156
   n76 --> n157
   n76 --> n158
-  n44 --> n159
-  n45 --> n159
-  n57 --> n159
-  n60 --> n159
-  n77 --> n159
-  n78 --> n159
-  n80 --> n159
-  n101 --> n159
-  n102 --> n159
-  n103 --> n159
-  n44 --> n162
-  n45 --> n162
-  n53 --> n162
-  n55 --> n162
-  n56 --> n162
-  n58 --> n162
-  n73 --> n162
-  n74 --> n162
-  n75 --> n162
-  n76 --> n162
-  n81 --> n162
-  n82 --> n162
-  n83 --> n162
-  n84 --> n162
-  n85 --> n162
-  n87 --> n162
-  n88 --> n162
-  n89 --> n162
-  n90 --> n162
-  n91 --> n162
-  n92 --> n162
-  n93 --> n162
-  n94 --> n162
-  n97 --> n162
-  n100 --> n162
-  n160 --> n162
-  n161 --> n162
+  n82 --> n159
+  n44 --> n160
+  n45 --> n160
+  n57 --> n160
+  n60 --> n160
+  n77 --> n160
+  n78 --> n160
+  n80 --> n160
+  n101 --> n160
+  n102 --> n160
+  n103 --> n160
+  n44 --> n163
+  n45 --> n163
+  n53 --> n163
+  n55 --> n163
+  n56 --> n163
+  n58 --> n163
+  n73 --> n163
+  n74 --> n163
+  n75 --> n163
+  n76 --> n163
+  n81 --> n163
+  n82 --> n163
+  n83 --> n163
+  n84 --> n163
+  n85 --> n163
+  n87 --> n163
+  n88 --> n163
+  n89 --> n163
+  n90 --> n163
+  n91 --> n163
+  n92 --> n163
+  n93 --> n163
+  n94 --> n163
+  n97 --> n163
+  n100 --> n163
+  n161 --> n163
   n162 --> n163
-  n44 --> n164
-  n50 --> n164
-  n11 --> n165
-  n1 --> n166
-  n5 --> n166
-  n6 --> n166
-  n8 --> n166
-  n37 --> n166
-  n165 --> n166
-  n38 --> n166
-  n30 --> n167
-  n32 --> n168
-  n34 --> n168
-  n39 --> n168
-  n42 --> n168
+  n163 --> n164
+  n44 --> n165
+  n50 --> n165
+  n11 --> n166
+  n1 --> n167
+  n5 --> n167
+  n6 --> n167
+  n8 --> n167
+  n37 --> n167
+  n166 --> n167
+  n38 --> n167
+  n30 --> n168
+  n32 --> n169
+  n34 --> n169
+  n39 --> n169
+  n42 --> n169
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -573,16 +575,17 @@ graph TD
   n156["R127"]:::proven
   n157["R128"]:::proven
   n158["R129"]:::proven
-  n159["R70"]:::proven
-  n160["R87"]:::proven
-  n161["R94"]:::proven
-  n162["R35"]:::proven
-  n163["R48"]:::proven
-  n164["R11"]:::proven
-  n165["R2"]:::proven
-  n166["N1"]:::notFormalized
-  n167["N2"]:::notFormalized
-  n168["N4"]:::notFormalized
+  n159["R130"]:::proven
+  n160["R70"]:::proven
+  n161["R87"]:::proven
+  n162["R94"]:::proven
+  n163["R35"]:::proven
+  n164["R48"]:::proven
+  n165["R11"]:::proven
+  n166["R2"]:::proven
+  n167["N1"]:::notFormalized
+  n168["N2"]:::notFormalized
+  n169["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -829,68 +832,69 @@ graph TD
   n76 -.-> n156
   n76 -.-> n157
   n76 -.-> n158
-  n44 --> n159
-  n57 --> n159
-  n45 --> n159
-  n101 --> n159
-  n102 --> n159
-  n103 --> n159
-  n78 --> n159
-  n77 --> n159
-  n80 --> n159
-  n60 -.-> n159
-  n93 --> n162
-  n55 --> n162
-  n94 --> n162
-  n81 --> n162
-  n91 --> n162
-  n84 --> n162
-  n58 --> n162
-  n97 --> n162
-  n161 --> n162
-  n44 --> n162
-  n87 --> n162
-  n73 --> n162
-  n56 --> n162
-  n100 --> n162
-  n92 --> n162
-  n85 --> n162
-  n45 --> n162
-  n53 --> n162
-  n89 --> n162
-  n90 --> n162
-  n160 --> n162
-  n82 --> n162
-  n74 --> n162
-  n83 --> n162
-  n76 --> n162
-  n75 --> n162
-  n88 -.-> n162
+  n82 -.-> n159
+  n44 --> n160
+  n57 --> n160
+  n45 --> n160
+  n101 --> n160
+  n102 --> n160
+  n103 --> n160
+  n78 --> n160
+  n77 --> n160
+  n80 --> n160
+  n60 -.-> n160
+  n93 --> n163
   n55 --> n163
-  n162 --> n163
+  n94 --> n163
   n81 --> n163
   n91 --> n163
   n84 --> n163
   n58 --> n163
-  n45 --> n163
+  n97 --> n163
+  n162 --> n163
+  n44 --> n163
   n87 --> n163
   n73 --> n163
+  n56 --> n163
   n100 --> n163
-  n44 -.-> n164
-  n50 -.-> n164
-  n11 -.-> n165
-  n1 -.-> n166
-  n5 -.-> n166
-  n6 -.-> n166
-  n8 -.-> n166
-  n37 -.-> n166
-  n165 -.-> n166
-  n38 -.-> n166
-  n30 -.-> n167
-  n32 -.-> n168
-  n34 -.-> n168
-  n39 -.-> n168
-  n42 -.-> n168
+  n92 --> n163
+  n85 --> n163
+  n45 --> n163
+  n53 --> n163
+  n89 --> n163
+  n90 --> n163
+  n161 --> n163
+  n82 --> n163
+  n74 --> n163
+  n83 --> n163
+  n76 --> n163
+  n75 --> n163
+  n88 -.-> n163
+  n55 --> n164
+  n163 --> n164
+  n81 --> n164
+  n91 --> n164
+  n84 --> n164
+  n58 --> n164
+  n45 --> n164
+  n87 --> n164
+  n73 --> n164
+  n100 --> n164
+  n44 -.-> n165
+  n50 -.-> n165
+  n11 -.-> n166
+  n1 -.-> n167
+  n5 -.-> n167
+  n6 -.-> n167
+  n8 -.-> n167
+  n37 -.-> n167
+  n166 -.-> n167
+  n38 -.-> n167
+  n30 -.-> n168
+  n32 -.-> n169
+  n34 -.-> n169
+  n39 -.-> n169
+  n42 -.-> n169
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1572,7 +1576,7 @@ Interest under a legal obligation on money borrowed and used for the purpose of 
 
 14% of medical expenses for the individual, spouse and minor children over the lesser of $2,834 (2025) and 3% of income, plus each other dependant's over the lesser of $2,834 and 3% of the dependant's income; only receipted expenses, paid in a 12-month period ending in the year, not claimed elsewhere. Proven: nothing below the floor.
 
-**Lean:** [`Canteen.ITA.MedicalExpenses.amount`](../../Canteen/ITA/S118_2/MedicalExpenses.lean#L80), [`Canteen.ITA.MedicalExpenses.credit`](../../Canteen/ITA/S118_2/MedicalExpenses.lean#L83), [`Canteen.ITA.MedicalExpenses.reduction_le`](../../Canteen/ITA/S118_2/MedicalExpenses.lean#L97), [`Canteen.ITA.MedicalExpenses.below_floor`](../../Canteen/ITA/S118_2/MedicalExpenses.lean#L100)
+**Lean:** [`Canteen.ITA.MedicalExpenses.amount`](../../Canteen/ITA/S118_2/MedicalExpenses.lean#L81), [`Canteen.ITA.MedicalExpenses.credit`](../../Canteen/ITA/S118_2/MedicalExpenses.lean#L84), [`Canteen.ITA.MedicalExpenses.reduction_le`](../../Canteen/ITA/S118_2/MedicalExpenses.lean#L98), [`Canteen.ITA.MedicalExpenses.below_floor`](../../Canteen/ITA/S118_2/MedicalExpenses.lean#L101)
 
 ### R51. The disability tax credit
 
@@ -2181,6 +2185,14 @@ When a qualified donee returns receipted property, or compensation or a substitu
 A partner is deemed to give its share of a partnership's gift (118.1(8)); a border commuter's gifts to US charities count (118.1(9)); a value certified by the Cultural Property Export Review Board or the Minister of the Environment within two years governs (118.1(10), (10.1), (11)); a conservation servitude is valued at no less than the fall in the land's value (118.1(12)); a loanback reduces only one gift (118.1(17)). Proven: a partner's share never exceeds the gift, a servitude never below the land's loss, and a loanback not counted twice.
 
 **Lean:** [`Canteen.ITA.GiftRules.partnerShare`](../../Canteen/ITA/S118_1/GiftRules.lean#L32), [`Canteen.ITA.GiftRules.Commuter.qualifies`](../../Canteen/ITA/S118_1/GiftRules.lean#L44), [`Canteen.ITA.GiftRules.certifiedValue`](../../Canteen/ITA/S118_1/GiftRules.lean#L46), [`Canteen.ITA.GiftRules.Ecological.value`](../../Canteen/ITA/S118_1/GiftRules.lean#L56), [`Canteen.ITA.GiftRules.remainingLoanback`](../../Canteen/ITA/S118_1/GiftRules.lean#L60), [`Canteen.ITA.GiftRules.share_le`](../../Canteen/ITA/S118_1/GiftRules.lean#L68), [`Canteen.ITA.GiftRules.servitude_ge`](../../Canteen/ITA/S118_1/GiftRules.lean#L76), [`Canteen.ITA.GiftRules.no_double`](../../Canteen/ITA/S118_1/GiftRules.lean#L79)
+
+### R130. Medical expenses: attendant care, travel and reimbursements
+
+**Status:** proven · **Citation:** ITA 118.2(2)(b.1), (g), (h); 118.2(3), (4) · **Uses:** R50
+
+Attendant care for a patient eligible for the disability credit counts up to $10,000 ($20,000 in the year of death); fares for medical travel of 40 km or more, and other reasonable travel costs from 80 km, where the services are not available locally (with a reasonable amount for a vehicle where no transport is available); employer-paid amounts included in income count, and amounts anyone named may be reimbursed for do not, unless the reimbursement is taxed. Proven: attendant care never over $20,000, nothing for a trip under 40 km, and nothing for a fully reimbursed untaxed expense.
+
+**Lean:** [`Canteen.ITA.MedicalExpenseRules.attendantCare`](../../Canteen/ITA/S118_2/MedicalExpenseRules.lean#L31), [`Canteen.ITA.MedicalExpenseRules.Trip.expense`](../../Canteen/ITA/S118_2/MedicalExpenseRules.lean#L45), [`Canteen.ITA.MedicalExpenseRules.net`](../../Canteen/ITA/S118_2/MedicalExpenseRules.lean#L50), [`Canteen.ITA.MedicalExpenseRules.withEmployerPaid`](../../Canteen/ITA/S118_2/MedicalExpenseRules.lean#L53), [`Canteen.ITA.MedicalExpenseRules.attendant_le`](../../Canteen/ITA/S118_2/MedicalExpenseRules.lean#L63), [`Canteen.ITA.MedicalExpenseRules.short_trip`](../../Canteen/ITA/S118_2/MedicalExpenseRules.lean#L69), [`Canteen.ITA.MedicalExpenseRules.reimbursed`](../../Canteen/ITA/S118_2/MedicalExpenseRules.lean#L77)
 
 ### R70. A corporation's year, to taxable income and tax
 

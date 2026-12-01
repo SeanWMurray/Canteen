@@ -128,6 +128,7 @@ import Canteen.ITA.S118_1.NonQualifyingSecurities
 import Canteen.ITA.S118_1.OptionsToDonees
 import Canteen.ITA.S118_1.ReturnedProperty
 import Canteen.ITA.S118_1.GiftRules
+import Canteen.ITA.S118_2.MedicalExpenseRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1377,6 +1378,17 @@ def blueprint : Blueprint where
           lean := [``GiftRules.partnerShare, ``GiftRules.Commuter.qualifies, ``GiftRules.certifiedValue, ``GiftRules.Ecological.value,
             ``GiftRules.remainingLoanback, ``GiftRules.share_le, ``GiftRules.servitude_ge, ``GiftRules.no_double],
           uses := ["R43"] },
+        { id := "R130", kind := .law, title := "Medical expenses: attendant care, travel and reimbursements", citation := "ITA 118.2(2)(b.1), (g), (h); 118.2(3), (4)"
+          statement := "Attendant care for a patient eligible for the disability credit counts up to $10,000 ($20,000 in the year " ++
+            "of death); fares for medical travel of 40 km or more, and other reasonable travel costs from 80 km, where the " ++
+            "services are not available locally (with a reasonable amount for a vehicle where no transport is available); " ++
+            "employer-paid amounts included in income count, and amounts anyone named may be reimbursed for do not, unless " ++
+            "the reimbursement is taxed. Proven: attendant care never over $20,000, nothing for a trip under 40 km, and " ++
+            "nothing for a fully reimbursed untaxed expense."
+          lean := [``MedicalExpenseRules.attendantCare, ``MedicalExpenseRules.Trip.expense, ``MedicalExpenseRules.net,
+            ``MedicalExpenseRules.withEmployerPaid, ``MedicalExpenseRules.attendant_le, ``MedicalExpenseRules.short_trip,
+            ``MedicalExpenseRules.reimbursed],
+          uses := ["R50"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
