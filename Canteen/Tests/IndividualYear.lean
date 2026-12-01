@@ -43,6 +43,11 @@ example : capitalGainsDeduction { year with netCapitalLossClaims := [] } = 2 * 2
     taxableIncome { year with netCapitalLossClaims := [] } = 2 * 13050000 := by decide
 -- Without the capital gains deduction, taxable income is $320,500.
 example : taxableIncome { year with deduction110_6 := none } = 2 * 32050000 := by decide
+-- No gains, but $5,000 claimed of a 1984 net capital loss, all pre-1986 (111(1.1)(b)): $2,000 off other income.
+def pre1986Claims : List NetCapitalLoss.Claim := [{ lossYear := 1984, amount := 2 * 500000 }]
+def pre1986Year : Facts := { year with capital := ⟨[], 0, {}⟩, deduction110_6 := none, netCapitalLossClaims := pre1986Claims, pre1986CapitalLossBalance := 2 * 500000 }
+example : netCapitalLossDeduction pre1986Year = 2 * 200000 ∧ taxableIncome pre1986Year = 2 * 12850000 := by decide
+example : netCapitalLossDeduction { pre1986Year with pre1986CapitalLossBalance := 0 } = 0 := by decide
 
 /-! ## Read-back -/
 

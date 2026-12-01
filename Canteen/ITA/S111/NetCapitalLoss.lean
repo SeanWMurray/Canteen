@@ -15,7 +15,14 @@ import Canteen.ITA.S3.Income
 * **111(1.1)(a)** the deduction is the lesser of the amount in 3(b) for the year and the total of
   each amount claimed, A, times B / C: the year's section 38 fraction over the loss year's.
 
-Not encoded: 111(1.1)(b) (pre-1986 losses, up to $2,000) and (c) (the Minister's amount).
+* **111(1.1)(b)** for an individual, plus the least of $2,000, the pre-1986 capital loss balance for the year, and the
+  amount claimed less the claims (A in (a)(ii)) that would be required to produce the amount in (a); **(c)** plus any
+  amount the Minister determines reasonable, considering 104(21.6), 130.1(4), 131(1) and 138.1(3.2) as they read before
+  November 2011.
+
+The pre-1986 capital loss balance (111(8)) and the Minister's amount are given. The claims required to produce (a) are
+taken in the order claimed, the last in part (A = the adjusted amount × C / B, rounded up to the half-cent): my reading,
+as (B) of (b)(iii) does not say which losses produce (a).
 
 Each loss year's section 38 fraction is given (½ unless stated): the Act's current text states
 only ½. Where A × B / C is not a whole number of half-cents it is rounded down.
@@ -66,6 +73,25 @@ allowed claims, adjusted. -/
 def deduction (year : Nat) (para3b : HalfCents) (claims : List Claim) : HalfCents :=
   min para3b ((claims.filter (·.allowedFor year)).foldl (· + ·.adjusted) 0)
 
+/-- 111(1.1)(b)(iii)(B): the claims, in order, that produce `target` at A × B / C. -/
+def required (target : HalfCents) : List Claim → HalfCents
+  | [] => 0
+  | c :: cs =>
+    if c.adjusted ≤ target then c.amount + required (target - c.adjusted) cs
+    else (target * (2 * c.fraction.1) + c.fraction.2 - 1) / c.fraction.2
+
+/-- The total claimed under 111(1)(b) for the year (losses of the years 111(1)(b) allows). -/
+def claimed (year : Nat) (claims : List Claim) : HalfCents := ((claims.filter (·.allowedFor year)).map (·.amount)).sum
+
+/-- 111(1.1)(b): for an individual, up to $2,000 of the claim not needed for (a), out of the pre-1986 balance. -/
+def pre1986 (year : Nat) (para3b : HalfCents) (claims : List Claim) (balance : HalfCents) : HalfCents :=
+  min 400000 (min balance (claimed year claims - required (deduction year para3b claims) (claims.filter (·.allowedFor year))))
+
+/-- 111(1.1): (a), plus (b) for an individual (`pre1986Balance` given), plus (c). -/
+def total (year : Nat) (para3b : HalfCents) (claims : List Claim) (pre1986Balance : Option HalfCents := none)
+    (ministerAmount : HalfCents := 0) : HalfCents :=
+  deduction year para3b claims + (pre1986Balance.map (pre1986 year para3b claims)).getD 0 + ministerAmount
+
 /-- Taxable income (2(2)), in half-cents: income less the net capital loss deduction and any other
 Division C deductions (given). -/
 structure TaxableIncomeFacts where
@@ -106,6 +132,31 @@ def report (t : TaxableIncomeFacts) : Argument :=
 amount in 3(b). -/
 theorem deduction_le_para3b (year : Nat) (b : HalfCents) (cs : List Claim) : deduction year b cs ≤ b :=
   Nat.min_le_left _ _
+
+private theorem add_le_cap (a b x : Nat) (h1 : a ≤ b) (h2 : x ≤ 400000) : a + x + 0 ≤ b + 400000 := by omega
+
+/-- (b): never more than $2,000. -/
+theorem pre1986_le (year : Nat) (b : HalfCents) (cs : List Claim) (bal : HalfCents) : pre1986 year b cs bal ≤ 400000 :=
+  Nat.min_le_left _ _
+
+/-- (b): only out of the pre-1986 balance. -/
+theorem pre1986_le_balance (year : Nat) (b : HalfCents) (cs : List Claim) (bal : HalfCents) : pre1986 year b cs bal ≤ bal :=
+  Nat.le_trans (Nat.min_le_right _ _) (Nat.min_le_left _ _)
+
+/-- (b) is for individuals only: otherwise (a) and (c). -/
+theorem total_not_individual (year : Nat) (b : HalfCents) (cs : List Claim) (m : HalfCents) :
+    total year b cs none m = deduction year b cs + m := by simp [total]
+
+/-- At most $2,000 more than the amount in 3(b), with no Minister's amount. -/
+theorem total_le (year : Nat) (b : HalfCents) (cs : List Claim) (bal : Option HalfCents) :
+    total year b cs bal ≤ b + 400000 := by
+  unfold total
+  have h1 := deduction_le_para3b year b cs
+  have h2 : (bal.map (pre1986 year b cs)).getD 0 ≤ 400000 := by
+    cases bal
+    · exact Nat.zero_le _
+    · exact pre1986_le _ _ _ _
+  exact add_le_cap _ _ _ h1 h2
 
 /-- A loss year's net capital loss, claimed at the same fraction, is deducted at face value. -/
 theorem adjusted_same_fraction (c : Claim) (h : c.fraction = (1, 2)) : c.adjusted = c.amount := by

@@ -372,9 +372,13 @@ def blueprint : Blueprint where
         { id := "R9", kind := .law, title := "Net capital losses and taxable income", citation := "ITA 111(8), (1)(b), (1.1); 2(2)"
           statement := "Allowable capital losses that 3(b) cannot use are a net capital loss (111(8)), deductible against " ++
             "taxable capital gains of preceding years and the three following years (111(1)(b)), adjusted for the loss " ++
-            "year's inclusion rate (111(1.1)(a)). A loss denied as superficial never becomes one."
+            "year's inclusion rate (111(1.1)(a)); an individual may also deduct up to $2,000 of pre-1986 losses claimed beyond " ++
+            "that against other income (111(1.1)(b)). A loss denied as superficial never becomes one."
           lean := [``NetCapitalLoss.netCapitalLoss, ``NetCapitalLoss.deduction, ``NetCapitalLoss.taxableIncome,
-            ``NetCapitalLoss.deduction_le_para3b, ``NetCapitalLoss.not_allowed_far_future], uses := ["R8"] },
+            ``NetCapitalLoss.deduction_le_para3b, ``NetCapitalLoss.not_allowed_far_future, ``NetCapitalLoss.required,
+            ``NetCapitalLoss.claimed, ``NetCapitalLoss.pre1986, ``NetCapitalLoss.total, ``NetCapitalLoss.pre1986_le,
+            ``NetCapitalLoss.pre1986_le_balance, ``NetCapitalLoss.total_not_individual, ``NetCapitalLoss.total_le],
+          uses := ["R8"] },
         { id := "R12", kind := .law, title := "Transfers not at arm's length, and gifts", citation := "ITA 69(1)"
           statement := "A sale below fair market value to a person not at arm's length, a gift, or a transfer to a trust without " ++
             "a change in beneficial ownership is at fair market value for the seller (b); an overpayment to such a person, " ++

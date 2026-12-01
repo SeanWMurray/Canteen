@@ -107,6 +107,8 @@ structure Facts where
   /-- Borrowings whose interest may be deductible under 20(1)(c). -/
   borrowings : List InterestDeductibility.Borrowing := []
   netCapitalLossClaims : List NetCapitalLoss.Claim := []
+  /-- 111(1.1)(b): the pre-1986 capital loss balance (111(8)), in half-cents. -/
+  pre1986CapitalLossBalance : HalfCents := 0
   deduction110_6 : Option DeductionHistory := none
   otherDivisionC : Cents := 0
   /-- Tax on split income: the individual's split income facts (its dividends are also in `dividends`). -/
@@ -283,9 +285,9 @@ def incomeFacts (f : Facts) : Income.Facts :=
 
 def income (f : Facts) : HalfCents := Income.income (incomeFacts f)
 
-/-- 111(1)(b), (1.1). -/
+/-- 111(1)(b), (1.1)(a), (b). -/
 def netCapitalLossDeduction (f : Facts) : HalfCents :=
-  NetCapitalLoss.deduction f.taxationYear f.capital.paragraph3b f.netCapitalLossClaims
+  NetCapitalLoss.total f.taxationYear f.capital.paragraph3b f.netCapitalLossClaims (some f.pre1986CapitalLossBalance)
 
 /-- 110.6(2) and (2.1), with the year's net capital loss deduction in the annual gains limit. -/
 def capitalGainsDeduction (f : Facts) : HalfCents :=

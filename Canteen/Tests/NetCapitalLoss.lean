@@ -49,6 +49,23 @@ open Transactions in
 example : netCapitalLoss { dispositions := [ofParagraph40_2_g { sl := SpouseRepurchase.facts SpouseRepurchase.position }] } = 0 := by
   decide +kernel
 
+-- 111(1.1)(b): a $2,000 taxable capital gain, and $3,000 of a 1985 net capital loss claimed, all of it pre-1986.
+-- (a) uses $2,000; the other $1,000 is deducted from other income.
+def old1985 : Claim := ⟨1985, 2 * 300000, (1, 2)⟩
+example : deduction 2026 400000 [old1985] = 400000 ∧ required 400000 [old1985] = 400000 ∧
+    pre1986 2026 400000 [old1985] 600000 = 200000 ∧ total 2026 400000 [old1985] (some 600000) = 600000 := by decide
+-- $5,000 claimed: only $2,000 against other income.
+example : total 2026 400000 [{ old1985 with amount := 1000000 }] (some 1000000) = 800000 := by decide
+-- Only $500 of the balance left: $500.
+example : total 2026 400000 [old1985] (some 100000) = 500000 := by decide
+-- Not an individual: (a) only; and the Minister's amount under (c) adds.
+example : total 2026 400000 [old1985] = 400000 ∧ total 2026 400000 [old1985] none 50000 = 450000 := by decide
+-- A 1999 loss at 3/4 against a $1,000 taxable capital gain: $1,500 of it produces (a); $1,500 claimed beyond that.
+example : required 200000 [⟨1999, 600000, (3, 4)⟩] = 300000 ∧ pre1986 2026 200000 [⟨1999, 600000, (3, 4)⟩] 1000000 = 300000 := by
+  decide
+-- No gains at all: up to $2,000 of the claim still counts.
+example : total 2026 0 [old1985] (some 600000) = 400000 := by decide
+
 def lines : List String :=
   (((report (t2026 [⟨2025, 2 * 100000, (1, 2)⟩, ⟨1999, 2 * 30000, (3, 4)⟩, ⟨2030, 100, (1, 2)⟩])).render []).splitOn "\n").drop 6
 
