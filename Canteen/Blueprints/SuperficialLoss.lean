@@ -129,6 +129,7 @@ import Canteen.ITA.S118_1.OptionsToDonees
 import Canteen.ITA.S118_1.ReturnedProperty
 import Canteen.ITA.S118_1.GiftRules
 import Canteen.ITA.S118_2.MedicalExpenseRules
+import Canteen.ITA.S122_51.MedicalSupplement
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1389,6 +1390,15 @@ def blueprint : Blueprint where
             ``MedicalExpenseRules.withEmployerPaid, ``MedicalExpenseRules.attendant_le, ``MedicalExpenseRules.short_trip,
             ``MedicalExpenseRules.reimbursed],
           uses := ["R50"] },
+        { id := "R131", kind := .law, title := "The refundable medical expense supplement", citation := "ITA 122.51(1), (2)"
+          statement := "A resident individual 18 or over with enough earned income is paid the lesser of the maximum and a " ++
+            "quarter of the medical expenses claimed (and of the section 64 deduction), less 5 percent of family adjusted " ++
+            "income over the threshold; the three amounts are indexed. Proven: the 2024 and 2025 indexed amounts, never more " ++
+            "than the maximum, and the full amount at or below the threshold."
+          lean := [``MedicalSupplement.maximum, ``MedicalSupplement.threshold, ``MedicalSupplement.minimumIncome,
+            ``MedicalSupplement.eligible, ``MedicalSupplement.paraA, ``MedicalSupplement.paraB, ``MedicalSupplement.supplement,
+            ``MedicalSupplement.amounts, ``MedicalSupplement.supplement_le, ``MedicalSupplement.below_threshold],
+          uses := ["R50", "R56"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -158,6 +158,7 @@ import Canteen.ITA.S118_1.OptionsToDonees
 import Canteen.ITA.S118_1.ReturnedProperty
 import Canteen.ITA.S118_1.GiftRules
 import Canteen.ITA.S118_2.MedicalExpenseRules
+import Canteen.ITA.S122_51.MedicalSupplement
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -361,3 +362,4 @@ import Canteen.Tests.OptionsToDonees
 import Canteen.Tests.ReturnedProperty
 import Canteen.Tests.GiftRules
 import Canteen.Tests.MedicalExpenseRules
+import Canteen.Tests.MedicalSupplement
