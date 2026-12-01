@@ -102,7 +102,7 @@ structure Facts where
   supporting person's income, if any, for 63(2). -/
   childCare : Option ChildCare.Facts := none
   supportingPersonIncome : Option Cents := none
-  /-- 62(1): moving expenses for an eligible relocation. -/
+  /-- 62(1), (2): moving expenses for an eligible relocation. -/
   moving : Option MovingExpenses.Facts := none
   /-- Borrowings whose interest may be deductible under 20(1)(c). -/
   borrowings : List InterestDeductibility.Borrowing := []
@@ -229,7 +229,7 @@ def otherSources (f : Facts) : Cents :=
     f.rrspBenefits + f.rrspAttributed
 
 /-- 62(1). -/
-def movingDeduction (f : Facts) : Cents := (f.moving.map MovingExpenses.deduction).getD 0
+def movingDeduction (f : Facts) : Cents := (f.moving.map MovingExpenses.allowed).getD 0
 
 /-- 146(1) "earned income", from the year's components (employment and business income taken together,
 business losses, support received and paid; rent is not separated, nor are 8(1)(m) contributions). -/

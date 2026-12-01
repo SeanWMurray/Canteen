@@ -743,13 +743,23 @@ def blueprint : Blueprint where
             "a student, incapacitated, in prison or separated. Proven: never more than paid or two-thirds of earned income, " ++
             "and nothing for the higher-income spouse while the other is at home."
           lean := [``ChildCare.Child.annual, ``ChildCare.deduction, ``ChildCare.deduction_le, ``ChildCare.higher_income_nil] },
-        { id := "R61", kind := .law, title := "Moving expenses", citation := "ITA 62(1); 248(1) \"eligible relocation\""
+        { id := "R61", kind := .law, title := "Moving expenses", citation := "ITA 62(1)-(3); 248(1) \"eligible relocation\""
           statement := "Moving expenses for a relocation to work (or study full time) in Canada that brings the taxpayer at " ++
             "least 40 km closer to the new work location are deducted, up to the year's income from the new location (or " ++
-            "scholarships), the rest in later years, if reimbursements are included in income. Proven: never more than that " ++
-            "income or the expenses, and what is deducted plus what is carried is what was paid."
+            "scholarships), the rest in later years, if reimbursements are included in income; a student may also move from or " ++
+            "to a residence outside Canada. Moving expenses include travel, moving and storing belongings, 15 days of " ++
+            "temporary lodging, breaking the lease or selling the old home, legal fees and transfer taxes on the new home " ++
+            "where the old one was sold, up to $5,000 of carrying costs on the vacant old home, and changing documents, " ++
+            "but no other cost of buying the new home. Proven: never more than that income or the expenses, what is " ++
+            "deducted plus what is carried is what was paid, the student rule only adds, and the 15-day, $5,000 and " ++
+            "acquisition limits."
           lean := [``MovingExpenses.eligible, ``MovingExpenses.deduction, ``MovingExpenses.unused, ``MovingExpenses.deduction_le,
-            ``MovingExpenses.deducted_plus_unused] },
+            ``MovingExpenses.deducted_plus_unused, ``MovingExpenses.studentEligible, ``MovingExpenses.qualifies,
+            ``MovingExpenses.allowed, ``MovingExpenses.allowedUnused, ``MovingExpenses.Costs.total,
+            ``MovingExpenses.Costs.lodging, ``MovingExpenses.Costs.purchase, ``MovingExpenses.Costs.carrying,
+            ``MovingExpenses.deduction_le_allowed, ``MovingExpenses.worker_allowed, ``MovingExpenses.allowed_le,
+            ``MovingExpenses.allowed_plus_unused, ``MovingExpenses.lodging_take, ``MovingExpenses.carrying_le,
+            ``MovingExpenses.purchase_unsold, ``MovingExpenses.acquisition_excluded] },
         { id := "R62", kind := .law, title := "The automobile standby charge", citation := "ITA 6(1)(e); 6(2)"
           statement := "An employee includes 2% a month of the cost of an employer's car (or 2/3 of the lease cost, less " ++
             "insurance), reduced in proportion to personal kilometres under 1,667 a month where the car must be used and is " ++

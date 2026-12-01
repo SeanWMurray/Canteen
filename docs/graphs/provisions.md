@@ -65,7 +65,7 @@ flowchart BT
   v56["118.5, 118.61, 118.81, 118.9 tuition"]:::prov
   v57["56(1)(b), 56.1(4), 60(b) support"]:::prov
   v58["63 child care expenses"]:::prov
-  v59["62(1), 248(1) moving expenses"]:::prov
+  v59["62(1)-(3), 248(1) moving expenses"]:::prov
   v60["6(1)(e), 6(2) the standby charge"]:::prov
   v61["15(1) shareholder benefits"]:::prov
   v62["7, 110(1)(d), (d.1) employee stock options"]:::prov
