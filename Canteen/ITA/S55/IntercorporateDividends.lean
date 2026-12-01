@@ -62,8 +62,8 @@ The purposes in (2.1)(b) are judgment calls (or facts), each kept separately. Ea
 55(3)(a)(i) to (v) is given as a fact, with "unrelated person" (55(3.01)(a)) decided by the caller, and
 with the (3.01)(f) to (h) exemption that reaches it, if any. Safe income (computed by `SafeIncome`), and the Part IV tax not
 refunded, are given. After 55(5)(f), (2) is read as applying to the excess dividend, and the Part IV
-tax as reducing it. "Significant" and "reasonably" stay with the caller. Not encoded: 112(2) to (2.9),
-138(6), and 55(3.01)(b) to (e) (relationships as facts). Whether 55(3)(b) applies is a fact here, decided
+tax as reducing it. "Significant" and "reasonably" stay with the caller. 112(2) to (2.9) are in
+`DividendDeductionDenial`. Not encoded: 138(6), and 55(3.01)(b) to (e) (relationships as facts). Whether 55(3)(b) applies is a fact here, decided
 by `Butterfly`; safe income is computed by `SafeIncome`.
 -/
 

@@ -155,8 +155,9 @@ flowchart BT
   v146["80.03, 80.04 surrender gains and transferred forgiven amounts"]:::prov
   v147["80.01 deemed settlements"]:::prov
   v148["88(1)(c), (c.2)-(c.9) the bump denial"]:::prov
-  v149["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v150["50(2) bad personal-use debts"]:::prov
+  v149["112(2)-(2.9) the dividend deduction from non-residents, and its denials"]:::prov
+  v150["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v151["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -268,13 +269,13 @@ flowchart BT
   v144 --> v146
   v144 --> v147
   v41 --> v148
-  v19 --> v149
-  v20 --> v149
-  v32 --> v149
-  v80 --> v149
-  v71 --> v149
-  v81 --> v149
-  v73 --> v149
-  v35 --> v149
+  v19 --> v150
+  v20 --> v150
+  v32 --> v150
+  v80 --> v150
+  v71 --> v150
+  v81 --> v150
+  v73 --> v150
+  v35 --> v150
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

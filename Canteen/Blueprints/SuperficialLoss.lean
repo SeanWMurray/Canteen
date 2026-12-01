@@ -140,6 +140,7 @@ import Canteen.ITA.S61.DebtForgivenessRelief
 import Canteen.ITA.S80.ForgivenAmountTransfers
 import Canteen.ITA.S80.DeemedSettlements
 import Canteen.ITA.S88.BumpDenial
+import Canteen.ITA.S112.DividendDeductionDenial
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1617,6 +1618,19 @@ def blueprint : Blueprint where
             ``BumpDenial.ineligible, ``BumpDenial.eligible, ``BumpDenial.toWindingUp, ``BumpDenial.depreciable_ineligible,
             ``BumpDenial.no_control_no_denial, ``BumpDenial.specified_persons_ok, ``BumpDenial.money_not_substituted,
             ``BumpDenial.voting_not_specified], uses := ["R32"] },
+        { id := "R142", kind := .law, title := "The dividend deduction from non-residents, and its denials", citation := "ITA 112(2)-(2.9)"
+          statement := "A dividend from a non-resident corporation with a long-standing Canadian branch is deductible in the " ++
+            "proportion of its taxable income earned in Canada. No intercorporate dividend deduction for a financial " ++
+            "institution's term preferred shares, shares guaranteed by a financial institution (with exceptions for " ++
+            "distress, grandfathered, listed issuer-guaranteed and intra-group shares), shares under a dividend rental " ++
+            "arrangement, or collateralized shares in a series reducing tax on investment income. Proven: never more than " ++
+            "the dividend, nothing under a dividend rental arrangement, distress shares outside the guarantee rule, no " ++
+            "collateral denial without the tax reduction, and a full deduction from a payer earning all its income in Canada."
+          lean := [``DividendDeductionDenial.NonResidentPayer.deduction, ``DividendDeductionDenial.Guarantee.excepted,
+            ``DividendDeductionDenial.Guarantee.denies, ``DividendDeductionDenial.Collateral.denies, ``DividendDeductionDenial.gross,
+            ``DividendDeductionDenial.denied, ``DividendDeductionDenial.deduction, ``DividendDeductionDenial.deduction_le,
+            ``DividendDeductionDenial.rental_nil, ``DividendDeductionDenial.distress_excepted, ``DividendDeductionDenial.no_reduction,
+            ``DividendDeductionDenial.all_in_canada] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

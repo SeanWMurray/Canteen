@@ -239,6 +239,7 @@ R138: proven
 R139: proven
 R140: proven
 R141: proven
+R142: proven
 R70: proven
 R87: proven
 R94: proven

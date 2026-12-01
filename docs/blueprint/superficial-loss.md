@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 181 statements:** 162 proven, 16 encoded, 3 not formalized.
+**Status of the 182 statements:** 163 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -181,16 +181,17 @@ graph TD
   n168["R139 · The deferred gain on surrender, and transferring a forgiven amount"]:::proven
   n169["R140 · Deemed settlements of debts"]:::proven
   n170["R141 · The bump denial"]:::proven
-  n171["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n172["R87 · The student loan interest credit"]:::proven
-  n173["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n174["R35 · An individual's year, to taxable income and tax"]:::proven
-  n175["R48 · The minimum tax"]:::proven
-  n176["R11 · The principal residence exemption"]:::proven
-  n177["R2 · Cost of the substituted property"]:::proven
-  n178["N1 · Inputs decided by other provisions"]:::notFormalized
-  n179["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n180["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n171["R142 · The dividend deduction from non-residents, and its denials"]:::proven
+  n172["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n173["R87 · The student loan interest credit"]:::proven
+  n174["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n175["R35 · An individual's year, to taxable income and tax"]:::proven
+  n176["R48 · The minimum tax"]:::proven
+  n177["R11 · The principal residence exemption"]:::proven
+  n178["R2 · Cost of the substituted property"]:::proven
+  n179["N1 · Inputs decided by other provisions"]:::notFormalized
+  n180["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n181["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -365,59 +366,59 @@ graph TD
   n166 --> n168
   n166 --> n169
   n66 --> n170
-  n44 --> n171
-  n45 --> n171
-  n57 --> n171
-  n60 --> n171
-  n77 --> n171
-  n78 --> n171
-  n80 --> n171
-  n101 --> n171
-  n102 --> n171
-  n103 --> n171
-  n44 --> n174
-  n45 --> n174
-  n53 --> n174
-  n55 --> n174
-  n56 --> n174
-  n58 --> n174
-  n73 --> n174
-  n74 --> n174
-  n75 --> n174
-  n76 --> n174
-  n81 --> n174
-  n82 --> n174
-  n83 --> n174
-  n84 --> n174
-  n85 --> n174
-  n87 --> n174
-  n88 --> n174
-  n89 --> n174
-  n90 --> n174
-  n91 --> n174
-  n92 --> n174
-  n93 --> n174
-  n94 --> n174
-  n97 --> n174
-  n100 --> n174
-  n172 --> n174
-  n173 --> n174
+  n44 --> n172
+  n45 --> n172
+  n57 --> n172
+  n60 --> n172
+  n77 --> n172
+  n78 --> n172
+  n80 --> n172
+  n101 --> n172
+  n102 --> n172
+  n103 --> n172
+  n44 --> n175
+  n45 --> n175
+  n53 --> n175
+  n55 --> n175
+  n56 --> n175
+  n58 --> n175
+  n73 --> n175
+  n74 --> n175
+  n75 --> n175
+  n76 --> n175
+  n81 --> n175
+  n82 --> n175
+  n83 --> n175
+  n84 --> n175
+  n85 --> n175
+  n87 --> n175
+  n88 --> n175
+  n89 --> n175
+  n90 --> n175
+  n91 --> n175
+  n92 --> n175
+  n93 --> n175
+  n94 --> n175
+  n97 --> n175
+  n100 --> n175
+  n173 --> n175
   n174 --> n175
-  n44 --> n176
-  n50 --> n176
-  n11 --> n177
-  n1 --> n178
-  n5 --> n178
-  n6 --> n178
-  n8 --> n178
-  n37 --> n178
-  n177 --> n178
-  n38 --> n178
-  n30 --> n179
-  n32 --> n180
-  n34 --> n180
-  n39 --> n180
-  n42 --> n180
+  n175 --> n176
+  n44 --> n177
+  n50 --> n177
+  n11 --> n178
+  n1 --> n179
+  n5 --> n179
+  n6 --> n179
+  n8 --> n179
+  n37 --> n179
+  n178 --> n179
+  n38 --> n179
+  n30 --> n180
+  n32 --> n181
+  n34 --> n181
+  n39 --> n181
+  n42 --> n181
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -605,16 +606,17 @@ graph TD
   n168["R139"]:::proven
   n169["R140"]:::proven
   n170["R141"]:::proven
-  n171["R70"]:::proven
-  n172["R87"]:::proven
-  n173["R94"]:::proven
-  n174["R35"]:::proven
-  n175["R48"]:::proven
-  n176["R11"]:::proven
-  n177["R2"]:::proven
-  n178["N1"]:::notFormalized
-  n179["N2"]:::notFormalized
-  n180["N4"]:::notFormalized
+  n171["R142"]:::proven
+  n172["R70"]:::proven
+  n173["R87"]:::proven
+  n174["R94"]:::proven
+  n175["R35"]:::proven
+  n176["R48"]:::proven
+  n177["R11"]:::proven
+  n178["R2"]:::proven
+  n179["N1"]:::notFormalized
+  n180["N2"]:::notFormalized
+  n181["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -869,68 +871,68 @@ graph TD
   n166 --> n168
   n166 --> n169
   n66 -.-> n170
-  n44 --> n171
-  n57 --> n171
-  n45 --> n171
-  n101 --> n171
-  n102 --> n171
-  n103 --> n171
-  n78 --> n171
-  n77 --> n171
-  n80 --> n171
-  n60 -.-> n171
-  n93 --> n174
-  n55 --> n174
-  n94 --> n174
-  n81 --> n174
-  n91 --> n174
-  n84 --> n174
-  n58 --> n174
-  n87 --> n174
-  n97 --> n174
-  n173 --> n174
-  n44 --> n174
-  n73 --> n174
-  n56 --> n174
-  n100 --> n174
-  n92 --> n174
-  n85 --> n174
-  n53 --> n174
-  n45 --> n174
-  n89 --> n174
-  n90 --> n174
-  n172 --> n174
-  n82 --> n174
-  n74 --> n174
-  n83 --> n174
-  n76 --> n174
-  n75 --> n174
-  n88 -.-> n174
+  n44 --> n172
+  n57 --> n172
+  n45 --> n172
+  n101 --> n172
+  n102 --> n172
+  n103 --> n172
+  n78 --> n172
+  n77 --> n172
+  n80 --> n172
+  n60 -.-> n172
+  n93 --> n175
   n55 --> n175
-  n174 --> n175
+  n94 --> n175
   n81 --> n175
   n91 --> n175
   n84 --> n175
   n58 --> n175
   n87 --> n175
+  n97 --> n175
+  n174 --> n175
+  n44 --> n175
   n73 --> n175
-  n45 --> n175
+  n56 --> n175
   n100 --> n175
-  n44 -.-> n176
-  n50 -.-> n176
-  n11 -.-> n177
-  n1 -.-> n178
-  n5 -.-> n178
-  n6 -.-> n178
-  n8 -.-> n178
-  n37 -.-> n178
-  n177 -.-> n178
-  n38 -.-> n178
-  n30 -.-> n179
-  n32 -.-> n180
-  n34 -.-> n180
-  n39 -.-> n180
-  n42 -.-> n180
+  n92 --> n175
+  n85 --> n175
+  n53 --> n175
+  n45 --> n175
+  n89 --> n175
+  n90 --> n175
+  n173 --> n175
+  n82 --> n175
+  n74 --> n175
+  n83 --> n175
+  n76 --> n175
+  n75 --> n175
+  n88 -.-> n175
+  n55 --> n176
+  n175 --> n176
+  n81 --> n176
+  n91 --> n176
+  n84 --> n176
+  n58 --> n176
+  n87 --> n176
+  n73 --> n176
+  n45 --> n176
+  n100 --> n176
+  n44 -.-> n177
+  n50 -.-> n177
+  n11 -.-> n178
+  n1 -.-> n179
+  n5 -.-> n179
+  n6 -.-> n179
+  n8 -.-> n179
+  n37 -.-> n179
+  n178 -.-> n179
+  n38 -.-> n179
+  n30 -.-> n180
+  n32 -.-> n181
+  n34 -.-> n181
+  n39 -.-> n181
+  n42 -.-> n181
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2317,6 +2319,14 @@ A debt between corporations that amalgamate, or between a parent and a subsidiar
 On a winding-up after an acquisition of control, the subsidiary's property cannot be bumped if it is depreciable, distributed in a butterfly, acquired from non-arm's length persons in the series, or if, as part of the series, any distributed property (or property more than 10% of whose value comes from it, or whose value is primarily determined by it, other than money and specified consideration) goes to a former 10% shareholder of the subsidiary (alone, as a group, or through a corporation) who is not related to the parent. Proven: depreciable property is never bumped, no denial without an acquisition of control in the series, property going only to related persons is not denied, money is never substituted property, and voting shares are never a specified class.
 
 **Lean:** [`Canteen.ITA.BumpDenial.ShareClass.specified`](../../Canteen/ITA/S88/BumpDenial.lean#L57), [`Canteen.ITA.BumpDenial.specifiedShareholder`](../../Canteen/ITA/S88/BumpDenial.lean#L67), [`Canteen.ITA.BumpDenial.Person.specified`](../../Canteen/ITA/S88/BumpDenial.lean#L83), [`Canteen.ITA.BumpDenial.Acquirer.taints`](../../Canteen/ITA/S88/BumpDenial.lean#L97), [`Canteen.ITA.BumpDenial.SpecifiedKind.qualifies`](../../Canteen/ITA/S88/BumpDenial.lean#L123), [`Canteen.ITA.BumpDenial.specifiedSubsidiary`](../../Canteen/ITA/S88/BumpDenial.lean#L128), [`Canteen.ITA.BumpDenial.Acquisition.isSpecifiedProperty`](../../Canteen/ITA/S88/BumpDenial.lean#L153), [`Canteen.ITA.BumpDenial.Acquisition.substituted`](../../Canteen/ITA/S88/BumpDenial.lean#L155), [`Canteen.ITA.BumpDenial.denied`](../../Canteen/ITA/S88/BumpDenial.lean#L181), [`Canteen.ITA.BumpDenial.ineligible`](../../Canteen/ITA/S88/BumpDenial.lean#L184), [`Canteen.ITA.BumpDenial.eligible`](../../Canteen/ITA/S88/BumpDenial.lean#L187), [`Canteen.ITA.BumpDenial.toWindingUp`](../../Canteen/ITA/S88/BumpDenial.lean#L190), [`Canteen.ITA.BumpDenial.depreciable_ineligible`](../../Canteen/ITA/S88/BumpDenial.lean#L195), [`Canteen.ITA.BumpDenial.no_control_no_denial`](../../Canteen/ITA/S88/BumpDenial.lean#L199), [`Canteen.ITA.BumpDenial.specified_persons_ok`](../../Canteen/ITA/S88/BumpDenial.lean#L202), [`Canteen.ITA.BumpDenial.money_not_substituted`](../../Canteen/ITA/S88/BumpDenial.lean#L213), [`Canteen.ITA.BumpDenial.voting_not_specified`](../../Canteen/ITA/S88/BumpDenial.lean#L217)
+
+### R142. The dividend deduction from non-residents, and its denials
+
+**Status:** proven · **Citation:** ITA 112(2)-(2.9)
+
+A dividend from a non-resident corporation with a long-standing Canadian branch is deductible in the proportion of its taxable income earned in Canada. No intercorporate dividend deduction for a financial institution's term preferred shares, shares guaranteed by a financial institution (with exceptions for distress, grandfathered, listed issuer-guaranteed and intra-group shares), shares under a dividend rental arrangement, or collateralized shares in a series reducing tax on investment income. Proven: never more than the dividend, nothing under a dividend rental arrangement, distress shares outside the guarantee rule, no collateral denial without the tax reduction, and a full deduction from a payer earning all its income in Canada.
+
+**Lean:** [`Canteen.ITA.DividendDeductionDenial.NonResidentPayer.deduction`](../../Canteen/ITA/S112/DividendDeductionDenial.lean#L52), [`Canteen.ITA.DividendDeductionDenial.Guarantee.excepted`](../../Canteen/ITA/S112/DividendDeductionDenial.lean#L77), [`Canteen.ITA.DividendDeductionDenial.Guarantee.denies`](../../Canteen/ITA/S112/DividendDeductionDenial.lean#L81), [`Canteen.ITA.DividendDeductionDenial.Collateral.denies`](../../Canteen/ITA/S112/DividendDeductionDenial.lean#L101), [`Canteen.ITA.DividendDeductionDenial.gross`](../../Canteen/ITA/S112/DividendDeductionDenial.lean#L123), [`Canteen.ITA.DividendDeductionDenial.denied`](../../Canteen/ITA/S112/DividendDeductionDenial.lean#L129), [`Canteen.ITA.DividendDeductionDenial.deduction`](../../Canteen/ITA/S112/DividendDeductionDenial.lean#L134), [`Canteen.ITA.DividendDeductionDenial.deduction_le`](../../Canteen/ITA/S112/DividendDeductionDenial.lean#L152), [`Canteen.ITA.DividendDeductionDenial.rental_nil`](../../Canteen/ITA/S112/DividendDeductionDenial.lean#L170), [`Canteen.ITA.DividendDeductionDenial.distress_excepted`](../../Canteen/ITA/S112/DividendDeductionDenial.lean#L174), [`Canteen.ITA.DividendDeductionDenial.no_reduction`](../../Canteen/ITA/S112/DividendDeductionDenial.lean#L178), [`Canteen.ITA.DividendDeductionDenial.all_in_canada`](../../Canteen/ITA/S112/DividendDeductionDenial.lean#L182)
 
 ### R70. A corporation's year, to taxable income and tax
 
