@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 202 statements:** 183 proven, 16 encoded, 3 not formalized.
+**Status of the 203 statements:** 184 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -202,16 +202,17 @@ graph TD
   n189["R160 · Qualified small business corporation shares"]:::proven
   n190["R161 · When the capital gains deduction is denied"]:::proven
   n191["R162 · The additional capital gains deduction for 2024"]:::proven
-  n192["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n193["R87 · The student loan interest credit"]:::proven
-  n194["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n195["R35 · An individual's year, to taxable income and tax"]:::proven
-  n196["R48 · The minimum tax"]:::proven
-  n197["R11 · The principal residence exemption"]:::proven
-  n198["R2 · Cost of the substituted property"]:::proven
-  n199["N1 · Inputs decided by other provisions"]:::notFormalized
-  n200["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n201["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n192["R163 · Partnership allocations, retired partners and limited partners"]:::proven
+  n193["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n194["R87 · The student loan interest credit"]:::proven
+  n195["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n196["R35 · An individual's year, to taxable income and tax"]:::proven
+  n197["R48 · The minimum tax"]:::proven
+  n198["R11 · The principal residence exemption"]:::proven
+  n199["R2 · Cost of the substituted property"]:::proven
+  n200["N1 · Inputs decided by other provisions"]:::notFormalized
+  n201["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n202["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -391,59 +392,59 @@ graph TD
   n185 --> n186
   n66 --> n187
   n80 --> n188
-  n44 --> n192
-  n45 --> n192
-  n57 --> n192
-  n60 --> n192
-  n77 --> n192
-  n78 --> n192
-  n80 --> n192
-  n101 --> n192
-  n102 --> n192
-  n103 --> n192
-  n44 --> n195
-  n45 --> n195
-  n53 --> n195
-  n55 --> n195
-  n56 --> n195
-  n58 --> n195
-  n73 --> n195
-  n74 --> n195
-  n75 --> n195
-  n76 --> n195
-  n81 --> n195
-  n82 --> n195
-  n83 --> n195
-  n84 --> n195
-  n85 --> n195
-  n87 --> n195
-  n88 --> n195
-  n89 --> n195
-  n90 --> n195
-  n91 --> n195
-  n92 --> n195
-  n93 --> n195
-  n94 --> n195
-  n97 --> n195
-  n100 --> n195
-  n193 --> n195
-  n194 --> n195
+  n44 --> n193
+  n45 --> n193
+  n57 --> n193
+  n60 --> n193
+  n77 --> n193
+  n78 --> n193
+  n80 --> n193
+  n101 --> n193
+  n102 --> n193
+  n103 --> n193
+  n44 --> n196
+  n45 --> n196
+  n53 --> n196
+  n55 --> n196
+  n56 --> n196
+  n58 --> n196
+  n73 --> n196
+  n74 --> n196
+  n75 --> n196
+  n76 --> n196
+  n81 --> n196
+  n82 --> n196
+  n83 --> n196
+  n84 --> n196
+  n85 --> n196
+  n87 --> n196
+  n88 --> n196
+  n89 --> n196
+  n90 --> n196
+  n91 --> n196
+  n92 --> n196
+  n93 --> n196
+  n94 --> n196
+  n97 --> n196
+  n100 --> n196
+  n194 --> n196
   n195 --> n196
-  n44 --> n197
-  n50 --> n197
-  n11 --> n198
-  n1 --> n199
-  n5 --> n199
-  n6 --> n199
-  n8 --> n199
-  n37 --> n199
-  n198 --> n199
-  n38 --> n199
-  n30 --> n200
-  n32 --> n201
-  n34 --> n201
-  n39 --> n201
-  n42 --> n201
+  n196 --> n197
+  n44 --> n198
+  n50 --> n198
+  n11 --> n199
+  n1 --> n200
+  n5 --> n200
+  n6 --> n200
+  n8 --> n200
+  n37 --> n200
+  n199 --> n200
+  n38 --> n200
+  n30 --> n201
+  n32 --> n202
+  n34 --> n202
+  n39 --> n202
+  n42 --> n202
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -652,16 +653,17 @@ graph TD
   n189["R160"]:::proven
   n190["R161"]:::proven
   n191["R162"]:::proven
-  n192["R70"]:::proven
-  n193["R87"]:::proven
-  n194["R94"]:::proven
-  n195["R35"]:::proven
-  n196["R48"]:::proven
-  n197["R11"]:::proven
-  n198["R2"]:::proven
-  n199["N1"]:::notFormalized
-  n200["N2"]:::notFormalized
-  n201["N4"]:::notFormalized
+  n192["R163"]:::proven
+  n193["R70"]:::proven
+  n194["R87"]:::proven
+  n195["R94"]:::proven
+  n196["R35"]:::proven
+  n197["R48"]:::proven
+  n198["R11"]:::proven
+  n199["R2"]:::proven
+  n200["N1"]:::notFormalized
+  n201["N2"]:::notFormalized
+  n202["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -921,68 +923,68 @@ graph TD
   n185 -.-> n186
   n66 -.-> n187
   n80 -.-> n188
-  n44 --> n192
-  n57 --> n192
-  n45 --> n192
-  n101 --> n192
-  n102 --> n192
-  n103 --> n192
-  n78 --> n192
-  n77 --> n192
-  n80 --> n192
-  n60 -.-> n192
-  n93 --> n195
-  n55 --> n195
-  n94 --> n195
-  n81 --> n195
-  n91 --> n195
-  n84 --> n195
-  n58 --> n195
-  n87 --> n195
-  n97 --> n195
-  n194 --> n195
-  n44 --> n195
-  n73 --> n195
-  n56 --> n195
-  n100 --> n195
-  n92 --> n195
-  n85 --> n195
-  n53 --> n195
-  n45 --> n195
-  n89 --> n195
-  n90 --> n195
-  n193 --> n195
-  n82 --> n195
-  n74 --> n195
-  n83 --> n195
-  n76 --> n195
-  n75 --> n195
-  n88 -.-> n195
+  n44 --> n193
+  n57 --> n193
+  n45 --> n193
+  n101 --> n193
+  n102 --> n193
+  n103 --> n193
+  n78 --> n193
+  n77 --> n193
+  n80 --> n193
+  n60 -.-> n193
+  n93 --> n196
   n55 --> n196
-  n195 --> n196
+  n94 --> n196
   n81 --> n196
   n91 --> n196
   n84 --> n196
   n58 --> n196
   n87 --> n196
+  n97 --> n196
+  n195 --> n196
+  n44 --> n196
   n73 --> n196
-  n45 --> n196
+  n56 --> n196
   n100 --> n196
-  n44 -.-> n197
-  n50 -.-> n197
-  n11 -.-> n198
-  n1 -.-> n199
-  n5 -.-> n199
-  n6 -.-> n199
-  n8 -.-> n199
-  n37 -.-> n199
-  n198 -.-> n199
-  n38 -.-> n199
-  n30 -.-> n200
-  n32 -.-> n201
-  n34 -.-> n201
-  n39 -.-> n201
-  n42 -.-> n201
+  n92 --> n196
+  n85 --> n196
+  n53 --> n196
+  n45 --> n196
+  n89 --> n196
+  n90 --> n196
+  n194 --> n196
+  n82 --> n196
+  n74 --> n196
+  n83 --> n196
+  n76 --> n196
+  n75 --> n196
+  n88 -.-> n196
+  n55 --> n197
+  n196 --> n197
+  n81 --> n197
+  n91 --> n197
+  n84 --> n197
+  n58 --> n197
+  n87 --> n197
+  n73 --> n197
+  n45 --> n197
+  n100 --> n197
+  n44 -.-> n198
+  n50 -.-> n198
+  n11 -.-> n199
+  n1 -.-> n200
+  n5 -.-> n200
+  n6 -.-> n200
+  n8 -.-> n200
+  n37 -.-> n200
+  n199 -.-> n200
+  n38 -.-> n200
+  n30 -.-> n201
+  n32 -.-> n202
+  n34 -.-> n202
+  n39 -.-> n202
+  n42 -.-> n202
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2537,6 +2539,14 @@ The capital gains deduction is denied for a gain not reported (knowingly or by g
 In 2024, an individual resident all year who, after June 24, disposed of qualified small business shares or farm or fishing property, and claimed the regular deduction in full, may deduct up to $116,582 more, within what is left of the cumulative and annual gains limits and the qualifying gains after June 24. Proven: never more than $116,582, and nothing without the regular deduction claimed in full.
 
 **Lean:** [`Canteen.ITA.Additional2024.cap`](../../Canteen/ITA/S110_6/Additional2024.lean#L34), [`Canteen.ITA.Additional2024.limit`](../../Canteen/ITA/S110_6/Additional2024.lean#L37), [`Canteen.ITA.Additional2024.limit_le_cap`](../../Canteen/ITA/S110_6/Additional2024.lean#L47), [`Canteen.ITA.Additional2024.needs_maximum`](../../Canteen/ITA/S110_6/Additional2024.lean#L52)
+
+### R163. Partnership allocations, retired partners and limited partners
+
+**Status:** proven · **Citation:** ITA 103; 96(1.1), (2.4), (2.5)
+
+A partnership's agreed sharing is replaced by a reasonable one where its principal reason is to reduce tax, or where non-arm's length members' shares are unreasonable for their capital and work; a retired partner allocated income is taxed as a member; and a member is a limited partner where its liability is limited, it is protected against loss, or it exists or arranges to avoid the rule, unless its interest is exempt. Proven: the agreement stands without either test, a tax-motivated agreement gives reasonable shares, arm's length members are outside 103(1.1), and an exempt interest is never a limited partner's.
+
+**Lean:** [`Canteen.ITA.PartnershipAllocations.allocated`](../../Canteen/ITA/S96/PartnershipAllocations.lean#L52), [`Canteen.ITA.PartnershipAllocations.retiredInclusion`](../../Canteen/ITA/S96/PartnershipAllocations.lean#L56), [`Canteen.ITA.PartnershipAllocations.MemberFacts.limitedPartner`](../../Canteen/ITA/S96/PartnershipAllocations.lean#L75), [`Canteen.ITA.PartnershipAllocations.agreement_stands`](../../Canteen/ITA/S96/PartnershipAllocations.lean#L86), [`Canteen.ITA.PartnershipAllocations.tax_motivated`](../../Canteen/ITA/S96/PartnershipAllocations.lean#L90), [`Canteen.ITA.PartnershipAllocations.arms_length_member`](../../Canteen/ITA/S96/PartnershipAllocations.lean#L94), [`Canteen.ITA.PartnershipAllocations.exempt_not_limited`](../../Canteen/ITA/S96/PartnershipAllocations.lean#L98)
 
 ### R70. A corporation's year, to taxable income and tax
 

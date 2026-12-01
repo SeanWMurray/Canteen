@@ -190,6 +190,7 @@ import Canteen.ITA.S89.GripAdditions
 import Canteen.ITA.S110_6.QualifiedShares
 import Canteen.ITA.S110_6.DeductionDenials
 import Canteen.ITA.S110_6.Additional2024
+import Canteen.ITA.S96.PartnershipAllocations
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -425,3 +426,4 @@ import Canteen.Tests.GripAdditions
 import Canteen.Tests.QualifiedShares
 import Canteen.Tests.DeductionDenials
 import Canteen.Tests.Additional2024
+import Canteen.Tests.PartnershipAllocations

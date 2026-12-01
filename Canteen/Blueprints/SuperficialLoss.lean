@@ -161,6 +161,7 @@ import Canteen.ITA.S89.GripAdditions
 import Canteen.ITA.S110_6.QualifiedShares
 import Canteen.ITA.S110_6.DeductionDenials
 import Canteen.ITA.S110_6.Additional2024
+import Canteen.ITA.S96.PartnershipAllocations
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1848,6 +1849,16 @@ def blueprint : Blueprint where
             "within what is left of the cumulative and annual gains limits and the qualifying gains after June 24. Proven: " ++
             "never more than $116,582, and nothing without the regular deduction claimed in full."
           lean := [``Additional2024.cap, ``Additional2024.limit, ``Additional2024.limit_le_cap, ``Additional2024.needs_maximum] },
+        { id := "R163", kind := .law, title := "Partnership allocations, retired partners and limited partners", citation := "ITA 103; 96(1.1), (2.4), (2.5)"
+          statement := "A partnership's agreed sharing is replaced by a reasonable one where its principal reason is to reduce " ++
+            "tax, or where non-arm's length members' shares are unreasonable for their capital and work; a retired partner " ++
+            "allocated income is taxed as a member; and a member is a limited partner where its liability is limited, it is " ++
+            "protected against loss, or it exists or arranges to avoid the rule, unless its interest is exempt. Proven: the " ++
+            "agreement stands without either test, a tax-motivated agreement gives reasonable shares, arm's length members " ++
+            "are outside 103(1.1), and an exempt interest is never a limited partner's."
+          lean := [``PartnershipAllocations.allocated, ``PartnershipAllocations.retiredInclusion, ``PartnershipAllocations.MemberFacts.limitedPartner,
+            ``PartnershipAllocations.agreement_stands, ``PartnershipAllocations.tax_motivated, ``PartnershipAllocations.arms_length_member,
+            ``PartnershipAllocations.exempt_not_limited] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
