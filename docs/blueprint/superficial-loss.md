@@ -1720,11 +1720,11 @@ Securities acquired under an employee option are a benefit of their value less w
 
 ### R69. A corporation's charitable gifts
 
-**Status:** proven · **Citation:** ITA 110.1(1)(a), (c), (d)
+**Status:** proven · **Citation:** ITA 110.1(1)(a), (c), (d), (1.1), (1.2)
 
 A corporation deducts its gifts of the year and the five before, up to the lesser of its income and 75% of it plus 25% of the gains on gifts (and recapture on gifted property); the rest carries forward. Proven: never more than income, no more than 75% of it without gains on gifts, and deducted plus carried is what was available.
 
-**Lean:** [`Canteen.ITA.CorporateDonations.limit`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L61), [`Canteen.ITA.CorporateDonations.deduction`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L68), [`Canteen.ITA.CorporateDonations.carriedForward`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L71), [`Canteen.ITA.CorporateDonations.deduction_le_income`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L87), [`Canteen.ITA.CorporateDonations.three_quarters`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L94), [`Canteen.ITA.CorporateDonations.uncapped`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L56), [`Canteen.ITA.CorporateDonations.uncapped_le`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L91), [`Canteen.ITA.CorporateDonations.charitable_le_income`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L83), [`Canteen.ITA.CorporateDonations.deducted_plus_carried`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L102)
+**Lean:** [`Canteen.ITA.CorporateDonations.limit`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L77), [`Canteen.ITA.CorporateDonations.deduction`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L84), [`Canteen.ITA.CorporateDonations.carriedForward`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L87), [`Canteen.ITA.CorporateDonations.deduction_le_income`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L103), [`Canteen.ITA.CorporateDonations.three_quarters`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L110), [`Canteen.ITA.CorporateDonations.uncapped`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L72), [`Canteen.ITA.CorporateDonations.uncapped_le`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L107), [`Canteen.ITA.CorporateDonations.charitable_le_income`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L99), [`Canteen.ITA.CorporateDonations.afterControl`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L58), [`Canteen.ITA.CorporateDonations.control_cuts_off`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L122), [`Canteen.ITA.CorporateDonations.deducted_plus_carried`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L118)
 
 ### R71. Non-capital losses
 

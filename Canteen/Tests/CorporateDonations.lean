@@ -35,4 +35,7 @@ example : uncapped { opco [] with ecologicalGifts := [⟨2016, 3000000⟩, ⟨20
 -- A cultural gift from 2019 has expired (five years).
 example : uncapped { opco [] with culturalGifts := [⟨2019, 3000000⟩] } = 0 := by decide
 
+-- 110.1(1.2): control of Opco was acquired in 2024: its 2023 gift is no longer deductible; a 2024 gift is.
+example : deduction { opco [⟨2023, 3000000⟩, ⟨2024, 2000000⟩] with controlAcquired := some 2024 } = 2000000 := by decide
+
 end Canteen.Tests.CorporateDonations
