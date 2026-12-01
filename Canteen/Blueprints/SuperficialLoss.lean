@@ -575,12 +575,19 @@ def blueprint : Blueprint where
             "person (87(4)). Proven: the shareholder rolls over with no gain or loss, and a gift portion never makes a loss."
           lean := [``Amalgamation87.amalgamation, ``Amalgamation87.newCorporationCost, ``Amalgamation87.Shareholder.proceeds,
             ``Amalgamation87.shareholder_rollover, ``Amalgamation87.no_loss_on_gift], uses := ["R8", "R17"] },
-        { id := "R34", kind := .law, title := "Convertible property", citation := "ITA 51(1), (2), (4)"
+        { id := "R34", kind := .law, title := "Convertible property", citation := "ITA 51"
           statement := "Shares or convertible debt of a corporation exchanged for its shares, with nothing else received, are " ++
             "not disposed of; the new shares take over the cost. If a benefit is conferred on a related person, the gift " ++
-            "portion is taxed and any loss is nil. Not where 85 or 86 applies. Proven: a plain conversion is no disposition."
+            "portion is taxed and any loss is nil. Not where 85 or 86 applies. The new shares are taxable Canadian property for " ++
+            "60 months if the old were, and their paid-up capital is ground to the old shares' (added back as deemed " ++
+            "dividends make it up). Proven: a plain conversion is no disposition, the deeming ends after 60 months, the " ++
+            "paid-up capital never exceeds the increase, and the 53(2)(g.1) deduction and addition cancel."
           lean := [``ConvertibleProperty.disposition, ``ConvertibleProperty.costTotal, ``ConvertibleProperty.no_disposition,
-            ``ConvertibleProperty.not_with_rollover], uses := ["R8", "R17"] },
+            ``ConvertibleProperty.not_with_rollover, ``ConvertibleProperty.g1Deduction, ``ConvertibleProperty.afterG1,
+            ``ConvertibleProperty.transferFor74_4, ``ConvertibleProperty.deemedTCP, ``ConvertibleProperty.pucReduction,
+            ``ConvertibleProperty.pucAddBack, ``ConvertibleProperty.paidUpCapitalOf, ``ConvertibleProperty.g1_cancel,
+            ``ConvertibleProperty.tcp_expires, ``ConvertibleProperty.pucReduction_le, ``ConvertibleProperty.paidUpCapitalOf_le,
+            ``ConvertibleProperty.debt_no_grind], uses := ["R8", "R17"] },
         { id := "R36", kind := .law, title := "The election for Canadian securities", citation := "ITA 39(4)–(6)"
           statement := "A taxpayer who elects has every Canadian security (shares of resident corporations, mutual fund trust " ++
             "units, and debt of residents) treated as capital property in the election year and after, unless a trader or " ++
