@@ -66,7 +66,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S127_5/MinimumTax.lean`: sections 127.5, 127.51 and 127.531, and paragraphs 127.52(1)(d), (d.1), (f), (h), (i) and (j)(ii); subsections 120.2(1) and (3)
 - `S20/InterestDeductibility.lean`: subparagraphs 20(1)(c)(i) to (iii), paragraph 20(1)(d), and subsections 20(2), (2.2) and (3)
 - `S118_2/MedicalExpenses.lean`: subsection 118.2(1)
-- `S118_3/Disability.lean`: subsections 118.3(1) and (2)
+- `S118_3/Disability.lean`: subsections 118.3(1) to (3)
 - `S56/Support.lean`: paragraphs 56(1)(b) and 60(b), and the 56.1(4) definitions
 - `S44_1/SmallBusinessRollover.lean`: six 44.1(1) definitions and subsection 44.1(2)
 - `S46/PersonalUse.lean`: subsections 46(1), (2), (3) and (5)
