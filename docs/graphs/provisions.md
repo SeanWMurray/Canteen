@@ -140,8 +140,9 @@ flowchart BT
   v131["118.1(5.4)-(7.1) designated proceeds of gifts, and art"]:::prov
   v132["118.1(4.1)-(5.2) gifts on death"]:::prov
   v133["118.1(13)-(16) gifts of non-qualifying securities"]:::prov
-  v134["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v135["50(2) bad personal-use debts"]:::prov
+  v134["118.1(19), (21)-(24) excepted gifts, options to donees"]:::prov
+  v135["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v136["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -250,13 +251,13 @@ flowchart BT
   v35 --> v121
   v61 --> v124
   v57 --> v126
-  v19 --> v134
-  v20 --> v134
-  v32 --> v134
-  v80 --> v134
-  v71 --> v134
-  v81 --> v134
-  v73 --> v134
-  v35 --> v134
+  v19 --> v135
+  v20 --> v135
+  v32 --> v135
+  v80 --> v135
+  v71 --> v135
+  v81 --> v135
+  v73 --> v135
+  v35 --> v135
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

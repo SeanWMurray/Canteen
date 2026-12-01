@@ -22,8 +22,8 @@ and its value when given; (d) the designation may then be made for the later yea
 charitable activities) under an agreement made or changed after then, the gift's value is reduced by what the donee
 paid for the security and by the property's value.
 
-Times are months after the gift. Whether a security is non-qualifying and whether the gift is an excepted gift (to a
-donee at arm's length, not a private foundation) are facts. (13.1) to (13.3) (third-party accommodations) are not
+Times are months after the gift. Whether a security is non-qualifying is a fact; whether the gift is an excepted gift is given (computed by
+`OptionsToDonees.Excepted.holds`, 118.1(19)). (13.1) to (13.3) (third-party accommodations) are not
 encoded.
 -/
 

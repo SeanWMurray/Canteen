@@ -125,6 +125,7 @@ import Canteen.ITA.S248.EligibleAmount
 import Canteen.ITA.S118_1.GiftDesignation
 import Canteen.ITA.S118_1.GiftsOnDeath
 import Canteen.ITA.S118_1.NonQualifyingSecurities
+import Canteen.ITA.S118_1.OptionsToDonees
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1340,6 +1341,19 @@ def blueprint : Blueprint where
             ``NonQualifyingSecurities.Gift.amount, ``NonQualifyingSecurities.Loanback.giftValue, ``NonQualifyingSecurities.deemed_le,
             ``NonQualifyingSecurities.amount_le, ``NonQualifyingSecurities.never_made, ``NonQualifyingSecurities.loanback_le],
           uses := ["R43", "R123"] },
+        { id := "R127", kind := .law, title := "Excepted gifts, and options granted to a qualified donee", citation := "ITA 118.1(19), (21) to (24)"
+          statement := "A gift of shares at arm's length to a donee other than a private foundation is an excepted gift " ++
+            "(118.1(19)). Granting an option to a donee is not a gift (118.1(21)); if it is exercised for no more than 80 " ++
+            "percent of the value (or with an intention to give), the proceeds are the value and the rest a gift (118.1(22), " ++
+            "(23)); if the donee sells it, the individual disposes of a deemed property for the lesser of the value and what " ++
+            "the donee received, and the excess over what the donee paid is a gift (118.1(24)). Proven: the gift and the " ++
+            "consideration make up the value, an exercise within 80 percent is a gift, a sold option's gift is its gain and " ++
+            "never above the value, and no gift to a private foundation is excepted."
+          lean := [``OptionsToDonees.Excepted.holds, ``OptionsToDonees.Exercised.applies, ``OptionsToDonees.Exercised.proceeds,
+            ``OptionsToDonees.Exercised.gift, ``OptionsToDonees.Sold.proceeds, ``OptionsToDonees.Sold.gift,
+            ``OptionsToDonees.exercised_split, ``OptionsToDonees.within_80, ``OptionsToDonees.sold_gift_le,
+            ``OptionsToDonees.private_foundation],
+          uses := ["R43"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

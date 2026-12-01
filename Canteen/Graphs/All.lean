@@ -112,6 +112,7 @@ import Canteen.ITA.S248.EligibleAmount
 import Canteen.ITA.S118_1.GiftDesignation
 import Canteen.ITA.S118_1.GiftsOnDeath
 import Canteen.ITA.S118_1.NonQualifyingSecurities
+import Canteen.ITA.S118_1.OptionsToDonees
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -339,6 +340,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S118_1.GiftDesignation, "118.1(5.4)-(7.1) designated proceeds of gifts, and art"),
    (`Canteen.ITA.S118_1.GiftsOnDeath, "118.1(4.1)-(5.2) gifts on death"),
    (`Canteen.ITA.S118_1.NonQualifyingSecurities, "118.1(13)-(16) gifts of non-qualifying securities"),
+   (`Canteen.ITA.S118_1.OptionsToDonees, "118.1(19), (21)-(24) excepted gifts, options to donees"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
