@@ -34,6 +34,26 @@ example : charge { owned with availableDays := 0 } = 0 := by decide
 
 /-! ## In the individual's year -/
 
+/-! ## 6(1)(k), 6(2.1) -/
+
+-- (k): the employer paid $3,000 of operating costs for 10,000 personal km: 34 cents a km, $3,400; $1,000 repaid: $2,400.
+def operated : Facts := { owned with operatingPaid := 300000, personalKm := 10000 }
+example : operatingBenefit operated = 340000 ∧ operatingBenefit { operated with operatingRepaid := 100000 } = 240000 := by decide
+-- All of it repaid within 45 days after the year: none.
+example : operatingBenefit { operated with operatingRepaid := 300000 } = 0 := by decide
+-- (k)(iv): used primarily for work, half the (reduced) standby charge on written notice; otherwise the per-km amount.
+def forWork : Facts := { operated with requiredForWork := true, primarilyForWork := true, electedHalf := true }
+example : charge forWork = 479904 ∧ operatingBenefit forWork = 239952 ∧ operatingBenefit { forWork with electedHalf := false } = 340000 := by
+  decide
+-- An earlier year's rate, 33 cents: $3,300.
+example : operatingBenefit { operated with prescribedRate := some 33 } = 330000 := by decide
+-- 6(2.1): a car salesperson; the dealer's new cars averaged $35,000 and all its cars $30,000: 1½% of $35,000 a month,
+-- $6,300; and 31 cents a km.
+def demo : Facts := { operated with salesperson := true, salespersonOption := true, newCars := 10, newCarsCost := 35000000, allCars := 20, allCarsCost := 60000000 }
+example : salespersonCost demo = 3500000 ∧ charge demo = 630000 ∧ operatingBenefit demo = 310000 := by decide
+-- The employer does not opt: the ordinary charge.
+example : charge { demo with salespersonOption := false } = 960000 := by decide
+
 def employee : IndividualYear.Facts := { taxationYear := 2025, employmentAndBusiness := 7000000, claimsPersonal := true, standby := [owned] }
 
 example : IndividualYear.standbyBenefits employee = 960000 ∧ IndividualYear.income employee = 2 * 7960000 := by decide

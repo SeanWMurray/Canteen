@@ -66,7 +66,7 @@ flowchart BT
   v57["56(1)(b), 56.1(4), 60(b) support"]:::prov
   v58["63 child care expenses"]:::prov
   v59["62(1)-(3), 248(1) moving expenses"]:::prov
-  v60["6(1)(e), 6(2) the standby charge"]:::prov
+  v60["6(1)(e), (k), 6(2), (2.1) the standby charge and operating benefit"]:::prov
   v61["15(1) shareholder benefits"]:::prov
   v62["7, 110(1)(d), (d.1) employee stock options"]:::prov
   v63["118.62 the student loan interest credit"]:::prov

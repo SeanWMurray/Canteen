@@ -1,0 +1,7 @@
+Income Tax Regulations, C.R.C., c. 945, section 7305.1
+
+Source: Justice Canada consolidated regulations (XML), https://github.com/justicecanada/laws-lois-xml, file eng/regulations/C.R.C.,_c._945.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+7305.1 For the purpose of subparagraph (v) of the description of A in paragraph 6(1)(k) of the Act, the amount prescribed for a taxation year is(a)if a taxpayer is employed in a taxation year by a particular person principally in selling or leasing automobiles and an automobile is made available in the year to the taxpayer or a person related to the taxpayer by the particular person or a person related to the particular person, 31 cents; and(b)in any other case, 34 cents.

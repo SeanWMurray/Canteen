@@ -1680,11 +1680,11 @@ Moving expenses for a relocation to work (or study full time) in Canada that bri
 
 ### R62. The automobile standby charge
 
-**Status:** proven · **Citation:** ITA 6(1)(e); 6(2)
+**Status:** proven · **Citation:** ITA 6(1)(e), (k); 6(2), (2.1); Reg. 7305.1
 
-An employee includes 2% a month of the cost of an employer's car (or 2/3 of the lease cost, less insurance), reduced in proportion to personal kilometres under 1,667 a month where the car must be used and is used primarily for work, less what the employee pays for its use. Proven: an owned car available all year gives 24% of its cost.
+An employee includes 2% a month of the cost of an employer's car (or 2/3 of the lease cost, less insurance), reduced in proportion to personal kilometres under 1,667 a month where the car must be used and is used primarily for work, less what the employee pays for its use; a car salesperson's employer may use 1½% of an average cost. Personal operating costs the employer pays, not repaid within 45 days after the year, add a benefit of 34 cents a personal kilometre (31 for car salespersons), or half the standby charge on election. Proven: an owned car available all year gives 24% of its cost, repaid operating costs give no benefit, and the election caps it at half the charge.
 
-**Lean:** [`Canteen.ITA.StandbyCharge.months`](../../Canteen/ITA/S6/StandbyCharge.lean#L41), [`Canteen.ITA.StandbyCharge.charge`](../../Canteen/ITA/S6/StandbyCharge.lean#L55), [`Canteen.ITA.StandbyCharge.benefit`](../../Canteen/ITA/S6/StandbyCharge.lean#L63), [`Canteen.ITA.StandbyCharge.full_year`](../../Canteen/ITA/S6/StandbyCharge.lean#L79)
+**Lean:** [`Canteen.ITA.StandbyCharge.months`](../../Canteen/ITA/S6/StandbyCharge.lean#L69), [`Canteen.ITA.StandbyCharge.charge`](../../Canteen/ITA/S6/StandbyCharge.lean#L90), [`Canteen.ITA.StandbyCharge.benefit`](../../Canteen/ITA/S6/StandbyCharge.lean#L99), [`Canteen.ITA.StandbyCharge.full_year`](../../Canteen/ITA/S6/StandbyCharge.lean#L133), [`Canteen.ITA.StandbyCharge.salespersonRule`](../../Canteen/ITA/S6/StandbyCharge.lean#L83), [`Canteen.ITA.StandbyCharge.salespersonCost`](../../Canteen/ITA/S6/StandbyCharge.lean#L86), [`Canteen.ITA.StandbyCharge.rate`](../../Canteen/ITA/S6/StandbyCharge.lean#L102), [`Canteen.ITA.StandbyCharge.operatingApplies`](../../Canteen/ITA/S6/StandbyCharge.lean#L105), [`Canteen.ITA.StandbyCharge.operatingA`](../../Canteen/ITA/S6/StandbyCharge.lean#L108), [`Canteen.ITA.StandbyCharge.operatingBenefit`](../../Canteen/ITA/S6/StandbyCharge.lean#L112), [`Canteen.ITA.StandbyCharge.repaid_nil`](../../Canteen/ITA/S6/StandbyCharge.lean#L138), [`Canteen.ITA.StandbyCharge.half_le`](../../Canteen/ITA/S6/StandbyCharge.lean#L143)
 
 ### R63. The stop-loss on shares
 

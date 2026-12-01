@@ -789,12 +789,18 @@ def blueprint : Blueprint where
             ``MovingExpenses.deduction_le_allowed, ``MovingExpenses.worker_allowed, ``MovingExpenses.allowed_le,
             ``MovingExpenses.allowed_plus_unused, ``MovingExpenses.lodging_take, ``MovingExpenses.carrying_le,
             ``MovingExpenses.purchase_unsold, ``MovingExpenses.acquisition_excluded] },
-        { id := "R62", kind := .law, title := "The automobile standby charge", citation := "ITA 6(1)(e); 6(2)"
+        { id := "R62", kind := .law, title := "The automobile standby charge", citation := "ITA 6(1)(e), (k); 6(2), (2.1); Reg. 7305.1"
           statement := "An employee includes 2% a month of the cost of an employer's car (or 2/3 of the lease cost, less " ++
             "insurance), reduced in proportion to personal kilometres under 1,667 a month where the car must be used and is " ++
-            "used primarily for work, less what the employee pays for its use. Proven: an owned car available all year " ++
-            "gives 24% of its cost."
-          lean := [``StandbyCharge.months, ``StandbyCharge.charge, ``StandbyCharge.benefit, ``StandbyCharge.full_year] },
+            "used primarily for work, less what the employee pays for its use; a car salesperson's employer may use 1½% of " ++
+            "an average cost. Personal operating costs the employer pays, not repaid within 45 days after the year, add a " ++
+            "benefit of 34 cents a personal kilometre (31 for car salespersons), or half the standby charge on election. " ++
+            "Proven: an owned car available all year gives 24% of its cost, repaid operating costs give no benefit, and " ++
+            "the election caps it at half the charge."
+          lean := [``StandbyCharge.months, ``StandbyCharge.charge, ``StandbyCharge.benefit, ``StandbyCharge.full_year,
+            ``StandbyCharge.salespersonRule, ``StandbyCharge.salespersonCost, ``StandbyCharge.rate,
+            ``StandbyCharge.operatingApplies, ``StandbyCharge.operatingA, ``StandbyCharge.operatingBenefit,
+            ``StandbyCharge.repaid_nil, ``StandbyCharge.half_le] },
         { id := "R63", kind := .law, title := "The stop-loss on shares", citation := "ITA 112(3) to (4.22), (5.5), (5.6), (6.1)"
           statement := "A loss on a share is reduced: for an individual, by the capital dividends received on it, but only " ++
             "down to the loss less the taxable dividends; for a corporation, by the taxable dividends it deducted under " ++

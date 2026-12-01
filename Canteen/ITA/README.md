@@ -133,7 +133,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
-- `S6/StandbyCharge.lean`: paragraph 6(1)(e) and subsection 6(2)
+- `S6/StandbyCharge.lean`: paragraphs 6(1)(e) and (k), subsections 6(2) and (2.1), and Regulation 7305.1
 - `S62/MovingExpenses.lean`: subsections 62(1) to (3), and the 248(1) definition "eligible relocation"
 - `S63/ChildCare.lean`: subsections 63(1), (2), and four 63(3) definitions
 - `S60_03/PensionSplitting.lean`: subsections 118(2), (3), (7) and (8), section 60.03, paragraphs 60(c) and 56(1)(a.2)

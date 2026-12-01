@@ -209,8 +209,8 @@ def employmentCredits (f : Facts) : Cents := ((employmentFacts f).map Employment
 def supportIncluded (f : Facts) : Cents := (f.supportReceived.map Support.amount).sum
 def supportDeducted (f : Facts) : Cents := (f.supportPaid.map Support.amount).sum
 
-/-- 6(1)(e): standby charges included in employment income. -/
-def standbyBenefits (f : Facts) : Cents := (f.standby.map StandbyCharge.benefit).sum
+/-- 6(1)(e), (k): standby charges and operating benefits included in employment income. -/
+def standbyBenefits (f : Facts) : Cents := (f.standby.map fun a => StandbyCharge.benefit a + StandbyCharge.operatingBenefit a).sum
 
 /-- 7(1)(a): the option benefits received in this taxation year. -/
 def optionsThisYear (f : Facts) : List StockOptions.Facts :=
