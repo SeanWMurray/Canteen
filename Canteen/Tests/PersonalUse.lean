@@ -36,4 +36,15 @@ example : (applyPiece (chairs (.judged "J-SET" false)) chair 60000).gain = 0 ∧
 example : set.holds { chairs (.fact true) with piecemealToOneGroup := false } = false ∧
     set.holds { chairs (.fact true) with totalValue := 100000 } = false := by decide
 
+/-! ## 46(4): a fall in value of a company's personal-use property -/
+
+-- Shares costing $50,000, sold for $30,000 because the company's yacht lost $25,000 of value: but for it, a $5,000 gain.
+def shares : CapitalGains.Disposition := { description := "Shares of Yachtco", proceeds := 3000000, adjustedCostBase := 5000000 }
+example : shares.loss = 2000000 ∧ (withoutDecrease shares ⟨2500000, .fact true⟩).loss = 0 ∧
+    (withoutDecrease shares ⟨2500000, .fact true⟩).gain = 500000 := by decide
+-- Only $10,000 of it from the yacht: a $10,000 loss instead of $20,000.
+example : (withoutDecrease shares ⟨1000000, .fact true⟩).loss = 1000000 := by decide
+-- Not reasonably regarded as from the yacht (judged): the $20,000 loss stands.
+example : (withoutDecrease shares ⟨2500000, .judged "J-46-4" false⟩).loss = 2000000 := by decide
+
 end Canteen.Tests.PersonalUse

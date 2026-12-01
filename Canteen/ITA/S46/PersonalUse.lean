@@ -4,7 +4,7 @@ import Canteen.ITA.S38.CapitalGains
 /-!
 # Section 46: personal-use property, the $1,000 rule
 
-*Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-46-1-2-3-5.txt`):
+*Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-46-1-2-3-5.txt` and `statute/ITA-46-4.txt`):
 
 * **46(1)** on a disposition of personal-use property (other than excluded property given to a charity),
   its adjusted cost base and the proceeds are each deemed to be at least $1,000.
@@ -13,11 +13,15 @@ import Canteen.ITA.S38.CapitalGains
 * **46(3)** personal-use properties that would ordinarily be disposed of as a set, disposed of in more than
   one disposition to one person or a non-arm's length group, and worth more than $1,000 in total before the
   first, are one personal-use property, each disposition a disposition of part of it.
+* **46(4)** where, because of a decrease in the value of personal-use property of a corporation, partnership or trust, a
+  gain on a share or interest in it has become a loss or is smaller, or a loss is greater, the gain or loss is what it
+  would have been but for the decrease.
 * **46(5)** "excluded property": acquired under a promoted gifting arrangement.
 
 Whether the properties would ordinarily be disposed of as a set is often a judgment call. Shares of
-$1,000 are rounded down to the cent. Not encoded: 46(4) (a loss on a debt owed in respect of personal-use
-property).
+$1,000 are rounded down to the cent. For 46(4), the amount by which the decrease lowered what the share or interest
+fetched is given, with whether that may reasonably be regarded so (often a judgment call); the gain or loss but for the
+decrease is computed as if the proceeds were that much higher.
 -/
 
 namespace Canteen.ITA.PersonalUse
@@ -63,6 +67,18 @@ statute set (s : SetFacts) named "subsection 46(3)" cites "ITA 46(3)"
 def applyPiece (s : SetFacts) (d : CapitalGains.Disposition) (setAcb : Cents) : CapitalGains.Disposition :=
   if set.holds s then applyPart d setAcb else apply d
 
+/-- 46(4): a fall in the value of an entity's personal-use property, reflected in a share of or interest in it. -/
+structure EntityDecrease where
+  /-- How much less the share or interest fetched because of the decrease. -/
+  amount : Cents
+  /-- It may reasonably be regarded as because of the decrease. Often a judgment call. -/
+  reasonably : Answer := .fact true
+  deriving Repr, Inhabited
+
+/-- 46(4): the disposition of the share or interest, its gain or loss what it would have been but for the decrease. -/
+def withoutDecrease (d : CapitalGains.Disposition) (e : EntityDecrease) : CapitalGains.Disposition :=
+  if e.reasonably.value then { d with proceeds := d.proceeds + e.amount } else d
+
 /-! ## Truths -/
 
 /-- Under the floor, neither a gain nor a loss: a $400 item sold for $300 or $900. -/
@@ -76,5 +92,22 @@ theorem never_lower (d : CapitalGains.Disposition) (g : Bool) :
   unfold apply; split
   · exact ⟨Nat.le_refl _, Nat.le_refl _⟩
   · exact ⟨Nat.le_max_right _ _, Nat.le_max_right _ _⟩
+
+private theorem sub_add_le (a p x : Nat) : a - (p + x) ≤ a - p := by omega
+private theorem le_add_sub (p x a : Nat) : p - a ≤ p + x - a := by omega
+
+/-- 46(4)(b): the loss is never greater for the decrease. -/
+theorem decrease_loss_le (d : CapitalGains.Disposition) (e : EntityDecrease) : (withoutDecrease d e).loss ≤ d.loss := by
+  unfold withoutDecrease; split
+  · simp only [CapitalGains.Disposition.loss]; split
+    · exact Nat.le_refl _
+    · exact sub_add_le _ _ _
+  · exact Nat.le_refl _
+
+/-- 46(4)(a): the gain (before reserves) is never smaller for the decrease. -/
+theorem decrease_excess_ge (d : CapitalGains.Disposition) (e : EntityDecrease) : d.excess ≤ (withoutDecrease d e).excess := by
+  unfold withoutDecrease; split
+  · exact le_add_sub _ _ _
+  · exact Nat.le_refl _
 
 end Canteen.ITA.PersonalUse

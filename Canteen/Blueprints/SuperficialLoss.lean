@@ -811,10 +811,12 @@ def blueprint : Blueprint where
         { id := "R67", kind := .law, title := "Personal-use property: the $1,000 rule", citation := "ITA 46(1), (2), (3), (5)"
           statement := "On a disposition of personal-use property, its cost and the proceeds are each at least $1,000 (a part " ++
             "takes its share of the $1,000), and properties ordinarily sold as a set, sold piecemeal to one buyer or group, " ++
-            "are one property; not for excluded property given to a charity. Proven: no gain or loss below the floor, and " ++
-            "the floor never lowers the cost or the proceeds."
+            "are one property; not for excluded property given to a charity. A gain or loss on a share or interest is what it " ++
+            "would have been but for a fall in value of the entity's personal-use property. Proven: no gain or loss below " ++
+            "the floor, the floor never lowers the cost or the proceeds, and such a fall never enlarges a loss or shrinks a gain."
           lean := [``PersonalUse.apply, ``PersonalUse.applyPart, ``PersonalUse.set, ``PersonalUse.applyPiece,
-            ``PersonalUse.below_floor, ``PersonalUse.never_lower] },
+            ``PersonalUse.below_floor, ``PersonalUse.never_lower, ``PersonalUse.withoutDecrease,
+            ``PersonalUse.decrease_loss_le, ``PersonalUse.decrease_excess_ge] },
         { id := "R68", kind := .law, title := "Employee stock options", citation := "ITA 7(1)(a), (1.1); 110(1)(d), (d.1); 53(1)(j)"
           statement := "Securities acquired under an employee option are a benefit of their value less what was paid, in the " ++
             "year acquired (or, for an arm's length employee of a CCPC, the year sold); half is deducted if the share is a " ++
