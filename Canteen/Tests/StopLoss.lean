@@ -71,4 +71,30 @@ example : reduction { designated with held365 := true, dividends := [{ capitalDi
 example : reduction { trust with dividends := [{ amount := 1500000, kind := .lifeInsuranceCapital, designatedToNonIndividual := true }], after104_4 := true } sale.loss = 0 := by decide
 example : reduction { trust with dividends := [{ amount := 1500000, kind := .lifeInsuranceCapital, designatedToNonIndividual := true }] } sale.loss = 1500000 := by decide
 
+/-! ## 112(4.01) to (4.22), (5.5), (5.6) -/
+
+def inventory : Facts := { individual := true, capitalProperty := false, dividends := [{ amount := 4000000, kind := .taxable, smallHolding := true }] }
+-- (4.01): a small holding owned 365 days: the dividends do not reduce the inventory loss.
+example : reduction { inventory with held365 := true } sale.loss = 0 ∧ reduction inventory sale.loss = 4000000 := by decide
+-- (5.6): the 365-day condition read out (a 142.5(2) disposition, say).
+example : reduction { inventory with noHoldingPeriod := true } sale.loss = 0 := by decide
+-- (4.1): a corporation's inventory share worth $40,000, with a $50,000 dividend, $20,000 deducted under 112: valued at $60,000.
+def corpInventory : Facts := { individual := false, capitalProperty := false, dividends := [{ amount := 5000000, kind := .taxable 2000000 }] }
+example : inventoryValue corpInventory 4000000 false = 6000000 := by decide
+-- (4.11): an individual's small holding held 365 days before the valuation: the dividends are left out.
+example : inventoryValue inventory 4000000 true = 4000000 ∧ inventoryValue inventory 4000000 false = 8000000 := by decide
+-- (4.2): a trust's inventory share: $10,000 kept, $5,000 designated under 104(19) (counted under (a) and (b)), and $8,000
+-- of capital dividends designated under 104(20) (counted under (b) only): $28,000.
+def trustInv : Facts :=
+  { individual := false, trustHolder := true, capitalProperty := false,
+    dividends := [{ amount := 1000000, kind := .taxable }, { amount := 500000, kind := .taxable, designatedUnder := some .s104_19 },
+      { amount := 800000, kind := .capital, designatedUnder := some .s104_20 }] }
+example : reduction trustInv sale.loss = 2800000 := by decide
+-- (4.21), (4.22): small holdings owned 365 days, by the trust and with the beneficiary: none of it counts.
+example : reduction { trustInv with held365 := true, dividends := trustInv.dividends.map fun d => { d with smallHolding := true, beneficiarySmallHolding := true } } sale.loss = 0 := by
+  decide
+-- (5.5): a bank's mark-to-market shares: no stop-loss at all.
+example : reduction { corporation with stopLossOff := true } sale.loss = 0 ∧ reduction { trustInv with stopLossOff := true } sale.loss = 0 := by
+  decide
+
 end Canteen.Tests.StopLoss

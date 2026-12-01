@@ -791,7 +791,7 @@ def blueprint : Blueprint where
             "used primarily for work, less what the employee pays for its use. Proven: an owned car available all year " ++
             "gives 24% of its cost."
           lean := [``StandbyCharge.months, ``StandbyCharge.charge, ``StandbyCharge.benefit, ``StandbyCharge.full_year] },
-        { id := "R63", kind := .law, title := "The stop-loss on shares", citation := "ITA 112(3) to (3.32), (4), (6.1)"
+        { id := "R63", kind := .law, title := "The stop-loss on shares", citation := "ITA 112(3) to (4.22), (5.5), (5.6), (6.1)"
           statement := "A loss on a share is reduced: for an individual, by the capital dividends received on it, but only " ++
             "down to the loss less the taxable dividends; for a corporation, by the taxable dividends it deducted under " ++
             "section 112, the capital dividends and the life insurance capital dividends; except qualified dividends on a " ++
@@ -802,10 +802,14 @@ def blueprint : Blueprint where
             "an estate's relief for the deceased's gain, plus the dividends it designated to corporations, partnerships or " ++
             "trusts (112(3.2) to (3.32)). Proven: never more than the loss, an individual with no capital dividends keeps it all, the " ++
             "small-holding exception never reaches a partner, an individual's inventory share loss falls by all its dividends, " ++
-            "and an estate's relief never increases the reduction."
+            "and an estate's relief never increases the reduction. Inventory shares are valued for section 10 with the " ++
+            "dividends added back, a trust's inventory share loss falls by its dividends (112(4.2)), small holdings owned " ++
+            "a year are left out, and none of it applies to a financial institution's mark-to-market shares. Proven also: " ++
+            "the section 10 value is never below the share's value, and the mark-to-market exception."
           lean := [``StopLoss.qualified, ``StopLoss.reduction, ``StopLoss.apply, ``StopLoss.reduction_le,
             ``StopLoss.individual_taxable_only, ``StopLoss.counted4, ``StopLoss.partner_not_excluded, ``StopLoss.inventory_individual, ``StopLoss.trustReduction,
-            ``StopLoss.relief_helps] },
+            ``StopLoss.relief_helps, ``StopLoss.held, ``StopLoss.counted4Raw, ``StopLoss.excluded401, ``StopLoss.inventoryValue,
+            ``StopLoss.trustInventory, ``StopLoss.stop_loss_off, ``StopLoss.inventoryValue_ge, ``StopLoss.small_inventory] },
         { id := "R64", kind := .law, title := "A distribution on winding-up", citation := "ITA 84(2), (5)(a), (c), (6)(a); 54 \"proceeds of disposition\" (j)"
           statement := "Funds or property a Canadian corporation distributes to shareholders on the winding-up, discontinuance " ++
             "or reorganization of its business are a dividend to the extent they exceed the paid-up capital reduction; the " ++
