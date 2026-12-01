@@ -1,0 +1,9 @@
+Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), subsections 47(2) and (3)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+47(2) For the purposes of subsection 47(1), where a group of identical properties referred to in that subsection is a group of identical bonds, debentures, bills, notes or similar obligations issued by a debtor, subparagraph 47(1)(b)(ii) shall be read as follows:“(ii)the quotient obtained when the total of the principal amounts of all such identical properties owned by the taxpayer immediately after the particular time is divided by the principal amount of the identical property.”
+
+47(3) For the purpose of subsection (1), a security (within the meaning assigned by subsection 7(7)) acquired by a taxpayer after February 27, 2000 is deemed not to be identical to any other security acquired by the taxpayer if(a)the security is acquired in circumstances to which any of subsections 7(1.1), (1.5) or (8) or 147(10.1) applies; or(b)the security is a security to which subsection 7(1.31) applies.

@@ -526,12 +526,16 @@ def blueprint : Blueprint where
             ``ReplacementProperty.gain_add_deferred, ``ReplacementProperty.fully_reinvested, ``ReplacementProperty.Reserve.allowed,
             ``ReplacementProperty.Reserve.yearGain, ``ReplacementProperty.reserve_ends, ``ReplacementProperty.reserve_le,
             ``ReplacementProperty.related_no_reserve], uses := ["R8"] },
-        { id := "R29", kind := .law, title := "Identical properties: the average cost", citation := "ITA 47(1)"
+        { id := "R29", kind := .law, title := "Identical properties: the average cost", citation := "ITA 47(1)-(3)"
           statement := "Identical properties (such as shares of one class) form a pool, each at the average cost; a sale takes " ++
             "its share of the pool's total cost, and additions to cost (such as a 53(1)(f) superficial loss) are averaged in. " ++
-            "Proven: the costs of everything sold plus what is left equal everything that went in, to the cent."
+            "Debt obligations share the cost by principal amount, and securities from deferred employee options stay out. " ++
+            "Proven: the costs of everything sold plus what is left equal everything that went in, to the cent; the " ++
+            "53(2)(g.1) deduction and addition cancel; and a deferred option security is not pooled."
           lean := [``IdenticalProperties.run, ``IdenticalProperties.Pool.average, ``IdenticalProperties.conserved,
-            ``IdenticalProperties.sell_all], uses := ["R8"] },
+            ``IdenticalProperties.sell_all, ``IdenticalProperties.Pool.obligationCost, ``IdenticalProperties.g1Share,
+            ``IdenticalProperties.afterCD, ``IdenticalProperties.Security.pooled, ``IdenticalProperties.cd_cancel,
+            ``IdenticalProperties.obligations_all, ``IdenticalProperties.option_unpooled], uses := ["R8"] },
         { id := "R30", kind := .law, title := "Connected corporations", citation := "ITA 186(2), (4), (7)"
           statement := "A payer corporation is connected with a particular corporation if controlled by it (de jure, or by " ++
             "186(2): more than half the voting shares held by it and persons not at arm's length with it), or if it owns more " ++

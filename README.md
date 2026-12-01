@@ -131,7 +131,7 @@ Canteen/
     S39/CanadianSecurities.lean   39(4) to (6): the election that settles capital account for Canadian securities
     S43/PartialDisposition.lean   43(1): disposing of part of a property
     S44/ReplacementProperty.lean   44(1), (1.1), (7): replacement property, deferring a gain, and the reserve
-    S47/IdenticalProperties.lean   47(1): identical properties, and the average cost
+    S47/IdenticalProperties.lean   47: identical properties, and the average cost
     S186/Connected.lean        186(2), (4): connected corporations
     S44_1/SmallBusinessRollover.lean   44.1: the small business investment rollover
     S46/PersonalUse.lean       46: personal-use property, the $1,000 rule

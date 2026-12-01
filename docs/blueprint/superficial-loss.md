@@ -1432,11 +1432,11 @@ Where property (not a share) is expropriated, destroyed or stolen, or a former b
 
 ### R29. Identical properties: the average cost
 
-**Status:** proven · **Citation:** ITA 47(1) · **Uses:** R8
+**Status:** proven · **Citation:** ITA 47(1)-(3) · **Uses:** R8
 
-Identical properties (such as shares of one class) form a pool, each at the average cost; a sale takes its share of the pool's total cost, and additions to cost (such as a 53(1)(f) superficial loss) are averaged in. Proven: the costs of everything sold plus what is left equal everything that went in, to the cent.
+Identical properties (such as shares of one class) form a pool, each at the average cost; a sale takes its share of the pool's total cost, and additions to cost (such as a 53(1)(f) superficial loss) are averaged in. Debt obligations share the cost by principal amount, and securities from deferred employee options stay out. Proven: the costs of everything sold plus what is left equal everything that went in, to the cent; the 53(2)(g.1) deduction and addition cancel; and a deferred option security is not pooled.
 
-**Lean:** [`Canteen.ITA.IdenticalProperties.run`](../../Canteen/ITA/S47/IdenticalProperties.lean#L53), [`Canteen.ITA.IdenticalProperties.Pool.average`](../../Canteen/ITA/S47/IdenticalProperties.lean#L47), [`Canteen.ITA.IdenticalProperties.conserved`](../../Canteen/ITA/S47/IdenticalProperties.lean#L81), [`Canteen.ITA.IdenticalProperties.sell_all`](../../Canteen/ITA/S47/IdenticalProperties.lean#L100)
+**Lean:** [`Canteen.ITA.IdenticalProperties.run`](../../Canteen/ITA/S47/IdenticalProperties.lean#L61), [`Canteen.ITA.IdenticalProperties.Pool.average`](../../Canteen/ITA/S47/IdenticalProperties.lean#L55), [`Canteen.ITA.IdenticalProperties.conserved`](../../Canteen/ITA/S47/IdenticalProperties.lean#L111), [`Canteen.ITA.IdenticalProperties.sell_all`](../../Canteen/ITA/S47/IdenticalProperties.lean#L130), [`Canteen.ITA.IdenticalProperties.Pool.obligationCost`](../../Canteen/ITA/S47/IdenticalProperties.lean#L79), [`Canteen.ITA.IdenticalProperties.g1Share`](../../Canteen/ITA/S47/IdenticalProperties.lean#L82), [`Canteen.ITA.IdenticalProperties.afterCD`](../../Canteen/ITA/S47/IdenticalProperties.lean#L85), [`Canteen.ITA.IdenticalProperties.Security.pooled`](../../Canteen/ITA/S47/IdenticalProperties.lean#L98), [`Canteen.ITA.IdenticalProperties.cd_cancel`](../../Canteen/ITA/S47/IdenticalProperties.lean#L134), [`Canteen.ITA.IdenticalProperties.obligations_all`](../../Canteen/ITA/S47/IdenticalProperties.lean#L137), [`Canteen.ITA.IdenticalProperties.option_unpooled`](../../Canteen/ITA/S47/IdenticalProperties.lean#L140)
 
 ### R30. Connected corporations
 

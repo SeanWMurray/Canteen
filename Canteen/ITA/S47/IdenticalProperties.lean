@@ -1,9 +1,9 @@
 import Canteen.ITA.S38.CapitalGains
 
 /-!
-# Subsection 47(1): identical properties, and the average cost
+# Section 47: identical properties, and the average cost
 
-*Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-47-1.txt`):
+*Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-47-1.txt` and `statute/ITA-47-2-3.txt`):
 
 > (1) Where … a taxpayer who owns one property … or two or more identical properties … acquires
 > one or more other properties … each of which is identical to each such previously-acquired
@@ -16,14 +16,22 @@ import Canteen.ITA.S38.CapitalGains
 > (ii) the number of the identical properties owned by the taxpayer immediately after the
 > particular time; …
 
+**47(1)(c)** after that time, A / B is deducted in computing each property's adjusted cost base: A the 53(2)(g.1)
+amounts deducted from the previously acquired properties, B the count after the acquisition (or the 47(2) quotient);
+**(d)** and the amount in (c) is added back. **47(2)** for identical bonds, debentures, bills, notes and similar
+obligations of one debtor, (b)(ii) is the total principal amount after the acquisition over the principal of the
+property: the cost is shared by principal amount. **47(3)** a security (7(7)) acquired after February 27, 2000 is not
+identical to any other if acquired where 7(1.1), (1.5) or (8) or 147(10.1) applies, or if 7(1.31) applies to it.
+
 So identical properties (for example, shares of one class of one corporation) form a pool: each
 has the average cost. The pool keeps its count and total cost; a sale of some of them takes their
 share of the total, rounded down to the cent, and the rest stays in the pool, so the average is
 kept exactly and no cent is lost. Additions to the cost of the pool (for example, a superficial
 loss added under 53(1)(f)) are spread the same way. Whether properties are identical is for the
 caller (often a judgment call, as in the superficial loss definition). A sale of more than the
-pool holds is read as a sale of all of it. Not encoded: 47(1)(c), (d) (53(2)(g.1) amounts), 47(2)
-and (3), and properties acquired before 1972.
+pool holds is read as a sale of all of it. For a pool of debt obligations (47(2)), the count is the principal
+amount, in cents, so each obligation takes its share by principal. (c) and (d) of 47(1) cancel in the adjusted cost
+base; they are encoded to show it. Not encoded: properties acquired before 1972.
 -/
 
 namespace Canteen.ITA.IdenticalProperties
@@ -68,6 +76,28 @@ def inflow : List Event → Cents
   | .addToCost amount :: es => amount + inflow es
   | .sell .. :: es => inflow es
 
+/-- 47(2): the cost of a debt obligation of `principal` in a pool counted by principal amount. -/
+def Pool.obligationCost (p : Pool) (principal : Cents) : Cents := p.costOf principal
+
+/-- 47(1)(c): A / B, the 53(2)(g.1) amounts over the count after the acquisition (or the 47(2) quotient). -/
+def g1Share (a : Cents) (b : Nat) : Cents := if b = 0 then 0 else a / b
+
+/-- 47(1)(c), (d): a property's adjusted cost base after the deduction and the addition. -/
+def afterCD (acb a : Cents) (b : Nat) : Cents := acb - g1Share a b + g1Share a b
+
+/-- 47(3): a security and how it was acquired. -/
+structure Security where
+  /-- Acquired after February 27, 2000. -/
+  after2000 : Bool := true
+  /-- (a): acquired where 7(1.1), (1.5) or (8) or 147(10.1) applies. -/
+  deferredOption : Bool := false
+  /-- (b): 7(1.31) applies to it (designated as the option security disposed of). -/
+  designated : Bool := false
+  deriving Repr, DecidableEq, Inhabited
+
+/-- 47(3): the security joins the pool of identical properties. -/
+def Security.pooled (s : Security) : Bool := !(s.after2000 && (s.deferredOption || s.designated))
+
 /-! ## Truths about the pool -/
 
 theorem costOf_le (p : Pool) (n : Nat) : p.costOf n ≤ p.total := by
@@ -100,5 +130,15 @@ theorem conserved (description : String) (p : Pool) (es : List Event) :
 /-- Selling the whole pool leaves nothing in it. -/
 theorem sell_all (p : Pool) (hp : 0 < p.count) : p.costOf p.count = p.total := by
   simp [Pool.costOf, Nat.pos_iff_ne_zero.mp hp, Nat.mul_div_cancel _ hp]
+
+/-- 47(1)(c), (d): the deduction and the addition cancel. -/
+theorem cd_cancel (acb a : Cents) (b : Nat) (h : g1Share a b ≤ acb) : afterCD acb a b = acb := Nat.sub_add_cancel h
+
+/-- 47(2): the obligations together cost the whole pool. -/
+theorem obligations_all (p : Pool) (hp : 0 < p.count) : p.obligationCost p.count = p.total := sell_all p hp
+
+/-- 47(3): a security from a deferred option stays out of the pool. -/
+theorem option_unpooled (s : Security) (h : s.after2000 = true) (ho : s.deferredOption = true) : s.pooled = false := by
+  simp [Security.pooled, h, ho]
 
 end Canteen.ITA.IdenticalProperties

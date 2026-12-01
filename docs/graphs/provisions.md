@@ -44,7 +44,7 @@ flowchart BT
   v35["83(2), 89(1) capital dividends"]:::prov
   v36["86 share exchanges, estate freezes"]:::prov
   v37["44(1) replacement property"]:::prov
-  v38["47(1) identical properties"]:::prov
+  v38["47 identical properties"]:::prov
   v39["186(2), (4) connected corporations"]:::prov
   v40["84(4), (4.1), 40(3) returns of capital"]:::prov
   v41["88(1) winding-up and the bump"]:::prov

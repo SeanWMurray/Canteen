@@ -249,7 +249,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S89.CapitalDividendAccount, "83(2), 89(1) capital dividends"),
    (`Canteen.ITA.S86.ShareExchange, "86 share exchanges, estate freezes"),
    (`Canteen.ITA.S44.ReplacementProperty, "44(1) replacement property"),
-   (`Canteen.ITA.S47.IdenticalProperties, "47(1) identical properties"),
+   (`Canteen.ITA.S47.IdenticalProperties, "47 identical properties"),
    (`Canteen.ITA.S186.Connected, "186(2), (4) connected corporations"),
    (`Canteen.ITA.S84.ReturnOfCapital, "84(4), (4.1), 40(3) returns of capital"),
    (`Canteen.ITA.S88.WindingUp, "88(1) winding-up and the bump"),

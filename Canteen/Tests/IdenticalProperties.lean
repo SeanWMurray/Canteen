@@ -34,4 +34,17 @@ example : (run "shares" {} [.buy 10 1000, .sell 20 3000]).2.map (·.adjustedCost
 -- The pool feeds the capital gains computation.
 example : CapitalGains.Year.paragraph3b ⟨afterSale.2, 0, {}⟩ = 12500 := by decide
 
+/-! ## 47(2), (3), and 47(1)(c), (d) -/
+
+-- Bonds of one debtor, counted by principal: $10,000 of principal for $9,500, then $5,000 for $5,100. A $1,000 bond
+-- costs its share by principal, $973.33; the whole $15,000 costs $14,600.
+def bonds := run "bonds" {} [.buy 1000000 950000, .buy 500000 510000]
+example : bonds.1.obligationCost 100000 = 97333 ∧ bonds.1.obligationCost 1500000 = 1460000 := by decide
+-- 47(1)(c), (d): $300 of 53(2)(g.1) amounts over 100 shares: $3 off each, and $3 back.
+example : g1Share 30000 100 = 300 ∧ afterCD 1500 30000 100 = 1500 := by decide
+-- 47(3): a share from a CCPC option deferred under 7(1.1) stays out of the pool; one bought on the market joins it.
+example : ({ deferredOption := true } : Security).pooled = false ∧ ({} : Security).pooled = true := by decide
+-- Acquired before February 28, 2000: pooled all the same.
+example : ({ deferredOption := true, after2000 := false } : Security).pooled = true := by decide
+
 end Canteen.Tests.IdenticalProperties
