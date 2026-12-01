@@ -154,6 +154,7 @@ import Canteen.ITA.S13.DepreciableLossTransfer
 import Canteen.ITA.S18.PersonalServicesExpenses
 import Canteen.ITA.S69.ShelteredDisposition
 import Canteen.ITA.S129.DividendRefundRules
+import Canteen.ITA.S191.PreferredShareTax
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1786,6 +1787,15 @@ def blueprint : Blueprint where
             ``DividendRefundRules.AssociatedPayment.propertyIncome, ``DividendRefundRules.late_nil,
             ``DividendRefundRules.purpose_excluded, ``DividendRefundRules.losses_absorbed, ``DividendRefundRules.split],
           uses := ["R45"] },
+        { id := "R156", kind := .law, title := "The tax on taxable preferred share dividends", citation := "ITA 191.1; 191.2; 110(1)(k)"
+          statement := "A taxable Canadian corporation paying dividends on taxable preferred shares beyond a $500,000 allowance " ++
+            "(ground by last year's such dividends over $1 million, shared among associated corporations) pays 40% on " ++
+            "short-term preferred shares and elected classes, and 25% on others, and deducts 3.5 times that tax in computing " ++
+            "taxable income. Proven: the allowance is at most $500,000, dividends within it bear no tax, and the deduction " ++
+            "after 2011 is 3.5 times the tax."
+          lean := [``PreferredShareTax.baseAllowance, ``PreferredShareTax.allowance, ``PreferredShareTax.shortTermRate,
+            ``PreferredShareTax.tax, ``PreferredShareTax.multiplierTenths, ``PreferredShareTax.deduction,
+            ``PreferredShareTax.base_le, ``PreferredShareTax.within_allowance, ``PreferredShareTax.deduction_after_2011] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

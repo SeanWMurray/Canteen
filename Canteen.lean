@@ -183,6 +183,7 @@ import Canteen.ITA.S13.DepreciableLossTransfer
 import Canteen.ITA.S18.PersonalServicesExpenses
 import Canteen.ITA.S69.ShelteredDisposition
 import Canteen.ITA.S129.DividendRefundRules
+import Canteen.ITA.S191.PreferredShareTax
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -411,3 +412,4 @@ import Canteen.Tests.DepreciableLossTransfer
 import Canteen.Tests.PersonalServicesExpenses
 import Canteen.Tests.ShelteredDisposition
 import Canteen.Tests.DividendRefundRules
+import Canteen.Tests.PreferredShareTax

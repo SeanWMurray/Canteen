@@ -221,6 +221,7 @@ Canteen/
     S18/PersonalServicesExpenses.lean   18(1)(p): personal services business expenses
     S69/ShelteredDisposition.lean   69(11)-(13): dispositions below value to use another's deductions
     S129/DividendRefundRules.lean   129(1)-(1.2), (4.1), (4.2), (6): dividend refund conditions, associated payments
+    S191/PreferredShareTax.lean   191.1, 191.2, 110(1)(k): the tax on taxable preferred share dividends
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not
