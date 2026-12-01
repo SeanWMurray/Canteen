@@ -149,6 +149,7 @@ import Canteen.ITA.S87.AmalgamationShares
 import Canteen.ITA.S10.Inventory
 import Canteen.ITA.S89.LowRateIncomePool
 import Canteen.ITA.S56.RestrictiveCovenants
+import Canteen.ITA.S12.Inducements
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1732,6 +1733,15 @@ def blueprint : Blueprint where
           lean := [``RestrictiveCovenants.treatment, ``RestrictiveCovenants.inclusion, ``RestrictiveCovenants.purchaserTreatment,
             ``RestrictiveCovenants.inclusion_cases, ``RestrictiveCovenants.integral_nil, ``RestrictiveCovenants.related_purchaser,
             ``RestrictiveCovenants.anti_avoidance] },
+        { id := "R151", kind := .law, title := "Inducements and assistance", citation := "ITA 12(1)(x), (2.2); 13(7.4); 53(2)(s), (2.1)"
+          statement := "An inducement, reimbursement or assistance received in the course of a business (from a government, or " ++
+            "a payer acting in its own business or interest) is income, unless the taxpayer elects to reduce the expense, " ++
+            "the capital cost of depreciable property, or the adjusted cost base of other property it relates to (up to the " ++
+            "amount, the cost, and not for property already disposed of; repayments add back). Proven: income, the " ++
+            "reduction and the exclusions make up the amount, the reduction never exceeds the amount, without an election " ++
+            "all is income, and nothing may be elected for property disposed of."
+          lean := [``Inducements.maxElection, ``Inducements.reduction, ``Inducements.inclusion, ``Inducements.reducedCost,
+            ``Inducements.split, ``Inducements.reduction_le, ``Inducements.no_election, ``Inducements.disposed_nil] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
