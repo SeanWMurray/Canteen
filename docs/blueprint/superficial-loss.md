@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 188 statements:** 169 proven, 16 encoded, 3 not formalized.
+**Status of the 189 statements:** 170 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -188,16 +188,17 @@ graph TD
   n175["R146 · A corporation's stub period accrual"]:::proven
   n176["R147 · Amalgamations: paid-up capital, options, obligations and triangular mergers"]:::proven
   n177["R148 · Valuing inventory"]:::proven
-  n178["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n179["R87 · The student loan interest credit"]:::proven
-  n180["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n181["R35 · An individual's year, to taxable income and tax"]:::proven
-  n182["R48 · The minimum tax"]:::proven
-  n183["R11 · The principal residence exemption"]:::proven
-  n184["R2 · Cost of the substituted property"]:::proven
-  n185["N1 · Inputs decided by other provisions"]:::notFormalized
-  n186["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n187["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n178["R149 · The low rate income pool"]:::proven
+  n179["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n180["R87 · The student loan interest credit"]:::proven
+  n181["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n182["R35 · An individual's year, to taxable income and tax"]:::proven
+  n183["R48 · The minimum tax"]:::proven
+  n184["R11 · The principal residence exemption"]:::proven
+  n185["R2 · Cost of the substituted property"]:::proven
+  n186["N1 · Inputs decided by other provisions"]:::notFormalized
+  n187["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n188["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -372,59 +373,59 @@ graph TD
   n166 --> n168
   n166 --> n169
   n66 --> n170
-  n44 --> n178
-  n45 --> n178
-  n57 --> n178
-  n60 --> n178
-  n77 --> n178
-  n78 --> n178
-  n80 --> n178
-  n101 --> n178
-  n102 --> n178
-  n103 --> n178
-  n44 --> n181
-  n45 --> n181
-  n53 --> n181
-  n55 --> n181
-  n56 --> n181
-  n58 --> n181
-  n73 --> n181
-  n74 --> n181
-  n75 --> n181
-  n76 --> n181
-  n81 --> n181
-  n82 --> n181
-  n83 --> n181
-  n84 --> n181
-  n85 --> n181
-  n87 --> n181
-  n88 --> n181
-  n89 --> n181
-  n90 --> n181
-  n91 --> n181
-  n92 --> n181
-  n93 --> n181
-  n94 --> n181
-  n97 --> n181
-  n100 --> n181
-  n179 --> n181
-  n180 --> n181
+  n44 --> n179
+  n45 --> n179
+  n57 --> n179
+  n60 --> n179
+  n77 --> n179
+  n78 --> n179
+  n80 --> n179
+  n101 --> n179
+  n102 --> n179
+  n103 --> n179
+  n44 --> n182
+  n45 --> n182
+  n53 --> n182
+  n55 --> n182
+  n56 --> n182
+  n58 --> n182
+  n73 --> n182
+  n74 --> n182
+  n75 --> n182
+  n76 --> n182
+  n81 --> n182
+  n82 --> n182
+  n83 --> n182
+  n84 --> n182
+  n85 --> n182
+  n87 --> n182
+  n88 --> n182
+  n89 --> n182
+  n90 --> n182
+  n91 --> n182
+  n92 --> n182
+  n93 --> n182
+  n94 --> n182
+  n97 --> n182
+  n100 --> n182
+  n180 --> n182
   n181 --> n182
-  n44 --> n183
-  n50 --> n183
-  n11 --> n184
-  n1 --> n185
-  n5 --> n185
-  n6 --> n185
-  n8 --> n185
-  n37 --> n185
-  n184 --> n185
-  n38 --> n185
-  n30 --> n186
-  n32 --> n187
-  n34 --> n187
-  n39 --> n187
-  n42 --> n187
+  n182 --> n183
+  n44 --> n184
+  n50 --> n184
+  n11 --> n185
+  n1 --> n186
+  n5 --> n186
+  n6 --> n186
+  n8 --> n186
+  n37 --> n186
+  n185 --> n186
+  n38 --> n186
+  n30 --> n187
+  n32 --> n188
+  n34 --> n188
+  n39 --> n188
+  n42 --> n188
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -619,16 +620,17 @@ graph TD
   n175["R146"]:::proven
   n176["R147"]:::proven
   n177["R148"]:::proven
-  n178["R70"]:::proven
-  n179["R87"]:::proven
-  n180["R94"]:::proven
-  n181["R35"]:::proven
-  n182["R48"]:::proven
-  n183["R11"]:::proven
-  n184["R2"]:::proven
-  n185["N1"]:::notFormalized
-  n186["N2"]:::notFormalized
-  n187["N4"]:::notFormalized
+  n178["R149"]:::proven
+  n179["R70"]:::proven
+  n180["R87"]:::proven
+  n181["R94"]:::proven
+  n182["R35"]:::proven
+  n183["R48"]:::proven
+  n184["R11"]:::proven
+  n185["R2"]:::proven
+  n186["N1"]:::notFormalized
+  n187["N2"]:::notFormalized
+  n188["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -883,68 +885,68 @@ graph TD
   n166 --> n168
   n166 --> n169
   n66 -.-> n170
-  n44 --> n178
-  n57 --> n178
-  n45 --> n178
-  n101 --> n178
-  n102 --> n178
-  n103 --> n178
-  n78 --> n178
-  n77 --> n178
-  n80 --> n178
-  n60 -.-> n178
-  n93 --> n181
-  n55 --> n181
-  n94 --> n181
-  n81 --> n181
-  n91 --> n181
-  n84 --> n181
-  n58 --> n181
-  n87 --> n181
-  n97 --> n181
-  n180 --> n181
-  n44 --> n181
-  n73 --> n181
-  n56 --> n181
-  n100 --> n181
-  n92 --> n181
-  n85 --> n181
-  n53 --> n181
-  n45 --> n181
-  n89 --> n181
-  n90 --> n181
-  n179 --> n181
-  n82 --> n181
-  n74 --> n181
-  n83 --> n181
-  n76 --> n181
-  n75 --> n181
-  n88 -.-> n181
+  n44 --> n179
+  n57 --> n179
+  n45 --> n179
+  n101 --> n179
+  n102 --> n179
+  n103 --> n179
+  n78 --> n179
+  n77 --> n179
+  n80 --> n179
+  n60 -.-> n179
+  n93 --> n182
   n55 --> n182
-  n181 --> n182
+  n94 --> n182
   n81 --> n182
   n91 --> n182
   n84 --> n182
   n58 --> n182
   n87 --> n182
+  n97 --> n182
+  n181 --> n182
+  n44 --> n182
   n73 --> n182
-  n45 --> n182
+  n56 --> n182
   n100 --> n182
-  n44 -.-> n183
-  n50 -.-> n183
-  n11 -.-> n184
-  n1 -.-> n185
-  n5 -.-> n185
-  n6 -.-> n185
-  n8 -.-> n185
-  n37 -.-> n185
-  n184 -.-> n185
-  n38 -.-> n185
-  n30 -.-> n186
-  n32 -.-> n187
-  n34 -.-> n187
-  n39 -.-> n187
-  n42 -.-> n187
+  n92 --> n182
+  n85 --> n182
+  n53 --> n182
+  n45 --> n182
+  n89 --> n182
+  n90 --> n182
+  n180 --> n182
+  n82 --> n182
+  n74 --> n182
+  n83 --> n182
+  n76 --> n182
+  n75 --> n182
+  n88 -.-> n182
+  n55 --> n183
+  n182 --> n183
+  n81 --> n183
+  n91 --> n183
+  n84 --> n183
+  n58 --> n183
+  n87 --> n183
+  n73 --> n183
+  n45 --> n183
+  n100 --> n183
+  n44 -.-> n184
+  n50 -.-> n184
+  n11 -.-> n185
+  n1 -.-> n186
+  n5 -.-> n186
+  n6 -.-> n186
+  n8 -.-> n186
+  n37 -.-> n186
+  n185 -.-> n186
+  n38 -.-> n186
+  n30 -.-> n187
+  n32 -.-> n188
+  n34 -.-> n188
+  n39 -.-> n188
+  n42 -.-> n188
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2387,6 +2389,14 @@ The new corporation's paid-up capital is ground to the predecessors' (added back
 A business values its inventory at the end of the year at the lower of cost and fair market value (a professional's work in progress at what it is expected to bring in, supplies at replacement cost); an adventure in the nature of trade at cost, written down only before a loss restriction event; an artist may elect nil; derivatives are not inventory; and the opening inventory is last year's closing value. Proven: never above cost, a business never above value, an adventure at cost, derivatives nil, and a write-down raises the cost of sales.
 
 **Lean:** [`Canteen.ITA.Inventory.Item.fairMarketValue`](../../Canteen/ITA/S10/Inventory.lean#L56), [`Canteen.ITA.Inventory.Item.valuation`](../../Canteen/ITA/S10/Inventory.lean#L75), [`Canteen.ITA.Inventory.closing`](../../Canteen/ITA/S10/Inventory.lean#L83), [`Canteen.ITA.Inventory.Item.costAfter`](../../Canteen/ITA/S10/Inventory.lean#L86), [`Canteen.ITA.Inventory.costOfSales`](../../Canteen/ITA/S10/Inventory.lean#L89), [`Canteen.ITA.Inventory.valuation_le_cost`](../../Canteen/ITA/S10/Inventory.lean#L108), [`Canteen.ITA.Inventory.business_le_value`](../../Canteen/ITA/S10/Inventory.lean#L118), [`Canteen.ITA.Inventory.adventure_at_cost`](../../Canteen/ITA/S10/Inventory.lean#L124), [`Canteen.ITA.Inventory.derivative_nil`](../../Canteen/ITA/S10/Inventory.lean#L128), [`Canteen.ITA.Inventory.writedown_deducted`](../../Canteen/ITA/S10/Inventory.lean#L132)
+
+### R149. The low rate income pool
+
+**Status:** proven · **Citation:** ITA 89(1) "low rate income pool", "excessive eligible dividend designation" (b), (c); 89(8)
+
+A corporation that is not a CCPC keeps a pool of income taxed at low rates (its net tax cost when it ceased to be a CCPC, beyond paid-up capital, the capital dividend account and its general rate pool; non-eligible dividends received; and prior-year small business and investment income), reduced by non-eligible dividends paid; eligible dividends paid while the pool is positive are excessive to that extent. Proven: never more excessive than the dividend, nothing excessive with an empty pool, and all of it within a full pool.
+
+**Lean:** [`Canteen.ITA.LowRateIncomePool.Facts.d`](../../Canteen/ITA/S89/LowRateIncomePool.lean#L54), [`Canteen.ITA.LowRateIncomePool.Facts.e`](../../Canteen/ITA/S89/LowRateIncomePool.lean#L57), [`Canteen.ITA.LowRateIncomePool.pool`](../../Canteen/ITA/S89/LowRateIncomePool.lean#L60), [`Canteen.ITA.LowRateIncomePool.excessive`](../../Canteen/ITA/S89/LowRateIncomePool.lean#L64), [`Canteen.ITA.LowRateIncomePool.Ceasing.addition`](../../Canteen/ITA/S89/LowRateIncomePool.lean#L88), [`Canteen.ITA.LowRateIncomePool.excessive_le`](../../Canteen/ITA/S89/LowRateIncomePool.lean#L101), [`Canteen.ITA.LowRateIncomePool.empty_pool`](../../Canteen/ITA/S89/LowRateIncomePool.lean#L109), [`Canteen.ITA.LowRateIncomePool.full_pool`](../../Canteen/ITA/S89/LowRateIncomePool.lean#L113)
 
 ### R70. A corporation's year, to taxable income and tax
 

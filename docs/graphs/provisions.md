@@ -162,8 +162,9 @@ flowchart BT
   v153["34.2 a corporation's stub period accrual"]:::prov
   v154["87(3), (5)-(7), (9) amalgamations: paid-up capital, options, obligations, triangular mergers"]:::prov
   v155["10 valuing inventory"]:::prov
-  v156["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v157["50(2) bad personal-use debts"]:::prov
+  v156["89(1), (8) the low rate income pool"]:::prov
+  v157["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v158["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -275,13 +276,13 @@ flowchart BT
   v144 --> v146
   v144 --> v147
   v41 --> v148
-  v19 --> v156
-  v20 --> v156
-  v32 --> v156
-  v80 --> v156
-  v71 --> v156
-  v81 --> v156
-  v73 --> v156
-  v35 --> v156
+  v19 --> v157
+  v20 --> v157
+  v32 --> v157
+  v80 --> v157
+  v71 --> v157
+  v81 --> v157
+  v73 --> v157
+  v35 --> v157
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

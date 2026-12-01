@@ -176,6 +176,7 @@ import Canteen.ITA.S31.RestrictedFarmLoss
 import Canteen.ITA.S34_2.StubPeriodAccrual
 import Canteen.ITA.S87.AmalgamationShares
 import Canteen.ITA.S10.Inventory
+import Canteen.ITA.S89.LowRateIncomePool
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -397,3 +398,4 @@ import Canteen.Tests.RestrictedFarmLoss
 import Canteen.Tests.StubPeriodAccrual
 import Canteen.Tests.AmalgamationShares
 import Canteen.Tests.Inventory
+import Canteen.Tests.LowRateIncomePool

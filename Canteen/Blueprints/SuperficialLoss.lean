@@ -147,6 +147,7 @@ import Canteen.ITA.S31.RestrictedFarmLoss
 import Canteen.ITA.S34_2.StubPeriodAccrual
 import Canteen.ITA.S87.AmalgamationShares
 import Canteen.ITA.S10.Inventory
+import Canteen.ITA.S89.LowRateIncomePool
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1710,6 +1711,16 @@ def blueprint : Blueprint where
           lean := [``Inventory.Item.fairMarketValue, ``Inventory.Item.valuation, ``Inventory.closing, ``Inventory.Item.costAfter,
             ``Inventory.costOfSales, ``Inventory.valuation_le_cost, ``Inventory.business_le_value, ``Inventory.adventure_at_cost,
             ``Inventory.derivative_nil, ``Inventory.writedown_deducted] },
+        { id := "R149", kind := .law, title := "The low rate income pool", citation := "ITA 89(1) \"low rate income pool\", \"excessive eligible dividend designation\" (b), (c); 89(8)"
+          statement := "A corporation that is not a CCPC keeps a pool of income taxed at low rates (its net tax cost when it " ++
+            "ceased to be a CCPC, beyond paid-up capital, the capital dividend account and its general rate pool; " ++
+            "non-eligible dividends received; and prior-year small business and investment income), reduced by " ++
+            "non-eligible dividends paid; eligible dividends paid while the pool is positive are excessive to that extent. " ++
+            "Proven: never more excessive than the dividend, nothing excessive with an empty pool, and all of it within a " ++
+            "full pool."
+          lean := [``LowRateIncomePool.Facts.d, ``LowRateIncomePool.Facts.e, ``LowRateIncomePool.pool, ``LowRateIncomePool.excessive,
+            ``LowRateIncomePool.Ceasing.addition, ``LowRateIncomePool.excessive_le, ``LowRateIncomePool.empty_pool,
+            ``LowRateIncomePool.full_pool] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
