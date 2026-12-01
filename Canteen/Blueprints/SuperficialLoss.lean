@@ -146,6 +146,7 @@ import Canteen.ITA.S18.InterestLimitation
 import Canteen.ITA.S31.RestrictedFarmLoss
 import Canteen.ITA.S34_2.StubPeriodAccrual
 import Canteen.ITA.S87.AmalgamationShares
+import Canteen.ITA.S10.Inventory
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1699,6 +1700,16 @@ def blueprint : Blueprint where
             ``AmalgamationShares.bumps, ``AmalgamationShares.Triangular.costs, ``AmalgamationShares.reduction_le,
             ``AmalgamationShares.paidUpCapital_le, ``AmalgamationShares.no_gain, ``AmalgamationShares.bumps_le,
             ``AmalgamationShares.bump_total] },
+        { id := "R148", kind := .law, title := "Valuing inventory", citation := "ITA 10"
+          statement := "A business values its inventory at the end of the year at the lower of cost and fair market value " ++
+            "(a professional's work in progress at what it is expected to bring in, supplies at replacement cost); an " ++
+            "adventure in the nature of trade at cost, written down only before a loss restriction event; an artist may " ++
+            "elect nil; derivatives are not inventory; and the opening inventory is last year's closing value. Proven: never " ++
+            "above cost, a business never above value, an adventure at cost, derivatives nil, and a write-down raises the " ++
+            "cost of sales."
+          lean := [``Inventory.Item.fairMarketValue, ``Inventory.Item.valuation, ``Inventory.closing, ``Inventory.Item.costAfter,
+            ``Inventory.costOfSales, ``Inventory.valuation_le_cost, ``Inventory.business_le_value, ``Inventory.adventure_at_cost,
+            ``Inventory.derivative_nil, ``Inventory.writedown_deducted] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

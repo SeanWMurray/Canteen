@@ -213,6 +213,7 @@ Canteen/
     S31/RestrictedFarmLoss.lean   31: restricted farm losses
     S34_2/StubPeriodAccrual.lean   34.2: a corporation's stub period accrual
     S87/AmalgamationShares.lean   87(3), (5)-(7), (9): amalgamations: paid-up capital, options, obligations, triangular mergers
+    S10/Inventory.lean   10: valuing inventory
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not
