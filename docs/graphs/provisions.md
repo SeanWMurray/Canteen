@@ -150,8 +150,9 @@ flowchart BT
   v141["74.3 property lent or transferred to a trust"]:::prov
   v142["56(4.1)-(4.3) low-interest loans"]:::prov
   v143["125(1) the small business deduction, partnerships, specified corporate income"]:::prov
-  v144["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v145["50(2) bad personal-use debts"]:::prov
+  v144["80 debt forgiveness"]:::prov
+  v145["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v146["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -260,13 +261,13 @@ flowchart BT
   v35 --> v121
   v61 --> v124
   v57 --> v126
-  v19 --> v144
-  v20 --> v144
-  v32 --> v144
-  v80 --> v144
-  v71 --> v144
-  v81 --> v144
-  v73 --> v144
-  v35 --> v144
+  v19 --> v145
+  v20 --> v145
+  v32 --> v145
+  v80 --> v145
+  v71 --> v145
+  v81 --> v145
+  v73 --> v145
+  v35 --> v145
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

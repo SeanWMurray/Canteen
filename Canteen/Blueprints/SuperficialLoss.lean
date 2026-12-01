@@ -135,6 +135,7 @@ import Canteen.ITA.S118_2.MedicalExpenseList
 import Canteen.ITA.S74.TrustAttribution
 import Canteen.ITA.S56.LoanAttribution
 import Canteen.ITA.S125.SmallBusinessDeduction
+import Canteen.ITA.S80.DebtForgiveness
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1541,6 +1542,19 @@ def blueprint : Blueprint where
             ``SmallBusinessDeduction.Partnership.businessLimit_le, ``SmallBusinessDeduction.Partnership.a_le,
             ``SmallBusinessDeduction.Partnership.public_nil, ``SmallBusinessDeduction.deduction_le,
             ``SmallBusinessDeduction.after_2018] },
+        { id := "R137", kind := .law, title := "Debt forgiveness", citation := "ITA 80"
+          statement := "When a commercial debt is settled for less than its principal (or issue price), the forgiven amount " ++
+            "reduces, in order, the debtor's non-capital, farm and restricted farm losses; then (at the inclusion rate) " ++
+            "business investment losses and net capital losses; then, as designated, depreciable property and resource " ++
+            "pools; then, each only once the earlier ones are used to the maximum, the cost of capital property, of shares " ++
+            "and debts of other corporations, and of related shares and partnership interests; it may give a capital gain " ++
+            "against the year's capital losses; and half of what remains (all of it for a partnership) is income, with " ++
+            "related-share designations brought back in up to the residual balance. Proven: the steps and what remains " ++
+            "add up to the forgiven amount, a debt forgiven within ordinary losses gives no income, a corporation includes " ++
+            "at most half, and a bankrupt has nothing forgiven."
+          lean := [``DebtForgiveness.forgiven, ``DebtForgiveness.reduceOldest, ``DebtForgiveness.stage, ``DebtForgiveness.run,
+            ``DebtForgiveness.nonCapitalLeft, ``DebtForgiveness.inclusion, ``DebtForgiveness.conserved,
+            ``DebtForgiveness.within_losses, ``DebtForgiveness.inclusion_le, ``DebtForgiveness.bankrupt_nil] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
