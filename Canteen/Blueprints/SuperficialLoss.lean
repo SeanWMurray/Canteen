@@ -131,6 +131,7 @@ import Canteen.ITA.S118_1.GiftRules
 import Canteen.ITA.S118_2.MedicalExpenseRules
 import Canteen.ITA.S122_51.MedicalSupplement
 import Canteen.ITA.S64.DisabilitySupports
+import Canteen.ITA.S118_2.MedicalExpenseList
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1408,6 +1409,19 @@ def blueprint : Blueprint where
             "and the student allowance never over $15,000."
           lean := [``DisabilitySupports.studentAmount, ``DisabilitySupports.cap, ``DisabilitySupports.deduction,
             ``DisabilitySupports.deduction_le_net, ``DisabilitySupports.not_student, ``DisabilitySupports.student_le] },
+        { id := "R133", kind := .law, title := "What a medical expense is", citation := "ITA 118.2(2)(a)-(v)"
+          statement := "A medical expense is an amount paid for one of the purposes the paragraphs list, where that paragraph's " ++
+            "conditions are met: practitioners and hospitals, attendants and nursing homes, devices, drugs, travel, " ++
+            "renovations, therapy and the rest. Most count in full; a move counts up to $2,000 for all claimants, an adapted " ++
+            "van up to the lesser of $5,000 and 20 percent of its price, a prescribed device up to the prescribed amount, " ++
+            "health plan premiums net of any business deduction, and gluten-free food only for its extra cost; attendant care " ++
+            "under (b.1) is capped for the year. Proven: never more than was paid, a move within $2,000 less what others " ++
+            "claim, a van within $5,000, attendant care within $20,000, and nothing when the conditions are not met."
+          lean := [``MedicalExpenseList.Kind, ``MedicalExpenseList.Expense.amount, ``MedicalExpenseList.attendantCareTotal,
+            ``MedicalExpenseList.total, ``MedicalExpenseList.excludesDisabilityCredit, ``MedicalExpenseList.amount_le,
+            ``MedicalExpenseList.moving_le, ``MedicalExpenseList.van_le, ``MedicalExpenseList.attendant_le,
+            ``MedicalExpenseList.not_met],
+          uses := ["R50"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

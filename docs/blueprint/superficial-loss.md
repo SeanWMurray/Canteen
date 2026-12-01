@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 172 statements:** 153 proven, 16 encoded, 3 not formalized.
+**Status of the 173 statements:** 154 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -172,16 +172,17 @@ graph TD
   n159["R130 · Medical expenses: attendant care, travel and reimbursements"]:::proven
   n160["R131 · The refundable medical expense supplement"]:::proven
   n161["R132 · The disability supports deduction"]:::proven
-  n162["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n163["R87 · The student loan interest credit"]:::proven
-  n164["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n165["R35 · An individual's year, to taxable income and tax"]:::proven
-  n166["R48 · The minimum tax"]:::proven
-  n167["R11 · The principal residence exemption"]:::proven
-  n168["R2 · Cost of the substituted property"]:::proven
-  n169["N1 · Inputs decided by other provisions"]:::notFormalized
-  n170["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n171["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n162["R133 · What a medical expense is"]:::proven
+  n163["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n164["R87 · The student loan interest credit"]:::proven
+  n165["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n166["R35 · An individual's year, to taxable income and tax"]:::proven
+  n167["R48 · The minimum tax"]:::proven
+  n168["R11 · The principal residence exemption"]:::proven
+  n169["R2 · Cost of the substituted property"]:::proven
+  n170["N1 · Inputs decided by other provisions"]:::notFormalized
+  n171["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n172["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -351,59 +352,60 @@ graph TD
   n82 --> n159
   n82 --> n160
   n88 --> n160
-  n44 --> n162
-  n45 --> n162
-  n57 --> n162
-  n60 --> n162
-  n77 --> n162
-  n78 --> n162
-  n80 --> n162
-  n101 --> n162
-  n102 --> n162
-  n103 --> n162
-  n44 --> n165
-  n45 --> n165
-  n53 --> n165
-  n55 --> n165
-  n56 --> n165
-  n58 --> n165
-  n73 --> n165
-  n74 --> n165
-  n75 --> n165
-  n76 --> n165
-  n81 --> n165
-  n82 --> n165
-  n83 --> n165
-  n84 --> n165
-  n85 --> n165
-  n87 --> n165
-  n88 --> n165
-  n89 --> n165
-  n90 --> n165
-  n91 --> n165
-  n92 --> n165
-  n93 --> n165
-  n94 --> n165
-  n97 --> n165
-  n100 --> n165
-  n163 --> n165
-  n164 --> n165
+  n82 --> n162
+  n44 --> n163
+  n45 --> n163
+  n57 --> n163
+  n60 --> n163
+  n77 --> n163
+  n78 --> n163
+  n80 --> n163
+  n101 --> n163
+  n102 --> n163
+  n103 --> n163
+  n44 --> n166
+  n45 --> n166
+  n53 --> n166
+  n55 --> n166
+  n56 --> n166
+  n58 --> n166
+  n73 --> n166
+  n74 --> n166
+  n75 --> n166
+  n76 --> n166
+  n81 --> n166
+  n82 --> n166
+  n83 --> n166
+  n84 --> n166
+  n85 --> n166
+  n87 --> n166
+  n88 --> n166
+  n89 --> n166
+  n90 --> n166
+  n91 --> n166
+  n92 --> n166
+  n93 --> n166
+  n94 --> n166
+  n97 --> n166
+  n100 --> n166
+  n164 --> n166
   n165 --> n166
-  n44 --> n167
-  n50 --> n167
-  n11 --> n168
-  n1 --> n169
-  n5 --> n169
-  n6 --> n169
-  n8 --> n169
-  n37 --> n169
-  n168 --> n169
-  n38 --> n169
-  n30 --> n170
-  n32 --> n171
-  n34 --> n171
-  n39 --> n171
-  n42 --> n171
+  n166 --> n167
+  n44 --> n168
+  n50 --> n168
+  n11 --> n169
+  n1 --> n170
+  n5 --> n170
+  n6 --> n170
+  n8 --> n170
+  n37 --> n170
+  n169 --> n170
+  n38 --> n170
+  n30 --> n171
+  n32 --> n172
+  n34 --> n172
+  n39 --> n172
+  n42 --> n172
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -582,16 +584,17 @@ graph TD
   n159["R130"]:::proven
   n160["R131"]:::proven
   n161["R132"]:::proven
-  n162["R70"]:::proven
-  n163["R87"]:::proven
-  n164["R94"]:::proven
-  n165["R35"]:::proven
-  n166["R48"]:::proven
-  n167["R11"]:::proven
-  n168["R2"]:::proven
-  n169["N1"]:::notFormalized
-  n170["N2"]:::notFormalized
-  n171["N4"]:::notFormalized
+  n162["R133"]:::proven
+  n163["R70"]:::proven
+  n164["R87"]:::proven
+  n165["R94"]:::proven
+  n166["R35"]:::proven
+  n167["R48"]:::proven
+  n168["R11"]:::proven
+  n169["R2"]:::proven
+  n170["N1"]:::notFormalized
+  n171["N2"]:::notFormalized
+  n172["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -841,68 +844,69 @@ graph TD
   n82 -.-> n159
   n88 --> n160
   n82 -.-> n160
-  n44 --> n162
-  n57 --> n162
-  n45 --> n162
-  n101 --> n162
-  n102 --> n162
-  n103 --> n162
-  n78 --> n162
-  n77 --> n162
-  n80 --> n162
-  n60 -.-> n162
-  n93 --> n165
-  n55 --> n165
-  n94 --> n165
-  n81 --> n165
-  n91 --> n165
-  n84 --> n165
-  n58 --> n165
-  n97 --> n165
-  n164 --> n165
-  n44 --> n165
-  n87 --> n165
-  n73 --> n165
-  n56 --> n165
-  n100 --> n165
-  n92 --> n165
-  n85 --> n165
-  n45 --> n165
-  n53 --> n165
-  n89 --> n165
-  n90 --> n165
-  n163 --> n165
-  n82 --> n165
-  n74 --> n165
-  n83 --> n165
-  n76 --> n165
-  n75 --> n165
-  n88 -.-> n165
+  n82 -.-> n162
+  n44 --> n163
+  n57 --> n163
+  n45 --> n163
+  n101 --> n163
+  n102 --> n163
+  n103 --> n163
+  n78 --> n163
+  n77 --> n163
+  n80 --> n163
+  n60 -.-> n163
+  n93 --> n166
   n55 --> n166
-  n165 --> n166
+  n94 --> n166
   n81 --> n166
   n91 --> n166
   n84 --> n166
   n58 --> n166
-  n45 --> n166
+  n97 --> n166
+  n165 --> n166
+  n44 --> n166
   n87 --> n166
   n73 --> n166
+  n56 --> n166
   n100 --> n166
-  n44 -.-> n167
-  n50 -.-> n167
-  n11 -.-> n168
-  n1 -.-> n169
-  n5 -.-> n169
-  n6 -.-> n169
-  n8 -.-> n169
-  n37 -.-> n169
-  n168 -.-> n169
-  n38 -.-> n169
-  n30 -.-> n170
-  n32 -.-> n171
-  n34 -.-> n171
-  n39 -.-> n171
-  n42 -.-> n171
+  n92 --> n166
+  n85 --> n166
+  n45 --> n166
+  n53 --> n166
+  n89 --> n166
+  n90 --> n166
+  n164 --> n166
+  n82 --> n166
+  n74 --> n166
+  n83 --> n166
+  n76 --> n166
+  n75 --> n166
+  n88 -.-> n166
+  n55 --> n167
+  n166 --> n167
+  n81 --> n167
+  n91 --> n167
+  n84 --> n167
+  n58 --> n167
+  n45 --> n167
+  n87 --> n167
+  n73 --> n167
+  n100 --> n167
+  n44 -.-> n168
+  n50 -.-> n168
+  n11 -.-> n169
+  n1 -.-> n170
+  n5 -.-> n170
+  n6 -.-> n170
+  n8 -.-> n170
+  n37 -.-> n170
+  n169 -.-> n170
+  n38 -.-> n170
+  n30 -.-> n171
+  n32 -.-> n172
+  n34 -.-> n172
+  n39 -.-> n172
+  n42 -.-> n172
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2217,6 +2221,14 @@ A resident individual 18 or over with enough earned income is paid the lesser of
 A taxpayer deducts the disability supports paid to work, run a business, study or do research (less assistance), up to earned income plus, for a student, the least of $15,000, $375 a week of attendance and the rest of income. Proven: never more than the supports net of assistance, nor (not a student) than earned income, and the student allowance never over $15,000.
 
 **Lean:** [`Canteen.ITA.DisabilitySupports.studentAmount`](../../Canteen/ITA/S64/DisabilitySupports.lean#L37), [`Canteen.ITA.DisabilitySupports.cap`](../../Canteen/ITA/S64/DisabilitySupports.lean#L41), [`Canteen.ITA.DisabilitySupports.deduction`](../../Canteen/ITA/S64/DisabilitySupports.lean#L44), [`Canteen.ITA.DisabilitySupports.deduction_le_net`](../../Canteen/ITA/S64/DisabilitySupports.lean#L54), [`Canteen.ITA.DisabilitySupports.not_student`](../../Canteen/ITA/S64/DisabilitySupports.lean#L57), [`Canteen.ITA.DisabilitySupports.student_le`](../../Canteen/ITA/S64/DisabilitySupports.lean#L62)
+
+### R133. What a medical expense is
+
+**Status:** proven · **Citation:** ITA 118.2(2)(a)-(v) · **Uses:** R50
+
+A medical expense is an amount paid for one of the purposes the paragraphs list, where that paragraph's conditions are met: practitioners and hospitals, attendants and nursing homes, devices, drugs, travel, renovations, therapy and the rest. Most count in full; a move counts up to $2,000 for all claimants, an adapted van up to the lesser of $5,000 and 20 percent of its price, a prescribed device up to the prescribed amount, health plan premiums net of any business deduction, and gluten-free food only for its extra cost; attendant care under (b.1) is capped for the year. Proven: never more than was paid, a move within $2,000 less what others claim, a van within $5,000, attendant care within $20,000, and nothing when the conditions are not met.
+
+**Lean:** [`Canteen.ITA.MedicalExpenseList.Kind`](../../Canteen/ITA/S118_2/MedicalExpenseList.lean#L24), [`Canteen.ITA.MedicalExpenseList.Expense.amount`](../../Canteen/ITA/S118_2/MedicalExpenseList.lean#L190), [`Canteen.ITA.MedicalExpenseList.attendantCareTotal`](../../Canteen/ITA/S118_2/MedicalExpenseList.lean#L201), [`Canteen.ITA.MedicalExpenseList.total`](../../Canteen/ITA/S118_2/MedicalExpenseList.lean#L205), [`Canteen.ITA.MedicalExpenseList.excludesDisabilityCredit`](../../Canteen/ITA/S118_2/MedicalExpenseList.lean#L209), [`Canteen.ITA.MedicalExpenseList.amount_le`](../../Canteen/ITA/S118_2/MedicalExpenseList.lean#L225), [`Canteen.ITA.MedicalExpenseList.moving_le`](../../Canteen/ITA/S118_2/MedicalExpenseList.lean#L238), [`Canteen.ITA.MedicalExpenseList.van_le`](../../Canteen/ITA/S118_2/MedicalExpenseList.lean#L245), [`Canteen.ITA.MedicalExpenseList.attendant_le`](../../Canteen/ITA/S118_2/MedicalExpenseList.lean#L252), [`Canteen.ITA.MedicalExpenseList.not_met`](../../Canteen/ITA/S118_2/MedicalExpenseList.lean#L258)
 
 ### R70. A corporation's year, to taxable income and tax
 
