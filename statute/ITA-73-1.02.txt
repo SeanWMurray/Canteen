@@ -1,0 +1,7 @@
+Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), subsection 73(1.02)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+73(1.02) Subsection (1.01) applies to a transfer of property by an individual to a trust the terms of which satisfy the conditions in subparagraph (1.01)(c)(ii) or (iii) only where(a)the trust was created after 1999;(b)either(i)the individual had attained 65 years of age at the time the trust was created, or(ii)the transfer does not result in a change in beneficial ownership of the property and there is immediately after the transfer no absolute or contingent right of a person (other than the individual) or partnership as a beneficiary (determined with reference to subsection 104(1.1)) under the trust; and(c)in the case of a trust the terms of which satisfy the conditions in subparagraph (1.01)(c)(ii), the trust does not make an election under subparagraph 104(4)(a)(ii.1).

@@ -1304,11 +1304,11 @@ A sale below fair market value to a person not at arm's length, a gift, or a tra
 
 ### R13. The spousal rollover
 
-**Status:** proven · **Citation:** ITA 73(1), (1.01) · **Uses:** R12
+**Status:** proven · **Citation:** ITA 73(1)-(1.02) · **Uses:** R12
 
-Capital property of an individual transferred to a spouse or common-law partner, a former one in settlement, or a qualifying spousal, alter ego or joint trust, both resident, passes at its adjusted cost base unless the individual elects out; then 69(1) governs. Proven: no gain, and the cost carries over.
+Capital property of an individual transferred to a spouse or common-law partner, a former one in settlement, or a qualifying spousal, alter ego or joint trust, both resident, passes at its adjusted cost base unless the individual elects out; then 69(1) governs. An alter ego or joint trust must be created after 1999 by an individual 65 or older (or take the property with no change in beneficial ownership and no other beneficiary), and an alter ego trust must not elect under 104(4)(a)(ii.1). Proven: no gain, the cost carries over, and the trust conditions.
 
-**Lean:** [`Canteen.ITA.SpousalRollover.rollover`](../../Canteen/ITA/S73/SpousalRollover.lean#L68), [`Canteen.ITA.SpousalRollover.proceeds`](../../Canteen/ITA/S73/SpousalRollover.lean#L88), [`Canteen.ITA.SpousalRollover.transfereeCost`](../../Canteen/ITA/S73/SpousalRollover.lean#L92), [`Canteen.ITA.SpousalRollover.no_gain_on_rollover`](../../Canteen/ITA/S73/SpousalRollover.lean#L102), [`Canteen.ITA.SpousalRollover.elect_out`](../../Canteen/ITA/S73/SpousalRollover.lean#L109)
+**Lean:** [`Canteen.ITA.SpousalRollover.rollover`](../../Canteen/ITA/S73/SpousalRollover.lean#L97), [`Canteen.ITA.SpousalRollover.proceeds`](../../Canteen/ITA/S73/SpousalRollover.lean#L117), [`Canteen.ITA.SpousalRollover.transfereeCost`](../../Canteen/ITA/S73/SpousalRollover.lean#L121), [`Canteen.ITA.SpousalRollover.no_gain_on_rollover`](../../Canteen/ITA/S73/SpousalRollover.lean#L131), [`Canteen.ITA.SpousalRollover.elect_out`](../../Canteen/ITA/S73/SpousalRollover.lean#L138), [`Canteen.ITA.SpousalRollover.TrustFacts.qualifies`](../../Canteen/ITA/S73/SpousalRollover.lean#L68), [`Canteen.ITA.SpousalRollover.Transferee.in1_01`](../../Canteen/ITA/S73/SpousalRollover.lean#L72), [`Canteen.ITA.SpousalRollover.spouse_unaffected`](../../Canteen/ITA/S73/SpousalRollover.lean#L143), [`Canteen.ITA.SpousalRollover.old_trust`](../../Canteen/ITA/S73/SpousalRollover.lean#L147), [`Canteen.ITA.SpousalRollover.elected_out`](../../Canteen/ITA/S73/SpousalRollover.lean#L152)
 
 ### R14. Death
 

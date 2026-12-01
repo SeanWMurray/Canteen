@@ -28,7 +28,7 @@ flowchart BT
   v19["111 net capital losses, taxable income"]:::prov
   v20["111(1)(a), (3), (8) non-capital losses"]:::prov
   v21["69(1) not at arm's length, and gifts"]:::prov
-  v22["73(1), (1.01) the spousal rollover"]:::prov
+  v22["73(1)-(1.02) the spousal rollover"]:::prov
   v23["70(5), (6) death"]:::prov
   v24["74.2(1), 74.5 attribution of capital gains"]:::prov
   v25["45(1) to (4) change in use"]:::prov

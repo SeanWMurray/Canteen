@@ -233,7 +233,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S3.Income, "3 income for the year"),
    (`Canteen.ITA.S111.NetCapitalLoss, "111 net capital losses, taxable income"),
    (`Canteen.ITA.S69.NonArmsLength, "69(1) not at arm's length, and gifts"),
-   (`Canteen.ITA.S73.SpousalRollover, "73(1), (1.01) the spousal rollover"),
+   (`Canteen.ITA.S73.SpousalRollover, "73(1)-(1.02) the spousal rollover"),
    (`Canteen.ITA.S70.Death, "70(5), (6) death"),
    (`Canteen.ITA.S74.Attribution, "74.2(1), 74.5 attribution of capital gains"),
    (`Canteen.ITA.S45.ChangeInUse, "45(1) to (4) change in use"),

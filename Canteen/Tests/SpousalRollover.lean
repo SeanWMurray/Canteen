@@ -34,6 +34,18 @@ example : rollover.holds { toSpouse with individual := false } = false := by dec
 -- Depreciable property of a prescribed class: proceeds are the class share of UCC.
 example : proceeds { toSpouse with prescribedClassShare := some 4000000 } = 4000000 := by decide
 
+-- 73(1.02): an alter ego trust, created after 1999 by a 70-year-old: the rollover.
+example : rollover.holds { toSpouse with transferee := .alterEgoTrust } = true := by decide
+-- Created by a 60-year-old: only if no beneficial ownership changes and no one else is a beneficiary.
+example : rollover.holds { toSpouse with transferee := .alterEgoTrust, trust := { age65AtCreation := false } } = false := by decide
+example : rollover.holds { toSpouse with transferee := .jointTrust, trust := { age65AtCreation := false, noChangeNoOtherBeneficiary := true } } = true := by
+  decide
+-- Created in 1998: no rollover; nor where the alter ego trust elects under 104(4)(a)(ii.1).
+example : rollover.holds { toSpouse with transferee := .jointTrust, trust := { createdAfter1999 := false } } = false := by decide
+example : rollover.holds { toSpouse with transferee := .alterEgoTrust, trust := { elected104_4_a_ii1 := true } } = false := by decide
+-- (c) is for alter ego trusts only: a joint trust's election does not matter.
+example : rollover.holds { toSpouse with transferee := .jointTrust, trust := { elected104_4_a_ii1 := true } } = true := by decide
+
 #guard (rollover.explain toSpouse).render ==
   "1. The property is capital property of an individual who is not a trust. [ITA 73(1) capital property of an individual]\n" ++
   "2. It was transferred to the individual's spouse or common-law partner, a former one in settlement of rights arising out of the relationship, or a qualifying spousal, alter ego or joint trust. [ITA 73(1.01)]\n" ++

@@ -2,9 +2,9 @@ import Canteen.Core.StatuteSyntax
 import Canteen.ITA.S69.NonArmsLength
 
 /-!
-# Subsections 73(1) and (1.01): the spousal rollover
+# Subsections 73(1) to (1.02): the spousal rollover
 
-*Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-73-1-1.01.txt`):
+*Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-73-1-1.01.txt` and `statute/ITA-73-1.02.txt`):
 
 > (1) … where at any time any particular capital property of an individual (other than a trust)
 > has been transferred in circumstances to which subsection (1.01) applies and both the individual
@@ -20,10 +20,18 @@ import Canteen.ITA.S69.NonArmsLength
 > (b) a former spouse or common-law partner … in settlement of rights arising out of their marriage
 > or common-law partnership; or (c) a trust created by the individual under which (i) [a spousal
 > trust], (ii) [an alter ego trust], or (iii) [a joint spousal or common-law partner trust].
+>
+> (1.02) Subsection (1.01) applies to a transfer of property by an individual to a trust the terms of which satisfy the
+> conditions in subparagraph (1.01)(c)(ii) or (iii) only where (a) the trust was created after 1999; (b) either (i) the
+> individual had attained 65 years of age at the time the trust was created, or (ii) the transfer does not result in a
+> change in beneficial ownership of the property and there is immediately after the transfer no absolute or contingent
+> right of a person (other than the individual) or partnership as a beneficiary (determined with reference to subsection
+> 104(1.1)) under the trust; and (c) in the case of a trust the terms of which satisfy the conditions in subparagraph
+> (1.01)(c)(ii), the trust does not make an election under subparagraph 104(4)(a)(ii.1).
 
 Where the rollover applies it displaces 69(1) ("except as expressly otherwise provided");
-otherwise 69(1) governs, as when the individual elects out. Not encoded: 73(1.02), and the
-attribution rules in 74.1 and 74.2 that usually follow a transfer to a spouse.
+otherwise 69(1) governs, as when the individual elects out. The attribution rules that usually follow a transfer to a
+spouse are in `Attribution` and `IncomeAttribution`.
 -/
 
 namespace Canteen.ITA.SpousalRollover
@@ -44,8 +52,27 @@ inductive Transferee where
   | other
   deriving Repr, DecidableEq, Inhabited
 
-def Transferee.in1_01 : Transferee → Bool
+/-- 73(1.02): an alter ego or joint trust. -/
+structure TrustFacts where
+  /-- (a): created after 1999. -/
+  createdAfter1999 : Bool := true
+  /-- (b)(i): the individual was 65 or older when the trust was created. -/
+  age65AtCreation : Bool := true
+  /-- (b)(ii): no change in beneficial ownership, and no one else (nor a partnership) a beneficiary (104(1.1)) right
+  after the transfer. -/
+  noChangeNoOtherBeneficiary : Bool := false
+  /-- (c): for an alter ego trust, the trust elects under 104(4)(a)(ii.1). -/
+  elected104_4_a_ii1 : Bool := false
+  deriving Repr, DecidableEq, Inhabited
+
+/-- 73(1.02): an alter ego trust (`alterEgo`) or joint trust meets (a) to (c). -/
+def TrustFacts.qualifies (t : TrustFacts) (alterEgo : Bool) : Bool :=
+  t.createdAfter1999 && (t.age65AtCreation || t.noChangeNoOtherBeneficiary) && !(alterEgo && t.elected104_4_a_ii1)
+
+def Transferee.in1_01 (t : TrustFacts := {}) : Transferee → Bool
   | .other => false
+  | .alterEgoTrust => t.qualifies true
+  | .jointTrust => t.qualifies false
   | _ => true
 
 structure Facts where
@@ -63,6 +90,8 @@ structure Facts where
   /-- (a)(i): for depreciable property of a prescribed class, the proportion of the class's
   undepreciated capital cost that the property's fair market value is of the class's. -/
   prescribedClassShare : Option Cents := none
+  /-- 73(1.02): for a transfer to an alter ego or joint trust. -/
+  trust : TrustFacts := {}
   deriving Repr, DecidableEq, Inhabited
 
 /-- Subsection 73(1). -/
@@ -71,7 +100,7 @@ statute rollover (f : Facts) named "subsection 73(1)" cites "ITA 73(1)"
     | "capital property of an individual" (f.individual && f.capitalProperty)
         => "The property is capital property of an individual who is not a trust."
         else "The property is not capital property of an individual other than a trust."
-    | "(1.01)" := (Rule.clause "(1.01)" "ITA 73(1.01)" (fun f : Facts => f.transferee.in1_01)
+    | "(1.01)" := (Rule.clause "(1.01)" "ITA 73(1.01)" (fun f : Facts => f.transferee.in1_01 f.trust)
         "It was transferred to the individual's spouse or common-law partner, a former one in settlement of rights arising out of the relationship, or a qualifying spousal, alter ego or joint trust."
         "It was not transferred to a spouse or common-law partner, a former one in settlement, or a qualifying trust.")
     | "resident" f.bothResident
@@ -110,5 +139,18 @@ theorem no_gain_on_rollover (f : Facts) (h : rollover.holds f = true) (hd : f.pr
 theorem elect_out (f : Facts) (h : f.electedOut = true) :
     proceeds f = NonArmsLength.sellerProceeds f.transfer ∧ transfereeCost f = NonArmsLength.buyerCost f.transfer := by
   simp [proceeds, transfereeCost, rollover, h]
+
+/-- 73(1.02): a spouse, a former spouse in settlement, and a spousal trust are not affected. -/
+theorem spouse_unaffected (t : TrustFacts) : Transferee.spouse.in1_01 t = true ∧ Transferee.spousalTrust.in1_01 t = true :=
+  ⟨rfl, rfl⟩
+
+/-- 73(1.02)(a): an alter ego or joint trust created before 2000 never qualifies. -/
+theorem old_trust (t : TrustFacts) (h : t.createdAfter1999 = false) :
+    Transferee.alterEgoTrust.in1_01 t = false ∧ Transferee.jointTrust.in1_01 t = false := by
+  simp [Transferee.in1_01, TrustFacts.qualifies, h]
+
+/-- 73(1.02)(c): an alter ego trust that elects under 104(4)(a)(ii.1) never qualifies. -/
+theorem elected_out (t : TrustFacts) (h : t.elected104_4_a_ii1 = true) : Transferee.alterEgoTrust.in1_01 t = false := by
+  simp [Transferee.in1_01, TrustFacts.qualifies, h]
 
 end Canteen.ITA.SpousalRollover

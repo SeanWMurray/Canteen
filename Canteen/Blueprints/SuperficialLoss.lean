@@ -386,12 +386,17 @@ def blueprint : Blueprint where
           lean := [``NonArmsLength.sellerAtFairMarketValue, ``NonArmsLength.buyerAtFairMarketValue,
             ``NonArmsLength.undervalue_sale_double_counted, ``NonArmsLength.gift_at_fair_market_value,
             ``NonArmsLength.sellerDisposition], uses := ["R4", "R8"] },
-        { id := "R13", kind := .law, title := "The spousal rollover", citation := "ITA 73(1), (1.01)"
+        { id := "R13", kind := .law, title := "The spousal rollover", citation := "ITA 73(1)-(1.02)"
           statement := "Capital property of an individual transferred to a spouse or common-law partner, a former one in " ++
             "settlement, or a qualifying spousal, alter ego or joint trust, both resident, passes at its adjusted cost base " ++
-            "unless the individual elects out; then 69(1) governs. Proven: no gain, and the cost carries over."
+            "unless the individual elects out; then 69(1) governs. An alter ego or joint trust must be created after 1999 " ++
+            "by an individual 65 or older (or take the property with no change in beneficial ownership and no other " ++
+            "beneficiary), and an alter ego trust must not elect under 104(4)(a)(ii.1). Proven: no gain, the cost carries " ++
+            "over, and the trust conditions."
           lean := [``SpousalRollover.rollover, ``SpousalRollover.proceeds, ``SpousalRollover.transfereeCost,
-            ``SpousalRollover.no_gain_on_rollover, ``SpousalRollover.elect_out], uses := ["R12"] },
+            ``SpousalRollover.no_gain_on_rollover, ``SpousalRollover.elect_out, ``SpousalRollover.TrustFacts.qualifies,
+            ``SpousalRollover.Transferee.in1_01, ``SpousalRollover.spouse_unaffected, ``SpousalRollover.old_trust,
+            ``SpousalRollover.elected_out], uses := ["R12"] },
         { id := "R14", kind := .law, title := "Death", citation := "ITA 70(5)(a) to (d), (6), (6.2)"
           statement := "On death, each capital property is deemed disposed of at fair market value (70(5)); property passing " ++
             "to a resident spouse or a qualifying spousal trust, vested within 36 months, rolls over at its adjusted cost " ++
