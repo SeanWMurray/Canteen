@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 199 statements:** 180 proven, 16 encoded, 3 not formalized.
+**Status of the 200 statements:** 181 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -199,16 +199,17 @@ graph TD
   n186["R157 · Part IV.1, and the tax on personal services business income"]:::proven
   n187["R158 · When the parent last acquired control, for the bump"]:::proven
   n188["R159 · Additions to the general rate income pool"]:::proven
-  n189["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n190["R87 · The student loan interest credit"]:::proven
-  n191["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n192["R35 · An individual's year, to taxable income and tax"]:::proven
-  n193["R48 · The minimum tax"]:::proven
-  n194["R11 · The principal residence exemption"]:::proven
-  n195["R2 · Cost of the substituted property"]:::proven
-  n196["N1 · Inputs decided by other provisions"]:::notFormalized
-  n197["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n198["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n189["R160 · Qualified small business corporation shares"]:::proven
+  n190["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n191["R87 · The student loan interest credit"]:::proven
+  n192["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n193["R35 · An individual's year, to taxable income and tax"]:::proven
+  n194["R48 · The minimum tax"]:::proven
+  n195["R11 · The principal residence exemption"]:::proven
+  n196["R2 · Cost of the substituted property"]:::proven
+  n197["N1 · Inputs decided by other provisions"]:::notFormalized
+  n198["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n199["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -388,59 +389,59 @@ graph TD
   n185 --> n186
   n66 --> n187
   n80 --> n188
-  n44 --> n189
-  n45 --> n189
-  n57 --> n189
-  n60 --> n189
-  n77 --> n189
-  n78 --> n189
-  n80 --> n189
-  n101 --> n189
-  n102 --> n189
-  n103 --> n189
-  n44 --> n192
-  n45 --> n192
-  n53 --> n192
-  n55 --> n192
-  n56 --> n192
-  n58 --> n192
-  n73 --> n192
-  n74 --> n192
-  n75 --> n192
-  n76 --> n192
-  n81 --> n192
-  n82 --> n192
-  n83 --> n192
-  n84 --> n192
-  n85 --> n192
-  n87 --> n192
-  n88 --> n192
-  n89 --> n192
-  n90 --> n192
-  n91 --> n192
-  n92 --> n192
-  n93 --> n192
-  n94 --> n192
-  n97 --> n192
-  n100 --> n192
-  n190 --> n192
-  n191 --> n192
+  n44 --> n190
+  n45 --> n190
+  n57 --> n190
+  n60 --> n190
+  n77 --> n190
+  n78 --> n190
+  n80 --> n190
+  n101 --> n190
+  n102 --> n190
+  n103 --> n190
+  n44 --> n193
+  n45 --> n193
+  n53 --> n193
+  n55 --> n193
+  n56 --> n193
+  n58 --> n193
+  n73 --> n193
+  n74 --> n193
+  n75 --> n193
+  n76 --> n193
+  n81 --> n193
+  n82 --> n193
+  n83 --> n193
+  n84 --> n193
+  n85 --> n193
+  n87 --> n193
+  n88 --> n193
+  n89 --> n193
+  n90 --> n193
+  n91 --> n193
+  n92 --> n193
+  n93 --> n193
+  n94 --> n193
+  n97 --> n193
+  n100 --> n193
+  n191 --> n193
   n192 --> n193
-  n44 --> n194
-  n50 --> n194
-  n11 --> n195
-  n1 --> n196
-  n5 --> n196
-  n6 --> n196
-  n8 --> n196
-  n37 --> n196
-  n195 --> n196
-  n38 --> n196
-  n30 --> n197
-  n32 --> n198
-  n34 --> n198
-  n39 --> n198
-  n42 --> n198
+  n193 --> n194
+  n44 --> n195
+  n50 --> n195
+  n11 --> n196
+  n1 --> n197
+  n5 --> n197
+  n6 --> n197
+  n8 --> n197
+  n37 --> n197
+  n196 --> n197
+  n38 --> n197
+  n30 --> n198
+  n32 --> n199
+  n34 --> n199
+  n39 --> n199
+  n42 --> n199
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -646,16 +647,17 @@ graph TD
   n186["R157"]:::proven
   n187["R158"]:::proven
   n188["R159"]:::proven
-  n189["R70"]:::proven
-  n190["R87"]:::proven
-  n191["R94"]:::proven
-  n192["R35"]:::proven
-  n193["R48"]:::proven
-  n194["R11"]:::proven
-  n195["R2"]:::proven
-  n196["N1"]:::notFormalized
-  n197["N2"]:::notFormalized
-  n198["N4"]:::notFormalized
+  n189["R160"]:::proven
+  n190["R70"]:::proven
+  n191["R87"]:::proven
+  n192["R94"]:::proven
+  n193["R35"]:::proven
+  n194["R48"]:::proven
+  n195["R11"]:::proven
+  n196["R2"]:::proven
+  n197["N1"]:::notFormalized
+  n198["N2"]:::notFormalized
+  n199["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -915,68 +917,68 @@ graph TD
   n185 -.-> n186
   n66 -.-> n187
   n80 -.-> n188
-  n44 --> n189
-  n57 --> n189
-  n45 --> n189
-  n101 --> n189
-  n102 --> n189
-  n103 --> n189
-  n78 --> n189
-  n77 --> n189
-  n80 --> n189
-  n60 -.-> n189
-  n93 --> n192
-  n55 --> n192
-  n94 --> n192
-  n81 --> n192
-  n91 --> n192
-  n84 --> n192
-  n58 --> n192
-  n87 --> n192
-  n97 --> n192
-  n191 --> n192
-  n44 --> n192
-  n73 --> n192
-  n56 --> n192
-  n100 --> n192
-  n92 --> n192
-  n85 --> n192
-  n53 --> n192
-  n45 --> n192
-  n89 --> n192
-  n90 --> n192
-  n190 --> n192
-  n82 --> n192
-  n74 --> n192
-  n83 --> n192
-  n76 --> n192
-  n75 --> n192
-  n88 -.-> n192
+  n44 --> n190
+  n57 --> n190
+  n45 --> n190
+  n101 --> n190
+  n102 --> n190
+  n103 --> n190
+  n78 --> n190
+  n77 --> n190
+  n80 --> n190
+  n60 -.-> n190
+  n93 --> n193
   n55 --> n193
-  n192 --> n193
+  n94 --> n193
   n81 --> n193
   n91 --> n193
   n84 --> n193
   n58 --> n193
   n87 --> n193
+  n97 --> n193
+  n192 --> n193
+  n44 --> n193
   n73 --> n193
-  n45 --> n193
+  n56 --> n193
   n100 --> n193
-  n44 -.-> n194
-  n50 -.-> n194
-  n11 -.-> n195
-  n1 -.-> n196
-  n5 -.-> n196
-  n6 -.-> n196
-  n8 -.-> n196
-  n37 -.-> n196
-  n195 -.-> n196
-  n38 -.-> n196
-  n30 -.-> n197
-  n32 -.-> n198
-  n34 -.-> n198
-  n39 -.-> n198
-  n42 -.-> n198
+  n92 --> n193
+  n85 --> n193
+  n53 --> n193
+  n45 --> n193
+  n89 --> n193
+  n90 --> n193
+  n191 --> n193
+  n82 --> n193
+  n74 --> n193
+  n83 --> n193
+  n76 --> n193
+  n75 --> n193
+  n88 -.-> n193
+  n55 --> n194
+  n193 --> n194
+  n81 --> n194
+  n91 --> n194
+  n84 --> n194
+  n58 --> n194
+  n87 --> n194
+  n73 --> n194
+  n45 --> n194
+  n100 --> n194
+  n44 -.-> n195
+  n50 -.-> n195
+  n11 -.-> n196
+  n1 -.-> n197
+  n5 -.-> n197
+  n6 -.-> n197
+  n8 -.-> n197
+  n37 -.-> n197
+  n196 -.-> n197
+  n38 -.-> n197
+  n30 -.-> n198
+  n32 -.-> n199
+  n34 -.-> n199
+  n39 -.-> n199
+  n42 -.-> n199
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2507,6 +2509,14 @@ Control acquired from a non-arm's length vendor is deemed acquired when the vend
 A corporation becoming a CCPC adds its net tax cost beyond paid-up capital, reserves, the capital dividend account and its low rate income pool; a CCPC formed on an amalgamation, or a CCPC parent on a winding-up, adds each predecessor's pool (less last year's eligible dividends not designated excessive) or, for a non-CCPC, the same net amount. Proven: a non-CCPC's addition is never negative nor more than its assets and unused losses, and a CCPC predecessor without eligible dividends brings its pool whole.
 
 **Lean:** [`Canteen.ITA.GripAdditions.NetWorth.addition`](../../Canteen/ITA/S89/GripAdditions.lean#L36), [`Canteen.ITA.GripAdditions.Predecessor.addition`](../../Canteen/ITA/S89/GripAdditions.lean#L48), [`Canteen.ITA.GripAdditions.total`](../../Canteen/ITA/S89/GripAdditions.lean#L52), [`Canteen.ITA.GripAdditions.other_le`](../../Canteen/ITA/S89/GripAdditions.lean#L60), [`Canteen.ITA.GripAdditions.ccpc_whole`](../../Canteen/ITA/S89/GripAdditions.lean#L64)
+
+### R160. Qualified small business corporation shares
+
+**Status:** proven · **Citation:** ITA 110.6(1) "qualified small business corporation share"; 248(1) "small business corporation"
+
+A share qualifies for the capital gains deduction if, when sold, its corporation is a small business corporation (90% of its value in active business assets in Canada or connected small business corporations), it was held only by the individual or related persons for 24 months, and throughout that time more than 50% of the corporation's value was in active business assets or in shares and debt of connected CCPCs that meet the same test (and were held by related persons), those connected corporations having to meet 90% wherever a corporation in the chain is below 90%. Proven: a share of a corporation that is not now a small business corporation, or held by a stranger within the 24 months, never qualifies.
+
+**Lean:** [`Canteen.ITA.QualifiedShares.Corp.total`](../../Canteen/ITA/S110_6/QualifiedShares.lean#L53), [`Canteen.ITA.QualifiedShares.sbc`](../../Canteen/ITA/S110_6/QualifiedShares.lean#L55), [`Canteen.ITA.QualifiedShares.qualifying`](../../Canteen/ITA/S110_6/QualifiedShares.lean#L66), [`Canteen.ITA.QualifiedShares.meets`](../../Canteen/ITA/S110_6/QualifiedShares.lean#L74), [`Canteen.ITA.QualifiedShares.assetTest`](../../Canteen/ITA/S110_6/QualifiedShares.lean#L87), [`Canteen.ITA.QualifiedShares.qualifies`](../../Canteen/ITA/S110_6/QualifiedShares.lean#L100), [`Canteen.ITA.QualifiedShares.needs_sbc`](../../Canteen/ITA/S110_6/QualifiedShares.lean#L114), [`Canteen.ITA.QualifiedShares.needs_related`](../../Canteen/ITA/S110_6/QualifiedShares.lean#L119)
 
 ### R70. A corporation's year, to taxable income and tax
 

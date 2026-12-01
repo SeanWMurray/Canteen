@@ -145,6 +145,7 @@ import Canteen.ITA.S191.PreferredShareTax
 import Canteen.ITA.S187.PartIV1
 import Canteen.ITA.S88.ControlTime
 import Canteen.ITA.S89.GripAdditions
+import Canteen.ITA.S110_6.QualifiedShares
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -405,6 +406,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S187.PartIV1, "187.2, 187.3, 123.5 Part IV.1 and the personal services business tax"),
    (`Canteen.ITA.S88.ControlTime, "88(1)(d.1)-(d.3) when control was last acquired"),
    (`Canteen.ITA.S89.GripAdditions, "89(4)-(6) additions to the general rate income pool"),
+   (`Canteen.ITA.S110_6.QualifiedShares, "110.6(1) qualified small business corporation shares"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

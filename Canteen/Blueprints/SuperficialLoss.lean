@@ -158,6 +158,7 @@ import Canteen.ITA.S191.PreferredShareTax
 import Canteen.ITA.S187.PartIV1
 import Canteen.ITA.S88.ControlTime
 import Canteen.ITA.S89.GripAdditions
+import Canteen.ITA.S110_6.QualifiedShares
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1821,6 +1822,16 @@ def blueprint : Blueprint where
             "and unused losses, and a CCPC predecessor without eligible dividends brings its pool whole."
           lean := [``GripAdditions.NetWorth.addition, ``GripAdditions.Predecessor.addition, ``GripAdditions.total,
             ``GripAdditions.other_le, ``GripAdditions.ccpc_whole], uses := ["R47"] },
+        { id := "R160", kind := .law, title := "Qualified small business corporation shares", citation := "ITA 110.6(1) \"qualified small business corporation share\"; 248(1) \"small business corporation\""
+          statement := "A share qualifies for the capital gains deduction if, when sold, its corporation is a small business " ++
+            "corporation (90% of its value in active business assets in Canada or connected small business corporations), " ++
+            "it was held only by the individual or related persons for 24 months, and throughout that time more than 50% " ++
+            "of the corporation's value was in active business assets or in shares and debt of connected CCPCs that meet the " ++
+            "same test (and were held by related persons), those connected corporations having to meet 90% wherever a " ++
+            "corporation in the chain is below 90%. Proven: a share of a corporation that is not now a small business " ++
+            "corporation, or held by a stranger within the 24 months, never qualifies."
+          lean := [``QualifiedShares.Corp.total, ``QualifiedShares.sbc, ``QualifiedShares.qualifying, ``QualifiedShares.meets,
+            ``QualifiedShares.assetTest, ``QualifiedShares.qualifies, ``QualifiedShares.needs_sbc, ``QualifiedShares.needs_related] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

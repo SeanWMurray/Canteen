@@ -52,7 +52,7 @@ in two years, or used by the family corporation or partnership for 24 months. **
 same deduction for those gains. (2.1)(a) is read as what is left of the one lifetime limit after the
 year's 110.6(2) deduction, as the prescribed form computes it.
 
-Not encoded: (d) to (f) of the share definition, the definitions of family farm or fishing
+The share test itself, with (d) to (f), is in `QualifiedShares`. Not encoded: the definitions of family farm or fishing
 corporation and partnership (facts), 110.6(1.3)(c) (property acquired before June 18, 1987), the
 2024 additional deduction (110.6(2.2), (2.3)), 110.6(7) to (11) (denials), and the alternative
 minimum tax.
