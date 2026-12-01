@@ -149,7 +149,7 @@ def explain (f : Facts) (w : WindUp) : Finding :=
 /-- 85(2) never reaches real property of a partnership that is not a Canadian partnership. -/
 theorem foreign_real_property (f : Facts) (h : f.propertyType = .capital true) (hc : f.canadianPartnership = false) :
     applies f = false := by
-  simp [applies, asTransfer, eligible, h, hc, TransferToCorporation.rollover]
+  simp [applies, asTransfer, eligible, h, hc, TransferToCorporation.rollover, TransferToCorporation.Facts.eligibleProperty]
 
 private theorem self_div (a v : Nat) (h : 0 < v) : a * v / v = a := Nat.mul_div_cancel _ h
 

@@ -450,6 +450,9 @@ def blueprint : Blueprint where
             "take their costs in that order, and the shares' paid-up capital is ground down to the cost less the boot."
           lean := [``TransferToCorporation.rollover, ``TransferToCorporation.electedAmount, ``TransferToCorporation.commonCost,
             ``TransferToCorporation.at_cost_no_gain, ``TransferToCorporation.boot_le_elected,
+            ``TransferToCorporation.vehicleRule, ``TransferToCorporation.vehicle_at_ucc, ``TransferToCorporation.pucAddBack,
+            ``TransferToCorporation.paidUpCapitalAfter, ``TransferToCorporation.paidUpCapitalAfter_le, ``TransferToCorporation.sharesTCP,
+            ``TransferToCorporation.Facts.eligibleProperty, ``TransferToCorporation.derivative_ineligible,
             ``TransferToCorporation.puc_single_class], uses := ["R8"] },
         { id := "R18", kind := .law, title := "Shares sold to a non-arm's length corporation", citation := "ITA 84.1(1), (2); 54 \"proceeds of disposition\" (k)"
           statement := "An individual resident in Canada who disposes of shares to a corporation not at arm's length, connected " ++

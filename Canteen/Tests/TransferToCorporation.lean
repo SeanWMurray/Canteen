@@ -84,4 +84,20 @@ example : (disposition { opco with kind := .inventory }).capitalAccount = .fact 
    "8. The taxpayer's cost of the note is $150,000.00. [ITA 85(1)(f)]",
    "9. The taxpayer's cost of the preferred shares is $50,000.00. [ITA 85(1)(g)]"]
 
+/-! ## (e.4), (i), (1.12), (2.1)(b) -/
+
+-- (e.4): the owner's luxury car (over the prescribed cost) to the owner's corporation: at the class's UCC, $80,000,
+-- whatever is agreed.
+example : electedAmount { truck with passengerVehicleOverLimit := true, nonArmsLength := true, agreed := 15000000 } = 8000000 := by decide
+-- To an arm's length corporation: the ordinary rules.
+example : electedAmount { truck with passengerVehicleOverLimit := true, agreed := 15000000 } = 15000000 := by decide
+-- (i): shares received for taxable Canadian property are such property for 59 months, not 60.
+example : sharesTCP opco true 59 = true ∧ sharesTCP opco true 60 = false := by decide
+-- (1.12): an eligible derivative cannot be rolled.
+example : rollover.holds { opco with eligibleDerivative := true } = false := by decide
+-- (2.1)(b): a later redemption deems $100,000 more of 84(3) dividends than without the grind: added back.
+def stepped : Facts := { opco with boot := [], preferred := [{ prefs with fairMarketValue := 100000000, paidUpCapitalIncrease := 100000000 }] }
+example : paidUpCapitalAfter stepped { prefs with fairMarketValue := 100000000, paidUpCapitalIncrease := 100000000 } 10000000 0 =
+    paidUpCapital stepped { prefs with fairMarketValue := 100000000, paidUpCapitalIncrease := 100000000 } + 10000000 := by decide
+
 end Canteen.Tests.TransferToCorporation

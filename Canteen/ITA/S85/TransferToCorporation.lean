@@ -5,7 +5,8 @@ import Canteen.ITA.S38.CapitalGains
 /-!
 # Subsections 85(1), (1.1) and (2.1): transfer of property to a corporation
 
-*Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-85-1-1.1-2.1.txt`):
+*Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-85-1-1.1-2.1.txt` and
+`statute/ITA-85-1-e.1-e.4-i-1.11-1.12-2.1-b.txt`):
 
 > (1) Where a taxpayer has, in a taxation year, disposed of any of the taxpayer's property that
 > was eligible property to a taxable Canadian corporation for consideration that includes shares
@@ -66,9 +67,9 @@ property's fair market value. Eligible property (85(1.1)), a taxable Canadian co
 joint election filed in time (85(6)) are facts; (e.2)'s benefit is a fact or a judgment call.
 Proportions are rounded down to the cent.
 
-Not encoded: (c.2) (cash-method farm inventory), (e.1) (ordering of depreciable properties),
-(e.4), (e.5) (passenger vehicles), (i) (taxable Canadian property), 85(1.11), (1.12) and (1.2);
-and 85(2.1)(b). Where section 84.1 applies (`SurplusStripping`), it displaces 85(2.1): use its
+(e.1)'s ordering of several depreciable properties of a class is the caller's (one disposition at a time); (e.4)'s
+prescribed amount is a fact (`passengerVehicleOverLimit`). Not encoded: (c.2) (cash-method farm inventory), (e.5)
+(passenger vehicle cost to the corporation), and 85(1.2). Where section 84.1 applies (`SurplusStripping`), it displaces 85(2.1): use its
 paid-up capital reduction instead of `pucReduction`.
 -/
 
@@ -127,12 +128,22 @@ structure Facts where
   benefit : Answer := .fact false
   /-- (e.2): the part of the excess so regarded, if not all of it. -/
   benefitPart : Option Cents := none
+  /-- (e.4): a passenger vehicle costing more than the prescribed amount, to a corporation not at arm's length. -/
+  passengerVehicleOverLimit : Bool := false
+  nonArmsLength : Bool := false
+  /-- 85(1.11): foreign resource property (or a partnership interest deriving value from it), not at arm's length, one
+  purpose being to increase a section 126 deduction; 85(1.12): an eligible derivative under 10.1(6). -/
+  foreignResourceCredit : Bool := false
+  eligibleDerivative : Bool := false
   deriving Repr, Inhabited
+
+/-- 85(1.1), (1.11), (1.12): eligible property. -/
+def Facts.eligibleProperty (f : Facts) : Bool := f.eligible && !f.foreignResourceCredit && !f.eligibleDerivative
 
 /-- Subsection 85(1). -/
 statute rollover (f : Facts) named "subsection 85(1)" cites "ITA 85(1)"
   applies where
-    | "eligible property" f.eligible
+    | "eligible property" f.eligibleProperty
         => "The property is eligible property (85(1.1))."
         else "The property is not eligible property (85(1.1))."
     | "taxable Canadian corporation" f.taxableCanadianCorporation
@@ -173,8 +184,15 @@ def excess (f : Facts) : Cents := f.fairMarketValue - max (considerationTotal f)
 def benefitAddition (f : Facts) : Cents :=
   if f.benefit.value && 0 < excess f then min (excess f) (f.benefitPart.getD (excess f)) else 0
 
-/-- (a): the taxpayer's proceeds and the corporation's cost. -/
-def electedAmount (f : Facts) : Cents := electedBeforeBenefit f + benefitAddition f
+/-- (e.4): a passenger vehicle over the limit to a non-arm's length corporation. -/
+def vehicleRule (f : Facts) : Bool :=
+  f.passengerVehicleOverLimit && f.nonArmsLength && match f.kind with | .depreciable _ => true | _ => false
+
+/-- (e.4): the class's undepreciated capital cost. -/
+def classUcc (f : Facts) : Cents := match f.kind with | .depreciable u => u | _ => 0
+
+/-- (a), (e.4): the taxpayer's proceeds and the corporation's cost (for 6(2), a vehicle's cost is its value). -/
+def electedAmount (f : Facts) : Cents := if vehicleRule f then classUcc f else electedBeforeBenefit f + benefitAddition f
 
 /-- The judgment calls the elected amount rests on: (e.2)'s, where there is an excess. -/
 def judgments (f : Facts) : List String := if 0 < excess f then f.benefit.judgments else []
@@ -212,6 +230,19 @@ def pucReduction (f : Facts) (s : ShareClass) : Cents :=
 
 /-- The class's paid-up capital increase after the reduction. -/
 def paidUpCapital (f : Facts) (s : ShareClass) : Cents := s.paidUpCapitalIncrease - pucReduction f s
+
+/-- 85(2.1)(b): the lesser of the dividends deemed by 84(3), (4) and (4.1) on the class beyond those that would have been
+deemed without (a), and the (a) reduction, is added back. -/
+def pucAddBack (f : Facts) (s : ShareClass) (deemed deemedWithoutReduction : Cents) : Cents :=
+  min (deemed - deemedWithoutReduction) (pucReduction f s)
+
+def paidUpCapitalAfter (f : Facts) (s : ShareClass) (deemed deemedWithoutReduction : Cents) : Cents :=
+  paidUpCapital f s + pucAddBack f s deemed deemedWithoutReduction
+
+/-- 85(1)(i): where the property was taxable Canadian property, the shares received are too, `months` whole months
+after (fewer than 60). -/
+def sharesTCP (f : Facts) (propertyWasTCP : Bool) (months : Nat) : Bool :=
+  rollover.holds f && propertyWasTCP && decide (months < 60)
 
 /-! ## Consequences -/
 
@@ -264,10 +295,12 @@ theorem elected_le_fairMarketValue (f : Facts) : electedBeforeBenefit f ≤ f.fa
 
 /-- (b): the elected amount is at least the boot (up to the property's value): taking back cash or
 a note over the cost realizes a gain. -/
-theorem boot_le_elected (f : Facts) (h : bootTotal f ≤ f.fairMarketValue) : bootTotal f ≤ electedAmount f := by
+theorem boot_le_elected (f : Facts) (h : bootTotal f ≤ f.fairMarketValue) (hv : vehicleRule f = false) :
+    bootTotal f ≤ electedAmount f := by
   have : bootTotal f ≤ electedBeforeBenefit f := by
     unfold electedBeforeBenefit
     exact Nat.le_min.mpr ⟨h, Nat.le_trans (Nat.le_max_left _ _) (Nat.le_max_right _ _)⟩
+  simp only [electedAmount, hv, Bool.false_eq_true, ite_false]
   exact Nat.le_trans this (Nat.le_add_right _ _)
 
 /-- **The rollover.** Electing at cost, with boot no more than the cost, on capital property worth
@@ -279,7 +312,8 @@ theorem at_cost_no_gain (f : Facts) (hk : f.kind = .capital) (ha : f.agreed = f.
   have he : electedBeforeBenefit f = f.costAmount := by
     simp only [electedBeforeBenefit, hf, ha, Nat.max_eq_right hb, Nat.max_self, Nat.min_eq_right hv]
   have hz : benefitAddition f = 0 := by simp [benefitAddition, hn]
-  simp [disposition, hr, electedAmount, he, hz, CapitalGains.Disposition.gain, CapitalGains.Disposition.excess,
+  have hv : vehicleRule f = false := by simp [vehicleRule, hk]
+  simp [disposition, hr, electedAmount, hv, he, hz, CapitalGains.Disposition.gain, CapitalGains.Disposition.excess,
     CapitalGains.Disposition.reserveLimit]
 
 /-- (e.2) raises the proceeds, but not the cost of the shares: the benefit is taxed and lost. -/
@@ -301,5 +335,24 @@ theorem puc_single_class (f : Facts) (s : ShareClass) (h : f.preferred ++ f.comm
   have ha : pucIncrease f = s.paidUpCapitalIncrease := by simp [pucIncrease, h]
   simp only [paidUpCapital, pucReduction, ha, Nat.pos_iff_ne_zero.mp hp, ite_false, Nat.mul_div_cancel _ hp]
   exact Nat.sub_sub_self hb
+
+/-- (e.4): a vehicle over the limit to a related corporation goes at the class's UCC. -/
+theorem vehicle_at_ucc (f : Facts) (h : vehicleRule f = true) : electedAmount f = classUcc f := by
+  simp [electedAmount, h]
+
+private theorem sub_add_min_le (i r x : Nat) (h : r ≤ i) : i - r + min x r ≤ i := by omega
+
+/-- 85(2.1)(b): never more paid-up capital than the increase. -/
+theorem paidUpCapitalAfter_le (f : Facts) (s : ShareClass) (d w : Cents) :
+    paidUpCapitalAfter f s d w ≤ s.paidUpCapitalIncrease := by
+  have hr : pucReduction f s ≤ s.paidUpCapitalIncrease := by
+    unfold pucReduction; split
+    · exact Nat.zero_le _
+    · exact Nat.div_le_of_le_mul (Nat.mul_le_mul_right _ (Nat.sub_le _ _))
+  exact sub_add_min_le _ _ _ hr
+
+/-- 85(1.12): an eligible derivative is not eligible property. -/
+theorem derivative_ineligible (f : Facts) (h : f.eligibleDerivative = true) : rollover.holds f = false := by
+  simp [rollover, Facts.eligibleProperty, h]
 
 end Canteen.ITA.TransferToCorporation

@@ -224,7 +224,7 @@ flowchart LR
 
 The elected amount is the transferor's proceeds and the corporation's cost; the preferred shares take the elected amount less any boot as their cost.
 
-**Lean:** [`Canteen.ITA.TransferToCorporation.rollover`](../../Canteen/ITA/S85/TransferToCorporation.lean#L132), [`Canteen.ITA.TransferToCorporation.electedAmount`](../../Canteen/ITA/S85/TransferToCorporation.lean#L176), [`Canteen.ITA.TransferToCorporation.preferredCost`](../../Canteen/ITA/S85/TransferToCorporation.lean#L188)
+**Lean:** [`Canteen.ITA.TransferToCorporation.rollover`](../../Canteen/ITA/S85/TransferToCorporation.lean#L143), [`Canteen.ITA.TransferToCorporation.electedAmount`](../../Canteen/ITA/S85/TransferToCorporation.lean#L194), [`Canteen.ITA.TransferToCorporation.preferredCost`](../../Canteen/ITA/S85/TransferToCorporation.lean#L206)
 
 ### L2. Shares sold to a non-arm's length corporation
 
