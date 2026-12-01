@@ -199,8 +199,10 @@ def splitOutAllowed (f : Facts) : Cents := min f.splitOut (PensionSplitting.spli
 
 def pensionTotal (f : Facts) : Cents := (f.pensions.map (·.amount)).sum
 
-/-- 60(e.1): enhanced CPP contributions, deducted in 3(c). -/
-def enhancedCpp (f : Facts) : Cents := ((employmentFacts f).map EmploymentCredits.enhancedDeduction).getD 0
+/-- 60(e), (e.1): CPP contributions on self-employed earnings (half the base, all the enhanced) and enhanced employee
+contributions, deducted in 3(c). -/
+def enhancedCpp (f : Facts) : Cents :=
+  ((employmentFacts f).map fun e => EmploymentCredits.enhancedDeduction e + EmploymentCredits.selfDeduction e).getD 0
 
 /-- 118(10) and 118.7: the employment, CPP and EI credits. -/
 def employmentCredits (f : Facts) : Cents := ((employmentFacts f).map EmploymentCredits.credits).getD 0

@@ -1,0 +1,9 @@
+Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), paragraph 60(e)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+60 There may be deducted in computing a taxpayer’s income for a taxation year such of the following amounts as are applicable
+
+60(e) the total of(i)1/2 of the lesser of(A)the total of all amounts each of which is an amount payable by the taxpayer in respect of self-employed earnings for the year as a contribution under subsection 10(1) of the Canada Pension Plan or as a like contribution under a provincial pension plan, as defined in section 3 of that Act, and(B)the maximum amount of such contributions payable by the taxpayer for the year under the plan, and(ii)the lesser of(A)the total of all amounts each of which is an amount payable by the taxpayer in respect of self-employed earnings for the year as a contribution under subsection 10(1.‍1) or (1.‍2) of the Canada Pension Plan or as a like contribution under a provincial pension plan, as defined in section 3 of that Act, and(B)the maximum amount of such contributions payable by the taxpayer for the year under the plan;

@@ -28,4 +28,15 @@ example : IndividualYear.employmentCredits employee = 20594 + 52930 := by decide
 -- Half of them count toward the basic minimum tax credit.
 example : MinimumTax.basicCredit employee - MinimumTax.basicCredit { employee with employment := none } = 36762 := by decide
 
+/-! ## 60(e), 118.7(c): self-employed earnings -/
+
+-- A self-employed consultant at the maximums: $6,712.20 base and $2,148 enhanced. Deducted: half the base and all the
+-- enhanced, $5,504.10; credited: the other half of the base, 14% of $3,356.10, $469.85.
+def consultant : Facts := { selfBase := 671220, selfEnhanced := 214800 }
+example : selfDeduction consultant = 550410 ∧ selfCreditBase consultant = 335610 ∧ contributionCredit consultant = 46985 := by decide
+-- Contributions beyond the maximums count for nothing more.
+example : selfDeduction { consultant with selfBase := 800000, selfEnhanced := 300000 } = 550410 := by decide
+-- In the year: the 60(e) deduction comes off income.
+example : IndividualYear.income { employee with employment := some consultant } = 2 * (6000000 - 550410) := by decide
+
 end Canteen.Tests.EmploymentCredits

@@ -733,12 +733,15 @@ def blueprint : Blueprint where
             "for in full, and a sole holder's cost rises by the whole dividend."
           lean := [``PaidUpCapitalIncrease.dividendPaid, ``PaidUpCapitalIncrease.dividend, ``PaidUpCapitalIncrease.costAddition,
             ``PaidUpCapitalIncrease.dividendPaid_le, ``PaidUpCapitalIncrease.paid_for, ``PaidUpCapitalIncrease.sole_holder] },
-        { id := "R55", kind := .law, title := "The employment, CPP and EI credits", citation := "ITA 118(10); 118.7; 60(e.1)"
+        { id := "R55", kind := .law, title := "The employment, CPP and EI credits", citation := "ITA 118(10); 118.7; 60(e), (e.1)"
           statement := "14% of the lesser of $1,471 (2025) and employment income; 14% of EI premiums and base CPP " ++
-            "contributions, each up to its maximum; the enhanced CPP contributions deducted from income. Proven: the " ++
-            "employment credit is at most 14% of the indexed amount, and nil without employment income."
+            "contributions, each up to its maximum; the enhanced CPP contributions deducted from income. On self-employed " ++
+            "earnings, half the base contributions and all the enhanced ones are deducted, and the other half credited. " ++
+            "Proven: the employment credit is at most 14% of the indexed amount, nil without employment income, the " ++
+            "self-employed base contributions split in half, and the deduction never more than the contributions."
           lean := [``EmploymentCredits.employmentCredit, ``EmploymentCredits.contributionCredit, ``EmploymentCredits.enhancedDeduction,
-            ``EmploymentCredits.employmentCredit_le, ``EmploymentCredits.no_employment] },
+            ``EmploymentCredits.employmentCredit_le, ``EmploymentCredits.no_employment, ``EmploymentCredits.selfDeduction,
+            ``EmploymentCredits.selfCreditBase, ``EmploymentCredits.self_split, ``EmploymentCredits.selfDeduction_le] },
         { id := "R56", kind := .law, title := "Indexing the dollar amounts", citation := "ITA 117.1(1) to (4)"
           statement := "Each specified amount is last year's (unrounded) amount increased by the change in the 12-month " ++
             "average CPI to September 30, rounded to a thousandth, and rounded to the dollar for use. The factors are " ++
