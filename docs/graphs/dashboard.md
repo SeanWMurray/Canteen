@@ -244,7 +244,7 @@ mindmap
       n164["`107(2): the rollover to a beneficiary`"]
       n165["`107(4.1): not after 75(2)`"]
     n166["`s. 110.1`"]
-      n167["`110.1(1)(a): a corporation's gifts`"]
+      n167["`110.1(1)(a), (c), (d): a corporation's gifts`"]
     n168["`s. 110.6`"]
       n169["`qualified small business corporation share`"]
       n170["`annual and cumulative gains limits`"]

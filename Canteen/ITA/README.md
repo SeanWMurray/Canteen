@@ -70,7 +70,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S56/Support.lean`: paragraphs 56(1)(b) and 60(b), and the 56.1(4) definitions
 - `S44_1/SmallBusinessRollover.lean`: six 44.1(1) definitions and subsection 44.1(2)
 - `S46/PersonalUse.lean`: subsections 46(1), (2), (3) and (5)
-- `S110_1/CorporateDonations.lean`: paragraph 110.1(1)(a)
+- `S110_1/CorporateDonations.lean`: paragraphs 110.1(1)(a), (c) and (d)
 - `S111/NonCapitalLoss.lean`: paragraph 111(1)(a), subsection 111(3), and the 111(8) definition "non-capital loss"
 - `S111/LossRestriction.lean`: subsections 111(4) to (5.5)
 - `S125/BusinessLimit.lean`: subsections 125(2), (3) and (5.1), paragraph 125(5)(b), and the 125(7) definition "adjusted aggregate investment income" (computed in `CorporateYear`)

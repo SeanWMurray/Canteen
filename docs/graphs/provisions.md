@@ -86,7 +86,7 @@ flowchart BT
   v77["84(2) a distribution on winding-up"]:::prov
   v78["44.1 the small business investment rollover"]:::prov
   v79["46 personal-use property, the $1,000 rule"]:::prov
-  v80["110.1(1)(a) a corporation's charitable gifts"]:::prov
+  v80["110.1(1)(a), (c), (d) a corporation's charitable, cultural and ecological gifts"]:::prov
   v81["125(2), (3), (5)(b), (5.1) the business limit, shared and ground"]:::prov
   v82["256(1), (2) associated corporations"]:::prov
   v83["67.1 meals and entertainment"]:::prov
