@@ -808,7 +808,7 @@ def blueprint : Blueprint where
             "when all the proceeds are reinvested."
           lean := [``SmallBusinessRollover.qualifying, ``SmallBusinessRollover.permittedDeferral, ``SmallBusinessRollover.acbReduction,
             ``SmallBusinessRollover.deferral_le, ``SmallBusinessRollover.full_reinvestment] },
-        { id := "R67", kind := .law, title := "Personal-use property: the $1,000 rule", citation := "ITA 46(1), (2), (3), (5)"
+        { id := "R67", kind := .law, title := "Personal-use property: the $1,000 rule", citation := "ITA 46(1)-(5)"
           statement := "On a disposition of personal-use property, its cost and the proceeds are each at least $1,000 (a part " ++
             "takes its share of the $1,000), and properties ordinarily sold as a set, sold piecemeal to one buyer or group, " ++
             "are one property; not for excluded property given to a charity. A gain or loss on a share or interest is what it " ++
