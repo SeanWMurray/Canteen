@@ -139,6 +139,7 @@ import Canteen.ITA.S80.DebtForgiveness
 import Canteen.ITA.S61.DebtForgivenessRelief
 import Canteen.ITA.S80.ForgivenAmountTransfers
 import Canteen.ITA.S80.DeemedSettlements
+import Canteen.ITA.S88.BumpDenial
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1601,6 +1602,21 @@ def blueprint : Blueprint where
             ``DeemedSettlements.statuteBarred, ``DeemedSettlements.LaterPayment.b, ``DeemedSettlements.LaterPayment.deduction,
             ``DeemedSettlements.eighty_percent, ``DeemedSettlements.never_specified, ``DeemedSettlements.parking_forgiven,
             ``DeemedSettlements.later_le], uses := ["R137"] },
+        { id := "R141", kind := .law, title := "The bump denial", citation := "ITA 88(1)(c)(iii)-(vi), (c.2)-(c.9)"
+          statement := "On a winding-up after an acquisition of control, the subsidiary's property cannot be bumped if it is " ++
+            "depreciable, distributed in a butterfly, acquired from non-arm's length persons in the series, or if, as part " ++
+            "of the series, any distributed property (or property more than 10% of whose value comes from it, or whose " ++
+            "value is primarily determined by it, other than money and specified consideration) goes to a former 10% " ++
+            "shareholder of the subsidiary (alone, as a group, or through a corporation) who is not related to the parent. " ++
+            "Proven: depreciable property is never bumped, no denial without an acquisition of control in the series, " ++
+            "property going only to related persons is not denied, money is never substituted property, and voting " ++
+            "shares are never a specified class."
+          lean := [``BumpDenial.ShareClass.specified, ``BumpDenial.specifiedShareholder, ``BumpDenial.Person.specified,
+            ``BumpDenial.Acquirer.taints, ``BumpDenial.SpecifiedKind.qualifies, ``BumpDenial.specifiedSubsidiary,
+            ``BumpDenial.Acquisition.isSpecifiedProperty, ``BumpDenial.Acquisition.substituted, ``BumpDenial.denied,
+            ``BumpDenial.ineligible, ``BumpDenial.eligible, ``BumpDenial.toWindingUp, ``BumpDenial.depreciable_ineligible,
+            ``BumpDenial.no_control_no_denial, ``BumpDenial.specified_persons_ok, ``BumpDenial.money_not_substituted,
+            ``BumpDenial.voting_not_specified], uses := ["R32"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

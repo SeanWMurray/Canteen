@@ -41,7 +41,7 @@ Whether each property is eligible for the bump (a capital property held since th
 acquired control, not ineligible under (c)(iii) to (vi)) is a fact, as are the amounts the parent
 designates; designations are capped by (d)(ii) for each property and then by (d)(iii) in the order
 given. The prescribed amount C is nil. Not encoded: resource properties and partnership interests
-((a)(i), (a.2), (c)(i), (d)(ii.1)), section 80, (a.1), (a.3), (c.2) to (c.9), (d.1) to (e.8).
+((a)(i), (a.2), (c)(i), (d)(ii.1)), section 80, (a.1), (a.3), (d.1) to (e.8). Ineligible property ((c)(iii) to (vi), (c.2) to (c.9)) is decided in `BumpDenial`.
 -/
 
 namespace Canteen.ITA.WindingUp

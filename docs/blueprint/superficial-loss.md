@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 180 statements:** 161 proven, 16 encoded, 3 not formalized.
+**Status of the 181 statements:** 162 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -180,16 +180,17 @@ graph TD
   n167["R138 · Relief from the debt forgiveness inclusion"]:::proven
   n168["R139 · The deferred gain on surrender, and transferring a forgiven amount"]:::proven
   n169["R140 · Deemed settlements of debts"]:::proven
-  n170["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n171["R87 · The student loan interest credit"]:::proven
-  n172["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n173["R35 · An individual's year, to taxable income and tax"]:::proven
-  n174["R48 · The minimum tax"]:::proven
-  n175["R11 · The principal residence exemption"]:::proven
-  n176["R2 · Cost of the substituted property"]:::proven
-  n177["N1 · Inputs decided by other provisions"]:::notFormalized
-  n178["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n179["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n170["R141 · The bump denial"]:::proven
+  n171["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n172["R87 · The student loan interest credit"]:::proven
+  n173["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n174["R35 · An individual's year, to taxable income and tax"]:::proven
+  n175["R48 · The minimum tax"]:::proven
+  n176["R11 · The principal residence exemption"]:::proven
+  n177["R2 · Cost of the substituted property"]:::proven
+  n178["N1 · Inputs decided by other provisions"]:::notFormalized
+  n179["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n180["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -363,59 +364,60 @@ graph TD
   n166 --> n167
   n166 --> n168
   n166 --> n169
-  n44 --> n170
-  n45 --> n170
-  n57 --> n170
-  n60 --> n170
-  n77 --> n170
-  n78 --> n170
-  n80 --> n170
-  n101 --> n170
-  n102 --> n170
-  n103 --> n170
-  n44 --> n173
-  n45 --> n173
-  n53 --> n173
-  n55 --> n173
-  n56 --> n173
-  n58 --> n173
-  n73 --> n173
-  n74 --> n173
-  n75 --> n173
-  n76 --> n173
-  n81 --> n173
-  n82 --> n173
-  n83 --> n173
-  n84 --> n173
-  n85 --> n173
-  n87 --> n173
-  n88 --> n173
-  n89 --> n173
-  n90 --> n173
-  n91 --> n173
-  n92 --> n173
-  n93 --> n173
-  n94 --> n173
-  n97 --> n173
-  n100 --> n173
-  n171 --> n173
-  n172 --> n173
+  n66 --> n170
+  n44 --> n171
+  n45 --> n171
+  n57 --> n171
+  n60 --> n171
+  n77 --> n171
+  n78 --> n171
+  n80 --> n171
+  n101 --> n171
+  n102 --> n171
+  n103 --> n171
+  n44 --> n174
+  n45 --> n174
+  n53 --> n174
+  n55 --> n174
+  n56 --> n174
+  n58 --> n174
+  n73 --> n174
+  n74 --> n174
+  n75 --> n174
+  n76 --> n174
+  n81 --> n174
+  n82 --> n174
+  n83 --> n174
+  n84 --> n174
+  n85 --> n174
+  n87 --> n174
+  n88 --> n174
+  n89 --> n174
+  n90 --> n174
+  n91 --> n174
+  n92 --> n174
+  n93 --> n174
+  n94 --> n174
+  n97 --> n174
+  n100 --> n174
+  n172 --> n174
   n173 --> n174
-  n44 --> n175
-  n50 --> n175
-  n11 --> n176
-  n1 --> n177
-  n5 --> n177
-  n6 --> n177
-  n8 --> n177
-  n37 --> n177
-  n176 --> n177
-  n38 --> n177
-  n30 --> n178
-  n32 --> n179
-  n34 --> n179
-  n39 --> n179
-  n42 --> n179
+  n174 --> n175
+  n44 --> n176
+  n50 --> n176
+  n11 --> n177
+  n1 --> n178
+  n5 --> n178
+  n6 --> n178
+  n8 --> n178
+  n37 --> n178
+  n177 --> n178
+  n38 --> n178
+  n30 --> n179
+  n32 --> n180
+  n34 --> n180
+  n39 --> n180
+  n42 --> n180
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -602,16 +604,17 @@ graph TD
   n167["R138"]:::proven
   n168["R139"]:::proven
   n169["R140"]:::proven
-  n170["R70"]:::proven
-  n171["R87"]:::proven
-  n172["R94"]:::proven
-  n173["R35"]:::proven
-  n174["R48"]:::proven
-  n175["R11"]:::proven
-  n176["R2"]:::proven
-  n177["N1"]:::notFormalized
-  n178["N2"]:::notFormalized
-  n179["N4"]:::notFormalized
+  n170["R141"]:::proven
+  n171["R70"]:::proven
+  n172["R87"]:::proven
+  n173["R94"]:::proven
+  n174["R35"]:::proven
+  n175["R48"]:::proven
+  n176["R11"]:::proven
+  n177["R2"]:::proven
+  n178["N1"]:::notFormalized
+  n179["N2"]:::notFormalized
+  n180["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -865,68 +868,69 @@ graph TD
   n166 -.-> n167
   n166 --> n168
   n166 --> n169
-  n44 --> n170
-  n57 --> n170
-  n45 --> n170
-  n101 --> n170
-  n102 --> n170
-  n103 --> n170
-  n78 --> n170
-  n77 --> n170
-  n80 --> n170
-  n60 -.-> n170
-  n93 --> n173
-  n55 --> n173
-  n94 --> n173
-  n81 --> n173
-  n91 --> n173
-  n84 --> n173
-  n58 --> n173
-  n87 --> n173
-  n97 --> n173
-  n172 --> n173
-  n44 --> n173
-  n73 --> n173
-  n56 --> n173
-  n100 --> n173
-  n92 --> n173
-  n85 --> n173
-  n53 --> n173
-  n45 --> n173
-  n89 --> n173
-  n90 --> n173
-  n171 --> n173
-  n82 --> n173
-  n74 --> n173
-  n83 --> n173
-  n76 --> n173
-  n75 --> n173
-  n88 -.-> n173
+  n66 -.-> n170
+  n44 --> n171
+  n57 --> n171
+  n45 --> n171
+  n101 --> n171
+  n102 --> n171
+  n103 --> n171
+  n78 --> n171
+  n77 --> n171
+  n80 --> n171
+  n60 -.-> n171
+  n93 --> n174
   n55 --> n174
-  n173 --> n174
+  n94 --> n174
   n81 --> n174
   n91 --> n174
   n84 --> n174
   n58 --> n174
   n87 --> n174
+  n97 --> n174
+  n173 --> n174
+  n44 --> n174
   n73 --> n174
-  n45 --> n174
+  n56 --> n174
   n100 --> n174
-  n44 -.-> n175
-  n50 -.-> n175
-  n11 -.-> n176
-  n1 -.-> n177
-  n5 -.-> n177
-  n6 -.-> n177
-  n8 -.-> n177
-  n37 -.-> n177
-  n176 -.-> n177
-  n38 -.-> n177
-  n30 -.-> n178
-  n32 -.-> n179
-  n34 -.-> n179
-  n39 -.-> n179
-  n42 -.-> n179
+  n92 --> n174
+  n85 --> n174
+  n53 --> n174
+  n45 --> n174
+  n89 --> n174
+  n90 --> n174
+  n172 --> n174
+  n82 --> n174
+  n74 --> n174
+  n83 --> n174
+  n76 --> n174
+  n75 --> n174
+  n88 -.-> n174
+  n55 --> n175
+  n174 --> n175
+  n81 --> n175
+  n91 --> n175
+  n84 --> n175
+  n58 --> n175
+  n87 --> n175
+  n73 --> n175
+  n45 --> n175
+  n100 --> n175
+  n44 -.-> n176
+  n50 -.-> n176
+  n11 -.-> n177
+  n1 -.-> n178
+  n5 -.-> n178
+  n6 -.-> n178
+  n8 -.-> n178
+  n37 -.-> n178
+  n177 -.-> n178
+  n38 -.-> n178
+  n30 -.-> n179
+  n32 -.-> n180
+  n34 -.-> n180
+  n39 -.-> n180
+  n42 -.-> n180
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2305,6 +2309,14 @@ Where shares or an interest whose cost was reduced by forgiven amounts are surre
 A debt between corporations that amalgamate, or between a parent and a subsidiary wound into it (on election), is settled at the holder's cost; a debt bought by a non-arm's length person (or one with a 25% interest) for less than 80% of its principal is settled at that price; a debt to an unrelated creditor that becomes statute-barred is settled for nothing; and half of a later payment beyond what was left unforgiven is deducted. Proven: a debt bought at 80% or more, or never held at arm's length, is not settled by parking; the forgiven amount on parking is the principal less the price; and the later deduction is at most half the payment.
 
 **Lean:** [`Canteen.ITA.DeemedSettlements.significantInterest`](../../Canteen/ITA/S80/DeemedSettlements.lean#L35), [`Canteen.ITA.DeemedSettlements.deemedPayment`](../../Canteen/ITA/S80/DeemedSettlements.lean#L39), [`Canteen.ITA.DeemedSettlements.onAmalgamation`](../../Canteen/ITA/S80/DeemedSettlements.lean#L43), [`Canteen.ITA.DeemedSettlements.onWindingUp`](../../Canteen/ITA/S80/DeemedSettlements.lean#L47), [`Canteen.ITA.DeemedSettlements.preferredOnWindingUp`](../../Canteen/ITA/S80/DeemedSettlements.lean#L52), [`Canteen.ITA.DeemedSettlements.Holding.specified`](../../Canteen/ITA/S80/DeemedSettlements.lean#L72), [`Canteen.ITA.DeemedSettlements.Holding.parked`](../../Canteen/ITA/S80/DeemedSettlements.lean#L75), [`Canteen.ITA.DeemedSettlements.Holding.settles`](../../Canteen/ITA/S80/DeemedSettlements.lean#L78), [`Canteen.ITA.DeemedSettlements.Holding.settlement`](../../Canteen/ITA/S80/DeemedSettlements.lean#L81), [`Canteen.ITA.DeemedSettlements.statuteBarred`](../../Canteen/ITA/S80/DeemedSettlements.lean#L85), [`Canteen.ITA.DeemedSettlements.LaterPayment.b`](../../Canteen/ITA/S80/DeemedSettlements.lean#L103), [`Canteen.ITA.DeemedSettlements.LaterPayment.deduction`](../../Canteen/ITA/S80/DeemedSettlements.lean#L106), [`Canteen.ITA.DeemedSettlements.eighty_percent`](../../Canteen/ITA/S80/DeemedSettlements.lean#L111), [`Canteen.ITA.DeemedSettlements.never_specified`](../../Canteen/ITA/S80/DeemedSettlements.lean#L115), [`Canteen.ITA.DeemedSettlements.parking_forgiven`](../../Canteen/ITA/S80/DeemedSettlements.lean#L120), [`Canteen.ITA.DeemedSettlements.later_le`](../../Canteen/ITA/S80/DeemedSettlements.lean#L126)
+
+### R141. The bump denial
+
+**Status:** proven · **Citation:** ITA 88(1)(c)(iii)-(vi), (c.2)-(c.9) · **Uses:** R32
+
+On a winding-up after an acquisition of control, the subsidiary's property cannot be bumped if it is depreciable, distributed in a butterfly, acquired from non-arm's length persons in the series, or if, as part of the series, any distributed property (or property more than 10% of whose value comes from it, or whose value is primarily determined by it, other than money and specified consideration) goes to a former 10% shareholder of the subsidiary (alone, as a group, or through a corporation) who is not related to the parent. Proven: depreciable property is never bumped, no denial without an acquisition of control in the series, property going only to related persons is not denied, money is never substituted property, and voting shares are never a specified class.
+
+**Lean:** [`Canteen.ITA.BumpDenial.ShareClass.specified`](../../Canteen/ITA/S88/BumpDenial.lean#L57), [`Canteen.ITA.BumpDenial.specifiedShareholder`](../../Canteen/ITA/S88/BumpDenial.lean#L67), [`Canteen.ITA.BumpDenial.Person.specified`](../../Canteen/ITA/S88/BumpDenial.lean#L83), [`Canteen.ITA.BumpDenial.Acquirer.taints`](../../Canteen/ITA/S88/BumpDenial.lean#L97), [`Canteen.ITA.BumpDenial.SpecifiedKind.qualifies`](../../Canteen/ITA/S88/BumpDenial.lean#L123), [`Canteen.ITA.BumpDenial.specifiedSubsidiary`](../../Canteen/ITA/S88/BumpDenial.lean#L128), [`Canteen.ITA.BumpDenial.Acquisition.isSpecifiedProperty`](../../Canteen/ITA/S88/BumpDenial.lean#L153), [`Canteen.ITA.BumpDenial.Acquisition.substituted`](../../Canteen/ITA/S88/BumpDenial.lean#L155), [`Canteen.ITA.BumpDenial.denied`](../../Canteen/ITA/S88/BumpDenial.lean#L181), [`Canteen.ITA.BumpDenial.ineligible`](../../Canteen/ITA/S88/BumpDenial.lean#L184), [`Canteen.ITA.BumpDenial.eligible`](../../Canteen/ITA/S88/BumpDenial.lean#L187), [`Canteen.ITA.BumpDenial.toWindingUp`](../../Canteen/ITA/S88/BumpDenial.lean#L190), [`Canteen.ITA.BumpDenial.depreciable_ineligible`](../../Canteen/ITA/S88/BumpDenial.lean#L195), [`Canteen.ITA.BumpDenial.no_control_no_denial`](../../Canteen/ITA/S88/BumpDenial.lean#L199), [`Canteen.ITA.BumpDenial.specified_persons_ok`](../../Canteen/ITA/S88/BumpDenial.lean#L202), [`Canteen.ITA.BumpDenial.money_not_substituted`](../../Canteen/ITA/S88/BumpDenial.lean#L213), [`Canteen.ITA.BumpDenial.voting_not_specified`](../../Canteen/ITA/S88/BumpDenial.lean#L217)
 
 ### R70. A corporation's year, to taxable income and tax
 
