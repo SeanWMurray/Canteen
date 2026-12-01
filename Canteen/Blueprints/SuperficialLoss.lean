@@ -153,6 +153,7 @@ import Canteen.ITA.S12.Inducements
 import Canteen.ITA.S13.DepreciableLossTransfer
 import Canteen.ITA.S18.PersonalServicesExpenses
 import Canteen.ITA.S69.ShelteredDisposition
+import Canteen.ITA.S129.DividendRefundRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1773,6 +1774,18 @@ def blueprint : Blueprint where
             "later disposition within three years the proceeds stand."
           lean := [``ShelteredDisposition.withinThreeYears, ``ShelteredDisposition.applies, ``ShelteredDisposition.deemedProceeds,
             ``ShelteredDisposition.amalgamationProceeds, ``ShelteredDisposition.deemed_ge, ``ShelteredDisposition.late] },
+        { id := "R155", kind := .law, title := "Conditions on the dividend refund, and associated corporations' payments", citation := "ITA 129(1)-(1.2), (4.1), (4.2), (6)"
+          statement := "The dividend refund is made only on a return filed within three years, for dividends paid while private, " ++
+            "not counting dividends to a bankrupt controlling corporation or on shares acquired mainly to get a refund; " ++
+            "losses claimed against Part IV tax come off the non-eligible part first; and interest or rent an associated " ++
+            "corporation deducts against its active business income is the recipient's active business income, not " ++
+            "investment income. Proven: no refund on a late return, a refund-purpose dividend does not count, losses " ++
+            "within the non-eligible tax leave the eligible part whole, and the associated payment splits exactly."
+          lean := [``DividendRefundRules.Paid.counts, ``DividendRefundRules.counted, ``DividendRefundRules.refund,
+            ``DividendRefundRules.eligiblePartIV, ``DividendRefundRules.AssociatedPayment.activeIncome,
+            ``DividendRefundRules.AssociatedPayment.propertyIncome, ``DividendRefundRules.late_nil,
+            ``DividendRefundRules.purpose_excluded, ``DividendRefundRules.losses_absorbed, ``DividendRefundRules.split],
+          uses := ["R45"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

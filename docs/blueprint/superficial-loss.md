@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 194 statements:** 175 proven, 16 encoded, 3 not formalized.
+**Status of the 195 statements:** 176 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -194,16 +194,17 @@ graph TD
   n181["R152 · Terminal losses on transfers to affiliates"]:::proven
   n182["R153 · The expenses of a personal services business"]:::proven
   n183["R154 · Dispositions below value to use another's deductions"]:::proven
-  n184["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n185["R87 · The student loan interest credit"]:::proven
-  n186["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n187["R35 · An individual's year, to taxable income and tax"]:::proven
-  n188["R48 · The minimum tax"]:::proven
-  n189["R11 · The principal residence exemption"]:::proven
-  n190["R2 · Cost of the substituted property"]:::proven
-  n191["N1 · Inputs decided by other provisions"]:::notFormalized
-  n192["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n193["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n184["R155 · Conditions on the dividend refund, and associated corporations' payments"]:::proven
+  n185["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n186["R87 · The student loan interest credit"]:::proven
+  n187["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n188["R35 · An individual's year, to taxable income and tax"]:::proven
+  n189["R48 · The minimum tax"]:::proven
+  n190["R11 · The principal residence exemption"]:::proven
+  n191["R2 · Cost of the substituted property"]:::proven
+  n192["N1 · Inputs decided by other provisions"]:::notFormalized
+  n193["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n194["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -379,59 +380,60 @@ graph TD
   n166 --> n169
   n66 --> n170
   n165 --> n182
-  n44 --> n184
-  n45 --> n184
-  n57 --> n184
-  n60 --> n184
-  n77 --> n184
   n78 --> n184
-  n80 --> n184
-  n101 --> n184
-  n102 --> n184
-  n103 --> n184
-  n44 --> n187
-  n45 --> n187
-  n53 --> n187
-  n55 --> n187
-  n56 --> n187
-  n58 --> n187
-  n73 --> n187
-  n74 --> n187
-  n75 --> n187
-  n76 --> n187
-  n81 --> n187
-  n82 --> n187
-  n83 --> n187
-  n84 --> n187
-  n85 --> n187
-  n87 --> n187
-  n88 --> n187
-  n89 --> n187
-  n90 --> n187
-  n91 --> n187
-  n92 --> n187
-  n93 --> n187
-  n94 --> n187
-  n97 --> n187
-  n100 --> n187
-  n185 --> n187
-  n186 --> n187
+  n44 --> n185
+  n45 --> n185
+  n57 --> n185
+  n60 --> n185
+  n77 --> n185
+  n78 --> n185
+  n80 --> n185
+  n101 --> n185
+  n102 --> n185
+  n103 --> n185
+  n44 --> n188
+  n45 --> n188
+  n53 --> n188
+  n55 --> n188
+  n56 --> n188
+  n58 --> n188
+  n73 --> n188
+  n74 --> n188
+  n75 --> n188
+  n76 --> n188
+  n81 --> n188
+  n82 --> n188
+  n83 --> n188
+  n84 --> n188
+  n85 --> n188
+  n87 --> n188
+  n88 --> n188
+  n89 --> n188
+  n90 --> n188
+  n91 --> n188
+  n92 --> n188
+  n93 --> n188
+  n94 --> n188
+  n97 --> n188
+  n100 --> n188
+  n186 --> n188
   n187 --> n188
-  n44 --> n189
-  n50 --> n189
-  n11 --> n190
-  n1 --> n191
-  n5 --> n191
-  n6 --> n191
-  n8 --> n191
-  n37 --> n191
-  n190 --> n191
-  n38 --> n191
-  n30 --> n192
-  n32 --> n193
-  n34 --> n193
-  n39 --> n193
-  n42 --> n193
+  n188 --> n189
+  n44 --> n190
+  n50 --> n190
+  n11 --> n191
+  n1 --> n192
+  n5 --> n192
+  n6 --> n192
+  n8 --> n192
+  n37 --> n192
+  n191 --> n192
+  n38 --> n192
+  n30 --> n193
+  n32 --> n194
+  n34 --> n194
+  n39 --> n194
+  n42 --> n194
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -632,16 +634,17 @@ graph TD
   n181["R152"]:::proven
   n182["R153"]:::proven
   n183["R154"]:::proven
-  n184["R70"]:::proven
-  n185["R87"]:::proven
-  n186["R94"]:::proven
-  n187["R35"]:::proven
-  n188["R48"]:::proven
-  n189["R11"]:::proven
-  n190["R2"]:::proven
-  n191["N1"]:::notFormalized
-  n192["N2"]:::notFormalized
-  n193["N4"]:::notFormalized
+  n184["R155"]:::proven
+  n185["R70"]:::proven
+  n186["R87"]:::proven
+  n187["R94"]:::proven
+  n188["R35"]:::proven
+  n189["R48"]:::proven
+  n190["R11"]:::proven
+  n191["R2"]:::proven
+  n192["N1"]:::notFormalized
+  n193["N2"]:::notFormalized
+  n194["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -897,68 +900,69 @@ graph TD
   n166 --> n169
   n66 -.-> n170
   n165 -.-> n182
-  n44 --> n184
-  n57 --> n184
-  n45 --> n184
-  n101 --> n184
-  n102 --> n184
-  n103 --> n184
-  n78 --> n184
-  n77 --> n184
-  n80 --> n184
-  n60 -.-> n184
-  n93 --> n187
-  n55 --> n187
-  n94 --> n187
-  n81 --> n187
-  n91 --> n187
-  n84 --> n187
-  n58 --> n187
-  n87 --> n187
-  n97 --> n187
-  n186 --> n187
-  n44 --> n187
-  n73 --> n187
-  n56 --> n187
-  n100 --> n187
-  n92 --> n187
-  n85 --> n187
-  n53 --> n187
-  n45 --> n187
-  n89 --> n187
-  n90 --> n187
-  n185 --> n187
-  n82 --> n187
-  n74 --> n187
-  n83 --> n187
-  n76 --> n187
-  n75 --> n187
-  n88 -.-> n187
+  n78 -.-> n184
+  n44 --> n185
+  n57 --> n185
+  n45 --> n185
+  n101 --> n185
+  n102 --> n185
+  n103 --> n185
+  n78 --> n185
+  n77 --> n185
+  n80 --> n185
+  n60 -.-> n185
+  n93 --> n188
   n55 --> n188
-  n187 --> n188
+  n94 --> n188
   n81 --> n188
   n91 --> n188
   n84 --> n188
   n58 --> n188
   n87 --> n188
+  n97 --> n188
+  n187 --> n188
+  n44 --> n188
   n73 --> n188
-  n45 --> n188
+  n56 --> n188
   n100 --> n188
-  n44 -.-> n189
-  n50 -.-> n189
-  n11 -.-> n190
-  n1 -.-> n191
-  n5 -.-> n191
-  n6 -.-> n191
-  n8 -.-> n191
-  n37 -.-> n191
-  n190 -.-> n191
-  n38 -.-> n191
-  n30 -.-> n192
-  n32 -.-> n193
-  n34 -.-> n193
-  n39 -.-> n193
-  n42 -.-> n193
+  n92 --> n188
+  n85 --> n188
+  n53 --> n188
+  n45 --> n188
+  n89 --> n188
+  n90 --> n188
+  n186 --> n188
+  n82 --> n188
+  n74 --> n188
+  n83 --> n188
+  n76 --> n188
+  n75 --> n188
+  n88 -.-> n188
+  n55 --> n189
+  n188 --> n189
+  n81 --> n189
+  n91 --> n189
+  n84 --> n189
+  n58 --> n189
+  n87 --> n189
+  n73 --> n189
+  n45 --> n189
+  n100 --> n189
+  n44 -.-> n190
+  n50 -.-> n190
+  n11 -.-> n191
+  n1 -.-> n192
+  n5 -.-> n192
+  n6 -.-> n192
+  n8 -.-> n192
+  n37 -.-> n192
+  n191 -.-> n192
+  n38 -.-> n192
+  n30 -.-> n193
+  n32 -.-> n194
+  n34 -.-> n194
+  n39 -.-> n194
+  n42 -.-> n194
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2449,6 +2453,14 @@ A corporation carrying on a personal services business deducts only the incorpor
 Property disposed of below value in a series one of whose main purposes is to use an unaffiliated person's deductions or exemption on a later disposition within three years is deemed disposed of at value; on an amalgamation, property is tested at its cost amount. Proven: the rule only raises proceeds, and without a later disposition within three years the proceeds stand.
 
 **Lean:** [`Canteen.ITA.ShelteredDisposition.withinThreeYears`](../../Canteen/ITA/S69/ShelteredDisposition.lean#L36), [`Canteen.ITA.ShelteredDisposition.applies`](../../Canteen/ITA/S69/ShelteredDisposition.lean#L39), [`Canteen.ITA.ShelteredDisposition.deemedProceeds`](../../Canteen/ITA/S69/ShelteredDisposition.lean#L42), [`Canteen.ITA.ShelteredDisposition.amalgamationProceeds`](../../Canteen/ITA/S69/ShelteredDisposition.lean#L45), [`Canteen.ITA.ShelteredDisposition.deemed_ge`](../../Canteen/ITA/S69/ShelteredDisposition.lean#L55), [`Canteen.ITA.ShelteredDisposition.late`](../../Canteen/ITA/S69/ShelteredDisposition.lean#L63)
+
+### R155. Conditions on the dividend refund, and associated corporations' payments
+
+**Status:** proven · **Citation:** ITA 129(1)-(1.2), (4.1), (4.2), (6) · **Uses:** R45
+
+The dividend refund is made only on a return filed within three years, for dividends paid while private, not counting dividends to a bankrupt controlling corporation or on shares acquired mainly to get a refund; losses claimed against Part IV tax come off the non-eligible part first; and interest or rent an associated corporation deducts against its active business income is the recipient's active business income, not investment income. Proven: no refund on a late return, a refund-purpose dividend does not count, losses within the non-eligible tax leave the eligible part whole, and the associated payment splits exactly.
+
+**Lean:** [`Canteen.ITA.DividendRefundRules.Paid.counts`](../../Canteen/ITA/S129/DividendRefundRules.lean#L43), [`Canteen.ITA.DividendRefundRules.counted`](../../Canteen/ITA/S129/DividendRefundRules.lean#L46), [`Canteen.ITA.DividendRefundRules.refund`](../../Canteen/ITA/S129/DividendRefundRules.lean#L50), [`Canteen.ITA.DividendRefundRules.eligiblePartIV`](../../Canteen/ITA/S129/DividendRefundRules.lean#L53), [`Canteen.ITA.DividendRefundRules.AssociatedPayment.activeIncome`](../../Canteen/ITA/S129/DividendRefundRules.lean#L65), [`Canteen.ITA.DividendRefundRules.AssociatedPayment.propertyIncome`](../../Canteen/ITA/S129/DividendRefundRules.lean#L68), [`Canteen.ITA.DividendRefundRules.late_nil`](../../Canteen/ITA/S129/DividendRefundRules.lean#L78), [`Canteen.ITA.DividendRefundRules.purpose_excluded`](../../Canteen/ITA/S129/DividendRefundRules.lean#L81), [`Canteen.ITA.DividendRefundRules.losses_absorbed`](../../Canteen/ITA/S129/DividendRefundRules.lean#L84), [`Canteen.ITA.DividendRefundRules.split`](../../Canteen/ITA/S129/DividendRefundRules.lean#L88)
 
 ### R70. A corporation's year, to taxable income and tax
 

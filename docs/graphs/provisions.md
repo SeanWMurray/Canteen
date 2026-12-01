@@ -168,8 +168,9 @@ flowchart BT
   v159["13(21.2) terminal losses on transfers to affiliates"]:::prov
   v160["18(1)(p) personal services business expenses"]:::prov
   v161["69(11)-(13) dispositions below value to use another's deductions"]:::prov
-  v162["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v163["50(2) bad personal-use debts"]:::prov
+  v162["129(1)-(1.2), (4.1), (4.2), (6) dividend refund conditions, associated payments"]:::prov
+  v163["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v164["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -281,13 +282,13 @@ flowchart BT
   v144 --> v146
   v144 --> v147
   v41 --> v148
-  v19 --> v162
-  v20 --> v162
-  v32 --> v162
-  v80 --> v162
-  v71 --> v162
-  v81 --> v162
-  v73 --> v162
-  v35 --> v162
+  v19 --> v163
+  v20 --> v163
+  v32 --> v163
+  v80 --> v163
+  v71 --> v163
+  v81 --> v163
+  v73 --> v163
+  v35 --> v163
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
