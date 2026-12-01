@@ -54,7 +54,7 @@ year's 110.6(2) deduction, as the prescribed form computes it.
 
 The share test itself, with (d) to (f), is in `QualifiedShares`. Not encoded: the definitions of family farm or fishing
 corporation and partnership (facts), 110.6(1.3)(c) (property acquired before June 18, 1987), the
-2024 additional deduction (110.6(2.2), (2.3)), 110.6(7) to (11) (denials), and the alternative
+2024 additional deduction (110.6(2.2), (2.3)), 110.6(7) to (11) (denials, in `DeductionDenials`), and the alternative
 minimum tax.
 -/
 

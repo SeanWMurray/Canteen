@@ -174,8 +174,9 @@ flowchart BT
   v165["88(1)(d.1)-(d.3) when control was last acquired"]:::prov
   v166["89(4)-(6) additions to the general rate income pool"]:::prov
   v167["110.6(1) qualified small business corporation shares"]:::prov
-  v168["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v169["50(2) bad personal-use debts"]:::prov
+  v168["110.6(6)-(11) capital gains deduction denials"]:::prov
+  v169["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v170["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -287,13 +288,13 @@ flowchart BT
   v144 --> v146
   v144 --> v147
   v41 --> v148
-  v19 --> v168
-  v20 --> v168
-  v32 --> v168
-  v80 --> v168
-  v71 --> v168
-  v81 --> v168
-  v73 --> v168
-  v35 --> v168
+  v19 --> v169
+  v20 --> v169
+  v32 --> v169
+  v80 --> v169
+  v71 --> v169
+  v81 --> v169
+  v73 --> v169
+  v35 --> v169
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

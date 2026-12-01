@@ -159,6 +159,7 @@ import Canteen.ITA.S187.PartIV1
 import Canteen.ITA.S88.ControlTime
 import Canteen.ITA.S89.GripAdditions
 import Canteen.ITA.S110_6.QualifiedShares
+import Canteen.ITA.S110_6.DeductionDenials
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1832,6 +1833,14 @@ def blueprint : Blueprint where
             "corporation, or held by a stranger within the 24 months, never qualifies."
           lean := [``QualifiedShares.Corp.total, ``QualifiedShares.sbc, ``QualifiedShares.qualifying, ``QualifiedShares.meets,
             ``QualifiedShares.assetTest, ``QualifiedShares.qualifies, ``QualifiedShares.needs_sbc, ``QualifiedShares.needs_related] },
+        { id := "R161", kind := .law, title := "When the capital gains deduction is denied", citation := "ITA 110.6(6)-(9), (11)"
+          statement := "The capital gains deduction is denied for a gain not reported (knowingly or by gross negligence), from " ++
+            "a series including a butterfly dividend or an undervalue transfer into a corporation or partnership, " ++
+            "attributable to withheld dividends (below 90% of the expected return), or allocated disproportionately by a " ++
+            "partnership, trust or investment corporation. Proven: never more than computed, and the computed amount when " ++
+            "no denial applies."
+          lean := [``DeductionDenials.denial, ``DeductionDenials.allowed, ``DeductionDenials.belowNinety,
+            ``DeductionDenials.allowed_le, ``DeductionDenials.none_applies] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

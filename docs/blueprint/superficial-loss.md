@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 200 statements:** 181 proven, 16 encoded, 3 not formalized.
+**Status of the 201 statements:** 182 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -200,16 +200,17 @@ graph TD
   n187["R158 · When the parent last acquired control, for the bump"]:::proven
   n188["R159 · Additions to the general rate income pool"]:::proven
   n189["R160 · Qualified small business corporation shares"]:::proven
-  n190["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n191["R87 · The student loan interest credit"]:::proven
-  n192["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n193["R35 · An individual's year, to taxable income and tax"]:::proven
-  n194["R48 · The minimum tax"]:::proven
-  n195["R11 · The principal residence exemption"]:::proven
-  n196["R2 · Cost of the substituted property"]:::proven
-  n197["N1 · Inputs decided by other provisions"]:::notFormalized
-  n198["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n199["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n190["R161 · When the capital gains deduction is denied"]:::proven
+  n191["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n192["R87 · The student loan interest credit"]:::proven
+  n193["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n194["R35 · An individual's year, to taxable income and tax"]:::proven
+  n195["R48 · The minimum tax"]:::proven
+  n196["R11 · The principal residence exemption"]:::proven
+  n197["R2 · Cost of the substituted property"]:::proven
+  n198["N1 · Inputs decided by other provisions"]:::notFormalized
+  n199["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n200["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -389,59 +390,59 @@ graph TD
   n185 --> n186
   n66 --> n187
   n80 --> n188
-  n44 --> n190
-  n45 --> n190
-  n57 --> n190
-  n60 --> n190
-  n77 --> n190
-  n78 --> n190
-  n80 --> n190
-  n101 --> n190
-  n102 --> n190
-  n103 --> n190
-  n44 --> n193
-  n45 --> n193
-  n53 --> n193
-  n55 --> n193
-  n56 --> n193
-  n58 --> n193
-  n73 --> n193
-  n74 --> n193
-  n75 --> n193
-  n76 --> n193
-  n81 --> n193
-  n82 --> n193
-  n83 --> n193
-  n84 --> n193
-  n85 --> n193
-  n87 --> n193
-  n88 --> n193
-  n89 --> n193
-  n90 --> n193
-  n91 --> n193
-  n92 --> n193
-  n93 --> n193
-  n94 --> n193
-  n97 --> n193
-  n100 --> n193
-  n191 --> n193
-  n192 --> n193
+  n44 --> n191
+  n45 --> n191
+  n57 --> n191
+  n60 --> n191
+  n77 --> n191
+  n78 --> n191
+  n80 --> n191
+  n101 --> n191
+  n102 --> n191
+  n103 --> n191
+  n44 --> n194
+  n45 --> n194
+  n53 --> n194
+  n55 --> n194
+  n56 --> n194
+  n58 --> n194
+  n73 --> n194
+  n74 --> n194
+  n75 --> n194
+  n76 --> n194
+  n81 --> n194
+  n82 --> n194
+  n83 --> n194
+  n84 --> n194
+  n85 --> n194
+  n87 --> n194
+  n88 --> n194
+  n89 --> n194
+  n90 --> n194
+  n91 --> n194
+  n92 --> n194
+  n93 --> n194
+  n94 --> n194
+  n97 --> n194
+  n100 --> n194
+  n192 --> n194
   n193 --> n194
-  n44 --> n195
-  n50 --> n195
-  n11 --> n196
-  n1 --> n197
-  n5 --> n197
-  n6 --> n197
-  n8 --> n197
-  n37 --> n197
-  n196 --> n197
-  n38 --> n197
-  n30 --> n198
-  n32 --> n199
-  n34 --> n199
-  n39 --> n199
-  n42 --> n199
+  n194 --> n195
+  n44 --> n196
+  n50 --> n196
+  n11 --> n197
+  n1 --> n198
+  n5 --> n198
+  n6 --> n198
+  n8 --> n198
+  n37 --> n198
+  n197 --> n198
+  n38 --> n198
+  n30 --> n199
+  n32 --> n200
+  n34 --> n200
+  n39 --> n200
+  n42 --> n200
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -648,16 +649,17 @@ graph TD
   n187["R158"]:::proven
   n188["R159"]:::proven
   n189["R160"]:::proven
-  n190["R70"]:::proven
-  n191["R87"]:::proven
-  n192["R94"]:::proven
-  n193["R35"]:::proven
-  n194["R48"]:::proven
-  n195["R11"]:::proven
-  n196["R2"]:::proven
-  n197["N1"]:::notFormalized
-  n198["N2"]:::notFormalized
-  n199["N4"]:::notFormalized
+  n190["R161"]:::proven
+  n191["R70"]:::proven
+  n192["R87"]:::proven
+  n193["R94"]:::proven
+  n194["R35"]:::proven
+  n195["R48"]:::proven
+  n196["R11"]:::proven
+  n197["R2"]:::proven
+  n198["N1"]:::notFormalized
+  n199["N2"]:::notFormalized
+  n200["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -917,68 +919,68 @@ graph TD
   n185 -.-> n186
   n66 -.-> n187
   n80 -.-> n188
-  n44 --> n190
-  n57 --> n190
-  n45 --> n190
-  n101 --> n190
-  n102 --> n190
-  n103 --> n190
-  n78 --> n190
-  n77 --> n190
-  n80 --> n190
-  n60 -.-> n190
-  n93 --> n193
-  n55 --> n193
-  n94 --> n193
-  n81 --> n193
-  n91 --> n193
-  n84 --> n193
-  n58 --> n193
-  n87 --> n193
-  n97 --> n193
-  n192 --> n193
-  n44 --> n193
-  n73 --> n193
-  n56 --> n193
-  n100 --> n193
-  n92 --> n193
-  n85 --> n193
-  n53 --> n193
-  n45 --> n193
-  n89 --> n193
-  n90 --> n193
-  n191 --> n193
-  n82 --> n193
-  n74 --> n193
-  n83 --> n193
-  n76 --> n193
-  n75 --> n193
-  n88 -.-> n193
+  n44 --> n191
+  n57 --> n191
+  n45 --> n191
+  n101 --> n191
+  n102 --> n191
+  n103 --> n191
+  n78 --> n191
+  n77 --> n191
+  n80 --> n191
+  n60 -.-> n191
+  n93 --> n194
   n55 --> n194
-  n193 --> n194
+  n94 --> n194
   n81 --> n194
   n91 --> n194
   n84 --> n194
   n58 --> n194
   n87 --> n194
+  n97 --> n194
+  n193 --> n194
+  n44 --> n194
   n73 --> n194
-  n45 --> n194
+  n56 --> n194
   n100 --> n194
-  n44 -.-> n195
-  n50 -.-> n195
-  n11 -.-> n196
-  n1 -.-> n197
-  n5 -.-> n197
-  n6 -.-> n197
-  n8 -.-> n197
-  n37 -.-> n197
-  n196 -.-> n197
-  n38 -.-> n197
-  n30 -.-> n198
-  n32 -.-> n199
-  n34 -.-> n199
-  n39 -.-> n199
-  n42 -.-> n199
+  n92 --> n194
+  n85 --> n194
+  n53 --> n194
+  n45 --> n194
+  n89 --> n194
+  n90 --> n194
+  n192 --> n194
+  n82 --> n194
+  n74 --> n194
+  n83 --> n194
+  n76 --> n194
+  n75 --> n194
+  n88 -.-> n194
+  n55 --> n195
+  n194 --> n195
+  n81 --> n195
+  n91 --> n195
+  n84 --> n195
+  n58 --> n195
+  n87 --> n195
+  n73 --> n195
+  n45 --> n195
+  n100 --> n195
+  n44 -.-> n196
+  n50 -.-> n196
+  n11 -.-> n197
+  n1 -.-> n198
+  n5 -.-> n198
+  n6 -.-> n198
+  n8 -.-> n198
+  n37 -.-> n198
+  n197 -.-> n198
+  n38 -.-> n198
+  n30 -.-> n199
+  n32 -.-> n200
+  n34 -.-> n200
+  n39 -.-> n200
+  n42 -.-> n200
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2517,6 +2519,14 @@ A corporation becoming a CCPC adds its net tax cost beyond paid-up capital, rese
 A share qualifies for the capital gains deduction if, when sold, its corporation is a small business corporation (90% of its value in active business assets in Canada or connected small business corporations), it was held only by the individual or related persons for 24 months, and throughout that time more than 50% of the corporation's value was in active business assets or in shares and debt of connected CCPCs that meet the same test (and were held by related persons), those connected corporations having to meet 90% wherever a corporation in the chain is below 90%. Proven: a share of a corporation that is not now a small business corporation, or held by a stranger within the 24 months, never qualifies.
 
 **Lean:** [`Canteen.ITA.QualifiedShares.Corp.total`](../../Canteen/ITA/S110_6/QualifiedShares.lean#L53), [`Canteen.ITA.QualifiedShares.sbc`](../../Canteen/ITA/S110_6/QualifiedShares.lean#L55), [`Canteen.ITA.QualifiedShares.qualifying`](../../Canteen/ITA/S110_6/QualifiedShares.lean#L66), [`Canteen.ITA.QualifiedShares.meets`](../../Canteen/ITA/S110_6/QualifiedShares.lean#L74), [`Canteen.ITA.QualifiedShares.assetTest`](../../Canteen/ITA/S110_6/QualifiedShares.lean#L87), [`Canteen.ITA.QualifiedShares.qualifies`](../../Canteen/ITA/S110_6/QualifiedShares.lean#L100), [`Canteen.ITA.QualifiedShares.needs_sbc`](../../Canteen/ITA/S110_6/QualifiedShares.lean#L114), [`Canteen.ITA.QualifiedShares.needs_related`](../../Canteen/ITA/S110_6/QualifiedShares.lean#L119)
+
+### R161. When the capital gains deduction is denied
+
+**Status:** proven · **Citation:** ITA 110.6(6)-(9), (11)
+
+The capital gains deduction is denied for a gain not reported (knowingly or by gross negligence), from a series including a butterfly dividend or an undervalue transfer into a corporation or partnership, attributable to withheld dividends (below 90% of the expected return), or allocated disproportionately by a partnership, trust or investment corporation. Proven: never more than computed, and the computed amount when no denial applies.
+
+**Lean:** [`Canteen.ITA.DeductionDenials.denial`](../../Canteen/ITA/S110_6/DeductionDenials.lean#L41), [`Canteen.ITA.DeductionDenials.allowed`](../../Canteen/ITA/S110_6/DeductionDenials.lean#L50), [`Canteen.ITA.DeductionDenials.belowNinety`](../../Canteen/ITA/S110_6/DeductionDenials.lean#L53), [`Canteen.ITA.DeductionDenials.allowed_le`](../../Canteen/ITA/S110_6/DeductionDenials.lean#L66), [`Canteen.ITA.DeductionDenials.none_applies`](../../Canteen/ITA/S110_6/DeductionDenials.lean#L71)
 
 ### R70. A corporation's year, to taxable income and tax
 
