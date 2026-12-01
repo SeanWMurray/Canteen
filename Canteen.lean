@@ -153,6 +153,7 @@ import Canteen.ITA.S13.ReplacementDepreciable
 import Canteen.ITA.S248.EligibleAmount
 import Canteen.ITA.S118_1.GiftDesignation
 import Canteen.ITA.S118_1.GiftsOnDeath
+import Canteen.ITA.S118_1.NonQualifyingSecurities
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -351,3 +352,4 @@ import Canteen.Tests.ReplacementDepreciable
 import Canteen.Tests.EligibleAmount
 import Canteen.Tests.GiftDesignation
 import Canteen.Tests.GiftsOnDeath
+import Canteen.Tests.NonQualifyingSecurities

@@ -122,6 +122,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S248/EligibleAmount.lean`: subsections 248(30) to (33)
 - `S118_1/GiftDesignation.lean`: subsections 118.1(5.4), (6), (7) and (7.1)
 - `S118_1/GiftsOnDeath.lean`: subsections 118.1(4.1) to (5.2), and "total charitable gifts" (c)
+- `S118_1/NonQualifyingSecurities.lean`: subsections 118.1(13) to (16) and (18)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (3.32), (4) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

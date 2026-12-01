@@ -124,6 +124,7 @@ import Canteen.ITA.S13.ReplacementDepreciable
 import Canteen.ITA.S248.EligibleAmount
 import Canteen.ITA.S118_1.GiftDesignation
 import Canteen.ITA.S118_1.GiftsOnDeath
+import Canteen.ITA.S118_1.NonQualifyingSecurities
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1329,6 +1330,16 @@ def blueprint : Blueprint where
             ``GiftsOnDeath.Gift.estateMayClaim, ``GiftsOnDeath.will_in_death_year, ``GiftsOnDeath.designated_gre,
             ``GiftsOnDeath.after_60_months, ``GiftsOnDeath.not_before],
           uses := ["R43"] },
+        { id := "R126", kind := .law, title := "Gifts of non-qualifying securities, and loanbacks", citation := "ITA 118.1(13) to (16), (18)"
+          statement := "A gift of the donor's own unlisted shares or debt (or a non-arm's length person's), unless an excepted " ++
+            "gift, is not made until, within 60 months, the security stops being non-qualifying (then of the lesser of its value " ++
+            "then and when given) or the donee disposes of it (the lesser of the consideration and the value when given); " ++
+            "after the donor's death, in the year of death; a gift is reduced by any loanback. Proven: never more than the " ++
+            "value when given, nothing if never released, and a loanback never increases the gift."
+          lean := [``NonQualifyingSecurities.Gift.release, ``NonQualifyingSecurities.Gift.deemedGift, ``NonQualifyingSecurities.Gift.effectiveMonth,
+            ``NonQualifyingSecurities.Gift.amount, ``NonQualifyingSecurities.Loanback.giftValue, ``NonQualifyingSecurities.deemed_le,
+            ``NonQualifyingSecurities.amount_le, ``NonQualifyingSecurities.never_made, ``NonQualifyingSecurities.loanback_le],
+          uses := ["R43", "R123"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
