@@ -27,4 +27,12 @@ example : availableTotal (opco [⟨2026, 1000000⟩]) = 0 := by decide
 -- No income, no deduction.
 example : deduction { opco [⟨2025, 5000000⟩] with income := 0 } = 0 := by decide
 
+-- 110.1(1)(c): a $200,000 certified painting given to a designated museum: deducted in full, beyond the income limit,
+-- with $50,000 of ordinary gifts.
+example : deduction { opco [⟨2025, 5000000⟩] with culturalGifts := [⟨2025, 20000000⟩] } = 25000000 := by decide
+-- 110.1(1)(d): ecological gifts carry ten years: one from 2016 still counts in 2025; one from 2014 does not.
+example : uncapped { opco [] with ecologicalGifts := [⟨2016, 3000000⟩, ⟨2014, 3000000⟩] } = 3000000 := by decide
+-- A cultural gift from 2019 has expired (five years).
+example : uncapped { opco [] with culturalGifts := [⟨2019, 3000000⟩] } = 0 := by decide
+
 end Canteen.Tests.CorporateDonations

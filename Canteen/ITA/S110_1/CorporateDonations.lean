@@ -2,7 +2,7 @@ import Canteen.Core.Money
 import Canteen.Core.Finding
 
 /-!
-# Paragraph 110.1(1)(a): a corporation's charitable gifts
+# Paragraphs 110.1(1)(a), (c) and (d): a corporation's charitable, cultural and ecological gifts
 
 *Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-110.1-1-a.txt`):
 
@@ -11,11 +11,14 @@ qualified donees made in the year or the five preceding years, up to the lesser 
 year and 0.75A + 0.25(B + C + D): A its income for the year; B the taxable capital gains on gifts of
 property made in the year (in proportion to the eligible amount over the proceeds); C taxable capital
 gains for the year under 40(1.01) on earlier dispositions; D recapture on gifts of depreciable property
-of the year, up to the gain over capital cost (in the same proportion).
+of the year, up to the gain over capital cost (in the same proportion). **(c)** It also deducts, with no limit, the
+eligible amounts of its gifts of certified cultural property to designated institutions in the year or the five
+preceding years, and **(d)** of certified ecologically sensitive land (or covenants, easements or servitudes on it) to
+eligible donees in the year or the 10 preceding years.
 
 B, C and D are given. Gifts are used oldest first, so the earliest expire last; what is unused carries
-forward, a gift no more than five years. Not encoded: 110.1(1)(b) to (d) (Crown, cultural and
-ecological gifts), 110.1(1.1) (the acquisition of control rule), 110.1(2.1), (3) and (6).
+forward, a gift no more than five years. The certifications are facts. Not encoded: 110.1(1.1) (the
+acquisition of control rule), 110.1(2.1), (3) and (6); (b) is repealed.
 -/
 
 namespace Canteen.ITA.CorporateDonations
@@ -36,23 +39,37 @@ structure Facts where
   gains40_1_01 : Cents := 0
   giftRecapture : Cents := 0
   gifts : List Gift
+  /-- (c): gifts of certified cultural property to designated institutions. -/
+  culturalGifts : List Gift := []
+  /-- (d): gifts of certified ecologically sensitive land to eligible donees. -/
+  ecologicalGifts : List Gift := []
   deriving Repr, DecidableEq, Inhabited
 
-/-- Gifts of the year and the five preceding years. -/
-def available (f : Facts) : List Gift :=
-  f.gifts.filter fun g => g.year ≤ f.taxationYear && f.taxationYear ≤ g.year + 5
+/-- Made in the year or the `n` preceding years. -/
+def inWindow (f : Facts) (n : Nat) (g : Gift) : Bool := g.year ≤ f.taxationYear && f.taxationYear ≤ g.year + n
+
+/-- (a): charitable gifts of the year and the five preceding years. -/
+def available (f : Facts) : List Gift := f.gifts.filter (inWindow f 5)
 
 def availableTotal (f : Facts) : Cents := ((available f).map (·.unused)).sum
+
+/-- (c), (d): cultural gifts of the year and five preceding years, and ecological gifts of the year and ten preceding,
+deducted without limit. -/
+def uncapped (f : Facts) : Cents :=
+  ((f.culturalGifts.filter (inWindow f 5)).map (·.unused)).sum + ((f.ecologicalGifts.filter (inWindow f 10)).map (·.unused)).sum
 
 /-- The limit: the lesser of income and 0.75A + 0.25(B + C + D). -/
 def limit (f : Facts) : Cents :=
   min f.income ((75 * f.income + 25 * (f.giftGains + f.gains40_1_01 + f.giftRecapture)) / 100)
 
-/-- 110.1(1)(a): the deduction. -/
-def deduction (f : Facts) : Cents := min (availableTotal f) (limit f)
+/-- (a): the charitable part of the deduction. -/
+def charitableDeduction (f : Facts) : Cents := min (availableTotal f) (limit f)
 
-/-- What carries forward: the available gifts not deducted (those over five years old expire). -/
-def carriedForward (f : Facts) : Cents := availableTotal f - deduction f
+/-- 110.1(1)(a), (c), (d): the deduction. -/
+def deduction (f : Facts) : Cents := charitableDeduction f + uncapped f
+
+/-- What carries forward: the available charitable gifts not deducted (those over five years old expire). -/
+def carriedForward (f : Facts) : Cents := availableTotal f - charitableDeduction f
 
 def explain (f : Facts) : Finding :=
   let c := formatCents
@@ -64,19 +81,26 @@ def explain (f : Facts) : Finding :=
 /-! ## Truths -/
 
 /-- Never more than the corporation's income. -/
-theorem deduction_le_income (f : Facts) : deduction f ≤ f.income :=
+theorem charitable_le_income (f : Facts) : charitableDeduction f ≤ f.income :=
   Nat.le_trans (Nat.min_le_right _ _) (Nat.min_le_left _ _)
+
+/-- Without cultural or ecological gifts, never more than income. -/
+theorem deduction_le_income (f : Facts) (hu : uncapped f = 0) : deduction f ≤ f.income := by
+  unfold deduction; rw [hu, Nat.add_zero]; exact charitable_le_income f
+
+/-- (c), (d): cultural and ecological gifts are deducted in full. -/
+theorem uncapped_le (f : Facts) : uncapped f ≤ deduction f := Nat.le_add_left _ _
 
 /-- Without gains on gifts, never more than 75% of income. -/
 theorem three_quarters (f : Facts) (h : f.giftGains + f.gains40_1_01 + f.giftRecapture = 0) :
-    deduction f ≤ 75 * f.income / 100 := by
-  have h1 : deduction f ≤ limit f := Nat.min_le_right _ _
+    charitableDeduction f ≤ 75 * f.income / 100 := by
+  have h1 : charitableDeduction f ≤ limit f := Nat.min_le_right _ _
   have h2 : limit f ≤ 75 * f.income / 100 := by
     unfold limit; rw [h, Nat.mul_zero, Nat.add_zero]; exact Nat.min_le_right _ _
   exact Nat.le_trans h1 h2
 
 /-- What is deducted and what carries forward make up the gifts available. -/
-theorem deducted_plus_carried (f : Facts) : deduction f + carriedForward f = availableTotal f :=
+theorem deducted_plus_carried (f : Facts) : charitableDeduction f + carriedForward f = availableTotal f :=
   Nat.add_sub_cancel' (Nat.min_le_left _ _)
 
 end Canteen.ITA.CorporateDonations
