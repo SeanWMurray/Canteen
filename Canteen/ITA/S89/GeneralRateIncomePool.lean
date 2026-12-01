@@ -22,7 +22,7 @@ import Canteen.Core.Answer
   shareholders who received the dividend, to treat an amount up to the excessive designation as a
   separate non-eligible dividend paid just before; the eligible dividend is reduced by it.
 
-Foreign affiliate dividends (E (b)), F (amalgamations and the like, 89(4) to (6)), and the specified
+Foreign affiliate dividends (E (b)), F (amalgamations and the like, 89(4) to (6), in `GripAdditions`), and the specified
 future tax consequences (B) are not encoded; the 185.1(2) election to treat the excess as an ordinary
 dividend is taken to be made on time (its 90-day and 30-month limits are not checked), and 185.1(4)
 is not encoded. Amounts are rounded down to the cent.

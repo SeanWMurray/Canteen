@@ -172,8 +172,9 @@ flowchart BT
   v163["191.1 the tax on taxable preferred share dividends"]:::prov
   v164["187.2, 187.3, 123.5 Part IV.1 and the personal services business tax"]:::prov
   v165["88(1)(d.1)-(d.3) when control was last acquired"]:::prov
-  v166["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v167["50(2) bad personal-use debts"]:::prov
+  v166["89(4)-(6) additions to the general rate income pool"]:::prov
+  v167["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v168["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -285,13 +286,13 @@ flowchart BT
   v144 --> v146
   v144 --> v147
   v41 --> v148
-  v19 --> v166
-  v20 --> v166
-  v32 --> v166
-  v80 --> v166
-  v71 --> v166
-  v81 --> v166
-  v73 --> v166
-  v35 --> v166
+  v19 --> v167
+  v20 --> v167
+  v32 --> v167
+  v80 --> v167
+  v71 --> v167
+  v81 --> v167
+  v73 --> v167
+  v35 --> v167
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

@@ -186,6 +186,7 @@ import Canteen.ITA.S129.DividendRefundRules
 import Canteen.ITA.S191.PreferredShareTax
 import Canteen.ITA.S187.PartIV1
 import Canteen.ITA.S88.ControlTime
+import Canteen.ITA.S89.GripAdditions
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -417,3 +418,4 @@ import Canteen.Tests.DividendRefundRules
 import Canteen.Tests.PreferredShareTax
 import Canteen.Tests.PartIV1
 import Canteen.Tests.ControlTime
+import Canteen.Tests.GripAdditions

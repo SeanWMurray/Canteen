@@ -157,6 +157,7 @@ import Canteen.ITA.S129.DividendRefundRules
 import Canteen.ITA.S191.PreferredShareTax
 import Canteen.ITA.S187.PartIV1
 import Canteen.ITA.S88.ControlTime
+import Canteen.ITA.S89.GripAdditions
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1812,6 +1813,14 @@ def blueprint : Blueprint where
             "afresh, and the deemed time is never later than the actual one."
           lean := [``ControlTime.deemedTime, ``ControlTime.lastAcquired, ``ControlTime.windingUpDividend, ``ControlTime.arms_length,
             ``ControlTime.death, ``ControlTime.not_later], uses := ["R32"] },
+        { id := "R159", kind := .law, title := "Additions to the general rate income pool", citation := "ITA 89(4)-(6)"
+          statement := "A corporation becoming a CCPC adds its net tax cost beyond paid-up capital, reserves, the capital " ++
+            "dividend account and its low rate income pool; a CCPC formed on an amalgamation, or a CCPC parent on a " ++
+            "winding-up, adds each predecessor's pool (less last year's eligible dividends not designated excessive) or, " ++
+            "for a non-CCPC, the same net amount. Proven: a non-CCPC's addition is never negative nor more than its assets " ++
+            "and unused losses, and a CCPC predecessor without eligible dividends brings its pool whole."
+          lean := [``GripAdditions.NetWorth.addition, ``GripAdditions.Predecessor.addition, ``GripAdditions.total,
+            ``GripAdditions.other_le, ``GripAdditions.ccpc_whole], uses := ["R47"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
