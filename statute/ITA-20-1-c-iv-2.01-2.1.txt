@@ -1,0 +1,13 @@
+Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), subparagraph 20(1)(c)(iv) and subsections 20(2.01) and (2.1)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+20(1)(c) an amount paid in the year or payable in respect of the year (depending on the method regularly followed by the taxpayer in computing the taxpayer’s income), pursuant to a legal obligation to pay interest on
+
+20(1)(c)(iv) borrowed money used to acquire an interest in an annuity contract in respect of which section 12.2 applies (or would apply if the contract had an anniversary day in the year at a time when the taxpayer held the interest) except that, where annuity payments have begun under the contract in a preceding taxation year, the amount of interest paid or payable in the year shall not be deducted to the extent that it exceeds the amount included under section 12.2 in computing the taxpayer’s income for the year in respect of the taxpayer’s interest in the contract,
+
+20(2.01) For the purposes of paragraphs (1)(c) and (d), interest does not include an amount if(a)the amount(i)is paid, after March 20, 2013 in respect of a period after 2013, in respect of a life insurance policy that is, at the time of the payment, a 10/8 policy, and(ii)is described in paragraph (a) of the definition 10/8 policy in subsection 248(1); or(b)the amount(i)is payable, in respect of a life insurance policy, after March 20, 2013 in respect of a period after 2013 during which the policy is a 10/8 policy, and(ii)is described in paragraph (a) of the definition 10/8 policy in subsection 248(1).
+
+20(2.1) For the purposes of paragraphs 20(1)(c) and 20(1)(d), “interest” does not include an amount that is paid after the taxpayer’s 1977 taxation year or payable in respect of a period after the taxpayer’s 1977 taxation year, depending on the method regularly followed by the taxpayer in computing the taxpayer’s income, in respect of interest on a policy loan made by an insurer except to the extent that the amount of that interest is verified by the insurer in prescribed form and within the prescribed time to be(a)interest paid in the year on that loan; and(b)interest (other than interest that would, but for paragraph 20(2.2)(b), be interest on money borrowed before 1978 to acquire a life insurance policy or on an amount payable for property acquired before 1978 that is an interest in a life insurance policy) that is not added to the adjusted cost basis (within the meaning given that expression in subsection 148(9)) to the taxpayer of the taxpayer’s interest in the policy.

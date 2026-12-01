@@ -678,17 +678,21 @@ def blueprint : Blueprint where
             ``GeneralRateIncomePool.partIII1, ``GeneralRateIncomePool.partIII1After, ``GeneralRateIncomePool.within_pool,
             ``GeneralRateIncomePool.excessive_le, ``GeneralRateIncomePool.full_election],
           uses := ["R44"] },
-        { id := "R49", kind := .law, title := "Interest on borrowed money", citation := "ITA 20(1)(c)(i) to (iii), (d); 20(2), (2.2), (3)"
+        { id := "R49", kind := .law, title := "Interest on borrowed money", citation := "ITA 20(1)(c), (d); 20(2) to (2.2), (3)"
           statement := "Interest under a legal obligation on money borrowed and used for the purpose of earning income from a " ++
             "business or property is deductible, apportioned to the part traced to that use and capped at a reasonable " ++
             "amount; not for property with exempt income or life insurance; money borrowed to repay a borrowing takes its " ++
             "use; compound interest paid is deductible too (20(1)(d)); a larger amount promised is the amount borrowed " ++
-            "(20(2)); policies under registered plans are not life insurance (20(2.2)). Proven: never more than the interest " ++
-            "and compound interest, nil for a personal use, a refinancing inherits the original use, and a registered " ++
-            "policy is not barred."
+            "(20(2)); policies under registered plans are not life insurance (20(2.2)). Interest on money borrowed for a 12.2 " ++
+            "annuity is deductible, capped at the annuity income once payments begin (20(1)(c)(iv)); 10/8 policy amounts " ++
+            "and unverified policy loan interest are not interest (20(2.01), (2.1)). Proven: never more than the interest " ++
+            "and compound interest, nil for a personal use, a refinancing inherits the original use, a registered policy " ++
+            "is not barred, and the annuity cap."
           lean := [``InterestDeductibility.deductible, ``InterestDeductibility.deduction, ``InterestDeductibility.deduction_le,
             ``InterestDeductibility.personal_nil, ``InterestDeductibility.refinancing_inherits, ``InterestDeductibility.lifeInsurancePolicy,
-            ``InterestDeductibility.deemedBorrowed, ``InterestDeductibility.deemedUsed, ``InterestDeductibility.registered_policy] },
+            ``InterestDeductibility.deemedBorrowed, ``InterestDeductibility.deemedUsed, ``InterestDeductibility.registered_policy,
+            ``InterestDeductibility.counted, ``InterestDeductibility.annuityCap, ``InterestDeductibility.annuityCap_le,
+            ``InterestDeductibility.apportioned_le, ``InterestDeductibility.annuity_le] },
         { id := "R50", kind := .law, title := "The medical expense credit", citation := "ITA 118.2(1)"
           statement := "14% of medical expenses for the individual, spouse and minor children over the lesser of $2,834 (2025) " ++
             "and 3% of income, plus each other dependant's over the lesser of $2,834 and 3% of the dependant's income; only " ++

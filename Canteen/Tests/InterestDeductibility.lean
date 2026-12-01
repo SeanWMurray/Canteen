@@ -48,4 +48,17 @@ example : deduction { loan with use := .assistance, incomePurpose := .fact false
 example : deemedBorrowed { loan with principal := 19000000, promised := some 20000000, traced := some 9500000 } = 20000000 ∧
     deemedUsed { loan with principal := 19000000, promised := some 20000000, traced := some 9500000 } = 10000000 := by decide
 
+/-! ## 20(1)(c)(iv), 20(2.01), (2.1) -/
+
+-- (iv): $5,000 of interest on money borrowed for a 12.2 annuity: all of it before payments begin, even with no income
+-- purpose.
+def annuityLoan : Borrowing := { loan with use := .annuity, interest := 500000, incomePurpose := .fact false }
+example : deduction annuityLoan = 500000 := by decide
+-- Once payments have begun, no more than the year's $3,000 12.2 inclusion.
+example : deduction { annuityLoan with annuityInclusion := some 300000 } = 300000 := by decide
+-- (2.1): $1,000 of $10,000 of policy loan interest not verified by the insurer: $9,000; (2.01) the same for 10/8 amounts.
+example : deduction { loan with notInterest := 100000 } = 900000 := by decide
+-- Half traced: the half of what is interest.
+example : deduction { loan with notInterest := 100000, traced := some 10000000 } = 450000 := by decide
+
 end Canteen.Tests.InterestDeductibility
