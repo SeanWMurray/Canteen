@@ -134,6 +134,7 @@ import Canteen.ITA.S64.DisabilitySupports
 import Canteen.ITA.S118_2.MedicalExpenseList
 import Canteen.ITA.S74.TrustAttribution
 import Canteen.ITA.S56.LoanAttribution
+import Canteen.ITA.S125.SmallBusinessDeduction
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1520,6 +1521,26 @@ def blueprint : Blueprint where
           lean := [``LoanAttribution.applies, ``LoanAttribution.attributed, ``LoanAttribution.repaymentShare,
             ``LoanAttribution.attributed_le, ``LoanAttribution.commercial_loan, ``LoanAttribution.no_double,
             ``LoanAttribution.repaymentShare_le] },
+        { id := "R136", kind := .law, title := "The small business deduction", citation := "ITA 125(1), (1.1), (3.2), (6)-(10); 125(7)"
+          statement := "A CCPC deducts 19% (by days, 17.5% before 2018 and 18% in 2018) of the least of its active business " ++
+            "income from Canada, its taxable income (less foreign tax credit amounts) and its business limit. Income " ++
+            "through a partnership counts only up to the corporation's share of a $500,000 limit (or what a partner " ++
+            "assigns to a designated member), and income from serving a related private corporation only up to the " ++
+            "business limit that corporation assigns; losses absorb partnership income above the limit first; partnerships " ++
+            "kept apart, controlled by public or non-resident owners, or serving related corporations give nothing; and a " ++
+            "personal services business is not an active business. Proven: the partnership limit is at most $500,000, " ++
+            "a partnership's eligible income is within its net income and limit, a publicly controlled partnership gives " ++
+            "nothing, the deduction is at most 19% of the least amount, and exactly that after 2018."
+          lean := [``SmallBusinessDeduction.Partnership.businessLimit, ``SmallBusinessDeduction.Partnership.a,
+            ``SmallBusinessDeduction.Partnership.excess, ``SmallBusinessDeduction.Partnership.loss,
+            ``SmallBusinessDeduction.Partnership.foreignOrPublic, ``SmallBusinessDeduction.counted,
+            ``SmallBusinessDeduction.specifiedPartnershipIncome, ``SmallBusinessDeduction.specifiedPartnershipLoss,
+            ``SmallBusinessDeduction.specifiedCorporateIncome, ``SmallBusinessDeduction.paraA, ``SmallBusinessDeduction.paraB,
+            ``SmallBusinessDeduction.paraC, ``SmallBusinessDeduction.least, ``SmallBusinessDeduction.deduction,
+            ``SmallBusinessDeduction.assignable, ``SmallBusinessDeduction.personalServicesBusiness,
+            ``SmallBusinessDeduction.Partnership.businessLimit_le, ``SmallBusinessDeduction.Partnership.a_le,
+            ``SmallBusinessDeduction.Partnership.public_nil, ``SmallBusinessDeduction.deduction_le,
+            ``SmallBusinessDeduction.after_2018] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

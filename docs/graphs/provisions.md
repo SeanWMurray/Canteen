@@ -149,8 +149,9 @@ flowchart BT
   v140["118.2(2) the list of medical expenses"]:::prov
   v141["74.3 property lent or transferred to a trust"]:::prov
   v142["56(4.1)-(4.3) low-interest loans"]:::prov
-  v143["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v144["50(2) bad personal-use debts"]:::prov
+  v143["125(1) the small business deduction, partnerships, specified corporate income"]:::prov
+  v144["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v145["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -259,13 +260,13 @@ flowchart BT
   v35 --> v121
   v61 --> v124
   v57 --> v126
-  v19 --> v143
-  v20 --> v143
-  v32 --> v143
-  v80 --> v143
-  v71 --> v143
-  v81 --> v143
-  v73 --> v143
-  v35 --> v143
+  v19 --> v144
+  v20 --> v144
+  v32 --> v144
+  v80 --> v144
+  v71 --> v144
+  v81 --> v144
+  v73 --> v144
+  v35 --> v144
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

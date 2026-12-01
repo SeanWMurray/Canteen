@@ -132,6 +132,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S118_2/MedicalExpenseList.lean`: subsection 118.2(2), paragraphs (a) to (v)
 - `S74/TrustAttribution.lean`: section 74.3
 - `S56/LoanAttribution.lean`: subsections 56(4.1) to (4.3)
+- `S125/SmallBusinessDeduction.lean`: subsections 125(1), (1.1), (3.2), (6) to (10), seven 125(7) definitions
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

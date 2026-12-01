@@ -20,7 +20,8 @@ import Canteen.Core.Money
 So, for a year after 2018: active business income of a CCPC within the business limit is taxed at 9%,
 and other income (other than investment income of a CCPC, which 123.3 and Part IV treat separately)
 at 15%. The business limit after the 125(5.1) grinds and any allocation is given; the (b)(i) to (iii)
-reductions are nil. Each product is computed on the whole and rounded down once.
+reductions are nil. Each product is computed on the whole and rounded down once. The full 125(1), with partnerships,
+specified corporate income and the (b) reductions, is in `SmallBusinessDeduction`.
 -/
 
 namespace Canteen.ITA.CorporateRates
