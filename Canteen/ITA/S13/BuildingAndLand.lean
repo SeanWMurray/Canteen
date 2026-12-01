@@ -21,7 +21,7 @@ building's proceeds so determined (the purchaser's cost of the land is unaffecte
 its proceeds plus half the excess of the greater of its cost amount and value over those proceeds.
 
 The building's cost amount is its share of the class's undepreciated capital cost (given), and the values are
-immediately before (or at) the disposition. 13(21.2) (transfers to affiliates) is not encoded.
+immediately before (or at) the disposition. 13(21.2) (transfers to affiliates) is in `DepreciableLossTransfer`.
 -/
 
 namespace Canteen.ITA.BuildingAndLand

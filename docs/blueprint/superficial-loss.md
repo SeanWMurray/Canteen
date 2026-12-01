@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 191 statements:** 172 proven, 16 encoded, 3 not formalized.
+**Status of the 192 statements:** 173 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -191,16 +191,17 @@ graph TD
   n178["R149 · The low rate income pool"]:::proven
   n179["R150 · Restrictive covenants"]:::proven
   n180["R151 · Inducements and assistance"]:::proven
-  n181["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n182["R87 · The student loan interest credit"]:::proven
-  n183["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n184["R35 · An individual's year, to taxable income and tax"]:::proven
-  n185["R48 · The minimum tax"]:::proven
-  n186["R11 · The principal residence exemption"]:::proven
-  n187["R2 · Cost of the substituted property"]:::proven
-  n188["N1 · Inputs decided by other provisions"]:::notFormalized
-  n189["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n190["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n181["R152 · Terminal losses on transfers to affiliates"]:::proven
+  n182["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n183["R87 · The student loan interest credit"]:::proven
+  n184["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n185["R35 · An individual's year, to taxable income and tax"]:::proven
+  n186["R48 · The minimum tax"]:::proven
+  n187["R11 · The principal residence exemption"]:::proven
+  n188["R2 · Cost of the substituted property"]:::proven
+  n189["N1 · Inputs decided by other provisions"]:::notFormalized
+  n190["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n191["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -375,59 +376,59 @@ graph TD
   n166 --> n168
   n166 --> n169
   n66 --> n170
-  n44 --> n181
-  n45 --> n181
-  n57 --> n181
-  n60 --> n181
-  n77 --> n181
-  n78 --> n181
-  n80 --> n181
-  n101 --> n181
-  n102 --> n181
-  n103 --> n181
-  n44 --> n184
-  n45 --> n184
-  n53 --> n184
-  n55 --> n184
-  n56 --> n184
-  n58 --> n184
-  n73 --> n184
-  n74 --> n184
-  n75 --> n184
-  n76 --> n184
-  n81 --> n184
-  n82 --> n184
-  n83 --> n184
-  n84 --> n184
-  n85 --> n184
-  n87 --> n184
-  n88 --> n184
-  n89 --> n184
-  n90 --> n184
-  n91 --> n184
-  n92 --> n184
-  n93 --> n184
-  n94 --> n184
-  n97 --> n184
-  n100 --> n184
-  n182 --> n184
-  n183 --> n184
+  n44 --> n182
+  n45 --> n182
+  n57 --> n182
+  n60 --> n182
+  n77 --> n182
+  n78 --> n182
+  n80 --> n182
+  n101 --> n182
+  n102 --> n182
+  n103 --> n182
+  n44 --> n185
+  n45 --> n185
+  n53 --> n185
+  n55 --> n185
+  n56 --> n185
+  n58 --> n185
+  n73 --> n185
+  n74 --> n185
+  n75 --> n185
+  n76 --> n185
+  n81 --> n185
+  n82 --> n185
+  n83 --> n185
+  n84 --> n185
+  n85 --> n185
+  n87 --> n185
+  n88 --> n185
+  n89 --> n185
+  n90 --> n185
+  n91 --> n185
+  n92 --> n185
+  n93 --> n185
+  n94 --> n185
+  n97 --> n185
+  n100 --> n185
+  n183 --> n185
   n184 --> n185
-  n44 --> n186
-  n50 --> n186
-  n11 --> n187
-  n1 --> n188
-  n5 --> n188
-  n6 --> n188
-  n8 --> n188
-  n37 --> n188
-  n187 --> n188
-  n38 --> n188
-  n30 --> n189
-  n32 --> n190
-  n34 --> n190
-  n39 --> n190
-  n42 --> n190
+  n185 --> n186
+  n44 --> n187
+  n50 --> n187
+  n11 --> n188
+  n1 --> n189
+  n5 --> n189
+  n6 --> n189
+  n8 --> n189
+  n37 --> n189
+  n188 --> n189
+  n38 --> n189
+  n30 --> n190
+  n32 --> n191
+  n34 --> n191
+  n39 --> n191
+  n42 --> n191
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -625,16 +626,17 @@ graph TD
   n178["R149"]:::proven
   n179["R150"]:::proven
   n180["R151"]:::proven
-  n181["R70"]:::proven
-  n182["R87"]:::proven
-  n183["R94"]:::proven
-  n184["R35"]:::proven
-  n185["R48"]:::proven
-  n186["R11"]:::proven
-  n187["R2"]:::proven
-  n188["N1"]:::notFormalized
-  n189["N2"]:::notFormalized
-  n190["N4"]:::notFormalized
+  n181["R152"]:::proven
+  n182["R70"]:::proven
+  n183["R87"]:::proven
+  n184["R94"]:::proven
+  n185["R35"]:::proven
+  n186["R48"]:::proven
+  n187["R11"]:::proven
+  n188["R2"]:::proven
+  n189["N1"]:::notFormalized
+  n190["N2"]:::notFormalized
+  n191["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -889,68 +891,68 @@ graph TD
   n166 --> n168
   n166 --> n169
   n66 -.-> n170
-  n44 --> n181
-  n57 --> n181
-  n45 --> n181
-  n101 --> n181
-  n102 --> n181
-  n103 --> n181
-  n78 --> n181
-  n77 --> n181
-  n80 --> n181
-  n60 -.-> n181
-  n93 --> n184
-  n55 --> n184
-  n94 --> n184
-  n81 --> n184
-  n91 --> n184
-  n84 --> n184
-  n58 --> n184
-  n87 --> n184
-  n97 --> n184
-  n183 --> n184
-  n44 --> n184
-  n73 --> n184
-  n56 --> n184
-  n100 --> n184
-  n92 --> n184
-  n85 --> n184
-  n53 --> n184
-  n45 --> n184
-  n89 --> n184
-  n90 --> n184
-  n182 --> n184
-  n82 --> n184
-  n74 --> n184
-  n83 --> n184
-  n76 --> n184
-  n75 --> n184
-  n88 -.-> n184
+  n44 --> n182
+  n57 --> n182
+  n45 --> n182
+  n101 --> n182
+  n102 --> n182
+  n103 --> n182
+  n78 --> n182
+  n77 --> n182
+  n80 --> n182
+  n60 -.-> n182
+  n93 --> n185
   n55 --> n185
-  n184 --> n185
+  n94 --> n185
   n81 --> n185
   n91 --> n185
   n84 --> n185
   n58 --> n185
   n87 --> n185
+  n97 --> n185
+  n184 --> n185
+  n44 --> n185
   n73 --> n185
-  n45 --> n185
+  n56 --> n185
   n100 --> n185
-  n44 -.-> n186
-  n50 -.-> n186
-  n11 -.-> n187
-  n1 -.-> n188
-  n5 -.-> n188
-  n6 -.-> n188
-  n8 -.-> n188
-  n37 -.-> n188
-  n187 -.-> n188
-  n38 -.-> n188
-  n30 -.-> n189
-  n32 -.-> n190
-  n34 -.-> n190
-  n39 -.-> n190
-  n42 -.-> n190
+  n92 --> n185
+  n85 --> n185
+  n53 --> n185
+  n45 --> n185
+  n89 --> n185
+  n90 --> n185
+  n183 --> n185
+  n82 --> n185
+  n74 --> n185
+  n83 --> n185
+  n76 --> n185
+  n75 --> n185
+  n88 -.-> n185
+  n55 --> n186
+  n185 --> n186
+  n81 --> n186
+  n91 --> n186
+  n84 --> n186
+  n58 --> n186
+  n87 --> n186
+  n73 --> n186
+  n45 --> n186
+  n100 --> n186
+  n44 -.-> n187
+  n50 -.-> n187
+  n11 -.-> n188
+  n1 -.-> n189
+  n5 -.-> n189
+  n6 -.-> n189
+  n8 -.-> n189
+  n37 -.-> n189
+  n188 -.-> n189
+  n38 -.-> n189
+  n30 -.-> n190
+  n32 -.-> n191
+  n34 -.-> n191
+  n39 -.-> n191
+  n42 -.-> n191
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2417,6 +2419,14 @@ An amount received for a non-compete or similar restrictive covenant is income, 
 An inducement, reimbursement or assistance received in the course of a business (from a government, or a payer acting in its own business or interest) is income, unless the taxpayer elects to reduce the expense, the capital cost of depreciable property, or the adjusted cost base of other property it relates to (up to the amount, the cost, and not for property already disposed of; repayments add back). Proven: income, the reduction and the exclusions make up the amount, the reduction never exceeds the amount, without an election all is income, and nothing may be elected for property disposed of.
 
 **Lean:** [`Canteen.ITA.Inducements.maxElection`](../../Canteen/ITA/S12/Inducements.lean#L56), [`Canteen.ITA.Inducements.reduction`](../../Canteen/ITA/S12/Inducements.lean#L64), [`Canteen.ITA.Inducements.inclusion`](../../Canteen/ITA/S12/Inducements.lean#L67), [`Canteen.ITA.Inducements.reducedCost`](../../Canteen/ITA/S12/Inducements.lean#L70), [`Canteen.ITA.Inducements.split`](../../Canteen/ITA/S12/Inducements.lean#L87), [`Canteen.ITA.Inducements.reduction_le`](../../Canteen/ITA/S12/Inducements.lean#L93), [`Canteen.ITA.Inducements.no_election`](../../Canteen/ITA/S12/Inducements.lean#L110), [`Canteen.ITA.Inducements.disposed_nil`](../../Canteen/ITA/S12/Inducements.lean#L114)
+
+### R152. Terminal losses on transfers to affiliates
+
+**Status:** proven · **Citation:** ITA 13(21.2)
+
+Where depreciable property is transferred at a loss (below the lesser of its cost and its share of the class's UCC) and the transferor or an affiliated person owns it 30 days later, the transferor's proceeds are that lesser amount and the loss is kept as a deemed property of the class, still depreciated, until the property leaves the group (or another listed event); the transferee takes over the transferor's capital cost with the difference as allowance already taken; 85 and 97 do not apply. Proven: the proceeds and the suspended amount add up, a stranger's purchase suspends nothing, and the transferee's undepreciated amount is the value.
+
+**Lean:** [`Canteen.ITA.DepreciableLossTransfer.Facts.uccShare`](../../Canteen/ITA/S13/DepreciableLossTransfer.lean#L44), [`Canteen.ITA.DepreciableLossTransfer.Facts.b`](../../Canteen/ITA/S13/DepreciableLossTransfer.lean#L47), [`Canteen.ITA.DepreciableLossTransfer.applies`](../../Canteen/ITA/S13/DepreciableLossTransfer.lean#L50), [`Canteen.ITA.DepreciableLossTransfer.transferorProceeds`](../../Canteen/ITA/S13/DepreciableLossTransfer.lean#L53), [`Canteen.ITA.DepreciableLossTransfer.suspended`](../../Canteen/ITA/S13/DepreciableLossTransfer.lean#L56), [`Canteen.ITA.DepreciableLossTransfer.ownerCapitalCost`](../../Canteen/ITA/S13/DepreciableLossTransfer.lean#L59), [`Canteen.ITA.DepreciableLossTransfer.ownerDeemedAllowance`](../../Canteen/ITA/S13/DepreciableLossTransfer.lean#L61), [`Canteen.ITA.DepreciableLossTransfer.Release.happened`](../../Canteen/ITA/S13/DepreciableLossTransfer.lean#L74), [`Canteen.ITA.DepreciableLossTransfer.released`](../../Canteen/ITA/S13/DepreciableLossTransfer.lean#L76), [`Canteen.ITA.DepreciableLossTransfer.nothing_lost`](../../Canteen/ITA/S13/DepreciableLossTransfer.lean#L88), [`Canteen.ITA.DepreciableLossTransfer.stranger`](../../Canteen/ITA/S13/DepreciableLossTransfer.lean#L96), [`Canteen.ITA.DepreciableLossTransfer.owner_value`](../../Canteen/ITA/S13/DepreciableLossTransfer.lean#L100)
 
 ### R70. A corporation's year, to taxable income and tax
 

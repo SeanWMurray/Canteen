@@ -150,6 +150,7 @@ import Canteen.ITA.S10.Inventory
 import Canteen.ITA.S89.LowRateIncomePool
 import Canteen.ITA.S56.RestrictiveCovenants
 import Canteen.ITA.S12.Inducements
+import Canteen.ITA.S13.DepreciableLossTransfer
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1742,6 +1743,18 @@ def blueprint : Blueprint where
             "all is income, and nothing may be elected for property disposed of."
           lean := [``Inducements.maxElection, ``Inducements.reduction, ``Inducements.inclusion, ``Inducements.reducedCost,
             ``Inducements.split, ``Inducements.reduction_le, ``Inducements.no_election, ``Inducements.disposed_nil] },
+        { id := "R152", kind := .law, title := "Terminal losses on transfers to affiliates", citation := "ITA 13(21.2)"
+          statement := "Where depreciable property is transferred at a loss (below the lesser of its cost and its share of the " ++
+            "class's UCC) and the transferor or an affiliated person owns it 30 days later, the transferor's proceeds are that " ++
+            "lesser amount and the loss is kept as a deemed property of the class, still depreciated, until the property " ++
+            "leaves the group (or another listed event); the transferee takes over the transferor's capital cost with the " ++
+            "difference as allowance already taken; 85 and 97 do not apply. Proven: the proceeds and the suspended amount " ++
+            "add up, a stranger's purchase suspends nothing, and the transferee's undepreciated amount is the value."
+          lean := [``DepreciableLossTransfer.Facts.uccShare, ``DepreciableLossTransfer.Facts.b, ``DepreciableLossTransfer.applies,
+            ``DepreciableLossTransfer.transferorProceeds, ``DepreciableLossTransfer.suspended,
+            ``DepreciableLossTransfer.ownerCapitalCost, ``DepreciableLossTransfer.ownerDeemedAllowance,
+            ``DepreciableLossTransfer.Release.happened, ``DepreciableLossTransfer.released, ``DepreciableLossTransfer.nothing_lost,
+            ``DepreciableLossTransfer.stranger, ``DepreciableLossTransfer.owner_value] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

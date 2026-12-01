@@ -137,6 +137,7 @@ import Canteen.ITA.S10.Inventory
 import Canteen.ITA.S89.LowRateIncomePool
 import Canteen.ITA.S56.RestrictiveCovenants
 import Canteen.ITA.S12.Inducements
+import Canteen.ITA.S13.DepreciableLossTransfer
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -389,6 +390,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S89.LowRateIncomePool, "89(1), (8) the low rate income pool"),
    (`Canteen.ITA.S56.RestrictiveCovenants, "56.4 restrictive covenants"),
    (`Canteen.ITA.S12.Inducements, "12(1)(x) inducements and assistance, and the elections"),
+   (`Canteen.ITA.S13.DepreciableLossTransfer, "13(21.2) terminal losses on transfers to affiliates"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

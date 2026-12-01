@@ -165,8 +165,9 @@ flowchart BT
   v156["89(1), (8) the low rate income pool"]:::prov
   v157["56.4 restrictive covenants"]:::prov
   v158["12(1)(x) inducements and assistance, and the elections"]:::prov
-  v159["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v160["50(2) bad personal-use debts"]:::prov
+  v159["13(21.2) terminal losses on transfers to affiliates"]:::prov
+  v160["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v161["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -278,13 +279,13 @@ flowchart BT
   v144 --> v146
   v144 --> v147
   v41 --> v148
-  v19 --> v159
-  v20 --> v159
-  v32 --> v159
-  v80 --> v159
-  v71 --> v159
-  v81 --> v159
-  v73 --> v159
-  v35 --> v159
+  v19 --> v160
+  v20 --> v160
+  v32 --> v160
+  v80 --> v160
+  v71 --> v160
+  v81 --> v160
+  v73 --> v160
+  v35 --> v160
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
