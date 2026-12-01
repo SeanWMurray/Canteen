@@ -148,6 +148,7 @@ import Canteen.ITA.S34_2.StubPeriodAccrual
 import Canteen.ITA.S87.AmalgamationShares
 import Canteen.ITA.S10.Inventory
 import Canteen.ITA.S89.LowRateIncomePool
+import Canteen.ITA.S56.RestrictiveCovenants
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1721,6 +1722,16 @@ def blueprint : Blueprint where
           lean := [``LowRateIncomePool.Facts.d, ``LowRateIncomePool.Facts.e, ``LowRateIncomePool.pool, ``LowRateIncomePool.excessive,
             ``LowRateIncomePool.Ceasing.addition, ``LowRateIncomePool.excessive_le, ``LowRateIncomePool.empty_pool,
             ``LowRateIncomePool.full_pool] },
+        { id := "R150", kind := .law, title := "Restrictive covenants", citation := "ITA 56.4"
+          statement := "An amount received for a non-compete or similar restrictive covenant is income, unless no consideration " ++
+            "is for it because it is integral to a sale (an employee's, or the vendor's for no separate proceeds), or, for " ++
+            "an arm's length purchaser, it is employment income, an elected goodwill amount, or an elected addition to the " ++
+            "proceeds of an eligible interest sold (unless it would otherwise be ordinary income); the purchaser treats it " ++
+            "the same way. Proven: income is all or nothing of the amount, nothing when integral to the sale, no exception " ++
+            "for a non-arm's length purchaser, and the (9) anti-avoidance rule."
+          lean := [``RestrictiveCovenants.treatment, ``RestrictiveCovenants.inclusion, ``RestrictiveCovenants.purchaserTreatment,
+            ``RestrictiveCovenants.inclusion_cases, ``RestrictiveCovenants.integral_nil, ``RestrictiveCovenants.related_purchaser,
+            ``RestrictiveCovenants.anti_avoidance] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

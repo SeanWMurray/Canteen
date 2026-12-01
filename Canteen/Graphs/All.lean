@@ -135,6 +135,7 @@ import Canteen.ITA.S34_2.StubPeriodAccrual
 import Canteen.ITA.S87.AmalgamationShares
 import Canteen.ITA.S10.Inventory
 import Canteen.ITA.S89.LowRateIncomePool
+import Canteen.ITA.S56.RestrictiveCovenants
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -385,6 +386,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S87.AmalgamationShares, "87(3), (5)-(7), (9) amalgamations: paid-up capital, options, obligations, triangular mergers"),
    (`Canteen.ITA.S10.Inventory, "10 valuing inventory"),
    (`Canteen.ITA.S89.LowRateIncomePool, "89(1), (8) the low rate income pool"),
+   (`Canteen.ITA.S56.RestrictiveCovenants, "56.4 restrictive covenants"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
