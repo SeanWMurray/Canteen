@@ -30,6 +30,23 @@ example : amount { spousal with spouseApartUnderOrderOrAgreement := false, paren
 
 /-! ## In the individual's year -/
 
+/-! ## "commencement day" -/
+
+-- An order made in 2015: it commences that day.
+example : ({ made := ⟨2015, 6, 1⟩ } : Order).commencementDay = some ⟨2015, 6, 1⟩ := by decide
+-- An order made in 1995, its child support varied from 1999-01-01, and a joint election for 2001: the earlier, 1999.
+def old : Order := { made := ⟨1995, 3, 1⟩, varied := some ⟨1999, 1, 1⟩, elected := some ⟨2001, 1, 1⟩ }
+example : old.commencementDay = some ⟨1999, 1, 1⟩ := by decide
+-- Never varied, elected or replaced: no commencement day, so its child support never counts in B.
+example : ({ made := ⟨1995, 3, 1⟩ } : Order).commencementDay = none := by decide
+-- A day before May 1997 named in the order is passed over for the variation.
+example : ({ old with specified := some ⟨1996, 1, 1⟩ } : Order).commencementDay = some ⟨1999, 1, 1⟩ := by decide
+-- B from instalments: $500 a month of child support; the two for 1998 periods come before the commencement day.
+def months : List Instalment :=
+  [⟨⟨1998, 11, 1⟩, ⟨1998, 11, 1⟩, 50000⟩, ⟨⟨1998, 12, 1⟩, ⟨1998, 12, 1⟩, 50000⟩, ⟨⟨1999, 1, 1⟩, ⟨1999, 1, 1⟩, 50000⟩, ⟨⟨1999, 2, 1⟩, ⟨1999, 2, 1⟩, 50000⟩]
+example : b { paidSince1997 := 300000, order := some old, instalments := months } = 100000 ∧
+    amount { paidSince1997 := 300000, order := some old, instalments := months } = 200000 := by decide
+
 def payer : IndividualYear.Facts := { taxationYear := 2025, employmentAndBusiness := 9000000, claimsPersonal := true, supportPaid := [spousal] }
 def recipient : IndividualYear.Facts := { taxationYear := 2025, claimsPersonal := true, supportReceived := [spousal] }
 

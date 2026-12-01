@@ -126,7 +126,7 @@ flowchart TD
 
 A periodic allowance for maintenance, at the recipient's discretion, to a spouse living apart under an order or written agreement (or by a legal parent under a provincial order); child support is what is not identified as solely for the recipient.
 
-**Lean:** [`Canteen.ITA.Support.supportAmount`](../../Canteen/ITA/S56/Support.lean#L52)
+**Lean:** [`Canteen.ITA.Support.supportAmount`](../../Canteen/ITA/S56/Support.lean#L104)
 
 ### L2. Deducted and included
 
@@ -134,7 +134,7 @@ A periodic allowance for maintenance, at the recipient's discretion, to a spouse
 
 The support paid since 1997, less the child support payable since the commencement day and the amounts deducted before. Proven: nothing until child support payable is paid.
 
-**Lean:** [`Canteen.ITA.Support.amount`](../../Canteen/ITA/S56/Support.lean#L65), [`Canteen.ITA.Support.child_support_first`](../../Canteen/ITA/S56/Support.lean#L80)
+**Lean:** [`Canteen.ITA.Support.amount`](../../Canteen/ITA/S56/Support.lean#L117), [`Canteen.ITA.Support.child_support_first`](../../Canteen/ITA/S56/Support.lean#L132)
 
 ### L3. Each spouse's tax
 

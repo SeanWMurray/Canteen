@@ -767,8 +767,12 @@ def blueprint : Blueprint where
           statement := "A periodic allowance for maintenance, at the recipient's discretion, to a spouse living apart under " ++
             "an order or written agreement (or by a legal parent under a provincial order) is deducted by the payer and " ++
             "included by the recipient, less child support payable since the commencement day and amounts deducted before. " ++
-            "Proven: nothing until child support payable is paid, and never more than what was paid."
-          lean := [``Support.supportAmount, ``Support.amount, ``Support.child_support_first, ``Support.amount_le] },
+            "The commencement day is the day an order is made after April 1997, or for an older one the earliest later day " ++
+            "elected, varied, replaced or specified. Proven: nothing until child support payable is paid, never more than " ++
+            "what was paid, a new order commences when made, and an untouched old one never does."
+          lean := [``Support.supportAmount, ``Support.amount, ``Support.child_support_first, ``Support.amount_le,
+            ``Support.Order.commencementDay, ``Support.childSupportFrom, ``Support.b, ``Support.made_after,
+            ``Support.old_untouched] },
         { id := "R60", kind := .law, title := "Child care expenses", citation := "ITA 63"
           statement := "Child care expenses paid for eligible children are deducted, up to $8,000 for each child under 7, " ++
             "$5,000 for older children and $11,000 for a child eligible for the disability credit, and up to two-thirds of " ++

@@ -1662,9 +1662,9 @@ Each specified amount is last year's (unrounded) amount increased by the change 
 
 **Status:** proven · **Citation:** ITA 56(1)(b); 56.1(4); 60(b)
 
-A periodic allowance for maintenance, at the recipient's discretion, to a spouse living apart under an order or written agreement (or by a legal parent under a provincial order) is deducted by the payer and included by the recipient, less child support payable since the commencement day and amounts deducted before. Proven: nothing until child support payable is paid, and never more than what was paid.
+A periodic allowance for maintenance, at the recipient's discretion, to a spouse living apart under an order or written agreement (or by a legal parent under a provincial order) is deducted by the payer and included by the recipient, less child support payable since the commencement day and amounts deducted before. The commencement day is the day an order is made after April 1997, or for an older one the earliest later day elected, varied, replaced or specified. Proven: nothing until child support payable is paid, never more than what was paid, a new order commences when made, and an untouched old one never does.
 
-**Lean:** [`Canteen.ITA.Support.supportAmount`](../../Canteen/ITA/S56/Support.lean#L52), [`Canteen.ITA.Support.amount`](../../Canteen/ITA/S56/Support.lean#L65), [`Canteen.ITA.Support.child_support_first`](../../Canteen/ITA/S56/Support.lean#L80), [`Canteen.ITA.Support.amount_le`](../../Canteen/ITA/S56/Support.lean#L86)
+**Lean:** [`Canteen.ITA.Support.supportAmount`](../../Canteen/ITA/S56/Support.lean#L104), [`Canteen.ITA.Support.amount`](../../Canteen/ITA/S56/Support.lean#L117), [`Canteen.ITA.Support.child_support_first`](../../Canteen/ITA/S56/Support.lean#L132), [`Canteen.ITA.Support.amount_le`](../../Canteen/ITA/S56/Support.lean#L138), [`Canteen.ITA.Support.Order.commencementDay`](../../Canteen/ITA/S56/Support.lean#L63), [`Canteen.ITA.Support.childSupportFrom`](../../Canteen/ITA/S56/Support.lean#L75), [`Canteen.ITA.Support.b`](../../Canteen/ITA/S56/Support.lean#L101), [`Canteen.ITA.Support.made_after`](../../Canteen/ITA/S56/Support.lean#L144), [`Canteen.ITA.Support.old_untouched`](../../Canteen/ITA/S56/Support.lean#L148)
 
 ### R60. Child care expenses
 
