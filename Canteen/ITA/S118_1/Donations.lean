@@ -22,7 +22,7 @@ $200 and the amount taxable over the 117(2)(e) threshold; E 29%, F total gifts o
 The gains and recapture in B to D are given, and E is nil. The cultural and ecological gifts (with their five-year
 carryforward, and the certifications) are given as totals. The credit is rounded down to the cent.
 The eligible amount and split receipting (248(30) to (33)) are in `EligibleAmount`. 118.1(5.4) to (7.1) are in `GiftDesignation`, and 118.1(4.1) to (5.2) (gifts on death) in `GiftsOnDeath`. 118.1(13) to (16) and (18) (non-qualifying
-securities) are in `NonQualifyingSecurities`. 118.1(19), (21) to (24) are in `OptionsToDonees`. 118.1(25) to (27) are in `ReturnedProperty`. Not encoded: 118.1(8) to (12), (17), (20).
+securities) are in `NonQualifyingSecurities`. 118.1(19), (21) to (24) are in `OptionsToDonees`. 118.1(25) to (27) are in `ReturnedProperty`. 118.1(8) to (12) and (17) are in `GiftRules`. 118.1(20) (financial institution) is a fact for 118.1(18).
 -/
 
 namespace Canteen.ITA.Donations

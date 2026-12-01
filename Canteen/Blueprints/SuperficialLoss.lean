@@ -127,6 +127,7 @@ import Canteen.ITA.S118_1.GiftsOnDeath
 import Canteen.ITA.S118_1.NonQualifyingSecurities
 import Canteen.ITA.S118_1.OptionsToDonees
 import Canteen.ITA.S118_1.ReturnedProperty
+import Canteen.ITA.S118_1.GiftRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1364,6 +1365,15 @@ def blueprint : Blueprint where
             "original value and, with the returned value, covers it."
           lean := [``ReturnedProperty.proceeds, ``ReturnedProperty.gift, ``ReturnedProperty.informationReturn,
             ``ReturnedProperty.same_returned, ``ReturnedProperty.gift_le],
+          uses := ["R43"] },
+        { id := "R129", kind := .law, title := "Partnership gifts, commuters, certified values, ecological servitudes", citation := "ITA 118.1(8) to (12), (17)"
+          statement := "A partner is deemed to give its share of a partnership's gift (118.1(8)); a border commuter's gifts to US " ++
+            "charities count (118.1(9)); a value certified by the Cultural Property Export Review Board or the Minister of the " ++
+            "Environment within two years governs (118.1(10), (10.1), (11)); a conservation servitude is valued at no less than " ++
+            "the fall in the land's value (118.1(12)); a loanback reduces only one gift (118.1(17)). Proven: a partner's share " ++
+            "never exceeds the gift, a servitude never below the land's loss, and a loanback not counted twice."
+          lean := [``GiftRules.partnerShare, ``GiftRules.Commuter.qualifies, ``GiftRules.certifiedValue, ``GiftRules.Ecological.value,
+            ``GiftRules.remainingLoanback, ``GiftRules.share_le, ``GiftRules.servitude_ge, ``GiftRules.no_double],
           uses := ["R43"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

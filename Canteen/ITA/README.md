@@ -125,6 +125,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S118_1/NonQualifyingSecurities.lean`: subsections 118.1(13) to (16) and (18)
 - `S118_1/OptionsToDonees.lean`: subsections 118.1(19) and (21) to (24)
 - `S118_1/ReturnedProperty.lean`: subsections 118.1(25) to (27)
+- `S118_1/GiftRules.lean`: subsections 118.1(8) to (12) and (17)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (3.32), (4) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

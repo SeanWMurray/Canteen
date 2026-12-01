@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 168 statements:** 149 proven, 16 encoded, 3 not formalized.
+**Status of the 169 statements:** 150 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -168,16 +168,17 @@ graph TD
   n155["R126 · Gifts of non-qualifying securities, and loanbacks"]:::proven
   n156["R127 · Excepted gifts, and options granted to a qualified donee"]:::proven
   n157["R128 · Property returned to a donor"]:::proven
-  n158["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n159["R87 · The student loan interest credit"]:::proven
-  n160["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n161["R35 · An individual's year, to taxable income and tax"]:::proven
-  n162["R48 · The minimum tax"]:::proven
-  n163["R11 · The principal residence exemption"]:::proven
-  n164["R2 · Cost of the substituted property"]:::proven
-  n165["N1 · Inputs decided by other provisions"]:::notFormalized
-  n166["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n167["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n158["R129 · Partnership gifts, commuters, certified values, ecological servitudes"]:::proven
+  n159["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n160["R87 · The student loan interest credit"]:::proven
+  n161["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n162["R35 · An individual's year, to taxable income and tax"]:::proven
+  n163["R48 · The minimum tax"]:::proven
+  n164["R11 · The principal residence exemption"]:::proven
+  n165["R2 · Cost of the substituted property"]:::proven
+  n166["N1 · Inputs decided by other provisions"]:::notFormalized
+  n167["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n168["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -343,59 +344,60 @@ graph TD
   n152 --> n155
   n76 --> n156
   n76 --> n157
-  n44 --> n158
-  n45 --> n158
-  n57 --> n158
-  n60 --> n158
-  n77 --> n158
-  n78 --> n158
-  n80 --> n158
-  n101 --> n158
-  n102 --> n158
-  n103 --> n158
-  n44 --> n161
-  n45 --> n161
-  n53 --> n161
-  n55 --> n161
-  n56 --> n161
-  n58 --> n161
-  n73 --> n161
-  n74 --> n161
-  n75 --> n161
-  n76 --> n161
-  n81 --> n161
-  n82 --> n161
-  n83 --> n161
-  n84 --> n161
-  n85 --> n161
-  n87 --> n161
-  n88 --> n161
-  n89 --> n161
-  n90 --> n161
-  n91 --> n161
-  n92 --> n161
-  n93 --> n161
-  n94 --> n161
-  n97 --> n161
-  n100 --> n161
-  n159 --> n161
-  n160 --> n161
+  n76 --> n158
+  n44 --> n159
+  n45 --> n159
+  n57 --> n159
+  n60 --> n159
+  n77 --> n159
+  n78 --> n159
+  n80 --> n159
+  n101 --> n159
+  n102 --> n159
+  n103 --> n159
+  n44 --> n162
+  n45 --> n162
+  n53 --> n162
+  n55 --> n162
+  n56 --> n162
+  n58 --> n162
+  n73 --> n162
+  n74 --> n162
+  n75 --> n162
+  n76 --> n162
+  n81 --> n162
+  n82 --> n162
+  n83 --> n162
+  n84 --> n162
+  n85 --> n162
+  n87 --> n162
+  n88 --> n162
+  n89 --> n162
+  n90 --> n162
+  n91 --> n162
+  n92 --> n162
+  n93 --> n162
+  n94 --> n162
+  n97 --> n162
+  n100 --> n162
+  n160 --> n162
   n161 --> n162
-  n44 --> n163
-  n50 --> n163
-  n11 --> n164
-  n1 --> n165
-  n5 --> n165
-  n6 --> n165
-  n8 --> n165
-  n37 --> n165
-  n164 --> n165
-  n38 --> n165
-  n30 --> n166
-  n32 --> n167
-  n34 --> n167
-  n39 --> n167
-  n42 --> n167
+  n162 --> n163
+  n44 --> n164
+  n50 --> n164
+  n11 --> n165
+  n1 --> n166
+  n5 --> n166
+  n6 --> n166
+  n8 --> n166
+  n37 --> n166
+  n165 --> n166
+  n38 --> n166
+  n30 --> n167
+  n32 --> n168
+  n34 --> n168
+  n39 --> n168
+  n42 --> n168
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -570,16 +572,17 @@ graph TD
   n155["R126"]:::proven
   n156["R127"]:::proven
   n157["R128"]:::proven
-  n158["R70"]:::proven
-  n159["R87"]:::proven
-  n160["R94"]:::proven
-  n161["R35"]:::proven
-  n162["R48"]:::proven
-  n163["R11"]:::proven
-  n164["R2"]:::proven
-  n165["N1"]:::notFormalized
-  n166["N2"]:::notFormalized
-  n167["N4"]:::notFormalized
+  n158["R129"]:::proven
+  n159["R70"]:::proven
+  n160["R87"]:::proven
+  n161["R94"]:::proven
+  n162["R35"]:::proven
+  n163["R48"]:::proven
+  n164["R11"]:::proven
+  n165["R2"]:::proven
+  n166["N1"]:::notFormalized
+  n167["N2"]:::notFormalized
+  n168["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -825,68 +828,69 @@ graph TD
   n152 -.-> n155
   n76 -.-> n156
   n76 -.-> n157
-  n44 --> n158
-  n57 --> n158
-  n45 --> n158
-  n101 --> n158
-  n102 --> n158
-  n103 --> n158
-  n78 --> n158
-  n77 --> n158
-  n80 --> n158
-  n60 -.-> n158
-  n93 --> n161
-  n55 --> n161
-  n94 --> n161
-  n81 --> n161
-  n91 --> n161
-  n84 --> n161
-  n58 --> n161
-  n97 --> n161
-  n160 --> n161
-  n44 --> n161
-  n87 --> n161
-  n73 --> n161
-  n56 --> n161
-  n100 --> n161
-  n92 --> n161
-  n85 --> n161
-  n45 --> n161
-  n53 --> n161
-  n89 --> n161
-  n90 --> n161
-  n159 --> n161
-  n82 --> n161
-  n74 --> n161
-  n83 --> n161
-  n76 --> n161
-  n75 --> n161
-  n88 -.-> n161
+  n76 -.-> n158
+  n44 --> n159
+  n57 --> n159
+  n45 --> n159
+  n101 --> n159
+  n102 --> n159
+  n103 --> n159
+  n78 --> n159
+  n77 --> n159
+  n80 --> n159
+  n60 -.-> n159
+  n93 --> n162
   n55 --> n162
-  n161 --> n162
+  n94 --> n162
   n81 --> n162
   n91 --> n162
   n84 --> n162
   n58 --> n162
-  n45 --> n162
+  n97 --> n162
+  n161 --> n162
+  n44 --> n162
   n87 --> n162
   n73 --> n162
+  n56 --> n162
   n100 --> n162
-  n44 -.-> n163
-  n50 -.-> n163
-  n11 -.-> n164
-  n1 -.-> n165
-  n5 -.-> n165
-  n6 -.-> n165
-  n8 -.-> n165
-  n37 -.-> n165
-  n164 -.-> n165
-  n38 -.-> n165
-  n30 -.-> n166
-  n32 -.-> n167
-  n34 -.-> n167
-  n39 -.-> n167
-  n42 -.-> n167
+  n92 --> n162
+  n85 --> n162
+  n45 --> n162
+  n53 --> n162
+  n89 --> n162
+  n90 --> n162
+  n160 --> n162
+  n82 --> n162
+  n74 --> n162
+  n83 --> n162
+  n76 --> n162
+  n75 --> n162
+  n88 -.-> n162
+  n55 --> n163
+  n162 --> n163
+  n81 --> n163
+  n91 --> n163
+  n84 --> n163
+  n58 --> n163
+  n45 --> n163
+  n87 --> n163
+  n73 --> n163
+  n100 --> n163
+  n44 -.-> n164
+  n50 -.-> n164
+  n11 -.-> n165
+  n1 -.-> n166
+  n5 -.-> n166
+  n6 -.-> n166
+  n8 -.-> n166
+  n37 -.-> n166
+  n165 -.-> n166
+  n38 -.-> n166
+  n30 -.-> n167
+  n32 -.-> n168
+  n34 -.-> n168
+  n39 -.-> n168
+  n42 -.-> n168
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2169,6 +2173,14 @@ A gift of shares at arm's length to a donee other than a private foundation is a
 When a qualified donee returns receipted property, or compensation or a substitute for it, the original transfer was neither a disposition nor a gift; for other property, the donor disposes of the original then for the greater of the returned property's value and the original's, and the gift is cut to the excess of the original value over the returned value (118.1(25), (26)); above $50, the donee files an information return (118.1(27)). Proven: the property itself returned leaves no gift or disposition, and the surviving gift never exceeds the original value and, with the returned value, covers it.
 
 **Lean:** [`Canteen.ITA.ReturnedProperty.proceeds`](../../Canteen/ITA/S118_1/ReturnedProperty.lean#L41), [`Canteen.ITA.ReturnedProperty.gift`](../../Canteen/ITA/S118_1/ReturnedProperty.lean#L46), [`Canteen.ITA.ReturnedProperty.informationReturn`](../../Canteen/ITA/S118_1/ReturnedProperty.lean#L51), [`Canteen.ITA.ReturnedProperty.same_returned`](../../Canteen/ITA/S118_1/ReturnedProperty.lean#L66), [`Canteen.ITA.ReturnedProperty.gift_le`](../../Canteen/ITA/S118_1/ReturnedProperty.lean#L71)
+
+### R129. Partnership gifts, commuters, certified values, ecological servitudes
+
+**Status:** proven · **Citation:** ITA 118.1(8) to (12), (17) · **Uses:** R43
+
+A partner is deemed to give its share of a partnership's gift (118.1(8)); a border commuter's gifts to US charities count (118.1(9)); a value certified by the Cultural Property Export Review Board or the Minister of the Environment within two years governs (118.1(10), (10.1), (11)); a conservation servitude is valued at no less than the fall in the land's value (118.1(12)); a loanback reduces only one gift (118.1(17)). Proven: a partner's share never exceeds the gift, a servitude never below the land's loss, and a loanback not counted twice.
+
+**Lean:** [`Canteen.ITA.GiftRules.partnerShare`](../../Canteen/ITA/S118_1/GiftRules.lean#L32), [`Canteen.ITA.GiftRules.Commuter.qualifies`](../../Canteen/ITA/S118_1/GiftRules.lean#L44), [`Canteen.ITA.GiftRules.certifiedValue`](../../Canteen/ITA/S118_1/GiftRules.lean#L46), [`Canteen.ITA.GiftRules.Ecological.value`](../../Canteen/ITA/S118_1/GiftRules.lean#L56), [`Canteen.ITA.GiftRules.remainingLoanback`](../../Canteen/ITA/S118_1/GiftRules.lean#L60), [`Canteen.ITA.GiftRules.share_le`](../../Canteen/ITA/S118_1/GiftRules.lean#L68), [`Canteen.ITA.GiftRules.servitude_ge`](../../Canteen/ITA/S118_1/GiftRules.lean#L76), [`Canteen.ITA.GiftRules.no_double`](../../Canteen/ITA/S118_1/GiftRules.lean#L79)
 
 ### R70. A corporation's year, to taxable income and tax
 
