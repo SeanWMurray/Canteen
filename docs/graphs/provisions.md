@@ -170,8 +170,9 @@ flowchart BT
   v161["69(11)-(13) dispositions below value to use another's deductions"]:::prov
   v162["129(1)-(1.2), (4.1), (4.2), (6) dividend refund conditions, associated payments"]:::prov
   v163["191.1 the tax on taxable preferred share dividends"]:::prov
-  v164["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v165["50(2) bad personal-use debts"]:::prov
+  v164["187.2, 187.3, 123.5 Part IV.1 and the personal services business tax"]:::prov
+  v165["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v166["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -283,13 +284,13 @@ flowchart BT
   v144 --> v146
   v144 --> v147
   v41 --> v148
-  v19 --> v164
-  v20 --> v164
-  v32 --> v164
-  v80 --> v164
-  v71 --> v164
-  v81 --> v164
-  v73 --> v164
-  v35 --> v164
+  v19 --> v165
+  v20 --> v165
+  v32 --> v165
+  v80 --> v165
+  v71 --> v165
+  v81 --> v165
+  v73 --> v165
+  v35 --> v165
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

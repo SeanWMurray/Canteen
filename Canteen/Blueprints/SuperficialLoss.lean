@@ -155,6 +155,7 @@ import Canteen.ITA.S18.PersonalServicesExpenses
 import Canteen.ITA.S69.ShelteredDisposition
 import Canteen.ITA.S129.DividendRefundRules
 import Canteen.ITA.S191.PreferredShareTax
+import Canteen.ITA.S187.PartIV1
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1796,6 +1797,13 @@ def blueprint : Blueprint where
           lean := [``PreferredShareTax.baseAllowance, ``PreferredShareTax.allowance, ``PreferredShareTax.shortTermRate,
             ``PreferredShareTax.tax, ``PreferredShareTax.multiplierTenths, ``PreferredShareTax.deduction,
             ``PreferredShareTax.base_le, ``PreferredShareTax.within_allowance, ``PreferredShareTax.deduction_after_2011] },
+        { id := "R157", kind := .law, title := "Part IV.1, and the tax on personal services business income", citation := "ITA 187.2; 187.3(1); 123.5"
+          statement := "A corporation receiving deductible dividends on taxable preferred shares (unless the payer elected, or " ++
+            "the dividend is excepted) pays 10% of them, as does a restricted financial institution on taxable RFI shares; " ++
+            "a corporation's personal services business income bears 5% more Part I tax. Proven: never more than 10% of " ++
+            "the dividend, and nothing on an elected class."
+          lean := [``PartIV1.Received.tax, ``PartIV1.tax, ``PartIV1.rfiTax, ``PartIV1.psbTax, ``PartIV1.tax_le, ``PartIV1.elected_nil],
+          uses := ["R156"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

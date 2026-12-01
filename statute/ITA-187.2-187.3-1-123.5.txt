@@ -1,0 +1,11 @@
+Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), sections 123.5 and 187.2, and subsection 187.3(1)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+123.5 There shall be added to the tax otherwise payable under this Part for each taxation year by a corporation an amount equal to 5% of the corporation’s taxable income for the year from a personal services business.
+
+187.2 Every corporation shall, on or before its balance-due day for a taxation year, pay a tax under this Part for the year equal to 10% of the total of all amounts each of which is a dividend, other than an excepted dividend, received by the corporation in the year on a taxable preferred share (other than a share of a class in respect of which an election under subsection 191.2(1) has been made) to the extent that an amount in respect of the dividend was deductible under section 112 or 113 or subsection 138(6) in computing its taxable income for the year or under subsection 115(1) in computing its taxable income earned in Canada for the year.
+
+187.3(1) Every restricted financial institution shall, on or before its balance-due day for a taxation year, pay a tax under this Part for the year equal to 10% of the total of all amounts each of which is a dividend, other than an excepted dividend, received by the institution at any time in the year on a share acquired by any person before that time and after 8:00 p.m. Eastern Daylight Saving Time, June 18, 1987 that was, at the time the dividend was paid, a taxable RFI share to the extent that an amount in respect of the dividend was deductible under section 112 or 113 or subsection 138(6) in computing its taxable income for the year or under subsection 115(1) in computing its taxable income earned in Canada for the year.

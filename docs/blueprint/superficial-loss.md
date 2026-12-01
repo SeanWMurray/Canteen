@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 196 statements:** 177 proven, 16 encoded, 3 not formalized.
+**Status of the 197 statements:** 178 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -196,16 +196,17 @@ graph TD
   n183["R154 · Dispositions below value to use another's deductions"]:::proven
   n184["R155 · Conditions on the dividend refund, and associated corporations' payments"]:::proven
   n185["R156 · The tax on taxable preferred share dividends"]:::proven
-  n186["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n187["R87 · The student loan interest credit"]:::proven
-  n188["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n189["R35 · An individual's year, to taxable income and tax"]:::proven
-  n190["R48 · The minimum tax"]:::proven
-  n191["R11 · The principal residence exemption"]:::proven
-  n192["R2 · Cost of the substituted property"]:::proven
-  n193["N1 · Inputs decided by other provisions"]:::notFormalized
-  n194["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n195["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n186["R157 · Part IV.1, and the tax on personal services business income"]:::proven
+  n187["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n188["R87 · The student loan interest credit"]:::proven
+  n189["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n190["R35 · An individual's year, to taxable income and tax"]:::proven
+  n191["R48 · The minimum tax"]:::proven
+  n192["R11 · The principal residence exemption"]:::proven
+  n193["R2 · Cost of the substituted property"]:::proven
+  n194["N1 · Inputs decided by other provisions"]:::notFormalized
+  n195["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n196["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -382,59 +383,60 @@ graph TD
   n66 --> n170
   n165 --> n182
   n78 --> n184
-  n44 --> n186
-  n45 --> n186
-  n57 --> n186
-  n60 --> n186
-  n77 --> n186
-  n78 --> n186
-  n80 --> n186
-  n101 --> n186
-  n102 --> n186
-  n103 --> n186
-  n44 --> n189
-  n45 --> n189
-  n53 --> n189
-  n55 --> n189
-  n56 --> n189
-  n58 --> n189
-  n73 --> n189
-  n74 --> n189
-  n75 --> n189
-  n76 --> n189
-  n81 --> n189
-  n82 --> n189
-  n83 --> n189
-  n84 --> n189
-  n85 --> n189
-  n87 --> n189
-  n88 --> n189
-  n89 --> n189
-  n90 --> n189
-  n91 --> n189
-  n92 --> n189
-  n93 --> n189
-  n94 --> n189
-  n97 --> n189
-  n100 --> n189
-  n187 --> n189
-  n188 --> n189
+  n185 --> n186
+  n44 --> n187
+  n45 --> n187
+  n57 --> n187
+  n60 --> n187
+  n77 --> n187
+  n78 --> n187
+  n80 --> n187
+  n101 --> n187
+  n102 --> n187
+  n103 --> n187
+  n44 --> n190
+  n45 --> n190
+  n53 --> n190
+  n55 --> n190
+  n56 --> n190
+  n58 --> n190
+  n73 --> n190
+  n74 --> n190
+  n75 --> n190
+  n76 --> n190
+  n81 --> n190
+  n82 --> n190
+  n83 --> n190
+  n84 --> n190
+  n85 --> n190
+  n87 --> n190
+  n88 --> n190
+  n89 --> n190
+  n90 --> n190
+  n91 --> n190
+  n92 --> n190
+  n93 --> n190
+  n94 --> n190
+  n97 --> n190
+  n100 --> n190
+  n188 --> n190
   n189 --> n190
-  n44 --> n191
-  n50 --> n191
-  n11 --> n192
-  n1 --> n193
-  n5 --> n193
-  n6 --> n193
-  n8 --> n193
-  n37 --> n193
-  n192 --> n193
-  n38 --> n193
-  n30 --> n194
-  n32 --> n195
-  n34 --> n195
-  n39 --> n195
-  n42 --> n195
+  n190 --> n191
+  n44 --> n192
+  n50 --> n192
+  n11 --> n193
+  n1 --> n194
+  n5 --> n194
+  n6 --> n194
+  n8 --> n194
+  n37 --> n194
+  n193 --> n194
+  n38 --> n194
+  n30 --> n195
+  n32 --> n196
+  n34 --> n196
+  n39 --> n196
+  n42 --> n196
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -637,16 +639,17 @@ graph TD
   n183["R154"]:::proven
   n184["R155"]:::proven
   n185["R156"]:::proven
-  n186["R70"]:::proven
-  n187["R87"]:::proven
-  n188["R94"]:::proven
-  n189["R35"]:::proven
-  n190["R48"]:::proven
-  n191["R11"]:::proven
-  n192["R2"]:::proven
-  n193["N1"]:::notFormalized
-  n194["N2"]:::notFormalized
-  n195["N4"]:::notFormalized
+  n186["R157"]:::proven
+  n187["R70"]:::proven
+  n188["R87"]:::proven
+  n189["R94"]:::proven
+  n190["R35"]:::proven
+  n191["R48"]:::proven
+  n192["R11"]:::proven
+  n193["R2"]:::proven
+  n194["N1"]:::notFormalized
+  n195["N2"]:::notFormalized
+  n196["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -903,68 +906,69 @@ graph TD
   n66 -.-> n170
   n165 -.-> n182
   n78 -.-> n184
-  n44 --> n186
-  n57 --> n186
-  n45 --> n186
-  n101 --> n186
-  n102 --> n186
-  n103 --> n186
-  n78 --> n186
-  n77 --> n186
-  n80 --> n186
-  n60 -.-> n186
-  n93 --> n189
-  n55 --> n189
-  n94 --> n189
-  n81 --> n189
-  n91 --> n189
-  n84 --> n189
-  n58 --> n189
-  n87 --> n189
-  n97 --> n189
-  n188 --> n189
-  n44 --> n189
-  n73 --> n189
-  n56 --> n189
-  n100 --> n189
-  n92 --> n189
-  n85 --> n189
-  n53 --> n189
-  n45 --> n189
-  n89 --> n189
-  n90 --> n189
-  n187 --> n189
-  n82 --> n189
-  n74 --> n189
-  n83 --> n189
-  n76 --> n189
-  n75 --> n189
-  n88 -.-> n189
+  n185 -.-> n186
+  n44 --> n187
+  n57 --> n187
+  n45 --> n187
+  n101 --> n187
+  n102 --> n187
+  n103 --> n187
+  n78 --> n187
+  n77 --> n187
+  n80 --> n187
+  n60 -.-> n187
+  n93 --> n190
   n55 --> n190
-  n189 --> n190
+  n94 --> n190
   n81 --> n190
   n91 --> n190
   n84 --> n190
   n58 --> n190
   n87 --> n190
+  n97 --> n190
+  n189 --> n190
+  n44 --> n190
   n73 --> n190
-  n45 --> n190
+  n56 --> n190
   n100 --> n190
-  n44 -.-> n191
-  n50 -.-> n191
-  n11 -.-> n192
-  n1 -.-> n193
-  n5 -.-> n193
-  n6 -.-> n193
-  n8 -.-> n193
-  n37 -.-> n193
-  n192 -.-> n193
-  n38 -.-> n193
-  n30 -.-> n194
-  n32 -.-> n195
-  n34 -.-> n195
-  n39 -.-> n195
-  n42 -.-> n195
+  n92 --> n190
+  n85 --> n190
+  n53 --> n190
+  n45 --> n190
+  n89 --> n190
+  n90 --> n190
+  n188 --> n190
+  n82 --> n190
+  n74 --> n190
+  n83 --> n190
+  n76 --> n190
+  n75 --> n190
+  n88 -.-> n190
+  n55 --> n191
+  n190 --> n191
+  n81 --> n191
+  n91 --> n191
+  n84 --> n191
+  n58 --> n191
+  n87 --> n191
+  n73 --> n191
+  n45 --> n191
+  n100 --> n191
+  n44 -.-> n192
+  n50 -.-> n192
+  n11 -.-> n193
+  n1 -.-> n194
+  n5 -.-> n194
+  n6 -.-> n194
+  n8 -.-> n194
+  n37 -.-> n194
+  n193 -.-> n194
+  n38 -.-> n194
+  n30 -.-> n195
+  n32 -.-> n196
+  n34 -.-> n196
+  n39 -.-> n196
+  n42 -.-> n196
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2471,6 +2475,14 @@ The dividend refund is made only on a return filed within three years, for divid
 A taxable Canadian corporation paying dividends on taxable preferred shares beyond a $500,000 allowance (ground by last year's such dividends over $1 million, shared among associated corporations) pays 40% on short-term preferred shares and elected classes, and 25% on others, and deducts 3.5 times that tax in computing taxable income. Proven: the allowance is at most $500,000, dividends within it bear no tax, and the deduction after 2011 is 3.5 times the tax.
 
 **Lean:** [`Canteen.ITA.PreferredShareTax.baseAllowance`](../../Canteen/ITA/S191/PreferredShareTax.lean#L48), [`Canteen.ITA.PreferredShareTax.allowance`](../../Canteen/ITA/S191/PreferredShareTax.lean#L51), [`Canteen.ITA.PreferredShareTax.shortTermRate`](../../Canteen/ITA/S191/PreferredShareTax.lean#L58), [`Canteen.ITA.PreferredShareTax.tax`](../../Canteen/ITA/S191/PreferredShareTax.lean#L61), [`Canteen.ITA.PreferredShareTax.multiplierTenths`](../../Canteen/ITA/S191/PreferredShareTax.lean#L71), [`Canteen.ITA.PreferredShareTax.deduction`](../../Canteen/ITA/S191/PreferredShareTax.lean#L74), [`Canteen.ITA.PreferredShareTax.base_le`](../../Canteen/ITA/S191/PreferredShareTax.lean#L84), [`Canteen.ITA.PreferredShareTax.within_allowance`](../../Canteen/ITA/S191/PreferredShareTax.lean#L89), [`Canteen.ITA.PreferredShareTax.deduction_after_2011`](../../Canteen/ITA/S191/PreferredShareTax.lean#L94)
+
+### R157. Part IV.1, and the tax on personal services business income
+
+**Status:** proven · **Citation:** ITA 187.2; 187.3(1); 123.5 · **Uses:** R156
+
+A corporation receiving deductible dividends on taxable preferred shares (unless the payer elected, or the dividend is excepted) pays 10% of them, as does a restricted financial institution on taxable RFI shares; a corporation's personal services business income bears 5% more Part I tax. Proven: never more than 10% of the dividend, and nothing on an elected class.
+
+**Lean:** [`Canteen.ITA.PartIV1.Received.tax`](../../Canteen/ITA/S187/PartIV1.lean#L33), [`Canteen.ITA.PartIV1.tax`](../../Canteen/ITA/S187/PartIV1.lean#L36), [`Canteen.ITA.PartIV1.rfiTax`](../../Canteen/ITA/S187/PartIV1.lean#L38), [`Canteen.ITA.PartIV1.psbTax`](../../Canteen/ITA/S187/PartIV1.lean#L41), [`Canteen.ITA.PartIV1.tax_le`](../../Canteen/ITA/S187/PartIV1.lean#L49), [`Canteen.ITA.PartIV1.elected_nil`](../../Canteen/ITA/S187/PartIV1.lean#L55)
 
 ### R70. A corporation's year, to taxable income and tax
 
