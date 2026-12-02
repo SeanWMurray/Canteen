@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 236 statements:** 217 proven, 16 encoded, 3 not formalized.
+**Status of the 237 statements:** 218 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -236,16 +236,17 @@ graph TD
   n223["R194 · Suspended losses on money lenders' and adventurers' property"]:::proven
   n224["R195 · CCPC and substantive CCPC status"]:::proven
   n225["R196 · Goodwill and class 14.1"]:::proven
-  n226["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n227["R87 · The student loan interest credit"]:::proven
-  n228["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n229["R35 · An individual's year, to taxable income and tax"]:::proven
-  n230["R48 · The minimum tax"]:::proven
-  n231["R11 · The principal residence exemption"]:::proven
-  n232["R2 · Cost of the substituted property"]:::proven
-  n233["N1 · Inputs decided by other provisions"]:::notFormalized
-  n234["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n235["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n226["R197 · Taxable capital employed in Canada"]:::proven
+  n227["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n228["R87 · The student loan interest credit"]:::proven
+  n229["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n230["R35 · An individual's year, to taxable income and tax"]:::proven
+  n231["R48 · The minimum tax"]:::proven
+  n232["R11 · The principal residence exemption"]:::proven
+  n233["R2 · Cost of the substituted property"]:::proven
+  n234["N1 · Inputs decided by other provisions"]:::notFormalized
+  n235["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n236["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -444,59 +445,60 @@ graph TD
   n195 --> n222
   n12 --> n223
   n125 --> n225
-  n44 --> n226
-  n45 --> n226
-  n57 --> n226
-  n60 --> n226
-  n77 --> n226
-  n78 --> n226
-  n80 --> n226
-  n101 --> n226
-  n102 --> n226
   n103 --> n226
-  n44 --> n229
-  n45 --> n229
-  n53 --> n229
-  n55 --> n229
-  n56 --> n229
-  n58 --> n229
-  n73 --> n229
-  n74 --> n229
-  n75 --> n229
-  n76 --> n229
-  n81 --> n229
-  n82 --> n229
-  n83 --> n229
-  n84 --> n229
-  n85 --> n229
-  n87 --> n229
-  n88 --> n229
-  n89 --> n229
-  n90 --> n229
-  n91 --> n229
-  n92 --> n229
-  n93 --> n229
-  n94 --> n229
-  n97 --> n229
-  n100 --> n229
-  n227 --> n229
-  n228 --> n229
+  n44 --> n227
+  n45 --> n227
+  n57 --> n227
+  n60 --> n227
+  n77 --> n227
+  n78 --> n227
+  n80 --> n227
+  n101 --> n227
+  n102 --> n227
+  n103 --> n227
+  n44 --> n230
+  n45 --> n230
+  n53 --> n230
+  n55 --> n230
+  n56 --> n230
+  n58 --> n230
+  n73 --> n230
+  n74 --> n230
+  n75 --> n230
+  n76 --> n230
+  n81 --> n230
+  n82 --> n230
+  n83 --> n230
+  n84 --> n230
+  n85 --> n230
+  n87 --> n230
+  n88 --> n230
+  n89 --> n230
+  n90 --> n230
+  n91 --> n230
+  n92 --> n230
+  n93 --> n230
+  n94 --> n230
+  n97 --> n230
+  n100 --> n230
+  n228 --> n230
   n229 --> n230
-  n44 --> n231
-  n50 --> n231
-  n11 --> n232
-  n1 --> n233
-  n5 --> n233
-  n6 --> n233
-  n8 --> n233
-  n37 --> n233
-  n232 --> n233
-  n38 --> n233
-  n30 --> n234
-  n32 --> n235
-  n34 --> n235
-  n39 --> n235
-  n42 --> n235
+  n230 --> n231
+  n44 --> n232
+  n50 --> n232
+  n11 --> n233
+  n1 --> n234
+  n5 --> n234
+  n6 --> n234
+  n8 --> n234
+  n37 --> n234
+  n233 --> n234
+  n38 --> n234
+  n30 --> n235
+  n32 --> n236
+  n34 --> n236
+  n39 --> n236
+  n42 --> n236
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -739,16 +741,17 @@ graph TD
   n223["R194"]:::proven
   n224["R195"]:::proven
   n225["R196"]:::proven
-  n226["R70"]:::proven
-  n227["R87"]:::proven
-  n228["R94"]:::proven
-  n229["R35"]:::proven
-  n230["R48"]:::proven
-  n231["R11"]:::proven
-  n232["R2"]:::proven
-  n233["N1"]:::notFormalized
-  n234["N2"]:::notFormalized
-  n235["N4"]:::notFormalized
+  n226["R197"]:::proven
+  n227["R70"]:::proven
+  n228["R87"]:::proven
+  n229["R94"]:::proven
+  n230["R35"]:::proven
+  n231["R48"]:::proven
+  n232["R11"]:::proven
+  n233["R2"]:::proven
+  n234["N1"]:::notFormalized
+  n235["N2"]:::notFormalized
+  n236["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1027,68 +1030,69 @@ graph TD
   n195 -.-> n222
   n12 -.-> n223
   n125 -.-> n225
-  n44 --> n226
-  n57 --> n226
-  n45 --> n226
-  n101 --> n226
-  n102 --> n226
-  n103 --> n226
-  n78 --> n226
-  n77 --> n226
-  n80 --> n226
-  n60 -.-> n226
-  n93 --> n229
-  n55 --> n229
-  n94 --> n229
-  n81 --> n229
-  n91 --> n229
-  n84 --> n229
-  n58 --> n229
-  n87 --> n229
-  n97 --> n229
-  n228 --> n229
-  n44 --> n229
-  n73 --> n229
-  n56 --> n229
-  n100 --> n229
-  n92 --> n229
-  n85 --> n229
-  n53 --> n229
-  n45 --> n229
-  n89 --> n229
-  n90 --> n229
-  n227 --> n229
-  n82 --> n229
-  n74 --> n229
-  n83 --> n229
-  n76 --> n229
-  n75 --> n229
-  n88 -.-> n229
+  n103 -.-> n226
+  n44 --> n227
+  n57 --> n227
+  n45 --> n227
+  n101 --> n227
+  n102 --> n227
+  n103 --> n227
+  n78 --> n227
+  n77 --> n227
+  n80 --> n227
+  n60 -.-> n227
+  n93 --> n230
   n55 --> n230
-  n229 --> n230
+  n94 --> n230
   n81 --> n230
   n91 --> n230
   n84 --> n230
   n58 --> n230
   n87 --> n230
+  n97 --> n230
+  n229 --> n230
+  n44 --> n230
   n73 --> n230
-  n45 --> n230
+  n56 --> n230
   n100 --> n230
-  n44 -.-> n231
-  n50 -.-> n231
-  n11 -.-> n232
-  n1 -.-> n233
-  n5 -.-> n233
-  n6 -.-> n233
-  n8 -.-> n233
-  n37 -.-> n233
-  n232 -.-> n233
-  n38 -.-> n233
-  n30 -.-> n234
-  n32 -.-> n235
-  n34 -.-> n235
-  n39 -.-> n235
-  n42 -.-> n235
+  n92 --> n230
+  n85 --> n230
+  n53 --> n230
+  n45 --> n230
+  n89 --> n230
+  n90 --> n230
+  n228 --> n230
+  n82 --> n230
+  n74 --> n230
+  n83 --> n230
+  n76 --> n230
+  n75 --> n230
+  n88 -.-> n230
+  n55 --> n231
+  n230 --> n231
+  n81 --> n231
+  n91 --> n231
+  n84 --> n231
+  n58 --> n231
+  n87 --> n231
+  n73 --> n231
+  n45 --> n231
+  n100 --> n231
+  n44 -.-> n232
+  n50 -.-> n232
+  n11 -.-> n233
+  n1 -.-> n234
+  n5 -.-> n234
+  n6 -.-> n234
+  n8 -.-> n234
+  n37 -.-> n234
+  n233 -.-> n234
+  n38 -.-> n234
+  n30 -.-> n235
+  n32 -.-> n236
+  n34 -.-> n236
+  n39 -.-> n236
+  n42 -.-> n236
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2915,6 +2919,14 @@ A private Canadian corporation is a CCPC unless non-residents and public corpora
 Each business has one goodwill property, added to by goodwill acquired and by capital outlays that buy no property, and reduced (up to its cost) by goodwill disposed of and by capital receipts; former eligible capital property entered class 14.1 in 2017 at 4/3 of the cumulative eligible capital, with the difference deemed claimed, and on its disposal a quarter is added back so the never-deductible quarter is not recaptured; incorporation costs are deductible up to $3,000. Proven: goodwill disposed of and left add up to its cost, the 2017 allocation is within the class, the add-back is at most a quarter of the proceeds, and the incorporation deduction at most $3,000.
 
 **Lean:** [`Canteen.ITA.GoodwillClass.disposedCost`](../../Canteen/ITA/S13/GoodwillClass.lean#L35), [`Canteen.ITA.GoodwillClass.Outlay.goodwill`](../../Canteen/ITA/S13/GoodwillClass.lean#L51), [`Canteen.ITA.GoodwillClass.receiptProceeds`](../../Canteen/ITA/S13/GoodwillClass.lean#L55), [`Canteen.ITA.GoodwillClass.Transition.capitalCost`](../../Canteen/ITA/S13/GoodwillClass.lean#L70), [`Canteen.ITA.GoodwillClass.Transition.goodwillCost`](../../Canteen/ITA/S13/GoodwillClass.lean#L78), [`Canteen.ITA.GoodwillClass.Transition.deemedAllowance`](../../Canteen/ITA/S13/GoodwillClass.lean#L81), [`Canteen.ITA.GoodwillClass.deemedAddition`](../../Canteen/ITA/S13/GoodwillClass.lean#L89), [`Canteen.ITA.GoodwillClass.goodwillLimit`](../../Canteen/ITA/S13/GoodwillClass.lean#L93), [`Canteen.ITA.GoodwillClass.incorporation`](../../Canteen/ITA/S13/GoodwillClass.lean#L98), [`Canteen.ITA.GoodwillClass.goodwill_split`](../../Canteen/ITA/S13/GoodwillClass.lean#L107), [`Canteen.ITA.GoodwillClass.allocation_within`](../../Canteen/ITA/S13/GoodwillClass.lean#L119), [`Canteen.ITA.GoodwillClass.quarter`](../../Canteen/ITA/S13/GoodwillClass.lean#L122), [`Canteen.ITA.GoodwillClass.incorporation_le`](../../Canteen/ITA/S13/GoodwillClass.lean#L125)
+
+### R197. Taxable capital employed in Canada
+
+**Status:** proven · **Citation:** ITA 181.2(1)-(4) · **Uses:** R72
+
+A corporation's capital is its equity, untaxed reserves, loans, bonds and long-term debts (with its partnerships' share), less deficits and deferred tax debits; less its investments in other corporations and partnerships, it is taxable capital, and its Canadian proportion is taxable capital employed in Canada, which (with associated corporations') grinds the small business limit. Proven: never more than the capital, a pure holding company has none, and a wholly Canadian corporation's is all of it.
+
+**Lean:** [`Canteen.ITA.TaxableCapital.capital`](../../Canteen/ITA/S181/TaxableCapital.lean#L52), [`Canteen.ITA.TaxableCapital.taxableCapital`](../../Canteen/ITA/S181/TaxableCapital.lean#L57), [`Canteen.ITA.TaxableCapital.employedInCanada`](../../Canteen/ITA/S181/TaxableCapital.lean#L60), [`Canteen.ITA.TaxableCapital.toBusinessLimit`](../../Canteen/ITA/S181/TaxableCapital.lean#L63), [`Canteen.ITA.TaxableCapital.employed_le`](../../Canteen/ITA/S181/TaxableCapital.lean#L74), [`Canteen.ITA.TaxableCapital.holding`](../../Canteen/ITA/S181/TaxableCapital.lean#L80), [`Canteen.ITA.TaxableCapital.all_canadian`](../../Canteen/ITA/S181/TaxableCapital.lean#L83)
 
 ### R70. A corporation's year, to taxable income and tax
 

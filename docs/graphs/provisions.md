@@ -210,8 +210,9 @@ flowchart BT
   v201["18(13)-(16) suspended inventory losses"]:::prov
   v202["125(7), 248(1) CCPC and substantive CCPC"]:::prov
   v203["13(34)-(39), 20(1)(b) goodwill and class 14.1"]:::prov
-  v204["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v205["50(2) bad personal-use debts"]:::prov
+  v204["181.2 taxable capital employed in Canada"]:::prov
+  v205["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v206["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -329,13 +330,14 @@ flowchart BT
   v70 --> v175
   v180 --> v188
   v184 --> v189
-  v19 --> v204
-  v20 --> v204
-  v32 --> v204
-  v80 --> v204
-  v71 --> v204
   v81 --> v204
-  v73 --> v204
-  v35 --> v204
+  v19 --> v205
+  v20 --> v205
+  v32 --> v205
+  v80 --> v205
+  v71 --> v205
+  v81 --> v205
+  v73 --> v205
+  v35 --> v205
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

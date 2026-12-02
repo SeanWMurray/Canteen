@@ -195,6 +195,7 @@ import Canteen.ITA.S127.ControlChange
 import Canteen.ITA.S18.InventoryLossSuspension
 import Canteen.ITA.S125.CcpcStatus
 import Canteen.ITA.S13.GoodwillClass
+import Canteen.ITA.S181.TaxableCapital
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2249,6 +2250,15 @@ def blueprint : Blueprint where
             ``GoodwillClass.Transition.capitalCost, ``GoodwillClass.Transition.goodwillCost, ``GoodwillClass.Transition.deemedAllowance,
             ``GoodwillClass.deemedAddition, ``GoodwillClass.goodwillLimit, ``GoodwillClass.incorporation, ``GoodwillClass.goodwill_split,
             ``GoodwillClass.allocation_within, ``GoodwillClass.quarter, ``GoodwillClass.incorporation_le], uses := ["R96"] },
+        { id := "R197", kind := .law, title := "Taxable capital employed in Canada", citation := "ITA 181.2(1)-(4)"
+          statement := "A corporation's capital is its equity, untaxed reserves, loans, bonds and long-term debts (with its " ++
+            "partnerships' share), less deficits and deferred tax debits; less its investments in other corporations and " ++
+            "partnerships, it is taxable capital, and its Canadian proportion is taxable capital employed in Canada, which " ++
+            "(with associated corporations') grinds the small business limit. Proven: never more than the capital, a pure " ++
+            "holding company has none, and a wholly Canadian corporation's is all of it."
+          lean := [``TaxableCapital.capital, ``TaxableCapital.taxableCapital, ``TaxableCapital.employedInCanada,
+            ``TaxableCapital.toBusinessLimit, ``TaxableCapital.employed_le, ``TaxableCapital.holding, ``TaxableCapital.all_canadian],
+          uses := ["R72"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

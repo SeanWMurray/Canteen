@@ -182,6 +182,7 @@ import Canteen.ITA.S127.ControlChange
 import Canteen.ITA.S18.InventoryLossSuspension
 import Canteen.ITA.S125.CcpcStatus
 import Canteen.ITA.S13.GoodwillClass
+import Canteen.ITA.S181.TaxableCapital
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -479,6 +480,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S18.InventoryLossSuspension, "18(13)-(16) suspended inventory losses"),
    (`Canteen.ITA.S125.CcpcStatus, "125(7), 248(1) CCPC and substantive CCPC"),
    (`Canteen.ITA.S13.GoodwillClass, "13(34)-(39), 20(1)(b) goodwill and class 14.1"),
+   (`Canteen.ITA.S181.TaxableCapital, "181.2 taxable capital employed in Canada"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
