@@ -225,6 +225,7 @@ import Canteen.ITA.S18.InventoryLossSuspension
 import Canteen.ITA.S125.CcpcStatus
 import Canteen.ITA.S13.GoodwillClass
 import Canteen.ITA.S181.TaxableCapital
+import Canteen.ITA.S125.AdjustedInvestmentIncome
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -495,3 +496,4 @@ import Canteen.Tests.InventoryLossSuspension
 import Canteen.Tests.CcpcStatus
 import Canteen.Tests.GoodwillClass
 import Canteen.Tests.TaxableCapital
+import Canteen.Tests.AdjustedInvestmentIncome

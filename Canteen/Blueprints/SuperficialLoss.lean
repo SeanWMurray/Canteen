@@ -196,6 +196,7 @@ import Canteen.ITA.S18.InventoryLossSuspension
 import Canteen.ITA.S125.CcpcStatus
 import Canteen.ITA.S13.GoodwillClass
 import Canteen.ITA.S181.TaxableCapital
+import Canteen.ITA.S125.AdjustedInvestmentIncome
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2259,6 +2260,16 @@ def blueprint : Blueprint where
           lean := [``TaxableCapital.capital, ``TaxableCapital.taxableCapital, ``TaxableCapital.employedInCanada,
             ``TaxableCapital.toBusinessLimit, ``TaxableCapital.employed_le, ``TaxableCapital.holding, ``TaxableCapital.all_canadian],
           uses := ["R72"] },
+        { id := "R198", kind := .law, title := "Aggregate and adjusted aggregate investment income", citation := "ITA 129(4) \"aggregate investment income\"; 125(7) \"adjusted aggregate investment income\", \"active asset\""
+          statement := "Aggregate investment income is net taxable capital gains (less net capital losses deducted) and property " ++
+            "income other than deductible dividends, less property losses; the adjusted amount leaves out gains on active assets " ++
+            "and the loss deduction, counts portfolio dividends, specified investment business income and life insurance " ++
+            "amounts, and ignores the 91(4) deduction; the group's adjusted amount grinds the business limit. Proven: active " ++
+            "asset gains never count, a portfolio dividend leaves AII unchanged, and the net capital loss deduction does not " ++
+            "reduce the adjusted amount."
+          lean := [``AdjustedInvestmentIncome.aii, ``AdjustedInvestmentIncome.aaii, ``AdjustedInvestmentIncome.toBusinessLimit,
+            ``AdjustedInvestmentIncome.active_gains_out, ``AdjustedInvestmentIncome.portfolio_counts,
+            ``AdjustedInvestmentIncome.ncl_ignored], uses := ["R72"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

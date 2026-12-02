@@ -211,8 +211,9 @@ flowchart BT
   v202["125(7), 248(1) CCPC and substantive CCPC"]:::prov
   v203["13(34)-(39), 20(1)(b) goodwill and class 14.1"]:::prov
   v204["181.2 taxable capital employed in Canada"]:::prov
-  v205["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v206["50(2) bad personal-use debts"]:::prov
+  v205["129(4), 125(7) aggregate and adjusted aggregate investment income"]:::prov
+  v206["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v207["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -331,13 +332,14 @@ flowchart BT
   v180 --> v188
   v184 --> v189
   v81 --> v204
-  v19 --> v205
-  v20 --> v205
-  v32 --> v205
-  v80 --> v205
-  v71 --> v205
   v81 --> v205
-  v73 --> v205
-  v35 --> v205
+  v19 --> v206
+  v20 --> v206
+  v32 --> v206
+  v80 --> v206
+  v71 --> v206
+  v81 --> v206
+  v73 --> v206
+  v35 --> v206
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
