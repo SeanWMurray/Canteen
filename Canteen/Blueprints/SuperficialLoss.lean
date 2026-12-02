@@ -172,6 +172,7 @@ import Canteen.ITA.S66.FlowThroughShares
 import Canteen.ITA.S17.NonResidentDebt
 import Canteen.ITA.S212_3.ForeignAffiliateDumping
 import Canteen.ITA.S91.ForeignAccrualPropertyIncome
+import Canteen.ITA.S126.ForeignTaxCredit
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1996,6 +1997,17 @@ def blueprint : Blueprint where
             ``ForeignAccrualPropertyIncome.Dividend.deduction, ``ForeignAccrualPropertyIncome.Dividend.previouslyTaxed,
             ``ForeignAccrualPropertyIncome.deduction_le, ``ForeignAccrualPropertyIncome.e_le, ``ForeignAccrualPropertyIncome.quarter_taxed,
             ``ForeignAccrualPropertyIncome.exempt_whole, ``ForeignAccrualPropertyIncome.taxable_le] },
+        { id := "R174", kind := .law, title := "Foreign tax credits", citation := "ITA 126(1), (2), (2.1), (2.3), (7)"
+          statement := "Foreign non-business-income tax is credited up to the Canadian tax on the income from that country; " ++
+            "foreign business-income tax, with unused credits of the 10 preceding and 3 following years, up to the Canadian " ++
+            "tax on the business income there and the tax left after the non-business credit, this year's tax first, then the " ++
+            "oldest; the rest is carried. Proven: the non-business credit is within the tax paid and the limit, the limit within " ++
+            "the tax, the business credit within the tax left, this year's tax is split between used and carried, and " ++
+            "claiming nothing leaves the carried credits."
+          lean := [``ForeignTaxCredit.nonBusinessLimit, ``ForeignTaxCredit.nonBusinessCredit, ``ForeignTaxCredit.businessLimit,
+            ``ForeignTaxCredit.businessCredit, ``ForeignTaxCredit.unusedThisYear, ``ForeignTaxCredit.unusedAfter,
+            ``ForeignTaxCredit.nonBusiness_le, ``ForeignTaxCredit.limit_le_tax, ``ForeignTaxCredit.business_le,
+            ``ForeignTaxCredit.current_split, ``ForeignTaxCredit.consume_zero] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
