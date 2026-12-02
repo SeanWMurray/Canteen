@@ -185,6 +185,7 @@ import Canteen.ITA.S95.AffiliateIncomeCharacter
 import Canteen.ITA.S85_1.ShareForShare
 import Canteen.ITA.S143_3.ExpenditureLimits
 import Canteen.ITA.S18.HybridMismatch
+import Canteen.ITA.S79.SurrenderSeizure
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2144,6 +2145,18 @@ def blueprint : Blueprint where
           lean := [``HybridMismatch.offset, ``HybridMismatch.canadianMismatch, ``HybridMismatch.foreignMismatch, ``HybridMismatch.hybrid,
             ``HybridMismatch.denied, ``HybridMismatch.included, ``HybridMismatch.de_minimis, ``HybridMismatch.matched,
             ``HybridMismatch.denied_le, ``HybridMismatch.excepted] },
+        { id := "R187", kind := .law, title := "Property surrendered to and seized by creditors", citation := "ITA 79(2)-(4); 79.1(2), (5)-(8)"
+          statement := "A debtor surrendering property to a creditor for unpaid debts disposes of it for the debts settled " ++
+            "(with senior and other debts extinguished or left unsecured, up to cost, or at value if not at arm's length), " ++
+            "shared among the properties by value; the creditor's cost is the debts' specified cost shared by value, plus " ++
+            "outlays to protect its interest, less reserves; it disposes of the debt at its cost, the rest costing nil for a " ++
+            "capital debt or deductible as a bad debt otherwise. Proven: a single property for one debt is disposed of for that " ++
+            "debt, each property's share is within the total, a capital debt's remainder costs nothing, and a single property's " ++
+            "cost is the debt's specified cost."
+          lean := [``SurrenderSeizure.Surrender.d, ``SurrenderSeizure.Surrender.e, ``SurrenderSeizure.Surrender.total,
+            ``SurrenderSeizure.Surrender.proceeds, ``SurrenderSeizure.Seizure.cost, ``SurrenderSeizure.Seizure.remainingCost,
+            ``SurrenderSeizure.Seizure.badDebt, ``SurrenderSeizure.single, ``SurrenderSeizure.proceeds_le, ``SurrenderSeizure.capital_nil,
+            ``SurrenderSeizure.single_cost] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

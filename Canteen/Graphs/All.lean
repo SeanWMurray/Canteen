@@ -172,6 +172,7 @@ import Canteen.ITA.S95.AffiliateIncomeCharacter
 import Canteen.ITA.S85_1.ShareForShare
 import Canteen.ITA.S143_3.ExpenditureLimits
 import Canteen.ITA.S18.HybridMismatch
+import Canteen.ITA.S79.SurrenderSeizure
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -459,6 +460,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S85_1.ShareForShare, "85.1 share-for-share exchanges"),
    (`Canteen.ITA.S143_3.ExpenditureLimits, "143.3, 143.4 options, shares and contingent amounts"),
    (`Canteen.ITA.S18.HybridMismatch, "18.4, 12.7 hybrid mismatch arrangements"),
+   (`Canteen.ITA.S79.SurrenderSeizure, "79, 79.1 surrenders and seizures"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

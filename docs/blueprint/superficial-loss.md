@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 226 statements:** 207 proven, 16 encoded, 3 not formalized.
+**Status of the 227 statements:** 208 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -226,16 +226,17 @@ graph TD
   n213["R184 · Share-for-share exchanges"]:::proven
   n214["R185 · Expenditures paid with options or shares, and contingent amounts"]:::proven
   n215["R186 · Hybrid mismatch arrangements"]:::proven
-  n216["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n217["R87 · The student loan interest credit"]:::proven
-  n218["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n219["R35 · An individual's year, to taxable income and tax"]:::proven
-  n220["R48 · The minimum tax"]:::proven
-  n221["R11 · The principal residence exemption"]:::proven
-  n222["R2 · Cost of the substituted property"]:::proven
-  n223["N1 · Inputs decided by other provisions"]:::notFormalized
-  n224["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n225["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n216["R187 · Property surrendered to and seized by creditors"]:::proven
+  n217["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n218["R87 · The student loan interest credit"]:::proven
+  n219["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n220["R35 · An individual's year, to taxable income and tax"]:::proven
+  n221["R48 · The minimum tax"]:::proven
+  n222["R11 · The principal residence exemption"]:::proven
+  n223["R2 · Cost of the substituted property"]:::proven
+  n224["N1 · Inputs decided by other provisions"]:::notFormalized
+  n225["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n226["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -426,59 +427,59 @@ graph TD
   n202 --> n210
   n206 --> n211
   n202 --> n212
-  n44 --> n216
-  n45 --> n216
-  n57 --> n216
-  n60 --> n216
-  n77 --> n216
-  n78 --> n216
-  n80 --> n216
-  n101 --> n216
-  n102 --> n216
-  n103 --> n216
-  n44 --> n219
-  n45 --> n219
-  n53 --> n219
-  n55 --> n219
-  n56 --> n219
-  n58 --> n219
-  n73 --> n219
-  n74 --> n219
-  n75 --> n219
-  n76 --> n219
-  n81 --> n219
-  n82 --> n219
-  n83 --> n219
-  n84 --> n219
-  n85 --> n219
-  n87 --> n219
-  n88 --> n219
-  n89 --> n219
-  n90 --> n219
-  n91 --> n219
-  n92 --> n219
-  n93 --> n219
-  n94 --> n219
-  n97 --> n219
-  n100 --> n219
-  n217 --> n219
-  n218 --> n219
+  n44 --> n217
+  n45 --> n217
+  n57 --> n217
+  n60 --> n217
+  n77 --> n217
+  n78 --> n217
+  n80 --> n217
+  n101 --> n217
+  n102 --> n217
+  n103 --> n217
+  n44 --> n220
+  n45 --> n220
+  n53 --> n220
+  n55 --> n220
+  n56 --> n220
+  n58 --> n220
+  n73 --> n220
+  n74 --> n220
+  n75 --> n220
+  n76 --> n220
+  n81 --> n220
+  n82 --> n220
+  n83 --> n220
+  n84 --> n220
+  n85 --> n220
+  n87 --> n220
+  n88 --> n220
+  n89 --> n220
+  n90 --> n220
+  n91 --> n220
+  n92 --> n220
+  n93 --> n220
+  n94 --> n220
+  n97 --> n220
+  n100 --> n220
+  n218 --> n220
   n219 --> n220
-  n44 --> n221
-  n50 --> n221
-  n11 --> n222
-  n1 --> n223
-  n5 --> n223
-  n6 --> n223
-  n8 --> n223
-  n37 --> n223
-  n222 --> n223
-  n38 --> n223
-  n30 --> n224
-  n32 --> n225
-  n34 --> n225
-  n39 --> n225
-  n42 --> n225
+  n220 --> n221
+  n44 --> n222
+  n50 --> n222
+  n11 --> n223
+  n1 --> n224
+  n5 --> n224
+  n6 --> n224
+  n8 --> n224
+  n37 --> n224
+  n223 --> n224
+  n38 --> n224
+  n30 --> n225
+  n32 --> n226
+  n34 --> n226
+  n39 --> n226
+  n42 --> n226
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -711,16 +712,17 @@ graph TD
   n213["R184"]:::proven
   n214["R185"]:::proven
   n215["R186"]:::proven
-  n216["R70"]:::proven
-  n217["R87"]:::proven
-  n218["R94"]:::proven
-  n219["R35"]:::proven
-  n220["R48"]:::proven
-  n221["R11"]:::proven
-  n222["R2"]:::proven
-  n223["N1"]:::notFormalized
-  n224["N2"]:::notFormalized
-  n225["N4"]:::notFormalized
+  n216["R187"]:::proven
+  n217["R70"]:::proven
+  n218["R87"]:::proven
+  n219["R94"]:::proven
+  n220["R35"]:::proven
+  n221["R48"]:::proven
+  n222["R11"]:::proven
+  n223["R2"]:::proven
+  n224["N1"]:::notFormalized
+  n225["N2"]:::notFormalized
+  n226["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -991,68 +993,68 @@ graph TD
   n202 --> n210
   n206 --> n211
   n202 -.-> n212
-  n44 --> n216
-  n57 --> n216
-  n45 --> n216
-  n101 --> n216
-  n102 --> n216
-  n103 --> n216
-  n78 --> n216
-  n77 --> n216
-  n80 --> n216
-  n60 -.-> n216
-  n93 --> n219
-  n55 --> n219
-  n94 --> n219
-  n81 --> n219
-  n91 --> n219
-  n84 --> n219
-  n58 --> n219
-  n87 --> n219
-  n97 --> n219
-  n218 --> n219
-  n44 --> n219
-  n73 --> n219
-  n56 --> n219
-  n100 --> n219
-  n92 --> n219
-  n85 --> n219
-  n53 --> n219
-  n45 --> n219
-  n89 --> n219
-  n90 --> n219
-  n217 --> n219
-  n82 --> n219
-  n74 --> n219
-  n83 --> n219
-  n76 --> n219
-  n75 --> n219
-  n88 -.-> n219
+  n44 --> n217
+  n57 --> n217
+  n45 --> n217
+  n101 --> n217
+  n102 --> n217
+  n103 --> n217
+  n78 --> n217
+  n77 --> n217
+  n80 --> n217
+  n60 -.-> n217
+  n93 --> n220
   n55 --> n220
-  n219 --> n220
+  n94 --> n220
   n81 --> n220
   n91 --> n220
   n84 --> n220
   n58 --> n220
   n87 --> n220
+  n97 --> n220
+  n219 --> n220
+  n44 --> n220
   n73 --> n220
-  n45 --> n220
+  n56 --> n220
   n100 --> n220
-  n44 -.-> n221
-  n50 -.-> n221
-  n11 -.-> n222
-  n1 -.-> n223
-  n5 -.-> n223
-  n6 -.-> n223
-  n8 -.-> n223
-  n37 -.-> n223
-  n222 -.-> n223
-  n38 -.-> n223
-  n30 -.-> n224
-  n32 -.-> n225
-  n34 -.-> n225
-  n39 -.-> n225
-  n42 -.-> n225
+  n92 --> n220
+  n85 --> n220
+  n53 --> n220
+  n45 --> n220
+  n89 --> n220
+  n90 --> n220
+  n218 --> n220
+  n82 --> n220
+  n74 --> n220
+  n83 --> n220
+  n76 --> n220
+  n75 --> n220
+  n88 -.-> n220
+  n55 --> n221
+  n220 --> n221
+  n81 --> n221
+  n91 --> n221
+  n84 --> n221
+  n58 --> n221
+  n87 --> n221
+  n73 --> n221
+  n45 --> n221
+  n100 --> n221
+  n44 -.-> n222
+  n50 -.-> n222
+  n11 -.-> n223
+  n1 -.-> n224
+  n5 -.-> n224
+  n6 -.-> n224
+  n8 -.-> n224
+  n37 -.-> n224
+  n223 -.-> n224
+  n38 -.-> n224
+  n30 -.-> n225
+  n32 -.-> n226
+  n34 -.-> n226
+  n39 -.-> n226
+  n42 -.-> n226
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2799,6 +2801,14 @@ An expenditure does not include what is paid by granting an option, and a corpor
 A payment deductible in Canada but not taxed abroad (or deductible abroad but not taxed in Canada), under a financial instrument or transfer between related parties or in a structured arrangement, because of a difference in how the countries treat it, is a hybrid mismatch: the Canadian deduction is denied, or the Canadian recipient includes it, to the extent of the mismatch (foreign or Canadian inclusions of 10% or less ignored), except for unknowing participants in a structured arrangement. Proven: the 10% de minimis, no mismatch when fully taxed, the denial never exceeds the deduction, and the structured exception.
 
 **Lean:** [`Canteen.ITA.HybridMismatch.offset`](../../Canteen/ITA/S18/HybridMismatch.lean#L52), [`Canteen.ITA.HybridMismatch.canadianMismatch`](../../Canteen/ITA/S18/HybridMismatch.lean#L55), [`Canteen.ITA.HybridMismatch.foreignMismatch`](../../Canteen/ITA/S18/HybridMismatch.lean#L59), [`Canteen.ITA.HybridMismatch.hybrid`](../../Canteen/ITA/S18/HybridMismatch.lean#L63), [`Canteen.ITA.HybridMismatch.denied`](../../Canteen/ITA/S18/HybridMismatch.lean#L70), [`Canteen.ITA.HybridMismatch.included`](../../Canteen/ITA/S18/HybridMismatch.lean#L76), [`Canteen.ITA.HybridMismatch.de_minimis`](../../Canteen/ITA/S18/HybridMismatch.lean#L89), [`Canteen.ITA.HybridMismatch.matched`](../../Canteen/ITA/S18/HybridMismatch.lean#L94), [`Canteen.ITA.HybridMismatch.denied_le`](../../Canteen/ITA/S18/HybridMismatch.lean#L98), [`Canteen.ITA.HybridMismatch.excepted`](../../Canteen/ITA/S18/HybridMismatch.lean#L107)
+
+### R187. Property surrendered to and seized by creditors
+
+**Status:** proven · **Citation:** ITA 79(2)-(4); 79.1(2), (5)-(8)
+
+A debtor surrendering property to a creditor for unpaid debts disposes of it for the debts settled (with senior and other debts extinguished or left unsecured, up to cost, or at value if not at arm's length), shared among the properties by value; the creditor's cost is the debts' specified cost shared by value, plus outlays to protect its interest, less reserves; it disposes of the debt at its cost, the rest costing nil for a capital debt or deductible as a bad debt otherwise. Proven: a single property for one debt is disposed of for that debt, each property's share is within the total, a capital debt's remainder costs nothing, and a single property's cost is the debt's specified cost.
+
+**Lean:** [`Canteen.ITA.SurrenderSeizure.Surrender.d`](../../Canteen/ITA/S79/SurrenderSeizure.lean#L49), [`Canteen.ITA.SurrenderSeizure.Surrender.e`](../../Canteen/ITA/S79/SurrenderSeizure.lean#L52), [`Canteen.ITA.SurrenderSeizure.Surrender.total`](../../Canteen/ITA/S79/SurrenderSeizure.lean#L55), [`Canteen.ITA.SurrenderSeizure.Surrender.proceeds`](../../Canteen/ITA/S79/SurrenderSeizure.lean#L58), [`Canteen.ITA.SurrenderSeizure.Seizure.cost`](../../Canteen/ITA/S79/SurrenderSeizure.lean#L78), [`Canteen.ITA.SurrenderSeizure.Seizure.remainingCost`](../../Canteen/ITA/S79/SurrenderSeizure.lean#L85), [`Canteen.ITA.SurrenderSeizure.Seizure.badDebt`](../../Canteen/ITA/S79/SurrenderSeizure.lean#L89), [`Canteen.ITA.SurrenderSeizure.single`](../../Canteen/ITA/S79/SurrenderSeizure.lean#L100), [`Canteen.ITA.SurrenderSeizure.proceeds_le`](../../Canteen/ITA/S79/SurrenderSeizure.lean#L107), [`Canteen.ITA.SurrenderSeizure.capital_nil`](../../Canteen/ITA/S79/SurrenderSeizure.lean#L113), [`Canteen.ITA.SurrenderSeizure.single_cost`](../../Canteen/ITA/S79/SurrenderSeizure.lean#L117)
 
 ### R70. A corporation's year, to taxable income and tax
 
