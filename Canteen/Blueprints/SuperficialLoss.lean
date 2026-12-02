@@ -175,6 +175,7 @@ import Canteen.ITA.S91.ForeignAccrualPropertyIncome
 import Canteen.ITA.S126.ForeignTaxCredit
 import Canteen.ITA.S247.TransferPricing
 import Canteen.ITA.S69.InadequateConsideration
+import Canteen.ITA.S245.GeneralAntiAvoidance
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2031,6 +2032,16 @@ def blueprint : Blueprint where
           lean := [``InadequateConsideration.proceeds, ``InadequateConsideration.cost, ``InadequateConsideration.mismatch,
             ``InadequateConsideration.appropriation, ``InadequateConsideration.below_value, ``InadequateConsideration.above_value,
             ``InadequateConsideration.arms_length, ``InadequateConsideration.gift, ``InadequateConsideration.winding_up] },
+        { id := "R177", kind := .law, title := "The general anti-avoidance rule", citation := "ITA 245(1)-(5.2)"
+          statement := "A transaction yielding a tax benefit is an avoidance transaction unless obtaining it was not a main " ++
+            "purpose; if it may reasonably be considered a misuse of the provisions or an abuse having regard to them as a " ++
+            "whole (significant lack of economic substance tending to show it), the benefit is denied; and an undisclosed one " ++
+            "bears a penalty of 25% of the extra tax, less any gross negligence penalty, unless reliance on guidance or " ++
+            "decisions made it reasonable to think the rule would not apply. Proven: no benefit, no avoidance transaction; no " ++
+            "misuse or abuse, nothing denied; disclosure, no penalty; and the penalty is at most 25%."
+          lean := [``GeneralAntiAvoidance.avoidance, ``GeneralAntiAvoidance.applies, ``GeneralAntiAvoidance.denied,
+            ``GeneralAntiAvoidance.substanceFactors, ``GeneralAntiAvoidance.penalty, ``GeneralAntiAvoidance.no_benefit,
+            ``GeneralAntiAvoidance.no_abuse, ``GeneralAntiAvoidance.disclosed_none, ``GeneralAntiAvoidance.penalty_le] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

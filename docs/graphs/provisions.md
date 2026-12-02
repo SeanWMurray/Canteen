@@ -190,8 +190,9 @@ flowchart BT
   v181["126 foreign tax credits"]:::prov
   v182["247 transfer pricing"]:::prov
   v183["69(1) inadequate consideration"]:::prov
-  v184["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v185["50(2) bad personal-use debts"]:::prov
+  v184["245 the general anti-avoidance rule"]:::prov
+  v185["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v186["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -307,13 +308,13 @@ flowchart BT
   v27 --> v171
   v151 --> v172
   v70 --> v175
-  v19 --> v184
-  v20 --> v184
-  v32 --> v184
-  v80 --> v184
-  v71 --> v184
-  v81 --> v184
-  v73 --> v184
-  v35 --> v184
+  v19 --> v185
+  v20 --> v185
+  v32 --> v185
+  v80 --> v185
+  v71 --> v185
+  v81 --> v185
+  v73 --> v185
+  v35 --> v185
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

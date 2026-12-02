@@ -173,6 +173,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S126/ForeignTaxCredit.lean`: subsections 126(1), (2), (2.1), (2.3) and four 126(7) definitions
 - `S247/TransferPricing.lean`: subsections 247(2) to (2.02), (3), (4), (10), (12), (13) and six 247(1) definitions
 - `S69/InadequateConsideration.lean`: subsections 69(1), (1.1), (1.2), (4) and (5)
+- `S245/GeneralAntiAvoidance.lean`: subsections 245(0.1) to (5.2)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

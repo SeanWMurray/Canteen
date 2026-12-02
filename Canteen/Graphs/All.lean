@@ -162,6 +162,7 @@ import Canteen.ITA.S91.ForeignAccrualPropertyIncome
 import Canteen.ITA.S126.ForeignTaxCredit
 import Canteen.ITA.S247.TransferPricing
 import Canteen.ITA.S69.InadequateConsideration
+import Canteen.ITA.S245.GeneralAntiAvoidance
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -439,6 +440,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S126.ForeignTaxCredit, "126 foreign tax credits"),
    (`Canteen.ITA.S247.TransferPricing, "247 transfer pricing"),
    (`Canteen.ITA.S69.InadequateConsideration, "69(1) inadequate consideration"),
+   (`Canteen.ITA.S245.GeneralAntiAvoidance, "245 the general anti-avoidance rule"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
