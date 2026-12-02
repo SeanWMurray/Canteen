@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 209 statements:** 190 proven, 16 encoded, 3 not formalized.
+**Status of the 210 statements:** 191 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -209,16 +209,17 @@ graph TD
   n196["R167 · The cash method for farming and fishing"]:::proven
   n197["R168 · The manufacturing and processing profits deduction"]:::proven
   n198["R169 · The Canadian resource expense pools"]:::proven
-  n199["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n200["R87 · The student loan interest credit"]:::proven
-  n201["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n202["R35 · An individual's year, to taxable income and tax"]:::proven
-  n203["R48 · The minimum tax"]:::proven
-  n204["R11 · The principal residence exemption"]:::proven
-  n205["R2 · Cost of the substituted property"]:::proven
-  n206["N1 · Inputs decided by other provisions"]:::notFormalized
-  n207["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n208["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n199["R170 · Flow-through shares"]:::proven
+  n200["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n201["R87 · The student loan interest credit"]:::proven
+  n202["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n203["R35 · An individual's year, to taxable income and tax"]:::proven
+  n204["R48 · The minimum tax"]:::proven
+  n205["R11 · The principal residence exemption"]:::proven
+  n206["R2 · Cost of the substituted property"]:::proven
+  n207["N1 · Inputs decided by other provisions"]:::notFormalized
+  n208["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n209["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -402,59 +403,60 @@ graph TD
   n52 --> n193
   n173 --> n194
   n77 --> n197
-  n44 --> n199
-  n45 --> n199
-  n57 --> n199
-  n60 --> n199
-  n77 --> n199
-  n78 --> n199
-  n80 --> n199
-  n101 --> n199
-  n102 --> n199
-  n103 --> n199
-  n44 --> n202
-  n45 --> n202
-  n53 --> n202
-  n55 --> n202
-  n56 --> n202
-  n58 --> n202
-  n73 --> n202
-  n74 --> n202
-  n75 --> n202
-  n76 --> n202
-  n81 --> n202
-  n82 --> n202
-  n83 --> n202
-  n84 --> n202
-  n85 --> n202
-  n87 --> n202
-  n88 --> n202
-  n89 --> n202
-  n90 --> n202
-  n91 --> n202
-  n92 --> n202
-  n93 --> n202
-  n94 --> n202
-  n97 --> n202
-  n100 --> n202
-  n200 --> n202
-  n201 --> n202
+  n198 --> n199
+  n44 --> n200
+  n45 --> n200
+  n57 --> n200
+  n60 --> n200
+  n77 --> n200
+  n78 --> n200
+  n80 --> n200
+  n101 --> n200
+  n102 --> n200
+  n103 --> n200
+  n44 --> n203
+  n45 --> n203
+  n53 --> n203
+  n55 --> n203
+  n56 --> n203
+  n58 --> n203
+  n73 --> n203
+  n74 --> n203
+  n75 --> n203
+  n76 --> n203
+  n81 --> n203
+  n82 --> n203
+  n83 --> n203
+  n84 --> n203
+  n85 --> n203
+  n87 --> n203
+  n88 --> n203
+  n89 --> n203
+  n90 --> n203
+  n91 --> n203
+  n92 --> n203
+  n93 --> n203
+  n94 --> n203
+  n97 --> n203
+  n100 --> n203
+  n201 --> n203
   n202 --> n203
-  n44 --> n204
-  n50 --> n204
-  n11 --> n205
-  n1 --> n206
-  n5 --> n206
-  n6 --> n206
-  n8 --> n206
-  n37 --> n206
-  n205 --> n206
-  n38 --> n206
-  n30 --> n207
-  n32 --> n208
-  n34 --> n208
-  n39 --> n208
-  n42 --> n208
+  n203 --> n204
+  n44 --> n205
+  n50 --> n205
+  n11 --> n206
+  n1 --> n207
+  n5 --> n207
+  n6 --> n207
+  n8 --> n207
+  n37 --> n207
+  n206 --> n207
+  n38 --> n207
+  n30 --> n208
+  n32 --> n209
+  n34 --> n209
+  n39 --> n209
+  n42 --> n209
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -670,16 +672,17 @@ graph TD
   n196["R167"]:::proven
   n197["R168"]:::proven
   n198["R169"]:::proven
-  n199["R70"]:::proven
-  n200["R87"]:::proven
-  n201["R94"]:::proven
-  n202["R35"]:::proven
-  n203["R48"]:::proven
-  n204["R11"]:::proven
-  n205["R2"]:::proven
-  n206["N1"]:::notFormalized
-  n207["N2"]:::notFormalized
-  n208["N4"]:::notFormalized
+  n199["R170"]:::proven
+  n200["R70"]:::proven
+  n201["R87"]:::proven
+  n202["R94"]:::proven
+  n203["R35"]:::proven
+  n204["R48"]:::proven
+  n205["R11"]:::proven
+  n206["R2"]:::proven
+  n207["N1"]:::notFormalized
+  n208["N2"]:::notFormalized
+  n209["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -943,68 +946,69 @@ graph TD
   n44 -.-> n193
   n173 --> n194
   n77 --> n197
-  n44 --> n199
-  n57 --> n199
-  n45 --> n199
-  n101 --> n199
-  n102 --> n199
-  n103 --> n199
-  n78 --> n199
-  n77 --> n199
-  n80 --> n199
-  n60 -.-> n199
-  n93 --> n202
-  n55 --> n202
-  n94 --> n202
-  n81 --> n202
-  n91 --> n202
-  n84 --> n202
-  n58 --> n202
-  n87 --> n202
-  n97 --> n202
-  n201 --> n202
-  n44 --> n202
-  n73 --> n202
-  n56 --> n202
-  n100 --> n202
-  n92 --> n202
-  n85 --> n202
-  n53 --> n202
-  n45 --> n202
-  n89 --> n202
-  n90 --> n202
-  n200 --> n202
-  n82 --> n202
-  n74 --> n202
-  n83 --> n202
-  n76 --> n202
-  n75 --> n202
-  n88 -.-> n202
+  n198 -.-> n199
+  n44 --> n200
+  n57 --> n200
+  n45 --> n200
+  n101 --> n200
+  n102 --> n200
+  n103 --> n200
+  n78 --> n200
+  n77 --> n200
+  n80 --> n200
+  n60 -.-> n200
+  n93 --> n203
   n55 --> n203
-  n202 --> n203
+  n94 --> n203
   n81 --> n203
   n91 --> n203
   n84 --> n203
   n58 --> n203
   n87 --> n203
+  n97 --> n203
+  n202 --> n203
+  n44 --> n203
   n73 --> n203
-  n45 --> n203
+  n56 --> n203
   n100 --> n203
-  n44 -.-> n204
-  n50 -.-> n204
-  n11 -.-> n205
-  n1 -.-> n206
-  n5 -.-> n206
-  n6 -.-> n206
-  n8 -.-> n206
-  n37 -.-> n206
-  n205 -.-> n206
-  n38 -.-> n206
-  n30 -.-> n207
-  n32 -.-> n208
-  n34 -.-> n208
-  n39 -.-> n208
-  n42 -.-> n208
+  n92 --> n203
+  n85 --> n203
+  n53 --> n203
+  n45 --> n203
+  n89 --> n203
+  n90 --> n203
+  n201 --> n203
+  n82 --> n203
+  n74 --> n203
+  n83 --> n203
+  n76 --> n203
+  n75 --> n203
+  n88 -.-> n203
+  n55 --> n204
+  n203 --> n204
+  n81 --> n204
+  n91 --> n204
+  n84 --> n204
+  n58 --> n204
+  n87 --> n204
+  n73 --> n204
+  n45 --> n204
+  n100 --> n204
+  n44 -.-> n205
+  n50 -.-> n205
+  n11 -.-> n206
+  n1 -.-> n207
+  n5 -.-> n207
+  n6 -.-> n207
+  n8 -.-> n207
+  n37 -.-> n207
+  n206 -.-> n207
+  n38 -.-> n207
+  n30 -.-> n208
+  n32 -.-> n209
+  n34 -.-> n209
+  n39 -.-> n209
+  n42 -.-> n209
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2615,6 +2619,14 @@ A corporation's Canadian manufacturing and processing profits are its adjusted b
 Exploration, development and oil and gas property expenses are pooled, less assistance, proceeds and amounts deducted; the exploration pool is deductible in full (for a principal-business corporation, up to its income less intercorporate dividends), the development pool at 30% and the oil and gas property pool at 10%, each after share inventory income and with a bonus for accelerated expenses of the year; a negative oil and gas pool reduces the development pool, and a negative exploration or development pool is income. Proven: a pool is never both positive and negative, the exploration deduction never exceeds the pool and is all of it for others, the plain rates are 10% and 30%, and the cascade.
 
 **Lean:** [`Canteen.ITA.ResourcePools.Pool.balance`](../../Canteen/ITA/S66/ResourcePools.lean#L51), [`Canteen.ITA.ResourcePools.Pool.negative`](../../Canteen/ITA/S66/ResourcePools.lean#L54), [`Canteen.ITA.ResourcePools.Pool.bonus`](../../Canteen/ITA/S66/ResourcePools.lean#L57), [`Canteen.ITA.ResourcePools.ceeLimit`](../../Canteen/ITA/S66/ResourcePools.lean#L114), [`Canteen.ITA.ResourcePools.cdeLimit`](../../Canteen/ITA/S66/ResourcePools.lean#L101), [`Canteen.ITA.ResourcePools.cogpeLimit`](../../Canteen/ITA/S66/ResourcePools.lean#L84), [`Canteen.ITA.ResourcePools.inclusion`](../../Canteen/ITA/S66/ResourcePools.lean#L120), [`Canteen.ITA.ResourcePools.not_both`](../../Canteen/ITA/S66/ResourcePools.lean#L134), [`Canteen.ITA.ResourcePools.cee_whole`](../../Canteen/ITA/S66/ResourcePools.lean#L138), [`Canteen.ITA.ResourcePools.cee_le`](../../Canteen/ITA/S66/ResourcePools.lean#L141), [`Canteen.ITA.ResourcePools.cogpe_ten`](../../Canteen/ITA/S66/ResourcePools.lean#L147), [`Canteen.ITA.ResourcePools.cascade`](../../Canteen/ITA/S66/ResourcePools.lean#L152), [`Canteen.ITA.ResourcePools.cde_thirty`](../../Canteen/ITA/S66/ResourcePools.lean#L155)
+
+### R170. Flow-through shares
+
+**Status:** proven · **Citation:** ITA 66(12.6)-(12.62), (12.66), (12.67), (12.71), (12.73); 211.91 · **Uses:** R169
+
+A corporation may renounce to a flow-through share investor its exploration (or development) expenses of the 24 months after the agreement, less assistance and excluded expenses, up to the consideration for the share and its pool; the investor incurs them and the corporation never did; an excess is reduced. Under the look-back, expenses of the next year are deemed incurred at the end of this one, and Part XII.6 charges monthly interest (and 10% in December) on what is not yet spent. Proven: never more than the consideration, the pool moves from the corporation to the investor, the reduced and excess amounts add up, and once spent there is no tax.
+
+**Lean:** [`Canteen.ITA.FlowThroughShares.Renunciation.cap`](../../Canteen/ITA/S66/FlowThroughShares.lean#L62), [`Canteen.ITA.FlowThroughShares.Renunciation.renounced`](../../Canteen/ITA/S66/FlowThroughShares.lean#L67), [`Canteen.ITA.FlowThroughShares.Renunciation.excess`](../../Canteen/ITA/S66/FlowThroughShares.lean#L70), [`Canteen.ITA.FlowThroughShares.Renunciation.poolAfter`](../../Canteen/ITA/S66/FlowThroughShares.lean#L76), [`Canteen.ITA.FlowThroughShares.LookBack.applies`](../../Canteen/ITA/S66/FlowThroughShares.lean#L94), [`Canteen.ITA.FlowThroughShares.monthTax`](../../Canteen/ITA/S66/FlowThroughShares.lean#L109), [`Canteen.ITA.FlowThroughShares.tax`](../../Canteen/ITA/S66/FlowThroughShares.lean#L114), [`Canteen.ITA.FlowThroughShares.renounced_le_consideration`](../../Canteen/ITA/S66/FlowThroughShares.lean#L127), [`Canteen.ITA.FlowThroughShares.conserved`](../../Canteen/ITA/S66/FlowThroughShares.lean#L135), [`Canteen.ITA.FlowThroughShares.excess_add`](../../Canteen/ITA/S66/FlowThroughShares.lean#L145), [`Canteen.ITA.FlowThroughShares.spent_no_tax`](../../Canteen/ITA/S66/FlowThroughShares.lean#L152)
 
 ### R70. A corporation's year, to taxable income and tax
 

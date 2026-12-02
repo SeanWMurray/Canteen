@@ -168,6 +168,7 @@ import Canteen.ITA.S127.ScientificResearch
 import Canteen.ITA.S28.CashMethod
 import Canteen.ITA.S125_1.ManufacturingProcessing
 import Canteen.ITA.S66.ResourcePools
+import Canteen.ITA.S66.FlowThroughShares
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1944,6 +1945,17 @@ def blueprint : Blueprint where
             ``ResourcePools.cdeLimit, ``ResourcePools.cogpeLimit, ``ResourcePools.inclusion, ``ResourcePools.not_both,
             ``ResourcePools.cee_whole, ``ResourcePools.cee_le, ``ResourcePools.cogpe_ten, ``ResourcePools.cascade,
             ``ResourcePools.cde_thirty] },
+        { id := "R170", kind := .law, title := "Flow-through shares", citation := "ITA 66(12.6)-(12.62), (12.66), (12.67), (12.71), (12.73); 211.91"
+          statement := "A corporation may renounce to a flow-through share investor its exploration (or development) expenses " ++
+            "of the 24 months after the agreement, less assistance and excluded expenses, up to the consideration for the " ++
+            "share and its pool; the investor incurs them and the corporation never did; an excess is reduced. Under the " ++
+            "look-back, expenses of the next year are deemed incurred at the end of this one, and Part XII.6 charges monthly " ++
+            "interest (and 10% in December) on what is not yet spent. Proven: never more than the consideration, the pool " ++
+            "moves from the corporation to the investor, the reduced and excess amounts add up, and once spent there is no tax."
+          lean := [``FlowThroughShares.Renunciation.cap, ``FlowThroughShares.Renunciation.renounced, ``FlowThroughShares.Renunciation.excess,
+            ``FlowThroughShares.Renunciation.poolAfter, ``FlowThroughShares.LookBack.applies, ``FlowThroughShares.monthTax,
+            ``FlowThroughShares.tax, ``FlowThroughShares.renounced_le_consideration, ``FlowThroughShares.conserved,
+            ``FlowThroughShares.excess_add, ``FlowThroughShares.spent_no_tax], uses := ["R169"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

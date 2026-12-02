@@ -235,6 +235,7 @@ Canteen/
     S28/CashMethod.lean        28: the cash method for farming and fishing
     S125_1/ManufacturingProcessing.lean   125.1, ITR 5200-5202: manufacturing and processing profits
     S66/ResourcePools.lean     66.1, 66.2, 66.4: resource expense pools
+    S66/FlowThroughShares.lean 66(12.6)-(12.73), 211.91: flow-through shares
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not
