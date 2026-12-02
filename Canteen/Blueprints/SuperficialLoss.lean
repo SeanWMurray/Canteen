@@ -193,6 +193,7 @@ import Canteen.ITA.S87.ForeignMerger
 import Canteen.ITA.S87.AmalgamationPools
 import Canteen.ITA.S127.ControlChange
 import Canteen.ITA.S18.InventoryLossSuspension
+import Canteen.ITA.S125.CcpcStatus
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2228,6 +2229,14 @@ def blueprint : Blueprint where
           lean := [``InventoryLossSuspension.applies, ``InventoryLossSuspension.lossNow, ``InventoryLossSuspension.suspended,
             ``InventoryLossSuspension.lossReleased, ``InventoryLossSuspension.conserved, ``InventoryLossSuspension.no_substitute,
             ``InventoryLossSuspension.other_outside], uses := ["D"] },
+        { id := "R195", kind := .law, title := "CCPC and substantive CCPC status", citation := "ITA 125(7) \"Canadian-controlled private corporation\"; 248(1) \"substantive CCPC\""
+          statement := "A private Canadian corporation is a CCPC unless non-residents and public corporations control it (as a " ++
+            "group, in fact, or on aggregating their shares), or a class of its shares is listed (or, for the income pools, it " ++
+            "elected out); a private corporation that is not a CCPC but is controlled by Canadian resident individuals (or would " ++
+            "be on aggregating their shares) is a substantive CCPC. Proven: a foreign majority or a listing excludes it, the two " ++
+            "statuses exclude each other, and the election matters only for the pools."
+          lean := [``CcpcStatus.votes, ``CcpcStatus.ccpc, ``CcpcStatus.substantive, ``CcpcStatus.foreign_majority, ``CcpcStatus.listed_out,
+            ``CcpcStatus.exclusive, ``CcpcStatus.election_pools_only] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

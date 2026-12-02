@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 234 statements:** 215 proven, 16 encoded, 3 not formalized.
+**Status of the 235 statements:** 216 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -234,16 +234,17 @@ graph TD
   n221["R192 · Reserves, pools and carryforwards on an amalgamation"]:::proven
   n222["R193 · SR&ED pools and credits after an acquisition of control"]:::proven
   n223["R194 · Suspended losses on money lenders' and adventurers' property"]:::proven
-  n224["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n225["R87 · The student loan interest credit"]:::proven
-  n226["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n227["R35 · An individual's year, to taxable income and tax"]:::proven
-  n228["R48 · The minimum tax"]:::proven
-  n229["R11 · The principal residence exemption"]:::proven
-  n230["R2 · Cost of the substituted property"]:::proven
-  n231["N1 · Inputs decided by other provisions"]:::notFormalized
-  n232["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n233["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n224["R195 · CCPC and substantive CCPC status"]:::proven
+  n225["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n226["R87 · The student loan interest credit"]:::proven
+  n227["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n228["R35 · An individual's year, to taxable income and tax"]:::proven
+  n229["R48 · The minimum tax"]:::proven
+  n230["R11 · The principal residence exemption"]:::proven
+  n231["R2 · Cost of the substituted property"]:::proven
+  n232["N1 · Inputs decided by other provisions"]:::notFormalized
+  n233["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n234["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -441,59 +442,59 @@ graph TD
   n203 --> n221
   n195 --> n222
   n12 --> n223
-  n44 --> n224
-  n45 --> n224
-  n57 --> n224
-  n60 --> n224
-  n77 --> n224
-  n78 --> n224
-  n80 --> n224
-  n101 --> n224
-  n102 --> n224
-  n103 --> n224
-  n44 --> n227
-  n45 --> n227
-  n53 --> n227
-  n55 --> n227
-  n56 --> n227
-  n58 --> n227
-  n73 --> n227
-  n74 --> n227
-  n75 --> n227
-  n76 --> n227
-  n81 --> n227
-  n82 --> n227
-  n83 --> n227
-  n84 --> n227
-  n85 --> n227
-  n87 --> n227
-  n88 --> n227
-  n89 --> n227
-  n90 --> n227
-  n91 --> n227
-  n92 --> n227
-  n93 --> n227
-  n94 --> n227
-  n97 --> n227
-  n100 --> n227
-  n225 --> n227
-  n226 --> n227
+  n44 --> n225
+  n45 --> n225
+  n57 --> n225
+  n60 --> n225
+  n77 --> n225
+  n78 --> n225
+  n80 --> n225
+  n101 --> n225
+  n102 --> n225
+  n103 --> n225
+  n44 --> n228
+  n45 --> n228
+  n53 --> n228
+  n55 --> n228
+  n56 --> n228
+  n58 --> n228
+  n73 --> n228
+  n74 --> n228
+  n75 --> n228
+  n76 --> n228
+  n81 --> n228
+  n82 --> n228
+  n83 --> n228
+  n84 --> n228
+  n85 --> n228
+  n87 --> n228
+  n88 --> n228
+  n89 --> n228
+  n90 --> n228
+  n91 --> n228
+  n92 --> n228
+  n93 --> n228
+  n94 --> n228
+  n97 --> n228
+  n100 --> n228
+  n226 --> n228
   n227 --> n228
-  n44 --> n229
-  n50 --> n229
-  n11 --> n230
-  n1 --> n231
-  n5 --> n231
-  n6 --> n231
-  n8 --> n231
-  n37 --> n231
-  n230 --> n231
-  n38 --> n231
-  n30 --> n232
-  n32 --> n233
-  n34 --> n233
-  n39 --> n233
-  n42 --> n233
+  n228 --> n229
+  n44 --> n230
+  n50 --> n230
+  n11 --> n231
+  n1 --> n232
+  n5 --> n232
+  n6 --> n232
+  n8 --> n232
+  n37 --> n232
+  n231 --> n232
+  n38 --> n232
+  n30 --> n233
+  n32 --> n234
+  n34 --> n234
+  n39 --> n234
+  n42 --> n234
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -734,16 +735,17 @@ graph TD
   n221["R192"]:::proven
   n222["R193"]:::proven
   n223["R194"]:::proven
-  n224["R70"]:::proven
-  n225["R87"]:::proven
-  n226["R94"]:::proven
-  n227["R35"]:::proven
-  n228["R48"]:::proven
-  n229["R11"]:::proven
-  n230["R2"]:::proven
-  n231["N1"]:::notFormalized
-  n232["N2"]:::notFormalized
-  n233["N4"]:::notFormalized
+  n224["R195"]:::proven
+  n225["R70"]:::proven
+  n226["R87"]:::proven
+  n227["R94"]:::proven
+  n228["R35"]:::proven
+  n229["R48"]:::proven
+  n230["R11"]:::proven
+  n231["R2"]:::proven
+  n232["N1"]:::notFormalized
+  n233["N2"]:::notFormalized
+  n234["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1021,68 +1023,68 @@ graph TD
   n203 -.-> n221
   n195 -.-> n222
   n12 -.-> n223
-  n44 --> n224
-  n57 --> n224
-  n45 --> n224
-  n101 --> n224
-  n102 --> n224
-  n103 --> n224
-  n78 --> n224
-  n77 --> n224
-  n80 --> n224
-  n60 -.-> n224
-  n93 --> n227
-  n55 --> n227
-  n94 --> n227
-  n81 --> n227
-  n91 --> n227
-  n84 --> n227
-  n58 --> n227
-  n87 --> n227
-  n97 --> n227
-  n226 --> n227
-  n44 --> n227
-  n73 --> n227
-  n56 --> n227
-  n100 --> n227
-  n92 --> n227
-  n85 --> n227
-  n53 --> n227
-  n45 --> n227
-  n89 --> n227
-  n90 --> n227
-  n225 --> n227
-  n82 --> n227
-  n74 --> n227
-  n83 --> n227
-  n76 --> n227
-  n75 --> n227
-  n88 -.-> n227
+  n44 --> n225
+  n57 --> n225
+  n45 --> n225
+  n101 --> n225
+  n102 --> n225
+  n103 --> n225
+  n78 --> n225
+  n77 --> n225
+  n80 --> n225
+  n60 -.-> n225
+  n93 --> n228
   n55 --> n228
-  n227 --> n228
+  n94 --> n228
   n81 --> n228
   n91 --> n228
   n84 --> n228
   n58 --> n228
   n87 --> n228
+  n97 --> n228
+  n227 --> n228
+  n44 --> n228
   n73 --> n228
-  n45 --> n228
+  n56 --> n228
   n100 --> n228
-  n44 -.-> n229
-  n50 -.-> n229
-  n11 -.-> n230
-  n1 -.-> n231
-  n5 -.-> n231
-  n6 -.-> n231
-  n8 -.-> n231
-  n37 -.-> n231
-  n230 -.-> n231
-  n38 -.-> n231
-  n30 -.-> n232
-  n32 -.-> n233
-  n34 -.-> n233
-  n39 -.-> n233
-  n42 -.-> n233
+  n92 --> n228
+  n85 --> n228
+  n53 --> n228
+  n45 --> n228
+  n89 --> n228
+  n90 --> n228
+  n226 --> n228
+  n82 --> n228
+  n74 --> n228
+  n83 --> n228
+  n76 --> n228
+  n75 --> n228
+  n88 -.-> n228
+  n55 --> n229
+  n228 --> n229
+  n81 --> n229
+  n91 --> n229
+  n84 --> n229
+  n58 --> n229
+  n87 --> n229
+  n73 --> n229
+  n45 --> n229
+  n100 --> n229
+  n44 -.-> n230
+  n50 -.-> n230
+  n11 -.-> n231
+  n1 -.-> n232
+  n5 -.-> n232
+  n6 -.-> n232
+  n8 -.-> n232
+  n37 -.-> n232
+  n231 -.-> n232
+  n38 -.-> n232
+  n30 -.-> n233
+  n32 -.-> n234
+  n34 -.-> n234
+  n39 -.-> n234
+  n42 -.-> n234
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2893,6 +2895,14 @@ After a loss restriction event, the SR&ED pool built before it survives only aga
 A money lender's loss on a share or debt held in its lending business, or a trader's loss on inventory of an adventure in trade, is suspended when it or an affiliated person holds the same or an identical property 30 days after, and recognized when the group has been out of it for 30 days, on an emigration, just before an acquisition of control, or on a winding-up. Proven: the loss is never lost, it is allowed at once without a substitute, and other property is outside.
 
 **Lean:** [`Canteen.ITA.InventoryLossSuspension.applies`](../../Canteen/ITA/S18/InventoryLossSuspension.lean#L54), [`Canteen.ITA.InventoryLossSuspension.lossNow`](../../Canteen/ITA/S18/InventoryLossSuspension.lean#L57), [`Canteen.ITA.InventoryLossSuspension.suspended`](../../Canteen/ITA/S18/InventoryLossSuspension.lean#L60), [`Canteen.ITA.InventoryLossSuspension.lossReleased`](../../Canteen/ITA/S18/InventoryLossSuspension.lean#L63), [`Canteen.ITA.InventoryLossSuspension.conserved`](../../Canteen/ITA/S18/InventoryLossSuspension.lean#L74), [`Canteen.ITA.InventoryLossSuspension.no_substitute`](../../Canteen/ITA/S18/InventoryLossSuspension.lean#L79), [`Canteen.ITA.InventoryLossSuspension.other_outside`](../../Canteen/ITA/S18/InventoryLossSuspension.lean#L83)
+
+### R195. CCPC and substantive CCPC status
+
+**Status:** proven · **Citation:** ITA 125(7) "Canadian-controlled private corporation"; 248(1) "substantive CCPC"
+
+A private Canadian corporation is a CCPC unless non-residents and public corporations control it (as a group, in fact, or on aggregating their shares), or a class of its shares is listed (or, for the income pools, it elected out); a private corporation that is not a CCPC but is controlled by Canadian resident individuals (or would be on aggregating their shares) is a substantive CCPC. Proven: a foreign majority or a listing excludes it, the two statuses exclude each other, and the election matters only for the pools.
+
+**Lean:** [`Canteen.ITA.CcpcStatus.votes`](../../Canteen/ITA/S125/CcpcStatus.lean#L51), [`Canteen.ITA.CcpcStatus.ccpc`](../../Canteen/ITA/S125/CcpcStatus.lean#L57), [`Canteen.ITA.CcpcStatus.substantive`](../../Canteen/ITA/S125/CcpcStatus.lean#L62), [`Canteen.ITA.CcpcStatus.foreign_majority`](../../Canteen/ITA/S125/CcpcStatus.lean#L76), [`Canteen.ITA.CcpcStatus.listed_out`](../../Canteen/ITA/S125/CcpcStatus.lean#L79), [`Canteen.ITA.CcpcStatus.exclusive`](../../Canteen/ITA/S125/CcpcStatus.lean#L82), [`Canteen.ITA.CcpcStatus.election_pools_only`](../../Canteen/ITA/S125/CcpcStatus.lean#L85)
 
 ### R70. A corporation's year, to taxable income and tax
 

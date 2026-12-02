@@ -191,6 +191,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S87/AmalgamationPools.lean`: paragraphs 87(2)(h), (i), (l), (m), (v) and (z)
 - `S127/ControlChange.lean`: subsections 37(6.1), 127(9.1) and (9.2)
 - `S18/InventoryLossSuspension.lean`: subsections 18(13) to (16)
+- `S125/CcpcStatus.lean`: 125(7) "Canadian-controlled private corporation" and 248(1) "substantive CCPC"
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

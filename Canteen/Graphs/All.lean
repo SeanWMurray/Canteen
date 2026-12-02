@@ -180,6 +180,7 @@ import Canteen.ITA.S87.ForeignMerger
 import Canteen.ITA.S87.AmalgamationPools
 import Canteen.ITA.S127.ControlChange
 import Canteen.ITA.S18.InventoryLossSuspension
+import Canteen.ITA.S125.CcpcStatus
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -475,6 +476,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S87.AmalgamationPools, "87(2)(h), (i), (l), (m), (v), (z) amalgamation pools"),
    (`Canteen.ITA.S127.ControlChange, "37(6.1), 127(9.1), (9.2) SR&ED after a change of control"),
    (`Canteen.ITA.S18.InventoryLossSuspension, "18(13)-(16) suspended inventory losses"),
+   (`Canteen.ITA.S125.CcpcStatus, "125(7), 248(1) CCPC and substantive CCPC"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

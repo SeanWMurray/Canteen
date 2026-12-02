@@ -208,8 +208,9 @@ flowchart BT
   v199["87(2)(h), (i), (l), (m), (v), (z) amalgamation pools"]:::prov
   v200["37(6.1), 127(9.1), (9.2) SR&ED after a change of control"]:::prov
   v201["18(13)-(16) suspended inventory losses"]:::prov
-  v202["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v203["50(2) bad personal-use debts"]:::prov
+  v202["125(7), 248(1) CCPC and substantive CCPC"]:::prov
+  v203["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v204["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -327,13 +328,13 @@ flowchart BT
   v70 --> v175
   v180 --> v188
   v184 --> v189
-  v19 --> v202
-  v20 --> v202
-  v32 --> v202
-  v80 --> v202
-  v71 --> v202
-  v81 --> v202
-  v73 --> v202
-  v35 --> v202
+  v19 --> v203
+  v20 --> v203
+  v32 --> v203
+  v80 --> v203
+  v71 --> v203
+  v81 --> v203
+  v73 --> v203
+  v35 --> v203
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

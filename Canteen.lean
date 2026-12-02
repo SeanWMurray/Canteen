@@ -222,6 +222,7 @@ import Canteen.ITA.S87.ForeignMerger
 import Canteen.ITA.S87.AmalgamationPools
 import Canteen.ITA.S127.ControlChange
 import Canteen.ITA.S18.InventoryLossSuspension
+import Canteen.ITA.S125.CcpcStatus
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -489,3 +490,4 @@ import Canteen.Tests.ForeignMerger
 import Canteen.Tests.AmalgamationPools
 import Canteen.Tests.ControlChange
 import Canteen.Tests.InventoryLossSuspension
+import Canteen.Tests.CcpcStatus
