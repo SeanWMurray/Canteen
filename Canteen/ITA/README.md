@@ -184,6 +184,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S143_3/ExpenditureLimits.lean`: sections 143.3 and 143.4
 - `S18/HybridMismatch.lean`: subsections 18.4(2) to (7), (10) to (13), and 12.7(2), (3)
 - `S79/SurrenderSeizure.lean`: subsections 79(2) to (4), 79.1(2), (5) to (8)
+- `S21/CapitalizedInterest.lean`: section 21
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

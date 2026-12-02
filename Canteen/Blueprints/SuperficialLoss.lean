@@ -186,6 +186,7 @@ import Canteen.ITA.S85_1.ShareForShare
 import Canteen.ITA.S143_3.ExpenditureLimits
 import Canteen.ITA.S18.HybridMismatch
 import Canteen.ITA.S79.SurrenderSeizure
+import Canteen.ITA.S21.CapitalizedInterest
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2157,6 +2158,15 @@ def blueprint : Blueprint where
             ``SurrenderSeizure.Surrender.proceeds, ``SurrenderSeizure.Seizure.cost, ``SurrenderSeizure.Seizure.remainingCost,
             ``SurrenderSeizure.Seizure.badDebt, ``SurrenderSeizure.single, ``SurrenderSeizure.proceeds_le, ``SurrenderSeizure.capital_nil,
             ``SurrenderSeizure.single_cost] },
+        { id := "R188", kind := .law, title := "Capitalizing the cost of borrowed money", citation := "ITA 21(1)-(5)"
+          statement := "A taxpayer acquiring depreciable property (or incurring resource expenses) with borrowed money may elect " ++
+            "to add the interest and financing costs of that year and the 3 before it to the property's cost (or the resource " ++
+            "pool) instead of deducting them, and may continue in later years only while each year since has been capitalized " ++
+            "in full. Proven: a partial election ends the chain, never more is capitalized than the costs, and capitalized and " ++
+            "deducted add up to them."
+          lean := [``CapitalizedInterest.chain, ``CapitalizedInterest.Borrowing.counted, ``CapitalizedInterest.Borrowing.capitalized,
+            ``CapitalizedInterest.Borrowing.deducted, ``CapitalizedInterest.chain_le, ``CapitalizedInterest.broken,
+            ``CapitalizedInterest.capitalized_le, ``CapitalizedInterest.split] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

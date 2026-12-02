@@ -253,6 +253,7 @@ Canteen/
     S143_3/ExpenditureLimits.lean   143.3, 143.4: options, shares and contingent amounts
     S18/HybridMismatch.lean    18.4, 12.7: hybrid mismatch arrangements
     S79/SurrenderSeizure.lean  79, 79.1: surrenders to and seizures by creditors
+    S21/CapitalizedInterest.lean   21: capitalized borrowing costs
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not
