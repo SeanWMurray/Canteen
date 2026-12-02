@@ -19,7 +19,8 @@ import Canteen.Core.Money
 
 So, for a year after 2018: active business income of a CCPC within the business limit is taxed at 9%,
 and other income (other than investment income of a CCPC, which 123.3 and Part IV treat separately)
-at 15%. The business limit after the 125(5.1) grinds and any allocation is given; the (b)(i) to (iii)
+at 15%. **125.1** The manufacturing and processing deduction is 13% of its base, which 123.4(1) takes out of full rate
+taxable income, so those profits are also taxed at 15% (`ManufacturingProcessing`). The business limit after the 125(5.1) grinds and any allocation is given; the (b)(i) to (iii)
 reductions are nil. Each product is computed on the whole and rounded down once. The full 125(1), with partnerships,
 specified corporate income and the (b) reductions, is in `SmallBusinessDeduction`.
 -/
@@ -40,6 +41,9 @@ structure Facts where
   aggregateInvestmentIncome : Cents := 0
   /-- Income from a personal services business. -/
   personalServicesIncome : Cents := 0
+  /-- 125.1(1), (2): the amounts the manufacturing and processing deductions are computed on
+  (`ManufacturingProcessing.base`), taken out of full rate taxable income by 123.4(1)(a)(i), (ii). -/
+  manufacturingBase : Cents := 0
   deriving Repr, DecidableEq, Inhabited
 
 /-- 125(1): the least of (a), (b) and (c). -/
@@ -48,13 +52,14 @@ def smallBusinessAmount (f : Facts) : Cents :=
 
 /-- 123.4(1) "full rate taxable income". -/
 def fullRateTaxableIncome (f : Facts) : Cents :=
-  f.taxableIncome - (f.personalServicesIncome + (if f.ccpc then smallBusinessAmount f + f.aggregateInvestmentIncome else 0))
+  f.taxableIncome - (f.personalServicesIncome + f.manufacturingBase +
+    (if f.ccpc then smallBusinessAmount f + f.aggregateInvestmentIncome else 0))
 
 /-- Part I tax: 38%, less the 10% abatement, the 19% small business deduction and the 13% general
 rate reduction, in basis points of cents, rounded down once. -/
 def tax (f : Facts) : Cents :=
   (3800 * f.taxableIncome - (1000 * f.provincialIncome.getD f.taxableIncome + 1900 * smallBusinessAmount f +
-    1300 * fullRateTaxableIncome f)) / 10000
+    1300 * fullRateTaxableIncome f + 1300 * f.manufacturingBase)) / 10000
 
 def explain (f : Facts) : Finding :=
   let c := formatCents
@@ -67,20 +72,22 @@ def explain (f : Facts) : Finding :=
 
 /-! ## Truths about corporate rates -/
 
-private theorem nine (n : Nat) : (3800 * (100 * n) - (1000 * (100 * n) + 1900 * (100 * n) + 1300 * 0)) / 10000 = 9 * n := by
-  have : 3800 * (100 * n) - (1000 * (100 * n) + 1900 * (100 * n) + 1300 * 0) = 10000 * (9 * n) := by omega
+private theorem nine (n : Nat) :
+    (3800 * (100 * n) - (1000 * (100 * n) + 1900 * (100 * n) + 1300 * 0 + 1300 * 0)) / 10000 = 9 * n := by
+  have : 3800 * (100 * n) - (1000 * (100 * n) + 1900 * (100 * n) + 1300 * 0 + 1300 * 0) = 10000 * (9 * n) := by omega
   rw [this, Nat.mul_div_cancel_left _ (by decide)]
 
 /-- **9%.** A CCPC whose taxable income is all active business income within the business limit pays 9%. -/
 theorem small_business_rate (n : Nat) (h : 100 * n ≤ 50000000) :
     tax { taxableIncome := 100 * n, activeBusinessIncome := 100 * n } = 9 * n := by
   have hm : min (100 * n) (min (100 * n) 50000000) = 100 * n := by simp [Nat.min_eq_left h]
-  have hf : (100 * n) - (0 + (100 * n + 0)) = 0 := by omega
+  have hf : (100 * n) - (0 + 0 + (100 * n + 0)) = 0 := by omega
   simp only [tax, smallBusinessAmount, fullRateTaxableIncome, ite_true, Option.getD_none, hm, hf]
   exact nine n
 
-private theorem fifteen (n : Nat) : (3800 * (100 * n) - (1000 * (100 * n) + 1900 * 0 + 1300 * (100 * n))) / 10000 = 15 * n := by
-  have : 3800 * (100 * n) - (1000 * (100 * n) + 1900 * 0 + 1300 * (100 * n)) = 10000 * (15 * n) := by omega
+private theorem fifteen (n : Nat) :
+    (3800 * (100 * n) - (1000 * (100 * n) + 1900 * 0 + 1300 * (100 * n) + 1300 * 0)) / 10000 = 15 * n := by
+  have : 3800 * (100 * n) - (1000 * (100 * n) + 1900 * 0 + 1300 * (100 * n) + 1300 * 0) = 10000 * (15 * n) := by omega
   rw [this, Nat.mul_div_cancel_left _ (by decide)]
 
 /-- **15%.** A corporation that is not a CCPC pays 15% on its taxable income. -/

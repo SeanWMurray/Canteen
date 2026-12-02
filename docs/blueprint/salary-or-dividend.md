@@ -94,7 +94,7 @@ graph TD
 
 9% federally on active business income within the business limit; a salary and the employer's CPP are deductible, leaving no taxable income.
 
-**Lean:** [`Canteen.ITA.CorporateRates.tax`](../../Canteen/ITA/S123/CorporateRates.lean#L53)
+**Lean:** [`Canteen.ITA.CorporateRates.tax`](../../Canteen/ITA/S123/CorporateRates.lean#L58)
 
 ### L2. Employment credits and the CPP deduction
 

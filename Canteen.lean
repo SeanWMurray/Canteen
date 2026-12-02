@@ -195,6 +195,7 @@ import Canteen.ITA.S84_1.IntergenerationalTransfer
 import Canteen.ITA.S18.GroupRatio
 import Canteen.ITA.S127.ScientificResearch
 import Canteen.ITA.S28.CashMethod
+import Canteen.ITA.S125_1.ManufacturingProcessing
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -435,3 +436,4 @@ import Canteen.Tests.IntergenerationalTransfer
 import Canteen.Tests.GroupRatio
 import Canteen.Tests.ScientificResearch
 import Canteen.Tests.CashMethod
+import Canteen.Tests.ManufacturingProcessing

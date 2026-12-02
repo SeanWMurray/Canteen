@@ -117,7 +117,7 @@ graph TD
 
 9% federally on active business income within the business limit, 15% on the rest.
 
-**Lean:** [`Canteen.ITA.CorporateRates.tax`](../../Canteen/ITA/S123/CorporateRates.lean#L53)
+**Lean:** [`Canteen.ITA.CorporateRates.tax`](../../Canteen/ITA/S123/CorporateRates.lean#L58)
 
 ### L2. The general rate income pool, and excessive designations
 

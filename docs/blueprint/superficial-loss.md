@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 207 statements:** 188 proven, 16 encoded, 3 not formalized.
+**Status of the 208 statements:** 189 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -207,16 +207,17 @@ graph TD
   n194["R165 · The group ratio"]:::proven
   n195["R166 · Scientific research and experimental development"]:::proven
   n196["R167 · The cash method for farming and fishing"]:::proven
-  n197["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n198["R87 · The student loan interest credit"]:::proven
-  n199["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n200["R35 · An individual's year, to taxable income and tax"]:::proven
-  n201["R48 · The minimum tax"]:::proven
-  n202["R11 · The principal residence exemption"]:::proven
-  n203["R2 · Cost of the substituted property"]:::proven
-  n204["N1 · Inputs decided by other provisions"]:::notFormalized
-  n205["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n206["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n197["R168 · The manufacturing and processing profits deduction"]:::proven
+  n198["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n199["R87 · The student loan interest credit"]:::proven
+  n200["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n201["R35 · An individual's year, to taxable income and tax"]:::proven
+  n202["R48 · The minimum tax"]:::proven
+  n203["R11 · The principal residence exemption"]:::proven
+  n204["R2 · Cost of the substituted property"]:::proven
+  n205["N1 · Inputs decided by other provisions"]:::notFormalized
+  n206["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n207["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -399,59 +400,60 @@ graph TD
   n44 --> n193
   n52 --> n193
   n173 --> n194
-  n44 --> n197
-  n45 --> n197
-  n57 --> n197
-  n60 --> n197
   n77 --> n197
-  n78 --> n197
-  n80 --> n197
-  n101 --> n197
-  n102 --> n197
-  n103 --> n197
-  n44 --> n200
-  n45 --> n200
-  n53 --> n200
-  n55 --> n200
-  n56 --> n200
-  n58 --> n200
-  n73 --> n200
-  n74 --> n200
-  n75 --> n200
-  n76 --> n200
-  n81 --> n200
-  n82 --> n200
-  n83 --> n200
-  n84 --> n200
-  n85 --> n200
-  n87 --> n200
-  n88 --> n200
-  n89 --> n200
-  n90 --> n200
-  n91 --> n200
-  n92 --> n200
-  n93 --> n200
-  n94 --> n200
-  n97 --> n200
-  n100 --> n200
-  n198 --> n200
-  n199 --> n200
+  n44 --> n198
+  n45 --> n198
+  n57 --> n198
+  n60 --> n198
+  n77 --> n198
+  n78 --> n198
+  n80 --> n198
+  n101 --> n198
+  n102 --> n198
+  n103 --> n198
+  n44 --> n201
+  n45 --> n201
+  n53 --> n201
+  n55 --> n201
+  n56 --> n201
+  n58 --> n201
+  n73 --> n201
+  n74 --> n201
+  n75 --> n201
+  n76 --> n201
+  n81 --> n201
+  n82 --> n201
+  n83 --> n201
+  n84 --> n201
+  n85 --> n201
+  n87 --> n201
+  n88 --> n201
+  n89 --> n201
+  n90 --> n201
+  n91 --> n201
+  n92 --> n201
+  n93 --> n201
+  n94 --> n201
+  n97 --> n201
+  n100 --> n201
+  n199 --> n201
   n200 --> n201
-  n44 --> n202
-  n50 --> n202
-  n11 --> n203
-  n1 --> n204
-  n5 --> n204
-  n6 --> n204
-  n8 --> n204
-  n37 --> n204
-  n203 --> n204
-  n38 --> n204
-  n30 --> n205
-  n32 --> n206
-  n34 --> n206
-  n39 --> n206
-  n42 --> n206
+  n201 --> n202
+  n44 --> n203
+  n50 --> n203
+  n11 --> n204
+  n1 --> n205
+  n5 --> n205
+  n6 --> n205
+  n8 --> n205
+  n37 --> n205
+  n204 --> n205
+  n38 --> n205
+  n30 --> n206
+  n32 --> n207
+  n34 --> n207
+  n39 --> n207
+  n42 --> n207
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -665,16 +667,17 @@ graph TD
   n194["R165"]:::proven
   n195["R166"]:::proven
   n196["R167"]:::proven
-  n197["R70"]:::proven
-  n198["R87"]:::proven
-  n199["R94"]:::proven
-  n200["R35"]:::proven
-  n201["R48"]:::proven
-  n202["R11"]:::proven
-  n203["R2"]:::proven
-  n204["N1"]:::notFormalized
-  n205["N2"]:::notFormalized
-  n206["N4"]:::notFormalized
+  n197["R168"]:::proven
+  n198["R70"]:::proven
+  n199["R87"]:::proven
+  n200["R94"]:::proven
+  n201["R35"]:::proven
+  n202["R48"]:::proven
+  n203["R11"]:::proven
+  n204["R2"]:::proven
+  n205["N1"]:::notFormalized
+  n206["N2"]:::notFormalized
+  n207["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -937,68 +940,69 @@ graph TD
   n52 --> n193
   n44 -.-> n193
   n173 --> n194
-  n44 --> n197
-  n57 --> n197
-  n45 --> n197
-  n101 --> n197
-  n102 --> n197
-  n103 --> n197
-  n78 --> n197
   n77 --> n197
-  n80 --> n197
-  n60 -.-> n197
-  n93 --> n200
-  n55 --> n200
-  n94 --> n200
-  n81 --> n200
-  n91 --> n200
-  n84 --> n200
-  n58 --> n200
-  n87 --> n200
-  n97 --> n200
-  n199 --> n200
-  n44 --> n200
-  n73 --> n200
-  n56 --> n200
-  n100 --> n200
-  n92 --> n200
-  n85 --> n200
-  n53 --> n200
-  n45 --> n200
-  n89 --> n200
-  n90 --> n200
-  n198 --> n200
-  n82 --> n200
-  n74 --> n200
-  n83 --> n200
-  n76 --> n200
-  n75 --> n200
-  n88 -.-> n200
+  n44 --> n198
+  n57 --> n198
+  n45 --> n198
+  n101 --> n198
+  n102 --> n198
+  n103 --> n198
+  n78 --> n198
+  n77 --> n198
+  n80 --> n198
+  n60 -.-> n198
+  n93 --> n201
   n55 --> n201
-  n200 --> n201
+  n94 --> n201
   n81 --> n201
   n91 --> n201
   n84 --> n201
   n58 --> n201
   n87 --> n201
+  n97 --> n201
+  n200 --> n201
+  n44 --> n201
   n73 --> n201
-  n45 --> n201
+  n56 --> n201
   n100 --> n201
-  n44 -.-> n202
-  n50 -.-> n202
-  n11 -.-> n203
-  n1 -.-> n204
-  n5 -.-> n204
-  n6 -.-> n204
-  n8 -.-> n204
-  n37 -.-> n204
-  n203 -.-> n204
-  n38 -.-> n204
-  n30 -.-> n205
-  n32 -.-> n206
-  n34 -.-> n206
-  n39 -.-> n206
-  n42 -.-> n206
+  n92 --> n201
+  n85 --> n201
+  n53 --> n201
+  n45 --> n201
+  n89 --> n201
+  n90 --> n201
+  n199 --> n201
+  n82 --> n201
+  n74 --> n201
+  n83 --> n201
+  n76 --> n201
+  n75 --> n201
+  n88 -.-> n201
+  n55 --> n202
+  n201 --> n202
+  n81 --> n202
+  n91 --> n202
+  n84 --> n202
+  n58 --> n202
+  n87 --> n202
+  n73 --> n202
+  n45 --> n202
+  n100 --> n202
+  n44 -.-> n203
+  n50 -.-> n203
+  n11 -.-> n204
+  n1 -.-> n205
+  n5 -.-> n205
+  n6 -.-> n205
+  n8 -.-> n205
+  n37 -.-> n205
+  n204 -.-> n205
+  n38 -.-> n205
+  n30 -.-> n206
+  n32 -.-> n207
+  n34 -.-> n207
+  n39 -.-> n207
+  n42 -.-> n207
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1640,7 +1644,7 @@ Gifts to qualified donees (of the year and five before) count up to 75% of incom
 
 A corporation pays 38%, less the 10% provincial abatement, less 13% of its full rate taxable income, less (for a CCPC) 19% of the least of its active business income, taxable income and business limit. Proven: a CCPC's active business income within the limit is taxed at 9%, and a corporation that is not a CCPC pays 15%.
 
-**Lean:** [`Canteen.ITA.CorporateRates.tax`](../../Canteen/ITA/S123/CorporateRates.lean#L53), [`Canteen.ITA.CorporateRates.smallBusinessAmount`](../../Canteen/ITA/S123/CorporateRates.lean#L45), [`Canteen.ITA.CorporateRates.fullRateTaxableIncome`](../../Canteen/ITA/S123/CorporateRates.lean#L49), [`Canteen.ITA.CorporateRates.small_business_rate`](../../Canteen/ITA/S123/CorporateRates.lean#L74), [`Canteen.ITA.CorporateRates.general_rate`](../../Canteen/ITA/S123/CorporateRates.lean#L86)
+**Lean:** [`Canteen.ITA.CorporateRates.tax`](../../Canteen/ITA/S123/CorporateRates.lean#L58), [`Canteen.ITA.CorporateRates.smallBusinessAmount`](../../Canteen/ITA/S123/CorporateRates.lean#L49), [`Canteen.ITA.CorporateRates.fullRateTaxableIncome`](../../Canteen/ITA/S123/CorporateRates.lean#L53), [`Canteen.ITA.CorporateRates.small_business_rate`](../../Canteen/ITA/S123/CorporateRates.lean#L80), [`Canteen.ITA.CorporateRates.general_rate`](../../Canteen/ITA/S123/CorporateRates.lean#L93)
 
 ### R45. Refundable taxes and the dividend refund
 
@@ -2593,6 +2597,14 @@ SR&ED expenditures form a pool, less assistance and credits used, deductible as 
 A farming or fishing business may be taxed on what it receives less what it pays, with capital cost allowance; a farmer must add back the lesser of its loss and the value of its purchased inventory, and may add up to the rest of its inventory's value, both deducted the next year; purchased inventory is valued at the lesser of cash cost and value, and a specified animal as designated between 70% (more in a short year) and its cash cost. Proven: enough purchased inventory wipes out the loss, the mandatory adjustment never creates income, the optional one stays within its limits, there are no adjustments in the year of death or for fishing, and inventory is never valued over cost.
 
 **Lean:** [`Canteen.ITA.CashMethod.Year.income`](../../Canteen/ITA/S28/CashMethod.lean#L105), [`Canteen.ITA.CashMethod.Year.mandatory`](../../Canteen/ITA/S28/CashMethod.lean#L99), [`Canteen.ITA.CashMethod.Year.optional`](../../Canteen/ITA/S28/CashMethod.lean#L102), [`Canteen.ITA.CashMethod.Item.value`](../../Canteen/ITA/S28/CashMethod.lean#L56), [`Canteen.ITA.CashMethod.pct365`](../../Canteen/ITA/S28/CashMethod.lean#L37), [`Canteen.ITA.CashMethod.jointMayUse`](../../Canteen/ITA/S28/CashMethod.lean#L111), [`Canteen.ITA.CashMethod.no_loss`](../../Canteen/ITA/S28/CashMethod.lean#L131), [`Canteen.ITA.CashMethod.mandatory_le_loss`](../../Canteen/ITA/S28/CashMethod.lean#L136), [`Canteen.ITA.CashMethod.optional_le`](../../Canteen/ITA/S28/CashMethod.lean#L142), [`Canteen.ITA.CashMethod.death`](../../Canteen/ITA/S28/CashMethod.lean#L148), [`Canteen.ITA.CashMethod.fishing`](../../Canteen/ITA/S28/CashMethod.lean#L152), [`Canteen.ITA.CashMethod.animal_le_cost`](../../Canteen/ITA/S28/CashMethod.lean#L156), [`Canteen.ITA.CashMethod.ordinary_le`](../../Canteen/ITA/S28/CashMethod.lean#L160)
+
+### R168. The manufacturing and processing profits deduction
+
+**Status:** proven · **Citation:** ITA 125.1; 123.4(1) "full rate taxable income" (a)(i), (ii); ITR 5200-5202 · **Uses:** R44
+
+A corporation's Canadian manufacturing and processing profits are its adjusted business income times its grossed-up manufacturing capital and labour costs over its total capital and labour costs (all of it for a small manufacturer, none where under 10% of revenue is from manufacturing); it deducts 13% of the lesser of those profits and its taxable income, each less what the small business deduction covers (and the foreign credits and investment income), and that base comes out of full rate taxable income. Proven: the profits never exceed adjusted business income, nothing qualifies under 10%, profits within the small business deduction get none, the deduction is at most 13% of taxable income, and the tax is unchanged: the profits stay at 15%.
+
+**Lean:** [`Canteen.ITA.ManufacturingProcessing.costOfCapital`](../../Canteen/ITA/S125_1/ManufacturingProcessing.lean#L75), [`Canteen.ITA.ManufacturingProcessing.mpCapital`](../../Canteen/ITA/S125_1/ManufacturingProcessing.lean#L78), [`Canteen.ITA.ManufacturingProcessing.mpLabour`](../../Canteen/ITA/S125_1/ManufacturingProcessing.lean#L81), [`Canteen.ITA.ManufacturingProcessing.profits`](../../Canteen/ITA/S125_1/ManufacturingProcessing.lean#L90), [`Canteen.ITA.ManufacturingProcessing.base`](../../Canteen/ITA/S125_1/ManufacturingProcessing.lean#L105), [`Canteen.ITA.ManufacturingProcessing.deduction`](../../Canteen/ITA/S125_1/ManufacturingProcessing.lean#L108), [`Canteen.ITA.ManufacturingProcessing.profits_le`](../../Canteen/ITA/S125_1/ManufacturingProcessing.lean#L125), [`Canteen.ITA.ManufacturingProcessing.under_ten`](../../Canteen/ITA/S125_1/ManufacturingProcessing.lean#L137), [`Canteen.ITA.ManufacturingProcessing.within_sbd`](../../Canteen/ITA/S125_1/ManufacturingProcessing.lean#L140), [`Canteen.ITA.ManufacturingProcessing.deduction_le`](../../Canteen/ITA/S125_1/ManufacturingProcessing.lean#L145), [`Canteen.ITA.ManufacturingProcessing.same_tax`](../../Canteen/ITA/S125_1/ManufacturingProcessing.lean#L156)
 
 ### R70. A corporation's year, to taxable income and tax
 

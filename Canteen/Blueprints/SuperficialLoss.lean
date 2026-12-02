@@ -166,6 +166,7 @@ import Canteen.ITA.S84_1.IntergenerationalTransfer
 import Canteen.ITA.S18.GroupRatio
 import Canteen.ITA.S127.ScientificResearch
 import Canteen.ITA.S28.CashMethod
+import Canteen.ITA.S125_1.ManufacturingProcessing
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1918,6 +1919,18 @@ def blueprint : Blueprint where
           lean := [``CashMethod.Year.income, ``CashMethod.Year.mandatory, ``CashMethod.Year.optional, ``CashMethod.Item.value,
             ``CashMethod.pct365, ``CashMethod.jointMayUse, ``CashMethod.no_loss, ``CashMethod.mandatory_le_loss, ``CashMethod.optional_le,
             ``CashMethod.death, ``CashMethod.fishing, ``CashMethod.animal_le_cost, ``CashMethod.ordinary_le] },
+        { id := "R168", kind := .law, title := "The manufacturing and processing profits deduction", citation := "ITA 125.1; 123.4(1) \"full rate taxable income\" (a)(i), (ii); ITR 5200-5202"
+          statement := "A corporation's Canadian manufacturing and processing profits are its adjusted business income times " ++
+            "its grossed-up manufacturing capital and labour costs over its total capital and labour costs (all of it for a " ++
+            "small manufacturer, none where under 10% of revenue is from manufacturing); it deducts 13% of the lesser of " ++
+            "those profits and its taxable income, each less what the small business deduction covers (and the foreign " ++
+            "credits and investment income), and that base comes out of full rate taxable income. Proven: the profits never " ++
+            "exceed adjusted business income, nothing qualifies under 10%, profits within the small business deduction get " ++
+            "none, the deduction is at most 13% of taxable income, and the tax is unchanged: the profits stay at 15%."
+          lean := [``ManufacturingProcessing.costOfCapital, ``ManufacturingProcessing.mpCapital, ``ManufacturingProcessing.mpLabour,
+            ``ManufacturingProcessing.profits, ``ManufacturingProcessing.base, ``ManufacturingProcessing.deduction,
+            ``ManufacturingProcessing.profits_le, ``ManufacturingProcessing.under_ten, ``ManufacturingProcessing.within_sbd,
+            ``ManufacturingProcessing.deduction_le, ``ManufacturingProcessing.same_tax], uses := ["R44"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
