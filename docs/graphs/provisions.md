@@ -179,8 +179,9 @@ flowchart BT
   v170["103, 96(1.1), (2.4) partnership allocations, retired and limited partners"]:::prov
   v171["84.1(2.3)-(2.32), 40(1.2) intergenerational business transfers"]:::prov
   v172["18.21 the EIFEL group ratio"]:::prov
-  v173["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v174["50(2) bad personal-use debts"]:::prov
+  v173["37(1), 127(10.1), 127.1 SR&ED: the pool, the credit and the refund"]:::prov
+  v174["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v175["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -295,13 +296,13 @@ flowchart BT
   v17 --> v169
   v27 --> v171
   v151 --> v172
-  v19 --> v173
-  v20 --> v173
-  v32 --> v173
-  v80 --> v173
-  v71 --> v173
-  v81 --> v173
-  v73 --> v173
-  v35 --> v173
+  v19 --> v174
+  v20 --> v174
+  v32 --> v174
+  v80 --> v174
+  v71 --> v174
+  v81 --> v174
+  v73 --> v174
+  v35 --> v174
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

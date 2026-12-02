@@ -164,6 +164,7 @@ import Canteen.ITA.S110_6.Additional2024
 import Canteen.ITA.S96.PartnershipAllocations
 import Canteen.ITA.S84_1.IntergenerationalTransfer
 import Canteen.ITA.S18.GroupRatio
+import Canteen.ITA.S127.ScientificResearch
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1888,6 +1889,21 @@ def blueprint : Blueprint where
             ``GroupRatio.Election.limit, ``GroupRatio.Election.valid, ``GroupRatio.Election.apply, ``GroupRatio.nil_book,
             ``GroupRatio.total_le_net, ``GroupRatio.total_le_ati, ``GroupRatio.unaudited, ``GroupRatio.non_member, ``GroupRatio.applied,
             ``InterestLimitation.group_no_capacity], uses := ["R144"] },
+        { id := "R166", kind := .law, title := "Scientific research and experimental development", citation := "ITA 37(1); 127(5), (9), (10.1)-(10.32), (10.6); 127.1"
+          statement := "SR&ED expenditures form a pool, less assistance and credits used, deductible as claimed and carried " ++
+            "forward; the pool earns a 15% credit, and a CCPC or eligible Canadian public corporation 20% more on up to its " ++
+            "expenditure limit ($6 million, phased out between $15 and $75 million of taxable capital or revenue, nil for an " ++
+            "associated CCPC without an agreement); the credit reduces tax, and is refunded: for a qualifying corporation, " ++
+            "the enhanced credit on current expenditures in full and 40% of the rest; for other CCPCs and eligible public " ++
+            "corporations, the enhanced credit on current expenditures in full and 40% of it on capital ones. Proven: the " ++
+            "deduction is within the pool and the claim, the limit is full to $15 million and gone at $75 million, an " ++
+            "associated CCPC without an allocation has none, the extra 20% never exceeds 20% of the limit, other " ++
+            "corporations earn only 15%, the refund is within the designation, and the deduction within the tax."
+          lean := [``ScientificResearch.Pool.balance, ``ScientificResearch.Pool.deduction, ``ScientificResearch.Corporation.expenditureLimit,
+            ``ScientificResearch.Corporation.qualifying, ``ScientificResearch.credit, ``ScientificResearch.refundable, ``ScientificResearch.refund,
+            ``ScientificResearch.deductible, ``ScientificResearch.deduction_le, ``ScientificResearch.full_limit, ``ScientificResearch.no_limit,
+            ``ScientificResearch.associated_nil, ``ScientificResearch.enhanced_le, ``ScientificResearch.other_basic,
+            ``ScientificResearch.refund_le, ``ScientificResearch.deductible_le] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

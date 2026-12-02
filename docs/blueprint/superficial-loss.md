@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 205 statements:** 186 proven, 16 encoded, 3 not formalized.
+**Status of the 206 statements:** 187 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -205,16 +205,17 @@ graph TD
   n192["R163 · Partnership allocations, retired partners and limited partners"]:::proven
   n193["R164 · Intergenerational business transfers"]:::proven
   n194["R165 · The group ratio"]:::proven
-  n195["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n196["R87 · The student loan interest credit"]:::proven
-  n197["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n198["R35 · An individual's year, to taxable income and tax"]:::proven
-  n199["R48 · The minimum tax"]:::proven
-  n200["R11 · The principal residence exemption"]:::proven
-  n201["R2 · Cost of the substituted property"]:::proven
-  n202["N1 · Inputs decided by other provisions"]:::notFormalized
-  n203["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n204["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n195["R166 · Scientific research and experimental development"]:::proven
+  n196["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n197["R87 · The student loan interest credit"]:::proven
+  n198["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n199["R35 · An individual's year, to taxable income and tax"]:::proven
+  n200["R48 · The minimum tax"]:::proven
+  n201["R11 · The principal residence exemption"]:::proven
+  n202["R2 · Cost of the substituted property"]:::proven
+  n203["N1 · Inputs decided by other provisions"]:::notFormalized
+  n204["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n205["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -397,59 +398,59 @@ graph TD
   n44 --> n193
   n52 --> n193
   n173 --> n194
-  n44 --> n195
-  n45 --> n195
-  n57 --> n195
-  n60 --> n195
-  n77 --> n195
-  n78 --> n195
-  n80 --> n195
-  n101 --> n195
-  n102 --> n195
-  n103 --> n195
-  n44 --> n198
-  n45 --> n198
-  n53 --> n198
-  n55 --> n198
-  n56 --> n198
-  n58 --> n198
-  n73 --> n198
-  n74 --> n198
-  n75 --> n198
-  n76 --> n198
-  n81 --> n198
-  n82 --> n198
-  n83 --> n198
-  n84 --> n198
-  n85 --> n198
-  n87 --> n198
-  n88 --> n198
-  n89 --> n198
-  n90 --> n198
-  n91 --> n198
-  n92 --> n198
-  n93 --> n198
-  n94 --> n198
-  n97 --> n198
-  n100 --> n198
-  n196 --> n198
-  n197 --> n198
+  n44 --> n196
+  n45 --> n196
+  n57 --> n196
+  n60 --> n196
+  n77 --> n196
+  n78 --> n196
+  n80 --> n196
+  n101 --> n196
+  n102 --> n196
+  n103 --> n196
+  n44 --> n199
+  n45 --> n199
+  n53 --> n199
+  n55 --> n199
+  n56 --> n199
+  n58 --> n199
+  n73 --> n199
+  n74 --> n199
+  n75 --> n199
+  n76 --> n199
+  n81 --> n199
+  n82 --> n199
+  n83 --> n199
+  n84 --> n199
+  n85 --> n199
+  n87 --> n199
+  n88 --> n199
+  n89 --> n199
+  n90 --> n199
+  n91 --> n199
+  n92 --> n199
+  n93 --> n199
+  n94 --> n199
+  n97 --> n199
+  n100 --> n199
+  n197 --> n199
   n198 --> n199
-  n44 --> n200
-  n50 --> n200
-  n11 --> n201
-  n1 --> n202
-  n5 --> n202
-  n6 --> n202
-  n8 --> n202
-  n37 --> n202
-  n201 --> n202
-  n38 --> n202
-  n30 --> n203
-  n32 --> n204
-  n34 --> n204
-  n39 --> n204
-  n42 --> n204
+  n199 --> n200
+  n44 --> n201
+  n50 --> n201
+  n11 --> n202
+  n1 --> n203
+  n5 --> n203
+  n6 --> n203
+  n8 --> n203
+  n37 --> n203
+  n202 --> n203
+  n38 --> n203
+  n30 --> n204
+  n32 --> n205
+  n34 --> n205
+  n39 --> n205
+  n42 --> n205
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -661,16 +662,17 @@ graph TD
   n192["R163"]:::proven
   n193["R164"]:::proven
   n194["R165"]:::proven
-  n195["R70"]:::proven
-  n196["R87"]:::proven
-  n197["R94"]:::proven
-  n198["R35"]:::proven
-  n199["R48"]:::proven
-  n200["R11"]:::proven
-  n201["R2"]:::proven
-  n202["N1"]:::notFormalized
-  n203["N2"]:::notFormalized
-  n204["N4"]:::notFormalized
+  n195["R166"]:::proven
+  n196["R70"]:::proven
+  n197["R87"]:::proven
+  n198["R94"]:::proven
+  n199["R35"]:::proven
+  n200["R48"]:::proven
+  n201["R11"]:::proven
+  n202["R2"]:::proven
+  n203["N1"]:::notFormalized
+  n204["N2"]:::notFormalized
+  n205["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -933,68 +935,68 @@ graph TD
   n52 --> n193
   n44 -.-> n193
   n173 --> n194
-  n44 --> n195
-  n57 --> n195
-  n45 --> n195
-  n101 --> n195
-  n102 --> n195
-  n103 --> n195
-  n78 --> n195
-  n77 --> n195
-  n80 --> n195
-  n60 -.-> n195
-  n93 --> n198
-  n55 --> n198
-  n94 --> n198
-  n81 --> n198
-  n91 --> n198
-  n84 --> n198
-  n58 --> n198
-  n87 --> n198
-  n97 --> n198
-  n197 --> n198
-  n44 --> n198
-  n73 --> n198
-  n56 --> n198
-  n100 --> n198
-  n92 --> n198
-  n85 --> n198
-  n53 --> n198
-  n45 --> n198
-  n89 --> n198
-  n90 --> n198
-  n196 --> n198
-  n82 --> n198
-  n74 --> n198
-  n83 --> n198
-  n76 --> n198
-  n75 --> n198
-  n88 -.-> n198
+  n44 --> n196
+  n57 --> n196
+  n45 --> n196
+  n101 --> n196
+  n102 --> n196
+  n103 --> n196
+  n78 --> n196
+  n77 --> n196
+  n80 --> n196
+  n60 -.-> n196
+  n93 --> n199
   n55 --> n199
-  n198 --> n199
+  n94 --> n199
   n81 --> n199
   n91 --> n199
   n84 --> n199
   n58 --> n199
   n87 --> n199
+  n97 --> n199
+  n198 --> n199
+  n44 --> n199
   n73 --> n199
-  n45 --> n199
+  n56 --> n199
   n100 --> n199
-  n44 -.-> n200
-  n50 -.-> n200
-  n11 -.-> n201
-  n1 -.-> n202
-  n5 -.-> n202
-  n6 -.-> n202
-  n8 -.-> n202
-  n37 -.-> n202
-  n201 -.-> n202
-  n38 -.-> n202
-  n30 -.-> n203
-  n32 -.-> n204
-  n34 -.-> n204
-  n39 -.-> n204
-  n42 -.-> n204
+  n92 --> n199
+  n85 --> n199
+  n53 --> n199
+  n45 --> n199
+  n89 --> n199
+  n90 --> n199
+  n197 --> n199
+  n82 --> n199
+  n74 --> n199
+  n83 --> n199
+  n76 --> n199
+  n75 --> n199
+  n88 -.-> n199
+  n55 --> n200
+  n199 --> n200
+  n81 --> n200
+  n91 --> n200
+  n84 --> n200
+  n58 --> n200
+  n87 --> n200
+  n73 --> n200
+  n45 --> n200
+  n100 --> n200
+  n44 -.-> n201
+  n50 -.-> n201
+  n11 -.-> n202
+  n1 -.-> n203
+  n5 -.-> n203
+  n6 -.-> n203
+  n8 -.-> n203
+  n37 -.-> n203
+  n202 -.-> n203
+  n38 -.-> n203
+  n30 -.-> n204
+  n32 -.-> n205
+  n34 -.-> n205
+  n39 -.-> n205
+  n42 -.-> n205
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2573,6 +2575,14 @@ A sale of qualified small business or family farm or fishing corporation shares 
 A consolidated group's ratio is 1.1 times its net interest expense (less that with specified non-members) over its adjusted net book income (net income, tax, interest and depreciation added back); its Canadian members may jointly elect to allocate, in all, up to the least of the ratio times their adjusted taxable incomes, the group net interest expense, and their adjusted taxable incomes before section 257; each allocation then replaces the fixed-ratio amount, and the member has no excess capacity. Proven: a nil book income gives a nil ratio, an effective election allocates no more than the net interest expense or the incomes, unaudited statements give no election, and interest to a specified non-member is left out.
 
 **Lean:** [`Canteen.ITA.GroupRatio.Statements.netInterestExpense`](../../Canteen/ITA/S18/GroupRatio.lean#L87), [`Canteen.ITA.GroupRatio.Statements.adjustedNetBookIncome`](../../Canteen/ITA/S18/GroupRatio.lean#L102), [`Canteen.ITA.GroupRatio.Statements.times`](../../Canteen/ITA/S18/GroupRatio.lean#L109), [`Canteen.ITA.GroupRatio.Election.limit`](../../Canteen/ITA/S18/GroupRatio.lean#L148), [`Canteen.ITA.GroupRatio.Election.valid`](../../Canteen/ITA/S18/GroupRatio.lean#L153), [`Canteen.ITA.GroupRatio.Election.apply`](../../Canteen/ITA/S18/GroupRatio.lean#L161), [`Canteen.ITA.GroupRatio.nil_book`](../../Canteen/ITA/S18/GroupRatio.lean#L180), [`Canteen.ITA.GroupRatio.total_le_net`](../../Canteen/ITA/S18/GroupRatio.lean#L184), [`Canteen.ITA.GroupRatio.total_le_ati`](../../Canteen/ITA/S18/GroupRatio.lean#L189), [`Canteen.ITA.GroupRatio.unaudited`](../../Canteen/ITA/S18/GroupRatio.lean#L194), [`Canteen.ITA.GroupRatio.non_member`](../../Canteen/ITA/S18/GroupRatio.lean#L198), [`Canteen.ITA.GroupRatio.applied`](../../Canteen/ITA/S18/GroupRatio.lean#L204), [`Canteen.ITA.InterestLimitation.group_no_capacity`](../../Canteen/ITA/S18/InterestLimitation.lean#L148)
+
+### R166. Scientific research and experimental development
+
+**Status:** proven · **Citation:** ITA 37(1); 127(5), (9), (10.1)-(10.32), (10.6); 127.1
+
+SR&ED expenditures form a pool, less assistance and credits used, deductible as claimed and carried forward; the pool earns a 15% credit, and a CCPC or eligible Canadian public corporation 20% more on up to its expenditure limit ($6 million, phased out between $15 and $75 million of taxable capital or revenue, nil for an associated CCPC without an agreement); the credit reduces tax, and is refunded: for a qualifying corporation, the enhanced credit on current expenditures in full and 40% of the rest; for other CCPCs and eligible public corporations, the enhanced credit on current expenditures in full and 40% of it on capital ones. Proven: the deduction is within the pool and the claim, the limit is full to $15 million and gone at $75 million, an associated CCPC without an allocation has none, the extra 20% never exceeds 20% of the limit, other corporations earn only 15%, the refund is within the designation, and the deduction within the tax.
+
+**Lean:** [`Canteen.ITA.ScientificResearch.Pool.balance`](../../Canteen/ITA/S127/ScientificResearch.lean#L78), [`Canteen.ITA.ScientificResearch.Pool.deduction`](../../Canteen/ITA/S127/ScientificResearch.lean#L83), [`Canteen.ITA.ScientificResearch.Corporation.expenditureLimit`](../../Canteen/ITA/S127/ScientificResearch.lean#L136), [`Canteen.ITA.ScientificResearch.Corporation.qualifying`](../../Canteen/ITA/S127/ScientificResearch.lean#L151), [`Canteen.ITA.ScientificResearch.credit`](../../Canteen/ITA/S127/ScientificResearch.lean#L191), [`Canteen.ITA.ScientificResearch.refundable`](../../Canteen/ITA/S127/ScientificResearch.lean#L206), [`Canteen.ITA.ScientificResearch.refund`](../../Canteen/ITA/S127/ScientificResearch.lean#L219), [`Canteen.ITA.ScientificResearch.deductible`](../../Canteen/ITA/S127/ScientificResearch.lean#L222), [`Canteen.ITA.ScientificResearch.deduction_le`](../../Canteen/ITA/S127/ScientificResearch.lean#L235), [`Canteen.ITA.ScientificResearch.full_limit`](../../Canteen/ITA/S127/ScientificResearch.lean#L239), [`Canteen.ITA.ScientificResearch.no_limit`](../../Canteen/ITA/S127/ScientificResearch.lean#L246), [`Canteen.ITA.ScientificResearch.associated_nil`](../../Canteen/ITA/S127/ScientificResearch.lean#L250), [`Canteen.ITA.ScientificResearch.enhanced_le`](../../Canteen/ITA/S127/ScientificResearch.lean#L255), [`Canteen.ITA.ScientificResearch.other_basic`](../../Canteen/ITA/S127/ScientificResearch.lean#L262), [`Canteen.ITA.ScientificResearch.refund_le`](../../Canteen/ITA/S127/ScientificResearch.lean#L266), [`Canteen.ITA.ScientificResearch.deductible_le`](../../Canteen/ITA/S127/ScientificResearch.lean#L270)
 
 ### R70. A corporation's year, to taxable income and tax
 

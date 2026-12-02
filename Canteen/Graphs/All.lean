@@ -151,6 +151,7 @@ import Canteen.ITA.S110_6.Additional2024
 import Canteen.ITA.S96.PartnershipAllocations
 import Canteen.ITA.S84_1.IntergenerationalTransfer
 import Canteen.ITA.S18.GroupRatio
+import Canteen.ITA.S127.ScientificResearch
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -417,6 +418,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S96.PartnershipAllocations, "103, 96(1.1), (2.4) partnership allocations, retired and limited partners"),
    (`Canteen.ITA.S84_1.IntergenerationalTransfer, "84.1(2.3)-(2.32), 40(1.2) intergenerational business transfers"),
    (`Canteen.ITA.S18.GroupRatio, "18.21 the EIFEL group ratio"),
+   (`Canteen.ITA.S127.ScientificResearch, "37(1), 127(10.1), 127.1 SR&ED: the pool, the credit and the refund"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
