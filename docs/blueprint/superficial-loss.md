@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 224 statements:** 205 proven, 16 encoded, 3 not formalized.
+**Status of the 225 statements:** 206 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -224,16 +224,17 @@ graph TD
   n211["R182 · Mandatory disclosure"]:::proven
   n212["R183 · A foreign affiliate's active and passive income"]:::proven
   n213["R184 · Share-for-share exchanges"]:::proven
-  n214["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n215["R87 · The student loan interest credit"]:::proven
-  n216["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n217["R35 · An individual's year, to taxable income and tax"]:::proven
-  n218["R48 · The minimum tax"]:::proven
-  n219["R11 · The principal residence exemption"]:::proven
-  n220["R2 · Cost of the substituted property"]:::proven
-  n221["N1 · Inputs decided by other provisions"]:::notFormalized
-  n222["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n223["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n214["R185 · Expenditures paid with options or shares, and contingent amounts"]:::proven
+  n215["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n216["R87 · The student loan interest credit"]:::proven
+  n217["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n218["R35 · An individual's year, to taxable income and tax"]:::proven
+  n219["R48 · The minimum tax"]:::proven
+  n220["R11 · The principal residence exemption"]:::proven
+  n221["R2 · Cost of the substituted property"]:::proven
+  n222["N1 · Inputs decided by other provisions"]:::notFormalized
+  n223["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n224["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -424,59 +425,59 @@ graph TD
   n202 --> n210
   n206 --> n211
   n202 --> n212
-  n44 --> n214
-  n45 --> n214
-  n57 --> n214
-  n60 --> n214
-  n77 --> n214
-  n78 --> n214
-  n80 --> n214
-  n101 --> n214
-  n102 --> n214
-  n103 --> n214
-  n44 --> n217
-  n45 --> n217
-  n53 --> n217
-  n55 --> n217
-  n56 --> n217
-  n58 --> n217
-  n73 --> n217
-  n74 --> n217
-  n75 --> n217
-  n76 --> n217
-  n81 --> n217
-  n82 --> n217
-  n83 --> n217
-  n84 --> n217
-  n85 --> n217
-  n87 --> n217
-  n88 --> n217
-  n89 --> n217
-  n90 --> n217
-  n91 --> n217
-  n92 --> n217
-  n93 --> n217
-  n94 --> n217
-  n97 --> n217
-  n100 --> n217
-  n215 --> n217
-  n216 --> n217
+  n44 --> n215
+  n45 --> n215
+  n57 --> n215
+  n60 --> n215
+  n77 --> n215
+  n78 --> n215
+  n80 --> n215
+  n101 --> n215
+  n102 --> n215
+  n103 --> n215
+  n44 --> n218
+  n45 --> n218
+  n53 --> n218
+  n55 --> n218
+  n56 --> n218
+  n58 --> n218
+  n73 --> n218
+  n74 --> n218
+  n75 --> n218
+  n76 --> n218
+  n81 --> n218
+  n82 --> n218
+  n83 --> n218
+  n84 --> n218
+  n85 --> n218
+  n87 --> n218
+  n88 --> n218
+  n89 --> n218
+  n90 --> n218
+  n91 --> n218
+  n92 --> n218
+  n93 --> n218
+  n94 --> n218
+  n97 --> n218
+  n100 --> n218
+  n216 --> n218
   n217 --> n218
-  n44 --> n219
-  n50 --> n219
-  n11 --> n220
-  n1 --> n221
-  n5 --> n221
-  n6 --> n221
-  n8 --> n221
-  n37 --> n221
-  n220 --> n221
-  n38 --> n221
-  n30 --> n222
-  n32 --> n223
-  n34 --> n223
-  n39 --> n223
-  n42 --> n223
+  n218 --> n219
+  n44 --> n220
+  n50 --> n220
+  n11 --> n221
+  n1 --> n222
+  n5 --> n222
+  n6 --> n222
+  n8 --> n222
+  n37 --> n222
+  n221 --> n222
+  n38 --> n222
+  n30 --> n223
+  n32 --> n224
+  n34 --> n224
+  n39 --> n224
+  n42 --> n224
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -707,16 +708,17 @@ graph TD
   n211["R182"]:::proven
   n212["R183"]:::proven
   n213["R184"]:::proven
-  n214["R70"]:::proven
-  n215["R87"]:::proven
-  n216["R94"]:::proven
-  n217["R35"]:::proven
-  n218["R48"]:::proven
-  n219["R11"]:::proven
-  n220["R2"]:::proven
-  n221["N1"]:::notFormalized
-  n222["N2"]:::notFormalized
-  n223["N4"]:::notFormalized
+  n214["R185"]:::proven
+  n215["R70"]:::proven
+  n216["R87"]:::proven
+  n217["R94"]:::proven
+  n218["R35"]:::proven
+  n219["R48"]:::proven
+  n220["R11"]:::proven
+  n221["R2"]:::proven
+  n222["N1"]:::notFormalized
+  n223["N2"]:::notFormalized
+  n224["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -987,68 +989,68 @@ graph TD
   n202 --> n210
   n206 --> n211
   n202 -.-> n212
-  n44 --> n214
-  n57 --> n214
-  n45 --> n214
-  n101 --> n214
-  n102 --> n214
-  n103 --> n214
-  n78 --> n214
-  n77 --> n214
-  n80 --> n214
-  n60 -.-> n214
-  n93 --> n217
-  n55 --> n217
-  n94 --> n217
-  n81 --> n217
-  n91 --> n217
-  n84 --> n217
-  n58 --> n217
-  n87 --> n217
-  n97 --> n217
-  n216 --> n217
-  n44 --> n217
-  n73 --> n217
-  n56 --> n217
-  n100 --> n217
-  n92 --> n217
-  n85 --> n217
-  n53 --> n217
-  n45 --> n217
-  n89 --> n217
-  n90 --> n217
-  n215 --> n217
-  n82 --> n217
-  n74 --> n217
-  n83 --> n217
-  n76 --> n217
-  n75 --> n217
-  n88 -.-> n217
+  n44 --> n215
+  n57 --> n215
+  n45 --> n215
+  n101 --> n215
+  n102 --> n215
+  n103 --> n215
+  n78 --> n215
+  n77 --> n215
+  n80 --> n215
+  n60 -.-> n215
+  n93 --> n218
   n55 --> n218
-  n217 --> n218
+  n94 --> n218
   n81 --> n218
   n91 --> n218
   n84 --> n218
   n58 --> n218
   n87 --> n218
+  n97 --> n218
+  n217 --> n218
+  n44 --> n218
   n73 --> n218
-  n45 --> n218
+  n56 --> n218
   n100 --> n218
-  n44 -.-> n219
-  n50 -.-> n219
-  n11 -.-> n220
-  n1 -.-> n221
-  n5 -.-> n221
-  n6 -.-> n221
-  n8 -.-> n221
-  n37 -.-> n221
-  n220 -.-> n221
-  n38 -.-> n221
-  n30 -.-> n222
-  n32 -.-> n223
-  n34 -.-> n223
-  n39 -.-> n223
-  n42 -.-> n223
+  n92 --> n218
+  n85 --> n218
+  n53 --> n218
+  n45 --> n218
+  n89 --> n218
+  n90 --> n218
+  n216 --> n218
+  n82 --> n218
+  n74 --> n218
+  n83 --> n218
+  n76 --> n218
+  n75 --> n218
+  n88 -.-> n218
+  n55 --> n219
+  n218 --> n219
+  n81 --> n219
+  n91 --> n219
+  n84 --> n219
+  n58 --> n219
+  n87 --> n219
+  n73 --> n219
+  n45 --> n219
+  n100 --> n219
+  n44 -.-> n220
+  n50 -.-> n220
+  n11 -.-> n221
+  n1 -.-> n222
+  n5 -.-> n222
+  n6 -.-> n222
+  n8 -.-> n222
+  n37 -.-> n222
+  n221 -.-> n222
+  n38 -.-> n222
+  n30 -.-> n223
+  n32 -.-> n224
+  n34 -.-> n224
+  n39 -.-> n224
+  n42 -.-> n224
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2779,6 +2781,14 @@ A foreign affiliate's business whose principal purpose is income from property i
 A vendor exchanging shares of a taxable Canadian corporation solely for treasury shares of a Canadian corporation it deals with at arm's length, and does not control after, rolls over at its adjusted cost base unless it reports the gain; the purchaser's cost is the lesser of value and paid-up capital, and its new paid-up capital is ground to the exchanged shares'. Foreign affiliate shares transferred to another affiliate roll over at cost less any boot. Proven: the rollover leaves no gain and carries the cost, the purchaser's cost is within the paid-up capital, the paid-up capital after the grind is within the exchanged shares', and control excludes it.
 
 **Lean:** [`Canteen.ITA.ShareForShare.Exchange.applies`](../../Canteen/ITA/S85_1/ShareForShare.lean#L51), [`Canteen.ITA.ShareForShare.Exchange.proceeds`](../../Canteen/ITA/S85_1/ShareForShare.lean#L59), [`Canteen.ITA.ShareForShare.Exchange.purchaserCost`](../../Canteen/ITA/S85_1/ShareForShare.lean#L68), [`Canteen.ITA.ShareForShare.Exchange.pucGrind`](../../Canteen/ITA/S85_1/ShareForShare.lean#L72), [`Canteen.ITA.ShareForShare.Exchange.classGrind`](../../Canteen/ITA/S85_1/ShareForShare.lean#L75), [`Canteen.ITA.ShareForShare.AffiliateTransfer.shareCost`](../../Canteen/ITA/S85_1/ShareForShare.lean#L94), [`Canteen.ITA.ShareForShare.AffiliateTransfer.proceeds`](../../Canteen/ITA/S85_1/ShareForShare.lean#L99), [`Canteen.ITA.ShareForShare.no_gain`](../../Canteen/ITA/S85_1/ShareForShare.lean#L112), [`Canteen.ITA.ShareForShare.purchaser_le_puc`](../../Canteen/ITA/S85_1/ShareForShare.lean#L116), [`Canteen.ITA.ShareForShare.puc_after`](../../Canteen/ITA/S85_1/ShareForShare.lean#L122), [`Canteen.ITA.ShareForShare.control_excluded`](../../Canteen/ITA/S85_1/ShareForShare.lean#L126)
+
+### R185. Expenditures paid with options or shares, and contingent amounts
+
+**Status:** proven · **Citation:** ITA 143.3; 143.4
+
+An expenditure does not include what is paid by granting an option, and a corporation's expenditure paid by issuing shares is reduced by the excess of their value over what it received (or the exercise price); an expenditure the taxpayer has a right to reduce is reduced by the contingent amount less what it paid for the right, restored as paid later, and a right arising later is income. Proven: neither ever exceeds the expenditure otherwise, shares issued at value leave it whole, and a right paid for in full does not reduce it.
+
+**Lean:** [`Canteen.ITA.ExpenditureLimits.Issued.amount`](../../Canteen/ITA/S143_3/ExpenditureLimits.lean#L53), [`Canteen.ITA.ExpenditureLimits.Issued.shareExcess`](../../Canteen/ITA/S143_3/ExpenditureLimits.lean#L49), [`Canteen.ITA.ExpenditureLimits.Contingent.amount`](../../Canteen/ITA/S143_3/ExpenditureLimits.lean#L68), [`Canteen.ITA.ExpenditureLimits.laterPayment`](../../Canteen/ITA/S143_3/ExpenditureLimits.lean#L72), [`Canteen.ITA.ExpenditureLimits.subsequent`](../../Canteen/ITA/S143_3/ExpenditureLimits.lean#L75), [`Canteen.ITA.ExpenditureLimits.issued_le`](../../Canteen/ITA/S143_3/ExpenditureLimits.lean#L84), [`Canteen.ITA.ExpenditureLimits.fair_share`](../../Canteen/ITA/S143_3/ExpenditureLimits.lean#L90), [`Canteen.ITA.ExpenditureLimits.contingent_le`](../../Canteen/ITA/S143_3/ExpenditureLimits.lean#L95), [`Canteen.ITA.ExpenditureLimits.paid_for`](../../Canteen/ITA/S143_3/ExpenditureLimits.lean#L98)
 
 ### R70. A corporation's year, to taxable income and tax
 

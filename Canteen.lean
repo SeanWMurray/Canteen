@@ -212,6 +212,7 @@ import Canteen.ITA.S93.AffiliateShareDisposition
 import Canteen.ITA.S237_3.MandatoryDisclosure
 import Canteen.ITA.S95.AffiliateIncomeCharacter
 import Canteen.ITA.S85_1.ShareForShare
+import Canteen.ITA.S143_3.ExpenditureLimits
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -469,3 +470,4 @@ import Canteen.Tests.AffiliateShareDisposition
 import Canteen.Tests.MandatoryDisclosure
 import Canteen.Tests.AffiliateIncomeCharacter
 import Canteen.Tests.ShareForShare
+import Canteen.Tests.ExpenditureLimits

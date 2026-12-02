@@ -183,6 +183,7 @@ import Canteen.ITA.S93.AffiliateShareDisposition
 import Canteen.ITA.S237_3.MandatoryDisclosure
 import Canteen.ITA.S95.AffiliateIncomeCharacter
 import Canteen.ITA.S85_1.ShareForShare
+import Canteen.ITA.S143_3.ExpenditureLimits
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2123,6 +2124,15 @@ def blueprint : Blueprint where
             ``ShareForShare.Exchange.pucGrind, ``ShareForShare.Exchange.classGrind, ``ShareForShare.AffiliateTransfer.shareCost,
             ``ShareForShare.AffiliateTransfer.proceeds, ``ShareForShare.no_gain, ``ShareForShare.purchaser_le_puc,
             ``ShareForShare.puc_after, ``ShareForShare.control_excluded] },
+        { id := "R185", kind := .law, title := "Expenditures paid with options or shares, and contingent amounts", citation := "ITA 143.3; 143.4"
+          statement := "An expenditure does not include what is paid by granting an option, and a corporation's expenditure " ++
+            "paid by issuing shares is reduced by the excess of their value over what it received (or the exercise price); " ++
+            "an expenditure the taxpayer has a right to reduce is reduced by the contingent amount less what it paid for the " ++
+            "right, restored as paid later, and a right arising later is income. Proven: neither ever exceeds the expenditure " ++
+            "otherwise, shares issued at value leave it whole, and a right paid for in full does not reduce it."
+          lean := [``ExpenditureLimits.Issued.amount, ``ExpenditureLimits.Issued.shareExcess, ``ExpenditureLimits.Contingent.amount,
+            ``ExpenditureLimits.laterPayment, ``ExpenditureLimits.subsequent, ``ExpenditureLimits.issued_le, ``ExpenditureLimits.fair_share,
+            ``ExpenditureLimits.contingent_le, ``ExpenditureLimits.paid_for] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
