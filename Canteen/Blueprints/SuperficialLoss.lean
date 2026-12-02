@@ -189,6 +189,7 @@ import Canteen.ITA.S79.SurrenderSeizure
 import Canteen.ITA.S21.CapitalizedInterest
 import Canteen.ITA.S87.AmalgamationDeemings
 import Canteen.ITA.S88.WindingUpContinuity
+import Canteen.ITA.S87.ForeignMerger
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2189,6 +2190,15 @@ def blueprint : Blueprint where
             ``WindingUpContinuity.Depreciable.parentUcc, ``WindingUpContinuity.merge, ``WindingUpContinuity.usableCredits,
             ``WindingUpContinuity.combined, ``WindingUpContinuity.subsidiaryAfter, ``WindingUpContinuity.ucc_is_proceeds,
             ``WindingUpContinuity.keeps_cost, ``WindingUpContinuity.credits_le], uses := ["R32"] },
+        { id := "R191", kind := .law, title := "Foreign mergers, and new shares deemed listed", citation := "ITA 87(8)-(8.2), (10)"
+          statement := "When non-resident corporations merge so that substantially all their property, liabilities and shares " ++
+            "pass to the new (or parent) corporation, a Canadian shareholder receiving only shares rolls over at its adjusted " ++
+            "cost base unless it elects out; and a listed share exchanged on a public amalgamation and redeemed within 60 days " ++
+            "stays listed until then. Proven: the rollover leaves no gain and carries the cost, electing out taxes the value, " ++
+            "and without substantially all the property there is no foreign merger."
+          lean := [``ForeignMerger.Merger.foreign, ``ForeignMerger.rolls, ``ForeignMerger.proceeds, ``ForeignMerger.gain,
+            ``ForeignMerger.newCost, ``ForeignMerger.deemedListed, ``ForeignMerger.no_gain, ``ForeignMerger.elect_out,
+            ``ForeignMerger.needs_property] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

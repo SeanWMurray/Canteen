@@ -204,8 +204,9 @@ flowchart BT
   v195["21 capitalized borrowing costs"]:::prov
   v196["87(1.1), (1.2), (4.1)-(4.4) amalgamation deemings"]:::prov
   v197["88(1)(e.1)-(f) winding-up continuity"]:::prov
-  v198["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v199["50(2) bad personal-use debts"]:::prov
+  v198["87(8)-(8.2), (10) foreign mergers"]:::prov
+  v199["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v200["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -323,13 +324,13 @@ flowchart BT
   v70 --> v175
   v180 --> v188
   v184 --> v189
-  v19 --> v198
-  v20 --> v198
-  v32 --> v198
-  v80 --> v198
-  v71 --> v198
-  v81 --> v198
-  v73 --> v198
-  v35 --> v198
+  v19 --> v199
+  v20 --> v199
+  v32 --> v199
+  v80 --> v199
+  v71 --> v199
+  v81 --> v199
+  v73 --> v199
+  v35 --> v199
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
