@@ -179,6 +179,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S13/GovernmentAssistance.lean`: subsections 13(7.1), (7.2) and paragraph 12(1)(t)
 - `S93/AffiliateShareDisposition.lean`: subsections 93(1), (2) and (2.01)
 - `S237_3/MandatoryDisclosure.lean`: sections 237.3 to 237.5, in part
+- `S95/AffiliateIncomeCharacter.lean`: 95(1) "active business", "investment business", and paragraph 95(2)(a)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

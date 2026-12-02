@@ -181,6 +181,7 @@ import Canteen.ITA.S15.BackToBackLoans
 import Canteen.ITA.S13.GovernmentAssistance
 import Canteen.ITA.S93.AffiliateShareDisposition
 import Canteen.ITA.S237_3.MandatoryDisclosure
+import Canteen.ITA.S95.AffiliateIncomeCharacter
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2099,6 +2100,17 @@ def blueprint : Blueprint where
             ``MandatoryDisclosure.penalty, ``MandatoryDisclosure.withoutAbuseTest, ``MandatoryDisclosure.reportingCorporation,
             ``MandatoryDisclosure.uncertainPenalty, ``MandatoryDisclosure.large_cap, ``MandatoryDisclosure.diligent,
             ``MandatoryDisclosure.advisor_le, ``MandatoryDisclosure.no_abuse_test, ``MandatoryDisclosure.uncertain_le], uses := ["R177"] },
+        { id := "R183", kind := .law, title := "A foreign affiliate's active and passive income", citation := "ITA 95(1) \"active business\", \"investment business\"; 95(2)(a)"
+          statement := "A foreign affiliate's business whose principal purpose is income from property is an investment " ++
+            "business, and its income passive, unless it is a regulated financial business or a listed activity carried on " ++
+            "by the affiliate with more than five full-time employees; and income from property that is directly related to, " ++
+            "or paid out of the deductible expenses of, a related affiliate's active business is active. Proven: each item " ++
+            "splits into active and passive parts, six employees make it active and five do not, and interest wholly " ++
+            "deductible against a sister affiliate's active earnings is active."
+          lean := [``AffiliateIncomeCharacter.Item.investmentBusiness, ``AffiliateIncomeCharacter.Item.active,
+            ``AffiliateIncomeCharacter.Item.passive, ``AffiliateIncomeCharacter.active, ``AffiliateIncomeCharacter.passive,
+            ``AffiliateIncomeCharacter.split, ``AffiliateIncomeCharacter.six_employees, ``AffiliateIncomeCharacter.five_employees,
+            ``AffiliateIncomeCharacter.recharacterized], uses := ["R173"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
