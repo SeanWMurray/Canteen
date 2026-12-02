@@ -186,8 +186,9 @@ flowchart BT
   v177["66(12.6)-(12.73), 211.91 flow-through shares"]:::prov
   v178["17 amounts owed by non-residents"]:::prov
   v179["212.3 foreign affiliate dumping"]:::prov
-  v180["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v181["50(2) bad personal-use debts"]:::prov
+  v180["95(1), 91, 92(1), 113(1) FAPI and surplus dividends"]:::prov
+  v181["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v182["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -303,13 +304,13 @@ flowchart BT
   v27 --> v171
   v151 --> v172
   v70 --> v175
-  v19 --> v180
-  v20 --> v180
-  v32 --> v180
-  v80 --> v180
-  v71 --> v180
-  v81 --> v180
-  v73 --> v180
-  v35 --> v180
+  v19 --> v181
+  v20 --> v181
+  v32 --> v181
+  v80 --> v181
+  v71 --> v181
+  v81 --> v181
+  v73 --> v181
+  v35 --> v181
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

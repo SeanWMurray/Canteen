@@ -158,6 +158,7 @@ import Canteen.ITA.S66.ResourcePools
 import Canteen.ITA.S66.FlowThroughShares
 import Canteen.ITA.S17.NonResidentDebt
 import Canteen.ITA.S212_3.ForeignAffiliateDumping
+import Canteen.ITA.S91.ForeignAccrualPropertyIncome
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -431,6 +432,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S66.FlowThroughShares, "66(12.6)-(12.73), 211.91 flow-through shares"),
    (`Canteen.ITA.S17.NonResidentDebt, "17 amounts owed by non-residents"),
    (`Canteen.ITA.S212_3.ForeignAffiliateDumping, "212.3 foreign affiliate dumping"),
+   (`Canteen.ITA.S91.ForeignAccrualPropertyIncome, "95(1), 91, 92(1), 113(1) FAPI and surplus dividends"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

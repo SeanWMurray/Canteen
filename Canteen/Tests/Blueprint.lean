@@ -270,6 +270,7 @@ R169: proven
 R170: proven
 R171: proven
 R172: proven
+R173: proven
 R70: proven
 R87: proven
 R94: proven

@@ -171,6 +171,7 @@ import Canteen.ITA.S66.ResourcePools
 import Canteen.ITA.S66.FlowThroughShares
 import Canteen.ITA.S17.NonResidentDebt
 import Canteen.ITA.S212_3.ForeignAffiliateDumping
+import Canteen.ITA.S91.ForeignAccrualPropertyIncome
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1981,6 +1982,20 @@ def blueprint : Blueprint where
             ``ForeignAffiliateDumping.dividendTo, ``ForeignAffiliateDumping.withholding, ``ForeignAffiliateDumping.pucGrind,
             ``ForeignAffiliateDumping.total_le, ``ForeignAffiliateDumping.base_add_reductions, ``ForeignAffiliateDumping.covered,
             ``ForeignAffiliateDumping.connected, ``ForeignAffiliateDumping.minority] },
+        { id := "R173", kind := .law, title := "Foreign accrual property income and foreign affiliate dividends", citation := "ITA 95(1) \"foreign accrual property income\", \"relevant tax factor\"; 91(1), (4), (5); 92(1); 113(1)"
+          statement := "A controlled foreign affiliate's passive income and gains, less its losses (capital losses only " ++
+            "against gains, with carried losses and the 80(13) carryover), are included in its Canadian shareholder's income " ++
+            "by participating percentage, less the foreign tax grossed up by the relevant tax factor (4, or 1.9), and adjust " ++
+            "the share's cost; a dividend is deductible from exempt and pre-acquisition surplus in full, from hybrid surplus " ++
+            "half plus the grossed-up tax, and from taxable surplus as far as the grossed-up foreign and withholding taxes go. " ++
+            "Proven: the 91(4) deduction never exceeds the inclusion, capital losses only offset gains, 25% foreign tax " ++
+            "leaves nothing for a general corporation, exempt surplus is wholly deductible, and the taxable surplus " ++
+            "deductions never exceed that part."
+          lean := [``ForeignAccrualPropertyIncome.Affiliate.fapi, ``ForeignAccrualPropertyIncome.Affiliate.g, ``ForeignAccrualPropertyIncome.inclusion,
+            ``ForeignAccrualPropertyIncome.foreignTaxDeduction, ``ForeignAccrualPropertyIncome.adjustedCostBase,
+            ``ForeignAccrualPropertyIncome.Dividend.deduction, ``ForeignAccrualPropertyIncome.Dividend.previouslyTaxed,
+            ``ForeignAccrualPropertyIncome.deduction_le, ``ForeignAccrualPropertyIncome.e_le, ``ForeignAccrualPropertyIncome.quarter_taxed,
+            ``ForeignAccrualPropertyIncome.exempt_whole, ``ForeignAccrualPropertyIncome.taxable_le] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
