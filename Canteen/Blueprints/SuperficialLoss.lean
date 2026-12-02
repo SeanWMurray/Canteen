@@ -177,6 +177,7 @@ import Canteen.ITA.S247.TransferPricing
 import Canteen.ITA.S69.InadequateConsideration
 import Canteen.ITA.S245.GeneralAntiAvoidance
 import Canteen.ITA.S219.BranchTax
+import Canteen.ITA.S15.BackToBackLoans
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2053,6 +2054,16 @@ def blueprint : Blueprint where
           lean := [``BranchTax.allowance, ``BranchTax.taxesDeducted, ``BranchTax.transferDeduction, ``BranchTax.additions,
             ``BranchTax.deductions, ``BranchTax.base, ``BranchTax.tax, ``BranchTax.exempt_none, ``BranchTax.allowance_le,
             ``BranchTax.allowance_returns, ``BranchTax.tax_le] },
+        { id := "R179", kind := .law, title := "Back-to-back shareholder loans, and the 15(2) exceptions", citation := "ITA 15(2.16)-(2.192), (2.2)-(2.4)"
+          statement := "A shareholder debt funded through an intermediary by an ultimate funder (one whose own loan would be " ++
+            "caught) is deemed a loan from it, in proportion to its funding of the lesser of the debt and the total funding, " ++
+            "less what was already deemed; when the debt or funding falls, the excess is deemed repaid. 15(2) does not apply " ++
+            "between non-residents, to ordinary-course debts and loans of a genuine lending business, or to employee loans " ++
+            "made because of employment, with bona fide repayment terms. Proven: the share is within the debt, a funder never " ++
+            "has a deemed loan and repayment at once, the net deemed loans cover its share, and the non-resident exception."
+          lean := [``BackToBackLoans.applies, ``BackToBackLoans.position, ``BackToBackLoans.deemedLoan, ``BackToBackLoans.deemedRepayment,
+            ``BackToBackLoans.Exception.applies, ``BackToBackLoans.a_le, ``BackToBackLoans.position_le, ``BackToBackLoans.not_both,
+            ``BackToBackLoans.covered, ``BackToBackLoans.non_residents], uses := ["R46"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

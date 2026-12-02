@@ -25,7 +25,7 @@ import Canteen.Core.Money
 Whether the borrower is a shareholder (or connected, or a partner or beneficiary), whether the lender is
 the corporation or a related one, and whether the loan is pertinent are facts; whether a repayment was
 part of a series is a fact or a judgment call. 15(2.2) to (2.4) (other exceptions, such as employee
-loans) and 15(2.17) are not encoded. The deemed interest is rounded down to the cent.
+loans) and 15(2.16) to (2.192) are in `BackToBackLoans`. The deemed interest is rounded down to the cent.
 -/
 
 namespace Canteen.ITA.ShareholderLoans

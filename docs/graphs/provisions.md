@@ -192,8 +192,9 @@ flowchart BT
   v183["69(1) inadequate consideration"]:::prov
   v184["245 the general anti-avoidance rule"]:::prov
   v185["219 the branch tax"]:::prov
-  v186["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v187["50(2) bad personal-use debts"]:::prov
+  v186["15(2.16)-(2.192), (2.2)-(2.4) back-to-back loans and exceptions"]:::prov
+  v187["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v188["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -309,13 +310,13 @@ flowchart BT
   v27 --> v171
   v151 --> v172
   v70 --> v175
-  v19 --> v186
-  v20 --> v186
-  v32 --> v186
-  v80 --> v186
-  v71 --> v186
-  v81 --> v186
-  v73 --> v186
-  v35 --> v186
+  v19 --> v187
+  v20 --> v187
+  v32 --> v187
+  v80 --> v187
+  v71 --> v187
+  v81 --> v187
+  v73 --> v187
+  v35 --> v187
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 218 statements:** 199 proven, 16 encoded, 3 not formalized.
+**Status of the 219 statements:** 200 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -218,16 +218,17 @@ graph TD
   n205["R176 · Inadequate consideration"]:::proven
   n206["R177 · The general anti-avoidance rule"]:::proven
   n207["R178 · The branch tax"]:::proven
-  n208["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n209["R87 · The student loan interest credit"]:::proven
-  n210["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n211["R35 · An individual's year, to taxable income and tax"]:::proven
-  n212["R48 · The minimum tax"]:::proven
-  n213["R11 · The principal residence exemption"]:::proven
-  n214["R2 · Cost of the substituted property"]:::proven
-  n215["N1 · Inputs decided by other provisions"]:::notFormalized
-  n216["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n217["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n208["R179 · Back-to-back shareholder loans, and the 15(2) exceptions"]:::proven
+  n209["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n210["R87 · The student loan interest credit"]:::proven
+  n211["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n212["R35 · An individual's year, to taxable income and tax"]:::proven
+  n213["R48 · The minimum tax"]:::proven
+  n214["R11 · The principal residence exemption"]:::proven
+  n215["R2 · Cost of the substituted property"]:::proven
+  n216["N1 · Inputs decided by other provisions"]:::notFormalized
+  n217["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n218["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -412,59 +413,60 @@ graph TD
   n173 --> n194
   n77 --> n197
   n198 --> n199
-  n44 --> n208
-  n45 --> n208
-  n57 --> n208
-  n60 --> n208
-  n77 --> n208
-  n78 --> n208
-  n80 --> n208
-  n101 --> n208
-  n102 --> n208
-  n103 --> n208
-  n44 --> n211
-  n45 --> n211
-  n53 --> n211
-  n55 --> n211
-  n56 --> n211
-  n58 --> n211
-  n73 --> n211
-  n74 --> n211
-  n75 --> n211
-  n76 --> n211
-  n81 --> n211
-  n82 --> n211
-  n83 --> n211
-  n84 --> n211
-  n85 --> n211
-  n87 --> n211
-  n88 --> n211
-  n89 --> n211
-  n90 --> n211
-  n91 --> n211
-  n92 --> n211
-  n93 --> n211
-  n94 --> n211
-  n97 --> n211
-  n100 --> n211
-  n209 --> n211
-  n210 --> n211
+  n79 --> n208
+  n44 --> n209
+  n45 --> n209
+  n57 --> n209
+  n60 --> n209
+  n77 --> n209
+  n78 --> n209
+  n80 --> n209
+  n101 --> n209
+  n102 --> n209
+  n103 --> n209
+  n44 --> n212
+  n45 --> n212
+  n53 --> n212
+  n55 --> n212
+  n56 --> n212
+  n58 --> n212
+  n73 --> n212
+  n74 --> n212
+  n75 --> n212
+  n76 --> n212
+  n81 --> n212
+  n82 --> n212
+  n83 --> n212
+  n84 --> n212
+  n85 --> n212
+  n87 --> n212
+  n88 --> n212
+  n89 --> n212
+  n90 --> n212
+  n91 --> n212
+  n92 --> n212
+  n93 --> n212
+  n94 --> n212
+  n97 --> n212
+  n100 --> n212
+  n210 --> n212
   n211 --> n212
-  n44 --> n213
-  n50 --> n213
-  n11 --> n214
-  n1 --> n215
-  n5 --> n215
-  n6 --> n215
-  n8 --> n215
-  n37 --> n215
-  n214 --> n215
-  n38 --> n215
-  n30 --> n216
-  n32 --> n217
-  n34 --> n217
-  n39 --> n217
-  n42 --> n217
+  n212 --> n213
+  n44 --> n214
+  n50 --> n214
+  n11 --> n215
+  n1 --> n216
+  n5 --> n216
+  n6 --> n216
+  n8 --> n216
+  n37 --> n216
+  n215 --> n216
+  n38 --> n216
+  n30 --> n217
+  n32 --> n218
+  n34 --> n218
+  n39 --> n218
+  n42 --> n218
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -689,16 +691,17 @@ graph TD
   n205["R176"]:::proven
   n206["R177"]:::proven
   n207["R178"]:::proven
-  n208["R70"]:::proven
-  n209["R87"]:::proven
-  n210["R94"]:::proven
-  n211["R35"]:::proven
-  n212["R48"]:::proven
-  n213["R11"]:::proven
-  n214["R2"]:::proven
-  n215["N1"]:::notFormalized
-  n216["N2"]:::notFormalized
-  n217["N4"]:::notFormalized
+  n208["R179"]:::proven
+  n209["R70"]:::proven
+  n210["R87"]:::proven
+  n211["R94"]:::proven
+  n212["R35"]:::proven
+  n213["R48"]:::proven
+  n214["R11"]:::proven
+  n215["R2"]:::proven
+  n216["N1"]:::notFormalized
+  n217["N2"]:::notFormalized
+  n218["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -963,68 +966,69 @@ graph TD
   n173 --> n194
   n77 --> n197
   n198 -.-> n199
-  n44 --> n208
-  n57 --> n208
-  n45 --> n208
-  n101 --> n208
-  n102 --> n208
-  n103 --> n208
-  n78 --> n208
-  n77 --> n208
-  n80 --> n208
-  n60 -.-> n208
-  n93 --> n211
-  n55 --> n211
-  n94 --> n211
-  n81 --> n211
-  n91 --> n211
-  n84 --> n211
-  n58 --> n211
-  n87 --> n211
-  n97 --> n211
-  n210 --> n211
-  n44 --> n211
-  n73 --> n211
-  n56 --> n211
-  n100 --> n211
-  n92 --> n211
-  n85 --> n211
-  n53 --> n211
-  n45 --> n211
-  n89 --> n211
-  n90 --> n211
-  n209 --> n211
-  n82 --> n211
-  n74 --> n211
-  n83 --> n211
-  n76 --> n211
-  n75 --> n211
-  n88 -.-> n211
+  n79 -.-> n208
+  n44 --> n209
+  n57 --> n209
+  n45 --> n209
+  n101 --> n209
+  n102 --> n209
+  n103 --> n209
+  n78 --> n209
+  n77 --> n209
+  n80 --> n209
+  n60 -.-> n209
+  n93 --> n212
   n55 --> n212
-  n211 --> n212
+  n94 --> n212
   n81 --> n212
   n91 --> n212
   n84 --> n212
   n58 --> n212
   n87 --> n212
+  n97 --> n212
+  n211 --> n212
+  n44 --> n212
   n73 --> n212
-  n45 --> n212
+  n56 --> n212
   n100 --> n212
-  n44 -.-> n213
-  n50 -.-> n213
-  n11 -.-> n214
-  n1 -.-> n215
-  n5 -.-> n215
-  n6 -.-> n215
-  n8 -.-> n215
-  n37 -.-> n215
-  n214 -.-> n215
-  n38 -.-> n215
-  n30 -.-> n216
-  n32 -.-> n217
-  n34 -.-> n217
-  n39 -.-> n217
-  n42 -.-> n217
+  n92 --> n212
+  n85 --> n212
+  n53 --> n212
+  n45 --> n212
+  n89 --> n212
+  n90 --> n212
+  n210 --> n212
+  n82 --> n212
+  n74 --> n212
+  n83 --> n212
+  n76 --> n212
+  n75 --> n212
+  n88 -.-> n212
+  n55 --> n213
+  n212 --> n213
+  n81 --> n213
+  n91 --> n213
+  n84 --> n213
+  n58 --> n213
+  n87 --> n213
+  n73 --> n213
+  n45 --> n213
+  n100 --> n213
+  n44 -.-> n214
+  n50 -.-> n214
+  n11 -.-> n215
+  n1 -.-> n216
+  n5 -.-> n216
+  n6 -.-> n216
+  n8 -.-> n216
+  n37 -.-> n216
+  n215 -.-> n216
+  n38 -.-> n216
+  n30 -.-> n217
+  n32 -.-> n218
+  n34 -.-> n218
+  n39 -.-> n218
+  n42 -.-> n218
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2707,6 +2711,14 @@ A transaction yielding a tax benefit is an avoidance transaction unless obtainin
 A non-resident corporation pays 25% (or a treaty rate, after any treaty exemption) of its taxable income earned in Canada, with its intercorporate dividends, net gains on Canadian real and resource property and last year's investment allowance added back, less its Canadian taxes, non-deductible interest and penalties, this year's investment allowance and transfers to related Canadian corporations for shares; transportation, communications and iron ore companies are exempt. Proven: exemption, the allowance within the prescribed amount and added back the next year, and at most a quarter of the additions.
 
 **Lean:** [`Canteen.ITA.BranchTax.allowance`](../../Canteen/ITA/S219/BranchTax.lean#L65), [`Canteen.ITA.BranchTax.taxesDeducted`](../../Canteen/ITA/S219/BranchTax.lean#L68), [`Canteen.ITA.BranchTax.transferDeduction`](../../Canteen/ITA/S219/BranchTax.lean#L72), [`Canteen.ITA.BranchTax.additions`](../../Canteen/ITA/S219/BranchTax.lean#L76), [`Canteen.ITA.BranchTax.deductions`](../../Canteen/ITA/S219/BranchTax.lean#L81), [`Canteen.ITA.BranchTax.base`](../../Canteen/ITA/S219/BranchTax.lean#L84), [`Canteen.ITA.BranchTax.tax`](../../Canteen/ITA/S219/BranchTax.lean#L87), [`Canteen.ITA.BranchTax.exempt_none`](../../Canteen/ITA/S219/BranchTax.lean#L99), [`Canteen.ITA.BranchTax.allowance_le`](../../Canteen/ITA/S219/BranchTax.lean#L102), [`Canteen.ITA.BranchTax.allowance_returns`](../../Canteen/ITA/S219/BranchTax.lean#L108), [`Canteen.ITA.BranchTax.tax_le`](../../Canteen/ITA/S219/BranchTax.lean#L113)
+
+### R179. Back-to-back shareholder loans, and the 15(2) exceptions
+
+**Status:** proven · **Citation:** ITA 15(2.16)-(2.192), (2.2)-(2.4) · **Uses:** R46
+
+A shareholder debt funded through an intermediary by an ultimate funder (one whose own loan would be caught) is deemed a loan from it, in proportion to its funding of the lesser of the debt and the total funding, less what was already deemed; when the debt or funding falls, the excess is deemed repaid. 15(2) does not apply between non-residents, to ordinary-course debts and loans of a genuine lending business, or to employee loans made because of employment, with bona fide repayment terms. Proven: the share is within the debt, a funder never has a deemed loan and repayment at once, the net deemed loans cover its share, and the non-resident exception.
+
+**Lean:** [`Canteen.ITA.BackToBackLoans.applies`](../../Canteen/ITA/S15/BackToBackLoans.lean#L88), [`Canteen.ITA.BackToBackLoans.position`](../../Canteen/ITA/S15/BackToBackLoans.lean#L97), [`Canteen.ITA.BackToBackLoans.deemedLoan`](../../Canteen/ITA/S15/BackToBackLoans.lean#L103), [`Canteen.ITA.BackToBackLoans.deemedRepayment`](../../Canteen/ITA/S15/BackToBackLoans.lean#L106), [`Canteen.ITA.BackToBackLoans.Exception.applies`](../../Canteen/ITA/S15/BackToBackLoans.lean#L60), [`Canteen.ITA.BackToBackLoans.a_le`](../../Canteen/ITA/S15/BackToBackLoans.lean#L118), [`Canteen.ITA.BackToBackLoans.position_le`](../../Canteen/ITA/S15/BackToBackLoans.lean#L121), [`Canteen.ITA.BackToBackLoans.not_both`](../../Canteen/ITA/S15/BackToBackLoans.lean#L130), [`Canteen.ITA.BackToBackLoans.covered`](../../Canteen/ITA/S15/BackToBackLoans.lean#L136), [`Canteen.ITA.BackToBackLoans.non_residents`](../../Canteen/ITA/S15/BackToBackLoans.lean#L140)
 
 ### R70. A corporation's year, to taxable income and tax
 

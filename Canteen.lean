@@ -206,6 +206,7 @@ import Canteen.ITA.S247.TransferPricing
 import Canteen.ITA.S69.InadequateConsideration
 import Canteen.ITA.S245.GeneralAntiAvoidance
 import Canteen.ITA.S219.BranchTax
+import Canteen.ITA.S15.BackToBackLoans
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -457,3 +458,4 @@ import Canteen.Tests.TransferPricing
 import Canteen.Tests.InadequateConsideration
 import Canteen.Tests.GeneralAntiAvoidance
 import Canteen.Tests.BranchTax
+import Canteen.Tests.BackToBackLoans
