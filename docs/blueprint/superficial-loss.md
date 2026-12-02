@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 217 statements:** 198 proven, 16 encoded, 3 not formalized.
+**Status of the 218 statements:** 199 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -217,16 +217,17 @@ graph TD
   n204["R175 · Transfer pricing"]:::proven
   n205["R176 · Inadequate consideration"]:::proven
   n206["R177 · The general anti-avoidance rule"]:::proven
-  n207["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n208["R87 · The student loan interest credit"]:::proven
-  n209["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n210["R35 · An individual's year, to taxable income and tax"]:::proven
-  n211["R48 · The minimum tax"]:::proven
-  n212["R11 · The principal residence exemption"]:::proven
-  n213["R2 · Cost of the substituted property"]:::proven
-  n214["N1 · Inputs decided by other provisions"]:::notFormalized
-  n215["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n216["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n207["R178 · The branch tax"]:::proven
+  n208["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n209["R87 · The student loan interest credit"]:::proven
+  n210["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n211["R35 · An individual's year, to taxable income and tax"]:::proven
+  n212["R48 · The minimum tax"]:::proven
+  n213["R11 · The principal residence exemption"]:::proven
+  n214["R2 · Cost of the substituted property"]:::proven
+  n215["N1 · Inputs decided by other provisions"]:::notFormalized
+  n216["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n217["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -411,59 +412,59 @@ graph TD
   n173 --> n194
   n77 --> n197
   n198 --> n199
-  n44 --> n207
-  n45 --> n207
-  n57 --> n207
-  n60 --> n207
-  n77 --> n207
-  n78 --> n207
-  n80 --> n207
-  n101 --> n207
-  n102 --> n207
-  n103 --> n207
-  n44 --> n210
-  n45 --> n210
-  n53 --> n210
-  n55 --> n210
-  n56 --> n210
-  n58 --> n210
-  n73 --> n210
-  n74 --> n210
-  n75 --> n210
-  n76 --> n210
-  n81 --> n210
-  n82 --> n210
-  n83 --> n210
-  n84 --> n210
-  n85 --> n210
-  n87 --> n210
-  n88 --> n210
-  n89 --> n210
-  n90 --> n210
-  n91 --> n210
-  n92 --> n210
-  n93 --> n210
-  n94 --> n210
-  n97 --> n210
-  n100 --> n210
-  n208 --> n210
-  n209 --> n210
+  n44 --> n208
+  n45 --> n208
+  n57 --> n208
+  n60 --> n208
+  n77 --> n208
+  n78 --> n208
+  n80 --> n208
+  n101 --> n208
+  n102 --> n208
+  n103 --> n208
+  n44 --> n211
+  n45 --> n211
+  n53 --> n211
+  n55 --> n211
+  n56 --> n211
+  n58 --> n211
+  n73 --> n211
+  n74 --> n211
+  n75 --> n211
+  n76 --> n211
+  n81 --> n211
+  n82 --> n211
+  n83 --> n211
+  n84 --> n211
+  n85 --> n211
+  n87 --> n211
+  n88 --> n211
+  n89 --> n211
+  n90 --> n211
+  n91 --> n211
+  n92 --> n211
+  n93 --> n211
+  n94 --> n211
+  n97 --> n211
+  n100 --> n211
+  n209 --> n211
   n210 --> n211
-  n44 --> n212
-  n50 --> n212
-  n11 --> n213
-  n1 --> n214
-  n5 --> n214
-  n6 --> n214
-  n8 --> n214
-  n37 --> n214
-  n213 --> n214
-  n38 --> n214
-  n30 --> n215
-  n32 --> n216
-  n34 --> n216
-  n39 --> n216
-  n42 --> n216
+  n211 --> n212
+  n44 --> n213
+  n50 --> n213
+  n11 --> n214
+  n1 --> n215
+  n5 --> n215
+  n6 --> n215
+  n8 --> n215
+  n37 --> n215
+  n214 --> n215
+  n38 --> n215
+  n30 --> n216
+  n32 --> n217
+  n34 --> n217
+  n39 --> n217
+  n42 --> n217
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -687,16 +688,17 @@ graph TD
   n204["R175"]:::proven
   n205["R176"]:::proven
   n206["R177"]:::proven
-  n207["R70"]:::proven
-  n208["R87"]:::proven
-  n209["R94"]:::proven
-  n210["R35"]:::proven
-  n211["R48"]:::proven
-  n212["R11"]:::proven
-  n213["R2"]:::proven
-  n214["N1"]:::notFormalized
-  n215["N2"]:::notFormalized
-  n216["N4"]:::notFormalized
+  n207["R178"]:::proven
+  n208["R70"]:::proven
+  n209["R87"]:::proven
+  n210["R94"]:::proven
+  n211["R35"]:::proven
+  n212["R48"]:::proven
+  n213["R11"]:::proven
+  n214["R2"]:::proven
+  n215["N1"]:::notFormalized
+  n216["N2"]:::notFormalized
+  n217["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -961,68 +963,68 @@ graph TD
   n173 --> n194
   n77 --> n197
   n198 -.-> n199
-  n44 --> n207
-  n57 --> n207
-  n45 --> n207
-  n101 --> n207
-  n102 --> n207
-  n103 --> n207
-  n78 --> n207
-  n77 --> n207
-  n80 --> n207
-  n60 -.-> n207
-  n93 --> n210
-  n55 --> n210
-  n94 --> n210
-  n81 --> n210
-  n91 --> n210
-  n84 --> n210
-  n58 --> n210
-  n87 --> n210
-  n97 --> n210
-  n209 --> n210
-  n44 --> n210
-  n73 --> n210
-  n56 --> n210
-  n100 --> n210
-  n92 --> n210
-  n85 --> n210
-  n53 --> n210
-  n45 --> n210
-  n89 --> n210
-  n90 --> n210
-  n208 --> n210
-  n82 --> n210
-  n74 --> n210
-  n83 --> n210
-  n76 --> n210
-  n75 --> n210
-  n88 -.-> n210
+  n44 --> n208
+  n57 --> n208
+  n45 --> n208
+  n101 --> n208
+  n102 --> n208
+  n103 --> n208
+  n78 --> n208
+  n77 --> n208
+  n80 --> n208
+  n60 -.-> n208
+  n93 --> n211
   n55 --> n211
-  n210 --> n211
+  n94 --> n211
   n81 --> n211
   n91 --> n211
   n84 --> n211
   n58 --> n211
   n87 --> n211
+  n97 --> n211
+  n210 --> n211
+  n44 --> n211
   n73 --> n211
-  n45 --> n211
+  n56 --> n211
   n100 --> n211
-  n44 -.-> n212
-  n50 -.-> n212
-  n11 -.-> n213
-  n1 -.-> n214
-  n5 -.-> n214
-  n6 -.-> n214
-  n8 -.-> n214
-  n37 -.-> n214
-  n213 -.-> n214
-  n38 -.-> n214
-  n30 -.-> n215
-  n32 -.-> n216
-  n34 -.-> n216
-  n39 -.-> n216
-  n42 -.-> n216
+  n92 --> n211
+  n85 --> n211
+  n53 --> n211
+  n45 --> n211
+  n89 --> n211
+  n90 --> n211
+  n209 --> n211
+  n82 --> n211
+  n74 --> n211
+  n83 --> n211
+  n76 --> n211
+  n75 --> n211
+  n88 -.-> n211
+  n55 --> n212
+  n211 --> n212
+  n81 --> n212
+  n91 --> n212
+  n84 --> n212
+  n58 --> n212
+  n87 --> n212
+  n73 --> n212
+  n45 --> n212
+  n100 --> n212
+  n44 -.-> n213
+  n50 -.-> n213
+  n11 -.-> n214
+  n1 -.-> n215
+  n5 -.-> n215
+  n6 -.-> n215
+  n8 -.-> n215
+  n37 -.-> n215
+  n214 -.-> n215
+  n38 -.-> n215
+  n30 -.-> n216
+  n32 -.-> n217
+  n34 -.-> n217
+  n39 -.-> n217
+  n42 -.-> n217
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2697,6 +2699,14 @@ Between persons not at arm's length, a sale below value gives the vendor proceed
 A transaction yielding a tax benefit is an avoidance transaction unless obtaining it was not a main purpose; if it may reasonably be considered a misuse of the provisions or an abuse having regard to them as a whole (significant lack of economic substance tending to show it), the benefit is denied; and an undisclosed one bears a penalty of 25% of the extra tax, less any gross negligence penalty, unless reliance on guidance or decisions made it reasonable to think the rule would not apply. Proven: no benefit, no avoidance transaction; no misuse or abuse, nothing denied; disclosure, no penalty; and the penalty is at most 25%.
 
 **Lean:** [`Canteen.ITA.GeneralAntiAvoidance.avoidance`](../../Canteen/ITA/S245/GeneralAntiAvoidance.lean#L56), [`Canteen.ITA.GeneralAntiAvoidance.applies`](../../Canteen/ITA/S245/GeneralAntiAvoidance.lean#L59), [`Canteen.ITA.GeneralAntiAvoidance.denied`](../../Canteen/ITA/S245/GeneralAntiAvoidance.lean#L62), [`Canteen.ITA.GeneralAntiAvoidance.substanceFactors`](../../Canteen/ITA/S245/GeneralAntiAvoidance.lean#L65), [`Canteen.ITA.GeneralAntiAvoidance.penalty`](../../Canteen/ITA/S245/GeneralAntiAvoidance.lean#L69), [`Canteen.ITA.GeneralAntiAvoidance.no_benefit`](../../Canteen/ITA/S245/GeneralAntiAvoidance.lean#L91), [`Canteen.ITA.GeneralAntiAvoidance.no_abuse`](../../Canteen/ITA/S245/GeneralAntiAvoidance.lean#L94), [`Canteen.ITA.GeneralAntiAvoidance.disclosed_none`](../../Canteen/ITA/S245/GeneralAntiAvoidance.lean#L98), [`Canteen.ITA.GeneralAntiAvoidance.penalty_le`](../../Canteen/ITA/S245/GeneralAntiAvoidance.lean#L101)
+
+### R178. The branch tax
+
+**Status:** proven · **Citation:** ITA 219(1)-(3)
+
+A non-resident corporation pays 25% (or a treaty rate, after any treaty exemption) of its taxable income earned in Canada, with its intercorporate dividends, net gains on Canadian real and resource property and last year's investment allowance added back, less its Canadian taxes, non-deductible interest and penalties, this year's investment allowance and transfers to related Canadian corporations for shares; transportation, communications and iron ore companies are exempt. Proven: exemption, the allowance within the prescribed amount and added back the next year, and at most a quarter of the additions.
+
+**Lean:** [`Canteen.ITA.BranchTax.allowance`](../../Canteen/ITA/S219/BranchTax.lean#L65), [`Canteen.ITA.BranchTax.taxesDeducted`](../../Canteen/ITA/S219/BranchTax.lean#L68), [`Canteen.ITA.BranchTax.transferDeduction`](../../Canteen/ITA/S219/BranchTax.lean#L72), [`Canteen.ITA.BranchTax.additions`](../../Canteen/ITA/S219/BranchTax.lean#L76), [`Canteen.ITA.BranchTax.deductions`](../../Canteen/ITA/S219/BranchTax.lean#L81), [`Canteen.ITA.BranchTax.base`](../../Canteen/ITA/S219/BranchTax.lean#L84), [`Canteen.ITA.BranchTax.tax`](../../Canteen/ITA/S219/BranchTax.lean#L87), [`Canteen.ITA.BranchTax.exempt_none`](../../Canteen/ITA/S219/BranchTax.lean#L99), [`Canteen.ITA.BranchTax.allowance_le`](../../Canteen/ITA/S219/BranchTax.lean#L102), [`Canteen.ITA.BranchTax.allowance_returns`](../../Canteen/ITA/S219/BranchTax.lean#L108), [`Canteen.ITA.BranchTax.tax_le`](../../Canteen/ITA/S219/BranchTax.lean#L113)
 
 ### R70. A corporation's year, to taxable income and tax
 

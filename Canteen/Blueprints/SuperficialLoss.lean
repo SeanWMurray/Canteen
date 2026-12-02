@@ -176,6 +176,7 @@ import Canteen.ITA.S126.ForeignTaxCredit
 import Canteen.ITA.S247.TransferPricing
 import Canteen.ITA.S69.InadequateConsideration
 import Canteen.ITA.S245.GeneralAntiAvoidance
+import Canteen.ITA.S219.BranchTax
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2042,6 +2043,16 @@ def blueprint : Blueprint where
           lean := [``GeneralAntiAvoidance.avoidance, ``GeneralAntiAvoidance.applies, ``GeneralAntiAvoidance.denied,
             ``GeneralAntiAvoidance.substanceFactors, ``GeneralAntiAvoidance.penalty, ``GeneralAntiAvoidance.no_benefit,
             ``GeneralAntiAvoidance.no_abuse, ``GeneralAntiAvoidance.disclosed_none, ``GeneralAntiAvoidance.penalty_le] },
+        { id := "R178", kind := .law, title := "The branch tax", citation := "ITA 219(1)-(3)"
+          statement := "A non-resident corporation pays 25% (or a treaty rate, after any treaty exemption) of its taxable " ++
+            "income earned in Canada, with its intercorporate dividends, net gains on Canadian real and resource property and " ++
+            "last year's investment allowance added back, less its Canadian taxes, non-deductible interest and penalties, " ++
+            "this year's investment allowance and transfers to related Canadian corporations for shares; transportation, " ++
+            "communications and iron ore companies are exempt. Proven: exemption, the allowance within the prescribed " ++
+            "amount and added back the next year, and at most a quarter of the additions."
+          lean := [``BranchTax.allowance, ``BranchTax.taxesDeducted, ``BranchTax.transferDeduction, ``BranchTax.additions,
+            ``BranchTax.deductions, ``BranchTax.base, ``BranchTax.tax, ``BranchTax.exempt_none, ``BranchTax.allowance_le,
+            ``BranchTax.allowance_returns, ``BranchTax.tax_le] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
