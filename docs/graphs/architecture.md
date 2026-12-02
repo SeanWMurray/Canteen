@@ -232,55 +232,56 @@ flowchart BT
     m224["ITA.S87.ForeignMerger"]
     m225["ITA.S87.AmalgamationPools"]
     m226["ITA.S127.ControlChange"]
-    m227["ITA.S3.CorporateYear"]
-    m228["ITA.S50.BadDebtPersonalUse"]
-    m229["ITA.S54.Timeline"]
+    m227["ITA.S18.InventoryLossSuspension"]
+    m228["ITA.S3.CorporateYear"]
+    m229["ITA.S50.BadDebtPersonalUse"]
+    m230["ITA.S54.Timeline"]
   end
   subgraph Lemmas["Layer 2: reusable lemmas"]
-    m230["Lemmas.SuperficialLoss"]
-    m231["Lemmas.SuspendedLoss"]
+    m231["Lemmas.SuperficialLoss"]
+    m232["Lemmas.SuspendedLoss"]
   end
   subgraph Transactions["Layer 3: transactions"]
-    m232["Transactions.SpouseRepurchase"]
-    m233["Transactions.SiblingAndLateRepurchase"]
-    m234["Transactions.TfsaContribution"]
-    m235["Transactions.HoldcoRepurchase"]
-    m236["Transactions.Crystallization"]
-    m237["Transactions.SaleThroughHoldco"]
-    m238["Transactions.PostMortemPipeline"]
-    m239["Transactions.EstateFreeze"]
-    m240["Transactions.DonatingShares"]
-    m241["Transactions.InvestmentIncomeIntegration"]
-    m242["Transactions.EligibleDesignation"]
-    m243["Transactions.CrystallizationMinimumTax"]
-    m244["Transactions.DebtSwap"]
-    m245["Transactions.AttendantCare"]
-    m246["Transactions.PensionSplit"]
-    m247["Transactions.SalaryOrDividend"]
-    m248["Transactions.SupportArrears"]
-    m249["Transactions.SisterCompanyRepurchase"]
+    m233["Transactions.SpouseRepurchase"]
+    m234["Transactions.SiblingAndLateRepurchase"]
+    m235["Transactions.TfsaContribution"]
+    m236["Transactions.HoldcoRepurchase"]
+    m237["Transactions.Crystallization"]
+    m238["Transactions.SaleThroughHoldco"]
+    m239["Transactions.PostMortemPipeline"]
+    m240["Transactions.EstateFreeze"]
+    m241["Transactions.DonatingShares"]
+    m242["Transactions.InvestmentIncomeIntegration"]
+    m243["Transactions.EligibleDesignation"]
+    m244["Transactions.CrystallizationMinimumTax"]
+    m245["Transactions.DebtSwap"]
+    m246["Transactions.AttendantCare"]
+    m247["Transactions.PensionSplit"]
+    m248["Transactions.SalaryOrDividend"]
+    m249["Transactions.SupportArrears"]
+    m250["Transactions.SisterCompanyRepurchase"]
   end
   subgraph Blueprints["Blueprints"]
-    m250["Blueprints.SuperficialLoss"]
-    m251["Blueprints.SpouseRepurchase"]
-    m252["Blueprints.SiblingAndLateRepurchase"]
-    m253["Blueprints.TfsaContribution"]
-    m254["Blueprints.HoldcoRepurchase"]
-    m255["Blueprints.Crystallization"]
-    m256["Blueprints.SaleThroughHoldco"]
-    m257["Blueprints.PostMortemPipeline"]
-    m258["Blueprints.EstateFreeze"]
-    m259["Blueprints.DonatingShares"]
-    m260["Blueprints.InvestmentIncomeIntegration"]
-    m261["Blueprints.EligibleDesignation"]
-    m262["Blueprints.CrystallizationMinimumTax"]
-    m263["Blueprints.DebtSwap"]
-    m264["Blueprints.AttendantCare"]
-    m265["Blueprints.PensionSplit"]
-    m266["Blueprints.SalaryOrDividend"]
-    m267["Blueprints.SupportArrears"]
-    m268["Blueprints.SisterCompanyRepurchase"]
-    m269["Blueprints.All"]
+    m251["Blueprints.SuperficialLoss"]
+    m252["Blueprints.SpouseRepurchase"]
+    m253["Blueprints.SiblingAndLateRepurchase"]
+    m254["Blueprints.TfsaContribution"]
+    m255["Blueprints.HoldcoRepurchase"]
+    m256["Blueprints.Crystallization"]
+    m257["Blueprints.SaleThroughHoldco"]
+    m258["Blueprints.PostMortemPipeline"]
+    m259["Blueprints.EstateFreeze"]
+    m260["Blueprints.DonatingShares"]
+    m261["Blueprints.InvestmentIncomeIntegration"]
+    m262["Blueprints.EligibleDesignation"]
+    m263["Blueprints.CrystallizationMinimumTax"]
+    m264["Blueprints.DebtSwap"]
+    m265["Blueprints.AttendantCare"]
+    m266["Blueprints.PensionSplit"]
+    m267["Blueprints.SalaryOrDividend"]
+    m268["Blueprints.SupportArrears"]
+    m269["Blueprints.SisterCompanyRepurchase"]
+    m270["Blueprints.All"]
   end
   subgraph Examples["Examples"]
     m19["Examples.RuleX"]
@@ -289,10 +290,10 @@ flowchart BT
     m22["Examples.RuleXStatute"]
   end
   subgraph Graphs["Graphs"]
-    m270["Graphs.All"]
+    m271["Graphs.All"]
   end
   subgraph Root["Root"]
-    m271["Canteen"]
+    m272["Canteen"]
   end
   m0 --> m3
   m3 --> m4
@@ -722,222 +723,223 @@ flowchart BT
   m4 --> m225
   m2 --> m226
   m4 --> m226
-  m43 --> m227
-  m44 --> m227
-  m56 --> m227
-  m106 --> m227
-  m97 --> m227
-  m107 --> m227
-  m99 --> m227
-  m59 --> m227
-  m12 --> m228
-  m10 --> m228
-  m2 --> m228
-  m23 --> m229
+  m2 --> m227
+  m4 --> m227
+  m43 --> m228
+  m44 --> m228
+  m56 --> m228
+  m106 --> m228
+  m97 --> m228
+  m107 --> m228
+  m99 --> m228
+  m59 --> m228
+  m12 --> m229
+  m10 --> m229
+  m2 --> m229
   m23 --> m230
-  m37 --> m231
-  m24 --> m232
-  m230 --> m232
-  m27 --> m232
-  m28 --> m232
+  m23 --> m231
+  m37 --> m232
   m24 --> m233
+  m231 --> m233
+  m27 --> m233
   m28 --> m233
-  m230 --> m233
-  m36 --> m234
+  m24 --> m234
   m28 --> m234
+  m231 --> m234
   m36 --> m235
-  m27 --> m235
-  m29 --> m235
-  m51 --> m236
-  m52 --> m236
-  m55 --> m236
+  m28 --> m235
+  m36 --> m236
   m27 --> m236
-  m56 --> m237
-  m59 --> m237
-  m47 --> m238
-  m51 --> m238
-  m55 --> m238
-  m60 --> m239
-  m95 --> m239
-  m100 --> m240
-  m91 --> m241
-  m97 --> m241
+  m29 --> m236
+  m51 --> m237
+  m52 --> m237
+  m55 --> m237
+  m27 --> m237
+  m56 --> m238
+  m59 --> m238
+  m47 --> m239
+  m51 --> m239
+  m55 --> m239
+  m60 --> m240
+  m95 --> m240
+  m100 --> m241
   m91 --> m242
-  m99 --> m242
-  m100 --> m243
+  m97 --> m242
+  m91 --> m243
+  m99 --> m243
   m100 --> m244
-  m27 --> m244
   m100 --> m245
+  m27 --> m245
   m100 --> m246
   m100 --> m247
-  m96 --> m247
   m100 --> m248
-  m37 --> m249
-  m29 --> m249
-  m16 --> m250
-  m230 --> m250
-  m26 --> m250
-  m27 --> m250
-  m28 --> m250
-  m31 --> m250
-  m46 --> m250
-  m47 --> m250
-  m49 --> m250
-  m53 --> m250
-  m58 --> m250
-  m60 --> m250
-  m61 --> m250
-  m62 --> m250
-  m63 --> m250
-  m64 --> m250
-  m66 --> m250
-  m67 --> m250
-  m92 --> m250
-  m93 --> m250
-  m94 --> m250
-  m95 --> m250
-  m98 --> m250
-  m100 --> m250
-  m101 --> m250
-  m102 --> m250
-  m103 --> m250
-  m104 --> m250
-  m105 --> m250
-  m108 --> m250
-  m109 --> m250
-  m110 --> m250
-  m111 --> m250
-  m112 --> m250
-  m113 --> m250
-  m114 --> m250
-  m115 --> m250
-  m116 --> m250
-  m117 --> m250
-  m118 --> m250
-  m120 --> m250
-  m121 --> m250
-  m122 --> m250
-  m123 --> m250
-  m124 --> m250
-  m125 --> m250
-  m126 --> m250
-  m127 --> m250
-  m128 --> m250
-  m129 --> m250
-  m130 --> m250
-  m131 --> m250
-  m132 --> m250
-  m133 --> m250
-  m134 --> m250
-  m135 --> m250
-  m136 --> m250
-  m139 --> m250
-  m140 --> m250
-  m141 --> m250
-  m142 --> m250
-  m143 --> m250
-  m144 --> m250
-  m145 --> m250
-  m146 --> m250
-  m147 --> m250
-  m148 --> m250
-  m149 --> m250
-  m150 --> m250
-  m151 --> m250
-  m152 --> m250
-  m153 --> m250
-  m154 --> m250
-  m155 --> m250
-  m156 --> m250
-  m157 --> m250
-  m158 --> m250
-  m159 --> m250
-  m160 --> m250
-  m161 --> m250
-  m162 --> m250
-  m163 --> m250
-  m164 --> m250
-  m165 --> m250
-  m166 --> m250
-  m167 --> m250
-  m168 --> m250
-  m169 --> m250
-  m171 --> m250
-  m172 --> m250
-  m173 --> m250
-  m174 --> m250
-  m175 --> m250
-  m176 --> m250
-  m178 --> m250
-  m179 --> m250
-  m180 --> m250
-  m181 --> m250
-  m182 --> m250
-  m183 --> m250
-  m184 --> m250
-  m185 --> m250
-  m186 --> m250
-  m187 --> m250
-  m188 --> m250
-  m189 --> m250
-  m190 --> m250
-  m191 --> m250
-  m192 --> m250
-  m193 --> m250
-  m194 --> m250
-  m195 --> m250
-  m196 --> m250
-  m197 --> m250
-  m198 --> m250
-  m199 --> m250
-  m200 --> m250
-  m201 --> m250
-  m202 --> m250
-  m203 --> m250
-  m204 --> m250
-  m205 --> m250
-  m207 --> m250
-  m208 --> m250
-  m209 --> m250
-  m211 --> m250
-  m212 --> m250
-  m213 --> m250
-  m214 --> m250
-  m215 --> m250
-  m216 --> m250
-  m217 --> m250
-  m218 --> m250
-  m219 --> m250
-  m220 --> m250
-  m221 --> m250
-  m222 --> m250
-  m223 --> m250
-  m224 --> m250
-  m225 --> m250
-  m226 --> m250
-  m137 --> m250
-  m138 --> m250
-  m227 --> m250
-  m228 --> m250
-  m231 --> m250
+  m96 --> m248
+  m100 --> m249
+  m37 --> m250
+  m29 --> m250
   m16 --> m251
-  m232 --> m251
-  m25 --> m251
+  m231 --> m251
+  m26 --> m251
+  m27 --> m251
+  m28 --> m251
+  m31 --> m251
+  m46 --> m251
+  m47 --> m251
+  m49 --> m251
+  m53 --> m251
+  m58 --> m251
+  m60 --> m251
+  m61 --> m251
+  m62 --> m251
+  m63 --> m251
+  m64 --> m251
+  m66 --> m251
+  m67 --> m251
+  m92 --> m251
+  m93 --> m251
+  m94 --> m251
+  m95 --> m251
+  m98 --> m251
+  m100 --> m251
+  m101 --> m251
+  m102 --> m251
+  m103 --> m251
+  m104 --> m251
+  m105 --> m251
+  m108 --> m251
+  m109 --> m251
+  m110 --> m251
+  m111 --> m251
+  m112 --> m251
+  m113 --> m251
+  m114 --> m251
+  m115 --> m251
+  m116 --> m251
+  m117 --> m251
+  m118 --> m251
+  m120 --> m251
+  m121 --> m251
+  m122 --> m251
+  m123 --> m251
+  m124 --> m251
+  m125 --> m251
+  m126 --> m251
+  m127 --> m251
+  m128 --> m251
+  m129 --> m251
+  m130 --> m251
+  m131 --> m251
+  m132 --> m251
+  m133 --> m251
+  m134 --> m251
+  m135 --> m251
+  m136 --> m251
+  m139 --> m251
+  m140 --> m251
+  m141 --> m251
+  m142 --> m251
+  m143 --> m251
+  m144 --> m251
+  m145 --> m251
+  m146 --> m251
+  m147 --> m251
+  m148 --> m251
+  m149 --> m251
+  m150 --> m251
+  m151 --> m251
+  m152 --> m251
+  m153 --> m251
+  m154 --> m251
+  m155 --> m251
+  m156 --> m251
+  m157 --> m251
+  m158 --> m251
+  m159 --> m251
+  m160 --> m251
+  m161 --> m251
+  m162 --> m251
+  m163 --> m251
+  m164 --> m251
+  m165 --> m251
+  m166 --> m251
+  m167 --> m251
+  m168 --> m251
+  m169 --> m251
+  m171 --> m251
+  m172 --> m251
+  m173 --> m251
+  m174 --> m251
+  m175 --> m251
+  m176 --> m251
+  m178 --> m251
+  m179 --> m251
+  m180 --> m251
+  m181 --> m251
+  m182 --> m251
+  m183 --> m251
+  m184 --> m251
+  m185 --> m251
+  m186 --> m251
+  m187 --> m251
+  m188 --> m251
+  m189 --> m251
+  m190 --> m251
+  m191 --> m251
+  m192 --> m251
+  m193 --> m251
+  m194 --> m251
+  m195 --> m251
+  m196 --> m251
+  m197 --> m251
+  m198 --> m251
+  m199 --> m251
+  m200 --> m251
+  m201 --> m251
+  m202 --> m251
+  m203 --> m251
+  m204 --> m251
+  m205 --> m251
+  m207 --> m251
+  m208 --> m251
+  m209 --> m251
+  m211 --> m251
+  m212 --> m251
+  m213 --> m251
+  m214 --> m251
+  m215 --> m251
+  m216 --> m251
+  m217 --> m251
+  m218 --> m251
+  m219 --> m251
+  m220 --> m251
+  m221 --> m251
+  m222 --> m251
+  m223 --> m251
+  m224 --> m251
+  m225 --> m251
+  m226 --> m251
+  m227 --> m251
+  m137 --> m251
+  m138 --> m251
+  m228 --> m251
   m229 --> m251
-  m42 --> m251
+  m232 --> m251
   m16 --> m252
-  m17 --> m252
   m233 --> m252
-  m229 --> m252
+  m25 --> m252
+  m230 --> m252
+  m42 --> m252
   m16 --> m253
   m17 --> m253
   m234 --> m253
-  m229 --> m253
+  m230 --> m253
   m16 --> m254
+  m17 --> m254
   m235 --> m254
-  m229 --> m254
+  m230 --> m254
   m16 --> m255
   m236 --> m255
+  m230 --> m255
   m16 --> m256
   m237 --> m256
   m16 --> m257
@@ -964,172 +966,175 @@ flowchart BT
   m248 --> m267
   m16 --> m268
   m249 --> m268
+  m16 --> m269
   m250 --> m269
-  m251 --> m269
-  m252 --> m269
-  m253 --> m269
-  m254 --> m269
-  m268 --> m269
-  m255 --> m269
-  m256 --> m269
-  m257 --> m269
-  m258 --> m269
-  m259 --> m269
-  m260 --> m269
-  m261 --> m269
-  m262 --> m269
-  m263 --> m269
-  m264 --> m269
-  m265 --> m269
-  m266 --> m269
-  m267 --> m269
-  m22 --> m270
-  m21 --> m270
-  m229 --> m270
-  m26 --> m270
-  m232 --> m270
-  m233 --> m270
-  m234 --> m270
-  m235 --> m270
-  m31 --> m270
-  m228 --> m270
-  m46 --> m270
-  m47 --> m270
-  m49 --> m270
-  m53 --> m270
-  m61 --> m270
-  m63 --> m270
-  m98 --> m270
-  m101 --> m270
-  m102 --> m270
-  m103 --> m270
-  m104 --> m270
-  m105 --> m270
-  m108 --> m270
-  m109 --> m270
-  m110 --> m270
-  m111 --> m270
-  m112 --> m270
-  m113 --> m270
-  m114 --> m270
-  m115 --> m270
-  m116 --> m270
-  m117 --> m270
-  m118 --> m270
-  m120 --> m270
-  m121 --> m270
-  m122 --> m270
-  m123 --> m270
-  m124 --> m270
-  m125 --> m270
-  m126 --> m270
-  m127 --> m270
-  m128 --> m270
-  m129 --> m270
-  m130 --> m270
-  m131 --> m270
-  m132 --> m270
-  m133 --> m270
-  m134 --> m270
-  m135 --> m270
-  m136 --> m270
-  m137 --> m270
-  m138 --> m270
-  m139 --> m270
-  m140 --> m270
-  m141 --> m270
-  m142 --> m270
-  m143 --> m270
-  m144 --> m270
-  m145 --> m270
-  m146 --> m270
-  m147 --> m270
-  m148 --> m270
-  m149 --> m270
-  m150 --> m270
-  m151 --> m270
-  m152 --> m270
-  m153 --> m270
-  m154 --> m270
-  m155 --> m270
-  m156 --> m270
-  m157 --> m270
-  m158 --> m270
-  m159 --> m270
-  m160 --> m270
-  m161 --> m270
-  m162 --> m270
-  m163 --> m270
-  m164 --> m270
-  m165 --> m270
-  m166 --> m270
-  m167 --> m270
-  m168 --> m270
-  m169 --> m270
-  m171 --> m270
-  m172 --> m270
-  m173 --> m270
-  m174 --> m270
-  m175 --> m270
-  m176 --> m270
-  m178 --> m270
-  m179 --> m270
-  m180 --> m270
-  m181 --> m270
-  m182 --> m270
-  m183 --> m270
-  m184 --> m270
-  m185 --> m270
-  m186 --> m270
-  m187 --> m270
-  m188 --> m270
-  m189 --> m270
-  m190 --> m270
-  m191 --> m270
-  m192 --> m270
-  m193 --> m270
-  m194 --> m270
-  m195 --> m270
-  m196 --> m270
-  m197 --> m270
-  m198 --> m270
-  m199 --> m270
-  m200 --> m270
-  m201 --> m270
-  m202 --> m270
-  m203 --> m270
-  m204 --> m270
-  m205 --> m270
-  m207 --> m270
-  m208 --> m270
-  m209 --> m270
-  m211 --> m270
-  m212 --> m270
-  m213 --> m270
-  m214 --> m270
-  m215 --> m270
-  m216 --> m270
-  m217 --> m270
-  m218 --> m270
-  m219 --> m270
-  m220 --> m270
-  m221 --> m270
-  m222 --> m270
-  m223 --> m270
-  m224 --> m270
-  m225 --> m270
-  m226 --> m270
-  m227 --> m270
-  m244 --> m270
-  m66 --> m270
-  m92 --> m270
-  m93 --> m270
-  m249 --> m270
-  m236 --> m270
-  m237 --> m270
-  m239 --> m270
-  m18 --> m271
-  m20 --> m271
-  m269 --> m271
-  m270 --> m271
+  m251 --> m270
+  m252 --> m270
+  m253 --> m270
+  m254 --> m270
+  m255 --> m270
+  m269 --> m270
+  m256 --> m270
+  m257 --> m270
+  m258 --> m270
+  m259 --> m270
+  m260 --> m270
+  m261 --> m270
+  m262 --> m270
+  m263 --> m270
+  m264 --> m270
+  m265 --> m270
+  m266 --> m270
+  m267 --> m270
+  m268 --> m270
+  m22 --> m271
+  m21 --> m271
+  m230 --> m271
+  m26 --> m271
+  m233 --> m271
+  m234 --> m271
+  m235 --> m271
+  m236 --> m271
+  m31 --> m271
+  m229 --> m271
+  m46 --> m271
+  m47 --> m271
+  m49 --> m271
+  m53 --> m271
+  m61 --> m271
+  m63 --> m271
+  m98 --> m271
+  m101 --> m271
+  m102 --> m271
+  m103 --> m271
+  m104 --> m271
+  m105 --> m271
+  m108 --> m271
+  m109 --> m271
+  m110 --> m271
+  m111 --> m271
+  m112 --> m271
+  m113 --> m271
+  m114 --> m271
+  m115 --> m271
+  m116 --> m271
+  m117 --> m271
+  m118 --> m271
+  m120 --> m271
+  m121 --> m271
+  m122 --> m271
+  m123 --> m271
+  m124 --> m271
+  m125 --> m271
+  m126 --> m271
+  m127 --> m271
+  m128 --> m271
+  m129 --> m271
+  m130 --> m271
+  m131 --> m271
+  m132 --> m271
+  m133 --> m271
+  m134 --> m271
+  m135 --> m271
+  m136 --> m271
+  m137 --> m271
+  m138 --> m271
+  m139 --> m271
+  m140 --> m271
+  m141 --> m271
+  m142 --> m271
+  m143 --> m271
+  m144 --> m271
+  m145 --> m271
+  m146 --> m271
+  m147 --> m271
+  m148 --> m271
+  m149 --> m271
+  m150 --> m271
+  m151 --> m271
+  m152 --> m271
+  m153 --> m271
+  m154 --> m271
+  m155 --> m271
+  m156 --> m271
+  m157 --> m271
+  m158 --> m271
+  m159 --> m271
+  m160 --> m271
+  m161 --> m271
+  m162 --> m271
+  m163 --> m271
+  m164 --> m271
+  m165 --> m271
+  m166 --> m271
+  m167 --> m271
+  m168 --> m271
+  m169 --> m271
+  m171 --> m271
+  m172 --> m271
+  m173 --> m271
+  m174 --> m271
+  m175 --> m271
+  m176 --> m271
+  m178 --> m271
+  m179 --> m271
+  m180 --> m271
+  m181 --> m271
+  m182 --> m271
+  m183 --> m271
+  m184 --> m271
+  m185 --> m271
+  m186 --> m271
+  m187 --> m271
+  m188 --> m271
+  m189 --> m271
+  m190 --> m271
+  m191 --> m271
+  m192 --> m271
+  m193 --> m271
+  m194 --> m271
+  m195 --> m271
+  m196 --> m271
+  m197 --> m271
+  m198 --> m271
+  m199 --> m271
+  m200 --> m271
+  m201 --> m271
+  m202 --> m271
+  m203 --> m271
+  m204 --> m271
+  m205 --> m271
+  m207 --> m271
+  m208 --> m271
+  m209 --> m271
+  m211 --> m271
+  m212 --> m271
+  m213 --> m271
+  m214 --> m271
+  m215 --> m271
+  m216 --> m271
+  m217 --> m271
+  m218 --> m271
+  m219 --> m271
+  m220 --> m271
+  m221 --> m271
+  m222 --> m271
+  m223 --> m271
+  m224 --> m271
+  m225 --> m271
+  m226 --> m271
+  m227 --> m271
+  m228 --> m271
+  m245 --> m271
+  m66 --> m271
+  m92 --> m271
+  m93 --> m271
+  m250 --> m271
+  m237 --> m271
+  m238 --> m271
+  m240 --> m271
+  m18 --> m272
+  m20 --> m272
+  m270 --> m272
+  m271 --> m272
 ```

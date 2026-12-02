@@ -192,6 +192,7 @@ import Canteen.ITA.S88.WindingUpContinuity
 import Canteen.ITA.S87.ForeignMerger
 import Canteen.ITA.S87.AmalgamationPools
 import Canteen.ITA.S127.ControlChange
+import Canteen.ITA.S18.InventoryLossSuspension
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2218,6 +2219,15 @@ def blueprint : Blueprint where
           lean := [``ControlChange.Pool.preEvent, ``ControlChange.Pool.reduction, ``ControlChange.Pool.usable,
             ``ControlChange.Credits.sameBusinessTax, ``ControlChange.Credits.denied, ``ControlChange.discontinued,
             ``ControlChange.usable_le, ``ControlChange.no_business, ``ControlChange.all_same], uses := ["R166"] },
+        { id := "R194", kind := .law, title := "Suspended losses on money lenders' and adventurers' property", citation := "ITA 18(13)-(16)"
+          statement := "A money lender's loss on a share or debt held in its lending business, or a trader's loss on inventory " ++
+            "of an adventure in trade, is suspended when it or an affiliated person holds the same or an identical property " ++
+            "30 days after, and recognized when the group has been out of it for 30 days, on an emigration, just before an " ++
+            "acquisition of control, or on a winding-up. Proven: the loss is never lost, it is allowed at once without a " ++
+            "substitute, and other property is outside."
+          lean := [``InventoryLossSuspension.applies, ``InventoryLossSuspension.lossNow, ``InventoryLossSuspension.suspended,
+            ``InventoryLossSuspension.lossReleased, ``InventoryLossSuspension.conserved, ``InventoryLossSuspension.no_substitute,
+            ``InventoryLossSuspension.other_outside], uses := ["D"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
