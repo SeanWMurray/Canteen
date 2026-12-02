@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 210 statements:** 191 proven, 16 encoded, 3 not formalized.
+**Status of the 211 statements:** 192 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -210,16 +210,17 @@ graph TD
   n197["R168 · The manufacturing and processing profits deduction"]:::proven
   n198["R169 · The Canadian resource expense pools"]:::proven
   n199["R170 · Flow-through shares"]:::proven
-  n200["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n201["R87 · The student loan interest credit"]:::proven
-  n202["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n203["R35 · An individual's year, to taxable income and tax"]:::proven
-  n204["R48 · The minimum tax"]:::proven
-  n205["R11 · The principal residence exemption"]:::proven
-  n206["R2 · Cost of the substituted property"]:::proven
-  n207["N1 · Inputs decided by other provisions"]:::notFormalized
-  n208["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n209["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n200["R171 · Amounts owed by non-residents"]:::proven
+  n201["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n202["R87 · The student loan interest credit"]:::proven
+  n203["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n204["R35 · An individual's year, to taxable income and tax"]:::proven
+  n205["R48 · The minimum tax"]:::proven
+  n206["R11 · The principal residence exemption"]:::proven
+  n207["R2 · Cost of the substituted property"]:::proven
+  n208["N1 · Inputs decided by other provisions"]:::notFormalized
+  n209["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n210["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -404,59 +405,59 @@ graph TD
   n173 --> n194
   n77 --> n197
   n198 --> n199
-  n44 --> n200
-  n45 --> n200
-  n57 --> n200
-  n60 --> n200
-  n77 --> n200
-  n78 --> n200
-  n80 --> n200
-  n101 --> n200
-  n102 --> n200
-  n103 --> n200
-  n44 --> n203
-  n45 --> n203
-  n53 --> n203
-  n55 --> n203
-  n56 --> n203
-  n58 --> n203
-  n73 --> n203
-  n74 --> n203
-  n75 --> n203
-  n76 --> n203
-  n81 --> n203
-  n82 --> n203
-  n83 --> n203
-  n84 --> n203
-  n85 --> n203
-  n87 --> n203
-  n88 --> n203
-  n89 --> n203
-  n90 --> n203
-  n91 --> n203
-  n92 --> n203
-  n93 --> n203
-  n94 --> n203
-  n97 --> n203
-  n100 --> n203
-  n201 --> n203
-  n202 --> n203
+  n44 --> n201
+  n45 --> n201
+  n57 --> n201
+  n60 --> n201
+  n77 --> n201
+  n78 --> n201
+  n80 --> n201
+  n101 --> n201
+  n102 --> n201
+  n103 --> n201
+  n44 --> n204
+  n45 --> n204
+  n53 --> n204
+  n55 --> n204
+  n56 --> n204
+  n58 --> n204
+  n73 --> n204
+  n74 --> n204
+  n75 --> n204
+  n76 --> n204
+  n81 --> n204
+  n82 --> n204
+  n83 --> n204
+  n84 --> n204
+  n85 --> n204
+  n87 --> n204
+  n88 --> n204
+  n89 --> n204
+  n90 --> n204
+  n91 --> n204
+  n92 --> n204
+  n93 --> n204
+  n94 --> n204
+  n97 --> n204
+  n100 --> n204
+  n202 --> n204
   n203 --> n204
-  n44 --> n205
-  n50 --> n205
-  n11 --> n206
-  n1 --> n207
-  n5 --> n207
-  n6 --> n207
-  n8 --> n207
-  n37 --> n207
-  n206 --> n207
-  n38 --> n207
-  n30 --> n208
-  n32 --> n209
-  n34 --> n209
-  n39 --> n209
-  n42 --> n209
+  n204 --> n205
+  n44 --> n206
+  n50 --> n206
+  n11 --> n207
+  n1 --> n208
+  n5 --> n208
+  n6 --> n208
+  n8 --> n208
+  n37 --> n208
+  n207 --> n208
+  n38 --> n208
+  n30 --> n209
+  n32 --> n210
+  n34 --> n210
+  n39 --> n210
+  n42 --> n210
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -673,16 +674,17 @@ graph TD
   n197["R168"]:::proven
   n198["R169"]:::proven
   n199["R170"]:::proven
-  n200["R70"]:::proven
-  n201["R87"]:::proven
-  n202["R94"]:::proven
-  n203["R35"]:::proven
-  n204["R48"]:::proven
-  n205["R11"]:::proven
-  n206["R2"]:::proven
-  n207["N1"]:::notFormalized
-  n208["N2"]:::notFormalized
-  n209["N4"]:::notFormalized
+  n200["R171"]:::proven
+  n201["R70"]:::proven
+  n202["R87"]:::proven
+  n203["R94"]:::proven
+  n204["R35"]:::proven
+  n205["R48"]:::proven
+  n206["R11"]:::proven
+  n207["R2"]:::proven
+  n208["N1"]:::notFormalized
+  n209["N2"]:::notFormalized
+  n210["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -947,68 +949,68 @@ graph TD
   n173 --> n194
   n77 --> n197
   n198 -.-> n199
-  n44 --> n200
-  n57 --> n200
-  n45 --> n200
-  n101 --> n200
-  n102 --> n200
-  n103 --> n200
-  n78 --> n200
-  n77 --> n200
-  n80 --> n200
-  n60 -.-> n200
-  n93 --> n203
-  n55 --> n203
-  n94 --> n203
-  n81 --> n203
-  n91 --> n203
-  n84 --> n203
-  n58 --> n203
-  n87 --> n203
-  n97 --> n203
-  n202 --> n203
-  n44 --> n203
-  n73 --> n203
-  n56 --> n203
-  n100 --> n203
-  n92 --> n203
-  n85 --> n203
-  n53 --> n203
-  n45 --> n203
-  n89 --> n203
-  n90 --> n203
-  n201 --> n203
-  n82 --> n203
-  n74 --> n203
-  n83 --> n203
-  n76 --> n203
-  n75 --> n203
-  n88 -.-> n203
+  n44 --> n201
+  n57 --> n201
+  n45 --> n201
+  n101 --> n201
+  n102 --> n201
+  n103 --> n201
+  n78 --> n201
+  n77 --> n201
+  n80 --> n201
+  n60 -.-> n201
+  n93 --> n204
   n55 --> n204
-  n203 --> n204
+  n94 --> n204
   n81 --> n204
   n91 --> n204
   n84 --> n204
   n58 --> n204
   n87 --> n204
+  n97 --> n204
+  n203 --> n204
+  n44 --> n204
   n73 --> n204
-  n45 --> n204
+  n56 --> n204
   n100 --> n204
-  n44 -.-> n205
-  n50 -.-> n205
-  n11 -.-> n206
-  n1 -.-> n207
-  n5 -.-> n207
-  n6 -.-> n207
-  n8 -.-> n207
-  n37 -.-> n207
-  n206 -.-> n207
-  n38 -.-> n207
-  n30 -.-> n208
-  n32 -.-> n209
-  n34 -.-> n209
-  n39 -.-> n209
-  n42 -.-> n209
+  n92 --> n204
+  n85 --> n204
+  n53 --> n204
+  n45 --> n204
+  n89 --> n204
+  n90 --> n204
+  n202 --> n204
+  n82 --> n204
+  n74 --> n204
+  n83 --> n204
+  n76 --> n204
+  n75 --> n204
+  n88 -.-> n204
+  n55 --> n205
+  n204 --> n205
+  n81 --> n205
+  n91 --> n205
+  n84 --> n205
+  n58 --> n205
+  n87 --> n205
+  n73 --> n205
+  n45 --> n205
+  n100 --> n205
+  n44 -.-> n206
+  n50 -.-> n206
+  n11 -.-> n207
+  n1 -.-> n208
+  n5 -.-> n208
+  n6 -.-> n208
+  n8 -.-> n208
+  n37 -.-> n208
+  n207 -.-> n208
+  n38 -.-> n208
+  n30 -.-> n209
+  n32 -.-> n210
+  n34 -.-> n210
+  n39 -.-> n210
+  n42 -.-> n210
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2627,6 +2629,14 @@ Exploration, development and oil and gas property expenses are pooled, less assi
 A corporation may renounce to a flow-through share investor its exploration (or development) expenses of the 24 months after the agreement, less assistance and excluded expenses, up to the consideration for the share and its pool; the investor incurs them and the corporation never did; an excess is reduced. Under the look-back, expenses of the next year are deemed incurred at the end of this one, and Part XII.6 charges monthly interest (and 10% in December) on what is not yet spent. Proven: never more than the consideration, the pool moves from the corporation to the investor, the reduced and excess amounts add up, and once spent there is no tax.
 
 **Lean:** [`Canteen.ITA.FlowThroughShares.Renunciation.cap`](../../Canteen/ITA/S66/FlowThroughShares.lean#L62), [`Canteen.ITA.FlowThroughShares.Renunciation.renounced`](../../Canteen/ITA/S66/FlowThroughShares.lean#L67), [`Canteen.ITA.FlowThroughShares.Renunciation.excess`](../../Canteen/ITA/S66/FlowThroughShares.lean#L70), [`Canteen.ITA.FlowThroughShares.Renunciation.poolAfter`](../../Canteen/ITA/S66/FlowThroughShares.lean#L76), [`Canteen.ITA.FlowThroughShares.LookBack.applies`](../../Canteen/ITA/S66/FlowThroughShares.lean#L94), [`Canteen.ITA.FlowThroughShares.monthTax`](../../Canteen/ITA/S66/FlowThroughShares.lean#L109), [`Canteen.ITA.FlowThroughShares.tax`](../../Canteen/ITA/S66/FlowThroughShares.lean#L114), [`Canteen.ITA.FlowThroughShares.renounced_le_consideration`](../../Canteen/ITA/S66/FlowThroughShares.lean#L127), [`Canteen.ITA.FlowThroughShares.conserved`](../../Canteen/ITA/S66/FlowThroughShares.lean#L135), [`Canteen.ITA.FlowThroughShares.excess_add`](../../Canteen/ITA/S66/FlowThroughShares.lean#L145), [`Canteen.ITA.FlowThroughShares.spent_no_tax`](../../Canteen/ITA/S66/FlowThroughShares.lean#L152)
+
+### R171. Amounts owed by non-residents
+
+**Status:** proven · **Citation:** ITA 17(1)-(9), (15)
+
+A Canadian corporation owed an amount by a non-resident for more than a year, without interest at a reasonable rate in income, includes interest at the prescribed rate less what it did include; a debt to someone else is deemed owed to it where reasonably attributable to its loan or transfer (not an exempt one, nor between controlled foreign affiliates or at arm's length); not on what bore Part XIII tax, a controlled foreign affiliate's active business debt, or an arm's length trade debt. Proven: reasonable interest leaves nothing, the inclusion never exceeds the prescribed-rate interest, trade debts and debts of a year or less are outside, an active business debt is outside, and debts between controlled foreign affiliates are not deemed owed.
+
+**Lean:** [`Canteen.ITA.NonResidentDebt.interest`](../../Canteen/ITA/S17/NonResidentDebt.lean#L47), [`Canteen.ITA.NonResidentDebt.applies`](../../Canteen/ITA/S17/NonResidentDebt.lean#L92), [`Canteen.ITA.NonResidentDebt.inclusion`](../../Canteen/ITA/S17/NonResidentDebt.lean#L102), [`Canteen.ITA.NonResidentDebt.Indirect.deemed`](../../Canteen/ITA/S17/NonResidentDebt.lean#L63), [`Canteen.ITA.NonResidentDebt.share`](../../Canteen/ITA/S17/NonResidentDebt.lean#L105), [`Canteen.ITA.NonResidentDebt.reasonable_none`](../../Canteen/ITA/S17/NonResidentDebt.lean#L121), [`Canteen.ITA.NonResidentDebt.inclusion_le`](../../Canteen/ITA/S17/NonResidentDebt.lean#L126), [`Canteen.ITA.NonResidentDebt.trade_debt`](../../Canteen/ITA/S17/NonResidentDebt.lean#L132), [`Canteen.ITA.NonResidentDebt.within_a_year`](../../Canteen/ITA/S17/NonResidentDebt.lean#L135), [`Canteen.ITA.NonResidentDebt.active_business`](../../Canteen/ITA/S17/NonResidentDebt.lean#L138), [`Canteen.ITA.NonResidentDebt.between_cfas`](../../Canteen/ITA/S17/NonResidentDebt.lean#L142)
 
 ### R70. A corporation's year, to taxable income and tax
 

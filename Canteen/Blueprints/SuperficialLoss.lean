@@ -169,6 +169,7 @@ import Canteen.ITA.S28.CashMethod
 import Canteen.ITA.S125_1.ManufacturingProcessing
 import Canteen.ITA.S66.ResourcePools
 import Canteen.ITA.S66.FlowThroughShares
+import Canteen.ITA.S17.NonResidentDebt
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1956,6 +1957,17 @@ def blueprint : Blueprint where
             ``FlowThroughShares.Renunciation.poolAfter, ``FlowThroughShares.LookBack.applies, ``FlowThroughShares.monthTax,
             ``FlowThroughShares.tax, ``FlowThroughShares.renounced_le_consideration, ``FlowThroughShares.conserved,
             ``FlowThroughShares.excess_add, ``FlowThroughShares.spent_no_tax], uses := ["R169"] },
+        { id := "R171", kind := .law, title := "Amounts owed by non-residents", citation := "ITA 17(1)-(9), (15)"
+          statement := "A Canadian corporation owed an amount by a non-resident for more than a year, without interest at a " ++
+            "reasonable rate in income, includes interest at the prescribed rate less what it did include; a debt to someone " ++
+            "else is deemed owed to it where reasonably attributable to its loan or transfer (not an exempt one, nor between " ++
+            "controlled foreign affiliates or at arm's length); not on what bore Part XIII tax, a controlled foreign " ++
+            "affiliate's active business debt, or an arm's length trade debt. Proven: reasonable interest leaves nothing, the " ++
+            "inclusion never exceeds the prescribed-rate interest, trade debts and debts of a year or less are outside, an " ++
+            "active business debt is outside, and debts between controlled foreign affiliates are not deemed owed."
+          lean := [``NonResidentDebt.interest, ``NonResidentDebt.applies, ``NonResidentDebt.inclusion, ``NonResidentDebt.Indirect.deemed,
+            ``NonResidentDebt.share, ``NonResidentDebt.reasonable_none, ``NonResidentDebt.inclusion_le, ``NonResidentDebt.trade_debt,
+            ``NonResidentDebt.within_a_year, ``NonResidentDebt.active_business, ``NonResidentDebt.between_cfas] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

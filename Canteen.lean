@@ -198,6 +198,7 @@ import Canteen.ITA.S28.CashMethod
 import Canteen.ITA.S125_1.ManufacturingProcessing
 import Canteen.ITA.S66.ResourcePools
 import Canteen.ITA.S66.FlowThroughShares
+import Canteen.ITA.S17.NonResidentDebt
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -441,3 +442,4 @@ import Canteen.Tests.CashMethod
 import Canteen.Tests.ManufacturingProcessing
 import Canteen.Tests.ResourcePools
 import Canteen.Tests.FlowThroughShares
+import Canteen.Tests.NonResidentDebt
