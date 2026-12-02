@@ -170,6 +170,7 @@ import Canteen.ITA.S125_1.ManufacturingProcessing
 import Canteen.ITA.S66.ResourcePools
 import Canteen.ITA.S66.FlowThroughShares
 import Canteen.ITA.S17.NonResidentDebt
+import Canteen.ITA.S212_3.ForeignAffiliateDumping
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1968,6 +1969,18 @@ def blueprint : Blueprint where
           lean := [``NonResidentDebt.interest, ``NonResidentDebt.applies, ``NonResidentDebt.inclusion, ``NonResidentDebt.Indirect.deemed,
             ``NonResidentDebt.share, ``NonResidentDebt.reasonable_none, ``NonResidentDebt.inclusion_le, ``NonResidentDebt.trade_debt,
             ``NonResidentDebt.within_a_year, ``NonResidentDebt.active_business, ``NonResidentDebt.between_cfas] },
+        { id := "R172", kind := .law, title := "Foreign affiliate dumping", citation := "ITA 212.3(1)-(3), (7), (16), (18); 212(2)"
+          statement := "A Canadian corporation controlled by a non-resident that invests in a foreign affiliate is deemed to " ++
+            "pay its parents a dividend of the investment, shared by their shareholdings and subject to Part XIII tax, and " ++
+            "its paid-up capital from the investment is ground; the dividend is reduced by paid-up capital funded at arm's " ++
+            "length and then by the parents' (cross-border) paid-up capital, which is ground instead, unless the form is late; " ++
+            "not where the business is more closely connected to Canada, nor on listed reorganizations. Proven: the dividend " ++
+            "never exceeds the investment, dividend and reductions add up to it, enough cross-border paid-up capital leaves " ++
+            "none, the closely connected exception, and a minority owner without risk transfer is not caught."
+          lean := [``ForeignAffiliateDumping.applies, ``ForeignAffiliateDumping.base, ``ForeignAffiliateDumping.totalDividend,
+            ``ForeignAffiliateDumping.dividendTo, ``ForeignAffiliateDumping.withholding, ``ForeignAffiliateDumping.pucGrind,
+            ``ForeignAffiliateDumping.total_le, ``ForeignAffiliateDumping.base_add_reductions, ``ForeignAffiliateDumping.covered,
+            ``ForeignAffiliateDumping.connected, ``ForeignAffiliateDumping.minority] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
