@@ -290,6 +290,7 @@ R189: proven
 R190: proven
 R191: proven
 R192: proven
+R193: proven
 R70: proven
 R87: proven
 R94: proven

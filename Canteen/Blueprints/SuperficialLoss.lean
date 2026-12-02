@@ -191,6 +191,7 @@ import Canteen.ITA.S87.AmalgamationDeemings
 import Canteen.ITA.S88.WindingUpContinuity
 import Canteen.ITA.S87.ForeignMerger
 import Canteen.ITA.S87.AmalgamationPools
+import Canteen.ITA.S127.ControlChange
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2208,6 +2209,15 @@ def blueprint : Blueprint where
           lean := [``AmalgamationPools.total, ``AmalgamationPools.reservesIncluded, ``AmalgamationPools.scientificPool,
             ``AmalgamationPools.capitalGainsReserve, ``AmalgamationPools.gifts, ``AmalgamationPools.foreignTaxCredits,
             ``AmalgamationPools.total_append, ``AmalgamationPools.reserve_le, ``AmalgamationPools.gifts_kept], uses := ["R166", "R174"] },
+        { id := "R193", kind := .law, title := "SR&ED pools and credits after an acquisition of control", citation := "ITA 37(6.1); 127(9.1), (9.2)"
+          statement := "After a loss restriction event, the SR&ED pool built before it survives only against income from the " ++
+            "same (or a similar) business, and the investment tax credits earned before it only against the share of tax on " ++
+            "that income (and refundable Part VII tax); the rest is ground or denied. Proven: a discontinued business keeps " ++
+            "nothing, the usable pool is within the same business's income, no same-business income denies all the credits, " ++
+            "and all income from the same business leaves the whole tax available."
+          lean := [``ControlChange.Pool.preEvent, ``ControlChange.Pool.reduction, ``ControlChange.Pool.usable,
+            ``ControlChange.Credits.sameBusinessTax, ``ControlChange.Credits.denied, ``ControlChange.discontinued,
+            ``ControlChange.usable_le, ``ControlChange.no_business, ``ControlChange.all_same], uses := ["R166"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
