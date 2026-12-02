@@ -22,5 +22,7 @@ example : aaii holdco = 9000000 := by decide
 example : BusinessLimit.limit (toBusinessLimit [holdco] {}) = 30000000 := by decide
 -- (d): FAPI's 91(4) deduction is added back.
 example : aaii { holdco with foreignTaxDeduction := 1000000 } = 10000000 := by decide
+-- Property losses of $80,000 come off the gains too: AII $75,000.
+example : aii { holdco with propertyLosses := 8000000 } = 7500000 := by decide
 
 end Canteen.Tests.AdjustedInvestmentIncome

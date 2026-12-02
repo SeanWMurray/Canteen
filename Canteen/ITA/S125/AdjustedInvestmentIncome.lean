@@ -47,14 +47,14 @@ structure Facts where
 
 /-- 129(4) "aggregate investment income". -/
 def aii (f : Facts) : Cents :=
-  ((f.passiveGains + f.activeGains) - (f.passiveLosses + f.activeLosses + f.netCapitalLossDeducted)) +
-    ((f.propertyIncome - (f.connectedDividends + f.portfolioDividends)) - f.propertyLosses)
+  (((f.passiveGains + f.activeGains) - (f.passiveLosses + f.activeLosses + f.netCapitalLossDeducted)) +
+    (f.propertyIncome - (f.connectedDividends + f.portfolioDividends))) - f.propertyLosses
 
 /-- 125(7) "adjusted aggregate investment income". -/
 def aaii (f : Facts) : Cents :=
-  (f.passiveGains - f.passiveLosses) +
-    ((f.propertyIncome - f.connectedDividends + f.specifiedInvestmentIncome + f.lifeInsurance + f.foreignTaxDeduction) -
-      f.propertyLosses)
+  ((f.passiveGains - f.passiveLosses) +
+    (f.propertyIncome - f.connectedDividends + f.specifiedInvestmentIncome + f.lifeInsurance + f.foreignTaxDeduction)) -
+      f.propertyLosses
 
 /-- 125(5.1)(b): the group's adjusted aggregate investment income for the preceding calendar year, into the business limit. -/
 def toBusinessLimit (group : List Facts) (b : BusinessLimit.Facts) : BusinessLimit.Facts :=
