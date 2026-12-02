@@ -188,6 +188,7 @@ import Canteen.ITA.S18.HybridMismatch
 import Canteen.ITA.S79.SurrenderSeizure
 import Canteen.ITA.S21.CapitalizedInterest
 import Canteen.ITA.S87.AmalgamationDeemings
+import Canteen.ITA.S88.WindingUpContinuity
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2177,6 +2178,17 @@ def blueprint : Blueprint where
           lean := [``AmalgamationDeemings.sharesReceived, ``AmalgamationDeemings.continuedPool, ``AmalgamationDeemings.carry,
             ``AmalgamationDeemings.FlowThrough.continues, ``AmalgamationDeemings.vertical_kept, ``AmalgamationDeemings.pools_add,
             ``AmalgamationDeemings.same_dates, ``AmalgamationDeemings.lose_grandfather], uses := ["R169", "R170"] },
+        { id := "R190", kind := .law, title := "What a parent inherits on a winding-up", citation := "ITA 88(1)(e.1)-(e.31), (e.6), (e.61), (e.7), (e.9), (f)"
+          statement := "On a winding-up under 88(1), the subsidiary's reserves are claimed in its last year, its investment " ++
+            "tax credits (limited after an acquisition of control to tax on the same business), gifts and foreign tax credits " ++
+            "carry to the parent, the association tests count its taxable income and limits, and its depreciable property keeps " ++
+            "its capital cost with the difference deemed allowance claimed. Proven: the parent's undepreciated capital cost is " ++
+            "the subsidiary's proceeds, its capital cost never falls below the subsidiary's, and limited credits never exceed " ++
+            "the tax on the same business."
+          lean := [``WindingUpContinuity.Depreciable.parentCapitalCost, ``WindingUpContinuity.Depreciable.deemedAllowance,
+            ``WindingUpContinuity.Depreciable.parentUcc, ``WindingUpContinuity.merge, ``WindingUpContinuity.usableCredits,
+            ``WindingUpContinuity.combined, ``WindingUpContinuity.subsidiaryAfter, ``WindingUpContinuity.ucc_is_proceeds,
+            ``WindingUpContinuity.keeps_cost, ``WindingUpContinuity.credits_le], uses := ["R32"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 229 statements:** 210 proven, 16 encoded, 3 not formalized.
+**Status of the 230 statements:** 211 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -229,16 +229,17 @@ graph TD
   n216["R187 · Property surrendered to and seized by creditors"]:::proven
   n217["R188 · Capitalizing the cost of borrowed money"]:::proven
   n218["R189 · Amalgamations: uncancelled shares, resource pools, exchanged shares"]:::proven
-  n219["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n220["R87 · The student loan interest credit"]:::proven
-  n221["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n222["R35 · An individual's year, to taxable income and tax"]:::proven
-  n223["R48 · The minimum tax"]:::proven
-  n224["R11 · The principal residence exemption"]:::proven
-  n225["R2 · Cost of the substituted property"]:::proven
-  n226["N1 · Inputs decided by other provisions"]:::notFormalized
-  n227["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n228["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n219["R190 · What a parent inherits on a winding-up"]:::proven
+  n220["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n221["R87 · The student loan interest credit"]:::proven
+  n222["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n223["R35 · An individual's year, to taxable income and tax"]:::proven
+  n224["R48 · The minimum tax"]:::proven
+  n225["R11 · The principal residence exemption"]:::proven
+  n226["R2 · Cost of the substituted property"]:::proven
+  n227["N1 · Inputs decided by other provisions"]:::notFormalized
+  n228["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n229["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -431,59 +432,60 @@ graph TD
   n202 --> n212
   n198 --> n218
   n199 --> n218
-  n44 --> n219
-  n45 --> n219
-  n57 --> n219
-  n60 --> n219
-  n77 --> n219
-  n78 --> n219
-  n80 --> n219
-  n101 --> n219
-  n102 --> n219
-  n103 --> n219
-  n44 --> n222
-  n45 --> n222
-  n53 --> n222
-  n55 --> n222
-  n56 --> n222
-  n58 --> n222
-  n73 --> n222
-  n74 --> n222
-  n75 --> n222
-  n76 --> n222
-  n81 --> n222
-  n82 --> n222
-  n83 --> n222
-  n84 --> n222
-  n85 --> n222
-  n87 --> n222
-  n88 --> n222
-  n89 --> n222
-  n90 --> n222
-  n91 --> n222
-  n92 --> n222
-  n93 --> n222
-  n94 --> n222
-  n97 --> n222
-  n100 --> n222
-  n220 --> n222
-  n221 --> n222
+  n66 --> n219
+  n44 --> n220
+  n45 --> n220
+  n57 --> n220
+  n60 --> n220
+  n77 --> n220
+  n78 --> n220
+  n80 --> n220
+  n101 --> n220
+  n102 --> n220
+  n103 --> n220
+  n44 --> n223
+  n45 --> n223
+  n53 --> n223
+  n55 --> n223
+  n56 --> n223
+  n58 --> n223
+  n73 --> n223
+  n74 --> n223
+  n75 --> n223
+  n76 --> n223
+  n81 --> n223
+  n82 --> n223
+  n83 --> n223
+  n84 --> n223
+  n85 --> n223
+  n87 --> n223
+  n88 --> n223
+  n89 --> n223
+  n90 --> n223
+  n91 --> n223
+  n92 --> n223
+  n93 --> n223
+  n94 --> n223
+  n97 --> n223
+  n100 --> n223
+  n221 --> n223
   n222 --> n223
-  n44 --> n224
-  n50 --> n224
-  n11 --> n225
-  n1 --> n226
-  n5 --> n226
-  n6 --> n226
-  n8 --> n226
-  n37 --> n226
-  n225 --> n226
-  n38 --> n226
-  n30 --> n227
-  n32 --> n228
-  n34 --> n228
-  n39 --> n228
-  n42 --> n228
+  n223 --> n224
+  n44 --> n225
+  n50 --> n225
+  n11 --> n226
+  n1 --> n227
+  n5 --> n227
+  n6 --> n227
+  n8 --> n227
+  n37 --> n227
+  n226 --> n227
+  n38 --> n227
+  n30 --> n228
+  n32 --> n229
+  n34 --> n229
+  n39 --> n229
+  n42 --> n229
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -719,16 +721,17 @@ graph TD
   n216["R187"]:::proven
   n217["R188"]:::proven
   n218["R189"]:::proven
-  n219["R70"]:::proven
-  n220["R87"]:::proven
-  n221["R94"]:::proven
-  n222["R35"]:::proven
-  n223["R48"]:::proven
-  n224["R11"]:::proven
-  n225["R2"]:::proven
-  n226["N1"]:::notFormalized
-  n227["N2"]:::notFormalized
-  n228["N4"]:::notFormalized
+  n219["R190"]:::proven
+  n220["R70"]:::proven
+  n221["R87"]:::proven
+  n222["R94"]:::proven
+  n223["R35"]:::proven
+  n224["R48"]:::proven
+  n225["R11"]:::proven
+  n226["R2"]:::proven
+  n227["N1"]:::notFormalized
+  n228["N2"]:::notFormalized
+  n229["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1001,68 +1004,69 @@ graph TD
   n202 -.-> n212
   n198 -.-> n218
   n199 -.-> n218
-  n44 --> n219
-  n57 --> n219
-  n45 --> n219
-  n101 --> n219
-  n102 --> n219
-  n103 --> n219
-  n78 --> n219
-  n77 --> n219
-  n80 --> n219
-  n60 -.-> n219
-  n93 --> n222
-  n55 --> n222
-  n94 --> n222
-  n81 --> n222
-  n91 --> n222
-  n84 --> n222
-  n58 --> n222
-  n87 --> n222
-  n97 --> n222
-  n221 --> n222
-  n44 --> n222
-  n73 --> n222
-  n56 --> n222
-  n100 --> n222
-  n92 --> n222
-  n85 --> n222
-  n53 --> n222
-  n45 --> n222
-  n89 --> n222
-  n90 --> n222
-  n220 --> n222
-  n82 --> n222
-  n74 --> n222
-  n83 --> n222
-  n76 --> n222
-  n75 --> n222
-  n88 -.-> n222
+  n66 -.-> n219
+  n44 --> n220
+  n57 --> n220
+  n45 --> n220
+  n101 --> n220
+  n102 --> n220
+  n103 --> n220
+  n78 --> n220
+  n77 --> n220
+  n80 --> n220
+  n60 -.-> n220
+  n93 --> n223
   n55 --> n223
-  n222 --> n223
+  n94 --> n223
   n81 --> n223
   n91 --> n223
   n84 --> n223
   n58 --> n223
   n87 --> n223
+  n97 --> n223
+  n222 --> n223
+  n44 --> n223
   n73 --> n223
-  n45 --> n223
+  n56 --> n223
   n100 --> n223
-  n44 -.-> n224
-  n50 -.-> n224
-  n11 -.-> n225
-  n1 -.-> n226
-  n5 -.-> n226
-  n6 -.-> n226
-  n8 -.-> n226
-  n37 -.-> n226
-  n225 -.-> n226
-  n38 -.-> n226
-  n30 -.-> n227
-  n32 -.-> n228
-  n34 -.-> n228
-  n39 -.-> n228
-  n42 -.-> n228
+  n92 --> n223
+  n85 --> n223
+  n53 --> n223
+  n45 --> n223
+  n89 --> n223
+  n90 --> n223
+  n221 --> n223
+  n82 --> n223
+  n74 --> n223
+  n83 --> n223
+  n76 --> n223
+  n75 --> n223
+  n88 -.-> n223
+  n55 --> n224
+  n223 --> n224
+  n81 --> n224
+  n91 --> n224
+  n84 --> n224
+  n58 --> n224
+  n87 --> n224
+  n73 --> n224
+  n45 --> n224
+  n100 --> n224
+  n44 -.-> n225
+  n50 -.-> n225
+  n11 -.-> n226
+  n1 -.-> n227
+  n5 -.-> n227
+  n6 -.-> n227
+  n8 -.-> n227
+  n37 -.-> n227
+  n226 -.-> n227
+  n38 -.-> n227
+  n30 -.-> n228
+  n32 -.-> n229
+  n34 -.-> n229
+  n39 -.-> n229
+  n42 -.-> n229
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2833,6 +2837,14 @@ A taxpayer acquiring depreciable property (or incurring resource expenses) with 
 On a vertical or sister merger, shares not cancelled count as shares received, and the resource pools continue as one; a new share issued on the same terms as a predecessor's carries its issue and acquisition dates, grandfathering and Part VI.1 elections; and a flow-through share agreement continues with the new corporation. Proven: kept shares on a vertical merger, pools add up, same terms carry the dates, and different terms lose grandfathering.
 
 **Lean:** [`Canteen.ITA.AmalgamationDeemings.sharesReceived`](../../Canteen/ITA/S87/AmalgamationDeemings.lean#L41), [`Canteen.ITA.AmalgamationDeemings.continuedPool`](../../Canteen/ITA/S87/AmalgamationDeemings.lean#L49), [`Canteen.ITA.AmalgamationDeemings.carry`](../../Canteen/ITA/S87/AmalgamationDeemings.lean#L75), [`Canteen.ITA.AmalgamationDeemings.FlowThrough.continues`](../../Canteen/ITA/S87/AmalgamationDeemings.lean#L94), [`Canteen.ITA.AmalgamationDeemings.vertical_kept`](../../Canteen/ITA/S87/AmalgamationDeemings.lean#L103), [`Canteen.ITA.AmalgamationDeemings.pools_add`](../../Canteen/ITA/S87/AmalgamationDeemings.lean#L106), [`Canteen.ITA.AmalgamationDeemings.same_dates`](../../Canteen/ITA/S87/AmalgamationDeemings.lean#L109), [`Canteen.ITA.AmalgamationDeemings.lose_grandfather`](../../Canteen/ITA/S87/AmalgamationDeemings.lean#L114)
+
+### R190. What a parent inherits on a winding-up
+
+**Status:** proven · **Citation:** ITA 88(1)(e.1)-(e.31), (e.6), (e.61), (e.7), (e.9), (f) · **Uses:** R32
+
+On a winding-up under 88(1), the subsidiary's reserves are claimed in its last year, its investment tax credits (limited after an acquisition of control to tax on the same business), gifts and foreign tax credits carry to the parent, the association tests count its taxable income and limits, and its depreciable property keeps its capital cost with the difference deemed allowance claimed. Proven: the parent's undepreciated capital cost is the subsidiary's proceeds, its capital cost never falls below the subsidiary's, and limited credits never exceed the tax on the same business.
+
+**Lean:** [`Canteen.ITA.WindingUpContinuity.Depreciable.parentCapitalCost`](../../Canteen/ITA/S88/WindingUpContinuity.lean#L34), [`Canteen.ITA.WindingUpContinuity.Depreciable.deemedAllowance`](../../Canteen/ITA/S88/WindingUpContinuity.lean#L37), [`Canteen.ITA.WindingUpContinuity.Depreciable.parentUcc`](../../Canteen/ITA/S88/WindingUpContinuity.lean#L39), [`Canteen.ITA.WindingUpContinuity.merge`](../../Canteen/ITA/S88/WindingUpContinuity.lean#L49), [`Canteen.ITA.WindingUpContinuity.usableCredits`](../../Canteen/ITA/S88/WindingUpContinuity.lean#L52), [`Canteen.ITA.WindingUpContinuity.combined`](../../Canteen/ITA/S88/WindingUpContinuity.lean#L57), [`Canteen.ITA.WindingUpContinuity.subsidiaryAfter`](../../Canteen/ITA/S88/WindingUpContinuity.lean#L60), [`Canteen.ITA.WindingUpContinuity.ucc_is_proceeds`](../../Canteen/ITA/S88/WindingUpContinuity.lean#L70), [`Canteen.ITA.WindingUpContinuity.keeps_cost`](../../Canteen/ITA/S88/WindingUpContinuity.lean#L78), [`Canteen.ITA.WindingUpContinuity.credits_le`](../../Canteen/ITA/S88/WindingUpContinuity.lean#L84)
 
 ### R70. A corporation's year, to taxable income and tax
 

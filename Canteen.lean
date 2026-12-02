@@ -217,6 +217,7 @@ import Canteen.ITA.S18.HybridMismatch
 import Canteen.ITA.S79.SurrenderSeizure
 import Canteen.ITA.S21.CapitalizedInterest
 import Canteen.ITA.S87.AmalgamationDeemings
+import Canteen.ITA.S88.WindingUpContinuity
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -479,3 +480,4 @@ import Canteen.Tests.HybridMismatch
 import Canteen.Tests.SurrenderSeizure
 import Canteen.Tests.CapitalizedInterest
 import Canteen.Tests.AmalgamationDeemings
+import Canteen.Tests.WindingUpContinuity
