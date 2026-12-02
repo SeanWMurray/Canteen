@@ -213,8 +213,9 @@ flowchart BT
   v204["181.2 taxable capital employed in Canada"]:::prov
   v205["129(4), 125(7) aggregate and adjusted aggregate investment income"]:::prov
   v206["125.4, 125.5 film and video credits"]:::prov
-  v207["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v208["50(2) bad personal-use debts"]:::prov
+  v207["127.45, 127.46 clean technology credit"]:::prov
+  v208["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v209["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -334,13 +335,13 @@ flowchart BT
   v184 --> v189
   v81 --> v204
   v81 --> v205
-  v19 --> v207
-  v20 --> v207
-  v32 --> v207
-  v80 --> v207
-  v71 --> v207
-  v81 --> v207
-  v73 --> v207
-  v35 --> v207
+  v19 --> v208
+  v20 --> v208
+  v32 --> v208
+  v80 --> v208
+  v71 --> v208
+  v81 --> v208
+  v73 --> v208
+  v35 --> v208
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

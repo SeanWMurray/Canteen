@@ -198,6 +198,7 @@ import Canteen.ITA.S13.GoodwillClass
 import Canteen.ITA.S181.TaxableCapital
 import Canteen.ITA.S125.AdjustedInvestmentIncome
 import Canteen.ITA.S125_4.FilmCredits
+import Canteen.ITA.S127_45.CleanTechnology
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2279,6 +2280,16 @@ def blueprint : Blueprint where
           lean := [``FilmCredits.Production.paraA, ``FilmCredits.Production.paraB, ``FilmCredits.Production.qualified,
             ``FilmCredits.Production.credit, ``FilmCredits.Production.costAfterCredit, ``FilmCredits.Services.qualified,
             ``FilmCredits.Services.credit, ``FilmCredits.fifteen_percent, ``FilmCredits.uncertified, ``FilmCredits.services_le] },
+        { id := "R200", kind := .law, title := "The clean technology investment tax credit", citation := "ITA 127.45(1), (2), (4)-(6), (10)-(13); 127.46(2), (6), (7)"
+          statement := "A taxable Canadian corporation (or REIT) earns a refundable credit of 30% (15% in 2034) of the capital " ++
+            "cost, net of assistance, of clean technology property available for use from March 28, 2023, reduced by 10 " ++
+            "points unless it elects to meet the prevailing wage and apprenticeship requirements (with per-day and per-hour " ++
+            "additions to tax if it then falls short); disposing of, converting or exporting the property within 10 years " ++
+            "recaptures the credit in proportion to the proceeds or value. Proven: at most 30%, 20% without the election, and " ++
+            "never more recaptured than the credit."
+          lean := [``CleanTechnology.rate, ``CleanTechnology.Property.base, ``CleanTechnology.Property.appliedRate,
+            ``CleanTechnology.Property.credit, ``CleanTechnology.recapture, ``CleanTechnology.labourPenalty, ``CleanTechnology.rate_le,
+            ``CleanTechnology.credit_le, ``CleanTechnology.reduced, ``CleanTechnology.recapture_le], uses := ["R180"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
