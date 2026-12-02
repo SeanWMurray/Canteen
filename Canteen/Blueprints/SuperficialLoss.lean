@@ -179,6 +179,7 @@ import Canteen.ITA.S245.GeneralAntiAvoidance
 import Canteen.ITA.S219.BranchTax
 import Canteen.ITA.S15.BackToBackLoans
 import Canteen.ITA.S13.GovernmentAssistance
+import Canteen.ITA.S93.AffiliateShareDisposition
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -200,6 +201,8 @@ open Canteen.Blueprint Canteen.ITA Canteen.ITA.SuperficialLoss
 
 def cite (p : String) : String := s!"ITA 54 \"superficial loss\" {p}"
 
+-- The node list has grown past the default elaboration depth.
+set_option maxRecDepth 32768 in
 def blueprint : Blueprint where
   title := "Section 54 \"superficial loss\", paragraph 40(2)(g), and related provisions"
   summary := [
@@ -2074,6 +2077,16 @@ def blueprint : Blueprint where
           lean := [``GovernmentAssistance.Property.cost, ``GovernmentAssistance.partnershipShare, ``GovernmentAssistance.creditInclusion,
             ``GovernmentAssistance.cost_le, ``GovernmentAssistance.credit_waits, ``GovernmentAssistance.repaid_restores,
             ``GovernmentAssistance.no_double], uses := ["R96", "R166"] },
+        { id := "R181", kind := .law, title := "Disposing of foreign affiliate shares", citation := "ITA 93(1), (2), (2.01)"
+          statement := "A Canadian corporation may elect to treat part of its gain on a foreign affiliate's shares, up to the " ++
+            "gain, as a dividend instead of proceeds, deductible under 113(1) by the surplus it comes from; a loss on such " ++
+            "shares is reduced by the exempt dividends received on them, unless matched by currency hedge gains. Proven: the " ++
+            "elected amount and the gain left add up to the gain, electing it all from exempt surplus leaves nothing taxable, " ++
+            "and the loss is never increased."
+          lean := [``AffiliateShareDisposition.Election.elected, ``AffiliateShareDisposition.Election.gainAfter,
+            ``AffiliateShareDisposition.Election.deduction, ``AffiliateShareDisposition.Election.taxableDividend,
+            ``AffiliateShareDisposition.lossAfter, ``AffiliateShareDisposition.split, ``AffiliateShareDisposition.exempt_surplus,
+            ``AffiliateShareDisposition.loss_le], uses := ["R173"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

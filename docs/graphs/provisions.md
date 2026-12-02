@@ -194,8 +194,9 @@ flowchart BT
   v185["219 the branch tax"]:::prov
   v186["15(2.16)-(2.192), (2.2)-(2.4) back-to-back loans and exceptions"]:::prov
   v187["13(7.1), (7.2), 12(1)(t) assistance and credits reduce capital cost"]:::prov
-  v188["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v189["50(2) bad personal-use debts"]:::prov
+  v188["93(1), (2.01) foreign affiliate share dispositions"]:::prov
+  v189["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v190["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -311,13 +312,14 @@ flowchart BT
   v27 --> v171
   v151 --> v172
   v70 --> v175
-  v19 --> v188
-  v20 --> v188
-  v32 --> v188
-  v80 --> v188
-  v71 --> v188
-  v81 --> v188
-  v73 --> v188
-  v35 --> v188
+  v180 --> v188
+  v19 --> v189
+  v20 --> v189
+  v32 --> v189
+  v80 --> v189
+  v71 --> v189
+  v81 --> v189
+  v73 --> v189
+  v35 --> v189
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

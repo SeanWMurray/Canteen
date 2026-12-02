@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 220 statements:** 201 proven, 16 encoded, 3 not formalized.
+**Status of the 221 statements:** 202 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -220,16 +220,17 @@ graph TD
   n207["R178 · The branch tax"]:::proven
   n208["R179 · Back-to-back shareholder loans, and the 15(2) exceptions"]:::proven
   n209["R180 · Assistance and investment tax credits on depreciable property"]:::proven
-  n210["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n211["R87 · The student loan interest credit"]:::proven
-  n212["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n213["R35 · An individual's year, to taxable income and tax"]:::proven
-  n214["R48 · The minimum tax"]:::proven
-  n215["R11 · The principal residence exemption"]:::proven
-  n216["R2 · Cost of the substituted property"]:::proven
-  n217["N1 · Inputs decided by other provisions"]:::notFormalized
-  n218["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n219["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n210["R181 · Disposing of foreign affiliate shares"]:::proven
+  n211["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n212["R87 · The student loan interest credit"]:::proven
+  n213["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n214["R35 · An individual's year, to taxable income and tax"]:::proven
+  n215["R48 · The minimum tax"]:::proven
+  n216["R11 · The principal residence exemption"]:::proven
+  n217["R2 · Cost of the substituted property"]:::proven
+  n218["N1 · Inputs decided by other provisions"]:::notFormalized
+  n219["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n220["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -417,59 +418,60 @@ graph TD
   n79 --> n208
   n125 --> n209
   n195 --> n209
-  n44 --> n210
-  n45 --> n210
-  n57 --> n210
-  n60 --> n210
-  n77 --> n210
-  n78 --> n210
-  n80 --> n210
-  n101 --> n210
-  n102 --> n210
-  n103 --> n210
-  n44 --> n213
-  n45 --> n213
-  n53 --> n213
-  n55 --> n213
-  n56 --> n213
-  n58 --> n213
-  n73 --> n213
-  n74 --> n213
-  n75 --> n213
-  n76 --> n213
-  n81 --> n213
-  n82 --> n213
-  n83 --> n213
-  n84 --> n213
-  n85 --> n213
-  n87 --> n213
-  n88 --> n213
-  n89 --> n213
-  n90 --> n213
-  n91 --> n213
-  n92 --> n213
-  n93 --> n213
-  n94 --> n213
-  n97 --> n213
-  n100 --> n213
-  n211 --> n213
-  n212 --> n213
+  n202 --> n210
+  n44 --> n211
+  n45 --> n211
+  n57 --> n211
+  n60 --> n211
+  n77 --> n211
+  n78 --> n211
+  n80 --> n211
+  n101 --> n211
+  n102 --> n211
+  n103 --> n211
+  n44 --> n214
+  n45 --> n214
+  n53 --> n214
+  n55 --> n214
+  n56 --> n214
+  n58 --> n214
+  n73 --> n214
+  n74 --> n214
+  n75 --> n214
+  n76 --> n214
+  n81 --> n214
+  n82 --> n214
+  n83 --> n214
+  n84 --> n214
+  n85 --> n214
+  n87 --> n214
+  n88 --> n214
+  n89 --> n214
+  n90 --> n214
+  n91 --> n214
+  n92 --> n214
+  n93 --> n214
+  n94 --> n214
+  n97 --> n214
+  n100 --> n214
+  n212 --> n214
   n213 --> n214
-  n44 --> n215
-  n50 --> n215
-  n11 --> n216
-  n1 --> n217
-  n5 --> n217
-  n6 --> n217
-  n8 --> n217
-  n37 --> n217
-  n216 --> n217
-  n38 --> n217
-  n30 --> n218
-  n32 --> n219
-  n34 --> n219
-  n39 --> n219
-  n42 --> n219
+  n214 --> n215
+  n44 --> n216
+  n50 --> n216
+  n11 --> n217
+  n1 --> n218
+  n5 --> n218
+  n6 --> n218
+  n8 --> n218
+  n37 --> n218
+  n217 --> n218
+  n38 --> n218
+  n30 --> n219
+  n32 --> n220
+  n34 --> n220
+  n39 --> n220
+  n42 --> n220
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -696,16 +698,17 @@ graph TD
   n207["R178"]:::proven
   n208["R179"]:::proven
   n209["R180"]:::proven
-  n210["R70"]:::proven
-  n211["R87"]:::proven
-  n212["R94"]:::proven
-  n213["R35"]:::proven
-  n214["R48"]:::proven
-  n215["R11"]:::proven
-  n216["R2"]:::proven
-  n217["N1"]:::notFormalized
-  n218["N2"]:::notFormalized
-  n219["N4"]:::notFormalized
+  n210["R181"]:::proven
+  n211["R70"]:::proven
+  n212["R87"]:::proven
+  n213["R94"]:::proven
+  n214["R35"]:::proven
+  n215["R48"]:::proven
+  n216["R11"]:::proven
+  n217["R2"]:::proven
+  n218["N1"]:::notFormalized
+  n219["N2"]:::notFormalized
+  n220["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -973,68 +976,69 @@ graph TD
   n79 -.-> n208
   n125 -.-> n209
   n195 -.-> n209
-  n44 --> n210
-  n57 --> n210
-  n45 --> n210
-  n101 --> n210
-  n102 --> n210
-  n103 --> n210
-  n78 --> n210
-  n77 --> n210
-  n80 --> n210
-  n60 -.-> n210
-  n93 --> n213
-  n55 --> n213
-  n94 --> n213
-  n81 --> n213
-  n91 --> n213
-  n84 --> n213
-  n58 --> n213
-  n87 --> n213
-  n97 --> n213
-  n212 --> n213
-  n44 --> n213
-  n73 --> n213
-  n56 --> n213
-  n100 --> n213
-  n92 --> n213
-  n85 --> n213
-  n53 --> n213
-  n45 --> n213
-  n89 --> n213
-  n90 --> n213
-  n211 --> n213
-  n82 --> n213
-  n74 --> n213
-  n83 --> n213
-  n76 --> n213
-  n75 --> n213
-  n88 -.-> n213
+  n202 --> n210
+  n44 --> n211
+  n57 --> n211
+  n45 --> n211
+  n101 --> n211
+  n102 --> n211
+  n103 --> n211
+  n78 --> n211
+  n77 --> n211
+  n80 --> n211
+  n60 -.-> n211
+  n93 --> n214
   n55 --> n214
-  n213 --> n214
+  n94 --> n214
   n81 --> n214
   n91 --> n214
   n84 --> n214
   n58 --> n214
   n87 --> n214
+  n97 --> n214
+  n213 --> n214
+  n44 --> n214
   n73 --> n214
-  n45 --> n214
+  n56 --> n214
   n100 --> n214
-  n44 -.-> n215
-  n50 -.-> n215
-  n11 -.-> n216
-  n1 -.-> n217
-  n5 -.-> n217
-  n6 -.-> n217
-  n8 -.-> n217
-  n37 -.-> n217
-  n216 -.-> n217
-  n38 -.-> n217
-  n30 -.-> n218
-  n32 -.-> n219
-  n34 -.-> n219
-  n39 -.-> n219
-  n42 -.-> n219
+  n92 --> n214
+  n85 --> n214
+  n53 --> n214
+  n45 --> n214
+  n89 --> n214
+  n90 --> n214
+  n212 --> n214
+  n82 --> n214
+  n74 --> n214
+  n83 --> n214
+  n76 --> n214
+  n75 --> n214
+  n88 -.-> n214
+  n55 --> n215
+  n214 --> n215
+  n81 --> n215
+  n91 --> n215
+  n84 --> n215
+  n58 --> n215
+  n87 --> n215
+  n73 --> n215
+  n45 --> n215
+  n100 --> n215
+  n44 -.-> n216
+  n50 -.-> n216
+  n11 -.-> n217
+  n1 -.-> n218
+  n5 -.-> n218
+  n6 -.-> n218
+  n8 -.-> n218
+  n37 -.-> n218
+  n217 -.-> n218
+  n38 -.-> n218
+  n30 -.-> n219
+  n32 -.-> n220
+  n34 -.-> n220
+  n39 -.-> n220
+  n42 -.-> n220
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2733,6 +2737,14 @@ A shareholder debt funded through an intermediary by an ultimate funder (one who
 Government assistance and section 80 reductions reduce a depreciable property's capital cost (repayments restore it); an investment tax credit claimed on it does so only from the following year, and a credit that reduces no cost, pool or balance is income instead. Proven: the cost never exceeds cost plus repayments, the credit waits a year, repaying all the assistance restores the cost, and a credit that reduced a cost is never also income.
 
 **Lean:** [`Canteen.ITA.GovernmentAssistance.Property.cost`](../../Canteen/ITA/S13/GovernmentAssistance.lean#L43), [`Canteen.ITA.GovernmentAssistance.partnershipShare`](../../Canteen/ITA/S13/GovernmentAssistance.lean#L47), [`Canteen.ITA.GovernmentAssistance.creditInclusion`](../../Canteen/ITA/S13/GovernmentAssistance.lean#L51), [`Canteen.ITA.GovernmentAssistance.cost_le`](../../Canteen/ITA/S13/GovernmentAssistance.lean#L65), [`Canteen.ITA.GovernmentAssistance.credit_waits`](../../Canteen/ITA/S13/GovernmentAssistance.lean#L68), [`Canteen.ITA.GovernmentAssistance.repaid_restores`](../../Canteen/ITA/S13/GovernmentAssistance.lean#L73), [`Canteen.ITA.GovernmentAssistance.no_double`](../../Canteen/ITA/S13/GovernmentAssistance.lean#L78)
+
+### R181. Disposing of foreign affiliate shares
+
+**Status:** proven · **Citation:** ITA 93(1), (2), (2.01) · **Uses:** R173
+
+A Canadian corporation may elect to treat part of its gain on a foreign affiliate's shares, up to the gain, as a dividend instead of proceeds, deductible under 113(1) by the surplus it comes from; a loss on such shares is reduced by the exempt dividends received on them, unless matched by currency hedge gains. Proven: the elected amount and the gain left add up to the gain, electing it all from exempt surplus leaves nothing taxable, and the loss is never increased.
+
+**Lean:** [`Canteen.ITA.AffiliateShareDisposition.Election.elected`](../../Canteen/ITA/S93/AffiliateShareDisposition.lean#L42), [`Canteen.ITA.AffiliateShareDisposition.Election.gainAfter`](../../Canteen/ITA/S93/AffiliateShareDisposition.lean#L48), [`Canteen.ITA.AffiliateShareDisposition.Election.deduction`](../../Canteen/ITA/S93/AffiliateShareDisposition.lean#L51), [`Canteen.ITA.AffiliateShareDisposition.Election.taxableDividend`](../../Canteen/ITA/S93/AffiliateShareDisposition.lean#L54), [`Canteen.ITA.AffiliateShareDisposition.lossAfter`](../../Canteen/ITA/S93/AffiliateShareDisposition.lean#L57), [`Canteen.ITA.AffiliateShareDisposition.split`](../../Canteen/ITA/S93/AffiliateShareDisposition.lean#L72), [`Canteen.ITA.AffiliateShareDisposition.exempt_surplus`](../../Canteen/ITA/S93/AffiliateShareDisposition.lean#L76), [`Canteen.ITA.AffiliateShareDisposition.loss_le`](../../Canteen/ITA/S93/AffiliateShareDisposition.lean#L85)
 
 ### R70. A corporation's year, to taxable income and tax
 
