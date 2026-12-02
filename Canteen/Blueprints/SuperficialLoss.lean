@@ -167,6 +167,7 @@ import Canteen.ITA.S18.GroupRatio
 import Canteen.ITA.S127.ScientificResearch
 import Canteen.ITA.S28.CashMethod
 import Canteen.ITA.S125_1.ManufacturingProcessing
+import Canteen.ITA.S66.ResourcePools
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1931,6 +1932,18 @@ def blueprint : Blueprint where
             ``ManufacturingProcessing.profits, ``ManufacturingProcessing.base, ``ManufacturingProcessing.deduction,
             ``ManufacturingProcessing.profits_le, ``ManufacturingProcessing.under_ten, ``ManufacturingProcessing.within_sbd,
             ``ManufacturingProcessing.deduction_le, ``ManufacturingProcessing.same_tax], uses := ["R44"] },
+        { id := "R169", kind := .law, title := "The Canadian resource expense pools", citation := "ITA 66.1(1)-(3), (6); 66.2(1), (2), (5); 66.4(1), (2), (5)"
+          statement := "Exploration, development and oil and gas property expenses are pooled, less assistance, proceeds and " ++
+            "amounts deducted; the exploration pool is deductible in full (for a principal-business corporation, up to its " ++
+            "income less intercorporate dividends), the development pool at 30% and the oil and gas property pool at 10%, " ++
+            "each after share inventory income and with a bonus for accelerated expenses of the year; a negative oil and gas " ++
+            "pool reduces the development pool, and a negative exploration or development pool is income. Proven: a pool is " ++
+            "never both positive and negative, the exploration deduction never exceeds the pool and is all of it for others, " ++
+            "the plain rates are 10% and 30%, and the cascade."
+          lean := [``ResourcePools.Pool.balance, ``ResourcePools.Pool.negative, ``ResourcePools.Pool.bonus, ``ResourcePools.ceeLimit,
+            ``ResourcePools.cdeLimit, ``ResourcePools.cogpeLimit, ``ResourcePools.inclusion, ``ResourcePools.not_both,
+            ``ResourcePools.cee_whole, ``ResourcePools.cee_le, ``ResourcePools.cogpe_ten, ``ResourcePools.cascade,
+            ``ResourcePools.cde_thirty] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

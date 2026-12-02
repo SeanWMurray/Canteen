@@ -182,8 +182,9 @@ flowchart BT
   v173["37(1), 127(10.1), 127.1 SR&ED: the pool, the credit and the refund"]:::prov
   v174["28 the cash method for farming and fishing"]:::prov
   v175["125.1, ITR 5200-5202 manufacturing and processing profits"]:::prov
-  v176["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v177["50(2) bad personal-use debts"]:::prov
+  v176["66.1, 66.2, 66.4 resource expense pools"]:::prov
+  v177["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v178["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -299,13 +300,13 @@ flowchart BT
   v27 --> v171
   v151 --> v172
   v70 --> v175
-  v19 --> v176
-  v20 --> v176
-  v32 --> v176
-  v80 --> v176
-  v71 --> v176
-  v81 --> v176
-  v73 --> v176
-  v35 --> v176
+  v19 --> v177
+  v20 --> v177
+  v32 --> v177
+  v80 --> v177
+  v71 --> v177
+  v81 --> v177
+  v73 --> v177
+  v35 --> v177
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
