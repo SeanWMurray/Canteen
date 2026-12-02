@@ -184,6 +184,7 @@ import Canteen.ITA.S125.CcpcStatus
 import Canteen.ITA.S13.GoodwillClass
 import Canteen.ITA.S181.TaxableCapital
 import Canteen.ITA.S125.AdjustedInvestmentIncome
+import Canteen.ITA.S125_4.FilmCredits
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -483,6 +484,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S13.GoodwillClass, "13(34)-(39), 20(1)(b) goodwill and class 14.1"),
    (`Canteen.ITA.S181.TaxableCapital, "181.2 taxable capital employed in Canada"),
    (`Canteen.ITA.S125.AdjustedInvestmentIncome, "129(4), 125(7) aggregate and adjusted aggregate investment income"),
+   (`Canteen.ITA.S125_4.FilmCredits, "125.4, 125.5 film and video credits"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

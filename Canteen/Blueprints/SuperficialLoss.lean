@@ -197,6 +197,7 @@ import Canteen.ITA.S125.CcpcStatus
 import Canteen.ITA.S13.GoodwillClass
 import Canteen.ITA.S181.TaxableCapital
 import Canteen.ITA.S125.AdjustedInvestmentIncome
+import Canteen.ITA.S125_4.FilmCredits
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2270,6 +2271,14 @@ def blueprint : Blueprint where
           lean := [``AdjustedInvestmentIncome.aii, ``AdjustedInvestmentIncome.aaii, ``AdjustedInvestmentIncome.toBusinessLimit,
             ``AdjustedInvestmentIncome.active_gains_out, ``AdjustedInvestmentIncome.portfolio_counts,
             ``AdjustedInvestmentIncome.ncl_ignored], uses := ["R72"] },
+        { id := "R199", kind := .law, title := "Film and video production credits", citation := "ITA 125.4(1), (3), (5); 125.5(1), (3)"
+          statement := "A certified Canadian film or video production earns a refundable credit of 25% of its labour " ++
+            "expenditure, capped at 60% of the production's cost net of assistance (so at most 15% of it), which then reduces " ++
+            "the production's cost; an accredited production services company earns 16% of its Canadian labour expenditure " ++
+            "net of assistance. Proven: the 15% cap, no credit without the certificate, and the 16% cap."
+          lean := [``FilmCredits.Production.paraA, ``FilmCredits.Production.paraB, ``FilmCredits.Production.qualified,
+            ``FilmCredits.Production.credit, ``FilmCredits.Production.costAfterCredit, ``FilmCredits.Services.qualified,
+            ``FilmCredits.Services.credit, ``FilmCredits.fifteen_percent, ``FilmCredits.uncertified, ``FilmCredits.services_le] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

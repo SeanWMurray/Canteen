@@ -195,6 +195,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S13/GoodwillClass.lean`: subsections 13(34) to (39) and paragraph 20(1)(b)
 - `S181/TaxableCapital.lean`: subsections 181.2(1) to (4)
 - `S125/AdjustedInvestmentIncome.lean`: 129(4) "aggregate investment income" and 125(7) "adjusted aggregate investment income"
+- `S125_4/FilmCredits.lean`: sections 125.4 and 125.5, in part
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

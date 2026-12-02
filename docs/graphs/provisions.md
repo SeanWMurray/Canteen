@@ -212,8 +212,9 @@ flowchart BT
   v203["13(34)-(39), 20(1)(b) goodwill and class 14.1"]:::prov
   v204["181.2 taxable capital employed in Canada"]:::prov
   v205["129(4), 125(7) aggregate and adjusted aggregate investment income"]:::prov
-  v206["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v207["50(2) bad personal-use debts"]:::prov
+  v206["125.4, 125.5 film and video credits"]:::prov
+  v207["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v208["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -333,13 +334,13 @@ flowchart BT
   v184 --> v189
   v81 --> v204
   v81 --> v205
-  v19 --> v206
-  v20 --> v206
-  v32 --> v206
-  v80 --> v206
-  v71 --> v206
-  v81 --> v206
-  v73 --> v206
-  v35 --> v206
+  v19 --> v207
+  v20 --> v207
+  v32 --> v207
+  v80 --> v207
+  v71 --> v207
+  v81 --> v207
+  v73 --> v207
+  v35 --> v207
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 238 statements:** 219 proven, 16 encoded, 3 not formalized.
+**Status of the 239 statements:** 220 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -238,16 +238,17 @@ graph TD
   n225["R196 · Goodwill and class 14.1"]:::proven
   n226["R197 · Taxable capital employed in Canada"]:::proven
   n227["R198 · Aggregate and adjusted aggregate investment income"]:::proven
-  n228["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n229["R87 · The student loan interest credit"]:::proven
-  n230["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n231["R35 · An individual's year, to taxable income and tax"]:::proven
-  n232["R48 · The minimum tax"]:::proven
-  n233["R11 · The principal residence exemption"]:::proven
-  n234["R2 · Cost of the substituted property"]:::proven
-  n235["N1 · Inputs decided by other provisions"]:::notFormalized
-  n236["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n237["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n228["R199 · Film and video production credits"]:::proven
+  n229["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n230["R87 · The student loan interest credit"]:::proven
+  n231["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n232["R35 · An individual's year, to taxable income and tax"]:::proven
+  n233["R48 · The minimum tax"]:::proven
+  n234["R11 · The principal residence exemption"]:::proven
+  n235["R2 · Cost of the substituted property"]:::proven
+  n236["N1 · Inputs decided by other provisions"]:::notFormalized
+  n237["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n238["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -448,59 +449,59 @@ graph TD
   n125 --> n225
   n103 --> n226
   n103 --> n227
-  n44 --> n228
-  n45 --> n228
-  n57 --> n228
-  n60 --> n228
-  n77 --> n228
-  n78 --> n228
-  n80 --> n228
-  n101 --> n228
-  n102 --> n228
-  n103 --> n228
-  n44 --> n231
-  n45 --> n231
-  n53 --> n231
-  n55 --> n231
-  n56 --> n231
-  n58 --> n231
-  n73 --> n231
-  n74 --> n231
-  n75 --> n231
-  n76 --> n231
-  n81 --> n231
-  n82 --> n231
-  n83 --> n231
-  n84 --> n231
-  n85 --> n231
-  n87 --> n231
-  n88 --> n231
-  n89 --> n231
-  n90 --> n231
-  n91 --> n231
-  n92 --> n231
-  n93 --> n231
-  n94 --> n231
-  n97 --> n231
-  n100 --> n231
-  n229 --> n231
-  n230 --> n231
+  n44 --> n229
+  n45 --> n229
+  n57 --> n229
+  n60 --> n229
+  n77 --> n229
+  n78 --> n229
+  n80 --> n229
+  n101 --> n229
+  n102 --> n229
+  n103 --> n229
+  n44 --> n232
+  n45 --> n232
+  n53 --> n232
+  n55 --> n232
+  n56 --> n232
+  n58 --> n232
+  n73 --> n232
+  n74 --> n232
+  n75 --> n232
+  n76 --> n232
+  n81 --> n232
+  n82 --> n232
+  n83 --> n232
+  n84 --> n232
+  n85 --> n232
+  n87 --> n232
+  n88 --> n232
+  n89 --> n232
+  n90 --> n232
+  n91 --> n232
+  n92 --> n232
+  n93 --> n232
+  n94 --> n232
+  n97 --> n232
+  n100 --> n232
+  n230 --> n232
   n231 --> n232
-  n44 --> n233
-  n50 --> n233
-  n11 --> n234
-  n1 --> n235
-  n5 --> n235
-  n6 --> n235
-  n8 --> n235
-  n37 --> n235
-  n234 --> n235
-  n38 --> n235
-  n30 --> n236
-  n32 --> n237
-  n34 --> n237
-  n39 --> n237
-  n42 --> n237
+  n232 --> n233
+  n44 --> n234
+  n50 --> n234
+  n11 --> n235
+  n1 --> n236
+  n5 --> n236
+  n6 --> n236
+  n8 --> n236
+  n37 --> n236
+  n235 --> n236
+  n38 --> n236
+  n30 --> n237
+  n32 --> n238
+  n34 --> n238
+  n39 --> n238
+  n42 --> n238
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -745,16 +746,17 @@ graph TD
   n225["R196"]:::proven
   n226["R197"]:::proven
   n227["R198"]:::proven
-  n228["R70"]:::proven
-  n229["R87"]:::proven
-  n230["R94"]:::proven
-  n231["R35"]:::proven
-  n232["R48"]:::proven
-  n233["R11"]:::proven
-  n234["R2"]:::proven
-  n235["N1"]:::notFormalized
-  n236["N2"]:::notFormalized
-  n237["N4"]:::notFormalized
+  n228["R199"]:::proven
+  n229["R70"]:::proven
+  n230["R87"]:::proven
+  n231["R94"]:::proven
+  n232["R35"]:::proven
+  n233["R48"]:::proven
+  n234["R11"]:::proven
+  n235["R2"]:::proven
+  n236["N1"]:::notFormalized
+  n237["N2"]:::notFormalized
+  n238["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1035,68 +1037,68 @@ graph TD
   n125 -.-> n225
   n103 -.-> n226
   n103 -.-> n227
-  n44 --> n228
-  n57 --> n228
-  n45 --> n228
-  n101 --> n228
-  n102 --> n228
-  n103 --> n228
-  n78 --> n228
-  n77 --> n228
-  n80 --> n228
-  n60 -.-> n228
-  n93 --> n231
-  n55 --> n231
-  n94 --> n231
-  n81 --> n231
-  n91 --> n231
-  n84 --> n231
-  n58 --> n231
-  n87 --> n231
-  n97 --> n231
-  n230 --> n231
-  n44 --> n231
-  n73 --> n231
-  n56 --> n231
-  n100 --> n231
-  n92 --> n231
-  n85 --> n231
-  n53 --> n231
-  n45 --> n231
-  n89 --> n231
-  n90 --> n231
-  n229 --> n231
-  n82 --> n231
-  n74 --> n231
-  n83 --> n231
-  n76 --> n231
-  n75 --> n231
-  n88 -.-> n231
+  n44 --> n229
+  n57 --> n229
+  n45 --> n229
+  n101 --> n229
+  n102 --> n229
+  n103 --> n229
+  n78 --> n229
+  n77 --> n229
+  n80 --> n229
+  n60 -.-> n229
+  n93 --> n232
   n55 --> n232
-  n231 --> n232
+  n94 --> n232
   n81 --> n232
   n91 --> n232
   n84 --> n232
   n58 --> n232
   n87 --> n232
+  n97 --> n232
+  n231 --> n232
+  n44 --> n232
   n73 --> n232
-  n45 --> n232
+  n56 --> n232
   n100 --> n232
-  n44 -.-> n233
-  n50 -.-> n233
-  n11 -.-> n234
-  n1 -.-> n235
-  n5 -.-> n235
-  n6 -.-> n235
-  n8 -.-> n235
-  n37 -.-> n235
-  n234 -.-> n235
-  n38 -.-> n235
-  n30 -.-> n236
-  n32 -.-> n237
-  n34 -.-> n237
-  n39 -.-> n237
-  n42 -.-> n237
+  n92 --> n232
+  n85 --> n232
+  n53 --> n232
+  n45 --> n232
+  n89 --> n232
+  n90 --> n232
+  n230 --> n232
+  n82 --> n232
+  n74 --> n232
+  n83 --> n232
+  n76 --> n232
+  n75 --> n232
+  n88 -.-> n232
+  n55 --> n233
+  n232 --> n233
+  n81 --> n233
+  n91 --> n233
+  n84 --> n233
+  n58 --> n233
+  n87 --> n233
+  n73 --> n233
+  n45 --> n233
+  n100 --> n233
+  n44 -.-> n234
+  n50 -.-> n234
+  n11 -.-> n235
+  n1 -.-> n236
+  n5 -.-> n236
+  n6 -.-> n236
+  n8 -.-> n236
+  n37 -.-> n236
+  n235 -.-> n236
+  n38 -.-> n236
+  n30 -.-> n237
+  n32 -.-> n238
+  n34 -.-> n238
+  n39 -.-> n238
+  n42 -.-> n238
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2939,6 +2941,14 @@ A corporation's capital is its equity, untaxed reserves, loans, bonds and long-t
 Aggregate investment income is net taxable capital gains (less net capital losses deducted) and property income other than deductible dividends, less property losses; the adjusted amount leaves out gains on active assets and the loss deduction, counts portfolio dividends, specified investment business income and life insurance amounts, and ignores the 91(4) deduction; the group's adjusted amount grinds the business limit. Proven: active asset gains never count, a portfolio dividend leaves AII unchanged, and the net capital loss deduction does not reduce the adjusted amount.
 
 **Lean:** [`Canteen.ITA.AdjustedInvestmentIncome.aii`](../../Canteen/ITA/S125/AdjustedInvestmentIncome.lean#L48), [`Canteen.ITA.AdjustedInvestmentIncome.aaii`](../../Canteen/ITA/S125/AdjustedInvestmentIncome.lean#L53), [`Canteen.ITA.AdjustedInvestmentIncome.toBusinessLimit`](../../Canteen/ITA/S125/AdjustedInvestmentIncome.lean#L59), [`Canteen.ITA.AdjustedInvestmentIncome.active_gains_out`](../../Canteen/ITA/S125/AdjustedInvestmentIncome.lean#L70), [`Canteen.ITA.AdjustedInvestmentIncome.portfolio_counts`](../../Canteen/ITA/S125/AdjustedInvestmentIncome.lean#L75), [`Canteen.ITA.AdjustedInvestmentIncome.ncl_ignored`](../../Canteen/ITA/S125/AdjustedInvestmentIncome.lean#L80)
+
+### R199. Film and video production credits
+
+**Status:** proven · **Citation:** ITA 125.4(1), (3), (5); 125.5(1), (3)
+
+A certified Canadian film or video production earns a refundable credit of 25% of its labour expenditure, capped at 60% of the production's cost net of assistance (so at most 15% of it), which then reduces the production's cost; an accredited production services company earns 16% of its Canadian labour expenditure net of assistance. Proven: the 15% cap, no credit without the certificate, and the 16% cap.
+
+**Lean:** [`Canteen.ITA.FilmCredits.Production.paraA`](../../Canteen/ITA/S125_4/FilmCredits.lean#L42), [`Canteen.ITA.FilmCredits.Production.paraB`](../../Canteen/ITA/S125_4/FilmCredits.lean#L46), [`Canteen.ITA.FilmCredits.Production.qualified`](../../Canteen/ITA/S125_4/FilmCredits.lean#L49), [`Canteen.ITA.FilmCredits.Production.credit`](../../Canteen/ITA/S125_4/FilmCredits.lean#L52), [`Canteen.ITA.FilmCredits.Production.costAfterCredit`](../../Canteen/ITA/S125_4/FilmCredits.lean#L55), [`Canteen.ITA.FilmCredits.Services.qualified`](../../Canteen/ITA/S125_4/FilmCredits.lean#L71), [`Canteen.ITA.FilmCredits.Services.credit`](../../Canteen/ITA/S125_4/FilmCredits.lean#L75), [`Canteen.ITA.FilmCredits.fifteen_percent`](../../Canteen/ITA/S125_4/FilmCredits.lean#L87), [`Canteen.ITA.FilmCredits.uncertified`](../../Canteen/ITA/S125_4/FilmCredits.lean#L95), [`Canteen.ITA.FilmCredits.services_le`](../../Canteen/ITA/S125_4/FilmCredits.lean#L98)
 
 ### R70. A corporation's year, to taxable income and tax
 
