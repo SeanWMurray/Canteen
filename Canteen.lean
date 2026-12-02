@@ -209,6 +209,7 @@ import Canteen.ITA.S219.BranchTax
 import Canteen.ITA.S15.BackToBackLoans
 import Canteen.ITA.S13.GovernmentAssistance
 import Canteen.ITA.S93.AffiliateShareDisposition
+import Canteen.ITA.S237_3.MandatoryDisclosure
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -463,3 +464,4 @@ import Canteen.Tests.BranchTax
 import Canteen.Tests.BackToBackLoans
 import Canteen.Tests.GovernmentAssistance
 import Canteen.Tests.AffiliateShareDisposition
+import Canteen.Tests.MandatoryDisclosure

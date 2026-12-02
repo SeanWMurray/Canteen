@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 221 statements:** 202 proven, 16 encoded, 3 not formalized.
+**Status of the 222 statements:** 203 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -221,16 +221,17 @@ graph TD
   n208["R179 · Back-to-back shareholder loans, and the 15(2) exceptions"]:::proven
   n209["R180 · Assistance and investment tax credits on depreciable property"]:::proven
   n210["R181 · Disposing of foreign affiliate shares"]:::proven
-  n211["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n212["R87 · The student loan interest credit"]:::proven
-  n213["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n214["R35 · An individual's year, to taxable income and tax"]:::proven
-  n215["R48 · The minimum tax"]:::proven
-  n216["R11 · The principal residence exemption"]:::proven
-  n217["R2 · Cost of the substituted property"]:::proven
-  n218["N1 · Inputs decided by other provisions"]:::notFormalized
-  n219["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n220["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n211["R182 · Mandatory disclosure"]:::proven
+  n212["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n213["R87 · The student loan interest credit"]:::proven
+  n214["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n215["R35 · An individual's year, to taxable income and tax"]:::proven
+  n216["R48 · The minimum tax"]:::proven
+  n217["R11 · The principal residence exemption"]:::proven
+  n218["R2 · Cost of the substituted property"]:::proven
+  n219["N1 · Inputs decided by other provisions"]:::notFormalized
+  n220["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n221["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -419,59 +420,60 @@ graph TD
   n125 --> n209
   n195 --> n209
   n202 --> n210
-  n44 --> n211
-  n45 --> n211
-  n57 --> n211
-  n60 --> n211
-  n77 --> n211
-  n78 --> n211
-  n80 --> n211
-  n101 --> n211
-  n102 --> n211
-  n103 --> n211
-  n44 --> n214
-  n45 --> n214
-  n53 --> n214
-  n55 --> n214
-  n56 --> n214
-  n58 --> n214
-  n73 --> n214
-  n74 --> n214
-  n75 --> n214
-  n76 --> n214
-  n81 --> n214
-  n82 --> n214
-  n83 --> n214
-  n84 --> n214
-  n85 --> n214
-  n87 --> n214
-  n88 --> n214
-  n89 --> n214
-  n90 --> n214
-  n91 --> n214
-  n92 --> n214
-  n93 --> n214
-  n94 --> n214
-  n97 --> n214
-  n100 --> n214
-  n212 --> n214
-  n213 --> n214
+  n206 --> n211
+  n44 --> n212
+  n45 --> n212
+  n57 --> n212
+  n60 --> n212
+  n77 --> n212
+  n78 --> n212
+  n80 --> n212
+  n101 --> n212
+  n102 --> n212
+  n103 --> n212
+  n44 --> n215
+  n45 --> n215
+  n53 --> n215
+  n55 --> n215
+  n56 --> n215
+  n58 --> n215
+  n73 --> n215
+  n74 --> n215
+  n75 --> n215
+  n76 --> n215
+  n81 --> n215
+  n82 --> n215
+  n83 --> n215
+  n84 --> n215
+  n85 --> n215
+  n87 --> n215
+  n88 --> n215
+  n89 --> n215
+  n90 --> n215
+  n91 --> n215
+  n92 --> n215
+  n93 --> n215
+  n94 --> n215
+  n97 --> n215
+  n100 --> n215
+  n213 --> n215
   n214 --> n215
-  n44 --> n216
-  n50 --> n216
-  n11 --> n217
-  n1 --> n218
-  n5 --> n218
-  n6 --> n218
-  n8 --> n218
-  n37 --> n218
-  n217 --> n218
-  n38 --> n218
-  n30 --> n219
-  n32 --> n220
-  n34 --> n220
-  n39 --> n220
-  n42 --> n220
+  n215 --> n216
+  n44 --> n217
+  n50 --> n217
+  n11 --> n218
+  n1 --> n219
+  n5 --> n219
+  n6 --> n219
+  n8 --> n219
+  n37 --> n219
+  n218 --> n219
+  n38 --> n219
+  n30 --> n220
+  n32 --> n221
+  n34 --> n221
+  n39 --> n221
+  n42 --> n221
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -699,16 +701,17 @@ graph TD
   n208["R179"]:::proven
   n209["R180"]:::proven
   n210["R181"]:::proven
-  n211["R70"]:::proven
-  n212["R87"]:::proven
-  n213["R94"]:::proven
-  n214["R35"]:::proven
-  n215["R48"]:::proven
-  n216["R11"]:::proven
-  n217["R2"]:::proven
-  n218["N1"]:::notFormalized
-  n219["N2"]:::notFormalized
-  n220["N4"]:::notFormalized
+  n211["R182"]:::proven
+  n212["R70"]:::proven
+  n213["R87"]:::proven
+  n214["R94"]:::proven
+  n215["R35"]:::proven
+  n216["R48"]:::proven
+  n217["R11"]:::proven
+  n218["R2"]:::proven
+  n219["N1"]:::notFormalized
+  n220["N2"]:::notFormalized
+  n221["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -977,68 +980,69 @@ graph TD
   n125 -.-> n209
   n195 -.-> n209
   n202 --> n210
-  n44 --> n211
-  n57 --> n211
-  n45 --> n211
-  n101 --> n211
-  n102 --> n211
-  n103 --> n211
-  n78 --> n211
-  n77 --> n211
-  n80 --> n211
-  n60 -.-> n211
-  n93 --> n214
-  n55 --> n214
-  n94 --> n214
-  n81 --> n214
-  n91 --> n214
-  n84 --> n214
-  n58 --> n214
-  n87 --> n214
-  n97 --> n214
-  n213 --> n214
-  n44 --> n214
-  n73 --> n214
-  n56 --> n214
-  n100 --> n214
-  n92 --> n214
-  n85 --> n214
-  n53 --> n214
-  n45 --> n214
-  n89 --> n214
-  n90 --> n214
-  n212 --> n214
-  n82 --> n214
-  n74 --> n214
-  n83 --> n214
-  n76 --> n214
-  n75 --> n214
-  n88 -.-> n214
+  n206 --> n211
+  n44 --> n212
+  n57 --> n212
+  n45 --> n212
+  n101 --> n212
+  n102 --> n212
+  n103 --> n212
+  n78 --> n212
+  n77 --> n212
+  n80 --> n212
+  n60 -.-> n212
+  n93 --> n215
   n55 --> n215
-  n214 --> n215
+  n94 --> n215
   n81 --> n215
   n91 --> n215
   n84 --> n215
   n58 --> n215
   n87 --> n215
+  n97 --> n215
+  n214 --> n215
+  n44 --> n215
   n73 --> n215
-  n45 --> n215
+  n56 --> n215
   n100 --> n215
-  n44 -.-> n216
-  n50 -.-> n216
-  n11 -.-> n217
-  n1 -.-> n218
-  n5 -.-> n218
-  n6 -.-> n218
-  n8 -.-> n218
-  n37 -.-> n218
-  n217 -.-> n218
-  n38 -.-> n218
-  n30 -.-> n219
-  n32 -.-> n220
-  n34 -.-> n220
-  n39 -.-> n220
-  n42 -.-> n220
+  n92 --> n215
+  n85 --> n215
+  n53 --> n215
+  n45 --> n215
+  n89 --> n215
+  n90 --> n215
+  n213 --> n215
+  n82 --> n215
+  n74 --> n215
+  n83 --> n215
+  n76 --> n215
+  n75 --> n215
+  n88 -.-> n215
+  n55 --> n216
+  n215 --> n216
+  n81 --> n216
+  n91 --> n216
+  n84 --> n216
+  n58 --> n216
+  n87 --> n216
+  n73 --> n216
+  n45 --> n216
+  n100 --> n216
+  n44 -.-> n217
+  n50 -.-> n217
+  n11 -.-> n218
+  n1 -.-> n219
+  n5 -.-> n219
+  n6 -.-> n219
+  n8 -.-> n219
+  n37 -.-> n219
+  n218 -.-> n219
+  n38 -.-> n219
+  n30 -.-> n220
+  n32 -.-> n221
+  n34 -.-> n221
+  n39 -.-> n221
+  n42 -.-> n221
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2745,6 +2749,14 @@ Government assistance and section 80 reductions reduce a depreciable property's 
 A Canadian corporation may elect to treat part of its gain on a foreign affiliate's shares, up to the gain, as a dividend instead of proceeds, deductible under 113(1) by the surplus it comes from; a loss on such shares is reduced by the exempt dividends received on them, unless matched by currency hedge gains. Proven: the elected amount and the gain left add up to the gain, electing it all from exempt surplus leaves nothing taxable, and the loss is never increased.
 
 **Lean:** [`Canteen.ITA.AffiliateShareDisposition.Election.elected`](../../Canteen/ITA/S93/AffiliateShareDisposition.lean#L42), [`Canteen.ITA.AffiliateShareDisposition.Election.gainAfter`](../../Canteen/ITA/S93/AffiliateShareDisposition.lean#L48), [`Canteen.ITA.AffiliateShareDisposition.Election.deduction`](../../Canteen/ITA/S93/AffiliateShareDisposition.lean#L51), [`Canteen.ITA.AffiliateShareDisposition.Election.taxableDividend`](../../Canteen/ITA/S93/AffiliateShareDisposition.lean#L54), [`Canteen.ITA.AffiliateShareDisposition.lossAfter`](../../Canteen/ITA/S93/AffiliateShareDisposition.lean#L57), [`Canteen.ITA.AffiliateShareDisposition.split`](../../Canteen/ITA/S93/AffiliateShareDisposition.lean#L72), [`Canteen.ITA.AffiliateShareDisposition.exempt_surplus`](../../Canteen/ITA/S93/AffiliateShareDisposition.lean#L76), [`Canteen.ITA.AffiliateShareDisposition.loss_le`](../../Canteen/ITA/S93/AffiliateShareDisposition.lean#L85)
+
+### R182. Mandatory disclosure
+
+**Status:** proven · **Citation:** ITA 237.3; 237.4(12)-(14); 237.5 · **Uses:** R177
+
+An avoidance transaction with a contingent fee, confidential protection or contractual protection is reportable, and a designated one notifiable; failing to report costs a taxpayer $2,000 a week (a large corporation) or $500, up to the greater of $100,000 or $25,000 and a quarter of the benefit, and an advisor its fees, $10,000 and $1,000 a day up to $100,000; unreported and unpaid, GAAR applies without the misuse or abuse test. A large corporation must report uncertain tax treatments, at $2,000 a week up to $100,000 each. Proven: the large corporation cap, due diligence, the advisor's daily cap, GAAR without abuse, and the uncertain treatment cap.
+
+**Lean:** [`Canteen.ITA.MandatoryDisclosure.Hallmarks.reportable`](../../Canteen/ITA/S237_3/MandatoryDisclosure.lean#L47), [`Canteen.ITA.MandatoryDisclosure.taxpayerPenalty`](../../Canteen/ITA/S237_3/MandatoryDisclosure.lean#L73), [`Canteen.ITA.MandatoryDisclosure.advisorPenalty`](../../Canteen/ITA/S237_3/MandatoryDisclosure.lean#L78), [`Canteen.ITA.MandatoryDisclosure.penalty`](../../Canteen/ITA/S237_3/MandatoryDisclosure.lean#L81), [`Canteen.ITA.MandatoryDisclosure.withoutAbuseTest`](../../Canteen/ITA/S237_3/MandatoryDisclosure.lean#L89), [`Canteen.ITA.MandatoryDisclosure.reportingCorporation`](../../Canteen/ITA/S237_3/MandatoryDisclosure.lean#L93), [`Canteen.ITA.MandatoryDisclosure.uncertainPenalty`](../../Canteen/ITA/S237_3/MandatoryDisclosure.lean#L97), [`Canteen.ITA.MandatoryDisclosure.large_cap`](../../Canteen/ITA/S237_3/MandatoryDisclosure.lean#L107), [`Canteen.ITA.MandatoryDisclosure.diligent`](../../Canteen/ITA/S237_3/MandatoryDisclosure.lean#L111), [`Canteen.ITA.MandatoryDisclosure.advisor_le`](../../Canteen/ITA/S237_3/MandatoryDisclosure.lean#L114), [`Canteen.ITA.MandatoryDisclosure.no_abuse_test`](../../Canteen/ITA/S237_3/MandatoryDisclosure.lean#L118), [`Canteen.ITA.MandatoryDisclosure.uncertain_le`](../../Canteen/ITA/S237_3/MandatoryDisclosure.lean#L125)
 
 ### R70. A corporation's year, to taxable income and tax
 

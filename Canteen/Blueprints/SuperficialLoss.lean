@@ -180,6 +180,7 @@ import Canteen.ITA.S219.BranchTax
 import Canteen.ITA.S15.BackToBackLoans
 import Canteen.ITA.S13.GovernmentAssistance
 import Canteen.ITA.S93.AffiliateShareDisposition
+import Canteen.ITA.S237_3.MandatoryDisclosure
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2087,6 +2088,17 @@ def blueprint : Blueprint where
             ``AffiliateShareDisposition.Election.deduction, ``AffiliateShareDisposition.Election.taxableDividend,
             ``AffiliateShareDisposition.lossAfter, ``AffiliateShareDisposition.split, ``AffiliateShareDisposition.exempt_surplus,
             ``AffiliateShareDisposition.loss_le], uses := ["R173"] },
+        { id := "R182", kind := .law, title := "Mandatory disclosure", citation := "ITA 237.3; 237.4(12)-(14); 237.5"
+          statement := "An avoidance transaction with a contingent fee, confidential protection or contractual protection is " ++
+            "reportable, and a designated one notifiable; failing to report costs a taxpayer $2,000 a week (a large " ++
+            "corporation) or $500, up to the greater of $100,000 or $25,000 and a quarter of the benefit, and an advisor its " ++
+            "fees, $10,000 and $1,000 a day up to $100,000; unreported and unpaid, GAAR applies without the misuse or abuse " ++
+            "test. A large corporation must report uncertain tax treatments, at $2,000 a week up to $100,000 each. Proven: the " ++
+            "large corporation cap, due diligence, the advisor's daily cap, GAAR without abuse, and the uncertain treatment cap."
+          lean := [``MandatoryDisclosure.Hallmarks.reportable, ``MandatoryDisclosure.taxpayerPenalty, ``MandatoryDisclosure.advisorPenalty,
+            ``MandatoryDisclosure.penalty, ``MandatoryDisclosure.withoutAbuseTest, ``MandatoryDisclosure.reportingCorporation,
+            ``MandatoryDisclosure.uncertainPenalty, ``MandatoryDisclosure.large_cap, ``MandatoryDisclosure.diligent,
+            ``MandatoryDisclosure.advisor_le, ``MandatoryDisclosure.no_abuse_test, ``MandatoryDisclosure.uncertain_le], uses := ["R177"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
