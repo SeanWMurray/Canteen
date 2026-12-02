@@ -174,6 +174,7 @@ import Canteen.ITA.S212_3.ForeignAffiliateDumping
 import Canteen.ITA.S91.ForeignAccrualPropertyIncome
 import Canteen.ITA.S126.ForeignTaxCredit
 import Canteen.ITA.S247.TransferPricing
+import Canteen.ITA.S69.InadequateConsideration
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2019,6 +2020,17 @@ def blueprint : Blueprint where
           lean := [``TransferPricing.adjustments, ``TransferPricing.setoffs, ``TransferPricing.netAdjustment, ``TransferPricing.threshold,
             ``TransferPricing.penalty, ``TransferPricing.deemedDividend, ``TransferPricing.withholding, ``TransferPricing.within_threshold,
             ``TransferPricing.penalty_le, ``TransferPricing.undocumented, ``TransferPricing.threshold_le] },
+        { id := "R176", kind := .law, title := "Inadequate consideration", citation := "ITA 69(1), (1.1), (1.2), (4), (5)"
+          statement := "Between persons not at arm's length, a sale below value gives the vendor proceeds at value while the " ++
+            "purchaser keeps its lower cost, and a purchase above value gives the purchaser a cost at value while the vendor " ++
+            "keeps its higher proceeds; gifts and inheritances are at value both ways (a 70(3) right or thing at the " ++
+            "deceased's undeducted cost); a sale subject to an underpriced lease to a related person is at the value without " ++
+            "the lease; and a corporation's property appropriated to a shareholder is disposed of at value. Proven: the " ++
+            "one-sided results below and above value, the price stands at arm's length, gifts match, and on a winding-up the " ++
+            "corporation's proceeds equal the shareholder's cost."
+          lean := [``InadequateConsideration.proceeds, ``InadequateConsideration.cost, ``InadequateConsideration.mismatch,
+            ``InadequateConsideration.appropriation, ``InadequateConsideration.below_value, ``InadequateConsideration.above_value,
+            ``InadequateConsideration.arms_length, ``InadequateConsideration.gift, ``InadequateConsideration.winding_up] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

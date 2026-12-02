@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 215 statements:** 196 proven, 16 encoded, 3 not formalized.
+**Status of the 216 statements:** 197 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -215,16 +215,17 @@ graph TD
   n202["R173 · Foreign accrual property income and foreign affiliate dividends"]:::proven
   n203["R174 · Foreign tax credits"]:::proven
   n204["R175 · Transfer pricing"]:::proven
-  n205["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n206["R87 · The student loan interest credit"]:::proven
-  n207["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n208["R35 · An individual's year, to taxable income and tax"]:::proven
-  n209["R48 · The minimum tax"]:::proven
-  n210["R11 · The principal residence exemption"]:::proven
-  n211["R2 · Cost of the substituted property"]:::proven
-  n212["N1 · Inputs decided by other provisions"]:::notFormalized
-  n213["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n214["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n205["R176 · Inadequate consideration"]:::proven
+  n206["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n207["R87 · The student loan interest credit"]:::proven
+  n208["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n209["R35 · An individual's year, to taxable income and tax"]:::proven
+  n210["R48 · The minimum tax"]:::proven
+  n211["R11 · The principal residence exemption"]:::proven
+  n212["R2 · Cost of the substituted property"]:::proven
+  n213["N1 · Inputs decided by other provisions"]:::notFormalized
+  n214["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n215["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -409,59 +410,59 @@ graph TD
   n173 --> n194
   n77 --> n197
   n198 --> n199
-  n44 --> n205
-  n45 --> n205
-  n57 --> n205
-  n60 --> n205
-  n77 --> n205
-  n78 --> n205
-  n80 --> n205
-  n101 --> n205
-  n102 --> n205
-  n103 --> n205
-  n44 --> n208
-  n45 --> n208
-  n53 --> n208
-  n55 --> n208
-  n56 --> n208
-  n58 --> n208
-  n73 --> n208
-  n74 --> n208
-  n75 --> n208
-  n76 --> n208
-  n81 --> n208
-  n82 --> n208
-  n83 --> n208
-  n84 --> n208
-  n85 --> n208
-  n87 --> n208
-  n88 --> n208
-  n89 --> n208
-  n90 --> n208
-  n91 --> n208
-  n92 --> n208
-  n93 --> n208
-  n94 --> n208
-  n97 --> n208
-  n100 --> n208
-  n206 --> n208
-  n207 --> n208
+  n44 --> n206
+  n45 --> n206
+  n57 --> n206
+  n60 --> n206
+  n77 --> n206
+  n78 --> n206
+  n80 --> n206
+  n101 --> n206
+  n102 --> n206
+  n103 --> n206
+  n44 --> n209
+  n45 --> n209
+  n53 --> n209
+  n55 --> n209
+  n56 --> n209
+  n58 --> n209
+  n73 --> n209
+  n74 --> n209
+  n75 --> n209
+  n76 --> n209
+  n81 --> n209
+  n82 --> n209
+  n83 --> n209
+  n84 --> n209
+  n85 --> n209
+  n87 --> n209
+  n88 --> n209
+  n89 --> n209
+  n90 --> n209
+  n91 --> n209
+  n92 --> n209
+  n93 --> n209
+  n94 --> n209
+  n97 --> n209
+  n100 --> n209
+  n207 --> n209
   n208 --> n209
-  n44 --> n210
-  n50 --> n210
-  n11 --> n211
-  n1 --> n212
-  n5 --> n212
-  n6 --> n212
-  n8 --> n212
-  n37 --> n212
-  n211 --> n212
-  n38 --> n212
-  n30 --> n213
-  n32 --> n214
-  n34 --> n214
-  n39 --> n214
-  n42 --> n214
+  n209 --> n210
+  n44 --> n211
+  n50 --> n211
+  n11 --> n212
+  n1 --> n213
+  n5 --> n213
+  n6 --> n213
+  n8 --> n213
+  n37 --> n213
+  n212 --> n213
+  n38 --> n213
+  n30 --> n214
+  n32 --> n215
+  n34 --> n215
+  n39 --> n215
+  n42 --> n215
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -683,16 +684,17 @@ graph TD
   n202["R173"]:::proven
   n203["R174"]:::proven
   n204["R175"]:::proven
-  n205["R70"]:::proven
-  n206["R87"]:::proven
-  n207["R94"]:::proven
-  n208["R35"]:::proven
-  n209["R48"]:::proven
-  n210["R11"]:::proven
-  n211["R2"]:::proven
-  n212["N1"]:::notFormalized
-  n213["N2"]:::notFormalized
-  n214["N4"]:::notFormalized
+  n205["R176"]:::proven
+  n206["R70"]:::proven
+  n207["R87"]:::proven
+  n208["R94"]:::proven
+  n209["R35"]:::proven
+  n210["R48"]:::proven
+  n211["R11"]:::proven
+  n212["R2"]:::proven
+  n213["N1"]:::notFormalized
+  n214["N2"]:::notFormalized
+  n215["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -957,68 +959,68 @@ graph TD
   n173 --> n194
   n77 --> n197
   n198 -.-> n199
-  n44 --> n205
-  n57 --> n205
-  n45 --> n205
-  n101 --> n205
-  n102 --> n205
-  n103 --> n205
-  n78 --> n205
-  n77 --> n205
-  n80 --> n205
-  n60 -.-> n205
-  n93 --> n208
-  n55 --> n208
-  n94 --> n208
-  n81 --> n208
-  n91 --> n208
-  n84 --> n208
-  n58 --> n208
-  n87 --> n208
-  n97 --> n208
-  n207 --> n208
-  n44 --> n208
-  n73 --> n208
-  n56 --> n208
-  n100 --> n208
-  n92 --> n208
-  n85 --> n208
-  n53 --> n208
-  n45 --> n208
-  n89 --> n208
-  n90 --> n208
-  n206 --> n208
-  n82 --> n208
-  n74 --> n208
-  n83 --> n208
-  n76 --> n208
-  n75 --> n208
-  n88 -.-> n208
+  n44 --> n206
+  n57 --> n206
+  n45 --> n206
+  n101 --> n206
+  n102 --> n206
+  n103 --> n206
+  n78 --> n206
+  n77 --> n206
+  n80 --> n206
+  n60 -.-> n206
+  n93 --> n209
   n55 --> n209
-  n208 --> n209
+  n94 --> n209
   n81 --> n209
   n91 --> n209
   n84 --> n209
   n58 --> n209
   n87 --> n209
+  n97 --> n209
+  n208 --> n209
+  n44 --> n209
   n73 --> n209
-  n45 --> n209
+  n56 --> n209
   n100 --> n209
-  n44 -.-> n210
-  n50 -.-> n210
-  n11 -.-> n211
-  n1 -.-> n212
-  n5 -.-> n212
-  n6 -.-> n212
-  n8 -.-> n212
-  n37 -.-> n212
-  n211 -.-> n212
-  n38 -.-> n212
-  n30 -.-> n213
-  n32 -.-> n214
-  n34 -.-> n214
-  n39 -.-> n214
-  n42 -.-> n214
+  n92 --> n209
+  n85 --> n209
+  n53 --> n209
+  n45 --> n209
+  n89 --> n209
+  n90 --> n209
+  n207 --> n209
+  n82 --> n209
+  n74 --> n209
+  n83 --> n209
+  n76 --> n209
+  n75 --> n209
+  n88 -.-> n209
+  n55 --> n210
+  n209 --> n210
+  n81 --> n210
+  n91 --> n210
+  n84 --> n210
+  n58 --> n210
+  n87 --> n210
+  n73 --> n210
+  n45 --> n210
+  n100 --> n210
+  n44 -.-> n211
+  n50 -.-> n211
+  n11 -.-> n212
+  n1 -.-> n213
+  n5 -.-> n213
+  n6 -.-> n213
+  n8 -.-> n213
+  n37 -.-> n213
+  n212 -.-> n213
+  n38 -.-> n213
+  n30 -.-> n214
+  n32 -.-> n215
+  n34 -.-> n215
+  n39 -.-> n215
+  n42 -.-> n215
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2677,6 +2679,14 @@ Foreign non-business-income tax is credited up to the Canadian tax on the income
 Transactions with non-arm's length non-residents are adjusted to arm's length conditions; the capital (half for non-depreciable property) and income adjustments, less those (and their setoffs) on transactions with documented reasonable efforts, bear a 10% penalty where they exceed the lesser of 10% of gross revenue and $10 million; downward adjustments need the Minister's approval; and the adjustments are a deemed dividend to the non-resident for Part XIII, less amounts repatriated. Proven: within the threshold no penalty, the penalty is at most 10% of the adjustments, undocumented efforts protect nothing, and the threshold is at most $10 million.
 
 **Lean:** [`Canteen.ITA.TransferPricing.adjustments`](../../Canteen/ITA/S247/TransferPricing.lean#L85), [`Canteen.ITA.TransferPricing.setoffs`](../../Canteen/ITA/S247/TransferPricing.lean#L88), [`Canteen.ITA.TransferPricing.netAdjustment`](../../Canteen/ITA/S247/TransferPricing.lean#L96), [`Canteen.ITA.TransferPricing.threshold`](../../Canteen/ITA/S247/TransferPricing.lean#L99), [`Canteen.ITA.TransferPricing.penalty`](../../Canteen/ITA/S247/TransferPricing.lean#L102), [`Canteen.ITA.TransferPricing.deemedDividend`](../../Canteen/ITA/S247/TransferPricing.lean#L105), [`Canteen.ITA.TransferPricing.withholding`](../../Canteen/ITA/S247/TransferPricing.lean#L114), [`Canteen.ITA.TransferPricing.within_threshold`](../../Canteen/ITA/S247/TransferPricing.lean#L129), [`Canteen.ITA.TransferPricing.penalty_le`](../../Canteen/ITA/S247/TransferPricing.lean#L133), [`Canteen.ITA.TransferPricing.undocumented`](../../Canteen/ITA/S247/TransferPricing.lean#L139), [`Canteen.ITA.TransferPricing.threshold_le`](../../Canteen/ITA/S247/TransferPricing.lean#L143)
+
+### R176. Inadequate consideration
+
+**Status:** proven · **Citation:** ITA 69(1), (1.1), (1.2), (4), (5)
+
+Between persons not at arm's length, a sale below value gives the vendor proceeds at value while the purchaser keeps its lower cost, and a purchase above value gives the purchaser a cost at value while the vendor keeps its higher proceeds; gifts and inheritances are at value both ways (a 70(3) right or thing at the deceased's undeducted cost); a sale subject to an underpriced lease to a related person is at the value without the lease; and a corporation's property appropriated to a shareholder is disposed of at value. Proven: the one-sided results below and above value, the price stands at arm's length, gifts match, and on a winding-up the corporation's proceeds equal the shareholder's cost.
+
+**Lean:** [`Canteen.ITA.InadequateConsideration.proceeds`](../../Canteen/ITA/S69/InadequateConsideration.lean#L57), [`Canteen.ITA.InadequateConsideration.cost`](../../Canteen/ITA/S69/InadequateConsideration.lean#L64), [`Canteen.ITA.InadequateConsideration.mismatch`](../../Canteen/ITA/S69/InadequateConsideration.lean#L71), [`Canteen.ITA.InadequateConsideration.appropriation`](../../Canteen/ITA/S69/InadequateConsideration.lean#L78), [`Canteen.ITA.InadequateConsideration.below_value`](../../Canteen/ITA/S69/InadequateConsideration.lean#L94), [`Canteen.ITA.InadequateConsideration.above_value`](../../Canteen/ITA/S69/InadequateConsideration.lean#L101), [`Canteen.ITA.InadequateConsideration.arms_length`](../../Canteen/ITA/S69/InadequateConsideration.lean#L107), [`Canteen.ITA.InadequateConsideration.gift`](../../Canteen/ITA/S69/InadequateConsideration.lean#L112), [`Canteen.ITA.InadequateConsideration.winding_up`](../../Canteen/ITA/S69/InadequateConsideration.lean#L117)
 
 ### R70. A corporation's year, to taxable income and tax
 

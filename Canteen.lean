@@ -203,6 +203,7 @@ import Canteen.ITA.S212_3.ForeignAffiliateDumping
 import Canteen.ITA.S91.ForeignAccrualPropertyIncome
 import Canteen.ITA.S126.ForeignTaxCredit
 import Canteen.ITA.S247.TransferPricing
+import Canteen.ITA.S69.InadequateConsideration
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -451,3 +452,4 @@ import Canteen.Tests.ForeignAffiliateDumping
 import Canteen.Tests.ForeignAccrualPropertyIncome
 import Canteen.Tests.ForeignTaxCredit
 import Canteen.Tests.TransferPricing
+import Canteen.Tests.InadequateConsideration

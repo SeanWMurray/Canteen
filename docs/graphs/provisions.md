@@ -189,8 +189,9 @@ flowchart BT
   v180["95(1), 91, 92(1), 113(1) FAPI and surplus dividends"]:::prov
   v181["126 foreign tax credits"]:::prov
   v182["247 transfer pricing"]:::prov
-  v183["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v184["50(2) bad personal-use debts"]:::prov
+  v183["69(1) inadequate consideration"]:::prov
+  v184["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v185["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -306,13 +307,13 @@ flowchart BT
   v27 --> v171
   v151 --> v172
   v70 --> v175
-  v19 --> v183
-  v20 --> v183
-  v32 --> v183
-  v80 --> v183
-  v71 --> v183
-  v81 --> v183
-  v73 --> v183
-  v35 --> v183
+  v19 --> v184
+  v20 --> v184
+  v32 --> v184
+  v80 --> v184
+  v71 --> v184
+  v81 --> v184
+  v73 --> v184
+  v35 --> v184
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
