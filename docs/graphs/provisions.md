@@ -202,8 +202,9 @@ flowchart BT
   v193["18.4, 12.7 hybrid mismatch arrangements"]:::prov
   v194["79, 79.1 surrenders and seizures"]:::prov
   v195["21 capitalized borrowing costs"]:::prov
-  v196["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v197["50(2) bad personal-use debts"]:::prov
+  v196["87(1.1), (1.2), (4.1)-(4.4) amalgamation deemings"]:::prov
+  v197["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v198["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -321,13 +322,13 @@ flowchart BT
   v70 --> v175
   v180 --> v188
   v184 --> v189
-  v19 --> v196
-  v20 --> v196
-  v32 --> v196
-  v80 --> v196
-  v71 --> v196
-  v81 --> v196
-  v73 --> v196
-  v35 --> v196
+  v19 --> v197
+  v20 --> v197
+  v32 --> v197
+  v80 --> v197
+  v71 --> v197
+  v81 --> v197
+  v73 --> v197
+  v35 --> v197
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

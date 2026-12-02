@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 228 statements:** 209 proven, 16 encoded, 3 not formalized.
+**Status of the 229 statements:** 210 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -228,16 +228,17 @@ graph TD
   n215["R186 · Hybrid mismatch arrangements"]:::proven
   n216["R187 · Property surrendered to and seized by creditors"]:::proven
   n217["R188 · Capitalizing the cost of borrowed money"]:::proven
-  n218["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n219["R87 · The student loan interest credit"]:::proven
-  n220["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n221["R35 · An individual's year, to taxable income and tax"]:::proven
-  n222["R48 · The minimum tax"]:::proven
-  n223["R11 · The principal residence exemption"]:::proven
-  n224["R2 · Cost of the substituted property"]:::proven
-  n225["N1 · Inputs decided by other provisions"]:::notFormalized
-  n226["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n227["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n218["R189 · Amalgamations: uncancelled shares, resource pools, exchanged shares"]:::proven
+  n219["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n220["R87 · The student loan interest credit"]:::proven
+  n221["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n222["R35 · An individual's year, to taxable income and tax"]:::proven
+  n223["R48 · The minimum tax"]:::proven
+  n224["R11 · The principal residence exemption"]:::proven
+  n225["R2 · Cost of the substituted property"]:::proven
+  n226["N1 · Inputs decided by other provisions"]:::notFormalized
+  n227["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n228["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -428,59 +429,61 @@ graph TD
   n202 --> n210
   n206 --> n211
   n202 --> n212
-  n44 --> n218
-  n45 --> n218
-  n57 --> n218
-  n60 --> n218
-  n77 --> n218
-  n78 --> n218
-  n80 --> n218
-  n101 --> n218
-  n102 --> n218
-  n103 --> n218
-  n44 --> n221
-  n45 --> n221
-  n53 --> n221
-  n55 --> n221
-  n56 --> n221
-  n58 --> n221
-  n73 --> n221
-  n74 --> n221
-  n75 --> n221
-  n76 --> n221
-  n81 --> n221
-  n82 --> n221
-  n83 --> n221
-  n84 --> n221
-  n85 --> n221
-  n87 --> n221
-  n88 --> n221
-  n89 --> n221
-  n90 --> n221
-  n91 --> n221
-  n92 --> n221
-  n93 --> n221
-  n94 --> n221
-  n97 --> n221
-  n100 --> n221
-  n219 --> n221
-  n220 --> n221
+  n198 --> n218
+  n199 --> n218
+  n44 --> n219
+  n45 --> n219
+  n57 --> n219
+  n60 --> n219
+  n77 --> n219
+  n78 --> n219
+  n80 --> n219
+  n101 --> n219
+  n102 --> n219
+  n103 --> n219
+  n44 --> n222
+  n45 --> n222
+  n53 --> n222
+  n55 --> n222
+  n56 --> n222
+  n58 --> n222
+  n73 --> n222
+  n74 --> n222
+  n75 --> n222
+  n76 --> n222
+  n81 --> n222
+  n82 --> n222
+  n83 --> n222
+  n84 --> n222
+  n85 --> n222
+  n87 --> n222
+  n88 --> n222
+  n89 --> n222
+  n90 --> n222
+  n91 --> n222
+  n92 --> n222
+  n93 --> n222
+  n94 --> n222
+  n97 --> n222
+  n100 --> n222
+  n220 --> n222
   n221 --> n222
-  n44 --> n223
-  n50 --> n223
-  n11 --> n224
-  n1 --> n225
-  n5 --> n225
-  n6 --> n225
-  n8 --> n225
-  n37 --> n225
-  n224 --> n225
-  n38 --> n225
-  n30 --> n226
-  n32 --> n227
-  n34 --> n227
-  n39 --> n227
-  n42 --> n227
+  n222 --> n223
+  n44 --> n224
+  n50 --> n224
+  n11 --> n225
+  n1 --> n226
+  n5 --> n226
+  n6 --> n226
+  n8 --> n226
+  n37 --> n226
+  n225 --> n226
+  n38 --> n226
+  n30 --> n227
+  n32 --> n228
+  n34 --> n228
+  n39 --> n228
+  n42 --> n228
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -715,16 +718,17 @@ graph TD
   n215["R186"]:::proven
   n216["R187"]:::proven
   n217["R188"]:::proven
-  n218["R70"]:::proven
-  n219["R87"]:::proven
-  n220["R94"]:::proven
-  n221["R35"]:::proven
-  n222["R48"]:::proven
-  n223["R11"]:::proven
-  n224["R2"]:::proven
-  n225["N1"]:::notFormalized
-  n226["N2"]:::notFormalized
-  n227["N4"]:::notFormalized
+  n218["R189"]:::proven
+  n219["R70"]:::proven
+  n220["R87"]:::proven
+  n221["R94"]:::proven
+  n222["R35"]:::proven
+  n223["R48"]:::proven
+  n224["R11"]:::proven
+  n225["R2"]:::proven
+  n226["N1"]:::notFormalized
+  n227["N2"]:::notFormalized
+  n228["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -995,68 +999,70 @@ graph TD
   n202 --> n210
   n206 --> n211
   n202 -.-> n212
-  n44 --> n218
-  n57 --> n218
-  n45 --> n218
-  n101 --> n218
-  n102 --> n218
-  n103 --> n218
-  n78 --> n218
-  n77 --> n218
-  n80 --> n218
-  n60 -.-> n218
-  n93 --> n221
-  n55 --> n221
-  n94 --> n221
-  n81 --> n221
-  n91 --> n221
-  n84 --> n221
-  n58 --> n221
-  n87 --> n221
-  n97 --> n221
-  n220 --> n221
-  n44 --> n221
-  n73 --> n221
-  n56 --> n221
-  n100 --> n221
-  n92 --> n221
-  n85 --> n221
-  n53 --> n221
-  n45 --> n221
-  n89 --> n221
-  n90 --> n221
-  n219 --> n221
-  n82 --> n221
-  n74 --> n221
-  n83 --> n221
-  n76 --> n221
-  n75 --> n221
-  n88 -.-> n221
+  n198 -.-> n218
+  n199 -.-> n218
+  n44 --> n219
+  n57 --> n219
+  n45 --> n219
+  n101 --> n219
+  n102 --> n219
+  n103 --> n219
+  n78 --> n219
+  n77 --> n219
+  n80 --> n219
+  n60 -.-> n219
+  n93 --> n222
   n55 --> n222
-  n221 --> n222
+  n94 --> n222
   n81 --> n222
   n91 --> n222
   n84 --> n222
   n58 --> n222
   n87 --> n222
+  n97 --> n222
+  n221 --> n222
+  n44 --> n222
   n73 --> n222
-  n45 --> n222
+  n56 --> n222
   n100 --> n222
-  n44 -.-> n223
-  n50 -.-> n223
-  n11 -.-> n224
-  n1 -.-> n225
-  n5 -.-> n225
-  n6 -.-> n225
-  n8 -.-> n225
-  n37 -.-> n225
-  n224 -.-> n225
-  n38 -.-> n225
-  n30 -.-> n226
-  n32 -.-> n227
-  n34 -.-> n227
-  n39 -.-> n227
-  n42 -.-> n227
+  n92 --> n222
+  n85 --> n222
+  n53 --> n222
+  n45 --> n222
+  n89 --> n222
+  n90 --> n222
+  n220 --> n222
+  n82 --> n222
+  n74 --> n222
+  n83 --> n222
+  n76 --> n222
+  n75 --> n222
+  n88 -.-> n222
+  n55 --> n223
+  n222 --> n223
+  n81 --> n223
+  n91 --> n223
+  n84 --> n223
+  n58 --> n223
+  n87 --> n223
+  n73 --> n223
+  n45 --> n223
+  n100 --> n223
+  n44 -.-> n224
+  n50 -.-> n224
+  n11 -.-> n225
+  n1 -.-> n226
+  n5 -.-> n226
+  n6 -.-> n226
+  n8 -.-> n226
+  n37 -.-> n226
+  n225 -.-> n226
+  n38 -.-> n226
+  n30 -.-> n227
+  n32 -.-> n228
+  n34 -.-> n228
+  n39 -.-> n228
+  n42 -.-> n228
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2819,6 +2825,14 @@ A debtor surrendering property to a creditor for unpaid debts disposes of it for
 A taxpayer acquiring depreciable property (or incurring resource expenses) with borrowed money may elect to add the interest and financing costs of that year and the 3 before it to the property's cost (or the resource pool) instead of deducting them, and may continue in later years only while each year since has been capitalized in full. Proven: a partial election ends the chain, never more is capitalized than the costs, and capitalized and deducted add up to them.
 
 **Lean:** [`Canteen.ITA.CapitalizedInterest.chain`](../../Canteen/ITA/S21/CapitalizedInterest.lean#L48), [`Canteen.ITA.CapitalizedInterest.Borrowing.counted`](../../Canteen/ITA/S21/CapitalizedInterest.lean#L53), [`Canteen.ITA.CapitalizedInterest.Borrowing.capitalized`](../../Canteen/ITA/S21/CapitalizedInterest.lean#L60), [`Canteen.ITA.CapitalizedInterest.Borrowing.deducted`](../../Canteen/ITA/S21/CapitalizedInterest.lean#L66), [`Canteen.ITA.CapitalizedInterest.chain_le`](../../Canteen/ITA/S21/CapitalizedInterest.lean#L77), [`Canteen.ITA.CapitalizedInterest.broken`](../../Canteen/ITA/S21/CapitalizedInterest.lean#L86), [`Canteen.ITA.CapitalizedInterest.capitalized_le`](../../Canteen/ITA/S21/CapitalizedInterest.lean#L92), [`Canteen.ITA.CapitalizedInterest.split`](../../Canteen/ITA/S21/CapitalizedInterest.lean#L102)
+
+### R189. Amalgamations: uncancelled shares, resource pools, exchanged shares
+
+**Status:** proven · **Citation:** ITA 87(1.1), (1.2), (4.1)-(4.4) · **Uses:** R169, R170
+
+On a vertical or sister merger, shares not cancelled count as shares received, and the resource pools continue as one; a new share issued on the same terms as a predecessor's carries its issue and acquisition dates, grandfathering and Part VI.1 elections; and a flow-through share agreement continues with the new corporation. Proven: kept shares on a vertical merger, pools add up, same terms carry the dates, and different terms lose grandfathering.
+
+**Lean:** [`Canteen.ITA.AmalgamationDeemings.sharesReceived`](../../Canteen/ITA/S87/AmalgamationDeemings.lean#L41), [`Canteen.ITA.AmalgamationDeemings.continuedPool`](../../Canteen/ITA/S87/AmalgamationDeemings.lean#L49), [`Canteen.ITA.AmalgamationDeemings.carry`](../../Canteen/ITA/S87/AmalgamationDeemings.lean#L75), [`Canteen.ITA.AmalgamationDeemings.FlowThrough.continues`](../../Canteen/ITA/S87/AmalgamationDeemings.lean#L94), [`Canteen.ITA.AmalgamationDeemings.vertical_kept`](../../Canteen/ITA/S87/AmalgamationDeemings.lean#L103), [`Canteen.ITA.AmalgamationDeemings.pools_add`](../../Canteen/ITA/S87/AmalgamationDeemings.lean#L106), [`Canteen.ITA.AmalgamationDeemings.same_dates`](../../Canteen/ITA/S87/AmalgamationDeemings.lean#L109), [`Canteen.ITA.AmalgamationDeemings.lose_grandfather`](../../Canteen/ITA/S87/AmalgamationDeemings.lean#L114)
 
 ### R70. A corporation's year, to taxable income and tax
 

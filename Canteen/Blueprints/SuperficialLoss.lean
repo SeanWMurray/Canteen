@@ -187,6 +187,7 @@ import Canteen.ITA.S143_3.ExpenditureLimits
 import Canteen.ITA.S18.HybridMismatch
 import Canteen.ITA.S79.SurrenderSeizure
 import Canteen.ITA.S21.CapitalizedInterest
+import Canteen.ITA.S87.AmalgamationDeemings
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2167,6 +2168,15 @@ def blueprint : Blueprint where
           lean := [``CapitalizedInterest.chain, ``CapitalizedInterest.Borrowing.counted, ``CapitalizedInterest.Borrowing.capitalized,
             ``CapitalizedInterest.Borrowing.deducted, ``CapitalizedInterest.chain_le, ``CapitalizedInterest.broken,
             ``CapitalizedInterest.capitalized_le, ``CapitalizedInterest.split] },
+        { id := "R189", kind := .law, title := "Amalgamations: uncancelled shares, resource pools, exchanged shares", citation := "ITA 87(1.1), (1.2), (4.1)-(4.4)"
+          statement := "On a vertical or sister merger, shares not cancelled count as shares received, and the resource pools " ++
+            "continue as one; a new share issued on the same terms as a predecessor's carries its issue and acquisition " ++
+            "dates, grandfathering and Part VI.1 elections; and a flow-through share agreement continues with the new " ++
+            "corporation. Proven: kept shares on a vertical merger, pools add up, same terms carry the dates, and different " ++
+            "terms lose grandfathering."
+          lean := [``AmalgamationDeemings.sharesReceived, ``AmalgamationDeemings.continuedPool, ``AmalgamationDeemings.carry,
+            ``AmalgamationDeemings.FlowThrough.continues, ``AmalgamationDeemings.vertical_kept, ``AmalgamationDeemings.pools_add,
+            ``AmalgamationDeemings.same_dates, ``AmalgamationDeemings.lose_grandfather], uses := ["R169", "R170"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
