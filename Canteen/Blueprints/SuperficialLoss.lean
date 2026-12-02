@@ -194,6 +194,7 @@ import Canteen.ITA.S87.AmalgamationPools
 import Canteen.ITA.S127.ControlChange
 import Canteen.ITA.S18.InventoryLossSuspension
 import Canteen.ITA.S125.CcpcStatus
+import Canteen.ITA.S13.GoodwillClass
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2237,6 +2238,17 @@ def blueprint : Blueprint where
             "statuses exclude each other, and the election matters only for the pools."
           lean := [``CcpcStatus.votes, ``CcpcStatus.ccpc, ``CcpcStatus.substantive, ``CcpcStatus.foreign_majority, ``CcpcStatus.listed_out,
             ``CcpcStatus.exclusive, ``CcpcStatus.election_pools_only] },
+        { id := "R196", kind := .law, title := "Goodwill and class 14.1", citation := "ITA 13(34)-(39); 20(1)(b)"
+          statement := "Each business has one goodwill property, added to by goodwill acquired and by capital outlays that buy " ++
+            "no property, and reduced (up to its cost) by goodwill disposed of and by capital receipts; former eligible capital " ++
+            "property entered class 14.1 in 2017 at 4/3 of the cumulative eligible capital, with the difference deemed claimed, " ++
+            "and on its disposal a quarter is added back so the never-deductible quarter is not recaptured; incorporation costs " ++
+            "are deductible up to $3,000. Proven: goodwill disposed of and left add up to its cost, the 2017 allocation is within " ++
+            "the class, the add-back is at most a quarter of the proceeds, and the incorporation deduction at most $3,000."
+          lean := [``GoodwillClass.disposedCost, ``GoodwillClass.Outlay.goodwill, ``GoodwillClass.receiptProceeds,
+            ``GoodwillClass.Transition.capitalCost, ``GoodwillClass.Transition.goodwillCost, ``GoodwillClass.Transition.deemedAllowance,
+            ``GoodwillClass.deemedAddition, ``GoodwillClass.goodwillLimit, ``GoodwillClass.incorporation, ``GoodwillClass.goodwill_split,
+            ``GoodwillClass.allocation_within, ``GoodwillClass.quarter, ``GoodwillClass.incorporation_le], uses := ["R96"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
