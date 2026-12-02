@@ -165,6 +165,7 @@ import Canteen.ITA.S69.InadequateConsideration
 import Canteen.ITA.S245.GeneralAntiAvoidance
 import Canteen.ITA.S219.BranchTax
 import Canteen.ITA.S15.BackToBackLoans
+import Canteen.ITA.S13.GovernmentAssistance
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -445,6 +446,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S245.GeneralAntiAvoidance, "245 the general anti-avoidance rule"),
    (`Canteen.ITA.S219.BranchTax, "219 the branch tax"),
    (`Canteen.ITA.S15.BackToBackLoans, "15(2.16)-(2.192), (2.2)-(2.4) back-to-back loans and exceptions"),
+   (`Canteen.ITA.S13.GovernmentAssistance, "13(7.1), (7.2), 12(1)(t) assistance and credits reduce capital cost"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

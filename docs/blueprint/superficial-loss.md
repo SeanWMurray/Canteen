@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 219 statements:** 200 proven, 16 encoded, 3 not formalized.
+**Status of the 220 statements:** 201 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -219,16 +219,17 @@ graph TD
   n206["R177 · The general anti-avoidance rule"]:::proven
   n207["R178 · The branch tax"]:::proven
   n208["R179 · Back-to-back shareholder loans, and the 15(2) exceptions"]:::proven
-  n209["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n210["R87 · The student loan interest credit"]:::proven
-  n211["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n212["R35 · An individual's year, to taxable income and tax"]:::proven
-  n213["R48 · The minimum tax"]:::proven
-  n214["R11 · The principal residence exemption"]:::proven
-  n215["R2 · Cost of the substituted property"]:::proven
-  n216["N1 · Inputs decided by other provisions"]:::notFormalized
-  n217["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n218["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n209["R180 · Assistance and investment tax credits on depreciable property"]:::proven
+  n210["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n211["R87 · The student loan interest credit"]:::proven
+  n212["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n213["R35 · An individual's year, to taxable income and tax"]:::proven
+  n214["R48 · The minimum tax"]:::proven
+  n215["R11 · The principal residence exemption"]:::proven
+  n216["R2 · Cost of the substituted property"]:::proven
+  n217["N1 · Inputs decided by other provisions"]:::notFormalized
+  n218["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n219["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -414,59 +415,61 @@ graph TD
   n77 --> n197
   n198 --> n199
   n79 --> n208
-  n44 --> n209
-  n45 --> n209
-  n57 --> n209
-  n60 --> n209
-  n77 --> n209
-  n78 --> n209
-  n80 --> n209
-  n101 --> n209
-  n102 --> n209
-  n103 --> n209
-  n44 --> n212
-  n45 --> n212
-  n53 --> n212
-  n55 --> n212
-  n56 --> n212
-  n58 --> n212
-  n73 --> n212
-  n74 --> n212
-  n75 --> n212
-  n76 --> n212
-  n81 --> n212
-  n82 --> n212
-  n83 --> n212
-  n84 --> n212
-  n85 --> n212
-  n87 --> n212
-  n88 --> n212
-  n89 --> n212
-  n90 --> n212
-  n91 --> n212
-  n92 --> n212
-  n93 --> n212
-  n94 --> n212
-  n97 --> n212
-  n100 --> n212
-  n210 --> n212
-  n211 --> n212
+  n125 --> n209
+  n195 --> n209
+  n44 --> n210
+  n45 --> n210
+  n57 --> n210
+  n60 --> n210
+  n77 --> n210
+  n78 --> n210
+  n80 --> n210
+  n101 --> n210
+  n102 --> n210
+  n103 --> n210
+  n44 --> n213
+  n45 --> n213
+  n53 --> n213
+  n55 --> n213
+  n56 --> n213
+  n58 --> n213
+  n73 --> n213
+  n74 --> n213
+  n75 --> n213
+  n76 --> n213
+  n81 --> n213
+  n82 --> n213
+  n83 --> n213
+  n84 --> n213
+  n85 --> n213
+  n87 --> n213
+  n88 --> n213
+  n89 --> n213
+  n90 --> n213
+  n91 --> n213
+  n92 --> n213
+  n93 --> n213
+  n94 --> n213
+  n97 --> n213
+  n100 --> n213
+  n211 --> n213
   n212 --> n213
-  n44 --> n214
-  n50 --> n214
-  n11 --> n215
-  n1 --> n216
-  n5 --> n216
-  n6 --> n216
-  n8 --> n216
-  n37 --> n216
-  n215 --> n216
-  n38 --> n216
-  n30 --> n217
-  n32 --> n218
-  n34 --> n218
-  n39 --> n218
-  n42 --> n218
+  n213 --> n214
+  n44 --> n215
+  n50 --> n215
+  n11 --> n216
+  n1 --> n217
+  n5 --> n217
+  n6 --> n217
+  n8 --> n217
+  n37 --> n217
+  n216 --> n217
+  n38 --> n217
+  n30 --> n218
+  n32 --> n219
+  n34 --> n219
+  n39 --> n219
+  n42 --> n219
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -692,16 +695,17 @@ graph TD
   n206["R177"]:::proven
   n207["R178"]:::proven
   n208["R179"]:::proven
-  n209["R70"]:::proven
-  n210["R87"]:::proven
-  n211["R94"]:::proven
-  n212["R35"]:::proven
-  n213["R48"]:::proven
-  n214["R11"]:::proven
-  n215["R2"]:::proven
-  n216["N1"]:::notFormalized
-  n217["N2"]:::notFormalized
-  n218["N4"]:::notFormalized
+  n209["R180"]:::proven
+  n210["R70"]:::proven
+  n211["R87"]:::proven
+  n212["R94"]:::proven
+  n213["R35"]:::proven
+  n214["R48"]:::proven
+  n215["R11"]:::proven
+  n216["R2"]:::proven
+  n217["N1"]:::notFormalized
+  n218["N2"]:::notFormalized
+  n219["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -967,68 +971,70 @@ graph TD
   n77 --> n197
   n198 -.-> n199
   n79 -.-> n208
-  n44 --> n209
-  n57 --> n209
-  n45 --> n209
-  n101 --> n209
-  n102 --> n209
-  n103 --> n209
-  n78 --> n209
-  n77 --> n209
-  n80 --> n209
-  n60 -.-> n209
-  n93 --> n212
-  n55 --> n212
-  n94 --> n212
-  n81 --> n212
-  n91 --> n212
-  n84 --> n212
-  n58 --> n212
-  n87 --> n212
-  n97 --> n212
-  n211 --> n212
-  n44 --> n212
-  n73 --> n212
-  n56 --> n212
-  n100 --> n212
-  n92 --> n212
-  n85 --> n212
-  n53 --> n212
-  n45 --> n212
-  n89 --> n212
-  n90 --> n212
-  n210 --> n212
-  n82 --> n212
-  n74 --> n212
-  n83 --> n212
-  n76 --> n212
-  n75 --> n212
-  n88 -.-> n212
+  n125 -.-> n209
+  n195 -.-> n209
+  n44 --> n210
+  n57 --> n210
+  n45 --> n210
+  n101 --> n210
+  n102 --> n210
+  n103 --> n210
+  n78 --> n210
+  n77 --> n210
+  n80 --> n210
+  n60 -.-> n210
+  n93 --> n213
   n55 --> n213
-  n212 --> n213
+  n94 --> n213
   n81 --> n213
   n91 --> n213
   n84 --> n213
   n58 --> n213
   n87 --> n213
+  n97 --> n213
+  n212 --> n213
+  n44 --> n213
   n73 --> n213
-  n45 --> n213
+  n56 --> n213
   n100 --> n213
-  n44 -.-> n214
-  n50 -.-> n214
-  n11 -.-> n215
-  n1 -.-> n216
-  n5 -.-> n216
-  n6 -.-> n216
-  n8 -.-> n216
-  n37 -.-> n216
-  n215 -.-> n216
-  n38 -.-> n216
-  n30 -.-> n217
-  n32 -.-> n218
-  n34 -.-> n218
-  n39 -.-> n218
-  n42 -.-> n218
+  n92 --> n213
+  n85 --> n213
+  n53 --> n213
+  n45 --> n213
+  n89 --> n213
+  n90 --> n213
+  n211 --> n213
+  n82 --> n213
+  n74 --> n213
+  n83 --> n213
+  n76 --> n213
+  n75 --> n213
+  n88 -.-> n213
+  n55 --> n214
+  n213 --> n214
+  n81 --> n214
+  n91 --> n214
+  n84 --> n214
+  n58 --> n214
+  n87 --> n214
+  n73 --> n214
+  n45 --> n214
+  n100 --> n214
+  n44 -.-> n215
+  n50 -.-> n215
+  n11 -.-> n216
+  n1 -.-> n217
+  n5 -.-> n217
+  n6 -.-> n217
+  n8 -.-> n217
+  n37 -.-> n217
+  n216 -.-> n217
+  n38 -.-> n217
+  n30 -.-> n218
+  n32 -.-> n219
+  n34 -.-> n219
+  n39 -.-> n219
+  n42 -.-> n219
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2719,6 +2725,14 @@ A non-resident corporation pays 25% (or a treaty rate, after any treaty exemptio
 A shareholder debt funded through an intermediary by an ultimate funder (one whose own loan would be caught) is deemed a loan from it, in proportion to its funding of the lesser of the debt and the total funding, less what was already deemed; when the debt or funding falls, the excess is deemed repaid. 15(2) does not apply between non-residents, to ordinary-course debts and loans of a genuine lending business, or to employee loans made because of employment, with bona fide repayment terms. Proven: the share is within the debt, a funder never has a deemed loan and repayment at once, the net deemed loans cover its share, and the non-resident exception.
 
 **Lean:** [`Canteen.ITA.BackToBackLoans.applies`](../../Canteen/ITA/S15/BackToBackLoans.lean#L88), [`Canteen.ITA.BackToBackLoans.position`](../../Canteen/ITA/S15/BackToBackLoans.lean#L97), [`Canteen.ITA.BackToBackLoans.deemedLoan`](../../Canteen/ITA/S15/BackToBackLoans.lean#L103), [`Canteen.ITA.BackToBackLoans.deemedRepayment`](../../Canteen/ITA/S15/BackToBackLoans.lean#L106), [`Canteen.ITA.BackToBackLoans.Exception.applies`](../../Canteen/ITA/S15/BackToBackLoans.lean#L60), [`Canteen.ITA.BackToBackLoans.a_le`](../../Canteen/ITA/S15/BackToBackLoans.lean#L118), [`Canteen.ITA.BackToBackLoans.position_le`](../../Canteen/ITA/S15/BackToBackLoans.lean#L121), [`Canteen.ITA.BackToBackLoans.not_both`](../../Canteen/ITA/S15/BackToBackLoans.lean#L130), [`Canteen.ITA.BackToBackLoans.covered`](../../Canteen/ITA/S15/BackToBackLoans.lean#L136), [`Canteen.ITA.BackToBackLoans.non_residents`](../../Canteen/ITA/S15/BackToBackLoans.lean#L140)
+
+### R180. Assistance and investment tax credits on depreciable property
+
+**Status:** proven · **Citation:** ITA 13(7.1), (7.2); 12(1)(t) · **Uses:** R96, R166
+
+Government assistance and section 80 reductions reduce a depreciable property's capital cost (repayments restore it); an investment tax credit claimed on it does so only from the following year, and a credit that reduces no cost, pool or balance is income instead. Proven: the cost never exceeds cost plus repayments, the credit waits a year, repaying all the assistance restores the cost, and a credit that reduced a cost is never also income.
+
+**Lean:** [`Canteen.ITA.GovernmentAssistance.Property.cost`](../../Canteen/ITA/S13/GovernmentAssistance.lean#L43), [`Canteen.ITA.GovernmentAssistance.partnershipShare`](../../Canteen/ITA/S13/GovernmentAssistance.lean#L47), [`Canteen.ITA.GovernmentAssistance.creditInclusion`](../../Canteen/ITA/S13/GovernmentAssistance.lean#L51), [`Canteen.ITA.GovernmentAssistance.cost_le`](../../Canteen/ITA/S13/GovernmentAssistance.lean#L65), [`Canteen.ITA.GovernmentAssistance.credit_waits`](../../Canteen/ITA/S13/GovernmentAssistance.lean#L68), [`Canteen.ITA.GovernmentAssistance.repaid_restores`](../../Canteen/ITA/S13/GovernmentAssistance.lean#L73), [`Canteen.ITA.GovernmentAssistance.no_double`](../../Canteen/ITA/S13/GovernmentAssistance.lean#L78)
 
 ### R70. A corporation's year, to taxable income and tax
 

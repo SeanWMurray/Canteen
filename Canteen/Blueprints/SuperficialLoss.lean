@@ -178,6 +178,7 @@ import Canteen.ITA.S69.InadequateConsideration
 import Canteen.ITA.S245.GeneralAntiAvoidance
 import Canteen.ITA.S219.BranchTax
 import Canteen.ITA.S15.BackToBackLoans
+import Canteen.ITA.S13.GovernmentAssistance
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2064,6 +2065,15 @@ def blueprint : Blueprint where
           lean := [``BackToBackLoans.applies, ``BackToBackLoans.position, ``BackToBackLoans.deemedLoan, ``BackToBackLoans.deemedRepayment,
             ``BackToBackLoans.Exception.applies, ``BackToBackLoans.a_le, ``BackToBackLoans.position_le, ``BackToBackLoans.not_both,
             ``BackToBackLoans.covered, ``BackToBackLoans.non_residents], uses := ["R46"] },
+        { id := "R180", kind := .law, title := "Assistance and investment tax credits on depreciable property", citation := "ITA 13(7.1), (7.2); 12(1)(t)"
+          statement := "Government assistance and section 80 reductions reduce a depreciable property's capital cost (repayments " ++
+            "restore it); an investment tax credit claimed on it does so only from the following year, and a credit that " ++
+            "reduces no cost, pool or balance is income instead. Proven: the cost never exceeds cost plus repayments, the " ++
+            "credit waits a year, repaying all the assistance restores the cost, and a credit that reduced a cost is never " ++
+            "also income."
+          lean := [``GovernmentAssistance.Property.cost, ``GovernmentAssistance.partnershipShare, ``GovernmentAssistance.creditInclusion,
+            ``GovernmentAssistance.cost_le, ``GovernmentAssistance.credit_waits, ``GovernmentAssistance.repaid_restores,
+            ``GovernmentAssistance.no_double], uses := ["R96", "R166"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
