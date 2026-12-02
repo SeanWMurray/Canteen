@@ -182,6 +182,7 @@ import Canteen.ITA.S13.GovernmentAssistance
 import Canteen.ITA.S93.AffiliateShareDisposition
 import Canteen.ITA.S237_3.MandatoryDisclosure
 import Canteen.ITA.S95.AffiliateIncomeCharacter
+import Canteen.ITA.S85_1.ShareForShare
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2111,6 +2112,17 @@ def blueprint : Blueprint where
             ``AffiliateIncomeCharacter.Item.passive, ``AffiliateIncomeCharacter.active, ``AffiliateIncomeCharacter.passive,
             ``AffiliateIncomeCharacter.split, ``AffiliateIncomeCharacter.six_employees, ``AffiliateIncomeCharacter.five_employees,
             ``AffiliateIncomeCharacter.recharacterized], uses := ["R173"] },
+        { id := "R184", kind := .law, title := "Share-for-share exchanges", citation := "ITA 85.1(1)-(4)"
+          statement := "A vendor exchanging shares of a taxable Canadian corporation solely for treasury shares of a Canadian " ++
+            "corporation it deals with at arm's length, and does not control after, rolls over at its adjusted cost base " ++
+            "unless it reports the gain; the purchaser's cost is the lesser of value and paid-up capital, and its new paid-up " ++
+            "capital is ground to the exchanged shares'. Foreign affiliate shares transferred to another affiliate roll over " ++
+            "at cost less any boot. Proven: the rollover leaves no gain and carries the cost, the purchaser's cost is within " ++
+            "the paid-up capital, the paid-up capital after the grind is within the exchanged shares', and control excludes it."
+          lean := [``ShareForShare.Exchange.applies, ``ShareForShare.Exchange.proceeds, ``ShareForShare.Exchange.purchaserCost,
+            ``ShareForShare.Exchange.pucGrind, ``ShareForShare.Exchange.classGrind, ``ShareForShare.AffiliateTransfer.shareCost,
+            ``ShareForShare.AffiliateTransfer.proceeds, ``ShareForShare.no_gain, ``ShareForShare.purchaser_le_puc,
+            ``ShareForShare.puc_after, ``ShareForShare.control_excluded] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

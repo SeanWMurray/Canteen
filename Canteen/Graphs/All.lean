@@ -169,6 +169,7 @@ import Canteen.ITA.S13.GovernmentAssistance
 import Canteen.ITA.S93.AffiliateShareDisposition
 import Canteen.ITA.S237_3.MandatoryDisclosure
 import Canteen.ITA.S95.AffiliateIncomeCharacter
+import Canteen.ITA.S85_1.ShareForShare
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -453,6 +454,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S93.AffiliateShareDisposition, "93(1), (2.01) foreign affiliate share dispositions"),
    (`Canteen.ITA.S237_3.MandatoryDisclosure, "237.3, 237.4, 237.5 mandatory disclosure"),
    (`Canteen.ITA.S95.AffiliateIncomeCharacter, "95(1), 95(2)(a) active and passive affiliate income"),
+   (`Canteen.ITA.S85_1.ShareForShare, "85.1 share-for-share exchanges"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
