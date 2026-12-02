@@ -27,7 +27,7 @@ adjusted cost base plus the gift portion and the old shares' value, (d) any capi
 loss denied, shared by value.
 
 Whether a merger meets 87(1)(a) to (c) is a fact. Proportions are rounded down to the cent. 87(2)(b), (d), (g), (z.1), (aa), 87(2.1), (2.11) and (11) are in `AmalgamationContinuity`. 87(3), (3.1), (5) to (7) and (9) are in `AmalgamationShares`. Not encoded:
-the rest of 87(2), and (8.3) to (8.5); (8) to (8.2) and (10) are in `ForeignMerger`; 87(1.1), (1.2) and (4.1) to (4.4) are in `AmalgamationDeemings`.
+the rest of 87(2) (continuations without amounts of their own; (h), (i), (l), (m), (v) and (z) are in `AmalgamationPools`), and (8.3) to (8.5); (8) to (8.2) and (10) are in `ForeignMerger`; 87(1.1), (1.2) and (4.1) to (4.4) are in `AmalgamationDeemings`.
 -/
 
 namespace Canteen.ITA.Amalgamation87

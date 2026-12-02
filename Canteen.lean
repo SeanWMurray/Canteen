@@ -219,6 +219,7 @@ import Canteen.ITA.S21.CapitalizedInterest
 import Canteen.ITA.S87.AmalgamationDeemings
 import Canteen.ITA.S88.WindingUpContinuity
 import Canteen.ITA.S87.ForeignMerger
+import Canteen.ITA.S87.AmalgamationPools
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -483,3 +484,4 @@ import Canteen.Tests.CapitalizedInterest
 import Canteen.Tests.AmalgamationDeemings
 import Canteen.Tests.WindingUpContinuity
 import Canteen.Tests.ForeignMerger
+import Canteen.Tests.AmalgamationPools

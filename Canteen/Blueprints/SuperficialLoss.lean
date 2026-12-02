@@ -190,6 +190,7 @@ import Canteen.ITA.S21.CapitalizedInterest
 import Canteen.ITA.S87.AmalgamationDeemings
 import Canteen.ITA.S88.WindingUpContinuity
 import Canteen.ITA.S87.ForeignMerger
+import Canteen.ITA.S87.AmalgamationPools
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2199,6 +2200,14 @@ def blueprint : Blueprint where
           lean := [``ForeignMerger.Merger.foreign, ``ForeignMerger.rolls, ``ForeignMerger.proceeds, ``ForeignMerger.gain,
             ``ForeignMerger.newCost, ``ForeignMerger.deemedListed, ``ForeignMerger.no_gain, ``ForeignMerger.elect_out,
             ``ForeignMerger.needs_property] },
+        { id := "R192", kind := .law, title := "Reserves, pools and carryforwards on an amalgamation", citation := "ITA 87(2)(h), (i), (l), (m), (v), (z)"
+          statement := "An amalgamated corporation takes over its predecessors' receivables and doubtful debt and instalment " ++
+            "reserves, capital gains reserves (brought into income and claimable again), SR&ED pools, unused gifts and unused " ++
+            "foreign tax credits. Proven: the balances add the predecessors', the new reserve never exceeds theirs, and every " ++
+            "carryforward year is kept."
+          lean := [``AmalgamationPools.total, ``AmalgamationPools.reservesIncluded, ``AmalgamationPools.scientificPool,
+            ``AmalgamationPools.capitalGainsReserve, ``AmalgamationPools.gifts, ``AmalgamationPools.foreignTaxCredits,
+            ``AmalgamationPools.total_append, ``AmalgamationPools.reserve_le, ``AmalgamationPools.gifts_kept], uses := ["R166", "R174"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

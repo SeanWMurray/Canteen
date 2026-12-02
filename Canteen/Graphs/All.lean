@@ -177,6 +177,7 @@ import Canteen.ITA.S21.CapitalizedInterest
 import Canteen.ITA.S87.AmalgamationDeemings
 import Canteen.ITA.S88.WindingUpContinuity
 import Canteen.ITA.S87.ForeignMerger
+import Canteen.ITA.S87.AmalgamationPools
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -469,6 +470,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S87.AmalgamationDeemings, "87(1.1), (1.2), (4.1)-(4.4) amalgamation deemings"),
    (`Canteen.ITA.S88.WindingUpContinuity, "88(1)(e.1)-(f) winding-up continuity"),
    (`Canteen.ITA.S87.ForeignMerger, "87(8)-(8.2), (10) foreign mergers"),
+   (`Canteen.ITA.S87.AmalgamationPools, "87(2)(h), (i), (l), (m), (v), (z) amalgamation pools"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 231 statements:** 212 proven, 16 encoded, 3 not formalized.
+**Status of the 232 statements:** 213 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -231,16 +231,17 @@ graph TD
   n218["R189 · Amalgamations: uncancelled shares, resource pools, exchanged shares"]:::proven
   n219["R190 · What a parent inherits on a winding-up"]:::proven
   n220["R191 · Foreign mergers, and new shares deemed listed"]:::proven
-  n221["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n222["R87 · The student loan interest credit"]:::proven
-  n223["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n224["R35 · An individual's year, to taxable income and tax"]:::proven
-  n225["R48 · The minimum tax"]:::proven
-  n226["R11 · The principal residence exemption"]:::proven
-  n227["R2 · Cost of the substituted property"]:::proven
-  n228["N1 · Inputs decided by other provisions"]:::notFormalized
-  n229["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n230["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n221["R192 · Reserves, pools and carryforwards on an amalgamation"]:::proven
+  n222["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n223["R87 · The student loan interest credit"]:::proven
+  n224["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n225["R35 · An individual's year, to taxable income and tax"]:::proven
+  n226["R48 · The minimum tax"]:::proven
+  n227["R11 · The principal residence exemption"]:::proven
+  n228["R2 · Cost of the substituted property"]:::proven
+  n229["N1 · Inputs decided by other provisions"]:::notFormalized
+  n230["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n231["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -434,59 +435,61 @@ graph TD
   n198 --> n218
   n199 --> n218
   n66 --> n219
-  n44 --> n221
-  n45 --> n221
-  n57 --> n221
-  n60 --> n221
-  n77 --> n221
-  n78 --> n221
-  n80 --> n221
-  n101 --> n221
-  n102 --> n221
-  n103 --> n221
-  n44 --> n224
-  n45 --> n224
-  n53 --> n224
-  n55 --> n224
-  n56 --> n224
-  n58 --> n224
-  n73 --> n224
-  n74 --> n224
-  n75 --> n224
-  n76 --> n224
-  n81 --> n224
-  n82 --> n224
-  n83 --> n224
-  n84 --> n224
-  n85 --> n224
-  n87 --> n224
-  n88 --> n224
-  n89 --> n224
-  n90 --> n224
-  n91 --> n224
-  n92 --> n224
-  n93 --> n224
-  n94 --> n224
-  n97 --> n224
-  n100 --> n224
-  n222 --> n224
-  n223 --> n224
+  n195 --> n221
+  n203 --> n221
+  n44 --> n222
+  n45 --> n222
+  n57 --> n222
+  n60 --> n222
+  n77 --> n222
+  n78 --> n222
+  n80 --> n222
+  n101 --> n222
+  n102 --> n222
+  n103 --> n222
+  n44 --> n225
+  n45 --> n225
+  n53 --> n225
+  n55 --> n225
+  n56 --> n225
+  n58 --> n225
+  n73 --> n225
+  n74 --> n225
+  n75 --> n225
+  n76 --> n225
+  n81 --> n225
+  n82 --> n225
+  n83 --> n225
+  n84 --> n225
+  n85 --> n225
+  n87 --> n225
+  n88 --> n225
+  n89 --> n225
+  n90 --> n225
+  n91 --> n225
+  n92 --> n225
+  n93 --> n225
+  n94 --> n225
+  n97 --> n225
+  n100 --> n225
+  n223 --> n225
   n224 --> n225
-  n44 --> n226
-  n50 --> n226
-  n11 --> n227
-  n1 --> n228
-  n5 --> n228
-  n6 --> n228
-  n8 --> n228
-  n37 --> n228
-  n227 --> n228
-  n38 --> n228
-  n30 --> n229
-  n32 --> n230
-  n34 --> n230
-  n39 --> n230
-  n42 --> n230
+  n225 --> n226
+  n44 --> n227
+  n50 --> n227
+  n11 --> n228
+  n1 --> n229
+  n5 --> n229
+  n6 --> n229
+  n8 --> n229
+  n37 --> n229
+  n228 --> n229
+  n38 --> n229
+  n30 --> n230
+  n32 --> n231
+  n34 --> n231
+  n39 --> n231
+  n42 --> n231
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -724,16 +727,17 @@ graph TD
   n218["R189"]:::proven
   n219["R190"]:::proven
   n220["R191"]:::proven
-  n221["R70"]:::proven
-  n222["R87"]:::proven
-  n223["R94"]:::proven
-  n224["R35"]:::proven
-  n225["R48"]:::proven
-  n226["R11"]:::proven
-  n227["R2"]:::proven
-  n228["N1"]:::notFormalized
-  n229["N2"]:::notFormalized
-  n230["N4"]:::notFormalized
+  n221["R192"]:::proven
+  n222["R70"]:::proven
+  n223["R87"]:::proven
+  n224["R94"]:::proven
+  n225["R35"]:::proven
+  n226["R48"]:::proven
+  n227["R11"]:::proven
+  n228["R2"]:::proven
+  n229["N1"]:::notFormalized
+  n230["N2"]:::notFormalized
+  n231["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1007,68 +1011,70 @@ graph TD
   n198 -.-> n218
   n199 -.-> n218
   n66 -.-> n219
-  n44 --> n221
-  n57 --> n221
-  n45 --> n221
-  n101 --> n221
-  n102 --> n221
-  n103 --> n221
-  n78 --> n221
-  n77 --> n221
-  n80 --> n221
-  n60 -.-> n221
-  n93 --> n224
-  n55 --> n224
-  n94 --> n224
-  n81 --> n224
-  n91 --> n224
-  n84 --> n224
-  n58 --> n224
-  n87 --> n224
-  n97 --> n224
-  n223 --> n224
-  n44 --> n224
-  n73 --> n224
-  n56 --> n224
-  n100 --> n224
-  n92 --> n224
-  n85 --> n224
-  n53 --> n224
-  n45 --> n224
-  n89 --> n224
-  n90 --> n224
-  n222 --> n224
-  n82 --> n224
-  n74 --> n224
-  n83 --> n224
-  n76 --> n224
-  n75 --> n224
-  n88 -.-> n224
+  n195 -.-> n221
+  n203 -.-> n221
+  n44 --> n222
+  n57 --> n222
+  n45 --> n222
+  n101 --> n222
+  n102 --> n222
+  n103 --> n222
+  n78 --> n222
+  n77 --> n222
+  n80 --> n222
+  n60 -.-> n222
+  n93 --> n225
   n55 --> n225
-  n224 --> n225
+  n94 --> n225
   n81 --> n225
   n91 --> n225
   n84 --> n225
   n58 --> n225
   n87 --> n225
+  n97 --> n225
+  n224 --> n225
+  n44 --> n225
   n73 --> n225
-  n45 --> n225
+  n56 --> n225
   n100 --> n225
-  n44 -.-> n226
-  n50 -.-> n226
-  n11 -.-> n227
-  n1 -.-> n228
-  n5 -.-> n228
-  n6 -.-> n228
-  n8 -.-> n228
-  n37 -.-> n228
-  n227 -.-> n228
-  n38 -.-> n228
-  n30 -.-> n229
-  n32 -.-> n230
-  n34 -.-> n230
-  n39 -.-> n230
-  n42 -.-> n230
+  n92 --> n225
+  n85 --> n225
+  n53 --> n225
+  n45 --> n225
+  n89 --> n225
+  n90 --> n225
+  n223 --> n225
+  n82 --> n225
+  n74 --> n225
+  n83 --> n225
+  n76 --> n225
+  n75 --> n225
+  n88 -.-> n225
+  n55 --> n226
+  n225 --> n226
+  n81 --> n226
+  n91 --> n226
+  n84 --> n226
+  n58 --> n226
+  n87 --> n226
+  n73 --> n226
+  n45 --> n226
+  n100 --> n226
+  n44 -.-> n227
+  n50 -.-> n227
+  n11 -.-> n228
+  n1 -.-> n229
+  n5 -.-> n229
+  n6 -.-> n229
+  n8 -.-> n229
+  n37 -.-> n229
+  n228 -.-> n229
+  n38 -.-> n229
+  n30 -.-> n230
+  n32 -.-> n231
+  n34 -.-> n231
+  n39 -.-> n231
+  n42 -.-> n231
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2855,6 +2861,14 @@ On a winding-up under 88(1), the subsidiary's reserves are claimed in its last y
 When non-resident corporations merge so that substantially all their property, liabilities and shares pass to the new (or parent) corporation, a Canadian shareholder receiving only shares rolls over at its adjusted cost base unless it elects out; and a listed share exchanged on a public amalgamation and redeemed within 60 days stays listed until then. Proven: the rollover leaves no gain and carries the cost, electing out taxes the value, and without substantially all the property there is no foreign merger.
 
 **Lean:** [`Canteen.ITA.ForeignMerger.Merger.foreign`](../../Canteen/ITA/S87/ForeignMerger.lean#L38), [`Canteen.ITA.ForeignMerger.rolls`](../../Canteen/ITA/S87/ForeignMerger.lean#L52), [`Canteen.ITA.ForeignMerger.proceeds`](../../Canteen/ITA/S87/ForeignMerger.lean#L55), [`Canteen.ITA.ForeignMerger.gain`](../../Canteen/ITA/S87/ForeignMerger.lean#L58), [`Canteen.ITA.ForeignMerger.newCost`](../../Canteen/ITA/S87/ForeignMerger.lean#L61), [`Canteen.ITA.ForeignMerger.deemedListed`](../../Canteen/ITA/S87/ForeignMerger.lean#L64), [`Canteen.ITA.ForeignMerger.no_gain`](../../Canteen/ITA/S87/ForeignMerger.lean#L79), [`Canteen.ITA.ForeignMerger.elect_out`](../../Canteen/ITA/S87/ForeignMerger.lean#L83), [`Canteen.ITA.ForeignMerger.needs_property`](../../Canteen/ITA/S87/ForeignMerger.lean#L87)
+
+### R192. Reserves, pools and carryforwards on an amalgamation
+
+**Status:** proven · **Citation:** ITA 87(2)(h), (i), (l), (m), (v), (z) · **Uses:** R166, R174
+
+An amalgamated corporation takes over its predecessors' receivables and doubtful debt and instalment reserves, capital gains reserves (brought into income and claimable again), SR&ED pools, unused gifts and unused foreign tax credits. Proven: the balances add the predecessors', the new reserve never exceeds theirs, and every carryforward year is kept.
+
+**Lean:** [`Canteen.ITA.AmalgamationPools.total`](../../Canteen/ITA/S87/AmalgamationPools.lean#L38), [`Canteen.ITA.AmalgamationPools.reservesIncluded`](../../Canteen/ITA/S87/AmalgamationPools.lean#L41), [`Canteen.ITA.AmalgamationPools.scientificPool`](../../Canteen/ITA/S87/AmalgamationPools.lean#L46), [`Canteen.ITA.AmalgamationPools.capitalGainsReserve`](../../Canteen/ITA/S87/AmalgamationPools.lean#L53), [`Canteen.ITA.AmalgamationPools.gifts`](../../Canteen/ITA/S87/AmalgamationPools.lean#L49), [`Canteen.ITA.AmalgamationPools.foreignTaxCredits`](../../Canteen/ITA/S87/AmalgamationPools.lean#L51), [`Canteen.ITA.AmalgamationPools.total_append`](../../Canteen/ITA/S87/AmalgamationPools.lean#L66), [`Canteen.ITA.AmalgamationPools.reserve_le`](../../Canteen/ITA/S87/AmalgamationPools.lean#L70), [`Canteen.ITA.AmalgamationPools.gifts_kept`](../../Canteen/ITA/S87/AmalgamationPools.lean#L74)
 
 ### R70. A corporation's year, to taxable income and tax
 
