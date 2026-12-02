@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 214 statements:** 195 proven, 16 encoded, 3 not formalized.
+**Status of the 215 statements:** 196 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -214,16 +214,17 @@ graph TD
   n201["R172 · Foreign affiliate dumping"]:::proven
   n202["R173 · Foreign accrual property income and foreign affiliate dividends"]:::proven
   n203["R174 · Foreign tax credits"]:::proven
-  n204["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n205["R87 · The student loan interest credit"]:::proven
-  n206["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n207["R35 · An individual's year, to taxable income and tax"]:::proven
-  n208["R48 · The minimum tax"]:::proven
-  n209["R11 · The principal residence exemption"]:::proven
-  n210["R2 · Cost of the substituted property"]:::proven
-  n211["N1 · Inputs decided by other provisions"]:::notFormalized
-  n212["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n213["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n204["R175 · Transfer pricing"]:::proven
+  n205["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n206["R87 · The student loan interest credit"]:::proven
+  n207["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n208["R35 · An individual's year, to taxable income and tax"]:::proven
+  n209["R48 · The minimum tax"]:::proven
+  n210["R11 · The principal residence exemption"]:::proven
+  n211["R2 · Cost of the substituted property"]:::proven
+  n212["N1 · Inputs decided by other provisions"]:::notFormalized
+  n213["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n214["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -408,59 +409,59 @@ graph TD
   n173 --> n194
   n77 --> n197
   n198 --> n199
-  n44 --> n204
-  n45 --> n204
-  n57 --> n204
-  n60 --> n204
-  n77 --> n204
-  n78 --> n204
-  n80 --> n204
-  n101 --> n204
-  n102 --> n204
-  n103 --> n204
-  n44 --> n207
-  n45 --> n207
-  n53 --> n207
-  n55 --> n207
-  n56 --> n207
-  n58 --> n207
-  n73 --> n207
-  n74 --> n207
-  n75 --> n207
-  n76 --> n207
-  n81 --> n207
-  n82 --> n207
-  n83 --> n207
-  n84 --> n207
-  n85 --> n207
-  n87 --> n207
-  n88 --> n207
-  n89 --> n207
-  n90 --> n207
-  n91 --> n207
-  n92 --> n207
-  n93 --> n207
-  n94 --> n207
-  n97 --> n207
-  n100 --> n207
-  n205 --> n207
-  n206 --> n207
+  n44 --> n205
+  n45 --> n205
+  n57 --> n205
+  n60 --> n205
+  n77 --> n205
+  n78 --> n205
+  n80 --> n205
+  n101 --> n205
+  n102 --> n205
+  n103 --> n205
+  n44 --> n208
+  n45 --> n208
+  n53 --> n208
+  n55 --> n208
+  n56 --> n208
+  n58 --> n208
+  n73 --> n208
+  n74 --> n208
+  n75 --> n208
+  n76 --> n208
+  n81 --> n208
+  n82 --> n208
+  n83 --> n208
+  n84 --> n208
+  n85 --> n208
+  n87 --> n208
+  n88 --> n208
+  n89 --> n208
+  n90 --> n208
+  n91 --> n208
+  n92 --> n208
+  n93 --> n208
+  n94 --> n208
+  n97 --> n208
+  n100 --> n208
+  n206 --> n208
   n207 --> n208
-  n44 --> n209
-  n50 --> n209
-  n11 --> n210
-  n1 --> n211
-  n5 --> n211
-  n6 --> n211
-  n8 --> n211
-  n37 --> n211
-  n210 --> n211
-  n38 --> n211
-  n30 --> n212
-  n32 --> n213
-  n34 --> n213
-  n39 --> n213
-  n42 --> n213
+  n208 --> n209
+  n44 --> n210
+  n50 --> n210
+  n11 --> n211
+  n1 --> n212
+  n5 --> n212
+  n6 --> n212
+  n8 --> n212
+  n37 --> n212
+  n211 --> n212
+  n38 --> n212
+  n30 --> n213
+  n32 --> n214
+  n34 --> n214
+  n39 --> n214
+  n42 --> n214
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -681,16 +682,17 @@ graph TD
   n201["R172"]:::proven
   n202["R173"]:::proven
   n203["R174"]:::proven
-  n204["R70"]:::proven
-  n205["R87"]:::proven
-  n206["R94"]:::proven
-  n207["R35"]:::proven
-  n208["R48"]:::proven
-  n209["R11"]:::proven
-  n210["R2"]:::proven
-  n211["N1"]:::notFormalized
-  n212["N2"]:::notFormalized
-  n213["N4"]:::notFormalized
+  n204["R175"]:::proven
+  n205["R70"]:::proven
+  n206["R87"]:::proven
+  n207["R94"]:::proven
+  n208["R35"]:::proven
+  n209["R48"]:::proven
+  n210["R11"]:::proven
+  n211["R2"]:::proven
+  n212["N1"]:::notFormalized
+  n213["N2"]:::notFormalized
+  n214["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -955,68 +957,68 @@ graph TD
   n173 --> n194
   n77 --> n197
   n198 -.-> n199
-  n44 --> n204
-  n57 --> n204
-  n45 --> n204
-  n101 --> n204
-  n102 --> n204
-  n103 --> n204
-  n78 --> n204
-  n77 --> n204
-  n80 --> n204
-  n60 -.-> n204
-  n93 --> n207
-  n55 --> n207
-  n94 --> n207
-  n81 --> n207
-  n91 --> n207
-  n84 --> n207
-  n58 --> n207
-  n87 --> n207
-  n97 --> n207
-  n206 --> n207
-  n44 --> n207
-  n73 --> n207
-  n56 --> n207
-  n100 --> n207
-  n92 --> n207
-  n85 --> n207
-  n53 --> n207
-  n45 --> n207
-  n89 --> n207
-  n90 --> n207
-  n205 --> n207
-  n82 --> n207
-  n74 --> n207
-  n83 --> n207
-  n76 --> n207
-  n75 --> n207
-  n88 -.-> n207
+  n44 --> n205
+  n57 --> n205
+  n45 --> n205
+  n101 --> n205
+  n102 --> n205
+  n103 --> n205
+  n78 --> n205
+  n77 --> n205
+  n80 --> n205
+  n60 -.-> n205
+  n93 --> n208
   n55 --> n208
-  n207 --> n208
+  n94 --> n208
   n81 --> n208
   n91 --> n208
   n84 --> n208
   n58 --> n208
   n87 --> n208
+  n97 --> n208
+  n207 --> n208
+  n44 --> n208
   n73 --> n208
-  n45 --> n208
+  n56 --> n208
   n100 --> n208
-  n44 -.-> n209
-  n50 -.-> n209
-  n11 -.-> n210
-  n1 -.-> n211
-  n5 -.-> n211
-  n6 -.-> n211
-  n8 -.-> n211
-  n37 -.-> n211
-  n210 -.-> n211
-  n38 -.-> n211
-  n30 -.-> n212
-  n32 -.-> n213
-  n34 -.-> n213
-  n39 -.-> n213
-  n42 -.-> n213
+  n92 --> n208
+  n85 --> n208
+  n53 --> n208
+  n45 --> n208
+  n89 --> n208
+  n90 --> n208
+  n206 --> n208
+  n82 --> n208
+  n74 --> n208
+  n83 --> n208
+  n76 --> n208
+  n75 --> n208
+  n88 -.-> n208
+  n55 --> n209
+  n208 --> n209
+  n81 --> n209
+  n91 --> n209
+  n84 --> n209
+  n58 --> n209
+  n87 --> n209
+  n73 --> n209
+  n45 --> n209
+  n100 --> n209
+  n44 -.-> n210
+  n50 -.-> n210
+  n11 -.-> n211
+  n1 -.-> n212
+  n5 -.-> n212
+  n6 -.-> n212
+  n8 -.-> n212
+  n37 -.-> n212
+  n211 -.-> n212
+  n38 -.-> n212
+  n30 -.-> n213
+  n32 -.-> n214
+  n34 -.-> n214
+  n39 -.-> n214
+  n42 -.-> n214
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2667,6 +2669,14 @@ A controlled foreign affiliate's passive income and gains, less its losses (capi
 Foreign non-business-income tax is credited up to the Canadian tax on the income from that country; foreign business-income tax, with unused credits of the 10 preceding and 3 following years, up to the Canadian tax on the business income there and the tax left after the non-business credit, this year's tax first, then the oldest; the rest is carried. Proven: the non-business credit is within the tax paid and the limit, the limit within the tax, the business credit within the tax left, this year's tax is split between used and carried, and claiming nothing leaves the carried credits.
 
 **Lean:** [`Canteen.ITA.ForeignTaxCredit.nonBusinessLimit`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L57), [`Canteen.ITA.ForeignTaxCredit.nonBusinessCredit`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L61), [`Canteen.ITA.ForeignTaxCredit.businessLimit`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L64), [`Canteen.ITA.ForeignTaxCredit.businessCredit`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L70), [`Canteen.ITA.ForeignTaxCredit.unusedThisYear`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L78), [`Canteen.ITA.ForeignTaxCredit.unusedAfter`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L86), [`Canteen.ITA.ForeignTaxCredit.nonBusiness_le`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L98), [`Canteen.ITA.ForeignTaxCredit.limit_le_tax`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L102), [`Canteen.ITA.ForeignTaxCredit.business_le`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L108), [`Canteen.ITA.ForeignTaxCredit.current_split`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L112), [`Canteen.ITA.ForeignTaxCredit.consume_zero`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L116)
+
+### R175. Transfer pricing
+
+**Status:** proven · **Citation:** ITA 247(1), (2)-(2.02), (3), (4), (10), (12), (13)
+
+Transactions with non-arm's length non-residents are adjusted to arm's length conditions; the capital (half for non-depreciable property) and income adjustments, less those (and their setoffs) on transactions with documented reasonable efforts, bear a 10% penalty where they exceed the lesser of 10% of gross revenue and $10 million; downward adjustments need the Minister's approval; and the adjustments are a deemed dividend to the non-resident for Part XIII, less amounts repatriated. Proven: within the threshold no penalty, the penalty is at most 10% of the adjustments, undocumented efforts protect nothing, and the threshold is at most $10 million.
+
+**Lean:** [`Canteen.ITA.TransferPricing.adjustments`](../../Canteen/ITA/S247/TransferPricing.lean#L85), [`Canteen.ITA.TransferPricing.setoffs`](../../Canteen/ITA/S247/TransferPricing.lean#L88), [`Canteen.ITA.TransferPricing.netAdjustment`](../../Canteen/ITA/S247/TransferPricing.lean#L96), [`Canteen.ITA.TransferPricing.threshold`](../../Canteen/ITA/S247/TransferPricing.lean#L99), [`Canteen.ITA.TransferPricing.penalty`](../../Canteen/ITA/S247/TransferPricing.lean#L102), [`Canteen.ITA.TransferPricing.deemedDividend`](../../Canteen/ITA/S247/TransferPricing.lean#L105), [`Canteen.ITA.TransferPricing.withholding`](../../Canteen/ITA/S247/TransferPricing.lean#L114), [`Canteen.ITA.TransferPricing.within_threshold`](../../Canteen/ITA/S247/TransferPricing.lean#L129), [`Canteen.ITA.TransferPricing.penalty_le`](../../Canteen/ITA/S247/TransferPricing.lean#L133), [`Canteen.ITA.TransferPricing.undocumented`](../../Canteen/ITA/S247/TransferPricing.lean#L139), [`Canteen.ITA.TransferPricing.threshold_le`](../../Canteen/ITA/S247/TransferPricing.lean#L143)
 
 ### R70. A corporation's year, to taxable income and tax
 

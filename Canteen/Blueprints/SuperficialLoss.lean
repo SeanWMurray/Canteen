@@ -173,6 +173,7 @@ import Canteen.ITA.S17.NonResidentDebt
 import Canteen.ITA.S212_3.ForeignAffiliateDumping
 import Canteen.ITA.S91.ForeignAccrualPropertyIncome
 import Canteen.ITA.S126.ForeignTaxCredit
+import Canteen.ITA.S247.TransferPricing
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2008,6 +2009,16 @@ def blueprint : Blueprint where
             ``ForeignTaxCredit.businessCredit, ``ForeignTaxCredit.unusedThisYear, ``ForeignTaxCredit.unusedAfter,
             ``ForeignTaxCredit.nonBusiness_le, ``ForeignTaxCredit.limit_le_tax, ``ForeignTaxCredit.business_le,
             ``ForeignTaxCredit.current_split, ``ForeignTaxCredit.consume_zero] },
+        { id := "R175", kind := .law, title := "Transfer pricing", citation := "ITA 247(1), (2)-(2.02), (3), (4), (10), (12), (13)"
+          statement := "Transactions with non-arm's length non-residents are adjusted to arm's length conditions; the capital " ++
+            "(half for non-depreciable property) and income adjustments, less those (and their setoffs) on transactions with " ++
+            "documented reasonable efforts, bear a 10% penalty where they exceed the lesser of 10% of gross revenue and $10 " ++
+            "million; downward adjustments need the Minister's approval; and the adjustments are a deemed dividend to the " ++
+            "non-resident for Part XIII, less amounts repatriated. Proven: within the threshold no penalty, the penalty is at " ++
+            "most 10% of the adjustments, undocumented efforts protect nothing, and the threshold is at most $10 million."
+          lean := [``TransferPricing.adjustments, ``TransferPricing.setoffs, ``TransferPricing.netAdjustment, ``TransferPricing.threshold,
+            ``TransferPricing.penalty, ``TransferPricing.deemedDividend, ``TransferPricing.withholding, ``TransferPricing.within_threshold,
+            ``TransferPricing.penalty_le, ``TransferPricing.undocumented, ``TransferPricing.threshold_le] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
