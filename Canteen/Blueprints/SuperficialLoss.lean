@@ -467,7 +467,9 @@ def blueprint : Blueprint where
             ``TransferToCorporation.vehicleRule, ``TransferToCorporation.vehicle_at_ucc, ``TransferToCorporation.pucAddBack,
             ``TransferToCorporation.paidUpCapitalAfter, ``TransferToCorporation.paidUpCapitalAfter_le, ``TransferToCorporation.sharesTCP,
             ``TransferToCorporation.Facts.eligibleProperty, ``TransferToCorporation.derivative_ineligible,
-            ``TransferToCorporation.puc_single_class], uses := ["R8"] },
+            ``TransferToCorporation.puc_single_class, ``TransferToCorporation.zevRule, ``TransferToCorporation.costFor6_2,
+            ``TransferToCorporation.zev_at_cost_amount, ``TransferToCorporation.cashFarmAmount, ``TransferToCorporation.cash_farm,
+            ``TransferToCorporation.Facts.realPropertyConditions, ``TransferToCorporation.real_property_control], uses := ["R8"] },
         { id := "R18", kind := .law, title := "Shares sold to a non-arm's length corporation", citation := "ITA 84.1(1), (2); 54 \"proceeds of disposition\" (k)"
           statement := "An individual resident in Canada who disposes of shares to a corporation not at arm's length, connected " ++
             "with the subject corporation after, has the new shares' paid-up capital ground down, and is deemed to receive " ++

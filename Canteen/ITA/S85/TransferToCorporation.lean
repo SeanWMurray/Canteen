@@ -6,7 +6,7 @@ import Canteen.ITA.S38.CapitalGains
 # Subsections 85(1), (1.1) and (2.1): transfer of property to a corporation
 
 *Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-85-1-1.1-2.1.txt` and
-`statute/ITA-85-1-e.1-e.4-i-1.11-1.12-2.1-b.txt`):
+`statute/ITA-85-1-e.1-e.4-i-1.11-1.12-2.1-b.txt`, and `statute/ITA-85-1-c.2-e.5-1.2.txt`):
 
 > (1) Where a taxpayer has, in a taxation year, disposed of any of the taxpayer's property that
 > was eligible property to a taxable Canadian corporation for consideration that includes shares
@@ -68,8 +68,20 @@ joint election filed in time (85(6)) are facts; (e.2)'s benefit is a fact or a j
 Proportions are rounded down to the cent.
 
 (e.1)'s ordering of several depreciable properties of a class is the caller's (one disposition at a time); (e.4)'s
-prescribed amount is a fact (`passengerVehicleOverLimit`). Not encoded: (c.2) (cash-method farm inventory), (e.5)
-(passenger vehicle cost to the corporation), and 85(1.2). Where section 84.1 applies (`SurplusStripping`), it displaces 85(2.1): use its
+prescribed amount is a fact (`passengerVehicleOverLimit`).
+
+**(c.2)** For purchased inventory of a farming business on the cash method, the agreed amount is deemed to be (A × B/C)
++ D: A the 28(1)(c) inventory inclusion had the year ended just before, B the value (28(1.2)) of the purchased inventory
+elected on, C of all purchased inventory, D what the parties designate; still raised to the boot by (b) and capped at
+value by (c), but without (c.1)'s floor. (ii), (iii) The taxpayer is treated as selling in the course of the business,
+and the corporation, if also on the cash method, as having paid and purchased for that cost. **(e.5)** A zero-emission
+passenger vehicle under 13(7)(i) transferred to a corporation not at arm's length goes at its cost amount to the
+taxpayer, and for 6(2) its cost to the corporation is its value (as for (e.4)).
+
+**85(1.1)(h)** Real property in Canada of a non-resident (not an insurer), used in a business carried on in Canada, is
+eligible property, but by **85(1.2)** only if (a) immediately after, the corporation is controlled by the taxpayer and
+persons related to it (not by 251(5)(b)), (b) all or substantially all the property used in the business goes to the
+corporation in the series, and (c) the series does not result in a later acquisition of control. Where section 84.1 applies (`SurplusStripping`), it displaces 85(2.1): use its
 paid-up capital reduction instead of `pucReduction`.
 -/
 
@@ -135,10 +147,28 @@ structure Facts where
   purpose being to increase a section 126 deduction; 85(1.12): an eligible derivative under 10.1(6). -/
   foreignResourceCredit : Bool := false
   eligibleDerivative : Bool := false
+  /-- (c.2): purchased inventory of a cash-method farming business: A, B, C and D. -/
+  cashFarm : Option (Cents × Cents × Cents × Cents) := none
+  /-- (e.5): a zero-emission passenger vehicle to which 13(7)(i) applies, and its cost amount to the taxpayer (default:
+  the class's undepreciated capital cost). -/
+  zeroEmissionVehicle : Bool := false
+  vehicleCostAmount : Option Cents := none
+  /-- 85(1.1)(h): real property of a non-resident used in its Canadian business; and 85(1.2)'s conditions: (a)
+  controlled after by the taxpayer and related persons, (b) all or substantially all the business's property
+  transferred (often a judgment call), (c) no later acquisition of control in the series. -/
+  nonResidentRealProperty : Bool := false
+  relatedControlAfter : Bool := true
+  allBusinessProperty : Answer := .fact true
+  laterControlAcquired : Bool := false
   deriving Repr, Inhabited
 
+/-- 85(1.2): the conditions for property in 85(1.1)(h). -/
+def Facts.realPropertyConditions (f : Facts) : Bool :=
+  !f.nonResidentRealProperty || (f.relatedControlAfter && f.allBusinessProperty.value && !f.laterControlAcquired)
+
 /-- 85(1.1), (1.11), (1.12): eligible property. -/
-def Facts.eligibleProperty (f : Facts) : Bool := f.eligible && !f.foreignResourceCredit && !f.eligibleDerivative
+def Facts.eligibleProperty (f : Facts) : Bool :=
+  f.eligible && !f.foreignResourceCredit && !f.eligibleDerivative && f.realPropertyConditions
 
 /-- Subsection 85(1). -/
 statute rollover (f : Facts) named "subsection 85(1)" cites "ITA 85(1)"
@@ -165,16 +195,27 @@ def commonTotal (f : Facts) : Cents := (f.common.map (·.fairMarketValue)).sum
 /-- The fair market value of all the consideration, immediately after. -/
 def considerationTotal (f : Facts) : Cents := bootTotal f + preferredTotal f + commonTotal f
 
-/-- The floor in (c.1) or (e). -/
+/-- (c.2)(i): (A × B/C) + D. -/
+def cashFarmAmount : Cents × Cents × Cents × Cents → Cents
+  | (a, b, c, d) => (if c = 0 then 0 else a * b / c) + d
+
+/-- The amount agreed on, or deemed agreed on by (c.2). -/
+def agreedAmount (f : Facts) : Cents :=
+  match f.kind, f.cashFarm with
+  | .inventory, some x => cashFarmAmount x
+  | _, _ => f.agreed
+
+/-- The floor in (c.1) or (e) (none for (c.2) inventory). -/
 def floor (f : Facts) : Cents :=
   match f.kind with
-  | .capital | .inventory => min f.fairMarketValue f.costAmount
+  | .capital => min f.fairMarketValue f.costAmount
+  | .inventory => if f.cashFarm.isSome then 0 else min f.fairMarketValue f.costAmount
   | .depreciable ucc => min (min ucc f.costAmount) f.fairMarketValue
 
 /-- (b), (c), (c.1), (e), (e.3): the agreed amount, raised to the boot and the floor, and capped at
 fair market value. This is the amount "determined without reference to" (e.2). -/
 def electedBeforeBenefit (f : Facts) : Cents :=
-  min f.fairMarketValue (max f.agreed (max (bootTotal f) (floor f)))
+  min f.fairMarketValue (max (agreedAmount f) (max (bootTotal f) (floor f)))
 
 /-- (e.2): the excess of the property's value over the greater of the consideration and the
 elected amount. -/
@@ -188,14 +229,25 @@ def benefitAddition (f : Facts) : Cents :=
 def vehicleRule (f : Facts) : Bool :=
   f.passengerVehicleOverLimit && f.nonArmsLength && match f.kind with | .depreciable _ => true | _ => false
 
+/-- (e.5): a zero-emission passenger vehicle under 13(7)(i) to a corporation not at arm's length. -/
+def zevRule (f : Facts) : Bool :=
+  !f.passengerVehicleOverLimit && f.zeroEmissionVehicle && f.nonArmsLength && match f.kind with | .depreciable _ => true | _ => false
+
 /-- (e.4): the class's undepreciated capital cost. -/
 def classUcc (f : Facts) : Cents := match f.kind with | .depreciable u => u | _ => 0
 
-/-- (a), (e.4): the taxpayer's proceeds and the corporation's cost (for 6(2), a vehicle's cost is its value). -/
-def electedAmount (f : Facts) : Cents := if vehicleRule f then classUcc f else electedBeforeBenefit f + benefitAddition f
+/-- (a), (e.4), (e.5): the taxpayer's proceeds and the corporation's cost (for 6(2), a vehicle's cost is its value). -/
+def electedAmount (f : Facts) : Cents :=
+  if vehicleRule f then classUcc f else if zevRule f then f.vehicleCostAmount.getD (classUcc f)
+  else electedBeforeBenefit f + benefitAddition f
+
+/-- (e.5)(ii), (e.4): the vehicle's cost to the corporation for 6(2) (standby charges): its value. -/
+def costFor6_2 (f : Facts) : Option Cents := if vehicleRule f || zevRule f then some f.fairMarketValue else none
 
 /-- The judgment calls the elected amount rests on: (e.2)'s, where there is an excess. -/
-def judgments (f : Facts) : List String := if 0 < excess f then f.benefit.judgments else []
+def judgments (f : Facts) : List String :=
+  mergeIds (if 0 < excess f then f.benefit.judgments else [])
+    (if f.nonResidentRealProperty then f.allBusinessProperty.judgments else [])
 
 /-! ## The cost of the consideration -/
 
@@ -295,12 +347,13 @@ theorem elected_le_fairMarketValue (f : Facts) : electedBeforeBenefit f ≤ f.fa
 
 /-- (b): the elected amount is at least the boot (up to the property's value): taking back cash or
 a note over the cost realizes a gain. -/
-theorem boot_le_elected (f : Facts) (h : bootTotal f ≤ f.fairMarketValue) (hv : vehicleRule f = false) :
+theorem boot_le_elected (f : Facts) (h : bootTotal f ≤ f.fairMarketValue) (hv : vehicleRule f = false)
+    (hz : zevRule f = false) :
     bootTotal f ≤ electedAmount f := by
   have : bootTotal f ≤ electedBeforeBenefit f := by
     unfold electedBeforeBenefit
     exact Nat.le_min.mpr ⟨h, Nat.le_trans (Nat.le_max_left _ _) (Nat.le_max_right _ _)⟩
-  simp only [electedAmount, hv, Bool.false_eq_true, ite_false]
+  simp only [electedAmount, hv, hz, Bool.false_eq_true, ite_false]
   exact Nat.le_trans this (Nat.le_add_right _ _)
 
 /-- **The rollover.** Electing at cost, with boot no more than the cost, on capital property worth
@@ -310,10 +363,11 @@ theorem at_cost_no_gain (f : Facts) (hk : f.kind = .capital) (ha : f.agreed = f.
     (hr : rollover.holds f = true) : (disposition f).gain = 0 := by
   have hf : floor f = f.costAmount := by simp [floor, hk, Nat.min_eq_right hv]
   have he : electedBeforeBenefit f = f.costAmount := by
-    simp only [electedBeforeBenefit, hf, ha, Nat.max_eq_right hb, Nat.max_self, Nat.min_eq_right hv]
+    simp only [electedBeforeBenefit, agreedAmount, hk, hf, ha, Nat.max_eq_right hb, Nat.max_self, Nat.min_eq_right hv]
   have hz : benefitAddition f = 0 := by simp [benefitAddition, hn]
   have hv : vehicleRule f = false := by simp [vehicleRule, hk]
-  simp [disposition, hr, electedAmount, hv, he, hz, CapitalGains.Disposition.gain, CapitalGains.Disposition.excess,
+  have hz' : zevRule f = false := by simp [zevRule, hk]
+  simp [disposition, hr, electedAmount, hv, hz', he, hz, CapitalGains.Disposition.gain, CapitalGains.Disposition.excess,
     CapitalGains.Disposition.reserveLimit]
 
 /-- (e.2) raises the proceeds, but not the cost of the shares: the benefit is taxed and lost. -/
@@ -354,5 +408,21 @@ theorem paidUpCapitalAfter_le (f : Facts) (s : ShareClass) (d w : Cents) :
 /-- 85(1.12): an eligible derivative is not eligible property. -/
 theorem derivative_ineligible (f : Facts) (h : f.eligibleDerivative = true) : rollover.holds f = false := by
   simp [rollover, Facts.eligibleProperty, h]
+
+/-- (e.5): a zero-emission vehicle goes at its cost amount. -/
+theorem zev_at_cost_amount (f : Facts) (hv : vehicleRule f = false) (h : zevRule f = true) (c : Cents)
+    (hc : f.vehicleCostAmount = some c) : electedAmount f = c := by
+  simp [electedAmount, hv, h, hc]
+
+/-- (c.2): the deemed agreed amount has no (c.1) floor: with no boot, cash-method farm inventory goes at the formula
+amount, up to its value. -/
+theorem cash_farm (f : Facts) (x : Cents × Cents × Cents × Cents) (hk : f.kind = .inventory) (hc : f.cashFarm = some x)
+    (hb : bootTotal f = 0) : electedBeforeBenefit f = min f.fairMarketValue (cashFarmAmount x) := by
+  simp [electedBeforeBenefit, agreedAmount, floor, hk, hc, hb]
+
+/-- 85(1.2): non-resident real property not followed by the related group's control is not eligible. -/
+theorem real_property_control (f : Facts) (h : f.nonResidentRealProperty = true) (hc : f.relatedControlAfter = false) :
+    rollover.holds f = false := by
+  simp [rollover, Facts.eligibleProperty, Facts.realPropertyConditions, h, hc]
 
 end Canteen.ITA.TransferToCorporation
