@@ -163,6 +163,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S84_1/IntergenerationalTransfer.lean`: paragraph 84.1(2)(e), subsections 84.1(2.3) to (2.32), 40(1.1) and (1.2), paragraph 152(4)(b.9) and subsection 160(1.5)
 - `S18/GroupRatio.lean`: section 18.21
 - `S127/ScientificResearch.lean`: subsection 37(1), subsections 127(5), (10.1) to (10.32) and (10.6) and four 127(9) definitions, and section 127.1
+- `S28/CashMethod.lean`: section 28
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 206 statements:** 187 proven, 16 encoded, 3 not formalized.
+**Status of the 207 statements:** 188 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -206,16 +206,17 @@ graph TD
   n193["R164 · Intergenerational business transfers"]:::proven
   n194["R165 · The group ratio"]:::proven
   n195["R166 · Scientific research and experimental development"]:::proven
-  n196["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n197["R87 · The student loan interest credit"]:::proven
-  n198["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n199["R35 · An individual's year, to taxable income and tax"]:::proven
-  n200["R48 · The minimum tax"]:::proven
-  n201["R11 · The principal residence exemption"]:::proven
-  n202["R2 · Cost of the substituted property"]:::proven
-  n203["N1 · Inputs decided by other provisions"]:::notFormalized
-  n204["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n205["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n196["R167 · The cash method for farming and fishing"]:::proven
+  n197["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n198["R87 · The student loan interest credit"]:::proven
+  n199["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n200["R35 · An individual's year, to taxable income and tax"]:::proven
+  n201["R48 · The minimum tax"]:::proven
+  n202["R11 · The principal residence exemption"]:::proven
+  n203["R2 · Cost of the substituted property"]:::proven
+  n204["N1 · Inputs decided by other provisions"]:::notFormalized
+  n205["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n206["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -398,59 +399,59 @@ graph TD
   n44 --> n193
   n52 --> n193
   n173 --> n194
-  n44 --> n196
-  n45 --> n196
-  n57 --> n196
-  n60 --> n196
-  n77 --> n196
-  n78 --> n196
-  n80 --> n196
-  n101 --> n196
-  n102 --> n196
-  n103 --> n196
-  n44 --> n199
-  n45 --> n199
-  n53 --> n199
-  n55 --> n199
-  n56 --> n199
-  n58 --> n199
-  n73 --> n199
-  n74 --> n199
-  n75 --> n199
-  n76 --> n199
-  n81 --> n199
-  n82 --> n199
-  n83 --> n199
-  n84 --> n199
-  n85 --> n199
-  n87 --> n199
-  n88 --> n199
-  n89 --> n199
-  n90 --> n199
-  n91 --> n199
-  n92 --> n199
-  n93 --> n199
-  n94 --> n199
-  n97 --> n199
-  n100 --> n199
-  n197 --> n199
-  n198 --> n199
+  n44 --> n197
+  n45 --> n197
+  n57 --> n197
+  n60 --> n197
+  n77 --> n197
+  n78 --> n197
+  n80 --> n197
+  n101 --> n197
+  n102 --> n197
+  n103 --> n197
+  n44 --> n200
+  n45 --> n200
+  n53 --> n200
+  n55 --> n200
+  n56 --> n200
+  n58 --> n200
+  n73 --> n200
+  n74 --> n200
+  n75 --> n200
+  n76 --> n200
+  n81 --> n200
+  n82 --> n200
+  n83 --> n200
+  n84 --> n200
+  n85 --> n200
+  n87 --> n200
+  n88 --> n200
+  n89 --> n200
+  n90 --> n200
+  n91 --> n200
+  n92 --> n200
+  n93 --> n200
+  n94 --> n200
+  n97 --> n200
+  n100 --> n200
+  n198 --> n200
   n199 --> n200
-  n44 --> n201
-  n50 --> n201
-  n11 --> n202
-  n1 --> n203
-  n5 --> n203
-  n6 --> n203
-  n8 --> n203
-  n37 --> n203
-  n202 --> n203
-  n38 --> n203
-  n30 --> n204
-  n32 --> n205
-  n34 --> n205
-  n39 --> n205
-  n42 --> n205
+  n200 --> n201
+  n44 --> n202
+  n50 --> n202
+  n11 --> n203
+  n1 --> n204
+  n5 --> n204
+  n6 --> n204
+  n8 --> n204
+  n37 --> n204
+  n203 --> n204
+  n38 --> n204
+  n30 --> n205
+  n32 --> n206
+  n34 --> n206
+  n39 --> n206
+  n42 --> n206
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -663,16 +664,17 @@ graph TD
   n193["R164"]:::proven
   n194["R165"]:::proven
   n195["R166"]:::proven
-  n196["R70"]:::proven
-  n197["R87"]:::proven
-  n198["R94"]:::proven
-  n199["R35"]:::proven
-  n200["R48"]:::proven
-  n201["R11"]:::proven
-  n202["R2"]:::proven
-  n203["N1"]:::notFormalized
-  n204["N2"]:::notFormalized
-  n205["N4"]:::notFormalized
+  n196["R167"]:::proven
+  n197["R70"]:::proven
+  n198["R87"]:::proven
+  n199["R94"]:::proven
+  n200["R35"]:::proven
+  n201["R48"]:::proven
+  n202["R11"]:::proven
+  n203["R2"]:::proven
+  n204["N1"]:::notFormalized
+  n205["N2"]:::notFormalized
+  n206["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -935,68 +937,68 @@ graph TD
   n52 --> n193
   n44 -.-> n193
   n173 --> n194
-  n44 --> n196
-  n57 --> n196
-  n45 --> n196
-  n101 --> n196
-  n102 --> n196
-  n103 --> n196
-  n78 --> n196
-  n77 --> n196
-  n80 --> n196
-  n60 -.-> n196
-  n93 --> n199
-  n55 --> n199
-  n94 --> n199
-  n81 --> n199
-  n91 --> n199
-  n84 --> n199
-  n58 --> n199
-  n87 --> n199
-  n97 --> n199
-  n198 --> n199
-  n44 --> n199
-  n73 --> n199
-  n56 --> n199
-  n100 --> n199
-  n92 --> n199
-  n85 --> n199
-  n53 --> n199
-  n45 --> n199
-  n89 --> n199
-  n90 --> n199
-  n197 --> n199
-  n82 --> n199
-  n74 --> n199
-  n83 --> n199
-  n76 --> n199
-  n75 --> n199
-  n88 -.-> n199
+  n44 --> n197
+  n57 --> n197
+  n45 --> n197
+  n101 --> n197
+  n102 --> n197
+  n103 --> n197
+  n78 --> n197
+  n77 --> n197
+  n80 --> n197
+  n60 -.-> n197
+  n93 --> n200
   n55 --> n200
-  n199 --> n200
+  n94 --> n200
   n81 --> n200
   n91 --> n200
   n84 --> n200
   n58 --> n200
   n87 --> n200
+  n97 --> n200
+  n199 --> n200
+  n44 --> n200
   n73 --> n200
-  n45 --> n200
+  n56 --> n200
   n100 --> n200
-  n44 -.-> n201
-  n50 -.-> n201
-  n11 -.-> n202
-  n1 -.-> n203
-  n5 -.-> n203
-  n6 -.-> n203
-  n8 -.-> n203
-  n37 -.-> n203
-  n202 -.-> n203
-  n38 -.-> n203
-  n30 -.-> n204
-  n32 -.-> n205
-  n34 -.-> n205
-  n39 -.-> n205
-  n42 -.-> n205
+  n92 --> n200
+  n85 --> n200
+  n53 --> n200
+  n45 --> n200
+  n89 --> n200
+  n90 --> n200
+  n198 --> n200
+  n82 --> n200
+  n74 --> n200
+  n83 --> n200
+  n76 --> n200
+  n75 --> n200
+  n88 -.-> n200
+  n55 --> n201
+  n200 --> n201
+  n81 --> n201
+  n91 --> n201
+  n84 --> n201
+  n58 --> n201
+  n87 --> n201
+  n73 --> n201
+  n45 --> n201
+  n100 --> n201
+  n44 -.-> n202
+  n50 -.-> n202
+  n11 -.-> n203
+  n1 -.-> n204
+  n5 -.-> n204
+  n6 -.-> n204
+  n8 -.-> n204
+  n37 -.-> n204
+  n203 -.-> n204
+  n38 -.-> n204
+  n30 -.-> n205
+  n32 -.-> n206
+  n34 -.-> n206
+  n39 -.-> n206
+  n42 -.-> n206
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2583,6 +2585,14 @@ A consolidated group's ratio is 1.1 times its net interest expense (less that wi
 SR&ED expenditures form a pool, less assistance and credits used, deductible as claimed and carried forward; the pool earns a 15% credit, and a CCPC or eligible Canadian public corporation 20% more on up to its expenditure limit ($6 million, phased out between $15 and $75 million of taxable capital or revenue, nil for an associated CCPC without an agreement); the credit reduces tax, and is refunded: for a qualifying corporation, the enhanced credit on current expenditures in full and 40% of the rest; for other CCPCs and eligible public corporations, the enhanced credit on current expenditures in full and 40% of it on capital ones. Proven: the deduction is within the pool and the claim, the limit is full to $15 million and gone at $75 million, an associated CCPC without an allocation has none, the extra 20% never exceeds 20% of the limit, other corporations earn only 15%, the refund is within the designation, and the deduction within the tax.
 
 **Lean:** [`Canteen.ITA.ScientificResearch.Pool.balance`](../../Canteen/ITA/S127/ScientificResearch.lean#L78), [`Canteen.ITA.ScientificResearch.Pool.deduction`](../../Canteen/ITA/S127/ScientificResearch.lean#L83), [`Canteen.ITA.ScientificResearch.Corporation.expenditureLimit`](../../Canteen/ITA/S127/ScientificResearch.lean#L136), [`Canteen.ITA.ScientificResearch.Corporation.qualifying`](../../Canteen/ITA/S127/ScientificResearch.lean#L151), [`Canteen.ITA.ScientificResearch.credit`](../../Canteen/ITA/S127/ScientificResearch.lean#L191), [`Canteen.ITA.ScientificResearch.refundable`](../../Canteen/ITA/S127/ScientificResearch.lean#L206), [`Canteen.ITA.ScientificResearch.refund`](../../Canteen/ITA/S127/ScientificResearch.lean#L219), [`Canteen.ITA.ScientificResearch.deductible`](../../Canteen/ITA/S127/ScientificResearch.lean#L222), [`Canteen.ITA.ScientificResearch.deduction_le`](../../Canteen/ITA/S127/ScientificResearch.lean#L235), [`Canteen.ITA.ScientificResearch.full_limit`](../../Canteen/ITA/S127/ScientificResearch.lean#L239), [`Canteen.ITA.ScientificResearch.no_limit`](../../Canteen/ITA/S127/ScientificResearch.lean#L246), [`Canteen.ITA.ScientificResearch.associated_nil`](../../Canteen/ITA/S127/ScientificResearch.lean#L250), [`Canteen.ITA.ScientificResearch.enhanced_le`](../../Canteen/ITA/S127/ScientificResearch.lean#L255), [`Canteen.ITA.ScientificResearch.other_basic`](../../Canteen/ITA/S127/ScientificResearch.lean#L262), [`Canteen.ITA.ScientificResearch.refund_le`](../../Canteen/ITA/S127/ScientificResearch.lean#L266), [`Canteen.ITA.ScientificResearch.deductible_le`](../../Canteen/ITA/S127/ScientificResearch.lean#L270)
+
+### R167. The cash method for farming and fishing
+
+**Status:** proven · **Citation:** ITA 28
+
+A farming or fishing business may be taxed on what it receives less what it pays, with capital cost allowance; a farmer must add back the lesser of its loss and the value of its purchased inventory, and may add up to the rest of its inventory's value, both deducted the next year; purchased inventory is valued at the lesser of cash cost and value, and a specified animal as designated between 70% (more in a short year) and its cash cost. Proven: enough purchased inventory wipes out the loss, the mandatory adjustment never creates income, the optional one stays within its limits, there are no adjustments in the year of death or for fishing, and inventory is never valued over cost.
+
+**Lean:** [`Canteen.ITA.CashMethod.Year.income`](../../Canteen/ITA/S28/CashMethod.lean#L105), [`Canteen.ITA.CashMethod.Year.mandatory`](../../Canteen/ITA/S28/CashMethod.lean#L99), [`Canteen.ITA.CashMethod.Year.optional`](../../Canteen/ITA/S28/CashMethod.lean#L102), [`Canteen.ITA.CashMethod.Item.value`](../../Canteen/ITA/S28/CashMethod.lean#L56), [`Canteen.ITA.CashMethod.pct365`](../../Canteen/ITA/S28/CashMethod.lean#L37), [`Canteen.ITA.CashMethod.jointMayUse`](../../Canteen/ITA/S28/CashMethod.lean#L111), [`Canteen.ITA.CashMethod.no_loss`](../../Canteen/ITA/S28/CashMethod.lean#L131), [`Canteen.ITA.CashMethod.mandatory_le_loss`](../../Canteen/ITA/S28/CashMethod.lean#L136), [`Canteen.ITA.CashMethod.optional_le`](../../Canteen/ITA/S28/CashMethod.lean#L142), [`Canteen.ITA.CashMethod.death`](../../Canteen/ITA/S28/CashMethod.lean#L148), [`Canteen.ITA.CashMethod.fishing`](../../Canteen/ITA/S28/CashMethod.lean#L152), [`Canteen.ITA.CashMethod.animal_le_cost`](../../Canteen/ITA/S28/CashMethod.lean#L156), [`Canteen.ITA.CashMethod.ordinary_le`](../../Canteen/ITA/S28/CashMethod.lean#L160)
 
 ### R70. A corporation's year, to taxable income and tax
 

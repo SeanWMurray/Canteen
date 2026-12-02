@@ -165,6 +165,7 @@ import Canteen.ITA.S96.PartnershipAllocations
 import Canteen.ITA.S84_1.IntergenerationalTransfer
 import Canteen.ITA.S18.GroupRatio
 import Canteen.ITA.S127.ScientificResearch
+import Canteen.ITA.S28.CashMethod
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -1906,6 +1907,17 @@ def blueprint : Blueprint where
             ``ScientificResearch.deductible, ``ScientificResearch.deduction_le, ``ScientificResearch.full_limit, ``ScientificResearch.no_limit,
             ``ScientificResearch.associated_nil, ``ScientificResearch.enhanced_le, ``ScientificResearch.other_basic,
             ``ScientificResearch.refund_le, ``ScientificResearch.deductible_le] },
+        { id := "R167", kind := .law, title := "The cash method for farming and fishing", citation := "ITA 28"
+          statement := "A farming or fishing business may be taxed on what it receives less what it pays, with capital cost " ++
+            "allowance; a farmer must add back the lesser of its loss and the value of its purchased inventory, and may add " ++
+            "up to the rest of its inventory's value, both deducted the next year; purchased inventory is valued at the " ++
+            "lesser of cash cost and value, and a specified animal as designated between 70% (more in a short year) and its " ++
+            "cash cost. Proven: enough purchased inventory wipes out the loss, the mandatory adjustment never creates income, " ++
+            "the optional one stays within its limits, there are no adjustments in the year of death or for fishing, and " ++
+            "inventory is never valued over cost."
+          lean := [``CashMethod.Year.income, ``CashMethod.Year.mandatory, ``CashMethod.Year.optional, ``CashMethod.Item.value,
+            ``CashMethod.pct365, ``CashMethod.jointMayUse, ``CashMethod.no_loss, ``CashMethod.mandatory_le_loss, ``CashMethod.optional_le,
+            ``CashMethod.death, ``CashMethod.fishing, ``CashMethod.animal_le_cost, ``CashMethod.ordinary_le] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
