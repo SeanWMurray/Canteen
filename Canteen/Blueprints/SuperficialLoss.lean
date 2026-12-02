@@ -184,6 +184,7 @@ import Canteen.ITA.S237_3.MandatoryDisclosure
 import Canteen.ITA.S95.AffiliateIncomeCharacter
 import Canteen.ITA.S85_1.ShareForShare
 import Canteen.ITA.S143_3.ExpenditureLimits
+import Canteen.ITA.S18.HybridMismatch
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2133,6 +2134,16 @@ def blueprint : Blueprint where
           lean := [``ExpenditureLimits.Issued.amount, ``ExpenditureLimits.Issued.shareExcess, ``ExpenditureLimits.Contingent.amount,
             ``ExpenditureLimits.laterPayment, ``ExpenditureLimits.subsequent, ``ExpenditureLimits.issued_le, ``ExpenditureLimits.fair_share,
             ``ExpenditureLimits.contingent_le, ``ExpenditureLimits.paid_for] },
+        { id := "R186", kind := .law, title := "Hybrid mismatch arrangements", citation := "ITA 18.4(2)-(7), (10)-(13); 12.7(2), (3)"
+          statement := "A payment deductible in Canada but not taxed abroad (or deductible abroad but not taxed in Canada), " ++
+            "under a financial instrument or transfer between related parties or in a structured arrangement, because of a " ++
+            "difference in how the countries treat it, is a hybrid mismatch: the Canadian deduction is denied, or the Canadian " ++
+            "recipient includes it, to the extent of the mismatch (foreign or Canadian inclusions of 10% or less ignored), " ++
+            "except for unknowing participants in a structured arrangement. Proven: the 10% de minimis, no mismatch when fully " ++
+            "taxed, the denial never exceeds the deduction, and the structured exception."
+          lean := [``HybridMismatch.offset, ``HybridMismatch.canadianMismatch, ``HybridMismatch.foreignMismatch, ``HybridMismatch.hybrid,
+            ``HybridMismatch.denied, ``HybridMismatch.included, ``HybridMismatch.de_minimis, ``HybridMismatch.matched,
+            ``HybridMismatch.denied_le, ``HybridMismatch.excepted] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

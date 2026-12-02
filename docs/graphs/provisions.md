@@ -199,8 +199,9 @@ flowchart BT
   v190["95(1), 95(2)(a) active and passive affiliate income"]:::prov
   v191["85.1 share-for-share exchanges"]:::prov
   v192["143.3, 143.4 options, shares and contingent amounts"]:::prov
-  v193["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v194["50(2) bad personal-use debts"]:::prov
+  v193["18.4, 12.7 hybrid mismatch arrangements"]:::prov
+  v194["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v195["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -318,13 +319,13 @@ flowchart BT
   v70 --> v175
   v180 --> v188
   v184 --> v189
-  v19 --> v193
-  v20 --> v193
-  v32 --> v193
-  v80 --> v193
-  v71 --> v193
-  v81 --> v193
-  v73 --> v193
-  v35 --> v193
+  v19 --> v194
+  v20 --> v194
+  v32 --> v194
+  v80 --> v194
+  v71 --> v194
+  v81 --> v194
+  v73 --> v194
+  v35 --> v194
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
