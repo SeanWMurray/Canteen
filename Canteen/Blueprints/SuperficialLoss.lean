@@ -216,6 +216,7 @@ import Canteen.ITA.S78.UnpaidAmounts
 import Canteen.ITA.S249.DeemedYearEnd
 import Canteen.ITA.S219.CorporateEmigration
 import Canteen.ITA.S13.AvailableForUse
+import Canteen.ITA.S20.DebtTransfers
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2475,6 +2476,18 @@ def blueprint : Blueprint where
             ``AvailableForUse.uccAddition, ``AvailableForUse.projectSchedule, ``AvailableForUse.leaseCost,
             ``AvailableForUse.earliest_le, ``AvailableForUse.by_rolling_start, ``AvailableForUse.by_disposition,
             ``AvailableForUse.non_arms_length, ``AvailableForUse.project_total], uses := ["R96"] },
+        { id := "R218", kind := .law, title := "Accrued interest on transfers of debt, and prepayment penalties", citation := "ITA 20(14), (14.1), (21); 18(9.1)"
+          statement := "Interest accrued to a debt's transfer is the seller's income and the buyer's deduction (as is pre-issue " ++
+            "interest paid on issue, the issuer having nothing); a holder disposing of a debt at fair market value deducts " ++
+            "the interest it included but never received; and a payment to reduce the rate or to repay early is interest to " ++
+            "the extent of the value of the interest it replaces, unless it extends or converts the debt or is contingent. " ++
+            "Proven: the buyer never deducts more than accrued, the issuer includes nothing, the disposition deduction never " ++
+            "exceeds the interest included, deemed interest never exceeds the payment or the foregone interest, and " ++
+            "contingent payments are never interest."
+          lean := [``DebtTransfers.accrued, ``DebtTransfers.Transfer.transferorInclusion, ``DebtTransfers.Transfer.transfereeDeduction,
+            ``DebtTransfers.issueWithInterest, ``DebtTransfers.dispositionDeduction, ``DebtTransfers.Payment.deemedInterest,
+            ``DebtTransfers.Payment.deductible, ``DebtTransfers.transferee_le, ``DebtTransfers.issuer_nothing,
+            ``DebtTransfers.disposition_le, ``DebtTransfers.deemed_le, ``DebtTransfers.contingent_out], uses := ["R49"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

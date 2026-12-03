@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 257 statements:** 238 proven, 16 encoded, 3 not formalized.
+**Status of the 258 statements:** 239 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -257,16 +257,17 @@ graph TD
   n244["R215 · Deemed year-ends and short years"]:::proven
   n245["R216 · Corporate emigration"]:::proven
   n246["R217 · Available-for-use rules"]:::proven
-  n247["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n248["R87 · The student loan interest credit"]:::proven
-  n249["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n250["R35 · An individual's year, to taxable income and tax"]:::proven
-  n251["R48 · The minimum tax"]:::proven
-  n252["R11 · The principal residence exemption"]:::proven
-  n253["R2 · Cost of the substituted property"]:::proven
-  n254["N1 · Inputs decided by other provisions"]:::notFormalized
-  n255["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n256["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n247["R218 · Accrued interest on transfers of debt, and prepayment penalties"]:::proven
+  n248["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n249["R87 · The student loan interest credit"]:::proven
+  n250["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n251["R35 · An individual's year, to taxable income and tax"]:::proven
+  n252["R48 · The minimum tax"]:::proven
+  n253["R11 · The principal residence exemption"]:::proven
+  n254["R2 · Cost of the substituted property"]:::proven
+  n255["N1 · Inputs decided by other provisions"]:::notFormalized
+  n256["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n257["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -492,59 +493,60 @@ graph TD
   n207 --> n245
   n244 --> n245
   n125 --> n246
-  n44 --> n247
-  n45 --> n247
-  n57 --> n247
-  n60 --> n247
-  n77 --> n247
-  n78 --> n247
-  n80 --> n247
-  n101 --> n247
-  n102 --> n247
-  n103 --> n247
-  n44 --> n250
-  n45 --> n250
-  n53 --> n250
-  n55 --> n250
-  n56 --> n250
-  n58 --> n250
-  n73 --> n250
-  n74 --> n250
-  n75 --> n250
-  n76 --> n250
-  n81 --> n250
-  n82 --> n250
-  n83 --> n250
-  n84 --> n250
-  n85 --> n250
-  n87 --> n250
-  n88 --> n250
-  n89 --> n250
-  n90 --> n250
-  n91 --> n250
-  n92 --> n250
-  n93 --> n250
-  n94 --> n250
-  n97 --> n250
-  n100 --> n250
-  n248 --> n250
-  n249 --> n250
+  n81 --> n247
+  n44 --> n248
+  n45 --> n248
+  n57 --> n248
+  n60 --> n248
+  n77 --> n248
+  n78 --> n248
+  n80 --> n248
+  n101 --> n248
+  n102 --> n248
+  n103 --> n248
+  n44 --> n251
+  n45 --> n251
+  n53 --> n251
+  n55 --> n251
+  n56 --> n251
+  n58 --> n251
+  n73 --> n251
+  n74 --> n251
+  n75 --> n251
+  n76 --> n251
+  n81 --> n251
+  n82 --> n251
+  n83 --> n251
+  n84 --> n251
+  n85 --> n251
+  n87 --> n251
+  n88 --> n251
+  n89 --> n251
+  n90 --> n251
+  n91 --> n251
+  n92 --> n251
+  n93 --> n251
+  n94 --> n251
+  n97 --> n251
+  n100 --> n251
+  n249 --> n251
   n250 --> n251
-  n44 --> n252
-  n50 --> n252
-  n11 --> n253
-  n1 --> n254
-  n5 --> n254
-  n6 --> n254
-  n8 --> n254
-  n37 --> n254
-  n253 --> n254
-  n38 --> n254
-  n30 --> n255
-  n32 --> n256
-  n34 --> n256
-  n39 --> n256
-  n42 --> n256
+  n251 --> n252
+  n44 --> n253
+  n50 --> n253
+  n11 --> n254
+  n1 --> n255
+  n5 --> n255
+  n6 --> n255
+  n8 --> n255
+  n37 --> n255
+  n254 --> n255
+  n38 --> n255
+  n30 --> n256
+  n32 --> n257
+  n34 --> n257
+  n39 --> n257
+  n42 --> n257
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -808,16 +810,17 @@ graph TD
   n244["R215"]:::proven
   n245["R216"]:::proven
   n246["R217"]:::proven
-  n247["R70"]:::proven
-  n248["R87"]:::proven
-  n249["R94"]:::proven
-  n250["R35"]:::proven
-  n251["R48"]:::proven
-  n252["R11"]:::proven
-  n253["R2"]:::proven
-  n254["N1"]:::notFormalized
-  n255["N2"]:::notFormalized
-  n256["N4"]:::notFormalized
+  n247["R218"]:::proven
+  n248["R70"]:::proven
+  n249["R87"]:::proven
+  n250["R94"]:::proven
+  n251["R35"]:::proven
+  n252["R48"]:::proven
+  n253["R11"]:::proven
+  n254["R2"]:::proven
+  n255["N1"]:::notFormalized
+  n256["N2"]:::notFormalized
+  n257["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1123,68 +1126,69 @@ graph TD
   n207 -.-> n245
   n244 -.-> n245
   n125 -.-> n246
-  n44 --> n247
-  n57 --> n247
-  n45 --> n247
-  n101 --> n247
-  n102 --> n247
-  n103 --> n247
-  n78 --> n247
-  n77 --> n247
-  n80 --> n247
-  n60 -.-> n247
-  n93 --> n250
-  n55 --> n250
-  n94 --> n250
-  n81 --> n250
-  n91 --> n250
-  n84 --> n250
-  n58 --> n250
-  n87 --> n250
-  n97 --> n250
-  n249 --> n250
-  n44 --> n250
-  n73 --> n250
-  n56 --> n250
-  n100 --> n250
-  n92 --> n250
-  n85 --> n250
-  n53 --> n250
-  n45 --> n250
-  n89 --> n250
-  n90 --> n250
-  n248 --> n250
-  n82 --> n250
-  n74 --> n250
-  n83 --> n250
-  n76 --> n250
-  n75 --> n250
-  n88 -.-> n250
+  n81 -.-> n247
+  n44 --> n248
+  n57 --> n248
+  n45 --> n248
+  n101 --> n248
+  n102 --> n248
+  n103 --> n248
+  n78 --> n248
+  n77 --> n248
+  n80 --> n248
+  n60 -.-> n248
+  n93 --> n251
   n55 --> n251
-  n250 --> n251
+  n94 --> n251
   n81 --> n251
   n91 --> n251
   n84 --> n251
   n58 --> n251
   n87 --> n251
+  n97 --> n251
+  n250 --> n251
+  n44 --> n251
   n73 --> n251
-  n45 --> n251
+  n56 --> n251
   n100 --> n251
-  n44 -.-> n252
-  n50 -.-> n252
-  n11 -.-> n253
-  n1 -.-> n254
-  n5 -.-> n254
-  n6 -.-> n254
-  n8 -.-> n254
-  n37 -.-> n254
-  n253 -.-> n254
-  n38 -.-> n254
-  n30 -.-> n255
-  n32 -.-> n256
-  n34 -.-> n256
-  n39 -.-> n256
-  n42 -.-> n256
+  n92 --> n251
+  n85 --> n251
+  n53 --> n251
+  n45 --> n251
+  n89 --> n251
+  n90 --> n251
+  n249 --> n251
+  n82 --> n251
+  n74 --> n251
+  n83 --> n251
+  n76 --> n251
+  n75 --> n251
+  n88 -.-> n251
+  n55 --> n252
+  n251 --> n252
+  n81 --> n252
+  n91 --> n252
+  n84 --> n252
+  n58 --> n252
+  n87 --> n252
+  n73 --> n252
+  n45 --> n252
+  n100 --> n252
+  n44 -.-> n253
+  n50 -.-> n253
+  n11 -.-> n254
+  n1 -.-> n255
+  n5 -.-> n255
+  n6 -.-> n255
+  n8 -.-> n255
+  n37 -.-> n255
+  n254 -.-> n255
+  n38 -.-> n255
+  n30 -.-> n256
+  n32 -.-> n257
+  n34 -.-> n257
+  n39 -.-> n257
+  n42 -.-> n257
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3179,6 +3183,14 @@ A corporation ceasing to be resident in Canada ends its year and is deemed to di
 No capital cost allowance until property becomes available for use: at the earliest of first use, delivery when capable of production, the special tests, disposition, and the start of the first year beginning more than 357 days after the year of acquisition (a building: use, completion, the same rolling start); a long-term project may elect to have its older unavailable cost become available year by year; property from a non-arm's length person keeps that person's status and acquisition time; and rent to a non-arm's length lessor before availability becomes Class 13 cost. Proven: never later than the rolling start or the disposition, available on acquisition from a non-arm's length user, and the project election never makes more available than the largest eligible cost.
 
 **Lean:** [`Canteen.ITA.AvailableForUse.rollingStart`](../../Canteen/ITA/S13/AvailableForUse.lean#L38), [`Canteen.ITA.AvailableForUse.earliest`](../../Canteen/ITA/S13/AvailableForUse.lean#L66), [`Canteen.ITA.AvailableForUse.Property.availableForUse`](../../Canteen/ITA/S13/AvailableForUse.lean#L73), [`Canteen.ITA.AvailableForUse.uccAddition`](../../Canteen/ITA/S13/AvailableForUse.lean#L82), [`Canteen.ITA.AvailableForUse.projectSchedule`](../../Canteen/ITA/S13/AvailableForUse.lean#L88), [`Canteen.ITA.AvailableForUse.leaseCost`](../../Canteen/ITA/S13/AvailableForUse.lean#L94), [`Canteen.ITA.AvailableForUse.earliest_le`](../../Canteen/ITA/S13/AvailableForUse.lean#L105), [`Canteen.ITA.AvailableForUse.by_rolling_start`](../../Canteen/ITA/S13/AvailableForUse.lean#L119), [`Canteen.ITA.AvailableForUse.by_disposition`](../../Canteen/ITA/S13/AvailableForUse.lean#L129), [`Canteen.ITA.AvailableForUse.non_arms_length`](../../Canteen/ITA/S13/AvailableForUse.lean#L138), [`Canteen.ITA.AvailableForUse.project_total`](../../Canteen/ITA/S13/AvailableForUse.lean#L145)
+
+### R218. Accrued interest on transfers of debt, and prepayment penalties
+
+**Status:** proven · **Citation:** ITA 20(14), (14.1), (21); 18(9.1) · **Uses:** R49
+
+Interest accrued to a debt's transfer is the seller's income and the buyer's deduction (as is pre-issue interest paid on issue, the issuer having nothing); a holder disposing of a debt at fair market value deducts the interest it included but never received; and a payment to reduce the rate or to repay early is interest to the extent of the value of the interest it replaces, unless it extends or converts the debt or is contingent. Proven: the buyer never deducts more than accrued, the issuer includes nothing, the disposition deduction never exceeds the interest included, deemed interest never exceeds the payment or the foregone interest, and contingent payments are never interest.
+
+**Lean:** [`Canteen.ITA.DebtTransfers.accrued`](../../Canteen/ITA/S20/DebtTransfers.lean#L34), [`Canteen.ITA.DebtTransfers.Transfer.transferorInclusion`](../../Canteen/ITA/S20/DebtTransfers.lean#L48), [`Canteen.ITA.DebtTransfers.Transfer.transfereeDeduction`](../../Canteen/ITA/S20/DebtTransfers.lean#L51), [`Canteen.ITA.DebtTransfers.issueWithInterest`](../../Canteen/ITA/S20/DebtTransfers.lean#L54), [`Canteen.ITA.DebtTransfers.dispositionDeduction`](../../Canteen/ITA/S20/DebtTransfers.lean#L60), [`Canteen.ITA.DebtTransfers.Payment.deemedInterest`](../../Canteen/ITA/S20/DebtTransfers.lean#L87), [`Canteen.ITA.DebtTransfers.Payment.deductible`](../../Canteen/ITA/S20/DebtTransfers.lean#L91), [`Canteen.ITA.DebtTransfers.transferee_le`](../../Canteen/ITA/S20/DebtTransfers.lean#L104), [`Canteen.ITA.DebtTransfers.issuer_nothing`](../../Canteen/ITA/S20/DebtTransfers.lean#L110), [`Canteen.ITA.DebtTransfers.disposition_le`](../../Canteen/ITA/S20/DebtTransfers.lean#L114), [`Canteen.ITA.DebtTransfers.deemed_le`](../../Canteen/ITA/S20/DebtTransfers.lean#L120), [`Canteen.ITA.DebtTransfers.contingent_out`](../../Canteen/ITA/S20/DebtTransfers.lean#L126)
 
 ### R70. A corporation's year, to taxable income and tax
 

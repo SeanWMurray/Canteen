@@ -231,8 +231,9 @@ flowchart BT
   v222["249(3.1), (4) deemed year-ends; short years"]:::prov
   v223["128.1(4), 219.1 corporate emigration"]:::prov
   v224["13(26)-(32) available-for-use rules"]:::prov
-  v225["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v226["50(2) bad personal-use debts"]:::prov
+  v225["20(14), (21), 18(9.1) debt transfers and prepayment"]:::prov
+  v226["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v227["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -352,13 +353,13 @@ flowchart BT
   v184 --> v189
   v81 --> v204
   v81 --> v205
-  v19 --> v225
-  v20 --> v225
-  v32 --> v225
-  v80 --> v225
-  v71 --> v225
-  v81 --> v225
-  v73 --> v225
-  v35 --> v225
+  v19 --> v226
+  v20 --> v226
+  v32 --> v226
+  v80 --> v226
+  v71 --> v226
+  v81 --> v226
+  v73 --> v226
+  v35 --> v226
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

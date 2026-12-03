@@ -245,6 +245,7 @@ import Canteen.ITA.S78.UnpaidAmounts
 import Canteen.ITA.S249.DeemedYearEnd
 import Canteen.ITA.S219.CorporateEmigration
 import Canteen.ITA.S13.AvailableForUse
+import Canteen.ITA.S20.DebtTransfers
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -535,3 +536,4 @@ import Canteen.Tests.UnpaidAmounts
 import Canteen.Tests.DeemedYearEnd
 import Canteen.Tests.CorporateEmigration
 import Canteen.Tests.AvailableForUse
+import Canteen.Tests.DebtTransfers
