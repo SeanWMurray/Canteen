@@ -292,6 +292,7 @@ Canteen/
     S66/LimitedPartnerResource.lean 66.8: a limited partner's resource expenses
     S39/ForeignExchange.lean      39(1.1), (2), 40(10), (11): foreign exchange gains and losses
     S95/BaseErosion.lean          95(2)(a.1)-(a.4), (b): base erosion
+    S135/PatronageDividends.lean  135: patronage dividends
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

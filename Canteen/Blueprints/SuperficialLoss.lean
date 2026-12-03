@@ -225,6 +225,7 @@ import Canteen.ITA.S261.FunctionalCurrency
 import Canteen.ITA.S66.LimitedPartnerResource
 import Canteen.ITA.S39.ForeignExchange
 import Canteen.ITA.S95.BaseErosion
+import Canteen.ITA.S135.PatronageDividends
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2594,6 +2595,19 @@ def blueprint : Blueprint where
             ``BaseErosion.insuranceIncluded, ``BaseErosion.debtIncluded, ``BaseErosion.partnershipDebtIncluded,
             ``BaseErosion.servicesIncluded, ``BaseErosion.sales_le, ``BaseErosion.local_goods, ``BaseErosion.services_le],
           uses := ["R173", "R183"] },
+        { id := "R227", kind := .law, title := "Patronage dividends", citation := "ITA 135(1), (2), (2.1), (3), (5), (7)"
+          statement := "A business deducts the payments it makes, under allocations in proportion to patronage held out to " ++
+            "its customers, within the year or 12 months after; if it does not allocate to all customers at the same rate, " ++
+            "only up to its income from member business plus its non-member allocations, the rest carried forward against " ++
+            "later member income. It withholds 15% of each payment to a taxable Canadian resident beyond $100 in the calendar " ++
+            "year, and the recipient includes the payment unless it relates to consumer goods or services. Proven: the " ++
+            "deduction never exceeds the payments, withholding never exceeds 15%, the first $100 is never withheld on, and the " ++
+            "carryforward never exceeds what was left undeducted."
+          lean := [``PatronageDividends.Year.paid, ``PatronageDividends.Year.nonMemberPaid,
+            ``PatronageDividends.Year.deduction, ``PatronageDividends.Year.undeducted, ``PatronageDividends.carryforward,
+            ``PatronageDividends.withholding, ``PatronageDividends.inclusion, ``PatronageDividends.deduction_le,
+            ``PatronageDividends.withholding_le, ``PatronageDividends.first_hundred, ``PatronageDividends.carry_le],
+          uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
