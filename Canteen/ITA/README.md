@@ -240,6 +240,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S142/FinancialInstitutionDebt.lean`: 142.4, 142.5(1) to (3), and Regulations 9203 and 9204, a financial institution's securities and debt obligations
 - `S142/DebtAccrual.lean`: 142.3, 142.6(1), (1.1), (1.2), and Regulations 9100 to 9102, accruing a financial institution's return on debt
 - `S142/FinancialInstitutions.lean`: 142.2 and the 248(1) definition of "restricted financial institution", which taxpayers are financial institutions and which property is marked to market
+- `S147/EmployerPensionContributions.lean`: 20(1)(q), 147.2(1) to (3), (7), (8), and Regulation 8516, an employer's deduction for registered pension plan contributions
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

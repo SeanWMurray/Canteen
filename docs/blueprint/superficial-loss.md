@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 283 statements:** 264 proven, 16 encoded, 3 not formalized.
+**Status of the 284 statements:** 265 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -283,16 +283,17 @@ graph TD
   n270["R241 · A financial institution's securities and debt obligations"]:::proven
   n271["R242 · Accruing a financial institution's return on debt"]:::proven
   n272["R243 · Financial institutions and mark-to-market property"]:::proven
-  n273["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n274["R87 · The student loan interest credit"]:::proven
-  n275["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n276["R35 · An individual's year, to taxable income and tax"]:::proven
-  n277["R48 · The minimum tax"]:::proven
-  n278["R11 · The principal residence exemption"]:::proven
-  n279["R2 · Cost of the substituted property"]:::proven
-  n280["N1 · Inputs decided by other provisions"]:::notFormalized
-  n281["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n282["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n273["R244 · An employer's registered pension plan contributions"]:::proven
+  n274["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n275["R87 · The student loan interest credit"]:::proven
+  n276["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n277["R35 · An individual's year, to taxable income and tax"]:::proven
+  n278["R48 · The minimum tax"]:::proven
+  n279["R11 · The principal residence exemption"]:::proven
+  n280["R2 · Cost of the substituted property"]:::proven
+  n281["N1 · Inputs decided by other provisions"]:::notFormalized
+  n282["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n283["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -540,59 +541,59 @@ graph TD
   n254 --> n267
   n262 --> n269
   n270 --> n271
-  n44 --> n273
-  n45 --> n273
-  n57 --> n273
-  n60 --> n273
-  n77 --> n273
-  n78 --> n273
-  n80 --> n273
-  n101 --> n273
-  n102 --> n273
-  n103 --> n273
-  n44 --> n276
-  n45 --> n276
-  n53 --> n276
-  n55 --> n276
-  n56 --> n276
-  n58 --> n276
-  n73 --> n276
-  n74 --> n276
-  n75 --> n276
-  n76 --> n276
-  n81 --> n276
-  n82 --> n276
-  n83 --> n276
-  n84 --> n276
-  n85 --> n276
-  n87 --> n276
-  n88 --> n276
-  n89 --> n276
-  n90 --> n276
-  n91 --> n276
-  n92 --> n276
-  n93 --> n276
-  n94 --> n276
-  n97 --> n276
-  n100 --> n276
-  n274 --> n276
-  n275 --> n276
+  n44 --> n274
+  n45 --> n274
+  n57 --> n274
+  n60 --> n274
+  n77 --> n274
+  n78 --> n274
+  n80 --> n274
+  n101 --> n274
+  n102 --> n274
+  n103 --> n274
+  n44 --> n277
+  n45 --> n277
+  n53 --> n277
+  n55 --> n277
+  n56 --> n277
+  n58 --> n277
+  n73 --> n277
+  n74 --> n277
+  n75 --> n277
+  n76 --> n277
+  n81 --> n277
+  n82 --> n277
+  n83 --> n277
+  n84 --> n277
+  n85 --> n277
+  n87 --> n277
+  n88 --> n277
+  n89 --> n277
+  n90 --> n277
+  n91 --> n277
+  n92 --> n277
+  n93 --> n277
+  n94 --> n277
+  n97 --> n277
+  n100 --> n277
+  n275 --> n277
   n276 --> n277
-  n44 --> n278
-  n50 --> n278
-  n11 --> n279
-  n1 --> n280
-  n5 --> n280
-  n6 --> n280
-  n8 --> n280
-  n37 --> n280
-  n279 --> n280
-  n38 --> n280
-  n30 --> n281
-  n32 --> n282
-  n34 --> n282
-  n39 --> n282
-  n42 --> n282
+  n277 --> n278
+  n44 --> n279
+  n50 --> n279
+  n11 --> n280
+  n1 --> n281
+  n5 --> n281
+  n6 --> n281
+  n8 --> n281
+  n37 --> n281
+  n280 --> n281
+  n38 --> n281
+  n30 --> n282
+  n32 --> n283
+  n34 --> n283
+  n39 --> n283
+  n42 --> n283
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -882,16 +883,17 @@ graph TD
   n270["R241"]:::proven
   n271["R242"]:::proven
   n272["R243"]:::proven
-  n273["R70"]:::proven
-  n274["R87"]:::proven
-  n275["R94"]:::proven
-  n276["R35"]:::proven
-  n277["R48"]:::proven
-  n278["R11"]:::proven
-  n279["R2"]:::proven
-  n280["N1"]:::notFormalized
-  n281["N2"]:::notFormalized
-  n282["N4"]:::notFormalized
+  n273["R244"]:::proven
+  n274["R70"]:::proven
+  n275["R87"]:::proven
+  n276["R94"]:::proven
+  n277["R35"]:::proven
+  n278["R48"]:::proven
+  n279["R11"]:::proven
+  n280["R2"]:::proven
+  n281["N1"]:::notFormalized
+  n282["N2"]:::notFormalized
+  n283["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1219,68 +1221,68 @@ graph TD
   n254 -.-> n267
   n262 -.-> n269
   n270 -.-> n271
-  n44 --> n273
-  n57 --> n273
-  n45 --> n273
-  n101 --> n273
-  n102 --> n273
-  n103 --> n273
-  n78 --> n273
-  n77 --> n273
-  n80 --> n273
-  n60 -.-> n273
-  n93 --> n276
-  n55 --> n276
-  n94 --> n276
-  n81 --> n276
-  n91 --> n276
-  n84 --> n276
-  n58 --> n276
-  n87 --> n276
-  n97 --> n276
-  n275 --> n276
-  n44 --> n276
-  n73 --> n276
-  n56 --> n276
-  n100 --> n276
-  n92 --> n276
-  n85 --> n276
-  n53 --> n276
-  n45 --> n276
-  n89 --> n276
-  n90 --> n276
-  n274 --> n276
-  n82 --> n276
-  n74 --> n276
-  n83 --> n276
-  n76 --> n276
-  n75 --> n276
-  n88 -.-> n276
+  n44 --> n274
+  n57 --> n274
+  n45 --> n274
+  n101 --> n274
+  n102 --> n274
+  n103 --> n274
+  n78 --> n274
+  n77 --> n274
+  n80 --> n274
+  n60 -.-> n274
+  n93 --> n277
   n55 --> n277
-  n276 --> n277
+  n94 --> n277
   n81 --> n277
   n91 --> n277
   n84 --> n277
   n58 --> n277
   n87 --> n277
+  n97 --> n277
+  n276 --> n277
+  n44 --> n277
   n73 --> n277
-  n45 --> n277
+  n56 --> n277
   n100 --> n277
-  n44 -.-> n278
-  n50 -.-> n278
-  n11 -.-> n279
-  n1 -.-> n280
-  n5 -.-> n280
-  n6 -.-> n280
-  n8 -.-> n280
-  n37 -.-> n280
-  n279 -.-> n280
-  n38 -.-> n280
-  n30 -.-> n281
-  n32 -.-> n282
-  n34 -.-> n282
-  n39 -.-> n282
-  n42 -.-> n282
+  n92 --> n277
+  n85 --> n277
+  n53 --> n277
+  n45 --> n277
+  n89 --> n277
+  n90 --> n277
+  n275 --> n277
+  n82 --> n277
+  n74 --> n277
+  n83 --> n277
+  n76 --> n277
+  n75 --> n277
+  n88 -.-> n277
+  n55 --> n278
+  n277 --> n278
+  n81 --> n278
+  n91 --> n278
+  n84 --> n278
+  n58 --> n278
+  n87 --> n278
+  n73 --> n278
+  n45 --> n278
+  n100 --> n278
+  n44 -.-> n279
+  n50 -.-> n279
+  n11 -.-> n280
+  n1 -.-> n281
+  n5 -.-> n281
+  n6 -.-> n281
+  n8 -.-> n281
+  n37 -.-> n281
+  n280 -.-> n281
+  n38 -.-> n281
+  n30 -.-> n282
+  n32 -.-> n283
+  n34 -.-> n283
+  n39 -.-> n283
+  n42 -.-> n283
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3483,6 +3485,14 @@ A financial institution amortizes the total return on its specified debt obligat
 A bank, trust company, credit union, insurer, money lender or investment dealer is a financial institution, as is a corporation controlled by financial institutions (not on a debtor's default) and a trust or partnership more than half held by them, unless it is an investment, mortgage investment, mutual fund or deposit insurance corporation or mutual fund trust. Its shares, fair value specified debt obligations (all of them for a dealer) and fair value tracking property are marked to market, except shares of corporations in which it has a significant interest (relation, or 10% of votes and value, counting related holders) and other excluded property. Proven: status only grows as control chains are followed; excluded entities never qualify, listed ones always do; default control and default or prescribed shares do not count; votes alone are not a significant interest; a related debt or a significant-interest share is never marked to market.
 
 **Lean:** [`Canteen.ITA.FinancialInstitutions.Entity`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L65), [`Canteen.ITA.FinancialInstitutions.Entity.qualifies`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L91), [`Canteen.ITA.FinancialInstitutions.status`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L100), [`Canteen.ITA.FinancialInstitutions.financialInstitution`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L107), [`Canteen.ITA.FinancialInstitutions.qualifies_mono`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L120), [`Canteen.ITA.FinancialInstitutions.status_mono`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L136), [`Canteen.ITA.FinancialInstitutions.excluded_never`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L147), [`Canteen.ITA.FinancialInstitutions.listed_is`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L155), [`Canteen.ITA.FinancialInstitutions.default_control`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L161), [`Canteen.ITA.FinancialInstitutions.significantInterest`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L186), [`Canteen.ITA.FinancialInstitutions.deemedShares`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L191), [`Canteen.ITA.FinancialInstitutions.disregarded`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L195), [`Canteen.ITA.FinancialInstitutions.needs_value`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L200), [`Canteen.ITA.FinancialInstitutions.fairValueProperty`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L208), [`Canteen.ITA.FinancialInstitutions.Instrument.specified`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L225), [`Canteen.ITA.FinancialInstitutions.Property.excluded`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L254), [`Canteen.ITA.FinancialInstitutions.Property.markToMarket`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L259), [`Canteen.ITA.FinancialInstitutions.significant_share`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L268), [`Canteen.ITA.FinancialInstitutions.debt_needs_fair_value`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L274), [`Canteen.ITA.FinancialInstitutions.dealer_debt`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L280), [`Canteen.ITA.FinancialInstitutions.related_debt`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L285)
+
+### R244. An employer's registered pension plan contributions
+
+**Status:** proven · **Citation:** ITA 20(1)(q); 147.2(1)-(3), (7), (8); ITR 8516(1)-(3)
+
+An employer deducts registered pension plan contributions made in the year or within 120 days after, for past service of its employees, once: money purchase and multi-employer contributions as the plan is registered, defined benefit contributions only as eligible contributions, recommended by an actuary on a valuation no more than 4 years old and approved by the Minister, which may disregard assets up to the lesser of the surplus and 25% of the liabilities; or prescribed solvency or pension standards contributions, not to a designated plan. Letter of credit payments and a predecessor's former employees count. Proven: the deduction never exceeds the contributions; the disregard is capped; with a surplus up to 25% the current service cost can still be funded, and beyond it a surplus covering that cost forces a contribution holiday; late or already deducted contributions and designated plans get nothing.
+
+**Lean:** [`Canteen.ITA.EmployerPensionContributions.Valuation.supports`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L76), [`Canteen.ITA.EmployerPensionContributions.Valuation.disregarded`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L84), [`Canteen.ITA.EmployerPensionContributions.Valuation.recommendation`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L87), [`Canteen.ITA.EmployerPensionContributions.Contribution.inWindow`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L113), [`Canteen.ITA.EmployerPensionContributions.Contribution.employees`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L117), [`Canteen.ITA.EmployerPensionContributions.Contribution.qualifies`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L121), [`Canteen.ITA.EmployerPensionContributions.deduction`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L133), [`Canteen.ITA.EmployerPensionContributions.deduction_le`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L171), [`Canteen.ITA.EmployerPensionContributions.disregard_le`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L189), [`Canteen.ITA.EmployerPensionContributions.current_service`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L197), [`Canteen.ITA.EmployerPensionContributions.holiday`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L205), [`Canteen.ITA.EmployerPensionContributions.late`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L211), [`Canteen.ITA.EmployerPensionContributions.once`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L215), [`Canteen.ITA.EmployerPensionContributions.designated`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L219)
 
 ### R70. A corporation's year, to taxable income and tax
 

@@ -271,6 +271,7 @@ import Canteen.ITA.S127.RelatedSupplies
 import Canteen.ITA.S142.FinancialInstitutionDebt
 import Canteen.ITA.S142.DebtAccrual
 import Canteen.ITA.S142.FinancialInstitutions
+import Canteen.ITA.S147.EmployerPensionContributions
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -587,3 +588,4 @@ import Canteen.Tests.RelatedSupplies
 import Canteen.Tests.FinancialInstitutionDebt
 import Canteen.Tests.DebtAccrual
 import Canteen.Tests.FinancialInstitutions
+import Canteen.Tests.EmployerPensionContributions

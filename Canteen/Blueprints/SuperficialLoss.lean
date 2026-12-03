@@ -242,6 +242,7 @@ import Canteen.ITA.S127.RelatedSupplies
 import Canteen.ITA.S142.FinancialInstitutionDebt
 import Canteen.ITA.S142.DebtAccrual
 import Canteen.ITA.S142.FinancialInstitutions
+import Canteen.ITA.S147.EmployerPensionContributions
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2850,6 +2851,27 @@ def blueprint : Blueprint where
             ``FinancialInstitutions.Property.markToMarket, ``FinancialInstitutions.significant_share,
             ``FinancialInstitutions.debt_needs_fair_value, ``FinancialInstitutions.dealer_debt,
             ``FinancialInstitutions.related_debt],
+          uses := [] },
+        { id := "R244", kind := .law, title := "An employer's registered pension plan contributions", citation := "ITA 20(1)(q); 147.2(1)-(3), (7), (8); ITR 8516(1)-(3)"
+          statement := "An employer deducts registered pension plan contributions made in the year or within 120 days after, for " ++
+            "past service of its employees, once: money purchase and multi-employer contributions as the plan is " ++
+            "registered, defined benefit contributions only as eligible contributions, recommended by an actuary on a " ++
+            "valuation no more than 4 years old and approved by the Minister, which may disregard assets up to the " ++
+            "lesser of the surplus and 25% of the liabilities; or prescribed solvency or pension standards " ++
+            "contributions, not to a designated plan. Letter of credit payments and a predecessor's former employees " ++
+            "count. Proven: the deduction never exceeds the contributions; the disregard is capped; with a surplus up " ++
+            "to 25% the current service cost can still be funded, and beyond it a surplus covering that cost forces a " ++
+            "contribution holiday; late or already deducted contributions and designated plans get nothing."
+          lean := [``EmployerPensionContributions.Valuation.supports,
+            ``EmployerPensionContributions.Valuation.disregarded,
+            ``EmployerPensionContributions.Valuation.recommendation,
+            ``EmployerPensionContributions.Contribution.inWindow,
+            ``EmployerPensionContributions.Contribution.employees,
+            ``EmployerPensionContributions.Contribution.qualifies, ``EmployerPensionContributions.deduction,
+            ``EmployerPensionContributions.deduction_le, ``EmployerPensionContributions.disregard_le,
+            ``EmployerPensionContributions.current_service, ``EmployerPensionContributions.holiday,
+            ``EmployerPensionContributions.late, ``EmployerPensionContributions.once,
+            ``EmployerPensionContributions.designated],
           uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
