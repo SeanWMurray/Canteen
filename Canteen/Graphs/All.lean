@@ -231,6 +231,7 @@ import Canteen.ITA.S142.DebtAccrual
 import Canteen.ITA.S142.FinancialInstitutions
 import Canteen.ITA.S147.EmployerPensionContributions
 import Canteen.ITA.S127.AssistanceRepayments
+import Canteen.ITA.S161.LateTax
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -577,6 +578,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S142.FinancialInstitutions, "142.2 financial institutions"),
    (`Canteen.ITA.S147.EmployerPensionContributions, "147.2 employer RPP contributions"),
    (`Canteen.ITA.S127.AssistanceRepayments, "127(18)-(20), (10.7) assistance repayment"),
+   (`Canteen.ITA.S161.LateTax, "161, 163.1 interest and penalties"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

@@ -244,6 +244,7 @@ import Canteen.ITA.S142.DebtAccrual
 import Canteen.ITA.S142.FinancialInstitutions
 import Canteen.ITA.S147.EmployerPensionContributions
 import Canteen.ITA.S127.AssistanceRepayments
+import Canteen.ITA.S161.LateTax
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2895,6 +2896,26 @@ def blueprint : Blueprint where
             ``AssistanceRepayments.at_limit, ``AssistanceRepayments.deemed_none,
             ``AssistanceRepayments.property_cost],
           uses := ["R166"] },
+        { id := "R246", kind := .law, title := "Interest and penalties on a corporation's late tax", citation := "ITA 161(1), (2), (2.2); 162(1), (2); 163.1; 235; 248(11); ITR 4301"
+          statement := "Unpaid instalments bear interest, compounded daily at the basic rate plus 4 points, from their due days " ++
+            "to payment or the balance-due day (payments applied to the earliest first), and unpaid tax bears it " ++
+            "after; the interest to the balance-due day is limited to what it would be if nothing were paid less the " ++
+            "same interest on the payments made, so early payments offset late ones. Instalment interest over the " ++
+            "greater of $1,000 and a quarter of the no-payment interest draws a 50% penalty. A late return costs 5% " ++
+            "of the unpaid tax and 1% a month up to 12 (10% and 2% up to 20 on a repeat after a demand), and a large " ++
+            "corporation 0.0005% of its capital a month up to 40. Proven: compounding only grows and is monotone; " ++
+            "payments account for every instalment exactly once; the limit holds; no penalty under $1,000 and at most " ++
+            "half the interest; late filing at most 17% (50% on a repeat), nothing if the tax was paid; at most 40 " ++
+            "months."
+          lean := [``LateTax.owedRate, ``LateTax.grow, ``LateTax.interestOn, ``LateTax.cover,
+            ``LateTax.allocate, ``LateTax.partInterest, ``LateTax.instalmentInterest, ``LateTax.ifNothingPaid,
+            ``LateTax.offset, ``LateTax.limited, ``LateTax.arrears, ``LateTax.instalmentPenalty,
+            ``LateTax.lateFiling, ``LateTax.repeatLateFiling, ``LateTax.filingPenalty,
+            ``LateTax.largeCorporation, ``LateTax.grow_ge, ``LateTax.grow_zero, ``LateTax.grow_mono,
+            ``LateTax.cover_total, ``LateTax.allocate_total, ``LateTax.limited_le,
+            ``LateTax.penalty_threshold, ``LateTax.penalty_half, ``LateTax.late_filing_le,
+            ``LateTax.repeat_le, ``LateTax.paid_no_penalty, ``LateTax.large_cap],
+          uses := ["R220"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
