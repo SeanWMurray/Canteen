@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 307 statements:** 288 proven, 16 encoded, 3 not formalized.
+**Status of the 309 statements:** 290 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -307,16 +307,18 @@ graph TD
   n294["R265 · Offshore investment fund property"]:::proven
   n295["R266 · Livestock and bees in drought and flood regions"]:::proven
   n296["R267 · The Canada emergency wage subsidy"]:::proven
-  n297["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n298["R87 · The student loan interest credit"]:::proven
-  n299["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n300["R35 · An individual's year, to taxable income and tax"]:::proven
-  n301["R48 · The minimum tax"]:::proven
-  n302["R11 · The principal residence exemption"]:::proven
-  n303["R2 · Cost of the substituted property"]:::proven
-  n304["N1 · Inputs decided by other provisions"]:::notFormalized
-  n305["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n306["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n297["R268 · The Canada emergency rent subsidy"]:::proven
+  n298["R269 · The Canada recovery hiring program"]:::proven
+  n299["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n300["R87 · The student loan interest credit"]:::proven
+  n301["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n302["R35 · An individual's year, to taxable income and tax"]:::proven
+  n303["R48 · The minimum tax"]:::proven
+  n304["R11 · The principal residence exemption"]:::proven
+  n305["R2 · Cost of the substituted property"]:::proven
+  n306["N1 · Inputs decided by other provisions"]:::notFormalized
+  n307["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n308["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -608,59 +610,62 @@ graph TD
   n209 --> n296
   n291 --> n296
   n295 --> n296
-  n44 --> n297
-  n45 --> n297
-  n57 --> n297
-  n60 --> n297
-  n77 --> n297
-  n78 --> n297
-  n80 --> n297
-  n101 --> n297
-  n102 --> n297
-  n103 --> n297
-  n44 --> n300
-  n45 --> n300
-  n53 --> n300
-  n55 --> n300
-  n56 --> n300
-  n58 --> n300
-  n73 --> n300
-  n74 --> n300
-  n75 --> n300
-  n76 --> n300
-  n81 --> n300
-  n82 --> n300
-  n83 --> n300
-  n84 --> n300
-  n85 --> n300
-  n87 --> n300
-  n88 --> n300
-  n89 --> n300
-  n90 --> n300
-  n91 --> n300
-  n92 --> n300
-  n93 --> n300
-  n94 --> n300
-  n97 --> n300
-  n100 --> n300
-  n298 --> n300
-  n299 --> n300
-  n300 --> n301
+  n296 --> n297
+  n296 --> n298
+  n297 --> n298
+  n44 --> n299
+  n45 --> n299
+  n57 --> n299
+  n60 --> n299
+  n77 --> n299
+  n78 --> n299
+  n80 --> n299
+  n101 --> n299
+  n102 --> n299
+  n103 --> n299
   n44 --> n302
-  n50 --> n302
-  n11 --> n303
-  n1 --> n304
-  n5 --> n304
-  n6 --> n304
-  n8 --> n304
-  n37 --> n304
-  n303 --> n304
-  n38 --> n304
-  n30 --> n305
-  n32 --> n306
-  n34 --> n306
-  n39 --> n306
-  n42 --> n306
+  n45 --> n302
+  n53 --> n302
+  n55 --> n302
+  n56 --> n302
+  n58 --> n302
+  n73 --> n302
+  n74 --> n302
+  n75 --> n302
+  n76 --> n302
+  n81 --> n302
+  n82 --> n302
+  n83 --> n302
+  n84 --> n302
+  n85 --> n302
+  n87 --> n302
+  n88 --> n302
+  n89 --> n302
+  n90 --> n302
+  n91 --> n302
+  n92 --> n302
+  n93 --> n302
+  n94 --> n302
+  n97 --> n302
+  n100 --> n302
+  n300 --> n302
+  n301 --> n302
+  n302 --> n303
+  n44 --> n304
+  n50 --> n304
+  n11 --> n305
+  n1 --> n306
+  n5 --> n306
+  n6 --> n306
+  n8 --> n306
+  n37 --> n306
+  n305 --> n306
+  n38 --> n306
+  n30 --> n307
+  n32 --> n308
+  n34 --> n308
+  n39 --> n308
+  n42 --> n308
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -974,16 +979,18 @@ graph TD
   n294["R265"]:::proven
   n295["R266"]:::proven
   n296["R267"]:::proven
-  n297["R70"]:::proven
-  n298["R87"]:::proven
-  n299["R94"]:::proven
-  n300["R35"]:::proven
-  n301["R48"]:::proven
-  n302["R11"]:::proven
-  n303["R2"]:::proven
-  n304["N1"]:::notFormalized
-  n305["N2"]:::notFormalized
-  n306["N4"]:::notFormalized
+  n297["R268"]:::proven
+  n298["R269"]:::proven
+  n299["R70"]:::proven
+  n300["R87"]:::proven
+  n301["R94"]:::proven
+  n302["R35"]:::proven
+  n303["R48"]:::proven
+  n304["R11"]:::proven
+  n305["R2"]:::proven
+  n306["N1"]:::notFormalized
+  n307["N2"]:::notFormalized
+  n308["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1355,68 +1362,71 @@ graph TD
   n209 -.-> n296
   n291 -.-> n296
   n295 -.-> n296
-  n44 --> n297
-  n57 --> n297
-  n45 --> n297
-  n101 --> n297
-  n102 --> n297
-  n103 --> n297
-  n78 --> n297
-  n77 --> n297
-  n80 --> n297
-  n60 -.-> n297
-  n93 --> n300
-  n55 --> n300
-  n94 --> n300
-  n81 --> n300
-  n91 --> n300
-  n84 --> n300
-  n58 --> n300
-  n87 --> n300
-  n97 --> n300
-  n299 --> n300
-  n44 --> n300
-  n73 --> n300
-  n56 --> n300
-  n100 --> n300
-  n92 --> n300
-  n85 --> n300
-  n53 --> n300
-  n45 --> n300
-  n89 --> n300
-  n90 --> n300
-  n298 --> n300
-  n82 --> n300
-  n74 --> n300
-  n83 --> n300
-  n76 --> n300
-  n75 --> n300
-  n88 -.-> n300
-  n55 --> n301
-  n300 --> n301
-  n81 --> n301
-  n91 --> n301
-  n84 --> n301
-  n58 --> n301
-  n87 --> n301
-  n73 --> n301
-  n45 --> n301
-  n100 --> n301
-  n44 -.-> n302
-  n50 -.-> n302
-  n11 -.-> n303
-  n1 -.-> n304
-  n5 -.-> n304
-  n6 -.-> n304
-  n8 -.-> n304
-  n37 -.-> n304
-  n303 -.-> n304
-  n38 -.-> n304
-  n30 -.-> n305
-  n32 -.-> n306
-  n34 -.-> n306
-  n39 -.-> n306
-  n42 -.-> n306
+  n296 --> n297
+  n296 --> n298
+  n297 -.-> n298
+  n44 --> n299
+  n57 --> n299
+  n45 --> n299
+  n101 --> n299
+  n102 --> n299
+  n103 --> n299
+  n78 --> n299
+  n77 --> n299
+  n80 --> n299
+  n60 -.-> n299
+  n93 --> n302
+  n55 --> n302
+  n94 --> n302
+  n81 --> n302
+  n91 --> n302
+  n84 --> n302
+  n58 --> n302
+  n87 --> n302
+  n97 --> n302
+  n301 --> n302
+  n44 --> n302
+  n73 --> n302
+  n56 --> n302
+  n100 --> n302
+  n92 --> n302
+  n85 --> n302
+  n53 --> n302
+  n45 --> n302
+  n89 --> n302
+  n90 --> n302
+  n300 --> n302
+  n82 --> n302
+  n74 --> n302
+  n83 --> n302
+  n76 --> n302
+  n75 --> n302
+  n88 -.-> n302
+  n55 --> n303
+  n302 --> n303
+  n81 --> n303
+  n91 --> n303
+  n84 --> n303
+  n58 --> n303
+  n87 --> n303
+  n73 --> n303
+  n45 --> n303
+  n100 --> n303
+  n44 -.-> n304
+  n50 -.-> n304
+  n11 -.-> n305
+  n1 -.-> n306
+  n5 -.-> n306
+  n6 -.-> n306
+  n8 -.-> n306
+  n37 -.-> n306
+  n305 -.-> n306
+  n38 -.-> n306
+  n30 -.-> n307
+  n32 -.-> n308
+  n34 -.-> n308
+  n39 -.-> n308
+  n42 -.-> n308
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3811,6 +3821,22 @@ A farmer in a prescribed drought or flood region whose breeding herd (or breedin
 For each of twenty-eight four-week periods from March 2020 to May 2022, an employer whose revenue fell is deemed to have overpaid its tax. For the first four periods (revenue down 15%, then 30%) it gets for each employee and week the greater of 75% of pay up to $847 (nil if not at arm's length) and the least of pay, 75% of baseline pay and $847. Later it gets a base percentage (stepping down with the period and with the decline) plus a top-up for declines over 50%, times pay up to $1,129 (up to baseline pay if not at arm's length), with separate rules for employees on leave with pay, less the 10% subsidy and work-sharing benefits, plus employer contributions for those on leave. A lower decline is raised to the previous period's; public companies paying dividends to individuals get nothing. Proven: the base percentage at most 75% and the top-up at most 35%, both nil without a decline, the safe harbour never lowering the decline, at most $846.75 a week from (E + F) × G at a combined 75%, nil for a non-arm's length employee with no baseline, nil after dividends, never more than claimed, and only one of the wage and hiring subsidies.
 
 **Lean:** [`Canteen.ITA.WageSubsidy.reduction`](../../Canteen/ITA/S125_7/WageSubsidy.lean#L55), [`Canteen.ITA.WageSubsidy.specified`](../../Canteen/ITA/S125_7/WageSubsidy.lean#L59), [`Canteen.ITA.WageSubsidy.basePct`](../../Canteen/ITA/S125_7/WageSubsidy.lean#L62), [`Canteen.ITA.WageSubsidy.topUpPct`](../../Canteen/ITA/S125_7/WageSubsidy.lean#L79), [`Canteen.ITA.WageSubsidy.Period.rrp`](../../Canteen/ITA/S125_7/WageSubsidy.lean#L123), [`Canteen.ITA.WageSubsidy.Period.topUpRrp`](../../Canteen/ITA/S125_7/WageSubsidy.lean#L127), [`Canteen.ITA.WageSubsidy.Period.qualifies`](../../Canteen/ITA/S125_7/WageSubsidy.lean#L135), [`Canteen.ITA.WageSubsidy.Week.early`](../../Canteen/ITA/S125_7/WageSubsidy.lean#L157), [`Canteen.ITA.WageSubsidy.Week.later`](../../Canteen/ITA/S125_7/WageSubsidy.lean#L162), [`Canteen.ITA.WageSubsidy.Week.amount`](../../Canteen/ITA/S125_7/WageSubsidy.lean#L166), [`Canteen.ITA.WageSubsidy.Week.d`](../../Canteen/ITA/S125_7/WageSubsidy.lean#L176), [`Canteen.ITA.WageSubsidy.subsidy`](../../Canteen/ITA/S125_7/WageSubsidy.lean#L180), [`Canteen.ITA.WageSubsidy.choose`](../../Canteen/ITA/S125_7/WageSubsidy.lean#L186), [`Canteen.ITA.WageSubsidy.base_le`](../../Canteen/ITA/S125_7/WageSubsidy.lean#L191), [`Canteen.ITA.WageSubsidy.topUp_le`](../../Canteen/ITA/S125_7/WageSubsidy.lean#L196), [`Canteen.ITA.WageSubsidy.base_zero`](../../Canteen/ITA/S125_7/WageSubsidy.lean#L201), [`Canteen.ITA.WageSubsidy.topUp_zero`](../../Canteen/ITA/S125_7/WageSubsidy.lean#L207), [`Canteen.ITA.WageSubsidy.safe_harbour`](../../Canteen/ITA/S125_7/WageSubsidy.lean#L213), [`Canteen.ITA.WageSubsidy.later_le`](../../Canteen/ITA/S125_7/WageSubsidy.lean#L219), [`Canteen.ITA.WageSubsidy.non_arms_length`](../../Canteen/ITA/S125_7/WageSubsidy.lean#L227), [`Canteen.ITA.WageSubsidy.dividends`](../../Canteen/ITA/S125_7/WageSubsidy.lean#L239), [`Canteen.ITA.WageSubsidy.claimed_le`](../../Canteen/ITA/S125_7/WageSubsidy.lean#L243), [`Canteen.ITA.WageSubsidy.choose_one`](../../Canteen/ITA/S125_7/WageSubsidy.lean#L250)
+
+### R268. The Canada emergency rent subsidy
+
+**Status:** proven · **Citation:** ITA 125.7(1) "rent subsidy percentage", "rent top-up percentage", "qualifying rent expense", (2.1), (11)-(13) · **Uses:** R267
+
+From October 2020 to May 2022 a renter whose revenue fell is deemed to have overpaid its tax by its rent subsidy percentage (up to 65% until June 2021, then the wage subsidy's base and top-up percentages) of its qualifying rent expenses, up to $75,000 a property and $300,000 (later $1,000,000) shared among affiliated claimants, plus a top-up of up to 25% for each property closed by a public health order. Proven: the percentage at most 65% in the early periods, the expense at most $75,000, the top-up at most 25%, the shared cap, nothing for an affiliate without an agreed share, no top-up without a base subsidy, and never more than claimed.
+
+**Lean:** [`Canteen.ITA.RentSubsidy.rentPct`](../../Canteen/ITA/S125_7/RentSubsidy.lean#L37), [`Canteen.ITA.RentSubsidy.Property.expense`](../../Canteen/ITA/S125_7/RentSubsidy.lean#L53), [`Canteen.ITA.RentSubsidy.Property.topUpPct`](../../Canteen/ITA/S125_7/RentSubsidy.lean#L56), [`Canteen.ITA.RentSubsidy.cap`](../../Canteen/ITA/S125_7/RentSubsidy.lean#L60), [`Canteen.ITA.RentSubsidy.Claim.d`](../../Canteen/ITA/S125_7/RentSubsidy.lean#L72), [`Canteen.ITA.RentSubsidy.Claim.a`](../../Canteen/ITA/S125_7/RentSubsidy.lean#L75), [`Canteen.ITA.RentSubsidy.Claim.b`](../../Canteen/ITA/S125_7/RentSubsidy.lean#L77), [`Canteen.ITA.RentSubsidy.subsidy`](../../Canteen/ITA/S125_7/RentSubsidy.lean#L80), [`Canteen.ITA.RentSubsidy.rentPct_le`](../../Canteen/ITA/S125_7/RentSubsidy.lean#L91), [`Canteen.ITA.RentSubsidy.rentPct_early`](../../Canteen/ITA/S125_7/RentSubsidy.lean#L100), [`Canteen.ITA.RentSubsidy.expense_le`](../../Canteen/ITA/S125_7/RentSubsidy.lean#L105), [`Canteen.ITA.RentSubsidy.topUp_le'`](../../Canteen/ITA/S125_7/RentSubsidy.lean#L109), [`Canteen.ITA.RentSubsidy.d_le`](../../Canteen/ITA/S125_7/RentSubsidy.lean#L116), [`Canteen.ITA.RentSubsidy.no_share`](../../Canteen/ITA/S125_7/RentSubsidy.lean#L119), [`Canteen.ITA.RentSubsidy.no_topUp`](../../Canteen/ITA/S125_7/RentSubsidy.lean#L123), [`Canteen.ITA.RentSubsidy.claimed_le`](../../Canteen/ITA/S125_7/RentSubsidy.lean#L127)
+
+### R269. The Canada recovery hiring program
+
+**Status:** proven · **Citation:** ITA 125.7(1) "qualifying recovery entity", "recovery wage subsidy rate", "total current period remuneration", "total base period remuneration", (2.2), (9.2) · **Uses:** R267, R268
+
+From June 2021 to May 2022 a CCPC (or a partnership mostly held by them, or another non-corporate employer) whose revenue fell (by more than 10% from July 2021) is deemed to have overpaid its tax by 50% (40% and 30% in September and October 2021) of the growth in its payroll over March 14 to April 10, 2021, each week's pay counted up to $1,129 (up to baseline for a non-arm's length employee, nil on leave), only if larger than its wage subsidy. Proven: each week at most $1,129, the rate at most 50%, nothing without payroll growth, at most half the growth, and nothing for a non-CCPC corporation.
+
+**Lean:** [`Canteen.ITA.RecoveryHiring.rate`](../../Canteen/ITA/S125_7/RecoveryHiring.lean#L30), [`Canteen.ITA.RecoveryHiring.counted`](../../Canteen/ITA/S125_7/RecoveryHiring.lean#L35), [`Canteen.ITA.RecoveryHiring.total`](../../Canteen/ITA/S125_7/RecoveryHiring.lean#L39), [`Canteen.ITA.RecoveryHiring.qualifies`](../../Canteen/ITA/S125_7/RecoveryHiring.lean#L50), [`Canteen.ITA.RecoveryHiring.subsidy`](../../Canteen/ITA/S125_7/RecoveryHiring.lean#L55), [`Canteen.ITA.RecoveryHiring.counted_le`](../../Canteen/ITA/S125_7/RecoveryHiring.lean#L61), [`Canteen.ITA.RecoveryHiring.rate_le`](../../Canteen/ITA/S125_7/RecoveryHiring.lean#L67), [`Canteen.ITA.RecoveryHiring.no_growth`](../../Canteen/ITA/S125_7/RecoveryHiring.lean#L72), [`Canteen.ITA.RecoveryHiring.half`](../../Canteen/ITA/S125_7/RecoveryHiring.lean#L80), [`Canteen.ITA.RecoveryHiring.non_ccpc`](../../Canteen/ITA/S125_7/RecoveryHiring.lean#L97)
 
 ### R70. A corporation's year, to taxable income and tax
 

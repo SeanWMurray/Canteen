@@ -264,6 +264,8 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S94_1/OffshoreInvestmentFunds.lean`: 94.1, offshore investment fund property
 - `S80_3/LivestockDeferral.lean`: 80.3, livestock and bees in drought and flood regions
 - `S125_7/WageSubsidy.lean`: 125.7, the Canada emergency wage subsidy
+- `S125_7/RentSubsidy.lean`: 125.7(2.1), the Canada emergency rent subsidy
+- `S125_7/RecoveryHiring.lean`: 125.7(2.2), the Canada recovery hiring program
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

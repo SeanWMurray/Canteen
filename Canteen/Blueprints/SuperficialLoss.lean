@@ -266,6 +266,8 @@ import Canteen.ITA.S125_2.ZeroEmissionManufacturing
 import Canteen.ITA.S94_1.OffshoreInvestmentFunds
 import Canteen.ITA.S80_3.LivestockDeferral
 import Canteen.ITA.S125_7.WageSubsidy
+import Canteen.ITA.S125_7.RentSubsidy
+import Canteen.ITA.S125_7.RecoveryHiring
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3342,6 +3344,32 @@ def blueprint : Blueprint where
             ``WageSubsidy.safe_harbour, ``WageSubsidy.later_le, ``WageSubsidy.non_arms_length,
             ``WageSubsidy.dividends, ``WageSubsidy.claimed_le, ``WageSubsidy.choose_one],
           uses := ["R180", "R262", "R266"] },
+        { id := "R268", kind := .law, title := "The Canada emergency rent subsidy", citation := "ITA 125.7(1) \"rent subsidy percentage\", \"rent top-up percentage\", \"qualifying rent expense\", (2.1), (11)-(13)"
+          statement := "From October 2020 to May 2022 a renter whose revenue fell is deemed to have overpaid its tax by its rent " ++
+            "subsidy percentage (up to 65% until June 2021, then the wage subsidy's base and top-up percentages) of " ++
+            "its qualifying rent expenses, up to $75,000 a property and $300,000 (later $1,000,000) shared among " ++
+            "affiliated claimants, plus a top-up of up to 25% for each property closed by a public health order. " ++
+            "Proven: the percentage at most 65% in the early periods, the expense at most $75,000, the top-up at most " ++
+            "25%, the shared cap, nothing for an affiliate without an agreed share, no top-up without a base subsidy, " ++
+            "and never more than claimed."
+          lean := [``RentSubsidy.rentPct, ``RentSubsidy.Property.expense, ``RentSubsidy.Property.topUpPct,
+            ``RentSubsidy.cap, ``RentSubsidy.Claim.d, ``RentSubsidy.Claim.a, ``RentSubsidy.Claim.b,
+            ``RentSubsidy.subsidy, ``RentSubsidy.rentPct_le, ``RentSubsidy.rentPct_early,
+            ``RentSubsidy.expense_le, ``RentSubsidy.topUp_le', ``RentSubsidy.d_le, ``RentSubsidy.no_share,
+            ``RentSubsidy.no_topUp, ``RentSubsidy.claimed_le],
+          uses := ["R267"] },
+        { id := "R269", kind := .law, title := "The Canada recovery hiring program", citation := "ITA 125.7(1) \"qualifying recovery entity\", \"recovery wage subsidy rate\", \"total current period remuneration\", \"total base period remuneration\", (2.2), (9.2)"
+          statement := "From June 2021 to May 2022 a CCPC (or a partnership mostly held by them, or another non-corporate " ++
+            "employer) whose revenue fell (by more than 10% from July 2021) is deemed to have overpaid its tax by 50% " ++
+            "(40% and 30% in September and October 2021) of the growth in its payroll over March 14 to April 10, " ++
+            "2021, each week's pay counted up to $1,129 (up to baseline for a non-arm's length employee, nil on " ++
+            "leave), only if larger than its wage subsidy. Proven: each week at most $1,129, the rate at most 50%, " ++
+            "nothing without payroll growth, at most half the growth, and nothing for a non-CCPC corporation."
+          lean := [``RecoveryHiring.rate, ``RecoveryHiring.counted, ``RecoveryHiring.total,
+            ``RecoveryHiring.qualifies, ``RecoveryHiring.subsidy, ``RecoveryHiring.counted_le,
+            ``RecoveryHiring.rate_le, ``RecoveryHiring.no_growth, ``RecoveryHiring.half,
+            ``RecoveryHiring.non_ccpc],
+          uses := ["R267", "R268"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -253,6 +253,8 @@ import Canteen.ITA.S125_2.ZeroEmissionManufacturing
 import Canteen.ITA.S94_1.OffshoreInvestmentFunds
 import Canteen.ITA.S80_3.LivestockDeferral
 import Canteen.ITA.S125_7.WageSubsidy
+import Canteen.ITA.S125_7.RentSubsidy
+import Canteen.ITA.S125_7.RecoveryHiring
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -621,6 +623,8 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S94_1.OffshoreInvestmentFunds, "94.1 offshore investment funds"),
    (`Canteen.ITA.S80_3.LivestockDeferral, "80.3 livestock deferral"),
    (`Canteen.ITA.S125_7.WageSubsidy, "125.7 wage subsidy"),
+   (`Canteen.ITA.S125_7.RentSubsidy, "125.7(2.1) rent subsidy"),
+   (`Canteen.ITA.S125_7.RecoveryHiring, "125.7(2.2) recovery hiring"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

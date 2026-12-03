@@ -333,6 +333,8 @@ Canteen/
     S94_1/OffshoreInvestmentFunds.lean94.1: offshore investment fund property
     S80_3/LivestockDeferral.lean  80.3: livestock and bee deferrals
     S125_7/WageSubsidy.lean       125.7(2): the Canada emergency wage subsidy
+    S125_7/RentSubsidy.lean       125.7(2.1): the Canada emergency rent subsidy
+    S125_7/RecoveryHiring.lean    125.7(2.2): the Canada recovery hiring program
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not
