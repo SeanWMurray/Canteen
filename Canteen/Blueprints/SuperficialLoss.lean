@@ -199,6 +199,7 @@ import Canteen.ITA.S181.TaxableCapital
 import Canteen.ITA.S125.AdjustedInvestmentIncome
 import Canteen.ITA.S125_4.FilmCredits
 import Canteen.ITA.S127_45.CleanTechnology
+import Canteen.ITA.S127_48.CleanHydrogen
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2290,6 +2291,15 @@ def blueprint : Blueprint where
           lean := [``CleanTechnology.rate, ``CleanTechnology.Property.base, ``CleanTechnology.Property.appliedRate,
             ``CleanTechnology.Property.credit, ``CleanTechnology.recapture, ``CleanTechnology.labourPenalty, ``CleanTechnology.rate_le,
             ``CleanTechnology.credit_le, ``CleanTechnology.reduced, ``CleanTechnology.recapture_le], uses := ["R180"] },
+        { id := "R201", kind := .law, title := "The clean hydrogen investment tax credit", citation := "ITA 127.48(1)-(3), (16)-(18); 127.46(2)"
+          statement := "A taxable Canadian corporation earns a refundable credit on clean hydrogen property by the project's " ++
+            "expected carbon intensity: 40% under 0.75, 25% under 2, 15% under 4 (15% for clean ammonia equipment), halved in " ++
+            "2034 and nil after, 10 points less without the labour election; late compliance reports cost 4% a year of the " ++
+            "credits, and a higher actual intensity claws back the difference in rates. Proven: never more than 40%, nil at " ++
+            "4 or more, the penalty within the credits, and no recovery within the same tier."
+          lean := [``CleanHydrogen.rate, ``CleanHydrogen.Property.appliedRate, ``CleanHydrogen.Property.credit,
+            ``CleanHydrogen.Property.recovery, ``CleanHydrogen.latePenalty, ``CleanHydrogen.rate_le, ``CleanHydrogen.dirty,
+            ``CleanHydrogen.penalty_le, ``CleanHydrogen.same_tier], uses := ["R200"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

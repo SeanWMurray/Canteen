@@ -266,6 +266,7 @@ Canteen/
     S125/AdjustedInvestmentIncome.lean   129(4), 125(7): (adjusted) aggregate investment income
     S125_4/FilmCredits.lean    125.4, 125.5: film and video credits
     S127_45/CleanTechnology.lean   127.45, 127.46: clean technology credit
+    S127_48/CleanHydrogen.lean 127.48: clean hydrogen credit
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

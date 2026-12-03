@@ -214,8 +214,9 @@ flowchart BT
   v205["129(4), 125(7) aggregate and adjusted aggregate investment income"]:::prov
   v206["125.4, 125.5 film and video credits"]:::prov
   v207["127.45, 127.46 clean technology credit"]:::prov
-  v208["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v209["50(2) bad personal-use debts"]:::prov
+  v208["127.48 clean hydrogen credit"]:::prov
+  v209["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v210["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -335,13 +336,13 @@ flowchart BT
   v184 --> v189
   v81 --> v204
   v81 --> v205
-  v19 --> v208
-  v20 --> v208
-  v32 --> v208
-  v80 --> v208
-  v71 --> v208
-  v81 --> v208
-  v73 --> v208
-  v35 --> v208
+  v19 --> v209
+  v20 --> v209
+  v32 --> v209
+  v80 --> v209
+  v71 --> v209
+  v81 --> v209
+  v73 --> v209
+  v35 --> v209
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
