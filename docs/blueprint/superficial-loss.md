@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 260 statements:** 241 proven, 16 encoded, 3 not formalized.
+**Status of the 261 statements:** 242 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -260,16 +260,17 @@ graph TD
   n247["R218 · Accrued interest on transfers of debt, and prepayment penalties"]:::proven
   n248["R219 · Reclassification, and acquisitions and dispositions of leased property"]:::proven
   n249["R220 · Corporate instalments"]:::proven
-  n250["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n251["R87 · The student loan interest credit"]:::proven
-  n252["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n253["R35 · An individual's year, to taxable income and tax"]:::proven
-  n254["R48 · The minimum tax"]:::proven
-  n255["R11 · The principal residence exemption"]:::proven
-  n256["R2 · Cost of the substituted property"]:::proven
-  n257["N1 · Inputs decided by other provisions"]:::notFormalized
-  n258["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n259["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n250["R221 · The surplus a foreign affiliate's dividend is paid from"]:::proven
+  n251["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n252["R87 · The student loan interest credit"]:::proven
+  n253["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n254["R35 · An individual's year, to taxable income and tax"]:::proven
+  n255["R48 · The minimum tax"]:::proven
+  n256["R11 · The principal residence exemption"]:::proven
+  n257["R2 · Cost of the substituted property"]:::proven
+  n258["N1 · Inputs decided by other provisions"]:::notFormalized
+  n259["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n260["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -498,59 +499,60 @@ graph TD
   n81 --> n247
   n125 --> n248
   n165 --> n249
-  n44 --> n250
-  n45 --> n250
-  n57 --> n250
-  n60 --> n250
-  n77 --> n250
-  n78 --> n250
-  n80 --> n250
-  n101 --> n250
-  n102 --> n250
-  n103 --> n250
-  n44 --> n253
-  n45 --> n253
-  n53 --> n253
-  n55 --> n253
-  n56 --> n253
-  n58 --> n253
-  n73 --> n253
-  n74 --> n253
-  n75 --> n253
-  n76 --> n253
-  n81 --> n253
-  n82 --> n253
-  n83 --> n253
-  n84 --> n253
-  n85 --> n253
-  n87 --> n253
-  n88 --> n253
-  n89 --> n253
-  n90 --> n253
-  n91 --> n253
-  n92 --> n253
-  n93 --> n253
-  n94 --> n253
-  n97 --> n253
-  n100 --> n253
-  n251 --> n253
-  n252 --> n253
+  n202 --> n250
+  n44 --> n251
+  n45 --> n251
+  n57 --> n251
+  n60 --> n251
+  n77 --> n251
+  n78 --> n251
+  n80 --> n251
+  n101 --> n251
+  n102 --> n251
+  n103 --> n251
+  n44 --> n254
+  n45 --> n254
+  n53 --> n254
+  n55 --> n254
+  n56 --> n254
+  n58 --> n254
+  n73 --> n254
+  n74 --> n254
+  n75 --> n254
+  n76 --> n254
+  n81 --> n254
+  n82 --> n254
+  n83 --> n254
+  n84 --> n254
+  n85 --> n254
+  n87 --> n254
+  n88 --> n254
+  n89 --> n254
+  n90 --> n254
+  n91 --> n254
+  n92 --> n254
+  n93 --> n254
+  n94 --> n254
+  n97 --> n254
+  n100 --> n254
+  n252 --> n254
   n253 --> n254
-  n44 --> n255
-  n50 --> n255
-  n11 --> n256
-  n1 --> n257
-  n5 --> n257
-  n6 --> n257
-  n8 --> n257
-  n37 --> n257
-  n256 --> n257
-  n38 --> n257
-  n30 --> n258
-  n32 --> n259
-  n34 --> n259
-  n39 --> n259
-  n42 --> n259
+  n254 --> n255
+  n44 --> n256
+  n50 --> n256
+  n11 --> n257
+  n1 --> n258
+  n5 --> n258
+  n6 --> n258
+  n8 --> n258
+  n37 --> n258
+  n257 --> n258
+  n38 --> n258
+  n30 --> n259
+  n32 --> n260
+  n34 --> n260
+  n39 --> n260
+  n42 --> n260
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -817,16 +819,17 @@ graph TD
   n247["R218"]:::proven
   n248["R219"]:::proven
   n249["R220"]:::proven
-  n250["R70"]:::proven
-  n251["R87"]:::proven
-  n252["R94"]:::proven
-  n253["R35"]:::proven
-  n254["R48"]:::proven
-  n255["R11"]:::proven
-  n256["R2"]:::proven
-  n257["N1"]:::notFormalized
-  n258["N2"]:::notFormalized
-  n259["N4"]:::notFormalized
+  n250["R221"]:::proven
+  n251["R70"]:::proven
+  n252["R87"]:::proven
+  n253["R94"]:::proven
+  n254["R35"]:::proven
+  n255["R48"]:::proven
+  n256["R11"]:::proven
+  n257["R2"]:::proven
+  n258["N1"]:::notFormalized
+  n259["N2"]:::notFormalized
+  n260["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1135,68 +1138,69 @@ graph TD
   n81 -.-> n247
   n125 -.-> n248
   n165 -.-> n249
-  n44 --> n250
-  n57 --> n250
-  n45 --> n250
-  n101 --> n250
-  n102 --> n250
-  n103 --> n250
-  n78 --> n250
-  n77 --> n250
-  n80 --> n250
-  n60 -.-> n250
-  n93 --> n253
-  n55 --> n253
-  n94 --> n253
-  n81 --> n253
-  n91 --> n253
-  n84 --> n253
-  n58 --> n253
-  n87 --> n253
-  n97 --> n253
-  n252 --> n253
-  n44 --> n253
-  n73 --> n253
-  n56 --> n253
-  n100 --> n253
-  n92 --> n253
-  n85 --> n253
-  n53 --> n253
-  n45 --> n253
-  n89 --> n253
-  n90 --> n253
-  n251 --> n253
-  n82 --> n253
-  n74 --> n253
-  n83 --> n253
-  n76 --> n253
-  n75 --> n253
-  n88 -.-> n253
+  n202 -.-> n250
+  n44 --> n251
+  n57 --> n251
+  n45 --> n251
+  n101 --> n251
+  n102 --> n251
+  n103 --> n251
+  n78 --> n251
+  n77 --> n251
+  n80 --> n251
+  n60 -.-> n251
+  n93 --> n254
   n55 --> n254
-  n253 --> n254
+  n94 --> n254
   n81 --> n254
   n91 --> n254
   n84 --> n254
   n58 --> n254
   n87 --> n254
+  n97 --> n254
+  n253 --> n254
+  n44 --> n254
   n73 --> n254
-  n45 --> n254
+  n56 --> n254
   n100 --> n254
-  n44 -.-> n255
-  n50 -.-> n255
-  n11 -.-> n256
-  n1 -.-> n257
-  n5 -.-> n257
-  n6 -.-> n257
-  n8 -.-> n257
-  n37 -.-> n257
-  n256 -.-> n257
-  n38 -.-> n257
-  n30 -.-> n258
-  n32 -.-> n259
-  n34 -.-> n259
-  n39 -.-> n259
-  n42 -.-> n259
+  n92 --> n254
+  n85 --> n254
+  n53 --> n254
+  n45 --> n254
+  n89 --> n254
+  n90 --> n254
+  n252 --> n254
+  n82 --> n254
+  n74 --> n254
+  n83 --> n254
+  n76 --> n254
+  n75 --> n254
+  n88 -.-> n254
+  n55 --> n255
+  n254 --> n255
+  n81 --> n255
+  n91 --> n255
+  n84 --> n255
+  n58 --> n255
+  n87 --> n255
+  n73 --> n255
+  n45 --> n255
+  n100 --> n255
+  n44 -.-> n256
+  n50 -.-> n256
+  n11 -.-> n257
+  n1 -.-> n258
+  n5 -.-> n258
+  n6 -.-> n258
+  n8 -.-> n258
+  n37 -.-> n258
+  n257 -.-> n258
+  n38 -.-> n258
+  n30 -.-> n259
+  n32 -.-> n260
+  n34 -.-> n260
+  n39 -.-> n260
+  n42 -.-> n260
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3215,6 +3219,14 @@ Property moving between classes takes with it depreciation of at least its cost 
 A corporation pays monthly instalments on its estimated tax, its first instalment base, or its second base for two months and the rest of the first over ten; a small-CCPC (associated taxable income up to $500,000, taxable capital up to $10 million, claiming the small business deduction, compliant) may pay quarterly; none if the tax or base is $3,000 or less; and interest is measured against whichever method gives the least total. Proven: current-method instalments never exceed the tax, the two-base method never exceeds the first base, small taxes need no instalments, and the required total is never more than any method's.
 
 **Lean:** [`Canteen.ITA.CorporateInstalments.monthly`](../../Canteen/ITA/S157/CorporateInstalments.lean#L42), [`Canteen.ITA.CorporateInstalments.quarterly`](../../Canteen/ITA/S157/CorporateInstalments.lean#L48), [`Canteen.ITA.CorporateInstalments.SmallCcpc.qualifies`](../../Canteen/ITA/S157/CorporateInstalments.lean#L69), [`Canteen.ITA.CorporateInstalments.exempt`](../../Canteen/ITA/S157/CorporateInstalments.lean#L73), [`Canteen.ITA.CorporateInstalments.schedule`](../../Canteen/ITA/S157/CorporateInstalments.lean#L76), [`Canteen.ITA.CorporateInstalments.choose`](../../Canteen/ITA/S157/CorporateInstalments.lean#L80), [`Canteen.ITA.CorporateInstalments.leastMethod`](../../Canteen/ITA/S157/CorporateInstalments.lean#L85), [`Canteen.ITA.CorporateInstalments.required`](../../Canteen/ITA/S157/CorporateInstalments.lean#L88), [`Canteen.ITA.CorporateInstalments.shortfalls`](../../Canteen/ITA/S157/CorporateInstalments.lean#L91), [`Canteen.ITA.CorporateInstalments.balanceDueMonths`](../../Canteen/ITA/S157/CorporateInstalments.lean#L99), [`Canteen.ITA.CorporateInstalments.monthly_current_le`](../../Canteen/ITA/S157/CorporateInstalments.lean#L117), [`Canteen.ITA.CorporateInstalments.two_bases_le`](../../Canteen/ITA/S157/CorporateInstalments.lean#L125), [`Canteen.ITA.CorporateInstalments.small_exempt`](../../Canteen/ITA/S157/CorporateInstalments.lean#L130), [`Canteen.ITA.CorporateInstalments.choose_le`](../../Canteen/ITA/S157/CorporateInstalments.lean#L134), [`Canteen.ITA.CorporateInstalments.least`](../../Canteen/ITA/S157/CorporateInstalments.lean#L140)
+
+### R221. The surplus a foreign affiliate's dividend is paid from
+
+**Status:** proven · **Citation:** ITR 5900(1); 5901(1)-(2.1) · **Uses:** R173
+
+A foreign affiliate's dividend comes first from exempt surplus (net of hybrid and taxable deficits), then hybrid surplus, then taxable surplus (each net of the other deficits as the regulation directs), then pre-acquisition surplus; the corporation may elect taxable before hybrid, or the whole dividend from pre-acquisition surplus; a dividend paid more than 90 days into the year has its pre-acquisition portion redetermined at the year end; and each shareholder takes its proportion. Proven: the parts always add up to the dividend, never more comes from exempt surplus than there is, ample exempt surplus with no deficits covers it all, and the election leaves nothing from the surpluses.
+
+**Lean:** [`Canteen.ITA.SurplusOrdering.offset`](../../Canteen/ITA/Reg5900/SurplusOrdering.lean#L46), [`Canteen.ITA.SurplusOrdering.parts`](../../Canteen/ITA/Reg5900/SurplusOrdering.lean#L54), [`Canteen.ITA.SurplusOrdering.electPreAcquisition`](../../Canteen/ITA/Reg5900/SurplusOrdering.lean#L76), [`Canteen.ITA.SurplusOrdering.latePaid`](../../Canteen/ITA/Reg5900/SurplusOrdering.lean#L79), [`Canteen.ITA.SurplusOrdering.share`](../../Canteen/ITA/Reg5900/SurplusOrdering.lean#L87), [`Canteen.ITA.SurplusOrdering.parts_total`](../../Canteen/ITA/Reg5900/SurplusOrdering.lean#L106), [`Canteen.ITA.SurplusOrdering.exempt_le`](../../Canteen/ITA/Reg5900/SurplusOrdering.lean#L113), [`Canteen.ITA.SurplusOrdering.all_exempt`](../../Canteen/ITA/Reg5900/SurplusOrdering.lean#L117), [`Canteen.ITA.SurplusOrdering.elect_all_pre`](../../Canteen/ITA/Reg5900/SurplusOrdering.lean#L127)
 
 ### R70. A corporation's year, to taxable income and tax
 

@@ -219,6 +219,7 @@ import Canteen.ITA.S13.AvailableForUse
 import Canteen.ITA.S20.DebtTransfers
 import Canteen.ITA.S13.LeasedPropertyAcquisitions
 import Canteen.ITA.S157.CorporateInstalments
+import Canteen.ITA.Reg5900.SurplusOrdering
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2518,6 +2519,17 @@ def blueprint : Blueprint where
             ``CorporateInstalments.balanceDueMonths, ``CorporateInstalments.monthly_current_le,
             ``CorporateInstalments.two_bases_le, ``CorporateInstalments.small_exempt, ``CorporateInstalments.choose_le,
             ``CorporateInstalments.least], uses := ["R136"] },
+        { id := "R221", kind := .law, title := "The surplus a foreign affiliate's dividend is paid from", citation := "ITR 5900(1); 5901(1)-(2.1)"
+          statement := "A foreign affiliate's dividend comes first from exempt surplus (net of hybrid and taxable deficits), " ++
+            "then hybrid surplus, then taxable surplus (each net of the other deficits as the regulation directs), then " ++
+            "pre-acquisition surplus; the corporation may elect taxable before hybrid, or the whole dividend from " ++
+            "pre-acquisition surplus; a dividend paid more than 90 days into the year has its pre-acquisition portion " ++
+            "redetermined at the year end; and each shareholder takes its proportion. Proven: the parts always add up to " ++
+            "the dividend, never more comes from exempt surplus than there is, ample exempt surplus with no deficits covers " ++
+            "it all, and the election leaves nothing from the surpluses."
+          lean := [``SurplusOrdering.offset, ``SurplusOrdering.parts, ``SurplusOrdering.electPreAcquisition,
+            ``SurplusOrdering.latePaid, ``SurplusOrdering.share, ``SurplusOrdering.parts_total, ``SurplusOrdering.exempt_le,
+            ``SurplusOrdering.all_exempt, ``SurplusOrdering.elect_all_pre], uses := ["R173"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
