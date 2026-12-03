@@ -238,6 +238,7 @@ import Canteen.ITA.S13.ClassRules
 import Canteen.ITA.S127.ResearchCreditRecapture
 import Canteen.ITA.S95.AffiliateGainCurrency
 import Canteen.ITA.S127.CarbonRebate
+import Canteen.ITA.S127.RelatedSupplies
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2786,6 +2787,16 @@ def blueprint : Blueprint where
             "a late return."
           lean := [``CarbonRebate.CalendarYear.rebate, ``CarbonRebate.deemedPaid, ``CarbonRebate.not_ccpc, ``CarbonRebate.large_employer, ``CarbonRebate.late],
           uses := [] },
+        { id := "R240", kind := .law, title := "SR&ED bought from non-arm's length suppliers", citation := "ITA 127(11.5)-(11.8)"
+          statement := "A qualified expenditure for SR&ED services or property bought from a non-arm's length supplier is the " ++
+            "lesser of what was paid and the supplier's adjusted cost: its cost less the markups of its own related " ++
+            "suppliers (recursively), bonuses, assistance and what would not be a qualified expenditure; shared-use " ++
+            "equipment counts a quarter of its cost each period. Proven: never more than paid nor the supplier's cost, and a " ++
+            "plain supplier's cost counts in full."
+          lean := [``RelatedSupplies.Supply.adjusted, ``RelatedSupplies.excess, ``RelatedSupplies.Supply.cost,
+            ``RelatedSupplies.expenditure, ``RelatedSupplies.sharedUse, ``RelatedSupplies.adjusted_le,
+            ``RelatedSupplies.expenditure_le, ``RelatedSupplies.plain_supplier],
+          uses := ["R233"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

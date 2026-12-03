@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 279 statements:** 260 proven, 16 encoded, 3 not formalized.
+**Status of the 280 statements:** 261 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -279,16 +279,17 @@ graph TD
   n266["R237 · Recapture of SR&ED investment tax credits"]:::proven
   n267["R238 · Computing a foreign affiliate's gains, and in what currency"]:::proven
   n268["R239 · The Canada Carbon Rebate for Small Businesses"]:::proven
-  n269["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n270["R87 · The student loan interest credit"]:::proven
-  n271["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n272["R35 · An individual's year, to taxable income and tax"]:::proven
-  n273["R48 · The minimum tax"]:::proven
-  n274["R11 · The principal residence exemption"]:::proven
-  n275["R2 · Cost of the substituted property"]:::proven
-  n276["N1 · Inputs decided by other provisions"]:::notFormalized
-  n277["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n278["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n269["R240 · SR&ED bought from non-arm's length suppliers"]:::proven
+  n270["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n271["R87 · The student loan interest credit"]:::proven
+  n272["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n273["R35 · An individual's year, to taxable income and tax"]:::proven
+  n274["R48 · The minimum tax"]:::proven
+  n275["R11 · The principal residence exemption"]:::proven
+  n276["R2 · Cost of the substituted property"]:::proven
+  n277["N1 · Inputs decided by other provisions"]:::notFormalized
+  n278["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n279["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -534,59 +535,60 @@ graph TD
   n262 --> n266
   n202 --> n267
   n254 --> n267
-  n44 --> n269
-  n45 --> n269
-  n57 --> n269
-  n60 --> n269
-  n77 --> n269
-  n78 --> n269
-  n80 --> n269
-  n101 --> n269
-  n102 --> n269
-  n103 --> n269
-  n44 --> n272
-  n45 --> n272
-  n53 --> n272
-  n55 --> n272
-  n56 --> n272
-  n58 --> n272
-  n73 --> n272
-  n74 --> n272
-  n75 --> n272
-  n76 --> n272
-  n81 --> n272
-  n82 --> n272
-  n83 --> n272
-  n84 --> n272
-  n85 --> n272
-  n87 --> n272
-  n88 --> n272
-  n89 --> n272
-  n90 --> n272
-  n91 --> n272
-  n92 --> n272
-  n93 --> n272
-  n94 --> n272
-  n97 --> n272
-  n100 --> n272
-  n270 --> n272
-  n271 --> n272
+  n262 --> n269
+  n44 --> n270
+  n45 --> n270
+  n57 --> n270
+  n60 --> n270
+  n77 --> n270
+  n78 --> n270
+  n80 --> n270
+  n101 --> n270
+  n102 --> n270
+  n103 --> n270
+  n44 --> n273
+  n45 --> n273
+  n53 --> n273
+  n55 --> n273
+  n56 --> n273
+  n58 --> n273
+  n73 --> n273
+  n74 --> n273
+  n75 --> n273
+  n76 --> n273
+  n81 --> n273
+  n82 --> n273
+  n83 --> n273
+  n84 --> n273
+  n85 --> n273
+  n87 --> n273
+  n88 --> n273
+  n89 --> n273
+  n90 --> n273
+  n91 --> n273
+  n92 --> n273
+  n93 --> n273
+  n94 --> n273
+  n97 --> n273
+  n100 --> n273
+  n271 --> n273
   n272 --> n273
-  n44 --> n274
-  n50 --> n274
-  n11 --> n275
-  n1 --> n276
-  n5 --> n276
-  n6 --> n276
-  n8 --> n276
-  n37 --> n276
-  n275 --> n276
-  n38 --> n276
-  n30 --> n277
-  n32 --> n278
-  n34 --> n278
-  n39 --> n278
-  n42 --> n278
+  n273 --> n274
+  n44 --> n275
+  n50 --> n275
+  n11 --> n276
+  n1 --> n277
+  n5 --> n277
+  n6 --> n277
+  n8 --> n277
+  n37 --> n277
+  n276 --> n277
+  n38 --> n277
+  n30 --> n278
+  n32 --> n279
+  n34 --> n279
+  n39 --> n279
+  n42 --> n279
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -872,16 +874,17 @@ graph TD
   n266["R237"]:::proven
   n267["R238"]:::proven
   n268["R239"]:::proven
-  n269["R70"]:::proven
-  n270["R87"]:::proven
-  n271["R94"]:::proven
-  n272["R35"]:::proven
-  n273["R48"]:::proven
-  n274["R11"]:::proven
-  n275["R2"]:::proven
-  n276["N1"]:::notFormalized
-  n277["N2"]:::notFormalized
-  n278["N4"]:::notFormalized
+  n269["R240"]:::proven
+  n270["R70"]:::proven
+  n271["R87"]:::proven
+  n272["R94"]:::proven
+  n273["R35"]:::proven
+  n274["R48"]:::proven
+  n275["R11"]:::proven
+  n276["R2"]:::proven
+  n277["N1"]:::notFormalized
+  n278["N2"]:::notFormalized
+  n279["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1207,68 +1210,69 @@ graph TD
   n262 -.-> n266
   n202 -.-> n267
   n254 -.-> n267
-  n44 --> n269
-  n57 --> n269
-  n45 --> n269
-  n101 --> n269
-  n102 --> n269
-  n103 --> n269
-  n78 --> n269
-  n77 --> n269
-  n80 --> n269
-  n60 -.-> n269
-  n93 --> n272
-  n55 --> n272
-  n94 --> n272
-  n81 --> n272
-  n91 --> n272
-  n84 --> n272
-  n58 --> n272
-  n87 --> n272
-  n97 --> n272
-  n271 --> n272
-  n44 --> n272
-  n73 --> n272
-  n56 --> n272
-  n100 --> n272
-  n92 --> n272
-  n85 --> n272
-  n53 --> n272
-  n45 --> n272
-  n89 --> n272
-  n90 --> n272
-  n270 --> n272
-  n82 --> n272
-  n74 --> n272
-  n83 --> n272
-  n76 --> n272
-  n75 --> n272
-  n88 -.-> n272
+  n262 -.-> n269
+  n44 --> n270
+  n57 --> n270
+  n45 --> n270
+  n101 --> n270
+  n102 --> n270
+  n103 --> n270
+  n78 --> n270
+  n77 --> n270
+  n80 --> n270
+  n60 -.-> n270
+  n93 --> n273
   n55 --> n273
-  n272 --> n273
+  n94 --> n273
   n81 --> n273
   n91 --> n273
   n84 --> n273
   n58 --> n273
   n87 --> n273
+  n97 --> n273
+  n272 --> n273
+  n44 --> n273
   n73 --> n273
-  n45 --> n273
+  n56 --> n273
   n100 --> n273
-  n44 -.-> n274
-  n50 -.-> n274
-  n11 -.-> n275
-  n1 -.-> n276
-  n5 -.-> n276
-  n6 -.-> n276
-  n8 -.-> n276
-  n37 -.-> n276
-  n275 -.-> n276
-  n38 -.-> n276
-  n30 -.-> n277
-  n32 -.-> n278
-  n34 -.-> n278
-  n39 -.-> n278
-  n42 -.-> n278
+  n92 --> n273
+  n85 --> n273
+  n53 --> n273
+  n45 --> n273
+  n89 --> n273
+  n90 --> n273
+  n271 --> n273
+  n82 --> n273
+  n74 --> n273
+  n83 --> n273
+  n76 --> n273
+  n75 --> n273
+  n88 -.-> n273
+  n55 --> n274
+  n273 --> n274
+  n81 --> n274
+  n91 --> n274
+  n84 --> n274
+  n58 --> n274
+  n87 --> n274
+  n73 --> n274
+  n45 --> n274
+  n100 --> n274
+  n44 -.-> n275
+  n50 -.-> n275
+  n11 -.-> n276
+  n1 -.-> n277
+  n5 -.-> n277
+  n6 -.-> n277
+  n8 -.-> n277
+  n37 -.-> n277
+  n276 -.-> n277
+  n38 -.-> n277
+  n30 -.-> n278
+  n32 -.-> n279
+  n34 -.-> n279
+  n39 -.-> n279
+  n42 -.-> n279
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3439,6 +3443,14 @@ A foreign affiliate computes its capital gains and property income as if residen
 A corporation that was a CCPC throughout its year and filed in time is deemed to have paid, for each designated province and calendar year, the Minister's amount per employee times its employees there, unless it employed more than 499 people in Canada that year. Proven: nothing for a non-CCPC, a large employer's year, or a late return.
 
 **Lean:** [`Canteen.ITA.CarbonRebate.CalendarYear.rebate`](../../Canteen/ITA/S127/CarbonRebate.lean#L35), [`Canteen.ITA.CarbonRebate.deemedPaid`](../../Canteen/ITA/S127/CarbonRebate.lean#L40), [`Canteen.ITA.CarbonRebate.not_ccpc`](../../Canteen/ITA/S127/CarbonRebate.lean#L54), [`Canteen.ITA.CarbonRebate.large_employer`](../../Canteen/ITA/S127/CarbonRebate.lean#L62), [`Canteen.ITA.CarbonRebate.late`](../../Canteen/ITA/S127/CarbonRebate.lean#L66)
+
+### R240. SR&ED bought from non-arm's length suppliers
+
+**Status:** proven · **Citation:** ITA 127(11.5)-(11.8) · **Uses:** R233
+
+A qualified expenditure for SR&ED services or property bought from a non-arm's length supplier is the lesser of what was paid and the supplier's adjusted cost: its cost less the markups of its own related suppliers (recursively), bonuses, assistance and what would not be a qualified expenditure; shared-use equipment counts a quarter of its cost each period. Proven: never more than paid nor the supplier's cost, and a plain supplier's cost counts in full.
+
+**Lean:** [`Canteen.ITA.RelatedSupplies.Supply.adjusted`](../../Canteen/ITA/S127/RelatedSupplies.lean#L28), [`Canteen.ITA.RelatedSupplies.excess`](../../Canteen/ITA/S127/RelatedSupplies.lean#L33), [`Canteen.ITA.RelatedSupplies.Supply.cost`](../../Canteen/ITA/S127/RelatedSupplies.lean#L39), [`Canteen.ITA.RelatedSupplies.expenditure`](../../Canteen/ITA/S127/RelatedSupplies.lean#L42), [`Canteen.ITA.RelatedSupplies.sharedUse`](../../Canteen/ITA/S127/RelatedSupplies.lean#L45), [`Canteen.ITA.RelatedSupplies.adjusted_le`](../../Canteen/ITA/S127/RelatedSupplies.lean#L54), [`Canteen.ITA.RelatedSupplies.expenditure_le`](../../Canteen/ITA/S127/RelatedSupplies.lean#L61), [`Canteen.ITA.RelatedSupplies.plain_supplier`](../../Canteen/ITA/S127/RelatedSupplies.lean#L65)
 
 ### R70. A corporation's year, to taxable income and tax
 
