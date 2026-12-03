@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 271 statements:** 252 proven, 16 encoded, 3 not formalized.
+**Status of the 272 statements:** 253 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -271,16 +271,17 @@ graph TD
   n258["R229 · A landlord's payment to cancel a lease"]:::proven
   n259["R230 · Reorganizations among foreign affiliates"]:::proven
   n260["R231 · The capital tax on financial institutions"]:::proven
-  n261["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n262["R87 · The student loan interest credit"]:::proven
-  n263["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n264["R35 · An individual's year, to taxable income and tax"]:::proven
-  n265["R48 · The minimum tax"]:::proven
-  n266["R11 · The principal residence exemption"]:::proven
-  n267["R2 · Cost of the substituted property"]:::proven
-  n268["N1 · Inputs decided by other provisions"]:::notFormalized
-  n269["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n270["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n261["R232 · A foreign affiliate's exempt, taxable and hybrid surplus"]:::proven
+  n262["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n263["R87 · The student loan interest credit"]:::proven
+  n264["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n265["R35 · An individual's year, to taxable income and tax"]:::proven
+  n266["R48 · The minimum tax"]:::proven
+  n267["R11 · The principal residence exemption"]:::proven
+  n268["R2 · Cost of the substituted property"]:::proven
+  n269["N1 · Inputs decided by other provisions"]:::notFormalized
+  n270["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n271["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -517,59 +518,60 @@ graph TD
   n242 --> n257
   n254 --> n257
   n202 --> n259
-  n44 --> n261
-  n45 --> n261
-  n57 --> n261
-  n60 --> n261
-  n77 --> n261
-  n78 --> n261
-  n80 --> n261
-  n101 --> n261
-  n102 --> n261
-  n103 --> n261
-  n44 --> n264
-  n45 --> n264
-  n53 --> n264
-  n55 --> n264
-  n56 --> n264
-  n58 --> n264
-  n73 --> n264
-  n74 --> n264
-  n75 --> n264
-  n76 --> n264
-  n81 --> n264
-  n82 --> n264
-  n83 --> n264
-  n84 --> n264
-  n85 --> n264
-  n87 --> n264
-  n88 --> n264
-  n89 --> n264
-  n90 --> n264
-  n91 --> n264
-  n92 --> n264
-  n93 --> n264
-  n94 --> n264
-  n97 --> n264
-  n100 --> n264
-  n262 --> n264
-  n263 --> n264
+  n250 --> n261
+  n44 --> n262
+  n45 --> n262
+  n57 --> n262
+  n60 --> n262
+  n77 --> n262
+  n78 --> n262
+  n80 --> n262
+  n101 --> n262
+  n102 --> n262
+  n103 --> n262
+  n44 --> n265
+  n45 --> n265
+  n53 --> n265
+  n55 --> n265
+  n56 --> n265
+  n58 --> n265
+  n73 --> n265
+  n74 --> n265
+  n75 --> n265
+  n76 --> n265
+  n81 --> n265
+  n82 --> n265
+  n83 --> n265
+  n84 --> n265
+  n85 --> n265
+  n87 --> n265
+  n88 --> n265
+  n89 --> n265
+  n90 --> n265
+  n91 --> n265
+  n92 --> n265
+  n93 --> n265
+  n94 --> n265
+  n97 --> n265
+  n100 --> n265
+  n263 --> n265
   n264 --> n265
-  n44 --> n266
-  n50 --> n266
-  n11 --> n267
-  n1 --> n268
-  n5 --> n268
-  n6 --> n268
-  n8 --> n268
-  n37 --> n268
-  n267 --> n268
-  n38 --> n268
-  n30 --> n269
-  n32 --> n270
-  n34 --> n270
-  n39 --> n270
-  n42 --> n270
+  n265 --> n266
+  n44 --> n267
+  n50 --> n267
+  n11 --> n268
+  n1 --> n269
+  n5 --> n269
+  n6 --> n269
+  n8 --> n269
+  n37 --> n269
+  n268 --> n269
+  n38 --> n269
+  n30 --> n270
+  n32 --> n271
+  n34 --> n271
+  n39 --> n271
+  n42 --> n271
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -847,16 +849,17 @@ graph TD
   n258["R229"]:::proven
   n259["R230"]:::proven
   n260["R231"]:::proven
-  n261["R70"]:::proven
-  n262["R87"]:::proven
-  n263["R94"]:::proven
-  n264["R35"]:::proven
-  n265["R48"]:::proven
-  n266["R11"]:::proven
-  n267["R2"]:::proven
-  n268["N1"]:::notFormalized
-  n269["N2"]:::notFormalized
-  n270["N4"]:::notFormalized
+  n261["R232"]:::proven
+  n262["R70"]:::proven
+  n263["R87"]:::proven
+  n264["R94"]:::proven
+  n265["R35"]:::proven
+  n266["R48"]:::proven
+  n267["R11"]:::proven
+  n268["R2"]:::proven
+  n269["N1"]:::notFormalized
+  n270["N2"]:::notFormalized
+  n271["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1173,68 +1176,69 @@ graph TD
   n242 -.-> n257
   n254 -.-> n257
   n202 -.-> n259
-  n44 --> n261
-  n57 --> n261
-  n45 --> n261
-  n101 --> n261
-  n102 --> n261
-  n103 --> n261
-  n78 --> n261
-  n77 --> n261
-  n80 --> n261
-  n60 -.-> n261
-  n93 --> n264
-  n55 --> n264
-  n94 --> n264
-  n81 --> n264
-  n91 --> n264
-  n84 --> n264
-  n58 --> n264
-  n87 --> n264
-  n97 --> n264
-  n263 --> n264
-  n44 --> n264
-  n73 --> n264
-  n56 --> n264
-  n100 --> n264
-  n92 --> n264
-  n85 --> n264
-  n53 --> n264
-  n45 --> n264
-  n89 --> n264
-  n90 --> n264
-  n262 --> n264
-  n82 --> n264
-  n74 --> n264
-  n83 --> n264
-  n76 --> n264
-  n75 --> n264
-  n88 -.-> n264
+  n250 -.-> n261
+  n44 --> n262
+  n57 --> n262
+  n45 --> n262
+  n101 --> n262
+  n102 --> n262
+  n103 --> n262
+  n78 --> n262
+  n77 --> n262
+  n80 --> n262
+  n60 -.-> n262
+  n93 --> n265
   n55 --> n265
-  n264 --> n265
+  n94 --> n265
   n81 --> n265
   n91 --> n265
   n84 --> n265
   n58 --> n265
   n87 --> n265
+  n97 --> n265
+  n264 --> n265
+  n44 --> n265
   n73 --> n265
-  n45 --> n265
+  n56 --> n265
   n100 --> n265
-  n44 -.-> n266
-  n50 -.-> n266
-  n11 -.-> n267
-  n1 -.-> n268
-  n5 -.-> n268
-  n6 -.-> n268
-  n8 -.-> n268
-  n37 -.-> n268
-  n267 -.-> n268
-  n38 -.-> n268
-  n30 -.-> n269
-  n32 -.-> n270
-  n34 -.-> n270
-  n39 -.-> n270
-  n42 -.-> n270
+  n92 --> n265
+  n85 --> n265
+  n53 --> n265
+  n45 --> n265
+  n89 --> n265
+  n90 --> n265
+  n263 --> n265
+  n82 --> n265
+  n74 --> n265
+  n83 --> n265
+  n76 --> n265
+  n75 --> n265
+  n88 -.-> n265
+  n55 --> n266
+  n265 --> n266
+  n81 --> n266
+  n91 --> n266
+  n84 --> n266
+  n58 --> n266
+  n87 --> n266
+  n73 --> n266
+  n45 --> n266
+  n100 --> n266
+  n44 -.-> n267
+  n50 -.-> n267
+  n11 -.-> n268
+  n1 -.-> n269
+  n5 -.-> n269
+  n6 -.-> n269
+  n8 -.-> n269
+  n37 -.-> n269
+  n268 -.-> n269
+  n38 -.-> n269
+  n30 -.-> n270
+  n32 -.-> n271
+  n34 -.-> n271
+  n39 -.-> n271
+  n42 -.-> n271
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3341,6 +3345,14 @@ A foreign affiliate's exchange of another affiliate's shares (not at a loss) for
 A bank, trust company, deposit-taking mortgage lender, life insurer or holding corporation of them pays 1.25% of its taxable capital employed in Canada (capital less investments in related financial institutions, in the proportion of its Canadian to total assets) above a $1 billion capital deduction shared within a related group, prorated for a short year; less its Part I tax and its unused Part I tax credits of the 7 years before and 3 after, claimed oldest first, and restricted across an acquisition of control. Proven: the credits claimed never exceed the tax left, each is claimed only to the extent unclaimed, Part I tax at least the gross tax leaves nothing payable, and capital employed under $1 billion bears no tax.
 
 **Lean:** [`Canteen.ITA.FinancialInstitutionsCapitalTax.Kind.financialInstitution`](../../Canteen/ITA/S190/FinancialInstitutionsCapitalTax.lean#L43), [`Canteen.ITA.FinancialInstitutionsCapitalTax.Balance.capital`](../../Canteen/ITA/S190/FinancialInstitutionsCapitalTax.lean#L60), [`Canteen.ITA.FinancialInstitutionsCapitalTax.Balance.taxableCapital`](../../Canteen/ITA/S190/FinancialInstitutionsCapitalTax.lean#L63), [`Canteen.ITA.FinancialInstitutionsCapitalTax.Balance.employedInCanada`](../../Canteen/ITA/S190/FinancialInstitutionsCapitalTax.lean#L66), [`Canteen.ITA.FinancialInstitutionsCapitalTax.capitalDeduction`](../../Canteen/ITA/S190/FinancialInstitutionsCapitalTax.lean#L69), [`Canteen.ITA.FinancialInstitutionsCapitalTax.gross`](../../Canteen/ITA/S190/FinancialInstitutionsCapitalTax.lean#L73), [`Canteen.ITA.FinancialInstitutionsCapitalTax.unusedCredit`](../../Canteen/ITA/S190/FinancialInstitutionsCapitalTax.lean#L78), [`Canteen.ITA.FinancialInstitutionsCapitalTax.claim`](../../Canteen/ITA/S190/FinancialInstitutionsCapitalTax.lean#L88), [`Canteen.ITA.FinancialInstitutionsCapitalTax.payable`](../../Canteen/ITA/S190/FinancialInstitutionsCapitalTax.lean#L93), [`Canteen.ITA.FinancialInstitutionsCapitalTax.acrossControl`](../../Canteen/ITA/S190/FinancialInstitutionsCapitalTax.lean#L97), [`Canteen.ITA.FinancialInstitutionsCapitalTax.claim_le`](../../Canteen/ITA/S190/FinancialInstitutionsCapitalTax.lean#L112), [`Canteen.ITA.FinancialInstitutionsCapitalTax.claim_each`](../../Canteen/ITA/S190/FinancialInstitutionsCapitalTax.lean#L119), [`Canteen.ITA.FinancialInstitutionsCapitalTax.part_I_covers`](../../Canteen/ITA/S190/FinancialInstitutionsCapitalTax.lean#L128), [`Canteen.ITA.FinancialInstitutionsCapitalTax.under_deduction`](../../Canteen/ITA/S190/FinancialInstitutionsCapitalTax.lean#L132), [`Canteen.ITA.FinancialInstitutionsCapitalTax.payable_le`](../../Canteen/ITA/S190/FinancialInstitutionsCapitalTax.lean#L136), [`Canteen.ITA.FinancialInstitutionsCapitalTax.across_le`](../../Canteen/ITA/S190/FinancialInstitutionsCapitalTax.lean#L140)
+
+### R232. A foreign affiliate's exempt, taxable and hybrid surplus
+
+**Status:** proven · **Citation:** ITR 5907(1) "exempt earnings", "exempt surplus", "taxable earnings", "taxable surplus", "underlying foreign tax applicable" · **Uses:** R221
+
+A foreign affiliate's active business earnings in Canada or a designated treaty country, while resident in one, and the non-taxable half of its capital gains, are exempt earnings; its other active business earnings, foreign accrual property income and the taxable half of gains are taxable earnings; gains on shares of other affiliates are hybrid; each net of the tax on it. The surplus accounts run forward with earnings, dividends received and dividends paid, and a dividend out of taxable surplus carries the proportionate underlying foreign tax, plus any further amount claimed. Proven: every cent of earnings net of tax lands in exactly one account; a treaty-country affiliate's local active earnings add nothing to taxable surplus; and the tax applicable never exceeds the underlying foreign tax, all of it going with a dividend of the whole taxable surplus.
+
+**Lean:** [`Canteen.ITA.SurplusAccounts.Year.activeExempt`](../../Canteen/ITA/Reg5900/SurplusAccounts.lean#L49), [`Canteen.ITA.SurplusAccounts.Year.activeTaxable`](../../Canteen/ITA/Reg5900/SurplusAccounts.lean#L53), [`Canteen.ITA.SurplusAccounts.Year.taxableGains`](../../Canteen/ITA/Reg5900/SurplusAccounts.lean#L56), [`Canteen.ITA.SurplusAccounts.Year.exemptGains`](../../Canteen/ITA/Reg5900/SurplusAccounts.lean#L58), [`Canteen.ITA.SurplusAccounts.Year.exemptNet`](../../Canteen/ITA/Reg5900/SurplusAccounts.lean#L60), [`Canteen.ITA.SurplusAccounts.Year.taxableNet`](../../Canteen/ITA/Reg5900/SurplusAccounts.lean#L63), [`Canteen.ITA.SurplusAccounts.Year.hybridNet`](../../Canteen/ITA/Reg5900/SurplusAccounts.lean#L66), [`Canteen.ITA.SurplusAccounts.roll`](../../Canteen/ITA/Reg5900/SurplusAccounts.lean#L103), [`Canteen.ITA.SurplusAccounts.uftApplicable`](../../Canteen/ITA/Reg5900/SurplusAccounts.lean#L111), [`Canteen.ITA.SurplusAccounts.conserved`](../../Canteen/ITA/Reg5900/SurplusAccounts.lean#L122), [`Canteen.ITA.SurplusAccounts.treaty_active`](../../Canteen/ITA/Reg5900/SurplusAccounts.lean#L130), [`Canteen.ITA.SurplusAccounts.non_treaty_active`](../../Canteen/ITA/Reg5900/SurplusAccounts.lean#L136), [`Canteen.ITA.SurplusAccounts.uft_all`](../../Canteen/ITA/Reg5900/SurplusAccounts.lean#L140), [`Canteen.ITA.SurplusAccounts.uft_le`](../../Canteen/ITA/Reg5900/SurplusAccounts.lean#L149)
 
 ### R70. A corporation's year, to taxable income and tax
 

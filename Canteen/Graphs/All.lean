@@ -217,6 +217,7 @@ import Canteen.ITA.S39.UpstreamLoanCurrency
 import Canteen.ITA.S20.LeaseCancellation
 import Canteen.ITA.S95.AffiliateReorganizations
 import Canteen.ITA.S190.FinancialInstitutionsCapitalTax
+import Canteen.ITA.Reg5900.SurplusAccounts
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -549,6 +550,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S20.LeaseCancellation, "18(1)(q), 20(1)(z), (z.1) lease cancellation"),
    (`Canteen.ITA.S95.AffiliateReorganizations, "95(2)(c)-(e) affiliate reorganizations"),
    (`Canteen.ITA.S190.FinancialInstitutionsCapitalTax, "Part VI financial institutions capital tax"),
+   (`Canteen.ITA.Reg5900.SurplusAccounts, "ITR 5907(1) surplus accounts"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

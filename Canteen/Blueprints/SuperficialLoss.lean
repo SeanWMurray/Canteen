@@ -230,6 +230,7 @@ import Canteen.ITA.S39.UpstreamLoanCurrency
 import Canteen.ITA.S20.LeaseCancellation
 import Canteen.ITA.S95.AffiliateReorganizations
 import Canteen.ITA.S190.FinancialInstitutionsCapitalTax
+import Canteen.ITA.Reg5900.SurplusAccounts
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2668,6 +2669,21 @@ def blueprint : Blueprint where
             ``FinancialInstitutionsCapitalTax.part_I_covers, ``FinancialInstitutionsCapitalTax.under_deduction,
             ``FinancialInstitutionsCapitalTax.payable_le, ``FinancialInstitutionsCapitalTax.across_le],
           uses := [] },
+        { id := "R232", kind := .law, title := "A foreign affiliate's exempt, taxable and hybrid surplus", citation := "ITR 5907(1) \"exempt earnings\", \"exempt surplus\", \"taxable earnings\", \"taxable surplus\", \"underlying foreign tax applicable\""
+          statement := "A foreign affiliate's active business earnings in Canada or a designated treaty country, while resident " ++
+            "in one, and the non-taxable half of its capital gains, are exempt earnings; its other active business earnings, " ++
+            "foreign accrual property income and the taxable half of gains are taxable earnings; gains on shares of other " ++
+            "affiliates are hybrid; each net of the tax on it. The surplus accounts run forward with earnings, dividends " ++
+            "received and dividends paid, and a dividend out of taxable surplus carries the proportionate underlying foreign " ++
+            "tax, plus any further amount claimed. Proven: every cent of earnings net of tax lands in exactly one account; a " ++
+            "treaty-country affiliate's local active earnings add nothing to taxable surplus; and the tax applicable never " ++
+            "exceeds the underlying foreign tax, all of it going with a dividend of the whole taxable surplus."
+          lean := [``SurplusAccounts.Year.activeExempt, ``SurplusAccounts.Year.activeTaxable,
+            ``SurplusAccounts.Year.taxableGains, ``SurplusAccounts.Year.exemptGains, ``SurplusAccounts.Year.exemptNet,
+            ``SurplusAccounts.Year.taxableNet, ``SurplusAccounts.Year.hybridNet, ``SurplusAccounts.roll,
+            ``SurplusAccounts.uftApplicable, ``SurplusAccounts.conserved, ``SurplusAccounts.treaty_active,
+            ``SurplusAccounts.non_treaty_active, ``SurplusAccounts.uft_all, ``SurplusAccounts.uft_le],
+          uses := ["R221"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
