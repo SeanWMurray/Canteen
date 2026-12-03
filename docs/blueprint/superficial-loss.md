@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 280 statements:** 261 proven, 16 encoded, 3 not formalized.
+**Status of the 281 statements:** 262 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -280,16 +280,17 @@ graph TD
   n267["R238 · Computing a foreign affiliate's gains, and in what currency"]:::proven
   n268["R239 · The Canada Carbon Rebate for Small Businesses"]:::proven
   n269["R240 · SR&ED bought from non-arm's length suppliers"]:::proven
-  n270["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n271["R87 · The student loan interest credit"]:::proven
-  n272["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n273["R35 · An individual's year, to taxable income and tax"]:::proven
-  n274["R48 · The minimum tax"]:::proven
-  n275["R11 · The principal residence exemption"]:::proven
-  n276["R2 · Cost of the substituted property"]:::proven
-  n277["N1 · Inputs decided by other provisions"]:::notFormalized
-  n278["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n279["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n270["R241 · A financial institution's securities and debt obligations"]:::proven
+  n271["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n272["R87 · The student loan interest credit"]:::proven
+  n273["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n274["R35 · An individual's year, to taxable income and tax"]:::proven
+  n275["R48 · The minimum tax"]:::proven
+  n276["R11 · The principal residence exemption"]:::proven
+  n277["R2 · Cost of the substituted property"]:::proven
+  n278["N1 · Inputs decided by other provisions"]:::notFormalized
+  n279["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n280["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -536,59 +537,59 @@ graph TD
   n202 --> n267
   n254 --> n267
   n262 --> n269
-  n44 --> n270
-  n45 --> n270
-  n57 --> n270
-  n60 --> n270
-  n77 --> n270
-  n78 --> n270
-  n80 --> n270
-  n101 --> n270
-  n102 --> n270
-  n103 --> n270
-  n44 --> n273
-  n45 --> n273
-  n53 --> n273
-  n55 --> n273
-  n56 --> n273
-  n58 --> n273
-  n73 --> n273
-  n74 --> n273
-  n75 --> n273
-  n76 --> n273
-  n81 --> n273
-  n82 --> n273
-  n83 --> n273
-  n84 --> n273
-  n85 --> n273
-  n87 --> n273
-  n88 --> n273
-  n89 --> n273
-  n90 --> n273
-  n91 --> n273
-  n92 --> n273
-  n93 --> n273
-  n94 --> n273
-  n97 --> n273
-  n100 --> n273
-  n271 --> n273
-  n272 --> n273
+  n44 --> n271
+  n45 --> n271
+  n57 --> n271
+  n60 --> n271
+  n77 --> n271
+  n78 --> n271
+  n80 --> n271
+  n101 --> n271
+  n102 --> n271
+  n103 --> n271
+  n44 --> n274
+  n45 --> n274
+  n53 --> n274
+  n55 --> n274
+  n56 --> n274
+  n58 --> n274
+  n73 --> n274
+  n74 --> n274
+  n75 --> n274
+  n76 --> n274
+  n81 --> n274
+  n82 --> n274
+  n83 --> n274
+  n84 --> n274
+  n85 --> n274
+  n87 --> n274
+  n88 --> n274
+  n89 --> n274
+  n90 --> n274
+  n91 --> n274
+  n92 --> n274
+  n93 --> n274
+  n94 --> n274
+  n97 --> n274
+  n100 --> n274
+  n272 --> n274
   n273 --> n274
-  n44 --> n275
-  n50 --> n275
-  n11 --> n276
-  n1 --> n277
-  n5 --> n277
-  n6 --> n277
-  n8 --> n277
-  n37 --> n277
-  n276 --> n277
-  n38 --> n277
-  n30 --> n278
-  n32 --> n279
-  n34 --> n279
-  n39 --> n279
-  n42 --> n279
+  n274 --> n275
+  n44 --> n276
+  n50 --> n276
+  n11 --> n277
+  n1 --> n278
+  n5 --> n278
+  n6 --> n278
+  n8 --> n278
+  n37 --> n278
+  n277 --> n278
+  n38 --> n278
+  n30 --> n279
+  n32 --> n280
+  n34 --> n280
+  n39 --> n280
+  n42 --> n280
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -875,16 +876,17 @@ graph TD
   n267["R238"]:::proven
   n268["R239"]:::proven
   n269["R240"]:::proven
-  n270["R70"]:::proven
-  n271["R87"]:::proven
-  n272["R94"]:::proven
-  n273["R35"]:::proven
-  n274["R48"]:::proven
-  n275["R11"]:::proven
-  n276["R2"]:::proven
-  n277["N1"]:::notFormalized
-  n278["N2"]:::notFormalized
-  n279["N4"]:::notFormalized
+  n270["R241"]:::proven
+  n271["R70"]:::proven
+  n272["R87"]:::proven
+  n273["R94"]:::proven
+  n274["R35"]:::proven
+  n275["R48"]:::proven
+  n276["R11"]:::proven
+  n277["R2"]:::proven
+  n278["N1"]:::notFormalized
+  n279["N2"]:::notFormalized
+  n280["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1211,68 +1213,68 @@ graph TD
   n202 -.-> n267
   n254 -.-> n267
   n262 -.-> n269
-  n44 --> n270
-  n57 --> n270
-  n45 --> n270
-  n101 --> n270
-  n102 --> n270
-  n103 --> n270
-  n78 --> n270
-  n77 --> n270
-  n80 --> n270
-  n60 -.-> n270
-  n93 --> n273
-  n55 --> n273
-  n94 --> n273
-  n81 --> n273
-  n91 --> n273
-  n84 --> n273
-  n58 --> n273
-  n87 --> n273
-  n97 --> n273
-  n272 --> n273
-  n44 --> n273
-  n73 --> n273
-  n56 --> n273
-  n100 --> n273
-  n92 --> n273
-  n85 --> n273
-  n53 --> n273
-  n45 --> n273
-  n89 --> n273
-  n90 --> n273
-  n271 --> n273
-  n82 --> n273
-  n74 --> n273
-  n83 --> n273
-  n76 --> n273
-  n75 --> n273
-  n88 -.-> n273
+  n44 --> n271
+  n57 --> n271
+  n45 --> n271
+  n101 --> n271
+  n102 --> n271
+  n103 --> n271
+  n78 --> n271
+  n77 --> n271
+  n80 --> n271
+  n60 -.-> n271
+  n93 --> n274
   n55 --> n274
-  n273 --> n274
+  n94 --> n274
   n81 --> n274
   n91 --> n274
   n84 --> n274
   n58 --> n274
   n87 --> n274
+  n97 --> n274
+  n273 --> n274
+  n44 --> n274
   n73 --> n274
-  n45 --> n274
+  n56 --> n274
   n100 --> n274
-  n44 -.-> n275
-  n50 -.-> n275
-  n11 -.-> n276
-  n1 -.-> n277
-  n5 -.-> n277
-  n6 -.-> n277
-  n8 -.-> n277
-  n37 -.-> n277
-  n276 -.-> n277
-  n38 -.-> n277
-  n30 -.-> n278
-  n32 -.-> n279
-  n34 -.-> n279
-  n39 -.-> n279
-  n42 -.-> n279
+  n92 --> n274
+  n85 --> n274
+  n53 --> n274
+  n45 --> n274
+  n89 --> n274
+  n90 --> n274
+  n272 --> n274
+  n82 --> n274
+  n74 --> n274
+  n83 --> n274
+  n76 --> n274
+  n75 --> n274
+  n88 -.-> n274
+  n55 --> n275
+  n274 --> n275
+  n81 --> n275
+  n91 --> n275
+  n84 --> n275
+  n58 --> n275
+  n87 --> n275
+  n73 --> n275
+  n45 --> n275
+  n100 --> n275
+  n44 -.-> n276
+  n50 -.-> n276
+  n11 -.-> n277
+  n1 -.-> n278
+  n5 -.-> n278
+  n6 -.-> n278
+  n8 -.-> n278
+  n37 -.-> n278
+  n277 -.-> n278
+  n38 -.-> n278
+  n30 -.-> n279
+  n32 -.-> n280
+  n34 -.-> n280
+  n39 -.-> n280
+  n42 -.-> n280
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3451,6 +3453,14 @@ A corporation that was a CCPC throughout its year and filed in time is deemed to
 A qualified expenditure for SR&ED services or property bought from a non-arm's length supplier is the lesser of what was paid and the supplier's adjusted cost: its cost less the markups of its own related suppliers (recursively), bonuses, assistance and what would not be a qualified expenditure; shared-use equipment counts a quarter of its cost each period. Proven: never more than paid nor the supplier's cost, and a plain supplier's cost counts in full.
 
 **Lean:** [`Canteen.ITA.RelatedSupplies.Supply.adjusted`](../../Canteen/ITA/S127/RelatedSupplies.lean#L28), [`Canteen.ITA.RelatedSupplies.excess`](../../Canteen/ITA/S127/RelatedSupplies.lean#L33), [`Canteen.ITA.RelatedSupplies.Supply.cost`](../../Canteen/ITA/S127/RelatedSupplies.lean#L39), [`Canteen.ITA.RelatedSupplies.expenditure`](../../Canteen/ITA/S127/RelatedSupplies.lean#L42), [`Canteen.ITA.RelatedSupplies.sharedUse`](../../Canteen/ITA/S127/RelatedSupplies.lean#L45), [`Canteen.ITA.RelatedSupplies.adjusted_le`](../../Canteen/ITA/S127/RelatedSupplies.lean#L54), [`Canteen.ITA.RelatedSupplies.expenditure_le`](../../Canteen/ITA/S127/RelatedSupplies.lean#L61), [`Canteen.ITA.RelatedSupplies.plain_supplier`](../../Canteen/ITA/S127/RelatedSupplies.lean#L65)
+
+### R241. A financial institution's securities and debt obligations
+
+**Status:** proven · **Citation:** ITA 142.4; 142.5(1)-(3); ITR 9203(1)-(3); 9204(1), (5), (6)
+
+A financial institution's mark-to-market property is on income account and revalued each year end. A gain or loss on its other specified debt obligations (proceeds less tax basis and transition amount) is recognized now only for the part due to a change in the debtor's credit; the residual is spread by days over the period to the obligation's amortization date (at most 20 years), accelerated when it stops the business or being a financial institution; indexed obligations and business transfers recognize it all at once. Proven: mark-to-market income over any run of years is the final value less cost; the allocations add up to the residual exactly; acceleration recognizes all of it.
+
+**Lean:** [`Canteen.ITA.FinancialInstitutionDebt.markToMarket`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L35), [`Canteen.ITA.FinancialInstitutionDebt.taxBasis`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L43), [`Canteen.ITA.FinancialInstitutionDebt.gainOrLoss`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L46), [`Canteen.ITA.FinancialInstitutionDebt.residual`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L49), [`Canteen.ITA.FinancialInstitutionDebt.allocate`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L55), [`Canteen.ITA.FinancialInstitutionDebt.accelerate`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L66), [`Canteen.ITA.FinancialInstitutionDebt.recognized`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L71), [`Canteen.ITA.FinancialInstitutionDebt.mark_total`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L84), [`Canteen.ITA.FinancialInstitutionDebt.allocate_go_sum`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L95), [`Canteen.ITA.FinancialInstitutionDebt.allocate_sum`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L113), [`Canteen.ITA.FinancialInstitutionDebt.accelerate_total`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L122), [`Canteen.ITA.FinancialInstitutionDebt.whole_now`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L126)
 
 ### R70. A corporation's year, to taxable income and tax
 

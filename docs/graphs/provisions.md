@@ -254,8 +254,9 @@ flowchart BT
   v245["95(2)(f)-(i) affiliate gains and currency"]:::prov
   v246["127.421 carbon rebate"]:::prov
   v247["127(11.5)-(11.8) related SR&ED supplies"]:::prov
-  v248["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v249["50(2) bad personal-use debts"]:::prov
+  v248["142.4, 142.5 financial institution debt"]:::prov
+  v249["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v250["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -375,13 +376,13 @@ flowchart BT
   v184 --> v189
   v81 --> v204
   v81 --> v205
-  v19 --> v248
-  v20 --> v248
-  v32 --> v248
-  v80 --> v248
-  v71 --> v248
-  v81 --> v248
-  v73 --> v248
-  v35 --> v248
+  v19 --> v249
+  v20 --> v249
+  v32 --> v249
+  v80 --> v249
+  v71 --> v249
+  v81 --> v249
+  v73 --> v249
+  v35 --> v249
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

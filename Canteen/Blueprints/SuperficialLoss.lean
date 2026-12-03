@@ -239,6 +239,7 @@ import Canteen.ITA.S127.ResearchCreditRecapture
 import Canteen.ITA.S95.AffiliateGainCurrency
 import Canteen.ITA.S127.CarbonRebate
 import Canteen.ITA.S127.RelatedSupplies
+import Canteen.ITA.S142.FinancialInstitutionDebt
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2797,6 +2798,21 @@ def blueprint : Blueprint where
             ``RelatedSupplies.expenditure, ``RelatedSupplies.sharedUse, ``RelatedSupplies.adjusted_le,
             ``RelatedSupplies.expenditure_le, ``RelatedSupplies.plain_supplier],
           uses := ["R233"] },
+        { id := "R241", kind := .law, title := "A financial institution's securities and debt obligations", citation := "ITA 142.4; 142.5(1)-(3); ITR 9203(1)-(3); 9204(1), (5), (6)"
+          statement := "A financial institution's mark-to-market property is on income account and revalued each year end. A " ++
+            "gain or loss on its other specified debt obligations (proceeds less tax basis and transition amount) is " ++
+            "recognized now only for the part due to a change in the debtor's credit; the residual is spread by days over " ++
+            "the period to the obligation's amortization date (at most 20 years), accelerated when it stops the business or " ++
+            "being a financial institution; indexed obligations and business transfers recognize it all at once. Proven: " ++
+            "mark-to-market income over any run of years is the final value less cost; the allocations add up to the " ++
+            "residual exactly; acceleration recognizes all of it."
+          lean := [``FinancialInstitutionDebt.markToMarket, ``FinancialInstitutionDebt.taxBasis,
+            ``FinancialInstitutionDebt.gainOrLoss, ``FinancialInstitutionDebt.residual,
+            ``FinancialInstitutionDebt.allocate, ``FinancialInstitutionDebt.accelerate,
+            ``FinancialInstitutionDebt.recognized, ``FinancialInstitutionDebt.mark_total,
+            ``FinancialInstitutionDebt.allocate_go_sum, ``FinancialInstitutionDebt.allocate_sum,
+            ``FinancialInstitutionDebt.accelerate_total, ``FinancialInstitutionDebt.whole_now],
+          uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

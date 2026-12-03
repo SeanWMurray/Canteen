@@ -226,6 +226,7 @@ import Canteen.ITA.S127.ResearchCreditRecapture
 import Canteen.ITA.S95.AffiliateGainCurrency
 import Canteen.ITA.S127.CarbonRebate
 import Canteen.ITA.S127.RelatedSupplies
+import Canteen.ITA.S142.FinancialInstitutionDebt
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -567,6 +568,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S95.AffiliateGainCurrency, "95(2)(f)-(i) affiliate gains and currency"),
    (`Canteen.ITA.S127.CarbonRebate, "127.421 carbon rebate"),
    (`Canteen.ITA.S127.RelatedSupplies, "127(11.5)-(11.8) related SR&ED supplies"),
+   (`Canteen.ITA.S142.FinancialInstitutionDebt, "142.4, 142.5 financial institution debt"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
