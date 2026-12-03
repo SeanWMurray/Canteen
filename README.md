@@ -270,6 +270,7 @@ Canteen/
     S127_44/CarbonCapture.lean 127.44, 211.92: CCUS credit and recovery
     S127_491/CleanElectricity.lean   127.491: clean electricity credit
     S127_49/CleanManufacturing.lean   127.49, 127.47: clean manufacturing credit
+    S127/CreditCarryover.lean  127(5), 127(9): credit carryover
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

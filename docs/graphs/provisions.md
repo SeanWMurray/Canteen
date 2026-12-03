@@ -218,8 +218,9 @@ flowchart BT
   v209["127.44, 211.92 CCUS credit and recovery"]:::prov
   v210["127.491 clean electricity credit"]:::prov
   v211["127.49, 127.47 clean manufacturing credit"]:::prov
-  v212["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v213["50(2) bad personal-use debts"]:::prov
+  v212["127(5), 127(9) credit carryover"]:::prov
+  v213["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v214["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -339,13 +340,13 @@ flowchart BT
   v184 --> v189
   v81 --> v204
   v81 --> v205
-  v19 --> v212
-  v20 --> v212
-  v32 --> v212
-  v80 --> v212
-  v71 --> v212
-  v81 --> v212
-  v73 --> v212
-  v35 --> v212
+  v19 --> v213
+  v20 --> v213
+  v32 --> v213
+  v80 --> v213
+  v71 --> v213
+  v81 --> v213
+  v73 --> v213
+  v35 --> v213
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

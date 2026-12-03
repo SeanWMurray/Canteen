@@ -232,6 +232,7 @@ import Canteen.ITA.S127_48.CleanHydrogen
 import Canteen.ITA.S127_44.CarbonCapture
 import Canteen.ITA.S127_491.CleanElectricity
 import Canteen.ITA.S127_49.CleanManufacturing
+import Canteen.ITA.S127.CreditCarryover
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -509,3 +510,4 @@ import Canteen.Tests.CleanHydrogen
 import Canteen.Tests.CarbonCapture
 import Canteen.Tests.CleanElectricity
 import Canteen.Tests.CleanManufacturing
+import Canteen.Tests.CreditCarryover

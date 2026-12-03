@@ -203,6 +203,7 @@ import Canteen.ITA.S127_48.CleanHydrogen
 import Canteen.ITA.S127_44.CarbonCapture
 import Canteen.ITA.S127_491.CleanElectricity
 import Canteen.ITA.S127_49.CleanManufacturing
+import Canteen.ITA.S127.CreditCarryover
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2332,6 +2333,13 @@ def blueprint : Blueprint where
             ``CleanManufacturing.best, ``CleanManufacturing.limitedPartnerCap, ``CleanManufacturing.rate_le,
             ``CleanManufacturing.credit_le, ``CleanManufacturing.recapture_le, ``CleanManufacturing.best_is_best,
             ``CleanManufacturing.capped], uses := ["R200", "R201", "R202", "R203"] },
+        { id := "R205", kind := .law, title := "Applying investment tax credits against tax", citation := "ITA 127(5); 127(9) \"investment tax credit\" (c), (e), (f)"
+          statement := "Investment tax credits are deducted from tax otherwise payable: first those of the year and earlier years " ++
+            "within the carryforward window, oldest first, then those of the next 3 years carried back, never more than the " ++
+            "tax; what is used reduces the ledger, and credits beyond the window expire. Proven: each step takes at most the " ++
+            "room left, the claim never exceeds the tax, and with no tax nothing is used."
+          lean := [``CreditCarryover.take, ``CreditCarryover.claim, ``CreditCarryover.expiring, ``CreditCarryover.take_le,
+            ``CreditCarryover.claim_le, ``CreditCarryover.no_tax], uses := ["R166"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
