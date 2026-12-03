@@ -248,6 +248,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S138/InsuranceReserves.lean`: 12(1)(e), (e.1), 20(7)(c), (22), 138(3), (4), (12), (16) to (19), 140(1), and Regulations 1400 and 1404, insurers' policy reserves and the IFRS 17 transition
 - `S142/MarkToMarketChanges.lean`: 142.5(1), (2) and 142.6(1.3) to (1.6), (2), (3), (7), property moving in and out of mark-to-market
 - `S212/DeemedResidence.lean`: 212(13.1) to (13.3), partnerships, non-residents and authorized foreign banks as payers and payees under Part XIII
+- `S138/DesignatedInsuranceProperty.lean`: 138(9) and Regulations 2400, 2401, 2411 and 2412, a multinational insurer's designated insurance property and Canadian investment income
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

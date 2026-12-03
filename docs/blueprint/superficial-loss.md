@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 291 statements:** 272 proven, 16 encoded, 3 not formalized.
+**Status of the 292 statements:** 273 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -291,16 +291,17 @@ graph TD
   n278["R249 · Insurers' policy reserves and the IFRS 17 transition"]:::proven
   n279["R250 · Property moving in and out of mark-to-market"]:::proven
   n280["R251 · Partnerships, non-residents and foreign banks under Part XIII"]:::proven
-  n281["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n282["R87 · The student loan interest credit"]:::proven
-  n283["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n284["R35 · An individual's year, to taxable income and tax"]:::proven
-  n285["R48 · The minimum tax"]:::proven
-  n286["R11 · The principal residence exemption"]:::proven
-  n287["R2 · Cost of the substituted property"]:::proven
-  n288["N1 · Inputs decided by other provisions"]:::notFormalized
-  n289["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n290["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n281["R252 · A multinational insurer's Canadian investment income"]:::proven
+  n282["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n283["R87 · The student loan interest credit"]:::proven
+  n284["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n285["R35 · An individual's year, to taxable income and tax"]:::proven
+  n286["R48 · The minimum tax"]:::proven
+  n287["R11 · The principal residence exemption"]:::proven
+  n288["R2 · Cost of the substituted property"]:::proven
+  n289["N1 · Inputs decided by other provisions"]:::notFormalized
+  n290["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n291["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -554,59 +555,60 @@ graph TD
   n270 --> n279
   n272 --> n279
   n113 --> n280
-  n44 --> n281
-  n45 --> n281
-  n57 --> n281
-  n60 --> n281
-  n77 --> n281
-  n78 --> n281
-  n80 --> n281
-  n101 --> n281
-  n102 --> n281
-  n103 --> n281
-  n44 --> n284
-  n45 --> n284
-  n53 --> n284
-  n55 --> n284
-  n56 --> n284
-  n58 --> n284
-  n73 --> n284
-  n74 --> n284
-  n75 --> n284
-  n76 --> n284
-  n81 --> n284
-  n82 --> n284
-  n83 --> n284
-  n84 --> n284
-  n85 --> n284
-  n87 --> n284
-  n88 --> n284
-  n89 --> n284
-  n90 --> n284
-  n91 --> n284
-  n92 --> n284
-  n93 --> n284
-  n94 --> n284
-  n97 --> n284
-  n100 --> n284
-  n282 --> n284
-  n283 --> n284
+  n278 --> n281
+  n44 --> n282
+  n45 --> n282
+  n57 --> n282
+  n60 --> n282
+  n77 --> n282
+  n78 --> n282
+  n80 --> n282
+  n101 --> n282
+  n102 --> n282
+  n103 --> n282
+  n44 --> n285
+  n45 --> n285
+  n53 --> n285
+  n55 --> n285
+  n56 --> n285
+  n58 --> n285
+  n73 --> n285
+  n74 --> n285
+  n75 --> n285
+  n76 --> n285
+  n81 --> n285
+  n82 --> n285
+  n83 --> n285
+  n84 --> n285
+  n85 --> n285
+  n87 --> n285
+  n88 --> n285
+  n89 --> n285
+  n90 --> n285
+  n91 --> n285
+  n92 --> n285
+  n93 --> n285
+  n94 --> n285
+  n97 --> n285
+  n100 --> n285
+  n283 --> n285
   n284 --> n285
-  n44 --> n286
-  n50 --> n286
-  n11 --> n287
-  n1 --> n288
-  n5 --> n288
-  n6 --> n288
-  n8 --> n288
-  n37 --> n288
-  n287 --> n288
-  n38 --> n288
-  n30 --> n289
-  n32 --> n290
-  n34 --> n290
-  n39 --> n290
-  n42 --> n290
+  n285 --> n286
+  n44 --> n287
+  n50 --> n287
+  n11 --> n288
+  n1 --> n289
+  n5 --> n289
+  n6 --> n289
+  n8 --> n289
+  n37 --> n289
+  n288 --> n289
+  n38 --> n289
+  n30 --> n290
+  n32 --> n291
+  n34 --> n291
+  n39 --> n291
+  n42 --> n291
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -904,16 +906,17 @@ graph TD
   n278["R249"]:::proven
   n279["R250"]:::proven
   n280["R251"]:::proven
-  n281["R70"]:::proven
-  n282["R87"]:::proven
-  n283["R94"]:::proven
-  n284["R35"]:::proven
-  n285["R48"]:::proven
-  n286["R11"]:::proven
-  n287["R2"]:::proven
-  n288["N1"]:::notFormalized
-  n289["N2"]:::notFormalized
-  n290["N4"]:::notFormalized
+  n281["R252"]:::proven
+  n282["R70"]:::proven
+  n283["R87"]:::proven
+  n284["R94"]:::proven
+  n285["R35"]:::proven
+  n286["R48"]:::proven
+  n287["R11"]:::proven
+  n288["R2"]:::proven
+  n289["N1"]:::notFormalized
+  n290["N2"]:::notFormalized
+  n291["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1247,68 +1250,69 @@ graph TD
   n270 -.-> n279
   n272 -.-> n279
   n113 --> n280
-  n44 --> n281
-  n57 --> n281
-  n45 --> n281
-  n101 --> n281
-  n102 --> n281
-  n103 --> n281
-  n78 --> n281
-  n77 --> n281
-  n80 --> n281
-  n60 -.-> n281
-  n93 --> n284
-  n55 --> n284
-  n94 --> n284
-  n81 --> n284
-  n91 --> n284
-  n84 --> n284
-  n58 --> n284
-  n87 --> n284
-  n97 --> n284
-  n283 --> n284
-  n44 --> n284
-  n73 --> n284
-  n56 --> n284
-  n100 --> n284
-  n92 --> n284
-  n85 --> n284
-  n53 --> n284
-  n45 --> n284
-  n89 --> n284
-  n90 --> n284
-  n282 --> n284
-  n82 --> n284
-  n74 --> n284
-  n83 --> n284
-  n76 --> n284
-  n75 --> n284
-  n88 -.-> n284
+  n278 -.-> n281
+  n44 --> n282
+  n57 --> n282
+  n45 --> n282
+  n101 --> n282
+  n102 --> n282
+  n103 --> n282
+  n78 --> n282
+  n77 --> n282
+  n80 --> n282
+  n60 -.-> n282
+  n93 --> n285
   n55 --> n285
-  n284 --> n285
+  n94 --> n285
   n81 --> n285
   n91 --> n285
   n84 --> n285
   n58 --> n285
   n87 --> n285
+  n97 --> n285
+  n284 --> n285
+  n44 --> n285
   n73 --> n285
-  n45 --> n285
+  n56 --> n285
   n100 --> n285
-  n44 -.-> n286
-  n50 -.-> n286
-  n11 -.-> n287
-  n1 -.-> n288
-  n5 -.-> n288
-  n6 -.-> n288
-  n8 -.-> n288
-  n37 -.-> n288
-  n287 -.-> n288
-  n38 -.-> n288
-  n30 -.-> n289
-  n32 -.-> n290
-  n34 -.-> n290
-  n39 -.-> n290
-  n42 -.-> n290
+  n92 --> n285
+  n85 --> n285
+  n53 --> n285
+  n45 --> n285
+  n89 --> n285
+  n90 --> n285
+  n283 --> n285
+  n82 --> n285
+  n74 --> n285
+  n83 --> n285
+  n76 --> n285
+  n75 --> n285
+  n88 -.-> n285
+  n55 --> n286
+  n285 --> n286
+  n81 --> n286
+  n91 --> n286
+  n84 --> n286
+  n58 --> n286
+  n87 --> n286
+  n73 --> n286
+  n45 --> n286
+  n100 --> n286
+  n44 -.-> n287
+  n50 -.-> n287
+  n11 -.-> n288
+  n1 -.-> n289
+  n5 -.-> n289
+  n6 -.-> n289
+  n8 -.-> n289
+  n37 -.-> n289
+  n288 -.-> n289
+  n38 -.-> n289
+  n30 -.-> n290
+  n32 -.-> n291
+  n34 -.-> n291
+  n39 -.-> n291
+  n42 -.-> n291
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3575,6 +3579,14 @@ A financial institution's mark-to-market property is income account and deemed s
 A partnership paying a non-resident is a resident payer for the part of the payment deductible against its Canadian income; a foreign partnership paid by a resident is a non-resident payee, a Canadian partnership is not; a non-resident paying another non-resident or a foreign partnership is a resident payer for the part deductible against its non-treaty-protected Canadian income; an authorized foreign bank is resident for its Canadian banking business, as payer and payee. Proven: the portion never exceeds the payment, and Part XIII grows with the amount, so no payer owes more than a resident payer would; treaty-protected deductions bear nothing; residents, Canadian partnerships and a foreign bank's Canadian banking business are never taxed as payees.
 
 **Lean:** [`Canteen.ITA.DeemedResidence.Payer`](../../Canteen/ITA/S212/DeemedResidence.lean#L32), [`Canteen.ITA.DeemedResidence.Payee`](../../Canteen/ITA/S212/DeemedResidence.lean#L43), [`Canteen.ITA.DeemedResidence.residentPortion`](../../Canteen/ITA/S212/DeemedResidence.lean#L55), [`Canteen.ITA.DeemedResidence.Payee.nonResidentFor`](../../Canteen/ITA/S212/DeemedResidence.lean#L66), [`Canteen.ITA.DeemedResidence.partXIII`](../../Canteen/ITA/S212/DeemedResidence.lean#L72), [`Canteen.ITA.DeemedResidence.portion_le`](../../Canteen/ITA/S212/DeemedResidence.lean#L78), [`Canteen.ITA.DeemedResidence.tax_mono`](../../Canteen/ITA/S212/DeemedResidence.lean#L88), [`Canteen.ITA.DeemedResidence.le_resident`](../../Canteen/ITA/S212/DeemedResidence.lean#L104), [`Canteen.ITA.DeemedResidence.treaty_protected`](../../Canteen/ITA/S212/DeemedResidence.lean#L118), [`Canteen.ITA.DeemedResidence.resident_payees`](../../Canteen/ITA/S212/DeemedResidence.lean#L125)
+
+### R252. A multinational insurer's Canadian investment income
+
+**Status:** proven · **Citation:** ITA 138(9), (12) "designated insurance property"; ITR 2400(1); 2401(1)-(4); 2411(1)-(3), (6); 2412(1), (2) · **Uses:** R249
+
+An insurer carrying on business in Canada and abroad includes the revenue from property it designates to back its Canadian business, and a prescribed top-up. It designates investment property worth its mean Canadian reserve liabilities and the rest of its mean Canadian investment fund (the average of two year ends, adjusted for the timing of the year's cash flows), last year's Canadian property first, and Canadian shares only to the equity limit. The top-up is the income that property would earn at the insurer's overall yields on Canadian, equity and foreign property (Canadian yields for small foreign holdings, by election), less what it actually earned and any claim from the excesses of the seven years before, not below nil. Proven: the amount to designate covers both tests; designation never exceeds it, nor the equity limit, nor any property's value; no top-up when designated property earns its attributed income; a claim only reduces the top-up.
+
+**Lean:** [`Canteen.ITA.DesignatedInsuranceProperty.mean`](../../Canteen/ITA/S138/DesignatedInsuranceProperty.lean#L41), [`Canteen.ITA.DesignatedInsuranceProperty.cashFlowAdjustment`](../../Canteen/ITA/S138/DesignatedInsuranceProperty.lean#L44), [`Canteen.ITA.DesignatedInsuranceProperty.meanFund`](../../Canteen/ITA/S138/DesignatedInsuranceProperty.lean#L52), [`Canteen.ITA.DesignatedInsuranceProperty.Property.rank`](../../Canteen/ITA/S138/DesignatedInsuranceProperty.lean#L68), [`Canteen.ITA.DesignatedInsuranceProperty.ordered`](../../Canteen/ITA/S138/DesignatedInsuranceProperty.lean#L77), [`Canteen.ITA.DesignatedInsuranceProperty.required`](../../Canteen/ITA/S138/DesignatedInsuranceProperty.lean#L80), [`Canteen.ITA.DesignatedInsuranceProperty.designateFrom`](../../Canteen/ITA/S138/DesignatedInsuranceProperty.lean#L85), [`Canteen.ITA.DesignatedInsuranceProperty.designate`](../../Canteen/ITA/S138/DesignatedInsuranceProperty.lean#L93), [`Canteen.ITA.DesignatedInsuranceProperty.designatedTotal`](../../Canteen/ITA/S138/DesignatedInsuranceProperty.lean#L96), [`Canteen.ITA.DesignatedInsuranceProperty.designatedEquity`](../../Canteen/ITA/S138/DesignatedInsuranceProperty.lean#L97), [`Canteen.ITA.DesignatedInsuranceProperty.attributed`](../../Canteen/ITA/S138/DesignatedInsuranceProperty.lean#L112), [`Canteen.ITA.DesignatedInsuranceProperty.excessAccount`](../../Canteen/ITA/S138/DesignatedInsuranceProperty.lean#L119), [`Canteen.ITA.DesignatedInsuranceProperty.prescribed`](../../Canteen/ITA/S138/DesignatedInsuranceProperty.lean#L124), [`Canteen.ITA.DesignatedInsuranceProperty.inclusion`](../../Canteen/ITA/S138/DesignatedInsuranceProperty.lean#L128), [`Canteen.ITA.DesignatedInsuranceProperty.required_ge`](../../Canteen/ITA/S138/DesignatedInsuranceProperty.lean#L135), [`Canteen.ITA.DesignatedInsuranceProperty.designated_le`](../../Canteen/ITA/S138/DesignatedInsuranceProperty.lean#L144), [`Canteen.ITA.DesignatedInsuranceProperty.equity_le`](../../Canteen/ITA/S138/DesignatedInsuranceProperty.lean#L153), [`Canteen.ITA.DesignatedInsuranceProperty.each_le`](../../Canteen/ITA/S138/DesignatedInsuranceProperty.lean#L164), [`Canteen.ITA.DesignatedInsuranceProperty.no_shortfall`](../../Canteen/ITA/S138/DesignatedInsuranceProperty.lean#L176), [`Canteen.ITA.DesignatedInsuranceProperty.claim_reduces`](../../Canteen/ITA/S138/DesignatedInsuranceProperty.lean#L183)
 
 ### R70. A corporation's year, to taxable income and tax
 

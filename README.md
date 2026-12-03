@@ -317,6 +317,7 @@ Canteen/
     S138/InsuranceReserves.lean   138, 140, ITR 1400, 1404: insurance reserves
     S142/MarkToMarketChanges.lean 142.5, 142.6: mark-to-market changes
     S212/DeemedResidence.lean     212(13.1)-(13.3): Part XIII payers and payees
+    S138/DesignatedInsuranceProperty.lean138(9), ITR 2400-2412: designated insurance property
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

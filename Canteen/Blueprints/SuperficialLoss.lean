@@ -250,6 +250,7 @@ import Canteen.ITA.S250.CorporateResidence
 import Canteen.ITA.S138.InsuranceReserves
 import Canteen.ITA.S142.MarkToMarketChanges
 import Canteen.ITA.S212.DeemedResidence
+import Canteen.ITA.S138.DesignatedInsuranceProperty
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3006,6 +3007,28 @@ def blueprint : Blueprint where
             ``DeemedResidence.tax_mono, ``DeemedResidence.le_resident, ``DeemedResidence.treaty_protected,
             ``DeemedResidence.resident_payees],
           uses := ["R82"] },
+        { id := "R252", kind := .law, title := "A multinational insurer's Canadian investment income", citation := "ITA 138(9), (12) \"designated insurance property\"; ITR 2400(1); 2401(1)-(4); 2411(1)-(3), (6); 2412(1), (2)"
+          statement := "An insurer carrying on business in Canada and abroad includes the revenue from property it designates to " ++
+            "back its Canadian business, and a prescribed top-up. It designates investment property worth its mean " ++
+            "Canadian reserve liabilities and the rest of its mean Canadian investment fund (the average of two year " ++
+            "ends, adjusted for the timing of the year's cash flows), last year's Canadian property first, and " ++
+            "Canadian shares only to the equity limit. The top-up is the income that property would earn at the " ++
+            "insurer's overall yields on Canadian, equity and foreign property (Canadian yields for small foreign " ++
+            "holdings, by election), less what it actually earned and any claim from the excesses of the seven years " ++
+            "before, not below nil. Proven: the amount to designate covers both tests; designation never exceeds it, " ++
+            "nor the equity limit, nor any property's value; no top-up when designated property earns its attributed " ++
+            "income; a claim only reduces the top-up."
+          lean := [``DesignatedInsuranceProperty.mean, ``DesignatedInsuranceProperty.cashFlowAdjustment,
+            ``DesignatedInsuranceProperty.meanFund, ``DesignatedInsuranceProperty.Property.rank,
+            ``DesignatedInsuranceProperty.ordered, ``DesignatedInsuranceProperty.required,
+            ``DesignatedInsuranceProperty.designateFrom, ``DesignatedInsuranceProperty.designate,
+            ``DesignatedInsuranceProperty.designatedTotal, ``DesignatedInsuranceProperty.designatedEquity,
+            ``DesignatedInsuranceProperty.attributed, ``DesignatedInsuranceProperty.excessAccount,
+            ``DesignatedInsuranceProperty.prescribed, ``DesignatedInsuranceProperty.inclusion,
+            ``DesignatedInsuranceProperty.required_ge, ``DesignatedInsuranceProperty.designated_le,
+            ``DesignatedInsuranceProperty.equity_le, ``DesignatedInsuranceProperty.each_le,
+            ``DesignatedInsuranceProperty.no_shortfall, ``DesignatedInsuranceProperty.claim_reduces],
+          uses := ["R249"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
