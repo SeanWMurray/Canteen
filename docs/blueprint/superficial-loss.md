@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 269 statements:** 250 proven, 16 encoded, 3 not formalized.
+**Status of the 270 statements:** 251 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -269,16 +269,17 @@ graph TD
   n256["R227 · Patronage dividends"]:::proven
   n257["R228 · Currency gains and losses on repaying an upstream loan"]:::proven
   n258["R229 · A landlord's payment to cancel a lease"]:::proven
-  n259["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n260["R87 · The student loan interest credit"]:::proven
-  n261["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n262["R35 · An individual's year, to taxable income and tax"]:::proven
-  n263["R48 · The minimum tax"]:::proven
-  n264["R11 · The principal residence exemption"]:::proven
-  n265["R2 · Cost of the substituted property"]:::proven
-  n266["N1 · Inputs decided by other provisions"]:::notFormalized
-  n267["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n268["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n259["R230 · Reorganizations among foreign affiliates"]:::proven
+  n260["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n261["R87 · The student loan interest credit"]:::proven
+  n262["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n263["R35 · An individual's year, to taxable income and tax"]:::proven
+  n264["R48 · The minimum tax"]:::proven
+  n265["R11 · The principal residence exemption"]:::proven
+  n266["R2 · Cost of the substituted property"]:::proven
+  n267["N1 · Inputs decided by other provisions"]:::notFormalized
+  n268["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n269["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -514,59 +515,60 @@ graph TD
   n212 --> n255
   n242 --> n257
   n254 --> n257
-  n44 --> n259
-  n45 --> n259
-  n57 --> n259
-  n60 --> n259
-  n77 --> n259
-  n78 --> n259
-  n80 --> n259
-  n101 --> n259
-  n102 --> n259
-  n103 --> n259
-  n44 --> n262
-  n45 --> n262
-  n53 --> n262
-  n55 --> n262
-  n56 --> n262
-  n58 --> n262
-  n73 --> n262
-  n74 --> n262
-  n75 --> n262
-  n76 --> n262
-  n81 --> n262
-  n82 --> n262
-  n83 --> n262
-  n84 --> n262
-  n85 --> n262
-  n87 --> n262
-  n88 --> n262
-  n89 --> n262
-  n90 --> n262
-  n91 --> n262
-  n92 --> n262
-  n93 --> n262
-  n94 --> n262
-  n97 --> n262
-  n100 --> n262
-  n260 --> n262
-  n261 --> n262
+  n202 --> n259
+  n44 --> n260
+  n45 --> n260
+  n57 --> n260
+  n60 --> n260
+  n77 --> n260
+  n78 --> n260
+  n80 --> n260
+  n101 --> n260
+  n102 --> n260
+  n103 --> n260
+  n44 --> n263
+  n45 --> n263
+  n53 --> n263
+  n55 --> n263
+  n56 --> n263
+  n58 --> n263
+  n73 --> n263
+  n74 --> n263
+  n75 --> n263
+  n76 --> n263
+  n81 --> n263
+  n82 --> n263
+  n83 --> n263
+  n84 --> n263
+  n85 --> n263
+  n87 --> n263
+  n88 --> n263
+  n89 --> n263
+  n90 --> n263
+  n91 --> n263
+  n92 --> n263
+  n93 --> n263
+  n94 --> n263
+  n97 --> n263
+  n100 --> n263
+  n261 --> n263
   n262 --> n263
-  n44 --> n264
-  n50 --> n264
-  n11 --> n265
-  n1 --> n266
-  n5 --> n266
-  n6 --> n266
-  n8 --> n266
-  n37 --> n266
-  n265 --> n266
-  n38 --> n266
-  n30 --> n267
-  n32 --> n268
-  n34 --> n268
-  n39 --> n268
-  n42 --> n268
+  n263 --> n264
+  n44 --> n265
+  n50 --> n265
+  n11 --> n266
+  n1 --> n267
+  n5 --> n267
+  n6 --> n267
+  n8 --> n267
+  n37 --> n267
+  n266 --> n267
+  n38 --> n267
+  n30 --> n268
+  n32 --> n269
+  n34 --> n269
+  n39 --> n269
+  n42 --> n269
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -842,16 +844,17 @@ graph TD
   n256["R227"]:::proven
   n257["R228"]:::proven
   n258["R229"]:::proven
-  n259["R70"]:::proven
-  n260["R87"]:::proven
-  n261["R94"]:::proven
-  n262["R35"]:::proven
-  n263["R48"]:::proven
-  n264["R11"]:::proven
-  n265["R2"]:::proven
-  n266["N1"]:::notFormalized
-  n267["N2"]:::notFormalized
-  n268["N4"]:::notFormalized
+  n259["R230"]:::proven
+  n260["R70"]:::proven
+  n261["R87"]:::proven
+  n262["R94"]:::proven
+  n263["R35"]:::proven
+  n264["R48"]:::proven
+  n265["R11"]:::proven
+  n266["R2"]:::proven
+  n267["N1"]:::notFormalized
+  n268["N2"]:::notFormalized
+  n269["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1167,68 +1170,69 @@ graph TD
   n212 -.-> n255
   n242 -.-> n257
   n254 -.-> n257
-  n44 --> n259
-  n57 --> n259
-  n45 --> n259
-  n101 --> n259
-  n102 --> n259
-  n103 --> n259
-  n78 --> n259
-  n77 --> n259
-  n80 --> n259
-  n60 -.-> n259
-  n93 --> n262
-  n55 --> n262
-  n94 --> n262
-  n81 --> n262
-  n91 --> n262
-  n84 --> n262
-  n58 --> n262
-  n87 --> n262
-  n97 --> n262
-  n261 --> n262
-  n44 --> n262
-  n73 --> n262
-  n56 --> n262
-  n100 --> n262
-  n92 --> n262
-  n85 --> n262
-  n53 --> n262
-  n45 --> n262
-  n89 --> n262
-  n90 --> n262
-  n260 --> n262
-  n82 --> n262
-  n74 --> n262
-  n83 --> n262
-  n76 --> n262
-  n75 --> n262
-  n88 -.-> n262
+  n202 -.-> n259
+  n44 --> n260
+  n57 --> n260
+  n45 --> n260
+  n101 --> n260
+  n102 --> n260
+  n103 --> n260
+  n78 --> n260
+  n77 --> n260
+  n80 --> n260
+  n60 -.-> n260
+  n93 --> n263
   n55 --> n263
-  n262 --> n263
+  n94 --> n263
   n81 --> n263
   n91 --> n263
   n84 --> n263
   n58 --> n263
   n87 --> n263
+  n97 --> n263
+  n262 --> n263
+  n44 --> n263
   n73 --> n263
-  n45 --> n263
+  n56 --> n263
   n100 --> n263
-  n44 -.-> n264
-  n50 -.-> n264
-  n11 -.-> n265
-  n1 -.-> n266
-  n5 -.-> n266
-  n6 -.-> n266
-  n8 -.-> n266
-  n37 -.-> n266
-  n265 -.-> n266
-  n38 -.-> n266
-  n30 -.-> n267
-  n32 -.-> n268
-  n34 -.-> n268
-  n39 -.-> n268
-  n42 -.-> n268
+  n92 --> n263
+  n85 --> n263
+  n53 --> n263
+  n45 --> n263
+  n89 --> n263
+  n90 --> n263
+  n261 --> n263
+  n82 --> n263
+  n74 --> n263
+  n83 --> n263
+  n76 --> n263
+  n75 --> n263
+  n88 -.-> n263
+  n55 --> n264
+  n263 --> n264
+  n81 --> n264
+  n91 --> n264
+  n84 --> n264
+  n58 --> n264
+  n87 --> n264
+  n73 --> n264
+  n45 --> n264
+  n100 --> n264
+  n44 -.-> n265
+  n50 -.-> n265
+  n11 -.-> n266
+  n1 -.-> n267
+  n5 -.-> n267
+  n6 -.-> n267
+  n8 -.-> n267
+  n37 -.-> n267
+  n266 -.-> n267
+  n38 -.-> n267
+  n30 -.-> n268
+  n32 -.-> n269
+  n34 -.-> n269
+  n39 -.-> n269
+  n42 -.-> n269
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3319,6 +3323,14 @@ A Canadian corporation (or partnership) repaying a loan from a foreign affiliate
 A landlord's payment to cancel a lease is deductible only over the remaining term it bought back (with renewals, at most 40 years), year by year while it or a non-arm's length person owns the property; in the first year neither does, what is left (half of it for capital property) is deducted at once. Proven: the deductions never exceed the payment, and a property kept throughout a term deducts all of it.
 
 **Lean:** [`Canteen.ITA.LeaseCancellation.Payment.term`](../../Canteen/ITA/S20/LeaseCancellation.lean#L40), [`Canteen.ITA.LeaseCancellation.Payment.toDay`](../../Canteen/ITA/S20/LeaseCancellation.lean#L43), [`Canteen.ITA.LeaseCancellation.Payment.schedule`](../../Canteen/ITA/S20/LeaseCancellation.lean#L46), [`Canteen.ITA.LeaseCancellation.Payment.deductions`](../../Canteen/ITA/S20/LeaseCancellation.lean#L55), [`Canteen.ITA.LeaseCancellation.Payment.neverDeducted`](../../Canteen/ITA/S20/LeaseCancellation.lean#L58), [`Canteen.ITA.LeaseCancellation.schedule_le`](../../Canteen/ITA/S20/LeaseCancellation.lean#L88), [`Canteen.ITA.LeaseCancellation.deductions_le`](../../Canteen/ITA/S20/LeaseCancellation.lean#L101), [`Canteen.ITA.LeaseCancellation.owned_throughout`](../../Canteen/ITA/S20/LeaseCancellation.lean#L105)
+
+### R230. Reorganizations among foreign affiliates
+
+**Status:** proven · **Citation:** ITA 95(1) "designated liquidation and dissolution"; 95(2)(c), (d), (d.1), (e) · **Uses:** R173
+
+A foreign affiliate's exchange of another affiliate's shares (not at a loss) for a third affiliate's shares is deferred, the new shares taking the old relevant cost base less other consideration; foreign mergers roll shares and property over at their relevant cost base; a liquidation into another affiliate rolls property over at its relevant cost base if it is a designated liquidation (90% surplus entitlement, distributions or ownership) or the property is excluded property shares, and otherwise realizes it at fair market value, the shares being disposed of at their cost on a designated liquidation. Proven: no gain on an exchange unless the other consideration exceeds the cost base; one class of shares received carries the cost base exactly; a designated liquidation rolls every property over, and its non-excluded shares realize nothing.
+
+**Lean:** [`Canteen.ITA.AffiliateReorganizations.Exchange.applies`](../../Canteen/ITA/S95/AffiliateReorganizations.lean#L46), [`Canteen.ITA.AffiliateReorganizations.Exchange.shareCosts`](../../Canteen/ITA/S95/AffiliateReorganizations.lean#L49), [`Canteen.ITA.AffiliateReorganizations.Exchange.proceeds`](../../Canteen/ITA/S95/AffiliateReorganizations.lean#L53), [`Canteen.ITA.AffiliateReorganizations.Exchange.gain`](../../Canteen/ITA/S95/AffiliateReorganizations.lean#L56), [`Canteen.ITA.AffiliateReorganizations.mergerRollover`](../../Canteen/ITA/S95/AffiliateReorganizations.lean#L61), [`Canteen.ITA.AffiliateReorganizations.Liquidation.designated`](../../Canteen/ITA/S95/AffiliateReorganizations.lean#L80), [`Canteen.ITA.AffiliateReorganizations.Distributed.proceeds`](../../Canteen/ITA/S95/AffiliateReorganizations.lean#L92), [`Canteen.ITA.AffiliateReorganizations.formula`](../../Canteen/ITA/S95/AffiliateReorganizations.lean#L96), [`Canteen.ITA.AffiliateReorganizations.shareProceeds`](../../Canteen/ITA/S95/AffiliateReorganizations.lean#L99), [`Canteen.ITA.AffiliateReorganizations.no_gain`](../../Canteen/ITA/S95/AffiliateReorganizations.lean#L121), [`Canteen.ITA.AffiliateReorganizations.one_class`](../../Canteen/ITA/S95/AffiliateReorganizations.lean#L132), [`Canteen.ITA.AffiliateReorganizations.designated_rollover`](../../Canteen/ITA/S95/AffiliateReorganizations.lean#L139), [`Canteen.ITA.AffiliateReorganizations.designated_share`](../../Canteen/ITA/S95/AffiliateReorganizations.lean#L143), [`Canteen.ITA.AffiliateReorganizations.designated_excluded_le`](../../Canteen/ITA/S95/AffiliateReorganizations.lean#L148)
 
 ### R70. A corporation's year, to taxable income and tax
 

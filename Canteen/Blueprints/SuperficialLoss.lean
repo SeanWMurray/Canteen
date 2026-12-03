@@ -228,6 +228,7 @@ import Canteen.ITA.S95.BaseErosion
 import Canteen.ITA.S135.PatronageDividends
 import Canteen.ITA.S39.UpstreamLoanCurrency
 import Canteen.ITA.S20.LeaseCancellation
+import Canteen.ITA.S95.AffiliateReorganizations
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2631,6 +2632,23 @@ def blueprint : Blueprint where
             ``LeaseCancellation.Payment.deductions, ``LeaseCancellation.Payment.neverDeducted,
             ``LeaseCancellation.schedule_le, ``LeaseCancellation.deductions_le, ``LeaseCancellation.owned_throughout],
           uses := [] },
+        { id := "R230", kind := .law, title := "Reorganizations among foreign affiliates", citation := "ITA 95(1) \"designated liquidation and dissolution\"; 95(2)(c), (d), (d.1), (e)"
+          statement := "A foreign affiliate's exchange of another affiliate's shares (not at a loss) for a third affiliate's " ++
+            "shares is deferred, the new shares taking the old relevant cost base less other consideration; foreign mergers " ++
+            "roll shares and property over at their relevant cost base; a liquidation into another affiliate rolls property " ++
+            "over at its relevant cost base if it is a designated liquidation (90% surplus entitlement, distributions or " ++
+            "ownership) or the property is excluded property shares, and otherwise realizes it at fair market value, the " ++
+            "shares being disposed of at their cost on a designated liquidation. Proven: no gain on an exchange unless the " ++
+            "other consideration exceeds the cost base; one class of shares received carries the cost base exactly; a " ++
+            "designated liquidation rolls every property over, and its non-excluded shares realize nothing."
+          lean := [``AffiliateReorganizations.Exchange.applies, ``AffiliateReorganizations.Exchange.shareCosts,
+            ``AffiliateReorganizations.Exchange.proceeds, ``AffiliateReorganizations.Exchange.gain,
+            ``AffiliateReorganizations.mergerRollover, ``AffiliateReorganizations.Liquidation.designated,
+            ``AffiliateReorganizations.Distributed.proceeds, ``AffiliateReorganizations.formula,
+            ``AffiliateReorganizations.shareProceeds, ``AffiliateReorganizations.no_gain, ``AffiliateReorganizations.one_class,
+            ``AffiliateReorganizations.designated_rollover, ``AffiliateReorganizations.designated_share,
+            ``AffiliateReorganizations.designated_excluded_le],
+          uses := ["R173"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
