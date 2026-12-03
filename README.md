@@ -326,6 +326,7 @@ Canteen/
     S16_1/LeaseElection.lean      16.1: a lease treated as a purchase
     S18_1/MatchableExpenditures.lean18.1: matchable expenditures
     S143_2/TaxShelterInvestments.lean143.2: tax shelter investments
+    S80/DistressPreferredShares.lean80.02: distress preferred shares
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

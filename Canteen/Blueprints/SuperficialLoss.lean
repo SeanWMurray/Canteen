@@ -259,6 +259,7 @@ import Canteen.ITA.S18.LandAndSoftCosts
 import Canteen.ITA.S16_1.LeaseElection
 import Canteen.ITA.S18_1.MatchableExpenditures
 import Canteen.ITA.S143_2.TaxShelterInvestments
+import Canteen.ITA.S80.DistressPreferredShares
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3216,6 +3217,24 @@ def blueprint : Blueprint where
             ``TaxShelterInvestments.guarantee_ge, ``TaxShelterInvestments.right_ge,
             ``TaxShelterInvestments.repay_mono],
           uses := ["R259"] },
+        { id := "R261", kind := .law, title := "Distress preferred shares", citation := "ITA 80.02(2)-(7); 80(1) \"distress preferred share\""
+          statement := "A distress preferred share (a share issued in financial difficulty in place of debt) is a commercial " ++
+            "obligation of its issuer: its principal and issue amount are what it was issued for, plus later paid-up " ++
+            "capital increases, less paid-up capital returned other than as dividends. Settling a debt with one pays " ++
+            "the debt to the lesser of the principal and the paid-up capital added, which becomes the share's issue " ++
+            "amount. Settling the share for a new debt pays it by the debt's principal, for another distress " ++
+            "preferred share by that share's paid-up capital, and for other shares or property by their value; a " ++
+            "share that stops qualifying is settled for its value. Section 80 then applies to what is not paid. " ++
+            "Proven: the forgiven amount within the share's amount, debt for shares with paid-up capital at least the " ++
+            "principal forgiving nothing, full-value exchanges forgiving nothing, ceasing at full value forgiving " ++
+            "nothing, and returns of capital only reducing the share's amount."
+          lean := [``DistressPreferredShares.Share.amount, ``DistressPreferredShares.Consideration.paid,
+            ``DistressPreferredShares.settlement, ``DistressPreferredShares.paidByShare,
+            ``DistressPreferredShares.debtSettlement, ``DistressPreferredShares.ceases,
+            ``DistressPreferredShares.forgiven_le, ``DistressPreferredShares.debt_for_share,
+            ``DistressPreferredShares.full_exchange, ``DistressPreferredShares.ceases_at_value,
+            ``DistressPreferredShares.returned_reduces],
+          uses := ["R137", "R260"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -274,8 +274,9 @@ flowchart BT
   v265["16.1 lease election"]:::prov
   v266["18.1 matchable expenditures"]:::prov
   v267["143.2 tax shelter investments"]:::prov
-  v268["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v269["50(2) bad personal-use debts"]:::prov
+  v268["80.02 distress preferred shares"]:::prov
+  v269["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v270["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -397,13 +398,14 @@ flowchart BT
   v81 --> v205
   v173 --> v252
   v91 --> v258
-  v19 --> v268
-  v20 --> v268
-  v32 --> v268
-  v80 --> v268
-  v71 --> v268
-  v81 --> v268
-  v73 --> v268
-  v35 --> v268
+  v144 --> v268
+  v19 --> v269
+  v20 --> v269
+  v32 --> v269
+  v80 --> v269
+  v71 --> v269
+  v81 --> v269
+  v73 --> v269
+  v35 --> v269
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
