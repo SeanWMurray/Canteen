@@ -217,6 +217,7 @@ import Canteen.ITA.S249.DeemedYearEnd
 import Canteen.ITA.S219.CorporateEmigration
 import Canteen.ITA.S13.AvailableForUse
 import Canteen.ITA.S20.DebtTransfers
+import Canteen.ITA.S13.LeasedPropertyAcquisitions
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2488,6 +2489,21 @@ def blueprint : Blueprint where
             ``DebtTransfers.issueWithInterest, ``DebtTransfers.dispositionDeduction, ``DebtTransfers.Payment.deemedInterest,
             ``DebtTransfers.Payment.deductible, ``DebtTransfers.transferee_le, ``DebtTransfers.issuer_nothing,
             ``DebtTransfers.disposition_le, ``DebtTransfers.deemed_le, ``DebtTransfers.contingent_out], uses := ["R49"] },
+        { id := "R219", kind := .law, title := "Reclassification, and acquisitions and dispositions of leased property", citation := "ITA 13(5)-(5.4)"
+          statement := "Property moving between classes takes with it depreciation of at least its cost over the old class's " ++
+            "balance; a tenant buying the property in which it held a leasehold interest moves the interest's cost and " ++
+            "allowance to the property; a lessee buying below value after deducting rent takes a cost of the lesser of value " ++
+            "and cost plus that rent, the excess treated as allowance claimed; a gain on such an option is recapture; and a " ++
+            "lessor disposing of property rented by a related lessee adds the lesser of that rent and the value over cost. " ++
+            "Proven: the old class is never left negative, the leasehold's undepreciated amount moves intact, the lessee's " ++
+            "undepreciated capital cost is still only what it paid, its deemed cost never exceeds the value, and the " ++
+            "lessor's addition never exceeds the rent."
+          lean := [``LeasedPropertyAcquisitions.transferredDepreciation, ``LeasedPropertyAcquisitions.oldUccAfter,
+            ``LeasedPropertyAcquisitions.Leasehold.proceeds, ``LeasedPropertyAcquisitions.Purchase.deemedCost,
+            ``LeasedPropertyAcquisitions.Purchase.addedDepreciation, ``LeasedPropertyAcquisitions.optionRecapture,
+            ``LeasedPropertyAcquisitions.lessorAddition, ``LeasedPropertyAcquisitions.old_class_nonneg,
+            ``LeasedPropertyAcquisitions.leasehold_moves, ``LeasedPropertyAcquisitions.ucc_is_cost,
+            ``LeasedPropertyAcquisitions.deemed_le_value, ``LeasedPropertyAcquisitions.lessor_le], uses := ["R96"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
