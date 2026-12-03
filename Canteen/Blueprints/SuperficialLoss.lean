@@ -200,6 +200,7 @@ import Canteen.ITA.S125.AdjustedInvestmentIncome
 import Canteen.ITA.S125_4.FilmCredits
 import Canteen.ITA.S127_45.CleanTechnology
 import Canteen.ITA.S127_48.CleanHydrogen
+import Canteen.ITA.S127_44.CarbonCapture
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2300,6 +2301,16 @@ def blueprint : Blueprint where
           lean := [``CleanHydrogen.rate, ``CleanHydrogen.Property.appliedRate, ``CleanHydrogen.Property.credit,
             ``CleanHydrogen.Property.recovery, ``CleanHydrogen.latePenalty, ``CleanHydrogen.rate_le, ``CleanHydrogen.dirty,
             ``CleanHydrogen.penalty_le, ``CleanHydrogen.same_tier], uses := ["R200"] },
+        { id := "R202", kind := .law, title := "The CCUS tax credit and its recovery", citation := "ITA 127.44(1), (2), (12); 211.92(2)-(4)"
+          statement := "Carbon capture, transportation, storage and use expenditures earn a refundable credit (60% for direct air " ++
+            "capture, 50% for other capture, 37.5% for transportation, storage and use, halved from 2036 and nil after 2040), " ++
+            "measured by the share of captured carbon expected to go to eligible uses; if the actual share over a project " ++
+            "period falls more than five points short of the projection, the excess credit is recovered, all of it below 10%. " ++
+            "Proven: never more than 60%, no recovery within five points, no credit without eligible use, and the accelerated " ++
+            "recovery takes the whole credit."
+          lean := [``CarbonCapture.rate, ``CarbonCapture.credit, ``CarbonCapture.effectiveActual, ``CarbonCapture.recovery,
+            ``CarbonCapture.preOperation, ``CarbonCapture.rate_le, ``CarbonCapture.within_five, ``CarbonCapture.no_use,
+            ``CarbonCapture.accelerated], uses := ["R200"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

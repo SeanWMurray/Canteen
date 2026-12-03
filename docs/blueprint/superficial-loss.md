@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 241 statements:** 222 proven, 16 encoded, 3 not formalized.
+**Status of the 242 statements:** 223 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -241,16 +241,17 @@ graph TD
   n228["R199 · Film and video production credits"]:::proven
   n229["R200 · The clean technology investment tax credit"]:::proven
   n230["R201 · The clean hydrogen investment tax credit"]:::proven
-  n231["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n232["R87 · The student loan interest credit"]:::proven
-  n233["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n234["R35 · An individual's year, to taxable income and tax"]:::proven
-  n235["R48 · The minimum tax"]:::proven
-  n236["R11 · The principal residence exemption"]:::proven
-  n237["R2 · Cost of the substituted property"]:::proven
-  n238["N1 · Inputs decided by other provisions"]:::notFormalized
-  n239["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n240["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n231["R202 · The CCUS tax credit and its recovery"]:::proven
+  n232["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n233["R87 · The student loan interest credit"]:::proven
+  n234["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n235["R35 · An individual's year, to taxable income and tax"]:::proven
+  n236["R48 · The minimum tax"]:::proven
+  n237["R11 · The principal residence exemption"]:::proven
+  n238["R2 · Cost of the substituted property"]:::proven
+  n239["N1 · Inputs decided by other provisions"]:::notFormalized
+  n240["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n241["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -453,59 +454,60 @@ graph TD
   n103 --> n227
   n209 --> n229
   n229 --> n230
-  n44 --> n231
-  n45 --> n231
-  n57 --> n231
-  n60 --> n231
-  n77 --> n231
-  n78 --> n231
-  n80 --> n231
-  n101 --> n231
-  n102 --> n231
-  n103 --> n231
-  n44 --> n234
-  n45 --> n234
-  n53 --> n234
-  n55 --> n234
-  n56 --> n234
-  n58 --> n234
-  n73 --> n234
-  n74 --> n234
-  n75 --> n234
-  n76 --> n234
-  n81 --> n234
-  n82 --> n234
-  n83 --> n234
-  n84 --> n234
-  n85 --> n234
-  n87 --> n234
-  n88 --> n234
-  n89 --> n234
-  n90 --> n234
-  n91 --> n234
-  n92 --> n234
-  n93 --> n234
-  n94 --> n234
-  n97 --> n234
-  n100 --> n234
-  n232 --> n234
-  n233 --> n234
+  n229 --> n231
+  n44 --> n232
+  n45 --> n232
+  n57 --> n232
+  n60 --> n232
+  n77 --> n232
+  n78 --> n232
+  n80 --> n232
+  n101 --> n232
+  n102 --> n232
+  n103 --> n232
+  n44 --> n235
+  n45 --> n235
+  n53 --> n235
+  n55 --> n235
+  n56 --> n235
+  n58 --> n235
+  n73 --> n235
+  n74 --> n235
+  n75 --> n235
+  n76 --> n235
+  n81 --> n235
+  n82 --> n235
+  n83 --> n235
+  n84 --> n235
+  n85 --> n235
+  n87 --> n235
+  n88 --> n235
+  n89 --> n235
+  n90 --> n235
+  n91 --> n235
+  n92 --> n235
+  n93 --> n235
+  n94 --> n235
+  n97 --> n235
+  n100 --> n235
+  n233 --> n235
   n234 --> n235
-  n44 --> n236
-  n50 --> n236
-  n11 --> n237
-  n1 --> n238
-  n5 --> n238
-  n6 --> n238
-  n8 --> n238
-  n37 --> n238
-  n237 --> n238
-  n38 --> n238
-  n30 --> n239
-  n32 --> n240
-  n34 --> n240
-  n39 --> n240
-  n42 --> n240
+  n235 --> n236
+  n44 --> n237
+  n50 --> n237
+  n11 --> n238
+  n1 --> n239
+  n5 --> n239
+  n6 --> n239
+  n8 --> n239
+  n37 --> n239
+  n238 --> n239
+  n38 --> n239
+  n30 --> n240
+  n32 --> n241
+  n34 --> n241
+  n39 --> n241
+  n42 --> n241
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -753,16 +755,17 @@ graph TD
   n228["R199"]:::proven
   n229["R200"]:::proven
   n230["R201"]:::proven
-  n231["R70"]:::proven
-  n232["R87"]:::proven
-  n233["R94"]:::proven
-  n234["R35"]:::proven
-  n235["R48"]:::proven
-  n236["R11"]:::proven
-  n237["R2"]:::proven
-  n238["N1"]:::notFormalized
-  n239["N2"]:::notFormalized
-  n240["N4"]:::notFormalized
+  n231["R202"]:::proven
+  n232["R70"]:::proven
+  n233["R87"]:::proven
+  n234["R94"]:::proven
+  n235["R35"]:::proven
+  n236["R48"]:::proven
+  n237["R11"]:::proven
+  n238["R2"]:::proven
+  n239["N1"]:::notFormalized
+  n240["N2"]:::notFormalized
+  n241["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1045,68 +1048,69 @@ graph TD
   n103 -.-> n227
   n209 -.-> n229
   n229 -.-> n230
-  n44 --> n231
-  n57 --> n231
-  n45 --> n231
-  n101 --> n231
-  n102 --> n231
-  n103 --> n231
-  n78 --> n231
-  n77 --> n231
-  n80 --> n231
-  n60 -.-> n231
-  n93 --> n234
-  n55 --> n234
-  n94 --> n234
-  n81 --> n234
-  n91 --> n234
-  n84 --> n234
-  n58 --> n234
-  n87 --> n234
-  n97 --> n234
-  n233 --> n234
-  n44 --> n234
-  n73 --> n234
-  n56 --> n234
-  n100 --> n234
-  n92 --> n234
-  n85 --> n234
-  n53 --> n234
-  n45 --> n234
-  n89 --> n234
-  n90 --> n234
-  n232 --> n234
-  n82 --> n234
-  n74 --> n234
-  n83 --> n234
-  n76 --> n234
-  n75 --> n234
-  n88 -.-> n234
+  n229 -.-> n231
+  n44 --> n232
+  n57 --> n232
+  n45 --> n232
+  n101 --> n232
+  n102 --> n232
+  n103 --> n232
+  n78 --> n232
+  n77 --> n232
+  n80 --> n232
+  n60 -.-> n232
+  n93 --> n235
   n55 --> n235
-  n234 --> n235
+  n94 --> n235
   n81 --> n235
   n91 --> n235
   n84 --> n235
   n58 --> n235
   n87 --> n235
+  n97 --> n235
+  n234 --> n235
+  n44 --> n235
   n73 --> n235
-  n45 --> n235
+  n56 --> n235
   n100 --> n235
-  n44 -.-> n236
-  n50 -.-> n236
-  n11 -.-> n237
-  n1 -.-> n238
-  n5 -.-> n238
-  n6 -.-> n238
-  n8 -.-> n238
-  n37 -.-> n238
-  n237 -.-> n238
-  n38 -.-> n238
-  n30 -.-> n239
-  n32 -.-> n240
-  n34 -.-> n240
-  n39 -.-> n240
-  n42 -.-> n240
+  n92 --> n235
+  n85 --> n235
+  n53 --> n235
+  n45 --> n235
+  n89 --> n235
+  n90 --> n235
+  n233 --> n235
+  n82 --> n235
+  n74 --> n235
+  n83 --> n235
+  n76 --> n235
+  n75 --> n235
+  n88 -.-> n235
+  n55 --> n236
+  n235 --> n236
+  n81 --> n236
+  n91 --> n236
+  n84 --> n236
+  n58 --> n236
+  n87 --> n236
+  n73 --> n236
+  n45 --> n236
+  n100 --> n236
+  n44 -.-> n237
+  n50 -.-> n237
+  n11 -.-> n238
+  n1 -.-> n239
+  n5 -.-> n239
+  n6 -.-> n239
+  n8 -.-> n239
+  n37 -.-> n239
+  n238 -.-> n239
+  n38 -.-> n239
+  n30 -.-> n240
+  n32 -.-> n241
+  n34 -.-> n241
+  n39 -.-> n241
+  n42 -.-> n241
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2973,6 +2977,14 @@ A taxable Canadian corporation (or REIT) earns a refundable credit of 30% (15% i
 A taxable Canadian corporation earns a refundable credit on clean hydrogen property by the project's expected carbon intensity: 40% under 0.75, 25% under 2, 15% under 4 (15% for clean ammonia equipment), halved in 2034 and nil after, 10 points less without the labour election; late compliance reports cost 4% a year of the credits, and a higher actual intensity claws back the difference in rates. Proven: never more than 40%, nil at 4 or more, the penalty within the credits, and no recovery within the same tier.
 
 **Lean:** [`Canteen.ITA.CleanHydrogen.rate`](../../Canteen/ITA/S127_48/CleanHydrogen.lean#L25), [`Canteen.ITA.CleanHydrogen.Property.appliedRate`](../../Canteen/ITA/S127_48/CleanHydrogen.lean#L39), [`Canteen.ITA.CleanHydrogen.Property.credit`](../../Canteen/ITA/S127_48/CleanHydrogen.lean#L42), [`Canteen.ITA.CleanHydrogen.Property.recovery`](../../Canteen/ITA/S127_48/CleanHydrogen.lean#L45), [`Canteen.ITA.CleanHydrogen.latePenalty`](../../Canteen/ITA/S127_48/CleanHydrogen.lean#L50), [`Canteen.ITA.CleanHydrogen.rate_le`](../../Canteen/ITA/S127_48/CleanHydrogen.lean#L59), [`Canteen.ITA.CleanHydrogen.dirty`](../../Canteen/ITA/S127_48/CleanHydrogen.lean#L70), [`Canteen.ITA.CleanHydrogen.penalty_le`](../../Canteen/ITA/S127_48/CleanHydrogen.lean#L74), [`Canteen.ITA.CleanHydrogen.same_tier`](../../Canteen/ITA/S127_48/CleanHydrogen.lean#L77)
+
+### R202. The CCUS tax credit and its recovery
+
+**Status:** proven · **Citation:** ITA 127.44(1), (2), (12); 211.92(2)-(4) · **Uses:** R200
+
+Carbon capture, transportation, storage and use expenditures earn a refundable credit (60% for direct air capture, 50% for other capture, 37.5% for transportation, storage and use, halved from 2036 and nil after 2040), measured by the share of captured carbon expected to go to eligible uses; if the actual share over a project period falls more than five points short of the projection, the excess credit is recovered, all of it below 10%. Proven: never more than 60%, no recovery within five points, no credit without eligible use, and the accelerated recovery takes the whole credit.
+
+**Lean:** [`Canteen.ITA.CarbonCapture.rate`](../../Canteen/ITA/S127_44/CarbonCapture.lean#L35), [`Canteen.ITA.CarbonCapture.credit`](../../Canteen/ITA/S127_44/CarbonCapture.lean#L49), [`Canteen.ITA.CarbonCapture.effectiveActual`](../../Canteen/ITA/S127_44/CarbonCapture.lean#L53), [`Canteen.ITA.CarbonCapture.recovery`](../../Canteen/ITA/S127_44/CarbonCapture.lean#L56), [`Canteen.ITA.CarbonCapture.preOperation`](../../Canteen/ITA/S127_44/CarbonCapture.lean#L62), [`Canteen.ITA.CarbonCapture.rate_le`](../../Canteen/ITA/S127_44/CarbonCapture.lean#L71), [`Canteen.ITA.CarbonCapture.within_five`](../../Canteen/ITA/S127_44/CarbonCapture.lean#L74), [`Canteen.ITA.CarbonCapture.no_use`](../../Canteen/ITA/S127_44/CarbonCapture.lean#L83), [`Canteen.ITA.CarbonCapture.accelerated`](../../Canteen/ITA/S127_44/CarbonCapture.lean#L85)
 
 ### R70. A corporation's year, to taxable income and tax
 

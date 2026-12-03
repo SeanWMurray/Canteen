@@ -215,8 +215,9 @@ flowchart BT
   v206["125.4, 125.5 film and video credits"]:::prov
   v207["127.45, 127.46 clean technology credit"]:::prov
   v208["127.48 clean hydrogen credit"]:::prov
-  v209["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v210["50(2) bad personal-use debts"]:::prov
+  v209["127.44, 211.92 CCUS credit and recovery"]:::prov
+  v210["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v211["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -336,13 +337,13 @@ flowchart BT
   v184 --> v189
   v81 --> v204
   v81 --> v205
-  v19 --> v209
-  v20 --> v209
-  v32 --> v209
-  v80 --> v209
-  v71 --> v209
-  v81 --> v209
-  v73 --> v209
-  v35 --> v209
+  v19 --> v210
+  v20 --> v210
+  v32 --> v210
+  v80 --> v210
+  v71 --> v210
+  v81 --> v210
+  v73 --> v210
+  v35 --> v210
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

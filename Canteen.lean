@@ -229,6 +229,7 @@ import Canteen.ITA.S125.AdjustedInvestmentIncome
 import Canteen.ITA.S125_4.FilmCredits
 import Canteen.ITA.S127_45.CleanTechnology
 import Canteen.ITA.S127_48.CleanHydrogen
+import Canteen.ITA.S127_44.CarbonCapture
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -503,3 +504,4 @@ import Canteen.Tests.AdjustedInvestmentIncome
 import Canteen.Tests.FilmCredits
 import Canteen.Tests.CleanTechnology
 import Canteen.Tests.CleanHydrogen
+import Canteen.Tests.CarbonCapture
