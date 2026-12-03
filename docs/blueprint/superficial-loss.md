@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 295 statements:** 276 proven, 16 encoded, 3 not formalized.
+**Status of the 296 statements:** 277 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -295,16 +295,17 @@ graph TD
   n282["R253 · The branch tax on non-resident insurers"]:::proven
   n283["R254 · Mutual fund corporations"]:::proven
   n284["R255 · Securities lending arrangements"]:::proven
-  n285["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n286["R87 · The student loan interest credit"]:::proven
-  n287["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n288["R35 · An individual's year, to taxable income and tax"]:::proven
-  n289["R48 · The minimum tax"]:::proven
-  n290["R11 · The principal residence exemption"]:::proven
-  n291["R2 · Cost of the substituted property"]:::proven
-  n292["N1 · Inputs decided by other provisions"]:::notFormalized
-  n293["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n294["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n285["R256 · A subsidiary's losses on its winding-up"]:::proven
+  n286["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n287["R87 · The student loan interest credit"]:::proven
+  n288["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n289["R35 · An individual's year, to taxable income and tax"]:::proven
+  n290["R48 · The minimum tax"]:::proven
+  n291["R11 · The principal residence exemption"]:::proven
+  n292["R2 · Cost of the substituted property"]:::proven
+  n293["N1 · Inputs decided by other provisions"]:::notFormalized
+  n294["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n295["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -566,59 +567,63 @@ graph TD
   n78 --> n284
   n113 --> n284
   n283 --> n284
-  n44 --> n285
-  n45 --> n285
-  n57 --> n285
-  n60 --> n285
-  n77 --> n285
-  n78 --> n285
-  n80 --> n285
-  n101 --> n285
   n102 --> n285
-  n103 --> n285
-  n44 --> n288
-  n45 --> n288
-  n53 --> n288
-  n55 --> n288
-  n56 --> n288
-  n58 --> n288
-  n73 --> n288
-  n74 --> n288
-  n75 --> n288
-  n76 --> n288
-  n81 --> n288
-  n82 --> n288
-  n83 --> n288
-  n84 --> n288
-  n85 --> n288
-  n87 --> n288
-  n88 --> n288
-  n89 --> n288
-  n90 --> n288
-  n91 --> n288
-  n92 --> n288
-  n93 --> n288
-  n94 --> n288
-  n97 --> n288
-  n100 --> n288
-  n286 --> n288
-  n287 --> n288
+  n138 --> n285
+  n219 --> n285
+  n284 --> n285
+  n44 --> n286
+  n45 --> n286
+  n57 --> n286
+  n60 --> n286
+  n77 --> n286
+  n78 --> n286
+  n80 --> n286
+  n101 --> n286
+  n102 --> n286
+  n103 --> n286
+  n44 --> n289
+  n45 --> n289
+  n53 --> n289
+  n55 --> n289
+  n56 --> n289
+  n58 --> n289
+  n73 --> n289
+  n74 --> n289
+  n75 --> n289
+  n76 --> n289
+  n81 --> n289
+  n82 --> n289
+  n83 --> n289
+  n84 --> n289
+  n85 --> n289
+  n87 --> n289
+  n88 --> n289
+  n89 --> n289
+  n90 --> n289
+  n91 --> n289
+  n92 --> n289
+  n93 --> n289
+  n94 --> n289
+  n97 --> n289
+  n100 --> n289
+  n287 --> n289
   n288 --> n289
-  n44 --> n290
-  n50 --> n290
-  n11 --> n291
-  n1 --> n292
-  n5 --> n292
-  n6 --> n292
-  n8 --> n292
-  n37 --> n292
-  n291 --> n292
-  n38 --> n292
-  n30 --> n293
-  n32 --> n294
-  n34 --> n294
-  n39 --> n294
-  n42 --> n294
+  n289 --> n290
+  n44 --> n291
+  n50 --> n291
+  n11 --> n292
+  n1 --> n293
+  n5 --> n293
+  n6 --> n293
+  n8 --> n293
+  n37 --> n293
+  n292 --> n293
+  n38 --> n293
+  n30 --> n294
+  n32 --> n295
+  n34 --> n295
+  n39 --> n295
+  n42 --> n295
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -920,16 +925,17 @@ graph TD
   n282["R253"]:::proven
   n283["R254"]:::proven
   n284["R255"]:::proven
-  n285["R70"]:::proven
-  n286["R87"]:::proven
-  n287["R94"]:::proven
-  n288["R35"]:::proven
-  n289["R48"]:::proven
-  n290["R11"]:::proven
-  n291["R2"]:::proven
-  n292["N1"]:::notFormalized
-  n293["N2"]:::notFormalized
-  n294["N4"]:::notFormalized
+  n285["R256"]:::proven
+  n286["R70"]:::proven
+  n287["R87"]:::proven
+  n288["R94"]:::proven
+  n289["R35"]:::proven
+  n290["R48"]:::proven
+  n291["R11"]:::proven
+  n292["R2"]:::proven
+  n293["N1"]:::notFormalized
+  n294["N2"]:::notFormalized
+  n295["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1271,68 +1277,72 @@ graph TD
   n78 -.-> n284
   n113 -.-> n284
   n283 -.-> n284
-  n44 --> n285
-  n57 --> n285
-  n45 --> n285
-  n101 --> n285
-  n102 --> n285
-  n103 --> n285
-  n78 --> n285
-  n77 --> n285
-  n80 --> n285
-  n60 -.-> n285
-  n93 --> n288
-  n55 --> n288
-  n94 --> n288
-  n81 --> n288
-  n91 --> n288
-  n84 --> n288
-  n58 --> n288
-  n87 --> n288
-  n97 --> n288
-  n287 --> n288
-  n44 --> n288
-  n73 --> n288
-  n56 --> n288
-  n100 --> n288
-  n92 --> n288
-  n85 --> n288
-  n53 --> n288
-  n45 --> n288
-  n89 --> n288
-  n90 --> n288
-  n286 --> n288
-  n82 --> n288
-  n74 --> n288
-  n83 --> n288
-  n76 --> n288
-  n75 --> n288
-  n88 -.-> n288
+  n102 -.-> n285
+  n138 -.-> n285
+  n219 -.-> n285
+  n284 -.-> n285
+  n44 --> n286
+  n57 --> n286
+  n45 --> n286
+  n101 --> n286
+  n102 --> n286
+  n103 --> n286
+  n78 --> n286
+  n77 --> n286
+  n80 --> n286
+  n60 -.-> n286
+  n93 --> n289
   n55 --> n289
-  n288 --> n289
+  n94 --> n289
   n81 --> n289
   n91 --> n289
   n84 --> n289
   n58 --> n289
   n87 --> n289
+  n97 --> n289
+  n288 --> n289
+  n44 --> n289
   n73 --> n289
-  n45 --> n289
+  n56 --> n289
   n100 --> n289
-  n44 -.-> n290
-  n50 -.-> n290
-  n11 -.-> n291
-  n1 -.-> n292
-  n5 -.-> n292
-  n6 -.-> n292
-  n8 -.-> n292
-  n37 -.-> n292
-  n291 -.-> n292
-  n38 -.-> n292
-  n30 -.-> n293
-  n32 -.-> n294
-  n34 -.-> n294
-  n39 -.-> n294
-  n42 -.-> n294
+  n92 --> n289
+  n85 --> n289
+  n53 --> n289
+  n45 --> n289
+  n89 --> n289
+  n90 --> n289
+  n287 --> n289
+  n82 --> n289
+  n74 --> n289
+  n83 --> n289
+  n76 --> n289
+  n75 --> n289
+  n88 -.-> n289
+  n55 --> n290
+  n289 --> n290
+  n81 --> n290
+  n91 --> n290
+  n84 --> n290
+  n58 --> n290
+  n87 --> n290
+  n73 --> n290
+  n45 --> n290
+  n100 --> n290
+  n44 -.-> n291
+  n50 -.-> n291
+  n11 -.-> n292
+  n1 -.-> n293
+  n5 -.-> n293
+  n6 -.-> n293
+  n8 -.-> n293
+  n37 -.-> n293
+  n292 -.-> n293
+  n38 -.-> n293
+  n30 -.-> n294
+  n32 -.-> n295
+  n34 -.-> n295
+  n39 -.-> n295
+  n42 -.-> n295
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3631,6 +3641,14 @@ A Canadian public corporation investing (or holding real capital property) with 
 Lending a qualified security (a listed share, public or government debt, an option on a listed share or a listed trust unit) for compensation, with an identical security expected back, the lender's risk unchanged, no avoidance purpose and, between related parties, an intended term of 270 days or less, is not a disposition, until the lender takes other property for its right. Compensation from a Canadian payer or dealer takes the underlying payment's character (a dividend, eligible for a resident if the original was, trust income, or interest). The payer deducts 2/3 of dividend compensation if a registered dealer (and is deemed to pay the other 1/3 as a dividend), none otherwise (the whole being a dividend paid); interest compensation in full if the short sale is business income, otherwise up to what was included. For Part XIII the payment is interest or a dividend as the underlying, but interest for a foreign share lent between related parties without full collateral, and a lender without a reasonable fee is deemed paid prescribed interest on cash collateral less its rebate. Proven: arm's length terms unlimited, avoidance makes a disposition, the two arrangements exclusive, a dealer's deduction and deemed dividend within the payment, deductions within the payment and the matched inclusion, no character without a qualifying payer, Part XIII portions within the payment, the deemed fee within the prescribed interest.
 
 **Lean:** [`Canteen.ITA.SecuritiesLending.Security.qualified`](../../Canteen/ITA/S260/SecuritiesLending.lean#L59), [`Canteen.ITA.SecuritiesLending.Arrangement.securitiesLending`](../../Canteen/ITA/S260/SecuritiesLending.lean#L75), [`Canteen.ITA.SecuritiesLending.Arrangement.specified`](../../Canteen/ITA/S260/SecuritiesLending.lean#L79), [`Canteen.ITA.SecuritiesLending.Arrangement.disposition`](../../Canteen/ITA/S260/SecuritiesLending.lean#L83), [`Canteen.ITA.SecuritiesLending.settlementProceeds`](../../Canteen/ITA/S260/SecuritiesLending.lean#L86), [`Canteen.ITA.SecuritiesLending.Receipt.character`](../../Canteen/ITA/S260/SecuritiesLending.lean#L116), [`Canteen.ITA.SecuritiesLending.Payment.deduction`](../../Canteen/ITA/S260/SecuritiesLending.lean#L137), [`Canteen.ITA.SecuritiesLending.rentalDeduction`](../../Canteen/ITA/S260/SecuritiesLending.lean#L143), [`Canteen.ITA.SecuritiesLending.Payment.deemedDividendPaid`](../../Canteen/ITA/S260/SecuritiesLending.lean#L146), [`Canteen.ITA.SecuritiesLending.partXIII`](../../Canteen/ITA/S260/SecuritiesLending.lean#L157), [`Canteen.ITA.SecuritiesLending.deemedFee`](../../Canteen/ITA/S260/SecuritiesLending.lean#L165), [`Canteen.ITA.SecuritiesLending.portfolioHolding`](../../Canteen/ITA/S260/SecuritiesLending.lean#L170), [`Canteen.ITA.SecuritiesLending.arms_length_any_term`](../../Canteen/ITA/S260/SecuritiesLending.lean#L175), [`Canteen.ITA.SecuritiesLending.avoidance_disposes`](../../Canteen/ITA/S260/SecuritiesLending.lean#L181), [`Canteen.ITA.SecuritiesLending.exclusive`](../../Canteen/ITA/S260/SecuritiesLending.lean#L185), [`Canteen.ITA.SecuritiesLending.dealer_split`](../../Canteen/ITA/S260/SecuritiesLending.lean#L191), [`Canteen.ITA.SecuritiesLending.matched`](../../Canteen/ITA/S260/SecuritiesLending.lean#L197), [`Canteen.ITA.SecuritiesLending.deduction_le`](../../Canteen/ITA/S260/SecuritiesLending.lean#L203), [`Canteen.ITA.SecuritiesLending.ordinary_without_payer`](../../Canteen/ITA/S260/SecuritiesLending.lean#L213), [`Canteen.ITA.SecuritiesLending.portions_le`](../../Canteen/ITA/S260/SecuritiesLending.lean#L219), [`Canteen.ITA.SecuritiesLending.fee_le`](../../Canteen/ITA/S260/SecuritiesLending.lean#L227)
+
+### R256. A subsidiary's losses on its winding-up
+
+**Status:** proven · **Citation:** ITA 88(1.1), (1.2) · **Uses:** R71, R109, R190, R255
+
+When a Canadian subsidiary is wound up into a Canadian parent owning at least 90% of each class (the rest at arm's length), its unused losses that it could still have deducted become the parent's, from the same business or source, for the parent's year in which the subsidiary's loss year ended, never deductible in a parent year that began before the winding-up began; the parent may elect to treat a loss for a year that began after it as its loss for the year before. After an acquisition of control of the parent (after the winding-up began) or the subsidiary, earlier business and farm losses and business interest expense are deductible only against income from that business carried on for profit, and other non-capital and net capital losses not at all. Proven: none without a qualifying winding-up, never more than what passes, never in the year the loss belongs to, the streaming limit, other-source and net capital losses lost, and the election never making a loss later.
+
+**Lean:** [`Canteen.ITA.WindingUpLosses.Kind.forward`](../../Canteen/ITA/S88/WindingUpLosses.lean#L44), [`Canteen.ITA.WindingUpLosses.Kind.back`](../../Canteen/ITA/S88/WindingUpLosses.lean#L49), [`Canteen.ITA.WindingUpLosses.Kind.streamed`](../../Canteen/ITA/S88/WindingUpLosses.lean#L53), [`Canteen.ITA.WindingUpLosses.Kind.unrestricted`](../../Canteen/ITA/S88/WindingUpLosses.lean#L58), [`Canteen.ITA.WindingUpLosses.WindUp.qualifies`](../../Canteen/ITA/S88/WindingUpLosses.lean#L89), [`Canteen.ITA.WindingUpLosses.yearIndex`](../../Canteen/ITA/S88/WindingUpLosses.lean#L92), [`Canteen.ITA.WindingUpLosses.WindUp.beganAfter`](../../Canteen/ITA/S88/WindingUpLosses.lean#L95), [`Canteen.ITA.WindingUpLosses.WindUp.lossYear`](../../Canteen/ITA/S88/WindingUpLosses.lean#L101), [`Canteen.ITA.WindingUpLosses.Loss.carried`](../../Canteen/ITA/S88/WindingUpLosses.lean#L106), [`Canteen.ITA.WindingUpLosses.WindUp.inPeriod`](../../Canteen/ITA/S88/WindingUpLosses.lean#L109), [`Canteen.ITA.WindingUpLosses.WindUp.restricted`](../../Canteen/ITA/S88/WindingUpLosses.lean#L126), [`Canteen.ITA.WindingUpLosses.WindUp.deductible`](../../Canteen/ITA/S88/WindingUpLosses.lean#L132), [`Canteen.ITA.WindingUpLosses.nonqualifying`](../../Canteen/ITA/S88/WindingUpLosses.lean#L141), [`Canteen.ITA.WindingUpLosses.le_carried`](../../Canteen/ITA/S88/WindingUpLosses.lean#L144), [`Canteen.ITA.WindingUpLosses.not_own_year`](../../Canteen/ITA/S88/WindingUpLosses.lean#L154), [`Canteen.ITA.WindingUpLosses.streamed_le_income`](../../Canteen/ITA/S88/WindingUpLosses.lean#L167), [`Canteen.ITA.WindingUpLosses.lost`](../../Canteen/ITA/S88/WindingUpLosses.lean#L181), [`Canteen.ITA.WindingUpLosses.election_earlier`](../../Canteen/ITA/S88/WindingUpLosses.lean#L190)
 
 ### R70. A corporation's year, to taxable income and tax
 

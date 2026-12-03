@@ -254,6 +254,7 @@ import Canteen.ITA.S138.DesignatedInsuranceProperty
 import Canteen.ITA.S219.InsurerBranchTax
 import Canteen.ITA.S131.MutualFundCorporations
 import Canteen.ITA.S260.SecuritiesLending
+import Canteen.ITA.S88.WindingUpLosses
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3103,6 +3104,26 @@ def blueprint : Blueprint where
             ``SecuritiesLending.deduction_le, ``SecuritiesLending.ordinary_without_payer,
             ``SecuritiesLending.portions_le, ``SecuritiesLending.fee_le],
           uses := ["R45", "R82", "R254"] },
+        { id := "R256", kind := .law, title := "A subsidiary's losses on its winding-up", citation := "ITA 88(1.1), (1.2)"
+          statement := "When a Canadian subsidiary is wound up into a Canadian parent owning at least 90% of each class (the " ++
+            "rest at arm's length), its unused losses that it could still have deducted become the parent's, from the " ++
+            "same business or source, for the parent's year in which the subsidiary's loss year ended, never " ++
+            "deductible in a parent year that began before the winding-up began; the parent may elect to treat a loss " ++
+            "for a year that began after it as its loss for the year before. After an acquisition of control of the " ++
+            "parent (after the winding-up began) or the subsidiary, earlier business and farm losses and business " ++
+            "interest expense are deductible only against income from that business carried on for profit, and other " ++
+            "non-capital and net capital losses not at all. Proven: none without a qualifying winding-up, never more " ++
+            "than what passes, never in the year the loss belongs to, the streaming limit, other-source and net " ++
+            "capital losses lost, and the election never making a loss later."
+          lean := [``WindingUpLosses.Kind.forward, ``WindingUpLosses.Kind.back,
+            ``WindingUpLosses.Kind.streamed, ``WindingUpLosses.Kind.unrestricted,
+            ``WindingUpLosses.WindUp.qualifies, ``WindingUpLosses.yearIndex,
+            ``WindingUpLosses.WindUp.beganAfter, ``WindingUpLosses.WindUp.lossYear,
+            ``WindingUpLosses.Loss.carried, ``WindingUpLosses.WindUp.inPeriod,
+            ``WindingUpLosses.WindUp.restricted, ``WindingUpLosses.WindUp.deductible,
+            ``WindingUpLosses.nonqualifying, ``WindingUpLosses.le_carried, ``WindingUpLosses.not_own_year,
+            ``WindingUpLosses.streamed_le_income, ``WindingUpLosses.lost, ``WindingUpLosses.election_earlier],
+          uses := ["R71", "R109", "R190", "R255"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
