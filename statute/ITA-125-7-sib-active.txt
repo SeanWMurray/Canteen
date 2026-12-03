@@ -1,0 +1,10 @@
+Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), subsection 125(7): "specified investment business" and "active business carried on by a corporation"
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+125(7) active business carried on by a corporation means any business carried on by the corporation other than a specified investment business or a personal services business and includes an adventure or concern in the nature of trade; (entreprise exploitée activement)
+
+125(7) specified investment business, carried on by a corporation in a taxation year, means a business (other than a business carried on by a credit union or a business of leasing property other than real or immovable property) the principal purpose of which is to derive income (including interest, dividends, rents and royalties) from property but, except where the corporation was a prescribed labour-sponsored venture capital corporation at any time in the year, does not include a business carried on by the corporation in the year where (a) the corporation employs in the business throughout the year more than 5 full-time employees, or (b) any other corporation associated with the corporation provides, in the course of carrying on an active business, managerial, administrative, financial, maintenance or other similar services to the corporation in the year and the corporation could reasonably be expected to require more than 5 full-time employees if those services had not been provided; (entreprise de placement déterminée)
+

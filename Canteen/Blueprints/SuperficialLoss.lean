@@ -210,6 +210,7 @@ import Canteen.ITA.S66.SuccessorPools
 import Canteen.ITA.S13.ImmediateExpensing
 import Canteen.ITA.S13.RentalPropertyCca
 import Canteen.ITA.S13.LeasingPropertyCca
+import Canteen.ITA.S125.BusinessCharacter
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2400,6 +2401,16 @@ def blueprint : Blueprint where
           lean := [``LeasingPropertyCca.leasingAllowed, ``LeasingPropertyCca.leasingCorporation, ``LeasingPropertyCca.specified,
             ``LeasingPropertyCca.amortize, ``LeasingPropertyCca.specifiedAllowed, ``LeasingPropertyCca.amortize_le,
             ``LeasingPropertyCca.specified_le, ``LeasingPropertyCca.leasing_corp], uses := ["R96", "R210"] },
+        { id := "R212", kind := .law, title := "Specified investment business and active business", citation := "ITA 125(7)"
+          statement := "A business whose principal purpose is to earn income from property (not a credit union's, nor leasing " ++
+            "movable property) is a specified investment business, unless it employs more than five full-time employees " ++
+            "throughout the year or an associated corporation's services stand in for them (never for a prescribed " ++
+            "labour-sponsored venture capital corporation); any other business, not a personal services business, is an " ++
+            "active business. Proven: six full-time employees make it active, and a business not principally earning " ++
+            "property income, or leasing equipment, is never a specified investment business."
+          lean := [``BusinessCharacter.Business.specifiedInvestment, ``BusinessCharacter.Business.character,
+            ``BusinessCharacter.activeIncome, ``BusinessCharacter.investmentIncome, ``BusinessCharacter.six_employees,
+            ``BusinessCharacter.not_property, ``BusinessCharacter.equipment_leasing], uses := ["R136"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
