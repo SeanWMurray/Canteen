@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 259 statements:** 240 proven, 16 encoded, 3 not formalized.
+**Status of the 260 statements:** 241 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -259,16 +259,17 @@ graph TD
   n246["R217 · Available-for-use rules"]:::proven
   n247["R218 · Accrued interest on transfers of debt, and prepayment penalties"]:::proven
   n248["R219 · Reclassification, and acquisitions and dispositions of leased property"]:::proven
-  n249["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n250["R87 · The student loan interest credit"]:::proven
-  n251["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n252["R35 · An individual's year, to taxable income and tax"]:::proven
-  n253["R48 · The minimum tax"]:::proven
-  n254["R11 · The principal residence exemption"]:::proven
-  n255["R2 · Cost of the substituted property"]:::proven
-  n256["N1 · Inputs decided by other provisions"]:::notFormalized
-  n257["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n258["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n249["R220 · Corporate instalments"]:::proven
+  n250["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n251["R87 · The student loan interest credit"]:::proven
+  n252["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n253["R35 · An individual's year, to taxable income and tax"]:::proven
+  n254["R48 · The minimum tax"]:::proven
+  n255["R11 · The principal residence exemption"]:::proven
+  n256["R2 · Cost of the substituted property"]:::proven
+  n257["N1 · Inputs decided by other provisions"]:::notFormalized
+  n258["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n259["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -496,59 +497,60 @@ graph TD
   n125 --> n246
   n81 --> n247
   n125 --> n248
-  n44 --> n249
-  n45 --> n249
-  n57 --> n249
-  n60 --> n249
-  n77 --> n249
-  n78 --> n249
-  n80 --> n249
-  n101 --> n249
-  n102 --> n249
-  n103 --> n249
-  n44 --> n252
-  n45 --> n252
-  n53 --> n252
-  n55 --> n252
-  n56 --> n252
-  n58 --> n252
-  n73 --> n252
-  n74 --> n252
-  n75 --> n252
-  n76 --> n252
-  n81 --> n252
-  n82 --> n252
-  n83 --> n252
-  n84 --> n252
-  n85 --> n252
-  n87 --> n252
-  n88 --> n252
-  n89 --> n252
-  n90 --> n252
-  n91 --> n252
-  n92 --> n252
-  n93 --> n252
-  n94 --> n252
-  n97 --> n252
-  n100 --> n252
-  n250 --> n252
-  n251 --> n252
+  n165 --> n249
+  n44 --> n250
+  n45 --> n250
+  n57 --> n250
+  n60 --> n250
+  n77 --> n250
+  n78 --> n250
+  n80 --> n250
+  n101 --> n250
+  n102 --> n250
+  n103 --> n250
+  n44 --> n253
+  n45 --> n253
+  n53 --> n253
+  n55 --> n253
+  n56 --> n253
+  n58 --> n253
+  n73 --> n253
+  n74 --> n253
+  n75 --> n253
+  n76 --> n253
+  n81 --> n253
+  n82 --> n253
+  n83 --> n253
+  n84 --> n253
+  n85 --> n253
+  n87 --> n253
+  n88 --> n253
+  n89 --> n253
+  n90 --> n253
+  n91 --> n253
+  n92 --> n253
+  n93 --> n253
+  n94 --> n253
+  n97 --> n253
+  n100 --> n253
+  n251 --> n253
   n252 --> n253
-  n44 --> n254
-  n50 --> n254
-  n11 --> n255
-  n1 --> n256
-  n5 --> n256
-  n6 --> n256
-  n8 --> n256
-  n37 --> n256
-  n255 --> n256
-  n38 --> n256
-  n30 --> n257
-  n32 --> n258
-  n34 --> n258
-  n39 --> n258
-  n42 --> n258
+  n253 --> n254
+  n44 --> n255
+  n50 --> n255
+  n11 --> n256
+  n1 --> n257
+  n5 --> n257
+  n6 --> n257
+  n8 --> n257
+  n37 --> n257
+  n256 --> n257
+  n38 --> n257
+  n30 --> n258
+  n32 --> n259
+  n34 --> n259
+  n39 --> n259
+  n42 --> n259
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -814,16 +816,17 @@ graph TD
   n246["R217"]:::proven
   n247["R218"]:::proven
   n248["R219"]:::proven
-  n249["R70"]:::proven
-  n250["R87"]:::proven
-  n251["R94"]:::proven
-  n252["R35"]:::proven
-  n253["R48"]:::proven
-  n254["R11"]:::proven
-  n255["R2"]:::proven
-  n256["N1"]:::notFormalized
-  n257["N2"]:::notFormalized
-  n258["N4"]:::notFormalized
+  n249["R220"]:::proven
+  n250["R70"]:::proven
+  n251["R87"]:::proven
+  n252["R94"]:::proven
+  n253["R35"]:::proven
+  n254["R48"]:::proven
+  n255["R11"]:::proven
+  n256["R2"]:::proven
+  n257["N1"]:::notFormalized
+  n258["N2"]:::notFormalized
+  n259["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1131,68 +1134,69 @@ graph TD
   n125 -.-> n246
   n81 -.-> n247
   n125 -.-> n248
-  n44 --> n249
-  n57 --> n249
-  n45 --> n249
-  n101 --> n249
-  n102 --> n249
-  n103 --> n249
-  n78 --> n249
-  n77 --> n249
-  n80 --> n249
-  n60 -.-> n249
-  n93 --> n252
-  n55 --> n252
-  n94 --> n252
-  n81 --> n252
-  n91 --> n252
-  n84 --> n252
-  n58 --> n252
-  n87 --> n252
-  n97 --> n252
-  n251 --> n252
-  n44 --> n252
-  n73 --> n252
-  n56 --> n252
-  n100 --> n252
-  n92 --> n252
-  n85 --> n252
-  n53 --> n252
-  n45 --> n252
-  n89 --> n252
-  n90 --> n252
-  n250 --> n252
-  n82 --> n252
-  n74 --> n252
-  n83 --> n252
-  n76 --> n252
-  n75 --> n252
-  n88 -.-> n252
+  n165 -.-> n249
+  n44 --> n250
+  n57 --> n250
+  n45 --> n250
+  n101 --> n250
+  n102 --> n250
+  n103 --> n250
+  n78 --> n250
+  n77 --> n250
+  n80 --> n250
+  n60 -.-> n250
+  n93 --> n253
   n55 --> n253
-  n252 --> n253
+  n94 --> n253
   n81 --> n253
   n91 --> n253
   n84 --> n253
   n58 --> n253
   n87 --> n253
+  n97 --> n253
+  n252 --> n253
+  n44 --> n253
   n73 --> n253
-  n45 --> n253
+  n56 --> n253
   n100 --> n253
-  n44 -.-> n254
-  n50 -.-> n254
-  n11 -.-> n255
-  n1 -.-> n256
-  n5 -.-> n256
-  n6 -.-> n256
-  n8 -.-> n256
-  n37 -.-> n256
-  n255 -.-> n256
-  n38 -.-> n256
-  n30 -.-> n257
-  n32 -.-> n258
-  n34 -.-> n258
-  n39 -.-> n258
-  n42 -.-> n258
+  n92 --> n253
+  n85 --> n253
+  n53 --> n253
+  n45 --> n253
+  n89 --> n253
+  n90 --> n253
+  n251 --> n253
+  n82 --> n253
+  n74 --> n253
+  n83 --> n253
+  n76 --> n253
+  n75 --> n253
+  n88 -.-> n253
+  n55 --> n254
+  n253 --> n254
+  n81 --> n254
+  n91 --> n254
+  n84 --> n254
+  n58 --> n254
+  n87 --> n254
+  n73 --> n254
+  n45 --> n254
+  n100 --> n254
+  n44 -.-> n255
+  n50 -.-> n255
+  n11 -.-> n256
+  n1 -.-> n257
+  n5 -.-> n257
+  n6 -.-> n257
+  n8 -.-> n257
+  n37 -.-> n257
+  n256 -.-> n257
+  n38 -.-> n257
+  n30 -.-> n258
+  n32 -.-> n259
+  n34 -.-> n259
+  n39 -.-> n259
+  n42 -.-> n259
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3203,6 +3207,14 @@ Interest accrued to a debt's transfer is the seller's income and the buyer's ded
 Property moving between classes takes with it depreciation of at least its cost over the old class's balance; a tenant buying the property in which it held a leasehold interest moves the interest's cost and allowance to the property; a lessee buying below value after deducting rent takes a cost of the lesser of value and cost plus that rent, the excess treated as allowance claimed; a gain on such an option is recapture; and a lessor disposing of property rented by a related lessee adds the lesser of that rent and the value over cost. Proven: the old class is never left negative, the leasehold's undepreciated amount moves intact, the lessee's undepreciated capital cost is still only what it paid, its deemed cost never exceeds the value, and the lessor's addition never exceeds the rent.
 
 **Lean:** [`Canteen.ITA.LeasedPropertyAcquisitions.transferredDepreciation`](../../Canteen/ITA/S13/LeasedPropertyAcquisitions.lean#L31), [`Canteen.ITA.LeasedPropertyAcquisitions.oldUccAfter`](../../Canteen/ITA/S13/LeasedPropertyAcquisitions.lean#L36), [`Canteen.ITA.LeasedPropertyAcquisitions.Leasehold.proceeds`](../../Canteen/ITA/S13/LeasedPropertyAcquisitions.lean#L48), [`Canteen.ITA.LeasedPropertyAcquisitions.Purchase.deemedCost`](../../Canteen/ITA/S13/LeasedPropertyAcquisitions.lean#L68), [`Canteen.ITA.LeasedPropertyAcquisitions.Purchase.addedDepreciation`](../../Canteen/ITA/S13/LeasedPropertyAcquisitions.lean#L71), [`Canteen.ITA.LeasedPropertyAcquisitions.optionRecapture`](../../Canteen/ITA/S13/LeasedPropertyAcquisitions.lean#L76), [`Canteen.ITA.LeasedPropertyAcquisitions.lessorAddition`](../../Canteen/ITA/S13/LeasedPropertyAcquisitions.lean#L81), [`Canteen.ITA.LeasedPropertyAcquisitions.old_class_nonneg`](../../Canteen/ITA/S13/LeasedPropertyAcquisitions.lean#L92), [`Canteen.ITA.LeasedPropertyAcquisitions.leasehold_moves`](../../Canteen/ITA/S13/LeasedPropertyAcquisitions.lean#L99), [`Canteen.ITA.LeasedPropertyAcquisitions.ucc_is_cost`](../../Canteen/ITA/S13/LeasedPropertyAcquisitions.lean#L102), [`Canteen.ITA.LeasedPropertyAcquisitions.deemed_le_value`](../../Canteen/ITA/S13/LeasedPropertyAcquisitions.lean#L113), [`Canteen.ITA.LeasedPropertyAcquisitions.lessor_le`](../../Canteen/ITA/S13/LeasedPropertyAcquisitions.lean#L117)
+
+### R220. Corporate instalments
+
+**Status:** proven · **Citation:** ITA 157(1)-(1.4), (2.1); 161(4.1); 248(1) "balance-due day" · **Uses:** R136
+
+A corporation pays monthly instalments on its estimated tax, its first instalment base, or its second base for two months and the rest of the first over ten; a small-CCPC (associated taxable income up to $500,000, taxable capital up to $10 million, claiming the small business deduction, compliant) may pay quarterly; none if the tax or base is $3,000 or less; and interest is measured against whichever method gives the least total. Proven: current-method instalments never exceed the tax, the two-base method never exceeds the first base, small taxes need no instalments, and the required total is never more than any method's.
+
+**Lean:** [`Canteen.ITA.CorporateInstalments.monthly`](../../Canteen/ITA/S157/CorporateInstalments.lean#L42), [`Canteen.ITA.CorporateInstalments.quarterly`](../../Canteen/ITA/S157/CorporateInstalments.lean#L48), [`Canteen.ITA.CorporateInstalments.SmallCcpc.qualifies`](../../Canteen/ITA/S157/CorporateInstalments.lean#L69), [`Canteen.ITA.CorporateInstalments.exempt`](../../Canteen/ITA/S157/CorporateInstalments.lean#L73), [`Canteen.ITA.CorporateInstalments.schedule`](../../Canteen/ITA/S157/CorporateInstalments.lean#L76), [`Canteen.ITA.CorporateInstalments.choose`](../../Canteen/ITA/S157/CorporateInstalments.lean#L80), [`Canteen.ITA.CorporateInstalments.leastMethod`](../../Canteen/ITA/S157/CorporateInstalments.lean#L85), [`Canteen.ITA.CorporateInstalments.required`](../../Canteen/ITA/S157/CorporateInstalments.lean#L88), [`Canteen.ITA.CorporateInstalments.shortfalls`](../../Canteen/ITA/S157/CorporateInstalments.lean#L91), [`Canteen.ITA.CorporateInstalments.balanceDueMonths`](../../Canteen/ITA/S157/CorporateInstalments.lean#L99), [`Canteen.ITA.CorporateInstalments.monthly_current_le`](../../Canteen/ITA/S157/CorporateInstalments.lean#L117), [`Canteen.ITA.CorporateInstalments.two_bases_le`](../../Canteen/ITA/S157/CorporateInstalments.lean#L125), [`Canteen.ITA.CorporateInstalments.small_exempt`](../../Canteen/ITA/S157/CorporateInstalments.lean#L130), [`Canteen.ITA.CorporateInstalments.choose_le`](../../Canteen/ITA/S157/CorporateInstalments.lean#L134), [`Canteen.ITA.CorporateInstalments.least`](../../Canteen/ITA/S157/CorporateInstalments.lean#L140)
 
 ### R70. A corporation's year, to taxable income and tax
 

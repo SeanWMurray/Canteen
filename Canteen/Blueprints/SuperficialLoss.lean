@@ -218,6 +218,7 @@ import Canteen.ITA.S219.CorporateEmigration
 import Canteen.ITA.S13.AvailableForUse
 import Canteen.ITA.S20.DebtTransfers
 import Canteen.ITA.S13.LeasedPropertyAcquisitions
+import Canteen.ITA.S157.CorporateInstalments
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2504,6 +2505,19 @@ def blueprint : Blueprint where
             ``LeasedPropertyAcquisitions.lessorAddition, ``LeasedPropertyAcquisitions.old_class_nonneg,
             ``LeasedPropertyAcquisitions.leasehold_moves, ``LeasedPropertyAcquisitions.ucc_is_cost,
             ``LeasedPropertyAcquisitions.deemed_le_value, ``LeasedPropertyAcquisitions.lessor_le], uses := ["R96"] },
+        { id := "R220", kind := .law, title := "Corporate instalments", citation := "ITA 157(1)-(1.4), (2.1); 161(4.1); 248(1) \"balance-due day\""
+          statement := "A corporation pays monthly instalments on its estimated tax, its first instalment base, or its second " ++
+            "base for two months and the rest of the first over ten; a small-CCPC (associated taxable income up to $500,000, " ++
+            "taxable capital up to $10 million, claiming the small business deduction, compliant) may pay quarterly; none if " ++
+            "the tax or base is $3,000 or less; and interest is measured against whichever method gives the least total. " ++
+            "Proven: current-method instalments never exceed the tax, the two-base method never exceeds the first base, " ++
+            "small taxes need no instalments, and the required total is never more than any method's."
+          lean := [``CorporateInstalments.monthly, ``CorporateInstalments.quarterly, ``CorporateInstalments.SmallCcpc.qualifies,
+            ``CorporateInstalments.exempt, ``CorporateInstalments.schedule, ``CorporateInstalments.choose,
+            ``CorporateInstalments.leastMethod, ``CorporateInstalments.required, ``CorporateInstalments.shortfalls,
+            ``CorporateInstalments.balanceDueMonths, ``CorporateInstalments.monthly_current_le,
+            ``CorporateInstalments.two_bases_le, ``CorporateInstalments.small_exempt, ``CorporateInstalments.choose_le,
+            ``CorporateInstalments.least], uses := ["R136"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

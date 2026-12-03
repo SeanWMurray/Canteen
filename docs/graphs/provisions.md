@@ -233,8 +233,9 @@ flowchart BT
   v224["13(26)-(32) available-for-use rules"]:::prov
   v225["20(14), (21), 18(9.1) debt transfers and prepayment"]:::prov
   v226["13(5)-(5.4) reclassification and leased property"]:::prov
-  v227["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v228["50(2) bad personal-use debts"]:::prov
+  v227["157, 161(4.1) corporate instalments"]:::prov
+  v228["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v229["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -354,13 +355,13 @@ flowchart BT
   v184 --> v189
   v81 --> v204
   v81 --> v205
-  v19 --> v227
-  v20 --> v227
-  v32 --> v227
-  v80 --> v227
-  v71 --> v227
-  v81 --> v227
-  v73 --> v227
-  v35 --> v227
+  v19 --> v228
+  v20 --> v228
+  v32 --> v228
+  v80 --> v228
+  v71 --> v228
+  v81 --> v228
+  v73 --> v228
+  v35 --> v228
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
