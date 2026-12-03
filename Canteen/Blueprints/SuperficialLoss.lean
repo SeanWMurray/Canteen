@@ -208,6 +208,7 @@ import Canteen.ITA.S127.InvestmentCredits
 import Canteen.ITA.S66.ForeignResource
 import Canteen.ITA.S66.SuccessorPools
 import Canteen.ITA.S13.ImmediateExpensing
+import Canteen.ITA.S13.RentalPropertyCca
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2379,6 +2380,15 @@ def blueprint : Blueprint where
           lean := [``ImmediateExpensing.Property.eligible, ``ImmediateExpensing.limit, ``ImmediateExpensing.designatedUcc,
             ``ImmediateExpensing.deduction, ``ImmediateExpensing.limit_le, ``ImmediateExpensing.deduction_le,
             ``ImmediateExpensing.buildings_out], uses := ["R96"] },
+        { id := "R210", kind := .law, title := "Capital cost allowance on rental property", citation := "ITR 1100(11)-(14.2); 1101(1ac)"
+          statement := "Capital cost allowance on classes with rental buildings is limited to net rental income before it, so it " ++
+            "cannot create a rental loss, except for life insurers and real estate corporations (not on leaseholds leased to " ++
+            "the landowner); a building is rental property if used principally to earn rent and not in an active business; " ++
+            "and each rental building costing $50,000 or more is its own class. Proven: no rental loss is created, a real " ++
+            "estate corporation is not limited, and never more than otherwise allowed."
+          lean := [``RentalPropertyCca.limit, ``RentalPropertyCca.restricted, ``RentalPropertyCca.allowed, ``RentalPropertyCca.netRental,
+            ``RentalPropertyCca.rentalProperty, ``RentalPropertyCca.separateClass, ``RentalPropertyCca.no_loss,
+            ``RentalPropertyCca.real_estate, ``RentalPropertyCca.allowed_le], uses := ["R96"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

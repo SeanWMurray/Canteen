@@ -195,6 +195,7 @@ import Canteen.ITA.S127.InvestmentCredits
 import Canteen.ITA.S66.ForeignResource
 import Canteen.ITA.S66.SuccessorPools
 import Canteen.ITA.S13.ImmediateExpensing
+import Canteen.ITA.S13.RentalPropertyCca
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -505,6 +506,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S66.ForeignResource, "66.21 foreign resource expenses"),
    (`Canteen.ITA.S66.SuccessorPools, "66.7(3)-(5), (10) successor resource pools"),
    (`Canteen.ITA.S13.ImmediateExpensing, "ITR 1100(0.1), 1104(3.1) immediate expensing"),
+   (`Canteen.ITA.S13.RentalPropertyCca, "ITR 1100(11), 1101(1ac) rental property CCA"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

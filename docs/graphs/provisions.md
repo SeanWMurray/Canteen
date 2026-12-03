@@ -223,8 +223,9 @@ flowchart BT
   v214["66.21 foreign resource expenses"]:::prov
   v215["66.7(3)-(5), (10) successor resource pools"]:::prov
   v216["ITR 1100(0.1), 1104(3.1) immediate expensing"]:::prov
-  v217["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v218["50(2) bad personal-use debts"]:::prov
+  v217["ITR 1100(11), 1101(1ac) rental property CCA"]:::prov
+  v218["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v219["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -344,13 +345,13 @@ flowchart BT
   v184 --> v189
   v81 --> v204
   v81 --> v205
-  v19 --> v217
-  v20 --> v217
-  v32 --> v217
-  v80 --> v217
-  v71 --> v217
-  v81 --> v217
-  v73 --> v217
-  v35 --> v217
+  v19 --> v218
+  v20 --> v218
+  v32 --> v218
+  v80 --> v218
+  v71 --> v218
+  v81 --> v218
+  v73 --> v218
+  v35 --> v218
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
