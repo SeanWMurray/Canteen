@@ -226,6 +226,7 @@ import Canteen.ITA.S66.LimitedPartnerResource
 import Canteen.ITA.S39.ForeignExchange
 import Canteen.ITA.S95.BaseErosion
 import Canteen.ITA.S135.PatronageDividends
+import Canteen.ITA.S39.UpstreamLoanCurrency
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2608,6 +2609,18 @@ def blueprint : Blueprint where
             ``PatronageDividends.withholding, ``PatronageDividends.inclusion, ``PatronageDividends.deduction_le,
             ``PatronageDividends.withholding_le, ``PatronageDividends.first_hundred, ``PatronageDividends.carry_le],
           uses := [] },
+        { id := "R228", kind := .law, title := "Currency gains and losses on repaying an upstream loan", citation := "ITA 39(2.1)-(2.3)"
+          statement := "A Canadian corporation (or partnership) repaying a loan from a foreign affiliate of a qualifying " ++
+            "entity (itself, its wholly-owning Canadian parents, corporations wholly owned in the group, and partnerships of " ++
+            "them) reduces its foreign exchange gain or loss by twice the foreign accrual property income the creditor's " ++
+            "mirror loss or gain would give those entities, unless they elected before 2019. Proven: the reduction never " ++
+            "exceeds the gain or loss, the election turns it off, a wholly-owned creditor's equal mirror amount eliminates " ++
+            "it, and with no qualifying entity nothing is reduced."
+          lean := [``UpstreamLoanCurrency.Entity.qualifying, ``UpstreamLoanCurrency.Creditor.twice,
+            ``UpstreamLoanCurrency.Repayment.reduction, ``UpstreamLoanCurrency.Repayment.adjusted,
+            ``UpstreamLoanCurrency.reduction_le, ``UpstreamLoanCurrency.elected_unchanged,
+            ``UpstreamLoanCurrency.wholly_owned, ``UpstreamLoanCurrency.outsiders],
+          uses := ["R213", "R225"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

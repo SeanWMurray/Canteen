@@ -255,6 +255,7 @@ import Canteen.ITA.S66.LimitedPartnerResource
 import Canteen.ITA.S39.ForeignExchange
 import Canteen.ITA.S95.BaseErosion
 import Canteen.ITA.S135.PatronageDividends
+import Canteen.ITA.S39.UpstreamLoanCurrency
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -555,3 +556,4 @@ import Canteen.Tests.LimitedPartnerResource
 import Canteen.Tests.ForeignExchange
 import Canteen.Tests.BaseErosion
 import Canteen.Tests.PatronageDividends
+import Canteen.Tests.UpstreamLoanCurrency

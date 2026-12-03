@@ -241,8 +241,9 @@ flowchart BT
   v232["39(2), 40(10), (11) foreign exchange"]:::prov
   v233["95(2)(a.1)-(a.4), (b) base erosion"]:::prov
   v234["135 patronage dividends"]:::prov
-  v235["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v236["50(2) bad personal-use debts"]:::prov
+  v235["39(2.1)-(2.3) upstream loan currency"]:::prov
+  v236["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v237["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -362,13 +363,13 @@ flowchart BT
   v184 --> v189
   v81 --> v204
   v81 --> v205
-  v19 --> v235
-  v20 --> v235
-  v32 --> v235
-  v80 --> v235
-  v71 --> v235
-  v81 --> v235
-  v73 --> v235
-  v35 --> v235
+  v19 --> v236
+  v20 --> v236
+  v32 --> v236
+  v80 --> v236
+  v71 --> v236
+  v81 --> v236
+  v73 --> v236
+  v35 --> v236
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

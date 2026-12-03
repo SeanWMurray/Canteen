@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 267 statements:** 248 proven, 16 encoded, 3 not formalized.
+**Status of the 268 statements:** 249 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -267,16 +267,17 @@ graph TD
   n254["R225 · Foreign exchange gains and losses"]:::proven
   n255["R226 · The base erosion rules for foreign affiliates"]:::proven
   n256["R227 · Patronage dividends"]:::proven
-  n257["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n258["R87 · The student loan interest credit"]:::proven
-  n259["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n260["R35 · An individual's year, to taxable income and tax"]:::proven
-  n261["R48 · The minimum tax"]:::proven
-  n262["R11 · The principal residence exemption"]:::proven
-  n263["R2 · Cost of the substituted property"]:::proven
-  n264["N1 · Inputs decided by other provisions"]:::notFormalized
-  n265["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n266["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n257["R228 · Currency gains and losses on repaying an upstream loan"]:::proven
+  n258["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n259["R87 · The student loan interest credit"]:::proven
+  n260["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n261["R35 · An individual's year, to taxable income and tax"]:::proven
+  n262["R48 · The minimum tax"]:::proven
+  n263["R11 · The principal residence exemption"]:::proven
+  n264["R2 · Cost of the substituted property"]:::proven
+  n265["N1 · Inputs decided by other provisions"]:::notFormalized
+  n266["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n267["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -510,59 +511,61 @@ graph TD
   n198 --> n253
   n202 --> n255
   n212 --> n255
-  n44 --> n257
-  n45 --> n257
-  n57 --> n257
-  n60 --> n257
-  n77 --> n257
-  n78 --> n257
-  n80 --> n257
-  n101 --> n257
-  n102 --> n257
-  n103 --> n257
-  n44 --> n260
-  n45 --> n260
-  n53 --> n260
-  n55 --> n260
-  n56 --> n260
-  n58 --> n260
-  n73 --> n260
-  n74 --> n260
-  n75 --> n260
-  n76 --> n260
-  n81 --> n260
-  n82 --> n260
-  n83 --> n260
-  n84 --> n260
-  n85 --> n260
-  n87 --> n260
-  n88 --> n260
-  n89 --> n260
-  n90 --> n260
-  n91 --> n260
-  n92 --> n260
-  n93 --> n260
-  n94 --> n260
-  n97 --> n260
-  n100 --> n260
-  n258 --> n260
-  n259 --> n260
+  n242 --> n257
+  n254 --> n257
+  n44 --> n258
+  n45 --> n258
+  n57 --> n258
+  n60 --> n258
+  n77 --> n258
+  n78 --> n258
+  n80 --> n258
+  n101 --> n258
+  n102 --> n258
+  n103 --> n258
+  n44 --> n261
+  n45 --> n261
+  n53 --> n261
+  n55 --> n261
+  n56 --> n261
+  n58 --> n261
+  n73 --> n261
+  n74 --> n261
+  n75 --> n261
+  n76 --> n261
+  n81 --> n261
+  n82 --> n261
+  n83 --> n261
+  n84 --> n261
+  n85 --> n261
+  n87 --> n261
+  n88 --> n261
+  n89 --> n261
+  n90 --> n261
+  n91 --> n261
+  n92 --> n261
+  n93 --> n261
+  n94 --> n261
+  n97 --> n261
+  n100 --> n261
+  n259 --> n261
   n260 --> n261
-  n44 --> n262
-  n50 --> n262
-  n11 --> n263
-  n1 --> n264
-  n5 --> n264
-  n6 --> n264
-  n8 --> n264
-  n37 --> n264
-  n263 --> n264
-  n38 --> n264
-  n30 --> n265
-  n32 --> n266
-  n34 --> n266
-  n39 --> n266
-  n42 --> n266
+  n261 --> n262
+  n44 --> n263
+  n50 --> n263
+  n11 --> n264
+  n1 --> n265
+  n5 --> n265
+  n6 --> n265
+  n8 --> n265
+  n37 --> n265
+  n264 --> n265
+  n38 --> n265
+  n30 --> n266
+  n32 --> n267
+  n34 --> n267
+  n39 --> n267
+  n42 --> n267
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -836,16 +839,17 @@ graph TD
   n254["R225"]:::proven
   n255["R226"]:::proven
   n256["R227"]:::proven
-  n257["R70"]:::proven
-  n258["R87"]:::proven
-  n259["R94"]:::proven
-  n260["R35"]:::proven
-  n261["R48"]:::proven
-  n262["R11"]:::proven
-  n263["R2"]:::proven
-  n264["N1"]:::notFormalized
-  n265["N2"]:::notFormalized
-  n266["N4"]:::notFormalized
+  n257["R228"]:::proven
+  n258["R70"]:::proven
+  n259["R87"]:::proven
+  n260["R94"]:::proven
+  n261["R35"]:::proven
+  n262["R48"]:::proven
+  n263["R11"]:::proven
+  n264["R2"]:::proven
+  n265["N1"]:::notFormalized
+  n266["N2"]:::notFormalized
+  n267["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1159,68 +1163,70 @@ graph TD
   n198 -.-> n253
   n202 -.-> n255
   n212 -.-> n255
-  n44 --> n257
-  n57 --> n257
-  n45 --> n257
-  n101 --> n257
-  n102 --> n257
-  n103 --> n257
-  n78 --> n257
-  n77 --> n257
-  n80 --> n257
-  n60 -.-> n257
-  n93 --> n260
-  n55 --> n260
-  n94 --> n260
-  n81 --> n260
-  n91 --> n260
-  n84 --> n260
-  n58 --> n260
-  n87 --> n260
-  n97 --> n260
-  n259 --> n260
-  n44 --> n260
-  n73 --> n260
-  n56 --> n260
-  n100 --> n260
-  n92 --> n260
-  n85 --> n260
-  n53 --> n260
-  n45 --> n260
-  n89 --> n260
-  n90 --> n260
-  n258 --> n260
-  n82 --> n260
-  n74 --> n260
-  n83 --> n260
-  n76 --> n260
-  n75 --> n260
-  n88 -.-> n260
+  n242 -.-> n257
+  n254 -.-> n257
+  n44 --> n258
+  n57 --> n258
+  n45 --> n258
+  n101 --> n258
+  n102 --> n258
+  n103 --> n258
+  n78 --> n258
+  n77 --> n258
+  n80 --> n258
+  n60 -.-> n258
+  n93 --> n261
   n55 --> n261
-  n260 --> n261
+  n94 --> n261
   n81 --> n261
   n91 --> n261
   n84 --> n261
   n58 --> n261
   n87 --> n261
+  n97 --> n261
+  n260 --> n261
+  n44 --> n261
   n73 --> n261
-  n45 --> n261
+  n56 --> n261
   n100 --> n261
-  n44 -.-> n262
-  n50 -.-> n262
-  n11 -.-> n263
-  n1 -.-> n264
-  n5 -.-> n264
-  n6 -.-> n264
-  n8 -.-> n264
-  n37 -.-> n264
-  n263 -.-> n264
-  n38 -.-> n264
-  n30 -.-> n265
-  n32 -.-> n266
-  n34 -.-> n266
-  n39 -.-> n266
-  n42 -.-> n266
+  n92 --> n261
+  n85 --> n261
+  n53 --> n261
+  n45 --> n261
+  n89 --> n261
+  n90 --> n261
+  n259 --> n261
+  n82 --> n261
+  n74 --> n261
+  n83 --> n261
+  n76 --> n261
+  n75 --> n261
+  n88 -.-> n261
+  n55 --> n262
+  n261 --> n262
+  n81 --> n262
+  n91 --> n262
+  n84 --> n262
+  n58 --> n262
+  n87 --> n262
+  n73 --> n262
+  n45 --> n262
+  n100 --> n262
+  n44 -.-> n263
+  n50 -.-> n263
+  n11 -.-> n264
+  n1 -.-> n265
+  n5 -.-> n265
+  n6 -.-> n265
+  n8 -.-> n265
+  n37 -.-> n265
+  n264 -.-> n265
+  n38 -.-> n265
+  n30 -.-> n266
+  n32 -.-> n267
+  n34 -.-> n267
+  n39 -.-> n267
+  n42 -.-> n267
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3295,6 +3301,14 @@ A foreign affiliate's income from selling property whose cost is relevant to a C
 A business deducts the payments it makes, under allocations in proportion to patronage held out to its customers, within the year or 12 months after; if it does not allocate to all customers at the same rate, only up to its income from member business plus its non-member allocations, the rest carried forward against later member income. It withholds 15% of each payment to a taxable Canadian resident beyond $100 in the calendar year, and the recipient includes the payment unless it relates to consumer goods or services. Proven: the deduction never exceeds the payments, withholding never exceeds 15%, the first $100 is never withheld on, and the carryforward never exceeds what was left undeducted.
 
 **Lean:** [`Canteen.ITA.PatronageDividends.Year.paid`](../../Canteen/ITA/S135/PatronageDividends.lean#L44), [`Canteen.ITA.PatronageDividends.Year.nonMemberPaid`](../../Canteen/ITA/S135/PatronageDividends.lean#L46), [`Canteen.ITA.PatronageDividends.Year.deduction`](../../Canteen/ITA/S135/PatronageDividends.lean#L48), [`Canteen.ITA.PatronageDividends.Year.undeducted`](../../Canteen/ITA/S135/PatronageDividends.lean#L52), [`Canteen.ITA.PatronageDividends.carryforward`](../../Canteen/ITA/S135/PatronageDividends.lean#L56), [`Canteen.ITA.PatronageDividends.withholding`](../../Canteen/ITA/S135/PatronageDividends.lean#L61), [`Canteen.ITA.PatronageDividends.inclusion`](../../Canteen/ITA/S135/PatronageDividends.lean#L65), [`Canteen.ITA.PatronageDividends.deduction_le`](../../Canteen/ITA/S135/PatronageDividends.lean#L74), [`Canteen.ITA.PatronageDividends.withholding_le`](../../Canteen/ITA/S135/PatronageDividends.lean#L82), [`Canteen.ITA.PatronageDividends.first_hundred`](../../Canteen/ITA/S135/PatronageDividends.lean#L88), [`Canteen.ITA.PatronageDividends.carry_le`](../../Canteen/ITA/S135/PatronageDividends.lean#L93)
+
+### R228. Currency gains and losses on repaying an upstream loan
+
+**Status:** proven · **Citation:** ITA 39(2.1)-(2.3) · **Uses:** R213, R225
+
+A Canadian corporation (or partnership) repaying a loan from a foreign affiliate of a qualifying entity (itself, its wholly-owning Canadian parents, corporations wholly owned in the group, and partnerships of them) reduces its foreign exchange gain or loss by twice the foreign accrual property income the creditor's mirror loss or gain would give those entities, unless they elected before 2019. Proven: the reduction never exceeds the gain or loss, the election turns it off, a wholly-owned creditor's equal mirror amount eliminates it, and with no qualifying entity nothing is reduced.
+
+**Lean:** [`Canteen.ITA.UpstreamLoanCurrency.Entity.qualifying`](../../Canteen/ITA/S39/UpstreamLoanCurrency.lean#L51), [`Canteen.ITA.UpstreamLoanCurrency.Creditor.twice`](../../Canteen/ITA/S39/UpstreamLoanCurrency.lean#L73), [`Canteen.ITA.UpstreamLoanCurrency.Repayment.reduction`](../../Canteen/ITA/S39/UpstreamLoanCurrency.lean#L78), [`Canteen.ITA.UpstreamLoanCurrency.Repayment.adjusted`](../../Canteen/ITA/S39/UpstreamLoanCurrency.lean#L82), [`Canteen.ITA.UpstreamLoanCurrency.reduction_le`](../../Canteen/ITA/S39/UpstreamLoanCurrency.lean#L93), [`Canteen.ITA.UpstreamLoanCurrency.elected_unchanged`](../../Canteen/ITA/S39/UpstreamLoanCurrency.lean#L99), [`Canteen.ITA.UpstreamLoanCurrency.wholly_owned`](../../Canteen/ITA/S39/UpstreamLoanCurrency.lean#L111), [`Canteen.ITA.UpstreamLoanCurrency.outsiders`](../../Canteen/ITA/S39/UpstreamLoanCurrency.lean#L117)
 
 ### R70. A corporation's year, to taxable income and tax
 
