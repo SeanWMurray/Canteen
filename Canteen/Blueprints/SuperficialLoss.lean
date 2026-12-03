@@ -222,6 +222,7 @@ import Canteen.ITA.S157.CorporateInstalments
 import Canteen.ITA.Reg5900.SurplusOrdering
 import Canteen.ITA.S227.SourceDeductions
 import Canteen.ITA.S261.FunctionalCurrency
+import Canteen.ITA.S66.LimitedPartnerResource
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2558,6 +2559,17 @@ def blueprint : Blueprint where
             ``FunctionalCurrency.dollarAmount, ``FunctionalCurrency.transition, ``FunctionalCurrency.debtGain,
             ``FunctionalCurrency.cad_not_functional, ``FunctionalCurrency.par, ``FunctionalCurrency.late_election,
             ``FunctionalCurrency.no_pre_transition_gain, ``FunctionalCurrency.not_retroactive] },
+        { id := "R224", kind := .law, title := "A limited partner's resource expenses", citation := "ITA 66.8"
+          statement := "A limited partner's shares of the partnership's resource expenses for a fiscal period are limited to " ++
+            "its at-risk amount less its share of investment tax credits and farming losses; the excess reduces its shares " ++
+            "of oil and gas property, then development, then exploration, then each country's foreign resource expenses, " ++
+            "then global foreign expenses, and is carried to its shares of the same classes for the next fiscal period. " ++
+            "Proven: the reductions total the lesser of the excess and the shares, a partner fully at risk has none, and " ++
+            "they never exceed the shares."
+          lean := [``LimitedPartnerResource.Shares.ordered, ``LimitedPartnerResource.reductions, ``LimitedPartnerResource.excess,
+            ``LimitedPartnerResource.Shares.reduction, ``LimitedPartnerResource.Shares.deemed, ``LimitedPartnerResource.Shares.carry,
+            ``LimitedPartnerResource.reductions_sum, ``LimitedPartnerResource.fully_at_risk, ``LimitedPartnerResource.reduced_le],
+          uses := ["R101", "R169"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

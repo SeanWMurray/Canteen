@@ -220,6 +220,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `Reg5900/SurplusOrdering.lean`: Income Tax Regulations 5900(1) and 5901, the surplus a foreign affiliate dividend is paid from
 - `S227/SourceDeductions.lean`: 227(8) and (9), failing to withhold or remit; 227.1, directors' liability
 - `S261/FunctionalCurrency.lean`: 261(1) to (9), reporting in a functional currency
+- `S66/LimitedPartnerResource.lean`: section 66.8, a limited partner's resource expenses
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
