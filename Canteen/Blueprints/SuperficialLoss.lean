@@ -232,6 +232,7 @@ import Canteen.ITA.S95.AffiliateReorganizations
 import Canteen.ITA.S190.FinancialInstitutionsCapitalTax
 import Canteen.ITA.Reg5900.SurplusAccounts
 import Canteen.ITA.S37.ResearchExpenditures
+import Canteen.ITA.S135.CooperativeShares
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2703,6 +2704,21 @@ def blueprint : Blueprint where
             ``ResearchExpenditures.proxy_specified, ``ResearchExpenditures.traditional_no_proxy,
             ``ResearchExpenditures.related_contracts, ``ResearchExpenditures.contracts_le],
           uses := ["R166"] },
+        { id := "R234", kind := .law, title := "Tax deferred cooperative shares", citation := "ITA 135.1"
+          statement := "A patronage dividend paid by an agricultural cooperative in shares (issued 2006 to 2030, not redeemable " ++
+            "for more, nor within five years but on disability, leaving or death) is included not on receipt but as elected " ++
+            "or on disposition, beyond the tax paid balance already elected; the cooperative deducts such payments only up " ++
+            "to 85% of member income; nothing is withheld on issue, 15% on redemption; pledging or reducing paid-up capital " ++
+            "is a disposition at the patronage amount. Proven: each year, the inclusion and the change in the tax paid " ++
+            "balance account exactly for the proceeds, so over any run of years the patronage is taxed once; nothing is " ++
+            "included on receipt without an election; the cooperative's deduction is within 85% of member income."
+          lean := [``CooperativeShares.Share.qualifies, ``CooperativeShares.allowable,
+            ``CooperativeShares.Year.electedInclusion, ``CooperativeShares.Year.inclusion,
+            ``CooperativeShares.Year.balance, ``CooperativeShares.inclusions, ``CooperativeShares.cooperativeDeduction,
+            ``CooperativeShares.deemedProceeds, ``CooperativeShares.issueWithholding,
+            ``CooperativeShares.redemptionWithholding, ``CooperativeShares.accounts, ``CooperativeShares.lifetime,
+            ``CooperativeShares.deferred, ``CooperativeShares.cooperative_le],
+          uses := ["R227"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -261,6 +261,7 @@ import Canteen.ITA.S95.AffiliateReorganizations
 import Canteen.ITA.S190.FinancialInstitutionsCapitalTax
 import Canteen.ITA.Reg5900.SurplusAccounts
 import Canteen.ITA.S37.ResearchExpenditures
+import Canteen.ITA.S135.CooperativeShares
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -567,3 +568,4 @@ import Canteen.Tests.AffiliateReorganizations
 import Canteen.Tests.FinancialInstitutionsCapitalTax
 import Canteen.Tests.SurplusAccounts
 import Canteen.Tests.ResearchExpenditures
+import Canteen.Tests.CooperativeShares

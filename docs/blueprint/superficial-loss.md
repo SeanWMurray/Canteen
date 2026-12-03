@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 273 statements:** 254 proven, 16 encoded, 3 not formalized.
+**Status of the 274 statements:** 255 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -273,16 +273,17 @@ graph TD
   n260["R231 · The capital tax on financial institutions"]:::proven
   n261["R232 · A foreign affiliate's exempt, taxable and hybrid surplus"]:::proven
   n262["R233 · SR&ED expenditures and the prescribed proxy amount"]:::proven
-  n263["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n264["R87 · The student loan interest credit"]:::proven
-  n265["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n266["R35 · An individual's year, to taxable income and tax"]:::proven
-  n267["R48 · The minimum tax"]:::proven
-  n268["R11 · The principal residence exemption"]:::proven
-  n269["R2 · Cost of the substituted property"]:::proven
-  n270["N1 · Inputs decided by other provisions"]:::notFormalized
-  n271["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n272["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n263["R234 · Tax deferred cooperative shares"]:::proven
+  n264["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n265["R87 · The student loan interest credit"]:::proven
+  n266["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n267["R35 · An individual's year, to taxable income and tax"]:::proven
+  n268["R48 · The minimum tax"]:::proven
+  n269["R11 · The principal residence exemption"]:::proven
+  n270["R2 · Cost of the substituted property"]:::proven
+  n271["N1 · Inputs decided by other provisions"]:::notFormalized
+  n272["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n273["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -521,59 +522,60 @@ graph TD
   n202 --> n259
   n250 --> n261
   n195 --> n262
-  n44 --> n263
-  n45 --> n263
-  n57 --> n263
-  n60 --> n263
-  n77 --> n263
-  n78 --> n263
-  n80 --> n263
-  n101 --> n263
-  n102 --> n263
-  n103 --> n263
-  n44 --> n266
-  n45 --> n266
-  n53 --> n266
-  n55 --> n266
-  n56 --> n266
-  n58 --> n266
-  n73 --> n266
-  n74 --> n266
-  n75 --> n266
-  n76 --> n266
-  n81 --> n266
-  n82 --> n266
-  n83 --> n266
-  n84 --> n266
-  n85 --> n266
-  n87 --> n266
-  n88 --> n266
-  n89 --> n266
-  n90 --> n266
-  n91 --> n266
-  n92 --> n266
-  n93 --> n266
-  n94 --> n266
-  n97 --> n266
-  n100 --> n266
-  n264 --> n266
-  n265 --> n266
+  n256 --> n263
+  n44 --> n264
+  n45 --> n264
+  n57 --> n264
+  n60 --> n264
+  n77 --> n264
+  n78 --> n264
+  n80 --> n264
+  n101 --> n264
+  n102 --> n264
+  n103 --> n264
+  n44 --> n267
+  n45 --> n267
+  n53 --> n267
+  n55 --> n267
+  n56 --> n267
+  n58 --> n267
+  n73 --> n267
+  n74 --> n267
+  n75 --> n267
+  n76 --> n267
+  n81 --> n267
+  n82 --> n267
+  n83 --> n267
+  n84 --> n267
+  n85 --> n267
+  n87 --> n267
+  n88 --> n267
+  n89 --> n267
+  n90 --> n267
+  n91 --> n267
+  n92 --> n267
+  n93 --> n267
+  n94 --> n267
+  n97 --> n267
+  n100 --> n267
+  n265 --> n267
   n266 --> n267
-  n44 --> n268
-  n50 --> n268
-  n11 --> n269
-  n1 --> n270
-  n5 --> n270
-  n6 --> n270
-  n8 --> n270
-  n37 --> n270
-  n269 --> n270
-  n38 --> n270
-  n30 --> n271
-  n32 --> n272
-  n34 --> n272
-  n39 --> n272
-  n42 --> n272
+  n267 --> n268
+  n44 --> n269
+  n50 --> n269
+  n11 --> n270
+  n1 --> n271
+  n5 --> n271
+  n6 --> n271
+  n8 --> n271
+  n37 --> n271
+  n270 --> n271
+  n38 --> n271
+  n30 --> n272
+  n32 --> n273
+  n34 --> n273
+  n39 --> n273
+  n42 --> n273
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -853,16 +855,17 @@ graph TD
   n260["R231"]:::proven
   n261["R232"]:::proven
   n262["R233"]:::proven
-  n263["R70"]:::proven
-  n264["R87"]:::proven
-  n265["R94"]:::proven
-  n266["R35"]:::proven
-  n267["R48"]:::proven
-  n268["R11"]:::proven
-  n269["R2"]:::proven
-  n270["N1"]:::notFormalized
-  n271["N2"]:::notFormalized
-  n272["N4"]:::notFormalized
+  n263["R234"]:::proven
+  n264["R70"]:::proven
+  n265["R87"]:::proven
+  n266["R94"]:::proven
+  n267["R35"]:::proven
+  n268["R48"]:::proven
+  n269["R11"]:::proven
+  n270["R2"]:::proven
+  n271["N1"]:::notFormalized
+  n272["N2"]:::notFormalized
+  n273["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1181,68 +1184,69 @@ graph TD
   n202 -.-> n259
   n250 -.-> n261
   n195 -.-> n262
-  n44 --> n263
-  n57 --> n263
-  n45 --> n263
-  n101 --> n263
-  n102 --> n263
-  n103 --> n263
-  n78 --> n263
-  n77 --> n263
-  n80 --> n263
-  n60 -.-> n263
-  n93 --> n266
-  n55 --> n266
-  n94 --> n266
-  n81 --> n266
-  n91 --> n266
-  n84 --> n266
-  n58 --> n266
-  n87 --> n266
-  n97 --> n266
-  n265 --> n266
-  n44 --> n266
-  n73 --> n266
-  n56 --> n266
-  n100 --> n266
-  n92 --> n266
-  n85 --> n266
-  n53 --> n266
-  n45 --> n266
-  n89 --> n266
-  n90 --> n266
-  n264 --> n266
-  n82 --> n266
-  n74 --> n266
-  n83 --> n266
-  n76 --> n266
-  n75 --> n266
-  n88 -.-> n266
+  n256 -.-> n263
+  n44 --> n264
+  n57 --> n264
+  n45 --> n264
+  n101 --> n264
+  n102 --> n264
+  n103 --> n264
+  n78 --> n264
+  n77 --> n264
+  n80 --> n264
+  n60 -.-> n264
+  n93 --> n267
   n55 --> n267
-  n266 --> n267
+  n94 --> n267
   n81 --> n267
   n91 --> n267
   n84 --> n267
   n58 --> n267
   n87 --> n267
+  n97 --> n267
+  n266 --> n267
+  n44 --> n267
   n73 --> n267
-  n45 --> n267
+  n56 --> n267
   n100 --> n267
-  n44 -.-> n268
-  n50 -.-> n268
-  n11 -.-> n269
-  n1 -.-> n270
-  n5 -.-> n270
-  n6 -.-> n270
-  n8 -.-> n270
-  n37 -.-> n270
-  n269 -.-> n270
-  n38 -.-> n270
-  n30 -.-> n271
-  n32 -.-> n272
-  n34 -.-> n272
-  n39 -.-> n272
-  n42 -.-> n272
+  n92 --> n267
+  n85 --> n267
+  n53 --> n267
+  n45 --> n267
+  n89 --> n267
+  n90 --> n267
+  n265 --> n267
+  n82 --> n267
+  n74 --> n267
+  n83 --> n267
+  n76 --> n267
+  n75 --> n267
+  n88 -.-> n267
+  n55 --> n268
+  n267 --> n268
+  n81 --> n268
+  n91 --> n268
+  n84 --> n268
+  n58 --> n268
+  n87 --> n268
+  n73 --> n268
+  n45 --> n268
+  n100 --> n268
+  n44 -.-> n269
+  n50 -.-> n269
+  n11 -.-> n270
+  n1 -.-> n271
+  n5 -.-> n271
+  n6 -.-> n271
+  n8 -.-> n271
+  n37 -.-> n271
+  n270 -.-> n271
+  n38 -.-> n271
+  n30 -.-> n272
+  n32 -.-> n273
+  n34 -.-> n273
+  n39 -.-> n273
+  n42 -.-> n273
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3365,6 +3369,14 @@ A foreign affiliate's active business earnings in Canada or a designated treaty 
 SR&ED expenditures are, by the traditional method, those all or substantially all or directly attributable to SR&ED in Canada, overhead included; by the proxy method, only salaries for the time on SR&ED, materials, dedicated leases, half of shared leases and work on the taxpayer's behalf, with 55% of the salary base (no bonuses) as a prescribed proxy amount for overhead, capped by other business deductions. A specified employee's salary counts up to five times the Year's Maximum Pensionable Earnings (2.5 times, and 75%, in the proxy base), shared across an associated group only by agreement. Qualified expenditures take 80% of arm's length contracts, none of non-arm's length work or non-taxable suppliers, less assistance, and amounts unpaid 180 days after the year wait until paid. Proven: the specified employee caps, the traditional method has no proxy amount, and related contracts never qualify.
 
 **Lean:** [`Canteen.ITA.ResearchExpenditures.Employee.portion`](../../Canteen/ITA/S37/ResearchExpenditures.lean#L55), [`Canteen.ITA.ResearchExpenditures.Employee.expenditure`](../../Canteen/ITA/S37/ResearchExpenditures.lean#L59), [`Canteen.ITA.ResearchExpenditures.Employee.proxyBase`](../../Canteen/ITA/S37/ResearchExpenditures.lean#L64), [`Canteen.ITA.ResearchExpenditures.Facts.salaries`](../../Canteen/ITA/S37/ResearchExpenditures.lean#L101), [`Canteen.ITA.ResearchExpenditures.Facts.inHouse`](../../Canteen/ITA/S37/ResearchExpenditures.lean#L103), [`Canteen.ITA.ResearchExpenditures.Facts.current`](../../Canteen/ITA/S37/ResearchExpenditures.lean#L107), [`Canteen.ITA.ResearchExpenditures.Facts.proxyAmount`](../../Canteen/ITA/S37/ResearchExpenditures.lean#L111), [`Canteen.ITA.ResearchExpenditures.Facts.qualifiedCurrent`](../../Canteen/ITA/S37/ResearchExpenditures.lean#L118), [`Canteen.ITA.ResearchExpenditures.Facts.qualifiedCapital`](../../Canteen/ITA/S37/ResearchExpenditures.lean#L122), [`Canteen.ITA.ResearchExpenditures.specified_cap`](../../Canteen/ITA/S37/ResearchExpenditures.lean#L132), [`Canteen.ITA.ResearchExpenditures.proxy_specified`](../../Canteen/ITA/S37/ResearchExpenditures.lean#L139), [`Canteen.ITA.ResearchExpenditures.traditional_no_proxy`](../../Canteen/ITA/S37/ResearchExpenditures.lean#L144), [`Canteen.ITA.ResearchExpenditures.related_contracts`](../../Canteen/ITA/S37/ResearchExpenditures.lean#L147), [`Canteen.ITA.ResearchExpenditures.contracts_le`](../../Canteen/ITA/S37/ResearchExpenditures.lean#L151)
+
+### R234. Tax deferred cooperative shares
+
+**Status:** proven · **Citation:** ITA 135.1 · **Uses:** R227
+
+A patronage dividend paid by an agricultural cooperative in shares (issued 2006 to 2030, not redeemable for more, nor within five years but on disability, leaving or death) is included not on receipt but as elected or on disposition, beyond the tax paid balance already elected; the cooperative deducts such payments only up to 85% of member income; nothing is withheld on issue, 15% on redemption; pledging or reducing paid-up capital is a disposition at the patronage amount. Proven: each year, the inclusion and the change in the tax paid balance account exactly for the proceeds, so over any run of years the patronage is taxed once; nothing is included on receipt without an election; the cooperative's deduction is within 85% of member income.
+
+**Lean:** [`Canteen.ITA.CooperativeShares.Share.qualifies`](../../Canteen/ITA/S135/CooperativeShares.lean#L51), [`Canteen.ITA.CooperativeShares.allowable`](../../Canteen/ITA/S135/CooperativeShares.lean#L55), [`Canteen.ITA.CooperativeShares.Year.electedInclusion`](../../Canteen/ITA/S135/CooperativeShares.lean#L69), [`Canteen.ITA.CooperativeShares.Year.inclusion`](../../Canteen/ITA/S135/CooperativeShares.lean#L72), [`Canteen.ITA.CooperativeShares.Year.balance`](../../Canteen/ITA/S135/CooperativeShares.lean#L75), [`Canteen.ITA.CooperativeShares.inclusions`](../../Canteen/ITA/S135/CooperativeShares.lean#L78), [`Canteen.ITA.CooperativeShares.cooperativeDeduction`](../../Canteen/ITA/S135/CooperativeShares.lean#L83), [`Canteen.ITA.CooperativeShares.deemedProceeds`](../../Canteen/ITA/S135/CooperativeShares.lean#L86), [`Canteen.ITA.CooperativeShares.issueWithholding`](../../Canteen/ITA/S135/CooperativeShares.lean#L91), [`Canteen.ITA.CooperativeShares.redemptionWithholding`](../../Canteen/ITA/S135/CooperativeShares.lean#L94), [`Canteen.ITA.CooperativeShares.accounts`](../../Canteen/ITA/S135/CooperativeShares.lean#L109), [`Canteen.ITA.CooperativeShares.lifetime`](../../Canteen/ITA/S135/CooperativeShares.lean#L114), [`Canteen.ITA.CooperativeShares.deferred`](../../Canteen/ITA/S135/CooperativeShares.lean#L125), [`Canteen.ITA.CooperativeShares.cooperative_le`](../../Canteen/ITA/S135/CooperativeShares.lean#L129)
 
 ### R70. A corporation's year, to taxable income and tax
 
