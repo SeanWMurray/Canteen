@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 282 statements:** 263 proven, 16 encoded, 3 not formalized.
+**Status of the 283 statements:** 264 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -282,16 +282,17 @@ graph TD
   n269["R240 · SR&ED bought from non-arm's length suppliers"]:::proven
   n270["R241 · A financial institution's securities and debt obligations"]:::proven
   n271["R242 · Accruing a financial institution's return on debt"]:::proven
-  n272["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n273["R87 · The student loan interest credit"]:::proven
-  n274["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n275["R35 · An individual's year, to taxable income and tax"]:::proven
-  n276["R48 · The minimum tax"]:::proven
-  n277["R11 · The principal residence exemption"]:::proven
-  n278["R2 · Cost of the substituted property"]:::proven
-  n279["N1 · Inputs decided by other provisions"]:::notFormalized
-  n280["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n281["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n272["R243 · Financial institutions and mark-to-market property"]:::proven
+  n273["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n274["R87 · The student loan interest credit"]:::proven
+  n275["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n276["R35 · An individual's year, to taxable income and tax"]:::proven
+  n277["R48 · The minimum tax"]:::proven
+  n278["R11 · The principal residence exemption"]:::proven
+  n279["R2 · Cost of the substituted property"]:::proven
+  n280["N1 · Inputs decided by other provisions"]:::notFormalized
+  n281["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n282["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -539,59 +540,59 @@ graph TD
   n254 --> n267
   n262 --> n269
   n270 --> n271
-  n44 --> n272
-  n45 --> n272
-  n57 --> n272
-  n60 --> n272
-  n77 --> n272
-  n78 --> n272
-  n80 --> n272
-  n101 --> n272
-  n102 --> n272
-  n103 --> n272
-  n44 --> n275
-  n45 --> n275
-  n53 --> n275
-  n55 --> n275
-  n56 --> n275
-  n58 --> n275
-  n73 --> n275
-  n74 --> n275
-  n75 --> n275
-  n76 --> n275
-  n81 --> n275
-  n82 --> n275
-  n83 --> n275
-  n84 --> n275
-  n85 --> n275
-  n87 --> n275
-  n88 --> n275
-  n89 --> n275
-  n90 --> n275
-  n91 --> n275
-  n92 --> n275
-  n93 --> n275
-  n94 --> n275
-  n97 --> n275
-  n100 --> n275
-  n273 --> n275
-  n274 --> n275
+  n44 --> n273
+  n45 --> n273
+  n57 --> n273
+  n60 --> n273
+  n77 --> n273
+  n78 --> n273
+  n80 --> n273
+  n101 --> n273
+  n102 --> n273
+  n103 --> n273
+  n44 --> n276
+  n45 --> n276
+  n53 --> n276
+  n55 --> n276
+  n56 --> n276
+  n58 --> n276
+  n73 --> n276
+  n74 --> n276
+  n75 --> n276
+  n76 --> n276
+  n81 --> n276
+  n82 --> n276
+  n83 --> n276
+  n84 --> n276
+  n85 --> n276
+  n87 --> n276
+  n88 --> n276
+  n89 --> n276
+  n90 --> n276
+  n91 --> n276
+  n92 --> n276
+  n93 --> n276
+  n94 --> n276
+  n97 --> n276
+  n100 --> n276
+  n274 --> n276
   n275 --> n276
-  n44 --> n277
-  n50 --> n277
-  n11 --> n278
-  n1 --> n279
-  n5 --> n279
-  n6 --> n279
-  n8 --> n279
-  n37 --> n279
-  n278 --> n279
-  n38 --> n279
-  n30 --> n280
-  n32 --> n281
-  n34 --> n281
-  n39 --> n281
-  n42 --> n281
+  n276 --> n277
+  n44 --> n278
+  n50 --> n278
+  n11 --> n279
+  n1 --> n280
+  n5 --> n280
+  n6 --> n280
+  n8 --> n280
+  n37 --> n280
+  n279 --> n280
+  n38 --> n280
+  n30 --> n281
+  n32 --> n282
+  n34 --> n282
+  n39 --> n282
+  n42 --> n282
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -880,16 +881,17 @@ graph TD
   n269["R240"]:::proven
   n270["R241"]:::proven
   n271["R242"]:::proven
-  n272["R70"]:::proven
-  n273["R87"]:::proven
-  n274["R94"]:::proven
-  n275["R35"]:::proven
-  n276["R48"]:::proven
-  n277["R11"]:::proven
-  n278["R2"]:::proven
-  n279["N1"]:::notFormalized
-  n280["N2"]:::notFormalized
-  n281["N4"]:::notFormalized
+  n272["R243"]:::proven
+  n273["R70"]:::proven
+  n274["R87"]:::proven
+  n275["R94"]:::proven
+  n276["R35"]:::proven
+  n277["R48"]:::proven
+  n278["R11"]:::proven
+  n279["R2"]:::proven
+  n280["N1"]:::notFormalized
+  n281["N2"]:::notFormalized
+  n282["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1217,68 +1219,68 @@ graph TD
   n254 -.-> n267
   n262 -.-> n269
   n270 -.-> n271
-  n44 --> n272
-  n57 --> n272
-  n45 --> n272
-  n101 --> n272
-  n102 --> n272
-  n103 --> n272
-  n78 --> n272
-  n77 --> n272
-  n80 --> n272
-  n60 -.-> n272
-  n93 --> n275
-  n55 --> n275
-  n94 --> n275
-  n81 --> n275
-  n91 --> n275
-  n84 --> n275
-  n58 --> n275
-  n87 --> n275
-  n97 --> n275
-  n274 --> n275
-  n44 --> n275
-  n73 --> n275
-  n56 --> n275
-  n100 --> n275
-  n92 --> n275
-  n85 --> n275
-  n53 --> n275
-  n45 --> n275
-  n89 --> n275
-  n90 --> n275
-  n273 --> n275
-  n82 --> n275
-  n74 --> n275
-  n83 --> n275
-  n76 --> n275
-  n75 --> n275
-  n88 -.-> n275
+  n44 --> n273
+  n57 --> n273
+  n45 --> n273
+  n101 --> n273
+  n102 --> n273
+  n103 --> n273
+  n78 --> n273
+  n77 --> n273
+  n80 --> n273
+  n60 -.-> n273
+  n93 --> n276
   n55 --> n276
-  n275 --> n276
+  n94 --> n276
   n81 --> n276
   n91 --> n276
   n84 --> n276
   n58 --> n276
   n87 --> n276
+  n97 --> n276
+  n275 --> n276
+  n44 --> n276
   n73 --> n276
-  n45 --> n276
+  n56 --> n276
   n100 --> n276
-  n44 -.-> n277
-  n50 -.-> n277
-  n11 -.-> n278
-  n1 -.-> n279
-  n5 -.-> n279
-  n6 -.-> n279
-  n8 -.-> n279
-  n37 -.-> n279
-  n278 -.-> n279
-  n38 -.-> n279
-  n30 -.-> n280
-  n32 -.-> n281
-  n34 -.-> n281
-  n39 -.-> n281
-  n42 -.-> n281
+  n92 --> n276
+  n85 --> n276
+  n53 --> n276
+  n45 --> n276
+  n89 --> n276
+  n90 --> n276
+  n274 --> n276
+  n82 --> n276
+  n74 --> n276
+  n83 --> n276
+  n76 --> n276
+  n75 --> n276
+  n88 -.-> n276
+  n55 --> n277
+  n276 --> n277
+  n81 --> n277
+  n91 --> n277
+  n84 --> n277
+  n58 --> n277
+  n87 --> n277
+  n73 --> n277
+  n45 --> n277
+  n100 --> n277
+  n44 -.-> n278
+  n50 -.-> n278
+  n11 -.-> n279
+  n1 -.-> n280
+  n5 -.-> n280
+  n6 -.-> n280
+  n8 -.-> n280
+  n37 -.-> n280
+  n279 -.-> n280
+  n38 -.-> n280
+  n30 -.-> n281
+  n32 -.-> n282
+  n34 -.-> n282
+  n39 -.-> n282
+  n42 -.-> n282
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3473,6 +3475,14 @@ A financial institution's mark-to-market property is on income account and reval
 A financial institution amortizes the total return on its specified debt obligations (payments less cost) into income by the level-yield method, adjusting each year for redetermined earlier returns, and catching up anything missed; not for mark-to-market or indexed obligations or while impaired. Becoming a financial institution, or a non-resident's starting or stopping Canadian business use, is a disposition at fair market value. Proven: whatever the yield, the closing balance is cost plus return less payments, so the allocations are exactly the total return when the balance runs out; grouping into years loses nothing; an adjustment is never both included and deducted.
 
 **Lean:** [`Canteen.ITA.DebtAccrual.totalReturn`](../../Canteen/ITA/S142/DebtAccrual.lean#L30), [`Canteen.ITA.DebtAccrual.levelYield`](../../Canteen/ITA/S142/DebtAccrual.lean#L33), [`Canteen.ITA.DebtAccrual.finalBalance`](../../Canteen/ITA/S142/DebtAccrual.lean#L41), [`Canteen.ITA.DebtAccrual.byYear`](../../Canteen/ITA/S142/DebtAccrual.lean#L46), [`Canteen.ITA.DebtAccrual.accrualAdjustment`](../../Canteen/ITA/S142/DebtAccrual.lean#L51), [`Canteen.ITA.DebtAccrual.inclusion`](../../Canteen/ITA/S142/DebtAccrual.lean#L55), [`Canteen.ITA.DebtAccrual.deduction`](../../Canteen/ITA/S142/DebtAccrual.lean#L59), [`Canteen.ITA.DebtAccrual.catchUp`](../../Canteen/ITA/S142/DebtAccrual.lean#L62), [`Canteen.ITA.DebtAccrual.deemedDisposition`](../../Canteen/ITA/S142/DebtAccrual.lean#L65), [`Canteen.ITA.DebtAccrual.telescopes`](../../Canteen/ITA/S142/DebtAccrual.lean#L73), [`Canteen.ITA.DebtAccrual.allocates_total`](../../Canteen/ITA/S142/DebtAccrual.lean#L83), [`Canteen.ITA.DebtAccrual.byYear_sum`](../../Canteen/ITA/S142/DebtAccrual.lean#L89), [`Canteen.ITA.DebtAccrual.one_way`](../../Canteen/ITA/S142/DebtAccrual.lean#L97), [`Canteen.ITA.DebtAccrual.deemed_consistent`](../../Canteen/ITA/S142/DebtAccrual.lean#L106)
+
+### R243. Financial institutions and mark-to-market property
+
+**Status:** proven · **Citation:** ITA 142.2(1)-(4); 248(1) "restricted financial institution" (a)-(e.1)
+
+A bank, trust company, credit union, insurer, money lender or investment dealer is a financial institution, as is a corporation controlled by financial institutions (not on a debtor's default) and a trust or partnership more than half held by them, unless it is an investment, mortgage investment, mutual fund or deposit insurance corporation or mutual fund trust. Its shares, fair value specified debt obligations (all of them for a dealer) and fair value tracking property are marked to market, except shares of corporations in which it has a significant interest (relation, or 10% of votes and value, counting related holders) and other excluded property. Proven: status only grows as control chains are followed; excluded entities never qualify, listed ones always do; default control and default or prescribed shares do not count; votes alone are not a significant interest; a related debt or a significant-interest share is never marked to market.
+
+**Lean:** [`Canteen.ITA.FinancialInstitutions.Entity`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L65), [`Canteen.ITA.FinancialInstitutions.Entity.qualifies`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L91), [`Canteen.ITA.FinancialInstitutions.status`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L100), [`Canteen.ITA.FinancialInstitutions.financialInstitution`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L107), [`Canteen.ITA.FinancialInstitutions.qualifies_mono`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L120), [`Canteen.ITA.FinancialInstitutions.status_mono`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L136), [`Canteen.ITA.FinancialInstitutions.excluded_never`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L147), [`Canteen.ITA.FinancialInstitutions.listed_is`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L155), [`Canteen.ITA.FinancialInstitutions.default_control`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L161), [`Canteen.ITA.FinancialInstitutions.significantInterest`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L186), [`Canteen.ITA.FinancialInstitutions.deemedShares`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L191), [`Canteen.ITA.FinancialInstitutions.disregarded`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L195), [`Canteen.ITA.FinancialInstitutions.needs_value`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L200), [`Canteen.ITA.FinancialInstitutions.fairValueProperty`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L208), [`Canteen.ITA.FinancialInstitutions.Instrument.specified`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L225), [`Canteen.ITA.FinancialInstitutions.Property.excluded`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L254), [`Canteen.ITA.FinancialInstitutions.Property.markToMarket`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L259), [`Canteen.ITA.FinancialInstitutions.significant_share`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L268), [`Canteen.ITA.FinancialInstitutions.debt_needs_fair_value`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L274), [`Canteen.ITA.FinancialInstitutions.dealer_debt`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L280), [`Canteen.ITA.FinancialInstitutions.related_debt`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L285)
 
 ### R70. A corporation's year, to taxable income and tax
 

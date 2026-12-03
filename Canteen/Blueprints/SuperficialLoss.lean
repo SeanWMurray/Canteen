@@ -241,6 +241,7 @@ import Canteen.ITA.S127.CarbonRebate
 import Canteen.ITA.S127.RelatedSupplies
 import Canteen.ITA.S142.FinancialInstitutionDebt
 import Canteen.ITA.S142.DebtAccrual
+import Canteen.ITA.S142.FinancialInstitutions
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2827,6 +2828,29 @@ def blueprint : Blueprint where
             ``DebtAccrual.deemedDisposition, ``DebtAccrual.telescopes, ``DebtAccrual.allocates_total,
             ``DebtAccrual.byYear_sum, ``DebtAccrual.one_way, ``DebtAccrual.deemed_consistent],
           uses := ["R241"] },
+        { id := "R243", kind := .law, title := "Financial institutions and mark-to-market property", citation := "ITA 142.2(1)-(4); 248(1) \"restricted financial institution\" (a)-(e.1)"
+          statement := "A bank, trust company, credit union, insurer, money lender or investment dealer is a financial " ++
+            "institution, as is a corporation controlled by financial institutions (not on a debtor's default) and a " ++
+            "trust or partnership more than half held by them, unless it is an investment, mortgage investment, " ++
+            "mutual fund or deposit insurance corporation or mutual fund trust. Its shares, fair value specified debt " ++
+            "obligations (all of them for a dealer) and fair value tracking property are marked to market, except " ++
+            "shares of corporations in which it has a significant interest (relation, or 10% of votes and value, " ++
+            "counting related holders) and other excluded property. Proven: status only grows as control chains are " ++
+            "followed; excluded entities never qualify, listed ones always do; default control and default or " ++
+            "prescribed shares do not count; votes alone are not a significant interest; a related debt or a " ++
+            "significant-interest share is never marked to market."
+          lean := [``FinancialInstitutions.Entity, ``FinancialInstitutions.Entity.qualifies,
+            ``FinancialInstitutions.status, ``FinancialInstitutions.financialInstitution,
+            ``FinancialInstitutions.qualifies_mono, ``FinancialInstitutions.status_mono,
+            ``FinancialInstitutions.excluded_never, ``FinancialInstitutions.listed_is,
+            ``FinancialInstitutions.default_control, ``FinancialInstitutions.significantInterest,
+            ``FinancialInstitutions.deemedShares, ``FinancialInstitutions.disregarded,
+            ``FinancialInstitutions.needs_value, ``FinancialInstitutions.fairValueProperty,
+            ``FinancialInstitutions.Instrument.specified, ``FinancialInstitutions.Property.excluded,
+            ``FinancialInstitutions.Property.markToMarket, ``FinancialInstitutions.significant_share,
+            ``FinancialInstitutions.debt_needs_fair_value, ``FinancialInstitutions.dealer_debt,
+            ``FinancialInstitutions.related_debt],
+          uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

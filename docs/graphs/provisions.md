@@ -256,8 +256,9 @@ flowchart BT
   v247["127(11.5)-(11.8) related SR&ED supplies"]:::prov
   v248["142.4, 142.5 financial institution debt"]:::prov
   v249["142.3, ITR 9102 debt accrual"]:::prov
-  v250["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v251["50(2) bad personal-use debts"]:::prov
+  v250["142.2 financial institutions"]:::prov
+  v251["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v252["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -377,13 +378,13 @@ flowchart BT
   v184 --> v189
   v81 --> v204
   v81 --> v205
-  v19 --> v250
-  v20 --> v250
-  v32 --> v250
-  v80 --> v250
-  v71 --> v250
-  v81 --> v250
-  v73 --> v250
-  v35 --> v250
+  v19 --> v251
+  v20 --> v251
+  v32 --> v251
+  v80 --> v251
+  v71 --> v251
+  v81 --> v251
+  v73 --> v251
+  v35 --> v251
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
