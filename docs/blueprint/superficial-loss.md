@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 253 statements:** 234 proven, 16 encoded, 3 not formalized.
+**Status of the 254 statements:** 235 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -253,16 +253,17 @@ graph TD
   n240["R211 · Leasing property and specified leasing property"]:::proven
   n241["R212 · Specified investment business and active business"]:::proven
   n242["R213 · Upstream loans from foreign affiliates"]:::proven
-  n243["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n244["R87 · The student loan interest credit"]:::proven
-  n245["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n246["R35 · An individual's year, to taxable income and tax"]:::proven
-  n247["R48 · The minimum tax"]:::proven
-  n248["R11 · The principal residence exemption"]:::proven
-  n249["R2 · Cost of the substituted property"]:::proven
-  n250["N1 · Inputs decided by other provisions"]:::notFormalized
-  n251["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n252["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n243["R214 · Unpaid amounts"]:::proven
+  n244["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n245["R87 · The student loan interest credit"]:::proven
+  n246["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n247["R35 · An individual's year, to taxable income and tax"]:::proven
+  n248["R48 · The minimum tax"]:::proven
+  n249["R11 · The principal residence exemption"]:::proven
+  n250["R2 · Cost of the substituted property"]:::proven
+  n251["N1 · Inputs decided by other provisions"]:::notFormalized
+  n252["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n253["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -482,59 +483,59 @@ graph TD
   n165 --> n241
   n79 --> n242
   n202 --> n242
-  n44 --> n243
-  n45 --> n243
-  n57 --> n243
-  n60 --> n243
-  n77 --> n243
-  n78 --> n243
-  n80 --> n243
-  n101 --> n243
-  n102 --> n243
-  n103 --> n243
-  n44 --> n246
-  n45 --> n246
-  n53 --> n246
-  n55 --> n246
-  n56 --> n246
-  n58 --> n246
-  n73 --> n246
-  n74 --> n246
-  n75 --> n246
-  n76 --> n246
-  n81 --> n246
-  n82 --> n246
-  n83 --> n246
-  n84 --> n246
-  n85 --> n246
-  n87 --> n246
-  n88 --> n246
-  n89 --> n246
-  n90 --> n246
-  n91 --> n246
-  n92 --> n246
-  n93 --> n246
-  n94 --> n246
-  n97 --> n246
-  n100 --> n246
-  n244 --> n246
-  n245 --> n246
+  n44 --> n244
+  n45 --> n244
+  n57 --> n244
+  n60 --> n244
+  n77 --> n244
+  n78 --> n244
+  n80 --> n244
+  n101 --> n244
+  n102 --> n244
+  n103 --> n244
+  n44 --> n247
+  n45 --> n247
+  n53 --> n247
+  n55 --> n247
+  n56 --> n247
+  n58 --> n247
+  n73 --> n247
+  n74 --> n247
+  n75 --> n247
+  n76 --> n247
+  n81 --> n247
+  n82 --> n247
+  n83 --> n247
+  n84 --> n247
+  n85 --> n247
+  n87 --> n247
+  n88 --> n247
+  n89 --> n247
+  n90 --> n247
+  n91 --> n247
+  n92 --> n247
+  n93 --> n247
+  n94 --> n247
+  n97 --> n247
+  n100 --> n247
+  n245 --> n247
   n246 --> n247
-  n44 --> n248
-  n50 --> n248
-  n11 --> n249
-  n1 --> n250
-  n5 --> n250
-  n6 --> n250
-  n8 --> n250
-  n37 --> n250
-  n249 --> n250
-  n38 --> n250
-  n30 --> n251
-  n32 --> n252
-  n34 --> n252
-  n39 --> n252
-  n42 --> n252
+  n247 --> n248
+  n44 --> n249
+  n50 --> n249
+  n11 --> n250
+  n1 --> n251
+  n5 --> n251
+  n6 --> n251
+  n8 --> n251
+  n37 --> n251
+  n250 --> n251
+  n38 --> n251
+  n30 --> n252
+  n32 --> n253
+  n34 --> n253
+  n39 --> n253
+  n42 --> n253
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -794,16 +795,17 @@ graph TD
   n240["R211"]:::proven
   n241["R212"]:::proven
   n242["R213"]:::proven
-  n243["R70"]:::proven
-  n244["R87"]:::proven
-  n245["R94"]:::proven
-  n246["R35"]:::proven
-  n247["R48"]:::proven
-  n248["R11"]:::proven
-  n249["R2"]:::proven
-  n250["N1"]:::notFormalized
-  n251["N2"]:::notFormalized
-  n252["N4"]:::notFormalized
+  n243["R214"]:::proven
+  n244["R70"]:::proven
+  n245["R87"]:::proven
+  n246["R94"]:::proven
+  n247["R35"]:::proven
+  n248["R48"]:::proven
+  n249["R11"]:::proven
+  n250["R2"]:::proven
+  n251["N1"]:::notFormalized
+  n252["N2"]:::notFormalized
+  n253["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1103,68 +1105,68 @@ graph TD
   n165 -.-> n241
   n79 -.-> n242
   n202 -.-> n242
-  n44 --> n243
-  n57 --> n243
-  n45 --> n243
-  n101 --> n243
-  n102 --> n243
-  n103 --> n243
-  n78 --> n243
-  n77 --> n243
-  n80 --> n243
-  n60 -.-> n243
-  n93 --> n246
-  n55 --> n246
-  n94 --> n246
-  n81 --> n246
-  n91 --> n246
-  n84 --> n246
-  n58 --> n246
-  n87 --> n246
-  n97 --> n246
-  n245 --> n246
-  n44 --> n246
-  n73 --> n246
-  n56 --> n246
-  n100 --> n246
-  n92 --> n246
-  n85 --> n246
-  n53 --> n246
-  n45 --> n246
-  n89 --> n246
-  n90 --> n246
-  n244 --> n246
-  n82 --> n246
-  n74 --> n246
-  n83 --> n246
-  n76 --> n246
-  n75 --> n246
-  n88 -.-> n246
+  n44 --> n244
+  n57 --> n244
+  n45 --> n244
+  n101 --> n244
+  n102 --> n244
+  n103 --> n244
+  n78 --> n244
+  n77 --> n244
+  n80 --> n244
+  n60 -.-> n244
+  n93 --> n247
   n55 --> n247
-  n246 --> n247
+  n94 --> n247
   n81 --> n247
   n91 --> n247
   n84 --> n247
   n58 --> n247
   n87 --> n247
+  n97 --> n247
+  n246 --> n247
+  n44 --> n247
   n73 --> n247
-  n45 --> n247
+  n56 --> n247
   n100 --> n247
-  n44 -.-> n248
-  n50 -.-> n248
-  n11 -.-> n249
-  n1 -.-> n250
-  n5 -.-> n250
-  n6 -.-> n250
-  n8 -.-> n250
-  n37 -.-> n250
-  n249 -.-> n250
-  n38 -.-> n250
-  n30 -.-> n251
-  n32 -.-> n252
-  n34 -.-> n252
-  n39 -.-> n252
-  n42 -.-> n252
+  n92 --> n247
+  n85 --> n247
+  n53 --> n247
+  n45 --> n247
+  n89 --> n247
+  n90 --> n247
+  n245 --> n247
+  n82 --> n247
+  n74 --> n247
+  n83 --> n247
+  n76 --> n247
+  n75 --> n247
+  n88 -.-> n247
+  n55 --> n248
+  n247 --> n248
+  n81 --> n248
+  n91 --> n248
+  n84 --> n248
+  n58 --> n248
+  n87 --> n248
+  n73 --> n248
+  n45 --> n248
+  n100 --> n248
+  n44 -.-> n249
+  n50 -.-> n249
+  n11 -.-> n250
+  n1 -.-> n251
+  n5 -.-> n251
+  n6 -.-> n251
+  n8 -.-> n251
+  n37 -.-> n251
+  n250 -.-> n251
+  n38 -.-> n251
+  n30 -.-> n252
+  n32 -.-> n253
+  n34 -.-> n253
+  n39 -.-> n253
+  n42 -.-> n253
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3127,6 +3129,14 @@ A business whose principal purpose is to earn income from property (not a credit
 A loan from a foreign affiliate (or its partnership) to a specified debtor, unless 15(2) applies or a 90(8) exception does (repaid within two years, ordinary course, an arm's length lending business), includes the loan times the surplus entitlement in the creditor less that in an affiliate debtor; back-to-back loans are traced to the initial lender; a Canadian corporation may reserve what the affiliate's surplus would have sheltered as a dividend, added back each next year, and deducts the specified amount pro rata as the loan is repaid. Proven: the specified amount never exceeds the loan, sister affiliates of equal entitlement give nothing, arm's length debtors and two-year repayments are never included, the reserve never exceeds the inclusion, back-to-back amounts reconcile, and full repayment deducts the whole specified amount.
 
 **Lean:** [`Canteen.ITA.UpstreamLoans.specifiedAmount`](../../Canteen/ITA/S90/UpstreamLoans.lean#L55), [`Canteen.ITA.UpstreamLoans.weighted`](../../Canteen/ITA/S90/UpstreamLoans.lean#L51), [`Canteen.ITA.UpstreamLoans.Debtor.specified`](../../Canteen/ITA/S90/UpstreamLoans.lean#L72), [`Canteen.ITA.UpstreamLoans.Exceptions.applies`](../../Canteen/ITA/S90/UpstreamLoans.lean#L94), [`Canteen.ITA.UpstreamLoans.Loan.inclusion`](../../Canteen/ITA/S90/UpstreamLoans.lean#L114), [`Canteen.ITA.UpstreamLoans.backToBack`](../../Canteen/ITA/S90/UpstreamLoans.lean#L124), [`Canteen.ITA.UpstreamLoans.Surplus.hybridCounts`](../../Canteen/ITA/S90/UpstreamLoans.lean#L148), [`Canteen.ITA.UpstreamLoans.Surplus.shelter`](../../Canteen/ITA/S90/UpstreamLoans.lean#L153), [`Canteen.ITA.UpstreamLoans.reserve`](../../Canteen/ITA/S90/UpstreamLoans.lean#L159), [`Canteen.ITA.UpstreamLoans.repaymentDeduction`](../../Canteen/ITA/S90/UpstreamLoans.lean#L166), [`Canteen.ITA.UpstreamLoans.schedule`](../../Canteen/ITA/S90/UpstreamLoans.lean#L179), [`Canteen.ITA.UpstreamLoans.specified_le`](../../Canteen/ITA/S90/UpstreamLoans.lean#L201), [`Canteen.ITA.UpstreamLoans.same_entitlement`](../../Canteen/ITA/S90/UpstreamLoans.lean#L206), [`Canteen.ITA.UpstreamLoans.arms_length`](../../Canteen/ITA/S90/UpstreamLoans.lean#L210), [`Canteen.ITA.UpstreamLoans.two_years`](../../Canteen/ITA/S90/UpstreamLoans.lean#L214), [`Canteen.ITA.UpstreamLoans.reserve_le`](../../Canteen/ITA/S90/UpstreamLoans.lean#L218), [`Canteen.ITA.UpstreamLoans.back_to_back`](../../Canteen/ITA/S90/UpstreamLoans.lean#L224), [`Canteen.ITA.UpstreamLoans.full_repayment`](../../Canteen/ITA/S90/UpstreamLoans.lean#L229)
+
+### R214. Unpaid amounts
+
+**Status:** proven · **Citation:** ITA 78
+
+A deductible expense owed to a non-arm's length person and unpaid at the end of the second following year is included in the debtor's income for the third year, or, by a timely joint agreement, deemed paid and lent back (a late agreement also includes 25%); a corporation wound up before then includes it on winding-up; and remuneration unpaid 180 days after the year end is deductible only when paid, to the exclusion of 78(1). Proven: never more is included than the expense, a late agreement includes no more than none, remuneration is left to 78(4), an expense paid in time has no effect, and 78(4)'s two parts add up to the remuneration.
+
+**Lean:** [`Canteen.ITA.UnpaidAmounts.Expense.outcome`](../../Canteen/ITA/S78/UnpaidAmounts.lean#L64), [`Canteen.ITA.UnpaidAmounts.remunerationSplit`](../../Canteen/ITA/S78/UnpaidAmounts.lean#L78), [`Canteen.ITA.UnpaidAmounts.inclusion_le`](../../Canteen/ITA/S78/UnpaidAmounts.lean#L91), [`Canteen.ITA.UnpaidAmounts.late_le_none`](../../Canteen/ITA/S78/UnpaidAmounts.lean#L108), [`Canteen.ITA.UnpaidAmounts.remuneration_out`](../../Canteen/ITA/S78/UnpaidAmounts.lean#L121), [`Canteen.ITA.UnpaidAmounts.paid`](../../Canteen/ITA/S78/UnpaidAmounts.lean#L125), [`Canteen.ITA.UnpaidAmounts.split_sum`](../../Canteen/ITA/S78/UnpaidAmounts.lean#L134)
 
 ### R70. A corporation's year, to taxable income and tax
 

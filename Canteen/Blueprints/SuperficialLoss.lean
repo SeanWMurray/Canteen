@@ -212,6 +212,7 @@ import Canteen.ITA.S13.RentalPropertyCca
 import Canteen.ITA.S13.LeasingPropertyCca
 import Canteen.ITA.S125.BusinessCharacter
 import Canteen.ITA.S90.UpstreamLoans
+import Canteen.ITA.S78.UnpaidAmounts
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2427,6 +2428,15 @@ def blueprint : Blueprint where
             ``UpstreamLoans.repaymentDeduction, ``UpstreamLoans.schedule, ``UpstreamLoans.specified_le,
             ``UpstreamLoans.same_entitlement, ``UpstreamLoans.arms_length, ``UpstreamLoans.two_years,
             ``UpstreamLoans.reserve_le, ``UpstreamLoans.back_to_back, ``UpstreamLoans.full_repayment], uses := ["R46", "R173"] },
+        { id := "R214", kind := .law, title := "Unpaid amounts", citation := "ITA 78"
+          statement := "A deductible expense owed to a non-arm's length person and unpaid at the end of the second following " ++
+            "year is included in the debtor's income for the third year, or, by a timely joint agreement, deemed paid and lent " ++
+            "back (a late agreement also includes 25%); a corporation wound up before then includes it on winding-up; and " ++
+            "remuneration unpaid 180 days after the year end is deductible only when paid, to the exclusion of 78(1). " ++
+            "Proven: never more is included than the expense, a late agreement includes no more than none, remuneration is " ++
+            "left to 78(4), an expense paid in time has no effect, and 78(4)'s two parts add up to the remuneration."
+          lean := [``UnpaidAmounts.Expense.outcome, ``UnpaidAmounts.remunerationSplit, ``UnpaidAmounts.inclusion_le,
+            ``UnpaidAmounts.late_le_none, ``UnpaidAmounts.remuneration_out, ``UnpaidAmounts.paid, ``UnpaidAmounts.split_sum] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
