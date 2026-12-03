@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 304 statements:** 285 proven, 16 encoded, 3 not formalized.
+**Status of the 305 statements:** 286 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -304,16 +304,17 @@ graph TD
   n291["R262 · The Canadian journalism labour tax credit"]:::proven
   n292["R263 · Tax on dividend substitutes"]:::proven
   n293["R264 · The zero-emission technology manufacturing deduction"]:::proven
-  n294["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n295["R87 · The student loan interest credit"]:::proven
-  n296["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n297["R35 · An individual's year, to taxable income and tax"]:::proven
-  n298["R48 · The minimum tax"]:::proven
-  n299["R11 · The principal residence exemption"]:::proven
-  n300["R2 · Cost of the substituted property"]:::proven
-  n301["N1 · Inputs decided by other provisions"]:::notFormalized
-  n302["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n303["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n294["R265 · Offshore investment fund property"]:::proven
+  n295["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n296["R87 · The student loan interest credit"]:::proven
+  n297["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n298["R35 · An individual's year, to taxable income and tax"]:::proven
+  n299["R48 · The minimum tax"]:::proven
+  n300["R11 · The principal residence exemption"]:::proven
+  n301["R2 · Cost of the substituted property"]:::proven
+  n302["N1 · Inputs decided by other provisions"]:::notFormalized
+  n303["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n304["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -598,59 +599,60 @@ graph TD
   n165 --> n293
   n197 --> n293
   n292 --> n293
-  n44 --> n294
-  n45 --> n294
-  n57 --> n294
-  n60 --> n294
-  n77 --> n294
-  n78 --> n294
-  n80 --> n294
-  n101 --> n294
-  n102 --> n294
-  n103 --> n294
-  n44 --> n297
-  n45 --> n297
-  n53 --> n297
-  n55 --> n297
-  n56 --> n297
-  n58 --> n297
-  n73 --> n297
-  n74 --> n297
-  n75 --> n297
-  n76 --> n297
-  n81 --> n297
-  n82 --> n297
-  n83 --> n297
-  n84 --> n297
-  n85 --> n297
-  n87 --> n297
-  n88 --> n297
-  n89 --> n297
-  n90 --> n297
-  n91 --> n297
-  n92 --> n297
-  n93 --> n297
-  n94 --> n297
-  n97 --> n297
-  n100 --> n297
-  n295 --> n297
-  n296 --> n297
+  n293 --> n294
+  n44 --> n295
+  n45 --> n295
+  n57 --> n295
+  n60 --> n295
+  n77 --> n295
+  n78 --> n295
+  n80 --> n295
+  n101 --> n295
+  n102 --> n295
+  n103 --> n295
+  n44 --> n298
+  n45 --> n298
+  n53 --> n298
+  n55 --> n298
+  n56 --> n298
+  n58 --> n298
+  n73 --> n298
+  n74 --> n298
+  n75 --> n298
+  n76 --> n298
+  n81 --> n298
+  n82 --> n298
+  n83 --> n298
+  n84 --> n298
+  n85 --> n298
+  n87 --> n298
+  n88 --> n298
+  n89 --> n298
+  n90 --> n298
+  n91 --> n298
+  n92 --> n298
+  n93 --> n298
+  n94 --> n298
+  n97 --> n298
+  n100 --> n298
+  n296 --> n298
   n297 --> n298
-  n44 --> n299
-  n50 --> n299
-  n11 --> n300
-  n1 --> n301
-  n5 --> n301
-  n6 --> n301
-  n8 --> n301
-  n37 --> n301
-  n300 --> n301
-  n38 --> n301
-  n30 --> n302
-  n32 --> n303
-  n34 --> n303
-  n39 --> n303
-  n42 --> n303
+  n298 --> n299
+  n44 --> n300
+  n50 --> n300
+  n11 --> n301
+  n1 --> n302
+  n5 --> n302
+  n6 --> n302
+  n8 --> n302
+  n37 --> n302
+  n301 --> n302
+  n38 --> n302
+  n30 --> n303
+  n32 --> n304
+  n34 --> n304
+  n39 --> n304
+  n42 --> n304
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -961,16 +963,17 @@ graph TD
   n291["R262"]:::proven
   n292["R263"]:::proven
   n293["R264"]:::proven
-  n294["R70"]:::proven
-  n295["R87"]:::proven
-  n296["R94"]:::proven
-  n297["R35"]:::proven
-  n298["R48"]:::proven
-  n299["R11"]:::proven
-  n300["R2"]:::proven
-  n301["N1"]:::notFormalized
-  n302["N2"]:::notFormalized
-  n303["N4"]:::notFormalized
+  n294["R265"]:::proven
+  n295["R70"]:::proven
+  n296["R87"]:::proven
+  n297["R94"]:::proven
+  n298["R35"]:::proven
+  n299["R48"]:::proven
+  n300["R11"]:::proven
+  n301["R2"]:::proven
+  n302["N1"]:::notFormalized
+  n303["N2"]:::notFormalized
+  n304["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1335,68 +1338,69 @@ graph TD
   n165 -.-> n293
   n197 -.-> n293
   n292 -.-> n293
-  n44 --> n294
-  n57 --> n294
-  n45 --> n294
-  n101 --> n294
-  n102 --> n294
-  n103 --> n294
-  n78 --> n294
-  n77 --> n294
-  n80 --> n294
-  n60 -.-> n294
-  n93 --> n297
-  n55 --> n297
-  n94 --> n297
-  n81 --> n297
-  n91 --> n297
-  n84 --> n297
-  n58 --> n297
-  n87 --> n297
-  n97 --> n297
-  n296 --> n297
-  n44 --> n297
-  n73 --> n297
-  n56 --> n297
-  n100 --> n297
-  n92 --> n297
-  n85 --> n297
-  n53 --> n297
-  n45 --> n297
-  n89 --> n297
-  n90 --> n297
-  n295 --> n297
-  n82 --> n297
-  n74 --> n297
-  n83 --> n297
-  n76 --> n297
-  n75 --> n297
-  n88 -.-> n297
+  n293 -.-> n294
+  n44 --> n295
+  n57 --> n295
+  n45 --> n295
+  n101 --> n295
+  n102 --> n295
+  n103 --> n295
+  n78 --> n295
+  n77 --> n295
+  n80 --> n295
+  n60 -.-> n295
+  n93 --> n298
   n55 --> n298
-  n297 --> n298
+  n94 --> n298
   n81 --> n298
   n91 --> n298
   n84 --> n298
   n58 --> n298
   n87 --> n298
+  n97 --> n298
+  n297 --> n298
+  n44 --> n298
   n73 --> n298
-  n45 --> n298
+  n56 --> n298
   n100 --> n298
-  n44 -.-> n299
-  n50 -.-> n299
-  n11 -.-> n300
-  n1 -.-> n301
-  n5 -.-> n301
-  n6 -.-> n301
-  n8 -.-> n301
-  n37 -.-> n301
-  n300 -.-> n301
-  n38 -.-> n301
-  n30 -.-> n302
-  n32 -.-> n303
-  n34 -.-> n303
-  n39 -.-> n303
-  n42 -.-> n303
+  n92 --> n298
+  n85 --> n298
+  n53 --> n298
+  n45 --> n298
+  n89 --> n298
+  n90 --> n298
+  n296 --> n298
+  n82 --> n298
+  n74 --> n298
+  n83 --> n298
+  n76 --> n298
+  n75 --> n298
+  n88 -.-> n298
+  n55 --> n299
+  n298 --> n299
+  n81 --> n299
+  n91 --> n299
+  n84 --> n299
+  n58 --> n299
+  n87 --> n299
+  n73 --> n299
+  n45 --> n299
+  n100 --> n299
+  n44 -.-> n300
+  n50 -.-> n300
+  n11 -.-> n301
+  n1 -.-> n302
+  n5 -.-> n302
+  n6 -.-> n302
+  n8 -.-> n302
+  n37 -.-> n302
+  n301 -.-> n302
+  n38 -.-> n302
+  n30 -.-> n303
+  n32 -.-> n304
+  n34 -.-> n304
+  n39 -.-> n304
+  n42 -.-> n304
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3767,6 +3771,14 @@ A public corporation, or a Canadian resident with openly traded shares (not a mu
 A corporation's zero-emission technology manufacturing profits are its adjusted business income times its share of capital and labour costs in that manufacturing (all of it, if the share is at least 90%). It deducts from its tax 7.5% of the profits taxed at the general rate (the least of those profits, its adjusted business income less any small business amount, and its taxable income less that amount, its investment income and grossed-up foreign tax credits) and, for a CCPC, 4.5% of the rest up to its small business amount, for years beginning 2022 to 2031, the rates falling by a quarter each year to nil for years beginning after 2034. Proven: the profits within adjusted business income, all of it at 90%, the general-rate amount within the profits, the two amounts within the profits together, nothing at the small business rate for a non-CCPC, nothing after the phase-out, and at most 7.5% of the profits.
 
 **Lean:** [`Canteen.ITA.ZeroEmissionManufacturing.Facts.profits`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L43), [`Canteen.ITA.ZeroEmissionManufacturing.rateA`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L49), [`Canteen.ITA.ZeroEmissionManufacturing.rateC`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L53), [`Canteen.ITA.ZeroEmissionManufacturing.Facts.sbd`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L57), [`Canteen.ITA.ZeroEmissionManufacturing.Facts.b`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L59), [`Canteen.ITA.ZeroEmissionManufacturing.Facts.d`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L64), [`Canteen.ITA.ZeroEmissionManufacturing.deduction`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L67), [`Canteen.ITA.ZeroEmissionManufacturing.profits_le`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L73), [`Canteen.ITA.ZeroEmissionManufacturing.ninety`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L85), [`Canteen.ITA.ZeroEmissionManufacturing.b_le`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L104), [`Canteen.ITA.ZeroEmissionManufacturing.split_le`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L106), [`Canteen.ITA.ZeroEmissionManufacturing.non_ccpc`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L114), [`Canteen.ITA.ZeroEmissionManufacturing.expired`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L116), [`Canteen.ITA.ZeroEmissionManufacturing.deduction_le`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L121)
+
+### R265. Offshore investment fund property
+
+**Status:** proven · **Citation:** ITA 94.1(1), (2) "designated cost", (3) · **Uses:** R264
+
+A taxpayer holding an interest in a non-resident entity (not a controlled foreign affiliate or prescribed) that derives its value primarily from portfolio investments, where one of the main reasons was to earn that return with significantly less tax than if earned directly, includes each year the excess of its designated cost at each month end times 1/12 of the prescribed rate plus 2% over its income from the property (other than capital gains). The designated cost includes the amounts so included in earlier years. Proven: the inclusion within the imputed return, nil when the income distributed covers it, nil outside the section and for a controlled foreign affiliate, and earlier inclusions only raising the imputed return.
+
+**Lean:** [`Canteen.ITA.OffshoreInvestmentFunds.Property.applies`](../../Canteen/ITA/S94_1/OffshoreInvestmentFunds.lean#L40), [`Canteen.ITA.OffshoreInvestmentFunds.imputed`](../../Canteen/ITA/S94_1/OffshoreInvestmentFunds.lean#L56), [`Canteen.ITA.OffshoreInvestmentFunds.inclusion`](../../Canteen/ITA/S94_1/OffshoreInvestmentFunds.lean#L60), [`Canteen.ITA.OffshoreInvestmentFunds.run`](../../Canteen/ITA/S94_1/OffshoreInvestmentFunds.lean#L64), [`Canteen.ITA.OffshoreInvestmentFunds.inclusion_le`](../../Canteen/ITA/S94_1/OffshoreInvestmentFunds.lean#L71), [`Canteen.ITA.OffshoreInvestmentFunds.distributed`](../../Canteen/ITA/S94_1/OffshoreInvestmentFunds.lean#L77), [`Canteen.ITA.OffshoreInvestmentFunds.not_applies`](../../Canteen/ITA/S94_1/OffshoreInvestmentFunds.lean#L85), [`Canteen.ITA.OffshoreInvestmentFunds.cfa`](../../Canteen/ITA/S94_1/OffshoreInvestmentFunds.lean#L88), [`Canteen.ITA.OffshoreInvestmentFunds.imputed_mono`](../../Canteen/ITA/S94_1/OffshoreInvestmentFunds.lean#L92)
 
 ### R70. A corporation's year, to taxable income and tax
 

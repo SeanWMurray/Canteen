@@ -250,6 +250,7 @@ import Canteen.ITA.S80.DistressPreferredShares
 import Canteen.ITA.S125_6.JournalismLabourCredit
 import Canteen.ITA.S183_1.DividendSubstitutes
 import Canteen.ITA.S125_2.ZeroEmissionManufacturing
+import Canteen.ITA.S94_1.OffshoreInvestmentFunds
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -615,6 +616,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S125_6.JournalismLabourCredit, "125.6 journalism labour credit"),
    (`Canteen.ITA.S183_1.DividendSubstitutes, "183.1 dividend substitutes"),
    (`Canteen.ITA.S125_2.ZeroEmissionManufacturing, "125.2 zero-emission manufacturing"),
+   (`Canteen.ITA.S94_1.OffshoreInvestmentFunds, "94.1 offshore investment funds"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

@@ -263,6 +263,7 @@ import Canteen.ITA.S80.DistressPreferredShares
 import Canteen.ITA.S125_6.JournalismLabourCredit
 import Canteen.ITA.S183_1.DividendSubstitutes
 import Canteen.ITA.S125_2.ZeroEmissionManufacturing
+import Canteen.ITA.S94_1.OffshoreInvestmentFunds
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3287,6 +3288,21 @@ def blueprint : Blueprint where
             ``ZeroEmissionManufacturing.split_le, ``ZeroEmissionManufacturing.non_ccpc,
             ``ZeroEmissionManufacturing.expired, ``ZeroEmissionManufacturing.deduction_le],
           uses := ["R136", "R168", "R263"] },
+        { id := "R265", kind := .law, title := "Offshore investment fund property", citation := "ITA 94.1(1), (2) \"designated cost\", (3)"
+          statement := "A taxpayer holding an interest in a non-resident entity (not a controlled foreign affiliate or " ++
+            "prescribed) that derives its value primarily from portfolio investments, where one of the main reasons " ++
+            "was to earn that return with significantly less tax than if earned directly, includes each year the " ++
+            "excess of its designated cost at each month end times 1/12 of the prescribed rate plus 2% over its " ++
+            "income from the property (other than capital gains). The designated cost includes the amounts so " ++
+            "included in earlier years. Proven: the inclusion within the imputed return, nil when the income " ++
+            "distributed covers it, nil outside the section and for a controlled foreign affiliate, and earlier " ++
+            "inclusions only raising the imputed return."
+          lean := [``OffshoreInvestmentFunds.Property.applies, ``OffshoreInvestmentFunds.imputed,
+            ``OffshoreInvestmentFunds.inclusion, ``OffshoreInvestmentFunds.run,
+            ``OffshoreInvestmentFunds.inclusion_le, ``OffshoreInvestmentFunds.distributed,
+            ``OffshoreInvestmentFunds.not_applies, ``OffshoreInvestmentFunds.cfa,
+            ``OffshoreInvestmentFunds.imputed_mono],
+          uses := ["R264"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
