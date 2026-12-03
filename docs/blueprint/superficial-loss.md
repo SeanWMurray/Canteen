@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 288 statements:** 269 proven, 16 encoded, 3 not formalized.
+**Status of the 289 statements:** 270 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -288,16 +288,17 @@ graph TD
   n275["R246 · Interest and penalties on a corporation's late tax"]:::proven
   n276["R247 · Foreign property and foreign affiliate reporting"]:::proven
   n277["R248 · Corporate residence"]:::proven
-  n278["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n279["R87 · The student loan interest credit"]:::proven
-  n280["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n281["R35 · An individual's year, to taxable income and tax"]:::proven
-  n282["R48 · The minimum tax"]:::proven
-  n283["R11 · The principal residence exemption"]:::proven
-  n284["R2 · Cost of the substituted property"]:::proven
-  n285["N1 · Inputs decided by other provisions"]:::notFormalized
-  n286["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n287["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n278["R249 · Insurers' policy reserves and the IFRS 17 transition"]:::proven
+  n279["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n280["R87 · The student loan interest credit"]:::proven
+  n281["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n282["R35 · An individual's year, to taxable income and tax"]:::proven
+  n283["R48 · The minimum tax"]:::proven
+  n284["R11 · The principal residence exemption"]:::proven
+  n285["R2 · Cost of the substituted property"]:::proven
+  n286["N1 · Inputs decided by other provisions"]:::notFormalized
+  n287["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n288["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -548,59 +549,59 @@ graph TD
   n195 --> n274
   n249 --> n275
   n245 --> n277
-  n44 --> n278
-  n45 --> n278
-  n57 --> n278
-  n60 --> n278
-  n77 --> n278
-  n78 --> n278
-  n80 --> n278
-  n101 --> n278
-  n102 --> n278
-  n103 --> n278
-  n44 --> n281
-  n45 --> n281
-  n53 --> n281
-  n55 --> n281
-  n56 --> n281
-  n58 --> n281
-  n73 --> n281
-  n74 --> n281
-  n75 --> n281
-  n76 --> n281
-  n81 --> n281
-  n82 --> n281
-  n83 --> n281
-  n84 --> n281
-  n85 --> n281
-  n87 --> n281
-  n88 --> n281
-  n89 --> n281
-  n90 --> n281
-  n91 --> n281
-  n92 --> n281
-  n93 --> n281
-  n94 --> n281
-  n97 --> n281
-  n100 --> n281
-  n279 --> n281
-  n280 --> n281
+  n44 --> n279
+  n45 --> n279
+  n57 --> n279
+  n60 --> n279
+  n77 --> n279
+  n78 --> n279
+  n80 --> n279
+  n101 --> n279
+  n102 --> n279
+  n103 --> n279
+  n44 --> n282
+  n45 --> n282
+  n53 --> n282
+  n55 --> n282
+  n56 --> n282
+  n58 --> n282
+  n73 --> n282
+  n74 --> n282
+  n75 --> n282
+  n76 --> n282
+  n81 --> n282
+  n82 --> n282
+  n83 --> n282
+  n84 --> n282
+  n85 --> n282
+  n87 --> n282
+  n88 --> n282
+  n89 --> n282
+  n90 --> n282
+  n91 --> n282
+  n92 --> n282
+  n93 --> n282
+  n94 --> n282
+  n97 --> n282
+  n100 --> n282
+  n280 --> n282
   n281 --> n282
-  n44 --> n283
-  n50 --> n283
-  n11 --> n284
-  n1 --> n285
-  n5 --> n285
-  n6 --> n285
-  n8 --> n285
-  n37 --> n285
-  n284 --> n285
-  n38 --> n285
-  n30 --> n286
-  n32 --> n287
-  n34 --> n287
-  n39 --> n287
-  n42 --> n287
+  n282 --> n283
+  n44 --> n284
+  n50 --> n284
+  n11 --> n285
+  n1 --> n286
+  n5 --> n286
+  n6 --> n286
+  n8 --> n286
+  n37 --> n286
+  n285 --> n286
+  n38 --> n286
+  n30 --> n287
+  n32 --> n288
+  n34 --> n288
+  n39 --> n288
+  n42 --> n288
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -895,16 +896,17 @@ graph TD
   n275["R246"]:::proven
   n276["R247"]:::proven
   n277["R248"]:::proven
-  n278["R70"]:::proven
-  n279["R87"]:::proven
-  n280["R94"]:::proven
-  n281["R35"]:::proven
-  n282["R48"]:::proven
-  n283["R11"]:::proven
-  n284["R2"]:::proven
-  n285["N1"]:::notFormalized
-  n286["N2"]:::notFormalized
-  n287["N4"]:::notFormalized
+  n278["R249"]:::proven
+  n279["R70"]:::proven
+  n280["R87"]:::proven
+  n281["R94"]:::proven
+  n282["R35"]:::proven
+  n283["R48"]:::proven
+  n284["R11"]:::proven
+  n285["R2"]:::proven
+  n286["N1"]:::notFormalized
+  n287["N2"]:::notFormalized
+  n288["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1235,68 +1237,68 @@ graph TD
   n195 --> n274
   n249 -.-> n275
   n245 -.-> n277
-  n44 --> n278
-  n57 --> n278
-  n45 --> n278
-  n101 --> n278
-  n102 --> n278
-  n103 --> n278
-  n78 --> n278
-  n77 --> n278
-  n80 --> n278
-  n60 -.-> n278
-  n93 --> n281
-  n55 --> n281
-  n94 --> n281
-  n81 --> n281
-  n91 --> n281
-  n84 --> n281
-  n58 --> n281
-  n87 --> n281
-  n97 --> n281
-  n280 --> n281
-  n44 --> n281
-  n73 --> n281
-  n56 --> n281
-  n100 --> n281
-  n92 --> n281
-  n85 --> n281
-  n53 --> n281
-  n45 --> n281
-  n89 --> n281
-  n90 --> n281
-  n279 --> n281
-  n82 --> n281
-  n74 --> n281
-  n83 --> n281
-  n76 --> n281
-  n75 --> n281
-  n88 -.-> n281
+  n44 --> n279
+  n57 --> n279
+  n45 --> n279
+  n101 --> n279
+  n102 --> n279
+  n103 --> n279
+  n78 --> n279
+  n77 --> n279
+  n80 --> n279
+  n60 -.-> n279
+  n93 --> n282
   n55 --> n282
-  n281 --> n282
+  n94 --> n282
   n81 --> n282
   n91 --> n282
   n84 --> n282
   n58 --> n282
   n87 --> n282
+  n97 --> n282
+  n281 --> n282
+  n44 --> n282
   n73 --> n282
-  n45 --> n282
+  n56 --> n282
   n100 --> n282
-  n44 -.-> n283
-  n50 -.-> n283
-  n11 -.-> n284
-  n1 -.-> n285
-  n5 -.-> n285
-  n6 -.-> n285
-  n8 -.-> n285
-  n37 -.-> n285
-  n284 -.-> n285
-  n38 -.-> n285
-  n30 -.-> n286
-  n32 -.-> n287
-  n34 -.-> n287
-  n39 -.-> n287
-  n42 -.-> n287
+  n92 --> n282
+  n85 --> n282
+  n53 --> n282
+  n45 --> n282
+  n89 --> n282
+  n90 --> n282
+  n280 --> n282
+  n82 --> n282
+  n74 --> n282
+  n83 --> n282
+  n76 --> n282
+  n75 --> n282
+  n88 -.-> n282
+  n55 --> n283
+  n282 --> n283
+  n81 --> n283
+  n91 --> n283
+  n84 --> n283
+  n58 --> n283
+  n87 --> n283
+  n73 --> n283
+  n45 --> n283
+  n100 --> n283
+  n44 -.-> n284
+  n50 -.-> n284
+  n11 -.-> n285
+  n1 -.-> n286
+  n5 -.-> n286
+  n6 -.-> n286
+  n8 -.-> n286
+  n37 -.-> n286
+  n285 -.-> n286
+  n38 -.-> n286
+  n30 -.-> n287
+  n32 -.-> n288
+  n34 -.-> n288
+  n39 -.-> n288
+  n42 -.-> n288
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3539,6 +3541,14 @@ A resident taxpayer or a partnership mostly owned by residents, not tax-exempt, 
 A corporation incorporated in Canada after April 26, 1965 is deemed resident; one incorporated here earlier is if it was resident or carried on business here since; others are resident where their central management and control is. Articles of continuance move the place of incorporation from then on. A treaty tie-breaker that makes it resident only in the other country makes it non-resident. Proven: a Canadian corporation is resident however managed, unless a treaty says otherwise; the treaty overrides everything; continued out and managed abroad, it is not resident from the continuance; continued in, it is.
 
 **Lean:** [`Canteen.ITA.CorporateResidence.Corporation`](../../Canteen/ITA/S250/CorporateResidence.lean#L26), [`Canteen.ITA.CorporateResidence.incorporation`](../../Canteen/ITA/S250/CorporateResidence.lean#L43), [`Canteen.ITA.CorporateResidence.deemedResident`](../../Canteen/ITA/S250/CorporateResidence.lean#L47), [`Canteen.ITA.CorporateResidence.resident`](../../Canteen/ITA/S250/CorporateResidence.lean#L52), [`Canteen.ITA.CorporateResidence.emigrates`](../../Canteen/ITA/S250/CorporateResidence.lean#L56), [`Canteen.ITA.CorporateResidence.canadian`](../../Canteen/ITA/S250/CorporateResidence.lean#L61), [`Canteen.ITA.CorporateResidence.treaty`](../../Canteen/ITA/S250/CorporateResidence.lean#L67), [`Canteen.ITA.CorporateResidence.continued_out`](../../Canteen/ITA/S250/CorporateResidence.lean#L71), [`Canteen.ITA.CorporateResidence.continued_in`](../../Canteen/ITA/S250/CorporateResidence.lean#L76)
+
+### R249. Insurers' policy reserves and the IFRS 17 transition
+
+**Status:** proven · **Citation:** ITA 12(1)(e), (e.1); 20(7)(c), (22); 138(3), (4), (12), (16)-(19); 140(1); ITR 1400(1)-(3); 1404
+
+A life insurer deducts a policy reserve up to the positive IFRS 17 amount of Reg. 1404 (remaining coverage and incurred claims less 90% of the contractual service margin, net of reinsurance), and a property and casualty insurer up to that of Reg. 1400 (with 95% of incurred claims and reasonable special reserves); last year's reserve is included, and a negative amount is included and deducted the next year. Policy dividends paid within 12 months are deducted. The transition to IFRS 17 is measured by the base year's reserves recomputed under the new standard, included or deducted in the transition year and reversed over 1,825 days in proportion to each year's days. Proven: a claim never exceeds the maximum and never coexists with a negative amount; reserves only defer (the net inclusions over any run of years are the opening position less the closing one); the reversals never exceed the transition amount.
+
+**Lean:** [`Canteen.ITA.InsuranceReserves.LifeGroups.amount`](../../Canteen/ITA/S138/InsuranceReserves.lean#L50), [`Canteen.ITA.InsuranceReserves.OtherGroups.amount`](../../Canteen/ITA/S138/InsuranceReserves.lean#L69), [`Canteen.ITA.InsuranceReserves.maximum`](../../Canteen/ITA/S138/InsuranceReserves.lean#L74), [`Canteen.ITA.InsuranceReserves.negative`](../../Canteen/ITA/S138/InsuranceReserves.lean#L77), [`Canteen.ITA.InsuranceReserves.Year.claimed`](../../Canteen/ITA/S138/InsuranceReserves.lean#L89), [`Canteen.ITA.InsuranceReserves.Year.position`](../../Canteen/ITA/S138/InsuranceReserves.lean#L91), [`Canteen.ITA.InsuranceReserves.netInclusion`](../../Canteen/ITA/S138/InsuranceReserves.lean#L94), [`Canteen.ITA.InsuranceReserves.inclusions`](../../Canteen/ITA/S138/InsuranceReserves.lean#L99), [`Canteen.ITA.InsuranceReserves.policyDividends`](../../Canteen/ITA/S138/InsuranceReserves.lean#L107), [`Canteen.ITA.InsuranceReserves.Transition.amount`](../../Canteen/ITA/S138/InsuranceReserves.lean#L125), [`Canteen.ITA.InsuranceReserves.daysBefore`](../../Canteen/ITA/S138/InsuranceReserves.lean#L129), [`Canteen.ITA.InsuranceReserves.magnitudes`](../../Canteen/ITA/S138/InsuranceReserves.lean#L133), [`Canteen.ITA.InsuranceReserves.reversals`](../../Canteen/ITA/S138/InsuranceReserves.lean#L138), [`Canteen.ITA.InsuranceReserves.transitionSchedule`](../../Canteen/ITA/S138/InsuranceReserves.lean#L142), [`Canteen.ITA.InsuranceReserves.claimed_le`](../../Canteen/ITA/S138/InsuranceReserves.lean#L150), [`Canteen.ITA.InsuranceReserves.netInclusion_eq`](../../Canteen/ITA/S138/InsuranceReserves.lean#L159), [`Canteen.ITA.InsuranceReserves.telescopes`](../../Canteen/ITA/S138/InsuranceReserves.lean#L162), [`Canteen.ITA.InsuranceReserves.reversed_le`](../../Canteen/ITA/S138/InsuranceReserves.lean#L180)
 
 ### R70. A corporation's year, to taxable income and tax
 

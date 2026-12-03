@@ -247,6 +247,7 @@ import Canteen.ITA.S127.AssistanceRepayments
 import Canteen.ITA.S161.LateTax
 import Canteen.ITA.S233.ForeignReporting
 import Canteen.ITA.S250.CorporateResidence
+import Canteen.ITA.S138.InsuranceReserves
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2952,6 +2953,27 @@ def blueprint : Blueprint where
             ``CorporateResidence.emigrates, ``CorporateResidence.canadian, ``CorporateResidence.treaty,
             ``CorporateResidence.continued_out, ``CorporateResidence.continued_in],
           uses := ["R216"] },
+        { id := "R249", kind := .law, title := "Insurers' policy reserves and the IFRS 17 transition", citation := "ITA 12(1)(e), (e.1); 20(7)(c), (22); 138(3), (4), (12), (16)-(19); 140(1); ITR 1400(1)-(3); 1404"
+          statement := "A life insurer deducts a policy reserve up to the positive IFRS 17 amount of Reg. 1404 (remaining " ++
+            "coverage and incurred claims less 90% of the contractual service margin, net of reinsurance), and a " ++
+            "property and casualty insurer up to that of Reg. 1400 (with 95% of incurred claims and reasonable " ++
+            "special reserves); last year's reserve is included, and a negative amount is included and deducted the " ++
+            "next year. Policy dividends paid within 12 months are deducted. The transition to IFRS 17 is measured by " ++
+            "the base year's reserves recomputed under the new standard, included or deducted in the transition year " ++
+            "and reversed over 1,825 days in proportion to each year's days. Proven: a claim never exceeds the " ++
+            "maximum and never coexists with a negative amount; reserves only defer (the net inclusions over any run " ++
+            "of years are the opening position less the closing one); the reversals never exceed the transition " ++
+            "amount."
+          lean := [``InsuranceReserves.LifeGroups.amount, ``InsuranceReserves.OtherGroups.amount,
+            ``InsuranceReserves.maximum, ``InsuranceReserves.negative, ``InsuranceReserves.Year.claimed,
+            ``InsuranceReserves.Year.position, ``InsuranceReserves.netInclusion,
+            ``InsuranceReserves.inclusions, ``InsuranceReserves.policyDividends,
+            ``InsuranceReserves.Transition.amount, ``InsuranceReserves.daysBefore,
+            ``InsuranceReserves.magnitudes, ``InsuranceReserves.reversals,
+            ``InsuranceReserves.transitionSchedule, ``InsuranceReserves.claimed_le,
+            ``InsuranceReserves.netInclusion_eq, ``InsuranceReserves.telescopes,
+            ``InsuranceReserves.reversed_le],
+          uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

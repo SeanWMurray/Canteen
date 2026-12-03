@@ -245,6 +245,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S161/LateTax.lean`: 161(1), (2), (2.2), 162(1), (2), 163.1, 235, 248(11), and Regulation 4301, interest and penalties on a corporation's late tax
 - `S233/ForeignReporting.lean`: 162(7), (10), (10.1), (10.2), 233.3 and 233.4, foreign property and foreign affiliate reporting and the penalties for not filing
 - `S250/CorporateResidence.lean`: 250(4), (5) and (5.1), where a corporation is resident
+- `S138/InsuranceReserves.lean`: 12(1)(e), (e.1), 20(7)(c), (22), 138(3), (4), (12), (16) to (19), 140(1), and Regulations 1400 and 1404, insurers' policy reserves and the IFRS 17 transition
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
