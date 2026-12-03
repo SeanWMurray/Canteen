@@ -249,6 +249,7 @@ import Canteen.ITA.S20.DebtTransfers
 import Canteen.ITA.S13.LeasedPropertyAcquisitions
 import Canteen.ITA.S157.CorporateInstalments
 import Canteen.ITA.Reg5900.SurplusOrdering
+import Canteen.ITA.S227.SourceDeductions
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -543,3 +544,4 @@ import Canteen.Tests.DebtTransfers
 import Canteen.Tests.LeasedPropertyAcquisitions
 import Canteen.Tests.CorporateInstalments
 import Canteen.Tests.SurplusOrdering
+import Canteen.Tests.SourceDeductions

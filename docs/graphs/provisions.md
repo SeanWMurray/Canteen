@@ -235,8 +235,9 @@ flowchart BT
   v226["13(5)-(5.4) reclassification and leased property"]:::prov
   v227["157, 161(4.1) corporate instalments"]:::prov
   v228["ITR 5900, 5901 surplus ordering"]:::prov
-  v229["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v230["50(2) bad personal-use debts"]:::prov
+  v229["227(8), (9), 227.1 source deductions and directors"]:::prov
+  v230["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v231["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -356,13 +357,13 @@ flowchart BT
   v184 --> v189
   v81 --> v204
   v81 --> v205
-  v19 --> v229
-  v20 --> v229
-  v32 --> v229
-  v80 --> v229
-  v71 --> v229
-  v81 --> v229
-  v73 --> v229
-  v35 --> v229
+  v19 --> v230
+  v20 --> v230
+  v32 --> v230
+  v80 --> v230
+  v71 --> v230
+  v81 --> v230
+  v73 --> v230
+  v35 --> v230
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

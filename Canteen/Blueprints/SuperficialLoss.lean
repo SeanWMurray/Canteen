@@ -220,6 +220,7 @@ import Canteen.ITA.S20.DebtTransfers
 import Canteen.ITA.S13.LeasedPropertyAcquisitions
 import Canteen.ITA.S157.CorporateInstalments
 import Canteen.ITA.Reg5900.SurplusOrdering
+import Canteen.ITA.S227.SourceDeductions
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2530,6 +2531,18 @@ def blueprint : Blueprint where
           lean := [``SurplusOrdering.offset, ``SurplusOrdering.parts, ``SurplusOrdering.electPreAcquisition,
             ``SurplusOrdering.latePaid, ``SurplusOrdering.share, ``SurplusOrdering.parts_total, ``SurplusOrdering.exempt_le,
             ``SurplusOrdering.all_exempt, ``SurplusOrdering.elect_all_pre], uses := ["R173"] },
+        { id := "R222", kind := .law, title := "Failing to withhold or remit, and directors' liability", citation := "ITA 227(8), (9); 227.1"
+          statement := "Failing to withhold costs 10% (20% for a repeated knowing failure); remitting late costs 3%, 5%, 7% " ++
+            "or 10% by days late (20% repeated and knowing); and the directors at the time are liable with the corporation " ++
+            "for the unremitted amounts, but only after the Crown's execution against it fails or its claim is proved in a " ++
+            "dissolution or bankruptcy within six months, never for a duly diligent director, never more than two years " ++
+            "after resignation, and with contribution among them. Proven: late remittance penalties never exceed 20%, a " ++
+            "duly diligent director is never liable, nothing is recoverable until the corporation is pursued, and a " ++
+            "director's liability never exceeds the corporation's."
+          lean := [``SourceDeductions.failureToWithhold, ``SourceDeductions.Remittance.rate, ``SourceDeductions.failureToRemit,
+            ``SourceDeductions.withinTwoYears, ``SourceDeductions.Pursuit.recoverable, ``SourceDeductions.Claim.liability,
+            ``SourceDeductions.contribution, ``SourceDeductions.rate_le, ``SourceDeductions.remit_le,
+            ``SourceDeductions.diligent, ``SourceDeductions.first_the_corporation, ``SourceDeductions.liability_le] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

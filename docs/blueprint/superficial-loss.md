@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 261 statements:** 242 proven, 16 encoded, 3 not formalized.
+**Status of the 262 statements:** 243 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -261,16 +261,17 @@ graph TD
   n248["R219 · Reclassification, and acquisitions and dispositions of leased property"]:::proven
   n249["R220 · Corporate instalments"]:::proven
   n250["R221 · The surplus a foreign affiliate's dividend is paid from"]:::proven
-  n251["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n252["R87 · The student loan interest credit"]:::proven
-  n253["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n254["R35 · An individual's year, to taxable income and tax"]:::proven
-  n255["R48 · The minimum tax"]:::proven
-  n256["R11 · The principal residence exemption"]:::proven
-  n257["R2 · Cost of the substituted property"]:::proven
-  n258["N1 · Inputs decided by other provisions"]:::notFormalized
-  n259["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n260["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n251["R222 · Failing to withhold or remit, and directors' liability"]:::proven
+  n252["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n253["R87 · The student loan interest credit"]:::proven
+  n254["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n255["R35 · An individual's year, to taxable income and tax"]:::proven
+  n256["R48 · The minimum tax"]:::proven
+  n257["R11 · The principal residence exemption"]:::proven
+  n258["R2 · Cost of the substituted property"]:::proven
+  n259["N1 · Inputs decided by other provisions"]:::notFormalized
+  n260["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n261["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -500,59 +501,59 @@ graph TD
   n125 --> n248
   n165 --> n249
   n202 --> n250
-  n44 --> n251
-  n45 --> n251
-  n57 --> n251
-  n60 --> n251
-  n77 --> n251
-  n78 --> n251
-  n80 --> n251
-  n101 --> n251
-  n102 --> n251
-  n103 --> n251
-  n44 --> n254
-  n45 --> n254
-  n53 --> n254
-  n55 --> n254
-  n56 --> n254
-  n58 --> n254
-  n73 --> n254
-  n74 --> n254
-  n75 --> n254
-  n76 --> n254
-  n81 --> n254
-  n82 --> n254
-  n83 --> n254
-  n84 --> n254
-  n85 --> n254
-  n87 --> n254
-  n88 --> n254
-  n89 --> n254
-  n90 --> n254
-  n91 --> n254
-  n92 --> n254
-  n93 --> n254
-  n94 --> n254
-  n97 --> n254
-  n100 --> n254
-  n252 --> n254
-  n253 --> n254
+  n44 --> n252
+  n45 --> n252
+  n57 --> n252
+  n60 --> n252
+  n77 --> n252
+  n78 --> n252
+  n80 --> n252
+  n101 --> n252
+  n102 --> n252
+  n103 --> n252
+  n44 --> n255
+  n45 --> n255
+  n53 --> n255
+  n55 --> n255
+  n56 --> n255
+  n58 --> n255
+  n73 --> n255
+  n74 --> n255
+  n75 --> n255
+  n76 --> n255
+  n81 --> n255
+  n82 --> n255
+  n83 --> n255
+  n84 --> n255
+  n85 --> n255
+  n87 --> n255
+  n88 --> n255
+  n89 --> n255
+  n90 --> n255
+  n91 --> n255
+  n92 --> n255
+  n93 --> n255
+  n94 --> n255
+  n97 --> n255
+  n100 --> n255
+  n253 --> n255
   n254 --> n255
-  n44 --> n256
-  n50 --> n256
-  n11 --> n257
-  n1 --> n258
-  n5 --> n258
-  n6 --> n258
-  n8 --> n258
-  n37 --> n258
-  n257 --> n258
-  n38 --> n258
-  n30 --> n259
-  n32 --> n260
-  n34 --> n260
-  n39 --> n260
-  n42 --> n260
+  n255 --> n256
+  n44 --> n257
+  n50 --> n257
+  n11 --> n258
+  n1 --> n259
+  n5 --> n259
+  n6 --> n259
+  n8 --> n259
+  n37 --> n259
+  n258 --> n259
+  n38 --> n259
+  n30 --> n260
+  n32 --> n261
+  n34 --> n261
+  n39 --> n261
+  n42 --> n261
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -820,16 +821,17 @@ graph TD
   n248["R219"]:::proven
   n249["R220"]:::proven
   n250["R221"]:::proven
-  n251["R70"]:::proven
-  n252["R87"]:::proven
-  n253["R94"]:::proven
-  n254["R35"]:::proven
-  n255["R48"]:::proven
-  n256["R11"]:::proven
-  n257["R2"]:::proven
-  n258["N1"]:::notFormalized
-  n259["N2"]:::notFormalized
-  n260["N4"]:::notFormalized
+  n251["R222"]:::proven
+  n252["R70"]:::proven
+  n253["R87"]:::proven
+  n254["R94"]:::proven
+  n255["R35"]:::proven
+  n256["R48"]:::proven
+  n257["R11"]:::proven
+  n258["R2"]:::proven
+  n259["N1"]:::notFormalized
+  n260["N2"]:::notFormalized
+  n261["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1139,68 +1141,68 @@ graph TD
   n125 -.-> n248
   n165 -.-> n249
   n202 -.-> n250
-  n44 --> n251
-  n57 --> n251
-  n45 --> n251
-  n101 --> n251
-  n102 --> n251
-  n103 --> n251
-  n78 --> n251
-  n77 --> n251
-  n80 --> n251
-  n60 -.-> n251
-  n93 --> n254
-  n55 --> n254
-  n94 --> n254
-  n81 --> n254
-  n91 --> n254
-  n84 --> n254
-  n58 --> n254
-  n87 --> n254
-  n97 --> n254
-  n253 --> n254
-  n44 --> n254
-  n73 --> n254
-  n56 --> n254
-  n100 --> n254
-  n92 --> n254
-  n85 --> n254
-  n53 --> n254
-  n45 --> n254
-  n89 --> n254
-  n90 --> n254
-  n252 --> n254
-  n82 --> n254
-  n74 --> n254
-  n83 --> n254
-  n76 --> n254
-  n75 --> n254
-  n88 -.-> n254
+  n44 --> n252
+  n57 --> n252
+  n45 --> n252
+  n101 --> n252
+  n102 --> n252
+  n103 --> n252
+  n78 --> n252
+  n77 --> n252
+  n80 --> n252
+  n60 -.-> n252
+  n93 --> n255
   n55 --> n255
-  n254 --> n255
+  n94 --> n255
   n81 --> n255
   n91 --> n255
   n84 --> n255
   n58 --> n255
   n87 --> n255
+  n97 --> n255
+  n254 --> n255
+  n44 --> n255
   n73 --> n255
-  n45 --> n255
+  n56 --> n255
   n100 --> n255
-  n44 -.-> n256
-  n50 -.-> n256
-  n11 -.-> n257
-  n1 -.-> n258
-  n5 -.-> n258
-  n6 -.-> n258
-  n8 -.-> n258
-  n37 -.-> n258
-  n257 -.-> n258
-  n38 -.-> n258
-  n30 -.-> n259
-  n32 -.-> n260
-  n34 -.-> n260
-  n39 -.-> n260
-  n42 -.-> n260
+  n92 --> n255
+  n85 --> n255
+  n53 --> n255
+  n45 --> n255
+  n89 --> n255
+  n90 --> n255
+  n253 --> n255
+  n82 --> n255
+  n74 --> n255
+  n83 --> n255
+  n76 --> n255
+  n75 --> n255
+  n88 -.-> n255
+  n55 --> n256
+  n255 --> n256
+  n81 --> n256
+  n91 --> n256
+  n84 --> n256
+  n58 --> n256
+  n87 --> n256
+  n73 --> n256
+  n45 --> n256
+  n100 --> n256
+  n44 -.-> n257
+  n50 -.-> n257
+  n11 -.-> n258
+  n1 -.-> n259
+  n5 -.-> n259
+  n6 -.-> n259
+  n8 -.-> n259
+  n37 -.-> n259
+  n258 -.-> n259
+  n38 -.-> n259
+  n30 -.-> n260
+  n32 -.-> n261
+  n34 -.-> n261
+  n39 -.-> n261
+  n42 -.-> n261
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3227,6 +3229,14 @@ A corporation pays monthly instalments on its estimated tax, its first instalmen
 A foreign affiliate's dividend comes first from exempt surplus (net of hybrid and taxable deficits), then hybrid surplus, then taxable surplus (each net of the other deficits as the regulation directs), then pre-acquisition surplus; the corporation may elect taxable before hybrid, or the whole dividend from pre-acquisition surplus; a dividend paid more than 90 days into the year has its pre-acquisition portion redetermined at the year end; and each shareholder takes its proportion. Proven: the parts always add up to the dividend, never more comes from exempt surplus than there is, ample exempt surplus with no deficits covers it all, and the election leaves nothing from the surpluses.
 
 **Lean:** [`Canteen.ITA.SurplusOrdering.offset`](../../Canteen/ITA/Reg5900/SurplusOrdering.lean#L46), [`Canteen.ITA.SurplusOrdering.parts`](../../Canteen/ITA/Reg5900/SurplusOrdering.lean#L54), [`Canteen.ITA.SurplusOrdering.electPreAcquisition`](../../Canteen/ITA/Reg5900/SurplusOrdering.lean#L76), [`Canteen.ITA.SurplusOrdering.latePaid`](../../Canteen/ITA/Reg5900/SurplusOrdering.lean#L79), [`Canteen.ITA.SurplusOrdering.share`](../../Canteen/ITA/Reg5900/SurplusOrdering.lean#L87), [`Canteen.ITA.SurplusOrdering.parts_total`](../../Canteen/ITA/Reg5900/SurplusOrdering.lean#L106), [`Canteen.ITA.SurplusOrdering.exempt_le`](../../Canteen/ITA/Reg5900/SurplusOrdering.lean#L113), [`Canteen.ITA.SurplusOrdering.all_exempt`](../../Canteen/ITA/Reg5900/SurplusOrdering.lean#L117), [`Canteen.ITA.SurplusOrdering.elect_all_pre`](../../Canteen/ITA/Reg5900/SurplusOrdering.lean#L127)
+
+### R222. Failing to withhold or remit, and directors' liability
+
+**Status:** proven · **Citation:** ITA 227(8), (9); 227.1
+
+Failing to withhold costs 10% (20% for a repeated knowing failure); remitting late costs 3%, 5%, 7% or 10% by days late (20% repeated and knowing); and the directors at the time are liable with the corporation for the unremitted amounts, but only after the Crown's execution against it fails or its claim is proved in a dissolution or bankruptcy within six months, never for a duly diligent director, never more than two years after resignation, and with contribution among them. Proven: late remittance penalties never exceed 20%, a duly diligent director is never liable, nothing is recoverable until the corporation is pursued, and a director's liability never exceeds the corporation's.
+
+**Lean:** [`Canteen.ITA.SourceDeductions.failureToWithhold`](../../Canteen/ITA/S227/SourceDeductions.lean#L30), [`Canteen.ITA.SourceDeductions.Remittance.rate`](../../Canteen/ITA/S227/SourceDeductions.lean#L42), [`Canteen.ITA.SourceDeductions.failureToRemit`](../../Canteen/ITA/S227/SourceDeductions.lean#L48), [`Canteen.ITA.SourceDeductions.withinTwoYears`](../../Canteen/ITA/S227/SourceDeductions.lean#L78), [`Canteen.ITA.SourceDeductions.Pursuit.recoverable`](../../Canteen/ITA/S227/SourceDeductions.lean#L89), [`Canteen.ITA.SourceDeductions.Claim.liability`](../../Canteen/ITA/S227/SourceDeductions.lean#L97), [`Canteen.ITA.SourceDeductions.contribution`](../../Canteen/ITA/S227/SourceDeductions.lean#L101), [`Canteen.ITA.SourceDeductions.rate_le`](../../Canteen/ITA/S227/SourceDeductions.lean#L113), [`Canteen.ITA.SourceDeductions.remit_le`](../../Canteen/ITA/S227/SourceDeductions.lean#L118), [`Canteen.ITA.SourceDeductions.diligent`](../../Canteen/ITA/S227/SourceDeductions.lean#L126), [`Canteen.ITA.SourceDeductions.first_the_corporation`](../../Canteen/ITA/S227/SourceDeductions.lean#L130), [`Canteen.ITA.SourceDeductions.liability_le`](../../Canteen/ITA/S227/SourceDeductions.lean#L136)
 
 ### R70. A corporation's year, to taxable income and tax
 
