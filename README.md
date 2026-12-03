@@ -322,6 +322,7 @@ Canteen/
     S131/MutualFundCorporations.lean131: mutual fund corporations
     S260/SecuritiesLending.lean   260: securities lending arrangements
     S88/WindingUpLosses.lean      88(1.1), (1.2): a subsidiary's losses on winding-up
+    S18/LandAndSoftCosts.lean     18(2)-(3.3): land carrying costs and soft costs
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

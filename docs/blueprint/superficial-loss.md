@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 296 statements:** 277 proven, 16 encoded, 3 not formalized.
+**Status of the 297 statements:** 278 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -296,16 +296,17 @@ graph TD
   n283["R254 · Mutual fund corporations"]:::proven
   n284["R255 · Securities lending arrangements"]:::proven
   n285["R256 · A subsidiary's losses on its winding-up"]:::proven
-  n286["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n287["R87 · The student loan interest credit"]:::proven
-  n288["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n289["R35 · An individual's year, to taxable income and tax"]:::proven
-  n290["R48 · The minimum tax"]:::proven
-  n291["R11 · The principal residence exemption"]:::proven
-  n292["R2 · Cost of the substituted property"]:::proven
-  n293["N1 · Inputs decided by other provisions"]:::notFormalized
-  n294["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n295["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n286["R257 · Carrying costs of land and soft costs of construction"]:::proven
+  n287["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n288["R87 · The student loan interest credit"]:::proven
+  n289["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n290["R35 · An individual's year, to taxable income and tax"]:::proven
+  n291["R48 · The minimum tax"]:::proven
+  n292["R11 · The principal residence exemption"]:::proven
+  n293["R2 · Cost of the substituted property"]:::proven
+  n294["N1 · Inputs decided by other provisions"]:::notFormalized
+  n295["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n296["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -571,59 +572,62 @@ graph TD
   n138 --> n285
   n219 --> n285
   n284 --> n285
-  n44 --> n286
-  n45 --> n286
-  n57 --> n286
-  n60 --> n286
-  n77 --> n286
-  n78 --> n286
-  n80 --> n286
-  n101 --> n286
-  n102 --> n286
-  n103 --> n286
-  n44 --> n289
-  n45 --> n289
-  n53 --> n289
-  n55 --> n289
-  n56 --> n289
-  n58 --> n289
-  n73 --> n289
-  n74 --> n289
-  n75 --> n289
-  n76 --> n289
-  n81 --> n289
-  n82 --> n289
-  n83 --> n289
-  n84 --> n289
-  n85 --> n289
-  n87 --> n289
-  n88 --> n289
-  n89 --> n289
-  n90 --> n289
-  n91 --> n289
-  n92 --> n289
-  n93 --> n289
-  n94 --> n289
-  n97 --> n289
-  n100 --> n289
-  n287 --> n289
-  n288 --> n289
+  n81 --> n286
+  n177 --> n286
+  n285 --> n286
+  n44 --> n287
+  n45 --> n287
+  n57 --> n287
+  n60 --> n287
+  n77 --> n287
+  n78 --> n287
+  n80 --> n287
+  n101 --> n287
+  n102 --> n287
+  n103 --> n287
+  n44 --> n290
+  n45 --> n290
+  n53 --> n290
+  n55 --> n290
+  n56 --> n290
+  n58 --> n290
+  n73 --> n290
+  n74 --> n290
+  n75 --> n290
+  n76 --> n290
+  n81 --> n290
+  n82 --> n290
+  n83 --> n290
+  n84 --> n290
+  n85 --> n290
+  n87 --> n290
+  n88 --> n290
+  n89 --> n290
+  n90 --> n290
+  n91 --> n290
+  n92 --> n290
+  n93 --> n290
+  n94 --> n290
+  n97 --> n290
+  n100 --> n290
+  n288 --> n290
   n289 --> n290
-  n44 --> n291
-  n50 --> n291
-  n11 --> n292
-  n1 --> n293
-  n5 --> n293
-  n6 --> n293
-  n8 --> n293
-  n37 --> n293
-  n292 --> n293
-  n38 --> n293
-  n30 --> n294
-  n32 --> n295
-  n34 --> n295
-  n39 --> n295
-  n42 --> n295
+  n290 --> n291
+  n44 --> n292
+  n50 --> n292
+  n11 --> n293
+  n1 --> n294
+  n5 --> n294
+  n6 --> n294
+  n8 --> n294
+  n37 --> n294
+  n293 --> n294
+  n38 --> n294
+  n30 --> n295
+  n32 --> n296
+  n34 --> n296
+  n39 --> n296
+  n42 --> n296
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -926,16 +930,17 @@ graph TD
   n283["R254"]:::proven
   n284["R255"]:::proven
   n285["R256"]:::proven
-  n286["R70"]:::proven
-  n287["R87"]:::proven
-  n288["R94"]:::proven
-  n289["R35"]:::proven
-  n290["R48"]:::proven
-  n291["R11"]:::proven
-  n292["R2"]:::proven
-  n293["N1"]:::notFormalized
-  n294["N2"]:::notFormalized
-  n295["N4"]:::notFormalized
+  n286["R257"]:::proven
+  n287["R70"]:::proven
+  n288["R87"]:::proven
+  n289["R94"]:::proven
+  n290["R35"]:::proven
+  n291["R48"]:::proven
+  n292["R11"]:::proven
+  n293["R2"]:::proven
+  n294["N1"]:::notFormalized
+  n295["N2"]:::notFormalized
+  n296["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1281,68 +1286,71 @@ graph TD
   n138 -.-> n285
   n219 -.-> n285
   n284 -.-> n285
-  n44 --> n286
-  n57 --> n286
-  n45 --> n286
-  n101 --> n286
-  n102 --> n286
-  n103 --> n286
-  n78 --> n286
-  n77 --> n286
-  n80 --> n286
-  n60 -.-> n286
-  n93 --> n289
-  n55 --> n289
-  n94 --> n289
-  n81 --> n289
-  n91 --> n289
-  n84 --> n289
-  n58 --> n289
-  n87 --> n289
-  n97 --> n289
-  n288 --> n289
-  n44 --> n289
-  n73 --> n289
-  n56 --> n289
-  n100 --> n289
-  n92 --> n289
-  n85 --> n289
-  n53 --> n289
-  n45 --> n289
-  n89 --> n289
-  n90 --> n289
-  n287 --> n289
-  n82 --> n289
-  n74 --> n289
-  n83 --> n289
-  n76 --> n289
-  n75 --> n289
-  n88 -.-> n289
+  n81 -.-> n286
+  n177 -.-> n286
+  n285 -.-> n286
+  n44 --> n287
+  n57 --> n287
+  n45 --> n287
+  n101 --> n287
+  n102 --> n287
+  n103 --> n287
+  n78 --> n287
+  n77 --> n287
+  n80 --> n287
+  n60 -.-> n287
+  n93 --> n290
   n55 --> n290
-  n289 --> n290
+  n94 --> n290
   n81 --> n290
   n91 --> n290
   n84 --> n290
   n58 --> n290
   n87 --> n290
+  n97 --> n290
+  n289 --> n290
+  n44 --> n290
   n73 --> n290
-  n45 --> n290
+  n56 --> n290
   n100 --> n290
-  n44 -.-> n291
-  n50 -.-> n291
-  n11 -.-> n292
-  n1 -.-> n293
-  n5 -.-> n293
-  n6 -.-> n293
-  n8 -.-> n293
-  n37 -.-> n293
-  n292 -.-> n293
-  n38 -.-> n293
-  n30 -.-> n294
-  n32 -.-> n295
-  n34 -.-> n295
-  n39 -.-> n295
-  n42 -.-> n295
+  n92 --> n290
+  n85 --> n290
+  n53 --> n290
+  n45 --> n290
+  n89 --> n290
+  n90 --> n290
+  n288 --> n290
+  n82 --> n290
+  n74 --> n290
+  n83 --> n290
+  n76 --> n290
+  n75 --> n290
+  n88 -.-> n290
+  n55 --> n291
+  n290 --> n291
+  n81 --> n291
+  n91 --> n291
+  n84 --> n291
+  n58 --> n291
+  n87 --> n291
+  n73 --> n291
+  n45 --> n291
+  n100 --> n291
+  n44 -.-> n292
+  n50 -.-> n292
+  n11 -.-> n293
+  n1 -.-> n294
+  n5 -.-> n294
+  n6 -.-> n294
+  n8 -.-> n294
+  n37 -.-> n294
+  n293 -.-> n294
+  n38 -.-> n294
+  n30 -.-> n295
+  n32 -.-> n296
+  n34 -.-> n296
+  n39 -.-> n296
+  n42 -.-> n296
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3649,6 +3657,14 @@ Lending a qualified security (a listed share, public or government debt, an opti
 When a Canadian subsidiary is wound up into a Canadian parent owning at least 90% of each class (the rest at arm's length), its unused losses that it could still have deducted become the parent's, from the same business or source, for the parent's year in which the subsidiary's loss year ended, never deductible in a parent year that began before the winding-up began; the parent may elect to treat a loss for a year that began after it as its loss for the year before. After an acquisition of control of the parent (after the winding-up began) or the subsidiary, earlier business and farm losses and business interest expense are deductible only against income from that business carried on for profit, and other non-capital and net capital losses not at all. Proven: none without a qualifying winding-up, never more than what passes, never in the year the loss belongs to, the streaming limit, other-source and net capital losses lost, and the election never making a loss later.
 
 **Lean:** [`Canteen.ITA.WindingUpLosses.Kind.forward`](../../Canteen/ITA/S88/WindingUpLosses.lean#L44), [`Canteen.ITA.WindingUpLosses.Kind.back`](../../Canteen/ITA/S88/WindingUpLosses.lean#L49), [`Canteen.ITA.WindingUpLosses.Kind.streamed`](../../Canteen/ITA/S88/WindingUpLosses.lean#L53), [`Canteen.ITA.WindingUpLosses.Kind.unrestricted`](../../Canteen/ITA/S88/WindingUpLosses.lean#L58), [`Canteen.ITA.WindingUpLosses.WindUp.qualifies`](../../Canteen/ITA/S88/WindingUpLosses.lean#L89), [`Canteen.ITA.WindingUpLosses.yearIndex`](../../Canteen/ITA/S88/WindingUpLosses.lean#L92), [`Canteen.ITA.WindingUpLosses.WindUp.beganAfter`](../../Canteen/ITA/S88/WindingUpLosses.lean#L95), [`Canteen.ITA.WindingUpLosses.WindUp.lossYear`](../../Canteen/ITA/S88/WindingUpLosses.lean#L101), [`Canteen.ITA.WindingUpLosses.Loss.carried`](../../Canteen/ITA/S88/WindingUpLosses.lean#L106), [`Canteen.ITA.WindingUpLosses.WindUp.inPeriod`](../../Canteen/ITA/S88/WindingUpLosses.lean#L109), [`Canteen.ITA.WindingUpLosses.WindUp.restricted`](../../Canteen/ITA/S88/WindingUpLosses.lean#L126), [`Canteen.ITA.WindingUpLosses.WindUp.deductible`](../../Canteen/ITA/S88/WindingUpLosses.lean#L132), [`Canteen.ITA.WindingUpLosses.nonqualifying`](../../Canteen/ITA/S88/WindingUpLosses.lean#L141), [`Canteen.ITA.WindingUpLosses.le_carried`](../../Canteen/ITA/S88/WindingUpLosses.lean#L144), [`Canteen.ITA.WindingUpLosses.not_own_year`](../../Canteen/ITA/S88/WindingUpLosses.lean#L154), [`Canteen.ITA.WindingUpLosses.streamed_le_income`](../../Canteen/ITA/S88/WindingUpLosses.lean#L167), [`Canteen.ITA.WindingUpLosses.lost`](../../Canteen/ITA/S88/WindingUpLosses.lean#L181), [`Canteen.ITA.WindingUpLosses.election_earlier`](../../Canteen/ITA/S88/WindingUpLosses.lean#L190)
+
+### R257. Carrying costs of land and soft costs of construction
+
+**Status:** proven · **Citation:** ITA 18(2), (2.2)-(2.5), (3) "interest on debt relating to the acquisition of land", "land", (3.1)-(3.3); 10(1.1); 53(1)(h) · **Uses:** R49, R148, R256
+
+Interest on debt to acquire land and property taxes on it are deductible only up to the land's net revenue plus, for a real estate corporation, its base level deduction (prescribed-rate interest on $1 million, shared by agreement among associated corporations and prorated for a year under 51 weeks), unless the land is used in a business other than resale or development or held to earn income from it; the rest is added to the land's inventory cost or adjusted cost base. Land excludes buildings and the land under and around them, except paid parking. Costs attributable to the period of construction, renovation or alteration of a building (and to owning the land under it and its yard), other than capital cost allowance, landscaping and similar amounts, are added to the building's cost; the period ends on completion or substantial use, whichever is first. Proven: the deduction within the costs, deductions and capitalized amounts summing to the costs, exempt uses fully deductible, the limit otherwise, no base level deduction outside real estate or for an associated corporation without an allocation, never more than a full year's interest on $1 million, the period ending by both dates, nothing added after completion, and each outlay either deducted or capitalized.
+
+**Lean:** [`Canteen.ITA.LandAndSoftCosts.Site.isLand`](../../Canteen/ITA/S18/LandAndSoftCosts.lean#L45), [`Canteen.ITA.LandAndSoftCosts.Land.carrying`](../../Canteen/ITA/S18/LandAndSoftCosts.lean#L63), [`Canteen.ITA.LandAndSoftCosts.Land.netRevenue`](../../Canteen/ITA/S18/LandAndSoftCosts.lean#L65), [`Canteen.ITA.LandAndSoftCosts.Land.deduction`](../../Canteen/ITA/S18/LandAndSoftCosts.lean#L67), [`Canteen.ITA.LandAndSoftCosts.Land.capitalized`](../../Canteen/ITA/S18/LandAndSoftCosts.lean#L71), [`Canteen.ITA.LandAndSoftCosts.baseLevel`](../../Canteen/ITA/S18/LandAndSoftCosts.lean#L74), [`Canteen.ITA.LandAndSoftCosts.allocationValid`](../../Canteen/ITA/S18/LandAndSoftCosts.lean#L82), [`Canteen.ITA.LandAndSoftCosts.Construction.completion`](../../Canteen/ITA/S18/LandAndSoftCosts.lean#L93), [`Canteen.ITA.LandAndSoftCosts.Outlay.capitalized`](../../Canteen/ITA/S18/LandAndSoftCosts.lean#L107), [`Canteen.ITA.LandAndSoftCosts.addedToBuilding`](../../Canteen/ITA/S18/LandAndSoftCosts.lean#L111), [`Canteen.ITA.LandAndSoftCosts.deductibleOutlays`](../../Canteen/ITA/S18/LandAndSoftCosts.lean#L113), [`Canteen.ITA.LandAndSoftCosts.deduction_le`](../../Canteen/ITA/S18/LandAndSoftCosts.lean#L119), [`Canteen.ITA.LandAndSoftCosts.conserved`](../../Canteen/ITA/S18/LandAndSoftCosts.lean#L125), [`Canteen.ITA.LandAndSoftCosts.exempt`](../../Canteen/ITA/S18/LandAndSoftCosts.lean#L129), [`Canteen.ITA.LandAndSoftCosts.limited`](../../Canteen/ITA/S18/LandAndSoftCosts.lean#L134), [`Canteen.ITA.LandAndSoftCosts.base_nil`](../../Canteen/ITA/S18/LandAndSoftCosts.lean#L140), [`Canteen.ITA.LandAndSoftCosts.associated_nil`](../../Canteen/ITA/S18/LandAndSoftCosts.lean#L142), [`Canteen.ITA.LandAndSoftCosts.base_le`](../../Canteen/ITA/S18/LandAndSoftCosts.lean#L148), [`Canteen.ITA.LandAndSoftCosts.completion_le`](../../Canteen/ITA/S18/LandAndSoftCosts.lean#L161), [`Canteen.ITA.LandAndSoftCosts.after_completion`](../../Canteen/ITA/S18/LandAndSoftCosts.lean#L165), [`Canteen.ITA.LandAndSoftCosts.soft_conserved`](../../Canteen/ITA/S18/LandAndSoftCosts.lean#L176)
 
 ### R70. A corporation's year, to taxable income and tax
 

@@ -255,6 +255,7 @@ import Canteen.ITA.S219.InsurerBranchTax
 import Canteen.ITA.S131.MutualFundCorporations
 import Canteen.ITA.S260.SecuritiesLending
 import Canteen.ITA.S88.WindingUpLosses
+import Canteen.ITA.S18.LandAndSoftCosts
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3124,6 +3125,31 @@ def blueprint : Blueprint where
             ``WindingUpLosses.nonqualifying, ``WindingUpLosses.le_carried, ``WindingUpLosses.not_own_year,
             ``WindingUpLosses.streamed_le_income, ``WindingUpLosses.lost, ``WindingUpLosses.election_earlier],
           uses := ["R71", "R109", "R190", "R255"] },
+        { id := "R257", kind := .law, title := "Carrying costs of land and soft costs of construction", citation := "ITA 18(2), (2.2)-(2.5), (3) \"interest on debt relating to the acquisition of land\", \"land\", (3.1)-(3.3); 10(1.1); 53(1)(h)"
+          statement := "Interest on debt to acquire land and property taxes on it are deductible only up to the land's net " ++
+            "revenue plus, for a real estate corporation, its base level deduction (prescribed-rate interest on $1 " ++
+            "million, shared by agreement among associated corporations and prorated for a year under 51 weeks), " ++
+            "unless the land is used in a business other than resale or development or held to earn income from it; " ++
+            "the rest is added to the land's inventory cost or adjusted cost base. Land excludes buildings and the " ++
+            "land under and around them, except paid parking. Costs attributable to the period of construction, " ++
+            "renovation or alteration of a building (and to owning the land under it and its yard), other than " ++
+            "capital cost allowance, landscaping and similar amounts, are added to the building's cost; the period " ++
+            "ends on completion or substantial use, whichever is first. Proven: the deduction within the costs, " ++
+            "deductions and capitalized amounts summing to the costs, exempt uses fully deductible, the limit " ++
+            "otherwise, no base level deduction outside real estate or for an associated corporation without an " ++
+            "allocation, never more than a full year's interest on $1 million, the period ending by both dates, " ++
+            "nothing added after completion, and each outlay either deducted or capitalized."
+          lean := [``LandAndSoftCosts.Site.isLand, ``LandAndSoftCosts.Land.carrying,
+            ``LandAndSoftCosts.Land.netRevenue, ``LandAndSoftCosts.Land.deduction,
+            ``LandAndSoftCosts.Land.capitalized, ``LandAndSoftCosts.baseLevel,
+            ``LandAndSoftCosts.allocationValid, ``LandAndSoftCosts.Construction.completion,
+            ``LandAndSoftCosts.Outlay.capitalized, ``LandAndSoftCosts.addedToBuilding,
+            ``LandAndSoftCosts.deductibleOutlays, ``LandAndSoftCosts.deduction_le,
+            ``LandAndSoftCosts.conserved, ``LandAndSoftCosts.exempt, ``LandAndSoftCosts.limited,
+            ``LandAndSoftCosts.base_nil, ``LandAndSoftCosts.associated_nil, ``LandAndSoftCosts.base_le,
+            ``LandAndSoftCosts.completion_le, ``LandAndSoftCosts.after_completion,
+            ``LandAndSoftCosts.soft_conserved],
+          uses := ["R49", "R148", "R256"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

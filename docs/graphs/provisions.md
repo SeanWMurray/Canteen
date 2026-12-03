@@ -270,8 +270,9 @@ flowchart BT
   v261["131 mutual fund corporations"]:::prov
   v262["260 securities lending"]:::prov
   v263["88(1.1), (1.2) winding-up losses"]:::prov
-  v264["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v265["50(2) bad personal-use debts"]:::prov
+  v264["18(2)-(3.3) land and soft costs"]:::prov
+  v265["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v266["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -393,13 +394,13 @@ flowchart BT
   v81 --> v205
   v173 --> v252
   v91 --> v258
-  v19 --> v264
-  v20 --> v264
-  v32 --> v264
-  v80 --> v264
-  v71 --> v264
-  v81 --> v264
-  v73 --> v264
-  v35 --> v264
+  v19 --> v265
+  v20 --> v265
+  v32 --> v265
+  v80 --> v265
+  v71 --> v265
+  v81 --> v265
+  v73 --> v265
+  v35 --> v265
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
