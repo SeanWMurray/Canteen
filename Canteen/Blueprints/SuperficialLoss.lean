@@ -260,6 +260,7 @@ import Canteen.ITA.S16_1.LeaseElection
 import Canteen.ITA.S18_1.MatchableExpenditures
 import Canteen.ITA.S143_2.TaxShelterInvestments
 import Canteen.ITA.S80.DistressPreferredShares
+import Canteen.ITA.S125_6.JournalismLabourCredit
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3235,6 +3236,23 @@ def blueprint : Blueprint where
             ``DistressPreferredShares.full_exchange, ``DistressPreferredShares.ceases_at_value,
             ``DistressPreferredShares.returned_reduces],
           uses := ["R137", "R260"] },
+        { id := "R262", kind := .law, title := "The Canadian journalism labour tax credit", citation := "ITA 125.6(1) \"qualifying journalism organization\", \"eligible newsroom employee\", \"qualifying labour expenditure\" (b), (2)(b)-(d), (2.1), (3)"
+          statement := "A qualified Canadian journalism organization without a broadcasting licence (and Canadian-owned, if a " ++
+            "corporation with share capital) is deemed to have paid tax of 35% of its qualifying labour expenditures " ++
+            "for years before 2027 and 25% after (prorated by days for a year straddling 2027), less its Aid to " ++
+            "Publishers funding. For each newsroom employee working at least 26 hours a week, employed for 40 " ++
+            "consecutive weeks and spending at least 75% of their time on original written news, the expenditure is " ++
+            "the lesser of $85,000 (prorated for a short year) and the salary less assistance. A partnership's credit " ++
+            "goes to its eligible members by their specified proportions; the credit is itself assistance. Proven: at " ++
+            "most $85,000 per employee, none for an ineligible employee, the credit within 35% of the expenditures, " ++
+            "none for a non-qualifying organization, and a member's share within the credit."
+          lean := [``JournalismLabourCredit.Organization.qualifying,
+            ``JournalismLabourCredit.Employee.eligible, ``JournalismLabourCredit.Employee.expenditure,
+            ``JournalismLabourCredit.Year.total, ``JournalismLabourCredit.credit,
+            ``JournalismLabourCredit.memberShare, ``JournalismLabourCredit.expenditure_le,
+            ``JournalismLabourCredit.ineligible, ``JournalismLabourCredit.credit_le,
+            ``JournalismLabourCredit.not_qualifying, ``JournalismLabourCredit.share_le],
+          uses := ["R180", "R199", "R261"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
