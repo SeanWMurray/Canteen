@@ -231,6 +231,7 @@ import Canteen.ITA.S20.LeaseCancellation
 import Canteen.ITA.S95.AffiliateReorganizations
 import Canteen.ITA.S190.FinancialInstitutionsCapitalTax
 import Canteen.ITA.Reg5900.SurplusAccounts
+import Canteen.ITA.S37.ResearchExpenditures
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2684,6 +2685,24 @@ def blueprint : Blueprint where
             ``SurplusAccounts.uftApplicable, ``SurplusAccounts.conserved, ``SurplusAccounts.treaty_active,
             ``SurplusAccounts.non_treaty_active, ``SurplusAccounts.uft_all, ``SurplusAccounts.uft_le],
           uses := ["R221"] },
+        { id := "R233", kind := .law, title := "SR&ED expenditures and the prescribed proxy amount", citation := "ITA 37(8), (9)-(9.5); 127(9) \"qualified expenditure\", (18), (26); 248(1) \"specified employee\"; ITR 2900(4)-(10)"
+          statement := "SR&ED expenditures are, by the traditional method, those all or substantially all or directly " ++
+            "attributable to SR&ED in Canada, overhead included; by the proxy method, only salaries for the time on SR&ED, " ++
+            "materials, dedicated leases, half of shared leases and work on the taxpayer's behalf, with 55% of the salary " ++
+            "base (no bonuses) as a prescribed proxy amount for overhead, capped by other business deductions. A specified " ++
+            "employee's salary counts up to five times the Year's Maximum Pensionable Earnings (2.5 times, and 75%, in the " ++
+            "proxy base), shared across an associated group only by agreement. Qualified expenditures take 80% of arm's " ++
+            "length contracts, none of non-arm's length work or non-taxable suppliers, less assistance, and amounts unpaid " ++
+            "180 days after the year wait until paid. Proven: the specified employee caps, the traditional method has no " ++
+            "proxy amount, and related contracts never qualify."
+          lean := [``ResearchExpenditures.Employee.portion, ``ResearchExpenditures.Employee.expenditure,
+            ``ResearchExpenditures.Employee.proxyBase, ``ResearchExpenditures.Facts.salaries,
+            ``ResearchExpenditures.Facts.inHouse, ``ResearchExpenditures.Facts.current,
+            ``ResearchExpenditures.Facts.proxyAmount, ``ResearchExpenditures.Facts.qualifiedCurrent,
+            ``ResearchExpenditures.Facts.qualifiedCapital, ``ResearchExpenditures.specified_cap,
+            ``ResearchExpenditures.proxy_specified, ``ResearchExpenditures.traditional_no_proxy,
+            ``ResearchExpenditures.related_contracts, ``ResearchExpenditures.contracts_le],
+          uses := ["R166"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

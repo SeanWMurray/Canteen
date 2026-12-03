@@ -246,8 +246,9 @@ flowchart BT
   v237["95(2)(c)-(e) affiliate reorganizations"]:::prov
   v238["Part VI financial institutions capital tax"]:::prov
   v239["ITR 5907(1) surplus accounts"]:::prov
-  v240["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v241["50(2) bad personal-use debts"]:::prov
+  v240["37(8), 127(9), ITR 2900 SR&ED expenditures"]:::prov
+  v241["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v242["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -367,13 +368,13 @@ flowchart BT
   v184 --> v189
   v81 --> v204
   v81 --> v205
-  v19 --> v240
-  v20 --> v240
-  v32 --> v240
-  v80 --> v240
-  v71 --> v240
-  v81 --> v240
-  v73 --> v240
-  v35 --> v240
+  v19 --> v241
+  v20 --> v241
+  v32 --> v241
+  v80 --> v241
+  v71 --> v241
+  v81 --> v241
+  v73 --> v241
+  v35 --> v241
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
