@@ -234,6 +234,7 @@ import Canteen.ITA.Reg5900.SurplusAccounts
 import Canteen.ITA.S37.ResearchExpenditures
 import Canteen.ITA.S135.CooperativeShares
 import Canteen.ITA.S137.CreditUnions
+import Canteen.ITA.S13.ClassRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2734,6 +2735,17 @@ def blueprint : Blueprint where
             ``CreditUnions.phased_out, ``CreditUnions.additional_le, ``CreditUnions.phaseOut_le, ``CreditUnions.pra_grows,
             ``CreditUnions.personal_loan],
           uses := ["R136"] },
+        { id := "R236", kind := .law, title := "Which capital cost allowance class a property joins", citation := "ITR 1101(1), (1a), (5b.1), (5p), (5q); 1102(14), (14.11), (14.12)"
+          statement := "Properties of a class used in different businesses, or in a business and to earn property income, are in " ++
+            "separate classes; eligible non-residential buildings and Class 8 office equipment of $1,000 or more may be " ++
+            "elected into classes of their own. Property acquired from a non-arm's length person or in a butterfly keeps " ++
+            "the transferor's class, except that Class 41 property stays there only up to the transferor's Class 41 " ++
+            "balance. Proven: different businesses never share a class, a rollover keeps the transferor's class, and the " ++
+            "Class 41 split adds up to the cost without exceeding the transferor's balance."
+          lean := [``ClassRules.Property.key, ``ClassRules.pools, ``ClassRules.officeEquipmentEligible,
+            ``ClassRules.class41Split, ``ClassRules.separate_businesses, ``ClassRules.rollover_keeps,
+            ``ClassRules.split_total, ``ClassRules.split_le],
+          uses := ["R96"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 275 statements:** 256 proven, 16 encoded, 3 not formalized.
+**Status of the 276 statements:** 257 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -275,16 +275,17 @@ graph TD
   n262["R233 · SR&ED expenditures and the prescribed proxy amount"]:::proven
   n263["R234 · Tax deferred cooperative shares"]:::proven
   n264["R235 · Credit unions"]:::proven
-  n265["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n266["R87 · The student loan interest credit"]:::proven
-  n267["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n268["R35 · An individual's year, to taxable income and tax"]:::proven
-  n269["R48 · The minimum tax"]:::proven
-  n270["R11 · The principal residence exemption"]:::proven
-  n271["R2 · Cost of the substituted property"]:::proven
-  n272["N1 · Inputs decided by other provisions"]:::notFormalized
-  n273["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n274["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n265["R236 · Which capital cost allowance class a property joins"]:::proven
+  n266["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n267["R87 · The student loan interest credit"]:::proven
+  n268["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n269["R35 · An individual's year, to taxable income and tax"]:::proven
+  n270["R48 · The minimum tax"]:::proven
+  n271["R11 · The principal residence exemption"]:::proven
+  n272["R2 · Cost of the substituted property"]:::proven
+  n273["N1 · Inputs decided by other provisions"]:::notFormalized
+  n274["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n275["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -525,59 +526,60 @@ graph TD
   n195 --> n262
   n256 --> n263
   n165 --> n264
-  n44 --> n265
-  n45 --> n265
-  n57 --> n265
-  n60 --> n265
-  n77 --> n265
-  n78 --> n265
-  n80 --> n265
-  n101 --> n265
-  n102 --> n265
-  n103 --> n265
-  n44 --> n268
-  n45 --> n268
-  n53 --> n268
-  n55 --> n268
-  n56 --> n268
-  n58 --> n268
-  n73 --> n268
-  n74 --> n268
-  n75 --> n268
-  n76 --> n268
-  n81 --> n268
-  n82 --> n268
-  n83 --> n268
-  n84 --> n268
-  n85 --> n268
-  n87 --> n268
-  n88 --> n268
-  n89 --> n268
-  n90 --> n268
-  n91 --> n268
-  n92 --> n268
-  n93 --> n268
-  n94 --> n268
-  n97 --> n268
-  n100 --> n268
-  n266 --> n268
-  n267 --> n268
+  n125 --> n265
+  n44 --> n266
+  n45 --> n266
+  n57 --> n266
+  n60 --> n266
+  n77 --> n266
+  n78 --> n266
+  n80 --> n266
+  n101 --> n266
+  n102 --> n266
+  n103 --> n266
+  n44 --> n269
+  n45 --> n269
+  n53 --> n269
+  n55 --> n269
+  n56 --> n269
+  n58 --> n269
+  n73 --> n269
+  n74 --> n269
+  n75 --> n269
+  n76 --> n269
+  n81 --> n269
+  n82 --> n269
+  n83 --> n269
+  n84 --> n269
+  n85 --> n269
+  n87 --> n269
+  n88 --> n269
+  n89 --> n269
+  n90 --> n269
+  n91 --> n269
+  n92 --> n269
+  n93 --> n269
+  n94 --> n269
+  n97 --> n269
+  n100 --> n269
+  n267 --> n269
   n268 --> n269
-  n44 --> n270
-  n50 --> n270
-  n11 --> n271
-  n1 --> n272
-  n5 --> n272
-  n6 --> n272
-  n8 --> n272
-  n37 --> n272
-  n271 --> n272
-  n38 --> n272
-  n30 --> n273
-  n32 --> n274
-  n34 --> n274
-  n39 --> n274
-  n42 --> n274
+  n269 --> n270
+  n44 --> n271
+  n50 --> n271
+  n11 --> n272
+  n1 --> n273
+  n5 --> n273
+  n6 --> n273
+  n8 --> n273
+  n37 --> n273
+  n272 --> n273
+  n38 --> n273
+  n30 --> n274
+  n32 --> n275
+  n34 --> n275
+  n39 --> n275
+  n42 --> n275
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -859,16 +861,17 @@ graph TD
   n262["R233"]:::proven
   n263["R234"]:::proven
   n264["R235"]:::proven
-  n265["R70"]:::proven
-  n266["R87"]:::proven
-  n267["R94"]:::proven
-  n268["R35"]:::proven
-  n269["R48"]:::proven
-  n270["R11"]:::proven
-  n271["R2"]:::proven
-  n272["N1"]:::notFormalized
-  n273["N2"]:::notFormalized
-  n274["N4"]:::notFormalized
+  n265["R236"]:::proven
+  n266["R70"]:::proven
+  n267["R87"]:::proven
+  n268["R94"]:::proven
+  n269["R35"]:::proven
+  n270["R48"]:::proven
+  n271["R11"]:::proven
+  n272["R2"]:::proven
+  n273["N1"]:::notFormalized
+  n274["N2"]:::notFormalized
+  n275["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1189,68 +1192,69 @@ graph TD
   n195 -.-> n262
   n256 -.-> n263
   n165 -.-> n264
-  n44 --> n265
-  n57 --> n265
-  n45 --> n265
-  n101 --> n265
-  n102 --> n265
-  n103 --> n265
-  n78 --> n265
-  n77 --> n265
-  n80 --> n265
-  n60 -.-> n265
-  n93 --> n268
-  n55 --> n268
-  n94 --> n268
-  n81 --> n268
-  n91 --> n268
-  n84 --> n268
-  n58 --> n268
-  n87 --> n268
-  n97 --> n268
-  n267 --> n268
-  n44 --> n268
-  n73 --> n268
-  n56 --> n268
-  n100 --> n268
-  n92 --> n268
-  n85 --> n268
-  n53 --> n268
-  n45 --> n268
-  n89 --> n268
-  n90 --> n268
-  n266 --> n268
-  n82 --> n268
-  n74 --> n268
-  n83 --> n268
-  n76 --> n268
-  n75 --> n268
-  n88 -.-> n268
+  n125 -.-> n265
+  n44 --> n266
+  n57 --> n266
+  n45 --> n266
+  n101 --> n266
+  n102 --> n266
+  n103 --> n266
+  n78 --> n266
+  n77 --> n266
+  n80 --> n266
+  n60 -.-> n266
+  n93 --> n269
   n55 --> n269
-  n268 --> n269
+  n94 --> n269
   n81 --> n269
   n91 --> n269
   n84 --> n269
   n58 --> n269
   n87 --> n269
+  n97 --> n269
+  n268 --> n269
+  n44 --> n269
   n73 --> n269
-  n45 --> n269
+  n56 --> n269
   n100 --> n269
-  n44 -.-> n270
-  n50 -.-> n270
-  n11 -.-> n271
-  n1 -.-> n272
-  n5 -.-> n272
-  n6 -.-> n272
-  n8 -.-> n272
-  n37 -.-> n272
-  n271 -.-> n272
-  n38 -.-> n272
-  n30 -.-> n273
-  n32 -.-> n274
-  n34 -.-> n274
-  n39 -.-> n274
-  n42 -.-> n274
+  n92 --> n269
+  n85 --> n269
+  n53 --> n269
+  n45 --> n269
+  n89 --> n269
+  n90 --> n269
+  n267 --> n269
+  n82 --> n269
+  n74 --> n269
+  n83 --> n269
+  n76 --> n269
+  n75 --> n269
+  n88 -.-> n269
+  n55 --> n270
+  n269 --> n270
+  n81 --> n270
+  n91 --> n270
+  n84 --> n270
+  n58 --> n270
+  n87 --> n270
+  n73 --> n270
+  n45 --> n270
+  n100 --> n270
+  n44 -.-> n271
+  n50 -.-> n271
+  n11 -.-> n272
+  n1 -.-> n273
+  n5 -.-> n273
+  n6 -.-> n273
+  n8 -.-> n273
+  n37 -.-> n273
+  n272 -.-> n273
+  n38 -.-> n273
+  n30 -.-> n274
+  n32 -.-> n275
+  n34 -.-> n275
+  n39 -.-> n275
+  n42 -.-> n275
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3389,6 +3393,14 @@ A patronage dividend paid by an agricultural cooperative in shares (issued 2006 
 A credit union deducts bonus interest and allocations in proportion to borrowing paid within the year or 12 months after; members include borrowing allocations on business or investment loans; payments on members' unlisted shares are interest, not dividends. Its additional deduction (the small business rate on the lesser of taxable income and 4/3 of 5% of member deposits and shares less the preferred-rate amount, beyond the small business base) was phased out by 2017. It may pass its dividends and non-taxable gains to member credit unions, and is a private corporation only for the listed purposes. Proven: no additional deduction for a year after 2016, never more than the full rate on the base, the phase-out never above 100%, the preferred-rate amount never falls.
 
 **Lean:** [`Canteen.ITA.CreditUnions.paymentsDeduction`](../../Canteen/ITA/S137/CreditUnions.lean#L32), [`Canteen.ITA.CreditUnions.memberInclusion`](../../Canteen/ITA/S137/CreditUnions.lean#L37), [`Canteen.ITA.CreditUnions.interest`](../../Canteen/ITA/S137/CreditUnions.lean#L40), [`Canteen.ITA.CreditUnions.maximumCumulativeReserve`](../../Canteen/ITA/S137/CreditUnions.lean#L45), [`Canteen.ITA.CreditUnions.preferredRateAmount`](../../Canteen/ITA/S137/CreditUnions.lean#L48), [`Canteen.ITA.CreditUnions.phaseOut`](../../Canteen/ITA/S137/CreditUnions.lean#L53), [`Canteen.ITA.CreditUnions.base`](../../Canteen/ITA/S137/CreditUnions.lean#L58), [`Canteen.ITA.CreditUnions.additionalDeduction`](../../Canteen/ITA/S137/CreditUnions.lean#L62), [`Canteen.ITA.CreditUnions.allocate`](../../Canteen/ITA/S137/CreditUnions.lean#L66), [`Canteen.ITA.CreditUnions.privateFor`](../../Canteen/ITA/S137/CreditUnions.lean#L83), [`Canteen.ITA.CreditUnions.phased_out`](../../Canteen/ITA/S137/CreditUnions.lean#L91), [`Canteen.ITA.CreditUnions.additional_le`](../../Canteen/ITA/S137/CreditUnions.lean#L96), [`Canteen.ITA.CreditUnions.phaseOut_le`](../../Canteen/ITA/S137/CreditUnions.lean#L105), [`Canteen.ITA.CreditUnions.pra_grows`](../../Canteen/ITA/S137/CreditUnions.lean#L111), [`Canteen.ITA.CreditUnions.personal_loan`](../../Canteen/ITA/S137/CreditUnions.lean#L114)
+
+### R236. Which capital cost allowance class a property joins
+
+**Status:** proven · **Citation:** ITR 1101(1), (1a), (5b.1), (5p), (5q); 1102(14), (14.11), (14.12) · **Uses:** R96
+
+Properties of a class used in different businesses, or in a business and to earn property income, are in separate classes; eligible non-residential buildings and Class 8 office equipment of $1,000 or more may be elected into classes of their own. Property acquired from a non-arm's length person or in a butterfly keeps the transferor's class, except that Class 41 property stays there only up to the transferor's Class 41 balance. Proven: different businesses never share a class, a rollover keeps the transferor's class, and the Class 41 split adds up to the cost without exceeding the transferor's balance.
+
+**Lean:** [`Canteen.ITA.ClassRules.Property.key`](../../Canteen/ITA/S13/ClassRules.lean#L56), [`Canteen.ITA.ClassRules.pools`](../../Canteen/ITA/S13/ClassRules.lean#L62), [`Canteen.ITA.ClassRules.officeEquipmentEligible`](../../Canteen/ITA/S13/ClassRules.lean#L67), [`Canteen.ITA.ClassRules.class41Split`](../../Canteen/ITA/S13/ClassRules.lean#L71), [`Canteen.ITA.ClassRules.separate_businesses`](../../Canteen/ITA/S13/ClassRules.lean#L83), [`Canteen.ITA.ClassRules.rollover_keeps`](../../Canteen/ITA/S13/ClassRules.lean#L90), [`Canteen.ITA.ClassRules.split_total`](../../Canteen/ITA/S13/ClassRules.lean#L95), [`Canteen.ITA.ClassRules.split_le`](../../Canteen/ITA/S13/ClassRules.lean#L100)
 
 ### R70. A corporation's year, to taxable income and tax
 
