@@ -240,6 +240,7 @@ import Canteen.ITA.S95.AffiliateGainCurrency
 import Canteen.ITA.S127.CarbonRebate
 import Canteen.ITA.S127.RelatedSupplies
 import Canteen.ITA.S142.FinancialInstitutionDebt
+import Canteen.ITA.S142.DebtAccrual
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2813,6 +2814,19 @@ def blueprint : Blueprint where
             ``FinancialInstitutionDebt.allocate_go_sum, ``FinancialInstitutionDebt.allocate_sum,
             ``FinancialInstitutionDebt.accelerate_total, ``FinancialInstitutionDebt.whole_now],
           uses := [] },
+        { id := "R242", kind := .law, title := "Accruing a financial institution's return on debt", citation := "ITA 142.3; 142.6(1), (1.1), (1.2); ITR 9100; 9101(1), (2); 9102(1)-(5)"
+          statement := "A financial institution amortizes the total return on its specified debt obligations (payments less " ++
+            "cost) into income by the level-yield method, adjusting each year for redetermined earlier returns, and catching " ++
+            "up anything missed; not for mark-to-market or indexed obligations or while impaired. Becoming a financial " ++
+            "institution, or a non-resident's starting or stopping Canadian business use, is a disposition at fair market " ++
+            "value. Proven: whatever the yield, the closing balance is cost plus return less payments, so the allocations " ++
+            "are exactly the total return when the balance runs out; grouping into years loses nothing; an adjustment is " ++
+            "never both included and deducted."
+          lean := [``DebtAccrual.totalReturn, ``DebtAccrual.levelYield, ``DebtAccrual.finalBalance, ``DebtAccrual.byYear,
+            ``DebtAccrual.accrualAdjustment, ``DebtAccrual.inclusion, ``DebtAccrual.deduction, ``DebtAccrual.catchUp,
+            ``DebtAccrual.deemedDisposition, ``DebtAccrual.telescopes, ``DebtAccrual.allocates_total,
+            ``DebtAccrual.byYear_sum, ``DebtAccrual.one_way, ``DebtAccrual.deemed_consistent],
+          uses := ["R241"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

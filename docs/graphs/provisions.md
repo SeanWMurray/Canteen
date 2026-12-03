@@ -255,8 +255,9 @@ flowchart BT
   v246["127.421 carbon rebate"]:::prov
   v247["127(11.5)-(11.8) related SR&ED supplies"]:::prov
   v248["142.4, 142.5 financial institution debt"]:::prov
-  v249["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v250["50(2) bad personal-use debts"]:::prov
+  v249["142.3, ITR 9102 debt accrual"]:::prov
+  v250["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v251["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -376,13 +377,13 @@ flowchart BT
   v184 --> v189
   v81 --> v204
   v81 --> v205
-  v19 --> v249
-  v20 --> v249
-  v32 --> v249
-  v80 --> v249
-  v71 --> v249
-  v81 --> v249
-  v73 --> v249
-  v35 --> v249
+  v19 --> v250
+  v20 --> v250
+  v32 --> v250
+  v80 --> v250
+  v71 --> v250
+  v81 --> v250
+  v73 --> v250
+  v35 --> v250
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

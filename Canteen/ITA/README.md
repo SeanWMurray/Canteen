@@ -238,6 +238,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S127/CarbonRebate.lean`: 127.421, the Canada Carbon Rebate for Small Businesses
 - `S127/RelatedSupplies.lean`: 127(11.5) to (11.8), SR&ED services and property bought from non-arm's length suppliers
 - `S142/FinancialInstitutionDebt.lean`: 142.4, 142.5(1) to (3), and Regulations 9203 and 9204, a financial institution's securities and debt obligations
+- `S142/DebtAccrual.lean`: 142.3, 142.6(1), (1.1), (1.2), and Regulations 9100 to 9102, accruing a financial institution's return on debt
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
