@@ -254,6 +254,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S260/SecuritiesLending.lean`: 260, securities lending arrangements: no disposition, compensation payments' character and deduction, Part XIII
 - `S88/WindingUpLosses.lean`: 88(1.1) and (1.2), a subsidiary's non-capital, farm, limited partnership and net capital losses passing to its parent on a winding-up
 - `S18/LandAndSoftCosts.lean`: 18(2) to (3.3), 10(1.1) and 53(1)(h), interest and property taxes on vacant land and construction-period soft costs
+- `S16_1/LeaseElection.lean`: 16.1, electing to treat a lease as a purchase financed by the lessor
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

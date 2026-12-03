@@ -256,6 +256,7 @@ import Canteen.ITA.S131.MutualFundCorporations
 import Canteen.ITA.S260.SecuritiesLending
 import Canteen.ITA.S88.WindingUpLosses
 import Canteen.ITA.S18.LandAndSoftCosts
+import Canteen.ITA.S16_1.LeaseElection
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3150,6 +3151,24 @@ def blueprint : Blueprint where
             ``LandAndSoftCosts.completion_le, ``LandAndSoftCosts.after_completion,
             ``LandAndSoftCosts.soft_conserved],
           uses := ["R49", "R148", "R256"] },
+        { id := "R258", kind := .law, title := "Electing to treat a lease as a purchase", citation := "ITA 16.1(1)-(7)"
+          statement := "A lessee of depreciable tangible property, leased for more than a year from an arm's length owner " ++
+            "taxable in Canada on the lease, may jointly elect to be treated as having bought the property at its " ++
+            "fair market value with a loan of that amount from the lessor, bearing interest at the prescribed rate " ++
+            "compounded semi-annually. Its lease payments are blended payments: first interest on principal, then " ++
+            "interest on unpaid interest, then principal, any excess being interest. When the lease ends, is assigned " ++
+            "or the property is subleased, it disposes of the property for the loan plus amounts received on the " ++
+            "cancellation or assignment, less the principal repaid and amounts paid; a related assignee continues it " ++
+            "at that cost; an addition that raises the rent is a separate lease of the excess. Proven: each payment " ++
+            "wholly interest or principal, principal repaid within the principal, principal outstanding plus repaid " ++
+            "equal to the loan, the expiry proceeds equal to the principal outstanding, and no election for a term of " ++
+            "a year or less."
+          lean := [``LeaseElection.Lease.eligible, ``LeaseElection.period, ``LeaseElection.schedule,
+            ``LeaseElection.principalRepaid, ``LeaseElection.interestPaid, ``LeaseElection.proceeds,
+            ``LeaseElection.assigneeCost, ``LeaseElection.additionalRent, ``LeaseElection.split,
+            ``LeaseElection.repaid_le, ``LeaseElection.principal_conserved,
+            ``LeaseElection.proceeds_outstanding, ``LeaseElection.eligible_term],
+          uses := ["R49", "R96", "R229", "R257"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

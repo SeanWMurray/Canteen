@@ -243,6 +243,7 @@ import Canteen.ITA.S131.MutualFundCorporations
 import Canteen.ITA.S260.SecuritiesLending
 import Canteen.ITA.S88.WindingUpLosses
 import Canteen.ITA.S18.LandAndSoftCosts
+import Canteen.ITA.S16_1.LeaseElection
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -601,6 +602,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S260.SecuritiesLending, "260 securities lending"),
    (`Canteen.ITA.S88.WindingUpLosses, "88(1.1), (1.2) winding-up losses"),
    (`Canteen.ITA.S18.LandAndSoftCosts, "18(2)-(3.3) land and soft costs"),
+   (`Canteen.ITA.S16_1.LeaseElection, "16.1 lease election"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
