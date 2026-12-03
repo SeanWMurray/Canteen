@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 262 statements:** 243 proven, 16 encoded, 3 not formalized.
+**Status of the 263 statements:** 244 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -262,16 +262,17 @@ graph TD
   n249["R220 · Corporate instalments"]:::proven
   n250["R221 · The surplus a foreign affiliate's dividend is paid from"]:::proven
   n251["R222 · Failing to withhold or remit, and directors' liability"]:::proven
-  n252["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n253["R87 · The student loan interest credit"]:::proven
-  n254["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n255["R35 · An individual's year, to taxable income and tax"]:::proven
-  n256["R48 · The minimum tax"]:::proven
-  n257["R11 · The principal residence exemption"]:::proven
-  n258["R2 · Cost of the substituted property"]:::proven
-  n259["N1 · Inputs decided by other provisions"]:::notFormalized
-  n260["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n261["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n252["R223 · Reporting in a functional currency"]:::proven
+  n253["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n254["R87 · The student loan interest credit"]:::proven
+  n255["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n256["R35 · An individual's year, to taxable income and tax"]:::proven
+  n257["R48 · The minimum tax"]:::proven
+  n258["R11 · The principal residence exemption"]:::proven
+  n259["R2 · Cost of the substituted property"]:::proven
+  n260["N1 · Inputs decided by other provisions"]:::notFormalized
+  n261["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n262["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -501,59 +502,59 @@ graph TD
   n125 --> n248
   n165 --> n249
   n202 --> n250
-  n44 --> n252
-  n45 --> n252
-  n57 --> n252
-  n60 --> n252
-  n77 --> n252
-  n78 --> n252
-  n80 --> n252
-  n101 --> n252
-  n102 --> n252
-  n103 --> n252
-  n44 --> n255
-  n45 --> n255
-  n53 --> n255
-  n55 --> n255
-  n56 --> n255
-  n58 --> n255
-  n73 --> n255
-  n74 --> n255
-  n75 --> n255
-  n76 --> n255
-  n81 --> n255
-  n82 --> n255
-  n83 --> n255
-  n84 --> n255
-  n85 --> n255
-  n87 --> n255
-  n88 --> n255
-  n89 --> n255
-  n90 --> n255
-  n91 --> n255
-  n92 --> n255
-  n93 --> n255
-  n94 --> n255
-  n97 --> n255
-  n100 --> n255
-  n253 --> n255
-  n254 --> n255
+  n44 --> n253
+  n45 --> n253
+  n57 --> n253
+  n60 --> n253
+  n77 --> n253
+  n78 --> n253
+  n80 --> n253
+  n101 --> n253
+  n102 --> n253
+  n103 --> n253
+  n44 --> n256
+  n45 --> n256
+  n53 --> n256
+  n55 --> n256
+  n56 --> n256
+  n58 --> n256
+  n73 --> n256
+  n74 --> n256
+  n75 --> n256
+  n76 --> n256
+  n81 --> n256
+  n82 --> n256
+  n83 --> n256
+  n84 --> n256
+  n85 --> n256
+  n87 --> n256
+  n88 --> n256
+  n89 --> n256
+  n90 --> n256
+  n91 --> n256
+  n92 --> n256
+  n93 --> n256
+  n94 --> n256
+  n97 --> n256
+  n100 --> n256
+  n254 --> n256
   n255 --> n256
-  n44 --> n257
-  n50 --> n257
-  n11 --> n258
-  n1 --> n259
-  n5 --> n259
-  n6 --> n259
-  n8 --> n259
-  n37 --> n259
-  n258 --> n259
-  n38 --> n259
-  n30 --> n260
-  n32 --> n261
-  n34 --> n261
-  n39 --> n261
-  n42 --> n261
+  n256 --> n257
+  n44 --> n258
+  n50 --> n258
+  n11 --> n259
+  n1 --> n260
+  n5 --> n260
+  n6 --> n260
+  n8 --> n260
+  n37 --> n260
+  n259 --> n260
+  n38 --> n260
+  n30 --> n261
+  n32 --> n262
+  n34 --> n262
+  n39 --> n262
+  n42 --> n262
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -822,16 +823,17 @@ graph TD
   n249["R220"]:::proven
   n250["R221"]:::proven
   n251["R222"]:::proven
-  n252["R70"]:::proven
-  n253["R87"]:::proven
-  n254["R94"]:::proven
-  n255["R35"]:::proven
-  n256["R48"]:::proven
-  n257["R11"]:::proven
-  n258["R2"]:::proven
-  n259["N1"]:::notFormalized
-  n260["N2"]:::notFormalized
-  n261["N4"]:::notFormalized
+  n252["R223"]:::proven
+  n253["R70"]:::proven
+  n254["R87"]:::proven
+  n255["R94"]:::proven
+  n256["R35"]:::proven
+  n257["R48"]:::proven
+  n258["R11"]:::proven
+  n259["R2"]:::proven
+  n260["N1"]:::notFormalized
+  n261["N2"]:::notFormalized
+  n262["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1141,68 +1143,68 @@ graph TD
   n125 -.-> n248
   n165 -.-> n249
   n202 -.-> n250
-  n44 --> n252
-  n57 --> n252
-  n45 --> n252
-  n101 --> n252
-  n102 --> n252
-  n103 --> n252
-  n78 --> n252
-  n77 --> n252
-  n80 --> n252
-  n60 -.-> n252
-  n93 --> n255
-  n55 --> n255
-  n94 --> n255
-  n81 --> n255
-  n91 --> n255
-  n84 --> n255
-  n58 --> n255
-  n87 --> n255
-  n97 --> n255
-  n254 --> n255
-  n44 --> n255
-  n73 --> n255
-  n56 --> n255
-  n100 --> n255
-  n92 --> n255
-  n85 --> n255
-  n53 --> n255
-  n45 --> n255
-  n89 --> n255
-  n90 --> n255
-  n253 --> n255
-  n82 --> n255
-  n74 --> n255
-  n83 --> n255
-  n76 --> n255
-  n75 --> n255
-  n88 -.-> n255
+  n44 --> n253
+  n57 --> n253
+  n45 --> n253
+  n101 --> n253
+  n102 --> n253
+  n103 --> n253
+  n78 --> n253
+  n77 --> n253
+  n80 --> n253
+  n60 -.-> n253
+  n93 --> n256
   n55 --> n256
-  n255 --> n256
+  n94 --> n256
   n81 --> n256
   n91 --> n256
   n84 --> n256
   n58 --> n256
   n87 --> n256
+  n97 --> n256
+  n255 --> n256
+  n44 --> n256
   n73 --> n256
-  n45 --> n256
+  n56 --> n256
   n100 --> n256
-  n44 -.-> n257
-  n50 -.-> n257
-  n11 -.-> n258
-  n1 -.-> n259
-  n5 -.-> n259
-  n6 -.-> n259
-  n8 -.-> n259
-  n37 -.-> n259
-  n258 -.-> n259
-  n38 -.-> n259
-  n30 -.-> n260
-  n32 -.-> n261
-  n34 -.-> n261
-  n39 -.-> n261
-  n42 -.-> n261
+  n92 --> n256
+  n85 --> n256
+  n53 --> n256
+  n45 --> n256
+  n89 --> n256
+  n90 --> n256
+  n254 --> n256
+  n82 --> n256
+  n74 --> n256
+  n83 --> n256
+  n76 --> n256
+  n75 --> n256
+  n88 -.-> n256
+  n55 --> n257
+  n256 --> n257
+  n81 --> n257
+  n91 --> n257
+  n84 --> n257
+  n58 --> n257
+  n87 --> n257
+  n73 --> n257
+  n45 --> n257
+  n100 --> n257
+  n44 -.-> n258
+  n50 -.-> n258
+  n11 -.-> n259
+  n1 -.-> n260
+  n5 -.-> n260
+  n6 -.-> n260
+  n8 -.-> n260
+  n37 -.-> n260
+  n259 -.-> n260
+  n38 -.-> n260
+  n30 -.-> n261
+  n32 -.-> n262
+  n34 -.-> n262
+  n39 -.-> n262
+  n42 -.-> n262
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3237,6 +3239,14 @@ A foreign affiliate's dividend comes first from exempt surplus (net of hybrid an
 Failing to withhold costs 10% (20% for a repeated knowing failure); remitting late costs 3%, 5%, 7% or 10% by days late (20% repeated and knowing); and the directors at the time are liable with the corporation for the unremitted amounts, but only after the Crown's execution against it fails or its claim is proved in a dissolution or bankruptcy within six months, never for a duly diligent director, never more than two years after resignation, and with contribution among them. Proven: late remittance penalties never exceed 20%, a duly diligent director is never liable, nothing is recoverable until the corporation is pursued, and a director's liability never exceeds the corporation's.
 
 **Lean:** [`Canteen.ITA.SourceDeductions.failureToWithhold`](../../Canteen/ITA/S227/SourceDeductions.lean#L30), [`Canteen.ITA.SourceDeductions.Remittance.rate`](../../Canteen/ITA/S227/SourceDeductions.lean#L42), [`Canteen.ITA.SourceDeductions.failureToRemit`](../../Canteen/ITA/S227/SourceDeductions.lean#L48), [`Canteen.ITA.SourceDeductions.withinTwoYears`](../../Canteen/ITA/S227/SourceDeductions.lean#L78), [`Canteen.ITA.SourceDeductions.Pursuit.recoverable`](../../Canteen/ITA/S227/SourceDeductions.lean#L89), [`Canteen.ITA.SourceDeductions.Claim.liability`](../../Canteen/ITA/S227/SourceDeductions.lean#L97), [`Canteen.ITA.SourceDeductions.contribution`](../../Canteen/ITA/S227/SourceDeductions.lean#L101), [`Canteen.ITA.SourceDeductions.rate_le`](../../Canteen/ITA/S227/SourceDeductions.lean#L113), [`Canteen.ITA.SourceDeductions.remit_le`](../../Canteen/ITA/S227/SourceDeductions.lean#L118), [`Canteen.ITA.SourceDeductions.diligent`](../../Canteen/ITA/S227/SourceDeductions.lean#L126), [`Canteen.ITA.SourceDeductions.first_the_corporation`](../../Canteen/ITA/S227/SourceDeductions.lean#L130), [`Canteen.ITA.SourceDeductions.liability_le`](../../Canteen/ITA/S227/SourceDeductions.lean#L136)
+
+### R223. Reporting in a functional currency
+
+**Status:** proven · **Citation:** ITA 261(1)-(9)
+
+Tax results are computed in Canadian dollars, foreign amounts converted at the spot rate for the day they arose, unless a resident corporation elects within 60 days of a year's start to compute them in its functional currency (a qualifying currency that is its books' primary currency); a revocation applies from the first year beginning six months after it; the Act's dollar amounts are then converted at the year's first-day rate, its Canadian-dollar attributes and pre-transition debts at the rate on the last day before, so earlier currency movements on those debts give no gain or loss. Proven: the Canadian dollar is never a functional currency, conversion at par changes nothing, a late election does not apply, a debt repaid at the transition rate gives no gain, and a revocation never reaches back.
+
+**Lean:** [`Canteen.ITA.FunctionalCurrency.Currency.qualifying`](../../Canteen/ITA/S261/FunctionalCurrency.lean#L37), [`Canteen.ITA.FunctionalCurrency.functional`](../../Canteen/ITA/S261/FunctionalCurrency.lean#L43), [`Canteen.ITA.FunctionalCurrency.convert`](../../Canteen/ITA/S261/FunctionalCurrency.lean#L49), [`Canteen.ITA.FunctionalCurrency.Taxpayer.applies`](../../Canteen/ITA/S261/FunctionalCurrency.lean#L68), [`Canteen.ITA.FunctionalCurrency.sixMonthsAfter`](../../Canteen/ITA/S261/FunctionalCurrency.lean#L77), [`Canteen.ITA.FunctionalCurrency.revocationApplies`](../../Canteen/ITA/S261/FunctionalCurrency.lean#L87), [`Canteen.ITA.FunctionalCurrency.dollarAmount`](../../Canteen/ITA/S261/FunctionalCurrency.lean#L92), [`Canteen.ITA.FunctionalCurrency.transition`](../../Canteen/ITA/S261/FunctionalCurrency.lean#L95), [`Canteen.ITA.FunctionalCurrency.debtGain`](../../Canteen/ITA/S261/FunctionalCurrency.lean#L99), [`Canteen.ITA.FunctionalCurrency.cad_not_functional`](../../Canteen/ITA/S261/FunctionalCurrency.lean#L111), [`Canteen.ITA.FunctionalCurrency.par`](../../Canteen/ITA/S261/FunctionalCurrency.lean#L114), [`Canteen.ITA.FunctionalCurrency.late_election`](../../Canteen/ITA/S261/FunctionalCurrency.lean#L117), [`Canteen.ITA.FunctionalCurrency.no_pre_transition_gain`](../../Canteen/ITA/S261/FunctionalCurrency.lean#L121), [`Canteen.ITA.FunctionalCurrency.not_retroactive`](../../Canteen/ITA/S261/FunctionalCurrency.lean#L124)
 
 ### R70. A corporation's year, to taxable income and tax
 

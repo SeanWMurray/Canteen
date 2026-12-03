@@ -221,6 +221,7 @@ import Canteen.ITA.S13.LeasedPropertyAcquisitions
 import Canteen.ITA.S157.CorporateInstalments
 import Canteen.ITA.Reg5900.SurplusOrdering
 import Canteen.ITA.S227.SourceDeductions
+import Canteen.ITA.S261.FunctionalCurrency
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2543,6 +2544,20 @@ def blueprint : Blueprint where
             ``SourceDeductions.withinTwoYears, ``SourceDeductions.Pursuit.recoverable, ``SourceDeductions.Claim.liability,
             ``SourceDeductions.contribution, ``SourceDeductions.rate_le, ``SourceDeductions.remit_le,
             ``SourceDeductions.diligent, ``SourceDeductions.first_the_corporation, ``SourceDeductions.liability_le] },
+        { id := "R223", kind := .law, title := "Reporting in a functional currency", citation := "ITA 261(1)-(9)"
+          statement := "Tax results are computed in Canadian dollars, foreign amounts converted at the spot rate for the day " ++
+            "they arose, unless a resident corporation elects within 60 days of a year's start to compute them in its " ++
+            "functional currency (a qualifying currency that is its books' primary currency); a revocation applies from " ++
+            "the first year beginning six months after it; the Act's dollar amounts are then converted at the year's " ++
+            "first-day rate, its Canadian-dollar attributes and pre-transition debts at the rate on the last day before, " ++
+            "so earlier currency movements on those debts give no gain or loss. Proven: the Canadian dollar is never a " ++
+            "functional currency, conversion at par changes nothing, a late election does not apply, a debt repaid at the " ++
+            "transition rate gives no gain, and a revocation never reaches back."
+          lean := [``FunctionalCurrency.Currency.qualifying, ``FunctionalCurrency.functional, ``FunctionalCurrency.convert,
+            ``FunctionalCurrency.Taxpayer.applies, ``FunctionalCurrency.sixMonthsAfter, ``FunctionalCurrency.revocationApplies,
+            ``FunctionalCurrency.dollarAmount, ``FunctionalCurrency.transition, ``FunctionalCurrency.debtGain,
+            ``FunctionalCurrency.cad_not_functional, ``FunctionalCurrency.par, ``FunctionalCurrency.late_election,
+            ``FunctionalCurrency.no_pre_transition_gain, ``FunctionalCurrency.not_retroactive] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

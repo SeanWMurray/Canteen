@@ -208,6 +208,7 @@ import Canteen.ITA.S13.LeasedPropertyAcquisitions
 import Canteen.ITA.S157.CorporateInstalments
 import Canteen.ITA.Reg5900.SurplusOrdering
 import Canteen.ITA.S227.SourceDeductions
+import Canteen.ITA.S261.FunctionalCurrency
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -531,6 +532,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S157.CorporateInstalments, "157, 161(4.1) corporate instalments"),
    (`Canteen.ITA.Reg5900.SurplusOrdering, "ITR 5900, 5901 surplus ordering"),
    (`Canteen.ITA.S227.SourceDeductions, "227(8), (9), 227.1 source deductions and directors"),
+   (`Canteen.ITA.S261.FunctionalCurrency, "261 functional currency reporting"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

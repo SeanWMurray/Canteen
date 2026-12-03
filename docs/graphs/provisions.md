@@ -236,8 +236,9 @@ flowchart BT
   v227["157, 161(4.1) corporate instalments"]:::prov
   v228["ITR 5900, 5901 surplus ordering"]:::prov
   v229["227(8), (9), 227.1 source deductions and directors"]:::prov
-  v230["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v231["50(2) bad personal-use debts"]:::prov
+  v230["261 functional currency reporting"]:::prov
+  v231["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v232["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -357,13 +358,13 @@ flowchart BT
   v184 --> v189
   v81 --> v204
   v81 --> v205
-  v19 --> v230
-  v20 --> v230
-  v32 --> v230
-  v80 --> v230
-  v71 --> v230
-  v81 --> v230
-  v73 --> v230
-  v35 --> v230
+  v19 --> v231
+  v20 --> v231
+  v32 --> v231
+  v80 --> v231
+  v71 --> v231
+  v81 --> v231
+  v73 --> v231
+  v35 --> v231
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
