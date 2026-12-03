@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 242 statements:** 223 proven, 16 encoded, 3 not formalized.
+**Status of the 243 statements:** 224 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -242,16 +242,17 @@ graph TD
   n229["R200 · The clean technology investment tax credit"]:::proven
   n230["R201 · The clean hydrogen investment tax credit"]:::proven
   n231["R202 · The CCUS tax credit and its recovery"]:::proven
-  n232["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n233["R87 · The student loan interest credit"]:::proven
-  n234["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n235["R35 · An individual's year, to taxable income and tax"]:::proven
-  n236["R48 · The minimum tax"]:::proven
-  n237["R11 · The principal residence exemption"]:::proven
-  n238["R2 · Cost of the substituted property"]:::proven
-  n239["N1 · Inputs decided by other provisions"]:::notFormalized
-  n240["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n241["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n232["R203 · The clean electricity investment tax credit"]:::proven
+  n233["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n234["R87 · The student loan interest credit"]:::proven
+  n235["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n236["R35 · An individual's year, to taxable income and tax"]:::proven
+  n237["R48 · The minimum tax"]:::proven
+  n238["R11 · The principal residence exemption"]:::proven
+  n239["R2 · Cost of the substituted property"]:::proven
+  n240["N1 · Inputs decided by other provisions"]:::notFormalized
+  n241["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n242["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -455,59 +456,60 @@ graph TD
   n209 --> n229
   n229 --> n230
   n229 --> n231
-  n44 --> n232
-  n45 --> n232
-  n57 --> n232
-  n60 --> n232
-  n77 --> n232
-  n78 --> n232
-  n80 --> n232
-  n101 --> n232
-  n102 --> n232
-  n103 --> n232
-  n44 --> n235
-  n45 --> n235
-  n53 --> n235
-  n55 --> n235
-  n56 --> n235
-  n58 --> n235
-  n73 --> n235
-  n74 --> n235
-  n75 --> n235
-  n76 --> n235
-  n81 --> n235
-  n82 --> n235
-  n83 --> n235
-  n84 --> n235
-  n85 --> n235
-  n87 --> n235
-  n88 --> n235
-  n89 --> n235
-  n90 --> n235
-  n91 --> n235
-  n92 --> n235
-  n93 --> n235
-  n94 --> n235
-  n97 --> n235
-  n100 --> n235
-  n233 --> n235
-  n234 --> n235
+  n229 --> n232
+  n44 --> n233
+  n45 --> n233
+  n57 --> n233
+  n60 --> n233
+  n77 --> n233
+  n78 --> n233
+  n80 --> n233
+  n101 --> n233
+  n102 --> n233
+  n103 --> n233
+  n44 --> n236
+  n45 --> n236
+  n53 --> n236
+  n55 --> n236
+  n56 --> n236
+  n58 --> n236
+  n73 --> n236
+  n74 --> n236
+  n75 --> n236
+  n76 --> n236
+  n81 --> n236
+  n82 --> n236
+  n83 --> n236
+  n84 --> n236
+  n85 --> n236
+  n87 --> n236
+  n88 --> n236
+  n89 --> n236
+  n90 --> n236
+  n91 --> n236
+  n92 --> n236
+  n93 --> n236
+  n94 --> n236
+  n97 --> n236
+  n100 --> n236
+  n234 --> n236
   n235 --> n236
-  n44 --> n237
-  n50 --> n237
-  n11 --> n238
-  n1 --> n239
-  n5 --> n239
-  n6 --> n239
-  n8 --> n239
-  n37 --> n239
-  n238 --> n239
-  n38 --> n239
-  n30 --> n240
-  n32 --> n241
-  n34 --> n241
-  n39 --> n241
-  n42 --> n241
+  n236 --> n237
+  n44 --> n238
+  n50 --> n238
+  n11 --> n239
+  n1 --> n240
+  n5 --> n240
+  n6 --> n240
+  n8 --> n240
+  n37 --> n240
+  n239 --> n240
+  n38 --> n240
+  n30 --> n241
+  n32 --> n242
+  n34 --> n242
+  n39 --> n242
+  n42 --> n242
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -756,16 +758,17 @@ graph TD
   n229["R200"]:::proven
   n230["R201"]:::proven
   n231["R202"]:::proven
-  n232["R70"]:::proven
-  n233["R87"]:::proven
-  n234["R94"]:::proven
-  n235["R35"]:::proven
-  n236["R48"]:::proven
-  n237["R11"]:::proven
-  n238["R2"]:::proven
-  n239["N1"]:::notFormalized
-  n240["N2"]:::notFormalized
-  n241["N4"]:::notFormalized
+  n232["R203"]:::proven
+  n233["R70"]:::proven
+  n234["R87"]:::proven
+  n235["R94"]:::proven
+  n236["R35"]:::proven
+  n237["R48"]:::proven
+  n238["R11"]:::proven
+  n239["R2"]:::proven
+  n240["N1"]:::notFormalized
+  n241["N2"]:::notFormalized
+  n242["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1049,68 +1052,69 @@ graph TD
   n209 -.-> n229
   n229 -.-> n230
   n229 -.-> n231
-  n44 --> n232
-  n57 --> n232
-  n45 --> n232
-  n101 --> n232
-  n102 --> n232
-  n103 --> n232
-  n78 --> n232
-  n77 --> n232
-  n80 --> n232
-  n60 -.-> n232
-  n93 --> n235
-  n55 --> n235
-  n94 --> n235
-  n81 --> n235
-  n91 --> n235
-  n84 --> n235
-  n58 --> n235
-  n87 --> n235
-  n97 --> n235
-  n234 --> n235
-  n44 --> n235
-  n73 --> n235
-  n56 --> n235
-  n100 --> n235
-  n92 --> n235
-  n85 --> n235
-  n53 --> n235
-  n45 --> n235
-  n89 --> n235
-  n90 --> n235
-  n233 --> n235
-  n82 --> n235
-  n74 --> n235
-  n83 --> n235
-  n76 --> n235
-  n75 --> n235
-  n88 -.-> n235
+  n229 -.-> n232
+  n44 --> n233
+  n57 --> n233
+  n45 --> n233
+  n101 --> n233
+  n102 --> n233
+  n103 --> n233
+  n78 --> n233
+  n77 --> n233
+  n80 --> n233
+  n60 -.-> n233
+  n93 --> n236
   n55 --> n236
-  n235 --> n236
+  n94 --> n236
   n81 --> n236
   n91 --> n236
   n84 --> n236
   n58 --> n236
   n87 --> n236
+  n97 --> n236
+  n235 --> n236
+  n44 --> n236
   n73 --> n236
-  n45 --> n236
+  n56 --> n236
   n100 --> n236
-  n44 -.-> n237
-  n50 -.-> n237
-  n11 -.-> n238
-  n1 -.-> n239
-  n5 -.-> n239
-  n6 -.-> n239
-  n8 -.-> n239
-  n37 -.-> n239
-  n238 -.-> n239
-  n38 -.-> n239
-  n30 -.-> n240
-  n32 -.-> n241
-  n34 -.-> n241
-  n39 -.-> n241
-  n42 -.-> n241
+  n92 --> n236
+  n85 --> n236
+  n53 --> n236
+  n45 --> n236
+  n89 --> n236
+  n90 --> n236
+  n234 --> n236
+  n82 --> n236
+  n74 --> n236
+  n83 --> n236
+  n76 --> n236
+  n75 --> n236
+  n88 -.-> n236
+  n55 --> n237
+  n236 --> n237
+  n81 --> n237
+  n91 --> n237
+  n84 --> n237
+  n58 --> n237
+  n87 --> n237
+  n73 --> n237
+  n45 --> n237
+  n100 --> n237
+  n44 -.-> n238
+  n50 -.-> n238
+  n11 -.-> n239
+  n1 -.-> n240
+  n5 -.-> n240
+  n6 -.-> n240
+  n8 -.-> n240
+  n37 -.-> n240
+  n239 -.-> n240
+  n38 -.-> n240
+  n30 -.-> n241
+  n32 -.-> n242
+  n34 -.-> n242
+  n39 -.-> n242
+  n42 -.-> n242
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2985,6 +2989,14 @@ A taxable Canadian corporation earns a refundable credit on clean hydrogen prope
 Carbon capture, transportation, storage and use expenditures earn a refundable credit (60% for direct air capture, 50% for other capture, 37.5% for transportation, storage and use, halved from 2036 and nil after 2040), measured by the share of captured carbon expected to go to eligible uses; if the actual share over a project period falls more than five points short of the projection, the excess credit is recovered, all of it below 10%. Proven: never more than 60%, no recovery within five points, no credit without eligible use, and the accelerated recovery takes the whole credit.
 
 **Lean:** [`Canteen.ITA.CarbonCapture.rate`](../../Canteen/ITA/S127_44/CarbonCapture.lean#L35), [`Canteen.ITA.CarbonCapture.credit`](../../Canteen/ITA/S127_44/CarbonCapture.lean#L49), [`Canteen.ITA.CarbonCapture.effectiveActual`](../../Canteen/ITA/S127_44/CarbonCapture.lean#L53), [`Canteen.ITA.CarbonCapture.recovery`](../../Canteen/ITA/S127_44/CarbonCapture.lean#L56), [`Canteen.ITA.CarbonCapture.preOperation`](../../Canteen/ITA/S127_44/CarbonCapture.lean#L62), [`Canteen.ITA.CarbonCapture.rate_le`](../../Canteen/ITA/S127_44/CarbonCapture.lean#L71), [`Canteen.ITA.CarbonCapture.within_five`](../../Canteen/ITA/S127_44/CarbonCapture.lean#L74), [`Canteen.ITA.CarbonCapture.no_use`](../../Canteen/ITA/S127_44/CarbonCapture.lean#L83), [`Canteen.ITA.CarbonCapture.accelerated`](../../Canteen/ITA/S127_44/CarbonCapture.lean#L85)
+
+### R203. The clean electricity investment tax credit
+
+**Status:** proven · **Citation:** ITA 127.491(1)-(3), (15)-(18); 127.46(2) · **Uses:** R200
+
+Clean electricity property acquired from April 16, 2024 to 2034 earns 15% of its capital cost (5% without the labour election), deemed paid on account of tax or, for a tax-exempt entity that agrees to be bound, paid by the Minister; a disposition within 10 years (20 for natural gas) repays the credit in proportion to the proceeds, and a natural gas system whose emissions average over 68.5 tonnes per gigawatt hour repays it all. Proven: at most 15%, nothing for an exempt entity that has not agreed, and never more repaid than the credit.
+
+**Lean:** [`Canteen.ITA.CleanElectricity.rate`](../../Canteen/ITA/S127_491/CleanElectricity.lean#L27), [`Canteen.ITA.CleanElectricity.Property.eligible`](../../Canteen/ITA/S127_491/CleanElectricity.lean#L47), [`Canteen.ITA.CleanElectricity.Property.credit`](../../Canteen/ITA/S127_491/CleanElectricity.lean#L55), [`Canteen.ITA.CleanElectricity.recapture`](../../Canteen/ITA/S127_491/CleanElectricity.lean#L58), [`Canteen.ITA.CleanElectricity.gasRecovery`](../../Canteen/ITA/S127_491/CleanElectricity.lean#L62), [`Canteen.ITA.CleanElectricity.rate_le`](../../Canteen/ITA/S127_491/CleanElectricity.lean#L71), [`Canteen.ITA.CleanElectricity.credit_le`](../../Canteen/ITA/S127_491/CleanElectricity.lean#L79), [`Canteen.ITA.CleanElectricity.unagreed`](../../Canteen/ITA/S127_491/CleanElectricity.lean#L89), [`Canteen.ITA.CleanElectricity.recapture_le`](../../Canteen/ITA/S127_491/CleanElectricity.lean#L93)
 
 ### R70. A corporation's year, to taxable income and tax
 

@@ -201,6 +201,7 @@ import Canteen.ITA.S125_4.FilmCredits
 import Canteen.ITA.S127_45.CleanTechnology
 import Canteen.ITA.S127_48.CleanHydrogen
 import Canteen.ITA.S127_44.CarbonCapture
+import Canteen.ITA.S127_491.CleanElectricity
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2311,6 +2312,15 @@ def blueprint : Blueprint where
           lean := [``CarbonCapture.rate, ``CarbonCapture.credit, ``CarbonCapture.effectiveActual, ``CarbonCapture.recovery,
             ``CarbonCapture.preOperation, ``CarbonCapture.rate_le, ``CarbonCapture.within_five, ``CarbonCapture.no_use,
             ``CarbonCapture.accelerated], uses := ["R200"] },
+        { id := "R203", kind := .law, title := "The clean electricity investment tax credit", citation := "ITA 127.491(1)-(3), (15)-(18); 127.46(2)"
+          statement := "Clean electricity property acquired from April 16, 2024 to 2034 earns 15% of its capital cost (5% " ++
+            "without the labour election), deemed paid on account of tax or, for a tax-exempt entity that agrees to be bound, " ++
+            "paid by the Minister; a disposition within 10 years (20 for natural gas) repays the credit in proportion to the " ++
+            "proceeds, and a natural gas system whose emissions average over 68.5 tonnes per gigawatt hour repays it all. " ++
+            "Proven: at most 15%, nothing for an exempt entity that has not agreed, and never more repaid than the credit."
+          lean := [``CleanElectricity.rate, ``CleanElectricity.Property.eligible, ``CleanElectricity.Property.credit,
+            ``CleanElectricity.recapture, ``CleanElectricity.gasRecovery, ``CleanElectricity.rate_le, ``CleanElectricity.credit_le,
+            ``CleanElectricity.unagreed, ``CleanElectricity.recapture_le], uses := ["R200"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
