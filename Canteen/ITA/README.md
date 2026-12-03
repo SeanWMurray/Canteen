@@ -231,6 +231,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `Reg5900/SurplusAccounts.lean`: Regulation 5907(1), a foreign affiliate's exempt, taxable and hybrid surplus
 - `S37/ResearchExpenditures.lean`: 37(8), (9) to (9.5), 127(9) "qualified expenditure", (18), (26), and Regulation 2900(4) to (10), SR&ED expenditures and the prescribed proxy amount
 - `S135/CooperativeShares.lean`: 135.1, tax deferred cooperative shares
+- `S137/CreditUnions.lean`: 137(2) to (7), credit unions
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

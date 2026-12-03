@@ -233,6 +233,7 @@ import Canteen.ITA.S190.FinancialInstitutionsCapitalTax
 import Canteen.ITA.Reg5900.SurplusAccounts
 import Canteen.ITA.S37.ResearchExpenditures
 import Canteen.ITA.S135.CooperativeShares
+import Canteen.ITA.S137.CreditUnions
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2719,6 +2720,20 @@ def blueprint : Blueprint where
             ``CooperativeShares.redemptionWithholding, ``CooperativeShares.accounts, ``CooperativeShares.lifetime,
             ``CooperativeShares.deferred, ``CooperativeShares.cooperative_le],
           uses := ["R227"] },
+        { id := "R235", kind := .law, title := "Credit unions", citation := "ITA 137(2)-(7)"
+          statement := "A credit union deducts bonus interest and allocations in proportion to borrowing paid within the year " ++
+            "or 12 months after; members include borrowing allocations on business or investment loans; payments on members' " ++
+            "unlisted shares are interest, not dividends. Its additional deduction (the small business rate on the lesser of " ++
+            "taxable income and 4/3 of 5% of member deposits and shares less the preferred-rate amount, beyond the small " ++
+            "business base) was phased out by 2017. It may pass its dividends and non-taxable gains to member credit unions, " ++
+            "and is a private corporation only for the listed purposes. Proven: no additional deduction for a year after 2016, " ++
+            "never more than the full rate on the base, the phase-out never above 100%, the preferred-rate amount never falls."
+          lean := [``CreditUnions.paymentsDeduction, ``CreditUnions.memberInclusion, ``CreditUnions.interest,
+            ``CreditUnions.maximumCumulativeReserve, ``CreditUnions.preferredRateAmount, ``CreditUnions.phaseOut,
+            ``CreditUnions.base, ``CreditUnions.additionalDeduction, ``CreditUnions.allocate, ``CreditUnions.privateFor,
+            ``CreditUnions.phased_out, ``CreditUnions.additional_le, ``CreditUnions.phaseOut_le, ``CreditUnions.pra_grows,
+            ``CreditUnions.personal_loan],
+          uses := ["R136"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
