@@ -243,6 +243,7 @@ import Canteen.ITA.S142.FinancialInstitutionDebt
 import Canteen.ITA.S142.DebtAccrual
 import Canteen.ITA.S142.FinancialInstitutions
 import Canteen.ITA.S147.EmployerPensionContributions
+import Canteen.ITA.S127.AssistanceRepayments
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2873,6 +2874,27 @@ def blueprint : Blueprint where
             ``EmployerPensionContributions.late, ``EmployerPensionContributions.once,
             ``EmployerPensionContributions.designated],
           uses := [] },
+        { id := "R245", kind := .law, title := "Assistance applied to investment tax credits, and its repayment", citation := "ITA 20(1)(hh); 127(9) \"investment tax credit\" (e.1); 127(10.7), (10.8), (11.1)(a), (b), (18)-(20)"
+          statement := "Assistance or a contract payment for SR&ED reduces the recipient's qualified expenditures year by year " ++
+            "until used up; beyond its own and its non-arm's length performers' expenditures it reduces theirs too, " ++
+            "and otherwise an agreement can transfer it to them. Assistance for property reduces the capital cost for " ++
+            "the credit, as does capitalized interest. Repaying it earns back the specified percentage (15% for " ++
+            "SR&ED), and 127(10.7) restores the extra 20% that the earlier year would have had within its expenditure " ++
+            "limit; assistance no longer expected is deemed repaid. Repaying a 12(1)(x) amount for a deductible " ++
+            "expense is deductible. Proven: assistance is applied at most once in total, never beyond each year's " ++
+            "expenditures; the (10.7) addition is at most 20% of the repayment and nil for a year already at its " ++
+            "limit; received assistance is never deemed repaid; a property-cost repayment not included is not " ++
+            "deductible."
+          lean := [``AssistanceRepayments.Applied.total, ``AssistanceRepayments.applyYear,
+            ``AssistanceRepayments.apply, ``AssistanceRepayments.creditCapitalCost,
+            ``AssistanceRepayments.deemedRepaid, ``AssistanceRepayments.propertyRestored,
+            ``AssistanceRepayments.basicRestored, ``AssistanceRepayments.enhancedRestored,
+            ``AssistanceRepayments.Repayment.deduction, ``AssistanceRepayments.applyYear_le,
+            ``AssistanceRepayments.applyYear_bounds, ``AssistanceRepayments.applied_le,
+            ``AssistanceRepayments.excess_reduces_all, ``AssistanceRepayments.enhanced_restored_le,
+            ``AssistanceRepayments.at_limit, ``AssistanceRepayments.deemed_none,
+            ``AssistanceRepayments.property_cost],
+          uses := ["R166"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

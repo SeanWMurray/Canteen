@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 284 statements:** 265 proven, 16 encoded, 3 not formalized.
+**Status of the 285 statements:** 266 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -284,16 +284,17 @@ graph TD
   n271["R242 · Accruing a financial institution's return on debt"]:::proven
   n272["R243 · Financial institutions and mark-to-market property"]:::proven
   n273["R244 · An employer's registered pension plan contributions"]:::proven
-  n274["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n275["R87 · The student loan interest credit"]:::proven
-  n276["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n277["R35 · An individual's year, to taxable income and tax"]:::proven
-  n278["R48 · The minimum tax"]:::proven
-  n279["R11 · The principal residence exemption"]:::proven
-  n280["R2 · Cost of the substituted property"]:::proven
-  n281["N1 · Inputs decided by other provisions"]:::notFormalized
-  n282["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n283["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n274["R245 · Assistance applied to investment tax credits, and its repayment"]:::proven
+  n275["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n276["R87 · The student loan interest credit"]:::proven
+  n277["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n278["R35 · An individual's year, to taxable income and tax"]:::proven
+  n279["R48 · The minimum tax"]:::proven
+  n280["R11 · The principal residence exemption"]:::proven
+  n281["R2 · Cost of the substituted property"]:::proven
+  n282["N1 · Inputs decided by other provisions"]:::notFormalized
+  n283["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n284["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -541,59 +542,60 @@ graph TD
   n254 --> n267
   n262 --> n269
   n270 --> n271
-  n44 --> n274
-  n45 --> n274
-  n57 --> n274
-  n60 --> n274
-  n77 --> n274
-  n78 --> n274
-  n80 --> n274
-  n101 --> n274
-  n102 --> n274
-  n103 --> n274
-  n44 --> n277
-  n45 --> n277
-  n53 --> n277
-  n55 --> n277
-  n56 --> n277
-  n58 --> n277
-  n73 --> n277
-  n74 --> n277
-  n75 --> n277
-  n76 --> n277
-  n81 --> n277
-  n82 --> n277
-  n83 --> n277
-  n84 --> n277
-  n85 --> n277
-  n87 --> n277
-  n88 --> n277
-  n89 --> n277
-  n90 --> n277
-  n91 --> n277
-  n92 --> n277
-  n93 --> n277
-  n94 --> n277
-  n97 --> n277
-  n100 --> n277
-  n275 --> n277
-  n276 --> n277
+  n195 --> n274
+  n44 --> n275
+  n45 --> n275
+  n57 --> n275
+  n60 --> n275
+  n77 --> n275
+  n78 --> n275
+  n80 --> n275
+  n101 --> n275
+  n102 --> n275
+  n103 --> n275
+  n44 --> n278
+  n45 --> n278
+  n53 --> n278
+  n55 --> n278
+  n56 --> n278
+  n58 --> n278
+  n73 --> n278
+  n74 --> n278
+  n75 --> n278
+  n76 --> n278
+  n81 --> n278
+  n82 --> n278
+  n83 --> n278
+  n84 --> n278
+  n85 --> n278
+  n87 --> n278
+  n88 --> n278
+  n89 --> n278
+  n90 --> n278
+  n91 --> n278
+  n92 --> n278
+  n93 --> n278
+  n94 --> n278
+  n97 --> n278
+  n100 --> n278
+  n276 --> n278
   n277 --> n278
-  n44 --> n279
-  n50 --> n279
-  n11 --> n280
-  n1 --> n281
-  n5 --> n281
-  n6 --> n281
-  n8 --> n281
-  n37 --> n281
-  n280 --> n281
-  n38 --> n281
-  n30 --> n282
-  n32 --> n283
-  n34 --> n283
-  n39 --> n283
-  n42 --> n283
+  n278 --> n279
+  n44 --> n280
+  n50 --> n280
+  n11 --> n281
+  n1 --> n282
+  n5 --> n282
+  n6 --> n282
+  n8 --> n282
+  n37 --> n282
+  n281 --> n282
+  n38 --> n282
+  n30 --> n283
+  n32 --> n284
+  n34 --> n284
+  n39 --> n284
+  n42 --> n284
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -884,16 +886,17 @@ graph TD
   n271["R242"]:::proven
   n272["R243"]:::proven
   n273["R244"]:::proven
-  n274["R70"]:::proven
-  n275["R87"]:::proven
-  n276["R94"]:::proven
-  n277["R35"]:::proven
-  n278["R48"]:::proven
-  n279["R11"]:::proven
-  n280["R2"]:::proven
-  n281["N1"]:::notFormalized
-  n282["N2"]:::notFormalized
-  n283["N4"]:::notFormalized
+  n274["R245"]:::proven
+  n275["R70"]:::proven
+  n276["R87"]:::proven
+  n277["R94"]:::proven
+  n278["R35"]:::proven
+  n279["R48"]:::proven
+  n280["R11"]:::proven
+  n281["R2"]:::proven
+  n282["N1"]:::notFormalized
+  n283["N2"]:::notFormalized
+  n284["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1221,68 +1224,69 @@ graph TD
   n254 -.-> n267
   n262 -.-> n269
   n270 -.-> n271
-  n44 --> n274
-  n57 --> n274
-  n45 --> n274
-  n101 --> n274
-  n102 --> n274
-  n103 --> n274
-  n78 --> n274
-  n77 --> n274
-  n80 --> n274
-  n60 -.-> n274
-  n93 --> n277
-  n55 --> n277
-  n94 --> n277
-  n81 --> n277
-  n91 --> n277
-  n84 --> n277
-  n58 --> n277
-  n87 --> n277
-  n97 --> n277
-  n276 --> n277
-  n44 --> n277
-  n73 --> n277
-  n56 --> n277
-  n100 --> n277
-  n92 --> n277
-  n85 --> n277
-  n53 --> n277
-  n45 --> n277
-  n89 --> n277
-  n90 --> n277
-  n275 --> n277
-  n82 --> n277
-  n74 --> n277
-  n83 --> n277
-  n76 --> n277
-  n75 --> n277
-  n88 -.-> n277
+  n195 --> n274
+  n44 --> n275
+  n57 --> n275
+  n45 --> n275
+  n101 --> n275
+  n102 --> n275
+  n103 --> n275
+  n78 --> n275
+  n77 --> n275
+  n80 --> n275
+  n60 -.-> n275
+  n93 --> n278
   n55 --> n278
-  n277 --> n278
+  n94 --> n278
   n81 --> n278
   n91 --> n278
   n84 --> n278
   n58 --> n278
   n87 --> n278
+  n97 --> n278
+  n277 --> n278
+  n44 --> n278
   n73 --> n278
-  n45 --> n278
+  n56 --> n278
   n100 --> n278
-  n44 -.-> n279
-  n50 -.-> n279
-  n11 -.-> n280
-  n1 -.-> n281
-  n5 -.-> n281
-  n6 -.-> n281
-  n8 -.-> n281
-  n37 -.-> n281
-  n280 -.-> n281
-  n38 -.-> n281
-  n30 -.-> n282
-  n32 -.-> n283
-  n34 -.-> n283
-  n39 -.-> n283
-  n42 -.-> n283
+  n92 --> n278
+  n85 --> n278
+  n53 --> n278
+  n45 --> n278
+  n89 --> n278
+  n90 --> n278
+  n276 --> n278
+  n82 --> n278
+  n74 --> n278
+  n83 --> n278
+  n76 --> n278
+  n75 --> n278
+  n88 -.-> n278
+  n55 --> n279
+  n278 --> n279
+  n81 --> n279
+  n91 --> n279
+  n84 --> n279
+  n58 --> n279
+  n87 --> n279
+  n73 --> n279
+  n45 --> n279
+  n100 --> n279
+  n44 -.-> n280
+  n50 -.-> n280
+  n11 -.-> n281
+  n1 -.-> n282
+  n5 -.-> n282
+  n6 -.-> n282
+  n8 -.-> n282
+  n37 -.-> n282
+  n281 -.-> n282
+  n38 -.-> n282
+  n30 -.-> n283
+  n32 -.-> n284
+  n34 -.-> n284
+  n39 -.-> n284
+  n42 -.-> n284
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3493,6 +3497,14 @@ A bank, trust company, credit union, insurer, money lender or investment dealer 
 An employer deducts registered pension plan contributions made in the year or within 120 days after, for past service of its employees, once: money purchase and multi-employer contributions as the plan is registered, defined benefit contributions only as eligible contributions, recommended by an actuary on a valuation no more than 4 years old and approved by the Minister, which may disregard assets up to the lesser of the surplus and 25% of the liabilities; or prescribed solvency or pension standards contributions, not to a designated plan. Letter of credit payments and a predecessor's former employees count. Proven: the deduction never exceeds the contributions; the disregard is capped; with a surplus up to 25% the current service cost can still be funded, and beyond it a surplus covering that cost forces a contribution holiday; late or already deducted contributions and designated plans get nothing.
 
 **Lean:** [`Canteen.ITA.EmployerPensionContributions.Valuation.supports`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L76), [`Canteen.ITA.EmployerPensionContributions.Valuation.disregarded`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L84), [`Canteen.ITA.EmployerPensionContributions.Valuation.recommendation`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L87), [`Canteen.ITA.EmployerPensionContributions.Contribution.inWindow`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L113), [`Canteen.ITA.EmployerPensionContributions.Contribution.employees`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L117), [`Canteen.ITA.EmployerPensionContributions.Contribution.qualifies`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L121), [`Canteen.ITA.EmployerPensionContributions.deduction`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L133), [`Canteen.ITA.EmployerPensionContributions.deduction_le`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L171), [`Canteen.ITA.EmployerPensionContributions.disregard_le`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L189), [`Canteen.ITA.EmployerPensionContributions.current_service`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L197), [`Canteen.ITA.EmployerPensionContributions.holiday`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L205), [`Canteen.ITA.EmployerPensionContributions.late`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L211), [`Canteen.ITA.EmployerPensionContributions.once`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L215), [`Canteen.ITA.EmployerPensionContributions.designated`](../../Canteen/ITA/S147/EmployerPensionContributions.lean#L219)
+
+### R245. Assistance applied to investment tax credits, and its repayment
+
+**Status:** proven · **Citation:** ITA 20(1)(hh); 127(9) "investment tax credit" (e.1); 127(10.7), (10.8), (11.1)(a), (b), (18)-(20) · **Uses:** R166
+
+Assistance or a contract payment for SR&ED reduces the recipient's qualified expenditures year by year until used up; beyond its own and its non-arm's length performers' expenditures it reduces theirs too, and otherwise an agreement can transfer it to them. Assistance for property reduces the capital cost for the credit, as does capitalized interest. Repaying it earns back the specified percentage (15% for SR&ED), and 127(10.7) restores the extra 20% that the earlier year would have had within its expenditure limit; assistance no longer expected is deemed repaid. Repaying a 12(1)(x) amount for a deductible expense is deductible. Proven: assistance is applied at most once in total, never beyond each year's expenditures; the (10.7) addition is at most 20% of the repayment and nil for a year already at its limit; received assistance is never deemed repaid; a property-cost repayment not included is not deductible.
+
+**Lean:** [`Canteen.ITA.AssistanceRepayments.Applied.total`](../../Canteen/ITA/S127/AssistanceRepayments.lean#L62), [`Canteen.ITA.AssistanceRepayments.applyYear`](../../Canteen/ITA/S127/AssistanceRepayments.lean#L64), [`Canteen.ITA.AssistanceRepayments.apply`](../../Canteen/ITA/S127/AssistanceRepayments.lean#L70), [`Canteen.ITA.AssistanceRepayments.creditCapitalCost`](../../Canteen/ITA/S127/AssistanceRepayments.lean#L81), [`Canteen.ITA.AssistanceRepayments.deemedRepaid`](../../Canteen/ITA/S127/AssistanceRepayments.lean#L87), [`Canteen.ITA.AssistanceRepayments.propertyRestored`](../../Canteen/ITA/S127/AssistanceRepayments.lean#L91), [`Canteen.ITA.AssistanceRepayments.basicRestored`](../../Canteen/ITA/S127/AssistanceRepayments.lean#L94), [`Canteen.ITA.AssistanceRepayments.enhancedRestored`](../../Canteen/ITA/S127/AssistanceRepayments.lean#L97), [`Canteen.ITA.AssistanceRepayments.Repayment.deduction`](../../Canteen/ITA/S127/AssistanceRepayments.lean#L116), [`Canteen.ITA.AssistanceRepayments.applyYear_le`](../../Canteen/ITA/S127/AssistanceRepayments.lean#L126), [`Canteen.ITA.AssistanceRepayments.applyYear_bounds`](../../Canteen/ITA/S127/AssistanceRepayments.lean#L131), [`Canteen.ITA.AssistanceRepayments.applied_le`](../../Canteen/ITA/S127/AssistanceRepayments.lean#L140), [`Canteen.ITA.AssistanceRepayments.excess_reduces_all`](../../Canteen/ITA/S127/AssistanceRepayments.lean#L145), [`Canteen.ITA.AssistanceRepayments.enhanced_restored_le`](../../Canteen/ITA/S127/AssistanceRepayments.lean#L163), [`Canteen.ITA.AssistanceRepayments.at_limit`](../../Canteen/ITA/S127/AssistanceRepayments.lean#L184), [`Canteen.ITA.AssistanceRepayments.deemed_none`](../../Canteen/ITA/S127/AssistanceRepayments.lean#L199), [`Canteen.ITA.AssistanceRepayments.property_cost`](../../Canteen/ITA/S127/AssistanceRepayments.lean#L206)
 
 ### R70. A corporation's year, to taxable income and tax
 
