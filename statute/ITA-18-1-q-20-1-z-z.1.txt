@@ -1,0 +1,11 @@
+Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), paragraphs 18(1)(q), 20(1)(z) and (z.1)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+18(1)(q) an amount paid or payable by the taxpayer for the cancellation of a lease of property of the taxpayer leased by the taxpayer to another person, except to the extent permitted by paragraph 20(1)(z) or 20(1)(z.1);
+
+20(1)(z) the proportion of an amount not otherwise deductible that was paid or that became payable by the taxpayer before the end of the year to a person for the cancellation of a lease of property of the taxpayer leased by the taxpayer to that person that(i)the number of days that remained in the term of the lease (including all renewal periods of the lease), not exceeding 40 years, immediately before its cancellation and that were in the yearis of(ii)the number of days that remained in the term of the lease (including all renewal periods of the lease), not exceeding 40 years, immediately before its cancellation,in any case where the property was owned at the end of the year by the taxpayer or by a person with whom the taxpayer was not dealing at arm’s length and no part of the amount was deductible by the taxpayer under paragraph 20(1)(z.1) in computing the taxpayer’s income for a preceding taxation year;
+
+20(1)(z.1) an amount not otherwise deductible that was paid or that became payable by the taxpayer before the end of the year to a person for the cancellation of a lease of property of the taxpayer leased by the taxpayer to that person, in any case where(i)the property was not owned at the end of the year by the taxpayer or by a person with whom the taxpayer was not dealing at arm’s length, and(ii)no part of the amount was deductible by the taxpayer under this paragraph in computing the taxpayer’s income for any preceding taxation year,to the extent of the amount thereof (or in the case of capital property, 1/2 of the amount thereof) that was not deductible by the taxpayer under paragraph 20(1)(z) in computing the taxpayer’s income for any preceding taxation year;

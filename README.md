@@ -294,6 +294,7 @@ Canteen/
     S95/BaseErosion.lean          95(2)(a.1)-(a.4), (b): base erosion
     S135/PatronageDividends.lean  135: patronage dividends
     S39/UpstreamLoanCurrency.lean 39(2.1)-(2.3): upstream loan currency gains and losses
+    S20/LeaseCancellation.lean    18(1)(q), 20(1)(z), (z.1): lease cancellation payments
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

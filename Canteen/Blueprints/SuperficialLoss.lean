@@ -227,6 +227,7 @@ import Canteen.ITA.S39.ForeignExchange
 import Canteen.ITA.S95.BaseErosion
 import Canteen.ITA.S135.PatronageDividends
 import Canteen.ITA.S39.UpstreamLoanCurrency
+import Canteen.ITA.S20.LeaseCancellation
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2621,6 +2622,15 @@ def blueprint : Blueprint where
             ``UpstreamLoanCurrency.reduction_le, ``UpstreamLoanCurrency.elected_unchanged,
             ``UpstreamLoanCurrency.wholly_owned, ``UpstreamLoanCurrency.outsiders],
           uses := ["R213", "R225"] },
+        { id := "R229", kind := .law, title := "A landlord's payment to cancel a lease", citation := "ITA 18(1)(q); 20(1)(z), (z.1)"
+          statement := "A landlord's payment to cancel a lease is deductible only over the remaining term it bought back (with " ++
+            "renewals, at most 40 years), year by year while it or a non-arm's length person owns the property; in the first " ++
+            "year neither does, what is left (half of it for capital property) is deducted at once. Proven: the deductions " ++
+            "never exceed the payment, and a property kept throughout a term deducts all of it."
+          lean := [``LeaseCancellation.Payment.term, ``LeaseCancellation.Payment.toDay, ``LeaseCancellation.Payment.schedule,
+            ``LeaseCancellation.Payment.deductions, ``LeaseCancellation.Payment.neverDeducted,
+            ``LeaseCancellation.schedule_le, ``LeaseCancellation.deductions_le, ``LeaseCancellation.owned_throughout],
+          uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

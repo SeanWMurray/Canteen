@@ -214,6 +214,7 @@ import Canteen.ITA.S39.ForeignExchange
 import Canteen.ITA.S95.BaseErosion
 import Canteen.ITA.S135.PatronageDividends
 import Canteen.ITA.S39.UpstreamLoanCurrency
+import Canteen.ITA.S20.LeaseCancellation
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -543,6 +544,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S95.BaseErosion, "95(2)(a.1)-(a.4), (b) base erosion"),
    (`Canteen.ITA.S135.PatronageDividends, "135 patronage dividends"),
    (`Canteen.ITA.S39.UpstreamLoanCurrency, "39(2.1)-(2.3) upstream loan currency"),
+   (`Canteen.ITA.S20.LeaseCancellation, "18(1)(q), 20(1)(z), (z.1) lease cancellation"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
