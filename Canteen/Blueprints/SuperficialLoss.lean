@@ -245,6 +245,7 @@ import Canteen.ITA.S142.FinancialInstitutions
 import Canteen.ITA.S147.EmployerPensionContributions
 import Canteen.ITA.S127.AssistanceRepayments
 import Canteen.ITA.S161.LateTax
+import Canteen.ITA.S233.ForeignReporting
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2916,6 +2917,27 @@ def blueprint : Blueprint where
             ``LateTax.penalty_threshold, ``LateTax.penalty_half, ``LateTax.late_filing_le,
             ``LateTax.repeat_le, ``LateTax.paid_no_penalty, ``LateTax.large_cap],
           uses := ["R220"] },
+        { id := "R247", kind := .law, title := "Foreign property and foreign affiliate reporting", citation := "ITA 162(7), (10), (10.1), (10.2); 233.3(1)-(3); 233.4(1), (4)"
+          statement := "A resident taxpayer or a partnership mostly owned by residents, not tax-exempt, reports its specified " ++
+            "foreign property (foreign accounts, property, shares, trusts and debts, but not active business " ++
+            "property, foreign affiliates, personal-use property and the like) for a year in which its total cost " ++
+            "exceeded $100,000 at any time, and files a return for each foreign affiliate. Failing to file costs $25 " ++
+            "a day (between $100 and $2,500); knowingly, $500 a month up to 24 (doubled after a demand); and after 24 " ++
+            "months 5% of the property's greatest cost, each net of the others, with affiliate shares held by a " ++
+            "controlled affiliate at 20%. Proven: the year's peak is at least every day's total, so one day over " ++
+            "$100,000 requires a return; active business property never counts; a nil-income partnership qualifies; " ++
+            "the daily penalty is bounded; the three penalties together are their greatest, not their sum; without " ++
+            "knowledge only the daily penalty applies."
+          lean := [``ForeignReporting.Holding.specified, ``ForeignReporting.Holding.heldOn,
+            ``ForeignReporting.totalOn, ``ForeignReporting.peak, ``ForeignReporting.specifiedTaxpayer,
+            ``ForeignReporting.partnershipTest, ``ForeignReporting.reportingEntity,
+            ``ForeignReporting.affiliateReturns, ``ForeignReporting.dailyPenalty,
+            ``ForeignReporting.grossPenalty, ``ForeignReporting.affiliateCost,
+            ``ForeignReporting.extendedPenalty, ``ForeignReporting.penalties,
+            ``ForeignReporting.total_le_peak, ``ForeignReporting.one_day, ``ForeignReporting.active_excluded,
+            ``ForeignReporting.nil_income, ``ForeignReporting.daily_bounds, ``ForeignReporting.greatest,
+            ``ForeignReporting.innocent],
+          uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

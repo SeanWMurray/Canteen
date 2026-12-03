@@ -243,6 +243,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S147/EmployerPensionContributions.lean`: 20(1)(q), 147.2(1) to (3), (7), (8), and Regulation 8516, an employer's deduction for registered pension plan contributions
 - `S127/AssistanceRepayments.lean`: 20(1)(hh), 127(9) (e.1), 127(10.7), (10.8), (11.1)(a), (b), (18) to (20), assistance applied to investment tax credits and its repayment
 - `S161/LateTax.lean`: 161(1), (2), (2.2), 162(1), (2), 163.1, 235, 248(11), and Regulation 4301, interest and penalties on a corporation's late tax
+- `S233/ForeignReporting.lean`: 162(7), (10), (10.1), (10.2), 233.3 and 233.4, foreign property and foreign affiliate reporting and the penalties for not filing
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

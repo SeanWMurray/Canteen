@@ -274,6 +274,7 @@ import Canteen.ITA.S142.FinancialInstitutions
 import Canteen.ITA.S147.EmployerPensionContributions
 import Canteen.ITA.S127.AssistanceRepayments
 import Canteen.ITA.S161.LateTax
+import Canteen.ITA.S233.ForeignReporting
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -593,3 +594,4 @@ import Canteen.Tests.FinancialInstitutions
 import Canteen.Tests.EmployerPensionContributions
 import Canteen.Tests.AssistanceRepayments
 import Canteen.Tests.LateTax
+import Canteen.Tests.ForeignReporting

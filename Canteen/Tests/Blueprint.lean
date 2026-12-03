@@ -344,6 +344,7 @@ R243: proven
 R244: proven
 R245: proven
 R246: proven
+R247: proven
 R70: proven
 R87: proven
 R94: proven
