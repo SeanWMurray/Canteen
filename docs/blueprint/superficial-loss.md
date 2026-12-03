@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 287 statements:** 268 proven, 16 encoded, 3 not formalized.
+**Status of the 288 statements:** 269 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -287,16 +287,17 @@ graph TD
   n274["R245 · Assistance applied to investment tax credits, and its repayment"]:::proven
   n275["R246 · Interest and penalties on a corporation's late tax"]:::proven
   n276["R247 · Foreign property and foreign affiliate reporting"]:::proven
-  n277["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n278["R87 · The student loan interest credit"]:::proven
-  n279["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n280["R35 · An individual's year, to taxable income and tax"]:::proven
-  n281["R48 · The minimum tax"]:::proven
-  n282["R11 · The principal residence exemption"]:::proven
-  n283["R2 · Cost of the substituted property"]:::proven
-  n284["N1 · Inputs decided by other provisions"]:::notFormalized
-  n285["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n286["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n277["R248 · Corporate residence"]:::proven
+  n278["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n279["R87 · The student loan interest credit"]:::proven
+  n280["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n281["R35 · An individual's year, to taxable income and tax"]:::proven
+  n282["R48 · The minimum tax"]:::proven
+  n283["R11 · The principal residence exemption"]:::proven
+  n284["R2 · Cost of the substituted property"]:::proven
+  n285["N1 · Inputs decided by other provisions"]:::notFormalized
+  n286["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n287["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -546,59 +547,60 @@ graph TD
   n270 --> n271
   n195 --> n274
   n249 --> n275
-  n44 --> n277
-  n45 --> n277
-  n57 --> n277
-  n60 --> n277
-  n77 --> n277
-  n78 --> n277
-  n80 --> n277
-  n101 --> n277
-  n102 --> n277
-  n103 --> n277
-  n44 --> n280
-  n45 --> n280
-  n53 --> n280
-  n55 --> n280
-  n56 --> n280
-  n58 --> n280
-  n73 --> n280
-  n74 --> n280
-  n75 --> n280
-  n76 --> n280
-  n81 --> n280
-  n82 --> n280
-  n83 --> n280
-  n84 --> n280
-  n85 --> n280
-  n87 --> n280
-  n88 --> n280
-  n89 --> n280
-  n90 --> n280
-  n91 --> n280
-  n92 --> n280
-  n93 --> n280
-  n94 --> n280
-  n97 --> n280
-  n100 --> n280
-  n278 --> n280
-  n279 --> n280
+  n245 --> n277
+  n44 --> n278
+  n45 --> n278
+  n57 --> n278
+  n60 --> n278
+  n77 --> n278
+  n78 --> n278
+  n80 --> n278
+  n101 --> n278
+  n102 --> n278
+  n103 --> n278
+  n44 --> n281
+  n45 --> n281
+  n53 --> n281
+  n55 --> n281
+  n56 --> n281
+  n58 --> n281
+  n73 --> n281
+  n74 --> n281
+  n75 --> n281
+  n76 --> n281
+  n81 --> n281
+  n82 --> n281
+  n83 --> n281
+  n84 --> n281
+  n85 --> n281
+  n87 --> n281
+  n88 --> n281
+  n89 --> n281
+  n90 --> n281
+  n91 --> n281
+  n92 --> n281
+  n93 --> n281
+  n94 --> n281
+  n97 --> n281
+  n100 --> n281
+  n279 --> n281
   n280 --> n281
-  n44 --> n282
-  n50 --> n282
-  n11 --> n283
-  n1 --> n284
-  n5 --> n284
-  n6 --> n284
-  n8 --> n284
-  n37 --> n284
-  n283 --> n284
-  n38 --> n284
-  n30 --> n285
-  n32 --> n286
-  n34 --> n286
-  n39 --> n286
-  n42 --> n286
+  n281 --> n282
+  n44 --> n283
+  n50 --> n283
+  n11 --> n284
+  n1 --> n285
+  n5 --> n285
+  n6 --> n285
+  n8 --> n285
+  n37 --> n285
+  n284 --> n285
+  n38 --> n285
+  n30 --> n286
+  n32 --> n287
+  n34 --> n287
+  n39 --> n287
+  n42 --> n287
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -892,16 +894,17 @@ graph TD
   n274["R245"]:::proven
   n275["R246"]:::proven
   n276["R247"]:::proven
-  n277["R70"]:::proven
-  n278["R87"]:::proven
-  n279["R94"]:::proven
-  n280["R35"]:::proven
-  n281["R48"]:::proven
-  n282["R11"]:::proven
-  n283["R2"]:::proven
-  n284["N1"]:::notFormalized
-  n285["N2"]:::notFormalized
-  n286["N4"]:::notFormalized
+  n277["R248"]:::proven
+  n278["R70"]:::proven
+  n279["R87"]:::proven
+  n280["R94"]:::proven
+  n281["R35"]:::proven
+  n282["R48"]:::proven
+  n283["R11"]:::proven
+  n284["R2"]:::proven
+  n285["N1"]:::notFormalized
+  n286["N2"]:::notFormalized
+  n287["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1231,68 +1234,69 @@ graph TD
   n270 -.-> n271
   n195 --> n274
   n249 -.-> n275
-  n44 --> n277
-  n57 --> n277
-  n45 --> n277
-  n101 --> n277
-  n102 --> n277
-  n103 --> n277
-  n78 --> n277
-  n77 --> n277
-  n80 --> n277
-  n60 -.-> n277
-  n93 --> n280
-  n55 --> n280
-  n94 --> n280
-  n81 --> n280
-  n91 --> n280
-  n84 --> n280
-  n58 --> n280
-  n87 --> n280
-  n97 --> n280
-  n279 --> n280
-  n44 --> n280
-  n73 --> n280
-  n56 --> n280
-  n100 --> n280
-  n92 --> n280
-  n85 --> n280
-  n53 --> n280
-  n45 --> n280
-  n89 --> n280
-  n90 --> n280
-  n278 --> n280
-  n82 --> n280
-  n74 --> n280
-  n83 --> n280
-  n76 --> n280
-  n75 --> n280
-  n88 -.-> n280
+  n245 -.-> n277
+  n44 --> n278
+  n57 --> n278
+  n45 --> n278
+  n101 --> n278
+  n102 --> n278
+  n103 --> n278
+  n78 --> n278
+  n77 --> n278
+  n80 --> n278
+  n60 -.-> n278
+  n93 --> n281
   n55 --> n281
-  n280 --> n281
+  n94 --> n281
   n81 --> n281
   n91 --> n281
   n84 --> n281
   n58 --> n281
   n87 --> n281
+  n97 --> n281
+  n280 --> n281
+  n44 --> n281
   n73 --> n281
-  n45 --> n281
+  n56 --> n281
   n100 --> n281
-  n44 -.-> n282
-  n50 -.-> n282
-  n11 -.-> n283
-  n1 -.-> n284
-  n5 -.-> n284
-  n6 -.-> n284
-  n8 -.-> n284
-  n37 -.-> n284
-  n283 -.-> n284
-  n38 -.-> n284
-  n30 -.-> n285
-  n32 -.-> n286
-  n34 -.-> n286
-  n39 -.-> n286
-  n42 -.-> n286
+  n92 --> n281
+  n85 --> n281
+  n53 --> n281
+  n45 --> n281
+  n89 --> n281
+  n90 --> n281
+  n279 --> n281
+  n82 --> n281
+  n74 --> n281
+  n83 --> n281
+  n76 --> n281
+  n75 --> n281
+  n88 -.-> n281
+  n55 --> n282
+  n281 --> n282
+  n81 --> n282
+  n91 --> n282
+  n84 --> n282
+  n58 --> n282
+  n87 --> n282
+  n73 --> n282
+  n45 --> n282
+  n100 --> n282
+  n44 -.-> n283
+  n50 -.-> n283
+  n11 -.-> n284
+  n1 -.-> n285
+  n5 -.-> n285
+  n6 -.-> n285
+  n8 -.-> n285
+  n37 -.-> n285
+  n284 -.-> n285
+  n38 -.-> n285
+  n30 -.-> n286
+  n32 -.-> n287
+  n34 -.-> n287
+  n39 -.-> n287
+  n42 -.-> n287
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3527,6 +3531,14 @@ Unpaid instalments bear interest, compounded daily at the basic rate plus 4 poin
 A resident taxpayer or a partnership mostly owned by residents, not tax-exempt, reports its specified foreign property (foreign accounts, property, shares, trusts and debts, but not active business property, foreign affiliates, personal-use property and the like) for a year in which its total cost exceeded $100,000 at any time, and files a return for each foreign affiliate. Failing to file costs $25 a day (between $100 and $2,500); knowingly, $500 a month up to 24 (doubled after a demand); and after 24 months 5% of the property's greatest cost, each net of the others, with affiliate shares held by a controlled affiliate at 20%. Proven: the year's peak is at least every day's total, so one day over $100,000 requires a return; active business property never counts; a nil-income partnership qualifies; the daily penalty is bounded; the three penalties together are their greatest, not their sum; without knowledge only the daily penalty applies.
 
 **Lean:** [`Canteen.ITA.ForeignReporting.Holding.specified`](../../Canteen/ITA/S233/ForeignReporting.lean#L55), [`Canteen.ITA.ForeignReporting.Holding.heldOn`](../../Canteen/ITA/S233/ForeignReporting.lean#L57), [`Canteen.ITA.ForeignReporting.totalOn`](../../Canteen/ITA/S233/ForeignReporting.lean#L59), [`Canteen.ITA.ForeignReporting.peak`](../../Canteen/ITA/S233/ForeignReporting.lean#L63), [`Canteen.ITA.ForeignReporting.specifiedTaxpayer`](../../Canteen/ITA/S233/ForeignReporting.lean#L67), [`Canteen.ITA.ForeignReporting.partnershipTest`](../../Canteen/ITA/S233/ForeignReporting.lean#L70), [`Canteen.ITA.ForeignReporting.reportingEntity`](../../Canteen/ITA/S233/ForeignReporting.lean#L76), [`Canteen.ITA.ForeignReporting.affiliateReturns`](../../Canteen/ITA/S233/ForeignReporting.lean#L80), [`Canteen.ITA.ForeignReporting.dailyPenalty`](../../Canteen/ITA/S233/ForeignReporting.lean#L86), [`Canteen.ITA.ForeignReporting.grossPenalty`](../../Canteen/ITA/S233/ForeignReporting.lean#L89), [`Canteen.ITA.ForeignReporting.affiliateCost`](../../Canteen/ITA/S233/ForeignReporting.lean#L93), [`Canteen.ITA.ForeignReporting.extendedPenalty`](../../Canteen/ITA/S233/ForeignReporting.lean#L96), [`Canteen.ITA.ForeignReporting.penalties`](../../Canteen/ITA/S233/ForeignReporting.lean#L100), [`Canteen.ITA.ForeignReporting.total_le_peak`](../../Canteen/ITA/S233/ForeignReporting.lean#L121), [`Canteen.ITA.ForeignReporting.one_day`](../../Canteen/ITA/S233/ForeignReporting.lean#L129), [`Canteen.ITA.ForeignReporting.active_excluded`](../../Canteen/ITA/S233/ForeignReporting.lean#L136), [`Canteen.ITA.ForeignReporting.nil_income`](../../Canteen/ITA/S233/ForeignReporting.lean#L140), [`Canteen.ITA.ForeignReporting.daily_bounds`](../../Canteen/ITA/S233/ForeignReporting.lean#L143), [`Canteen.ITA.ForeignReporting.greatest`](../../Canteen/ITA/S233/ForeignReporting.lean#L152), [`Canteen.ITA.ForeignReporting.innocent`](../../Canteen/ITA/S233/ForeignReporting.lean#L160)
+
+### R248. Corporate residence
+
+**Status:** proven · **Citation:** ITA 250(4), (5), (5.1) · **Uses:** R216
+
+A corporation incorporated in Canada after April 26, 1965 is deemed resident; one incorporated here earlier is if it was resident or carried on business here since; others are resident where their central management and control is. Articles of continuance move the place of incorporation from then on. A treaty tie-breaker that makes it resident only in the other country makes it non-resident. Proven: a Canadian corporation is resident however managed, unless a treaty says otherwise; the treaty overrides everything; continued out and managed abroad, it is not resident from the continuance; continued in, it is.
+
+**Lean:** [`Canteen.ITA.CorporateResidence.Corporation`](../../Canteen/ITA/S250/CorporateResidence.lean#L26), [`Canteen.ITA.CorporateResidence.incorporation`](../../Canteen/ITA/S250/CorporateResidence.lean#L43), [`Canteen.ITA.CorporateResidence.deemedResident`](../../Canteen/ITA/S250/CorporateResidence.lean#L47), [`Canteen.ITA.CorporateResidence.resident`](../../Canteen/ITA/S250/CorporateResidence.lean#L52), [`Canteen.ITA.CorporateResidence.emigrates`](../../Canteen/ITA/S250/CorporateResidence.lean#L56), [`Canteen.ITA.CorporateResidence.canadian`](../../Canteen/ITA/S250/CorporateResidence.lean#L61), [`Canteen.ITA.CorporateResidence.treaty`](../../Canteen/ITA/S250/CorporateResidence.lean#L67), [`Canteen.ITA.CorporateResidence.continued_out`](../../Canteen/ITA/S250/CorporateResidence.lean#L71), [`Canteen.ITA.CorporateResidence.continued_in`](../../Canteen/ITA/S250/CorporateResidence.lean#L76)
 
 ### R70. A corporation's year, to taxable income and tax
 

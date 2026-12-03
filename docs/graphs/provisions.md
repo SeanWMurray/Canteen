@@ -261,8 +261,9 @@ flowchart BT
   v252["127(18)-(20), (10.7) assistance repayment"]:::prov
   v253["161, 163.1 interest and penalties"]:::prov
   v254["233.3, 233.4 foreign reporting"]:::prov
-  v255["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v256["50(2) bad personal-use debts"]:::prov
+  v255["250(4) corporate residence"]:::prov
+  v256["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v257["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -383,13 +384,13 @@ flowchart BT
   v81 --> v204
   v81 --> v205
   v173 --> v252
-  v19 --> v255
-  v20 --> v255
-  v32 --> v255
-  v80 --> v255
-  v71 --> v255
-  v81 --> v255
-  v73 --> v255
-  v35 --> v255
+  v19 --> v256
+  v20 --> v256
+  v32 --> v256
+  v80 --> v256
+  v71 --> v256
+  v81 --> v256
+  v73 --> v256
+  v35 --> v256
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

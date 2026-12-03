@@ -246,6 +246,7 @@ import Canteen.ITA.S147.EmployerPensionContributions
 import Canteen.ITA.S127.AssistanceRepayments
 import Canteen.ITA.S161.LateTax
 import Canteen.ITA.S233.ForeignReporting
+import Canteen.ITA.S250.CorporateResidence
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2938,6 +2939,19 @@ def blueprint : Blueprint where
             ``ForeignReporting.nil_income, ``ForeignReporting.daily_bounds, ``ForeignReporting.greatest,
             ``ForeignReporting.innocent],
           uses := [] },
+        { id := "R248", kind := .law, title := "Corporate residence", citation := "ITA 250(4), (5), (5.1)"
+          statement := "A corporation incorporated in Canada after April 26, 1965 is deemed resident; one incorporated here " ++
+            "earlier is if it was resident or carried on business here since; others are resident where their central " ++
+            "management and control is. Articles of continuance move the place of incorporation from then on. A " ++
+            "treaty tie-breaker that makes it resident only in the other country makes it non-resident. Proven: a " ++
+            "Canadian corporation is resident however managed, unless a treaty says otherwise; the treaty overrides " ++
+            "everything; continued out and managed abroad, it is not resident from the continuance; continued in, it " ++
+            "is."
+          lean := [``CorporateResidence.Corporation, ``CorporateResidence.incorporation,
+            ``CorporateResidence.deemedResident, ``CorporateResidence.resident,
+            ``CorporateResidence.emigrates, ``CorporateResidence.canadian, ``CorporateResidence.treaty,
+            ``CorporateResidence.continued_out, ``CorporateResidence.continued_in],
+          uses := ["R216"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
