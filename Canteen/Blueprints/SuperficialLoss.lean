@@ -215,6 +215,7 @@ import Canteen.ITA.S90.UpstreamLoans
 import Canteen.ITA.S78.UnpaidAmounts
 import Canteen.ITA.S249.DeemedYearEnd
 import Canteen.ITA.S219.CorporateEmigration
+import Canteen.ITA.S13.AvailableForUse
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2461,6 +2462,19 @@ def blueprint : Blueprint where
             ``CorporateEmigration.Facts.rateBp, ``CorporateEmigration.Facts.tax, ``CorporateEmigration.rate_le,
             ``CorporateEmigration.tax_le, ``CorporateEmigration.dumping_raises, ``CorporateEmigration.no_surplus],
           uses := ["R86", "R178", "R215"] },
+        { id := "R217", kind := .law, title := "Available-for-use rules", citation := "ITA 13(26)-(32)"
+          statement := "No capital cost allowance until property becomes available for use: at the earliest of first use, " ++
+            "delivery when capable of production, the special tests, disposition, and the start of the first year beginning " ++
+            "more than 357 days after the year of acquisition (a building: use, completion, the same rolling start); a " ++
+            "long-term project may elect to have its older unavailable cost become available year by year; property from a " ++
+            "non-arm's length person keeps that person's status and acquisition time; and rent to a non-arm's length lessor " ++
+            "before availability becomes Class 13 cost. Proven: never later than the rolling start or the disposition, " ++
+            "available on acquisition from a non-arm's length user, and the project election never makes more available " ++
+            "than the largest eligible cost."
+          lean := [``AvailableForUse.rollingStart, ``AvailableForUse.earliest, ``AvailableForUse.Property.availableForUse,
+            ``AvailableForUse.uccAddition, ``AvailableForUse.projectSchedule, ``AvailableForUse.leaseCost,
+            ``AvailableForUse.earliest_le, ``AvailableForUse.by_rolling_start, ``AvailableForUse.by_disposition,
+            ``AvailableForUse.non_arms_length, ``AvailableForUse.project_total], uses := ["R96"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

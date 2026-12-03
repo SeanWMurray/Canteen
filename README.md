@@ -282,6 +282,7 @@ Canteen/
     S78/UnpaidAmounts.lean        78: unpaid amounts
     S249/DeemedYearEnd.lean       249(3.1), (4): deemed year-ends; short years
     S219/CorporateEmigration.lean 128.1(4), 219.1, 219.3: corporate emigration
+    S13/AvailableForUse.lean      13(26)-(32): available-for-use rules
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not
