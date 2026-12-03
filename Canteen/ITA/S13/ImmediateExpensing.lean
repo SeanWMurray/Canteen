@@ -27,7 +27,8 @@ namespace Canteen.ITA.ImmediateExpensing
 inductive Person where
   | ccpc
   | individual
-  | partnership
+  /-- A Canadian partnership of eligible persons; whether all its members are individuals throughout the year. -/
+  | partnership (allIndividuals : Bool)
   deriving Repr, DecidableEq, Inhabited
 
 /-- "immediate expensing property": its class and dates (year and month acquired, year available for use), and whether
@@ -50,7 +51,8 @@ def Property.eligible (who : Person) (p : Property) : Bool :=
   (match who with
     | .ccpc => (p.acquiredYear > 2021 || (p.acquiredYear == 2021 && (p.acquiredMonth > 4 || (p.acquiredMonth == 4 && p.acquiredDay > 18))))
         && p.availableYear < 2024
-    | _ => p.acquiredYear > 2021 && p.availableYear < 2025)
+    | .individual => p.acquiredYear > 2021 && p.availableYear < 2025
+    | .partnership allIndividuals => p.acquiredYear > 2021 && p.availableYear < (if allIndividuals then 2025 else 2024))
 
 /-- 1104(3.2), (3.3): the limit, in cents. -/
 def limit (associated : Bool) (assignedPct : Nat := 0) (totalPct : Nat := 100) : Cents :=

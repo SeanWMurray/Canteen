@@ -31,5 +31,8 @@ example : deduction { who := .individual, designated := [{ equipment with acquir
   decide
 -- Used property bought from a related person: not eligible.
 example : ({ equipment with newOrArmsLength := false } : Property).eligible .ccpc = false := by decide
+-- (b): a partnership with a corporate member must have it available before 2024; one of individuals, before 2025.
+example : ({ equipment with availableYear := 2024 } : Property).eligible (.partnership false) = false := by decide
+example : ({ equipment with availableYear := 2024 } : Property).eligible (.partnership true) = true := by decide
 
 end Canteen.Tests.ImmediateExpensing
