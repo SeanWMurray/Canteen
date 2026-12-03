@@ -294,6 +294,7 @@ import Canteen.ITA.S183_1.DividendSubstitutes
 import Canteen.ITA.S125_2.ZeroEmissionManufacturing
 import Canteen.ITA.S94_1.OffshoreInvestmentFunds
 import Canteen.ITA.S80_3.LivestockDeferral
+import Canteen.ITA.S125_7.WageSubsidy
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -633,3 +634,4 @@ import Canteen.Tests.DividendSubstitutes
 import Canteen.Tests.ZeroEmissionManufacturing
 import Canteen.Tests.OffshoreInvestmentFunds
 import Canteen.Tests.LivestockDeferral
+import Canteen.Tests.WageSubsidy

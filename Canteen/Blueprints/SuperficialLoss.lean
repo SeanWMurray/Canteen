@@ -265,6 +265,7 @@ import Canteen.ITA.S183_1.DividendSubstitutes
 import Canteen.ITA.S125_2.ZeroEmissionManufacturing
 import Canteen.ITA.S94_1.OffshoreInvestmentFunds
 import Canteen.ITA.S80_3.LivestockDeferral
+import Canteen.ITA.S125_7.WageSubsidy
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3320,6 +3321,27 @@ def blueprint : Blueprint where
             ``LivestockDeferral.halves_le, ``LivestockDeferral.recapture_le,
             ``LivestockDeferral.recapture_all],
           uses := ["R79", "R167", "R265"] },
+        { id := "R267", kind := .law, title := "The Canada emergency wage subsidy", citation := "ITA 125.7(1) \"base percentage\", \"top-up percentage\", \"revenue reduction percentage\", (2), (2.01), (5)(a), (6), (9)-(9.2)"
+          statement := "For each of twenty-eight four-week periods from March 2020 to May 2022, an employer whose revenue fell " ++
+            "is deemed to have overpaid its tax. For the first four periods (revenue down 15%, then 30%) it gets for " ++
+            "each employee and week the greater of 75% of pay up to $847 (nil if not at arm's length) and the least " ++
+            "of pay, 75% of baseline pay and $847. Later it gets a base percentage (stepping down with the period and " ++
+            "with the decline) plus a top-up for declines over 50%, times pay up to $1,129 (up to baseline pay if not " ++
+            "at arm's length), with separate rules for employees on leave with pay, less the 10% subsidy and " ++
+            "work-sharing benefits, plus employer contributions for those on leave. A lower decline is raised to the " ++
+            "previous period's; public companies paying dividends to individuals get nothing. Proven: the base " ++
+            "percentage at most 75% and the top-up at most 35%, both nil without a decline, the safe harbour never " ++
+            "lowering the decline, at most $846.75 a week from (E + F) × G at a combined 75%, nil for a non-arm's " ++
+            "length employee with no baseline, nil after dividends, never more than claimed, and only one of the wage " ++
+            "and hiring subsidies."
+          lean := [``WageSubsidy.reduction, ``WageSubsidy.specified, ``WageSubsidy.basePct,
+            ``WageSubsidy.topUpPct, ``WageSubsidy.Period.rrp, ``WageSubsidy.Period.topUpRrp,
+            ``WageSubsidy.Period.qualifies, ``WageSubsidy.Week.early, ``WageSubsidy.Week.later,
+            ``WageSubsidy.Week.amount, ``WageSubsidy.Week.d, ``WageSubsidy.subsidy, ``WageSubsidy.choose,
+            ``WageSubsidy.base_le, ``WageSubsidy.topUp_le, ``WageSubsidy.base_zero, ``WageSubsidy.topUp_zero,
+            ``WageSubsidy.safe_harbour, ``WageSubsidy.later_le, ``WageSubsidy.non_arms_length,
+            ``WageSubsidy.dividends, ``WageSubsidy.claimed_le, ``WageSubsidy.choose_one],
+          uses := ["R180", "R262", "R266"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
