@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 302 statements:** 283 proven, 16 encoded, 3 not formalized.
+**Status of the 303 statements:** 284 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -302,16 +302,17 @@ graph TD
   n289["R260 · Tax shelter investments"]:::proven
   n290["R261 · Distress preferred shares"]:::proven
   n291["R262 · The Canadian journalism labour tax credit"]:::proven
-  n292["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n293["R87 · The student loan interest credit"]:::proven
-  n294["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n295["R35 · An individual's year, to taxable income and tax"]:::proven
-  n296["R48 · The minimum tax"]:::proven
-  n297["R11 · The principal residence exemption"]:::proven
-  n298["R2 · Cost of the substituted property"]:::proven
-  n299["N1 · Inputs decided by other provisions"]:::notFormalized
-  n300["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n301["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n292["R263 · Tax on dividend substitutes"]:::proven
+  n293["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n294["R87 · The student loan interest credit"]:::proven
+  n295["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n296["R35 · An individual's year, to taxable income and tax"]:::proven
+  n297["R48 · The minimum tax"]:::proven
+  n298["R11 · The principal residence exemption"]:::proven
+  n299["R2 · Cost of the substituted property"]:::proven
+  n300["N1 · Inputs decided by other provisions"]:::notFormalized
+  n301["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n302["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -591,59 +592,61 @@ graph TD
   n209 --> n291
   n228 --> n291
   n290 --> n291
-  n44 --> n292
-  n45 --> n292
-  n57 --> n292
-  n60 --> n292
-  n77 --> n292
-  n78 --> n292
-  n80 --> n292
-  n101 --> n292
-  n102 --> n292
-  n103 --> n292
-  n44 --> n295
-  n45 --> n295
-  n53 --> n295
-  n55 --> n295
-  n56 --> n295
-  n58 --> n295
-  n73 --> n295
-  n74 --> n295
-  n75 --> n295
-  n76 --> n295
-  n81 --> n295
-  n82 --> n295
-  n83 --> n295
-  n84 --> n295
-  n85 --> n295
-  n87 --> n295
-  n88 --> n295
-  n89 --> n295
-  n90 --> n295
-  n91 --> n295
-  n92 --> n295
-  n93 --> n295
-  n94 --> n295
-  n97 --> n295
-  n100 --> n295
-  n293 --> n295
-  n294 --> n295
+  n283 --> n292
+  n291 --> n292
+  n44 --> n293
+  n45 --> n293
+  n57 --> n293
+  n60 --> n293
+  n77 --> n293
+  n78 --> n293
+  n80 --> n293
+  n101 --> n293
+  n102 --> n293
+  n103 --> n293
+  n44 --> n296
+  n45 --> n296
+  n53 --> n296
+  n55 --> n296
+  n56 --> n296
+  n58 --> n296
+  n73 --> n296
+  n74 --> n296
+  n75 --> n296
+  n76 --> n296
+  n81 --> n296
+  n82 --> n296
+  n83 --> n296
+  n84 --> n296
+  n85 --> n296
+  n87 --> n296
+  n88 --> n296
+  n89 --> n296
+  n90 --> n296
+  n91 --> n296
+  n92 --> n296
+  n93 --> n296
+  n94 --> n296
+  n97 --> n296
+  n100 --> n296
+  n294 --> n296
   n295 --> n296
-  n44 --> n297
-  n50 --> n297
-  n11 --> n298
-  n1 --> n299
-  n5 --> n299
-  n6 --> n299
-  n8 --> n299
-  n37 --> n299
-  n298 --> n299
-  n38 --> n299
-  n30 --> n300
-  n32 --> n301
-  n34 --> n301
-  n39 --> n301
-  n42 --> n301
+  n296 --> n297
+  n44 --> n298
+  n50 --> n298
+  n11 --> n299
+  n1 --> n300
+  n5 --> n300
+  n6 --> n300
+  n8 --> n300
+  n37 --> n300
+  n299 --> n300
+  n38 --> n300
+  n30 --> n301
+  n32 --> n302
+  n34 --> n302
+  n39 --> n302
+  n42 --> n302
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -952,16 +955,17 @@ graph TD
   n289["R260"]:::proven
   n290["R261"]:::proven
   n291["R262"]:::proven
-  n292["R70"]:::proven
-  n293["R87"]:::proven
-  n294["R94"]:::proven
-  n295["R35"]:::proven
-  n296["R48"]:::proven
-  n297["R11"]:::proven
-  n298["R2"]:::proven
-  n299["N1"]:::notFormalized
-  n300["N2"]:::notFormalized
-  n301["N4"]:::notFormalized
+  n292["R263"]:::proven
+  n293["R70"]:::proven
+  n294["R87"]:::proven
+  n295["R94"]:::proven
+  n296["R35"]:::proven
+  n297["R48"]:::proven
+  n298["R11"]:::proven
+  n299["R2"]:::proven
+  n300["N1"]:::notFormalized
+  n301["N2"]:::notFormalized
+  n302["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1321,68 +1325,70 @@ graph TD
   n209 -.-> n291
   n228 -.-> n291
   n290 -.-> n291
-  n44 --> n292
-  n57 --> n292
-  n45 --> n292
-  n101 --> n292
-  n102 --> n292
-  n103 --> n292
-  n78 --> n292
-  n77 --> n292
-  n80 --> n292
-  n60 -.-> n292
-  n93 --> n295
-  n55 --> n295
-  n94 --> n295
-  n81 --> n295
-  n91 --> n295
-  n84 --> n295
-  n58 --> n295
-  n87 --> n295
-  n97 --> n295
-  n294 --> n295
-  n44 --> n295
-  n73 --> n295
-  n56 --> n295
-  n100 --> n295
-  n92 --> n295
-  n85 --> n295
-  n53 --> n295
-  n45 --> n295
-  n89 --> n295
-  n90 --> n295
-  n293 --> n295
-  n82 --> n295
-  n74 --> n295
-  n83 --> n295
-  n76 --> n295
-  n75 --> n295
-  n88 -.-> n295
+  n283 -.-> n292
+  n291 -.-> n292
+  n44 --> n293
+  n57 --> n293
+  n45 --> n293
+  n101 --> n293
+  n102 --> n293
+  n103 --> n293
+  n78 --> n293
+  n77 --> n293
+  n80 --> n293
+  n60 -.-> n293
+  n93 --> n296
   n55 --> n296
-  n295 --> n296
+  n94 --> n296
   n81 --> n296
   n91 --> n296
   n84 --> n296
   n58 --> n296
   n87 --> n296
+  n97 --> n296
+  n295 --> n296
+  n44 --> n296
   n73 --> n296
-  n45 --> n296
+  n56 --> n296
   n100 --> n296
-  n44 -.-> n297
-  n50 -.-> n297
-  n11 -.-> n298
-  n1 -.-> n299
-  n5 -.-> n299
-  n6 -.-> n299
-  n8 -.-> n299
-  n37 -.-> n299
-  n298 -.-> n299
-  n38 -.-> n299
-  n30 -.-> n300
-  n32 -.-> n301
-  n34 -.-> n301
-  n39 -.-> n301
-  n42 -.-> n301
+  n92 --> n296
+  n85 --> n296
+  n53 --> n296
+  n45 --> n296
+  n89 --> n296
+  n90 --> n296
+  n294 --> n296
+  n82 --> n296
+  n74 --> n296
+  n83 --> n296
+  n76 --> n296
+  n75 --> n296
+  n88 -.-> n296
+  n55 --> n297
+  n296 --> n297
+  n81 --> n297
+  n91 --> n297
+  n84 --> n297
+  n58 --> n297
+  n87 --> n297
+  n73 --> n297
+  n45 --> n297
+  n100 --> n297
+  n44 -.-> n298
+  n50 -.-> n298
+  n11 -.-> n299
+  n1 -.-> n300
+  n5 -.-> n300
+  n6 -.-> n300
+  n8 -.-> n300
+  n37 -.-> n300
+  n299 -.-> n300
+  n38 -.-> n300
+  n30 -.-> n301
+  n32 -.-> n302
+  n34 -.-> n302
+  n39 -.-> n302
+  n42 -.-> n302
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3737,6 +3743,14 @@ A distress preferred share (a share issued in financial difficulty in place of d
 A qualified Canadian journalism organization without a broadcasting licence (and Canadian-owned, if a corporation with share capital) is deemed to have paid tax of 35% of its qualifying labour expenditures for years before 2027 and 25% after (prorated by days for a year straddling 2027), less its Aid to Publishers funding. For each newsroom employee working at least 26 hours a week, employed for 40 consecutive weeks and spending at least 75% of their time on original written news, the expenditure is the lesser of $85,000 (prorated for a short year) and the salary less assistance. A partnership's credit goes to its eligible members by their specified proportions; the credit is itself assistance. Proven: at most $85,000 per employee, none for an ineligible employee, the credit within 35% of the expenditures, none for a non-qualifying organization, and a member's share within the credit.
 
 **Lean:** [`Canteen.ITA.JournalismLabourCredit.Organization.qualifying`](../../Canteen/ITA/S125_6/JournalismLabourCredit.lean#L34), [`Canteen.ITA.JournalismLabourCredit.Employee.eligible`](../../Canteen/ITA/S125_6/JournalismLabourCredit.lean#L48), [`Canteen.ITA.JournalismLabourCredit.Employee.expenditure`](../../Canteen/ITA/S125_6/JournalismLabourCredit.lean#L51), [`Canteen.ITA.JournalismLabourCredit.Year.total`](../../Canteen/ITA/S125_6/JournalismLabourCredit.lean#L64), [`Canteen.ITA.JournalismLabourCredit.credit`](../../Canteen/ITA/S125_6/JournalismLabourCredit.lean#L66), [`Canteen.ITA.JournalismLabourCredit.memberShare`](../../Canteen/ITA/S125_6/JournalismLabourCredit.lean#L74), [`Canteen.ITA.JournalismLabourCredit.expenditure_le`](../../Canteen/ITA/S125_6/JournalismLabourCredit.lean#L80), [`Canteen.ITA.JournalismLabourCredit.ineligible`](../../Canteen/ITA/S125_6/JournalismLabourCredit.lean#L89), [`Canteen.ITA.JournalismLabourCredit.credit_le`](../../Canteen/ITA/S125_6/JournalismLabourCredit.lean#L106), [`Canteen.ITA.JournalismLabourCredit.not_qualifying`](../../Canteen/ITA/S125_6/JournalismLabourCredit.lean#L114), [`Canteen.ITA.JournalismLabourCredit.share_le`](../../Canteen/ITA/S125_6/JournalismLabourCredit.lean#L117)
+
+### R263. Tax on dividend substitutes
+
+**Status:** proven · **Citation:** ITA 183.1(1)-(7) · **Uses:** R254, R262
+
+A public corporation, or a Canadian resident with openly traded shares (not a mutual fund corporation), pays 45% of any amount it or a non-arm's length person pays, directly or through another, as proceeds of disposition in place of dividends it would normally have paid, where a purpose was to let individual or non-resident shareholders take proceeds instead of dividends. A buyback premium over paid-up capital after a below-value stock dividend, and the part of a share's price paying for a declared unpaid dividend, are such substitutes; the shareholder's gain is then not eligible for the capital gains exemption. Proven: the tax within 45% of the proceeds, none without the purpose or for a mutual fund corporation, and at least 45% of the premium in the stock dividend case.
+
+**Lean:** [`Canteen.ITA.DividendSubstitutes.Corporation.subject`](../../Canteen/ITA/S183_1/DividendSubstitutes.lean#L32), [`Canteen.ITA.DividendSubstitutes.Payment.substitute`](../../Canteen/ITA/S183_1/DividendSubstitutes.lean#L49), [`Canteen.ITA.DividendSubstitutes.tax`](../../Canteen/ITA/S183_1/DividendSubstitutes.lean#L54), [`Canteen.ITA.DividendSubstitutes.exemptionDenied`](../../Canteen/ITA/S183_1/DividendSubstitutes.lean#L58), [`Canteen.ITA.DividendSubstitutes.tax_le`](../../Canteen/ITA/S183_1/DividendSubstitutes.lean#L63), [`Canteen.ITA.DividendSubstitutes.no_purpose`](../../Canteen/ITA/S183_1/DividendSubstitutes.lean#L69), [`Canteen.ITA.DividendSubstitutes.mutual_fund`](../../Canteen/ITA/S183_1/DividendSubstitutes.lean#L71), [`Canteen.ITA.DividendSubstitutes.premium`](../../Canteen/ITA/S183_1/DividendSubstitutes.lean#L74)
 
 ### R70. A corporation's year, to taxable income and tax
 

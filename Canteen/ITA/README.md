@@ -259,6 +259,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S143_2/TaxShelterInvestments.lean`: 143.2, tax shelter investments: limited-recourse amounts and at-risk adjustments
 - `S80/DistressPreferredShares.lean`: 80.02, distress preferred shares settled under section 80
 - `S125_6/JournalismLabourCredit.lean`: 125.6, the Canadian journalism labour tax credit
+- `S183_1/DividendSubstitutes.lean`: 183.1, Part II.1 tax on amounts paid by public corporations in place of dividends
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

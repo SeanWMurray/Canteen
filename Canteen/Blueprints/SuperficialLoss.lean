@@ -261,6 +261,7 @@ import Canteen.ITA.S18_1.MatchableExpenditures
 import Canteen.ITA.S143_2.TaxShelterInvestments
 import Canteen.ITA.S80.DistressPreferredShares
 import Canteen.ITA.S125_6.JournalismLabourCredit
+import Canteen.ITA.S183_1.DividendSubstitutes
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3253,6 +3254,20 @@ def blueprint : Blueprint where
             ``JournalismLabourCredit.ineligible, ``JournalismLabourCredit.credit_le,
             ``JournalismLabourCredit.not_qualifying, ``JournalismLabourCredit.share_le],
           uses := ["R180", "R199", "R261"] },
+        { id := "R263", kind := .law, title := "Tax on dividend substitutes", citation := "ITA 183.1(1)-(7)"
+          statement := "A public corporation, or a Canadian resident with openly traded shares (not a mutual fund corporation), " ++
+            "pays 45% of any amount it or a non-arm's length person pays, directly or through another, as proceeds of " ++
+            "disposition in place of dividends it would normally have paid, where a purpose was to let individual or " ++
+            "non-resident shareholders take proceeds instead of dividends. A buyback premium over paid-up capital " ++
+            "after a below-value stock dividend, and the part of a share's price paying for a declared unpaid " ++
+            "dividend, are such substitutes; the shareholder's gain is then not eligible for the capital gains " ++
+            "exemption. Proven: the tax within 45% of the proceeds, none without the purpose or for a mutual fund " ++
+            "corporation, and at least 45% of the premium in the stock dividend case."
+          lean := [``DividendSubstitutes.Corporation.subject, ``DividendSubstitutes.Payment.substitute,
+            ``DividendSubstitutes.tax, ``DividendSubstitutes.exemptionDenied, ``DividendSubstitutes.tax_le,
+            ``DividendSubstitutes.no_purpose, ``DividendSubstitutes.mutual_fund,
+            ``DividendSubstitutes.premium],
+          uses := ["R254", "R262"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
