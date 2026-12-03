@@ -205,6 +205,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S127/InvestmentCredits.lean`: 127(9) Atlantic investment tax credit and apprenticeship job creation credit
 - `S66/ForeignResource.lean`: subsections 66.21(3), (4) and two 66.21(1) definitions
 - `S66/SuccessorPools.lean`: subsections 66.7(3) to (5) and (10)
+- `S13/ImmediateExpensing.lean`: Regulations 1100(0.1), (0.2) and 1104(3.1) to (3.3)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

@@ -222,8 +222,9 @@ flowchart BT
   v213["127(9) Atlantic and apprenticeship credits"]:::prov
   v214["66.21 foreign resource expenses"]:::prov
   v215["66.7(3)-(5), (10) successor resource pools"]:::prov
-  v216["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v217["50(2) bad personal-use debts"]:::prov
+  v216["ITR 1100(0.1), 1104(3.1) immediate expensing"]:::prov
+  v217["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v218["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -343,13 +344,13 @@ flowchart BT
   v184 --> v189
   v81 --> v204
   v81 --> v205
-  v19 --> v216
-  v20 --> v216
-  v32 --> v216
-  v80 --> v216
-  v71 --> v216
-  v81 --> v216
-  v73 --> v216
-  v35 --> v216
+  v19 --> v217
+  v20 --> v217
+  v32 --> v217
+  v80 --> v217
+  v71 --> v217
+  v81 --> v217
+  v73 --> v217
+  v35 --> v217
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

@@ -207,6 +207,7 @@ import Canteen.ITA.S127.CreditCarryover
 import Canteen.ITA.S127.InvestmentCredits
 import Canteen.ITA.S66.ForeignResource
 import Canteen.ITA.S66.SuccessorPools
+import Canteen.ITA.S13.ImmediateExpensing
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2369,6 +2370,15 @@ def blueprint : Blueprint where
           lean := [``SuccessorPools.Pool.rate, ``SuccessorPools.Successor.paraA, ``SuccessorPools.Successor.paraB,
             ``SuccessorPools.Successor.deduction, ``SuccessorPools.afterControl, ``SuccessorPools.deduction_le_income,
             ``SuccessorPools.deduction_le_pool, ``SuccessorPools.no_old_income], uses := ["R169"] },
+        { id := "R209", kind := .law, title := "Immediate expensing", citation := "ITR 1100(0.1), (0.2); 1104(3.1)-(3.3)"
+          statement := "A CCPC (from April 19, 2021, property available for use before 2024) or a resident individual or their " ++
+            "partnership (from 2022, before 2025) may deduct in full, up to $1.5 million a year shared among associated persons, " ++
+            "the cost of new or arm's length depreciable property other than buildings, goodwill and the like, designated in " ++
+            "the year (for others than a CCPC, up to the business's income). Proven: the limit is at most $1.5 million, the " ++
+            "deduction never exceeds the limit or the property's cost, and buildings are never eligible."
+          lean := [``ImmediateExpensing.Property.eligible, ``ImmediateExpensing.limit, ``ImmediateExpensing.designatedUcc,
+            ``ImmediateExpensing.deduction, ``ImmediateExpensing.limit_le, ``ImmediateExpensing.deduction_le,
+            ``ImmediateExpensing.buildings_out], uses := ["R96"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
