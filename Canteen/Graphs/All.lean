@@ -222,6 +222,7 @@ import Canteen.ITA.S37.ResearchExpenditures
 import Canteen.ITA.S135.CooperativeShares
 import Canteen.ITA.S137.CreditUnions
 import Canteen.ITA.S13.ClassRules
+import Canteen.ITA.S127.ResearchCreditRecapture
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -559,6 +560,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S135.CooperativeShares, "135.1 tax deferred cooperative shares"),
    (`Canteen.ITA.S137.CreditUnions, "137 credit unions"),
    (`Canteen.ITA.S13.ClassRules, "ITR 1101(1), 1102(14) class rules"),
+   (`Canteen.ITA.S127.ResearchCreditRecapture, "127(27)-(35) SR&ED credit recapture"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

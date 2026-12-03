@@ -250,8 +250,9 @@ flowchart BT
   v241["135.1 tax deferred cooperative shares"]:::prov
   v242["137 credit unions"]:::prov
   v243["ITR 1101(1), 1102(14) class rules"]:::prov
-  v244["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v245["50(2) bad personal-use debts"]:::prov
+  v244["127(27)-(35) SR&ED credit recapture"]:::prov
+  v245["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v246["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -371,13 +372,13 @@ flowchart BT
   v184 --> v189
   v81 --> v204
   v81 --> v205
-  v19 --> v244
-  v20 --> v244
-  v32 --> v244
-  v80 --> v244
-  v71 --> v244
-  v81 --> v244
-  v73 --> v244
-  v35 --> v244
+  v19 --> v245
+  v20 --> v245
+  v32 --> v245
+  v80 --> v245
+  v71 --> v245
+  v81 --> v245
+  v73 --> v245
+  v35 --> v245
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

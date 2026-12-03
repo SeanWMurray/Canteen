@@ -264,6 +264,7 @@ import Canteen.ITA.S37.ResearchExpenditures
 import Canteen.ITA.S135.CooperativeShares
 import Canteen.ITA.S137.CreditUnions
 import Canteen.ITA.S13.ClassRules
+import Canteen.ITA.S127.ResearchCreditRecapture
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -573,3 +574,4 @@ import Canteen.Tests.ResearchExpenditures
 import Canteen.Tests.CooperativeShares
 import Canteen.Tests.CreditUnions
 import Canteen.Tests.ClassRules
+import Canteen.Tests.ResearchCreditRecapture

@@ -235,6 +235,7 @@ import Canteen.ITA.S37.ResearchExpenditures
 import Canteen.ITA.S135.CooperativeShares
 import Canteen.ITA.S137.CreditUnions
 import Canteen.ITA.S13.ClassRules
+import Canteen.ITA.S127.ResearchCreditRecapture
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2746,6 +2747,21 @@ def blueprint : Blueprint where
             ``ClassRules.class41Split, ``ClassRules.separate_businesses, ``ClassRules.rollover_keeps,
             ``ClassRules.split_total, ``ClassRules.split_le],
           uses := ["R96"] },
+        { id := "R237", kind := .law, title := "Recapture of SR&ED investment tax credits", citation := "ITA 127(27)-(35)"
+          statement := "Property whose cost earned an SR&ED investment tax credit, converted to commercial use or disposed of " ++
+            "within 10 years, gives back the lesser of the credit and the credit rate on the proceeds (at arm's length) or " ++
+            "value (25% or 50% of it for shared-use equipment); a transferor of the expenditure recaptures the transferee's " ++
+            "credit the same way; a sale to a related researcher defers the recapture to that purchaser; a partnership's " ++
+            "recapture reduces its credit, the excess going to its members. Proven: never more than the credit, nothing " ++
+            "after 10 years or on a sale to a related researcher, all of it at full price, and a partnership has either a " ++
+            "remaining credit or a member addition, not both."
+          lean := [``ResearchCreditRecapture.SharedUse.pct, ``ResearchCreditRecapture.Event.base,
+            ``ResearchCreditRecapture.Event.recapture, ``ResearchCreditRecapture.transferorRecapture,
+            ``ResearchCreditRecapture.purchaserRecapture, ``ResearchCreditRecapture.partnership,
+            ``ResearchCreditRecapture.recapture_le, ``ResearchCreditRecapture.after_ten,
+            ``ResearchCreditRecapture.related_researcher, ``ResearchCreditRecapture.full_price,
+            ``ResearchCreditRecapture.partnership_either],
+          uses := ["R166", "R233"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

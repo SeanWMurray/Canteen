@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 276 statements:** 257 proven, 16 encoded, 3 not formalized.
+**Status of the 277 statements:** 258 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -276,16 +276,17 @@ graph TD
   n263["R234 · Tax deferred cooperative shares"]:::proven
   n264["R235 · Credit unions"]:::proven
   n265["R236 · Which capital cost allowance class a property joins"]:::proven
-  n266["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n267["R87 · The student loan interest credit"]:::proven
-  n268["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n269["R35 · An individual's year, to taxable income and tax"]:::proven
-  n270["R48 · The minimum tax"]:::proven
-  n271["R11 · The principal residence exemption"]:::proven
-  n272["R2 · Cost of the substituted property"]:::proven
-  n273["N1 · Inputs decided by other provisions"]:::notFormalized
-  n274["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n275["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n266["R237 · Recapture of SR&ED investment tax credits"]:::proven
+  n267["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n268["R87 · The student loan interest credit"]:::proven
+  n269["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n270["R35 · An individual's year, to taxable income and tax"]:::proven
+  n271["R48 · The minimum tax"]:::proven
+  n272["R11 · The principal residence exemption"]:::proven
+  n273["R2 · Cost of the substituted property"]:::proven
+  n274["N1 · Inputs decided by other provisions"]:::notFormalized
+  n275["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n276["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -527,59 +528,61 @@ graph TD
   n256 --> n263
   n165 --> n264
   n125 --> n265
-  n44 --> n266
-  n45 --> n266
-  n57 --> n266
-  n60 --> n266
-  n77 --> n266
-  n78 --> n266
-  n80 --> n266
-  n101 --> n266
-  n102 --> n266
-  n103 --> n266
-  n44 --> n269
-  n45 --> n269
-  n53 --> n269
-  n55 --> n269
-  n56 --> n269
-  n58 --> n269
-  n73 --> n269
-  n74 --> n269
-  n75 --> n269
-  n76 --> n269
-  n81 --> n269
-  n82 --> n269
-  n83 --> n269
-  n84 --> n269
-  n85 --> n269
-  n87 --> n269
-  n88 --> n269
-  n89 --> n269
-  n90 --> n269
-  n91 --> n269
-  n92 --> n269
-  n93 --> n269
-  n94 --> n269
-  n97 --> n269
-  n100 --> n269
-  n267 --> n269
-  n268 --> n269
+  n195 --> n266
+  n262 --> n266
+  n44 --> n267
+  n45 --> n267
+  n57 --> n267
+  n60 --> n267
+  n77 --> n267
+  n78 --> n267
+  n80 --> n267
+  n101 --> n267
+  n102 --> n267
+  n103 --> n267
+  n44 --> n270
+  n45 --> n270
+  n53 --> n270
+  n55 --> n270
+  n56 --> n270
+  n58 --> n270
+  n73 --> n270
+  n74 --> n270
+  n75 --> n270
+  n76 --> n270
+  n81 --> n270
+  n82 --> n270
+  n83 --> n270
+  n84 --> n270
+  n85 --> n270
+  n87 --> n270
+  n88 --> n270
+  n89 --> n270
+  n90 --> n270
+  n91 --> n270
+  n92 --> n270
+  n93 --> n270
+  n94 --> n270
+  n97 --> n270
+  n100 --> n270
+  n268 --> n270
   n269 --> n270
-  n44 --> n271
-  n50 --> n271
-  n11 --> n272
-  n1 --> n273
-  n5 --> n273
-  n6 --> n273
-  n8 --> n273
-  n37 --> n273
-  n272 --> n273
-  n38 --> n273
-  n30 --> n274
-  n32 --> n275
-  n34 --> n275
-  n39 --> n275
-  n42 --> n275
+  n270 --> n271
+  n44 --> n272
+  n50 --> n272
+  n11 --> n273
+  n1 --> n274
+  n5 --> n274
+  n6 --> n274
+  n8 --> n274
+  n37 --> n274
+  n273 --> n274
+  n38 --> n274
+  n30 --> n275
+  n32 --> n276
+  n34 --> n276
+  n39 --> n276
+  n42 --> n276
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -862,16 +865,17 @@ graph TD
   n263["R234"]:::proven
   n264["R235"]:::proven
   n265["R236"]:::proven
-  n266["R70"]:::proven
-  n267["R87"]:::proven
-  n268["R94"]:::proven
-  n269["R35"]:::proven
-  n270["R48"]:::proven
-  n271["R11"]:::proven
-  n272["R2"]:::proven
-  n273["N1"]:::notFormalized
-  n274["N2"]:::notFormalized
-  n275["N4"]:::notFormalized
+  n266["R237"]:::proven
+  n267["R70"]:::proven
+  n268["R87"]:::proven
+  n269["R94"]:::proven
+  n270["R35"]:::proven
+  n271["R48"]:::proven
+  n272["R11"]:::proven
+  n273["R2"]:::proven
+  n274["N1"]:::notFormalized
+  n275["N2"]:::notFormalized
+  n276["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1193,68 +1197,70 @@ graph TD
   n256 -.-> n263
   n165 -.-> n264
   n125 -.-> n265
-  n44 --> n266
-  n57 --> n266
-  n45 --> n266
-  n101 --> n266
-  n102 --> n266
-  n103 --> n266
-  n78 --> n266
-  n77 --> n266
-  n80 --> n266
-  n60 -.-> n266
-  n93 --> n269
-  n55 --> n269
-  n94 --> n269
-  n81 --> n269
-  n91 --> n269
-  n84 --> n269
-  n58 --> n269
-  n87 --> n269
-  n97 --> n269
-  n268 --> n269
-  n44 --> n269
-  n73 --> n269
-  n56 --> n269
-  n100 --> n269
-  n92 --> n269
-  n85 --> n269
-  n53 --> n269
-  n45 --> n269
-  n89 --> n269
-  n90 --> n269
-  n267 --> n269
-  n82 --> n269
-  n74 --> n269
-  n83 --> n269
-  n76 --> n269
-  n75 --> n269
-  n88 -.-> n269
+  n195 -.-> n266
+  n262 -.-> n266
+  n44 --> n267
+  n57 --> n267
+  n45 --> n267
+  n101 --> n267
+  n102 --> n267
+  n103 --> n267
+  n78 --> n267
+  n77 --> n267
+  n80 --> n267
+  n60 -.-> n267
+  n93 --> n270
   n55 --> n270
-  n269 --> n270
+  n94 --> n270
   n81 --> n270
   n91 --> n270
   n84 --> n270
   n58 --> n270
   n87 --> n270
+  n97 --> n270
+  n269 --> n270
+  n44 --> n270
   n73 --> n270
-  n45 --> n270
+  n56 --> n270
   n100 --> n270
-  n44 -.-> n271
-  n50 -.-> n271
-  n11 -.-> n272
-  n1 -.-> n273
-  n5 -.-> n273
-  n6 -.-> n273
-  n8 -.-> n273
-  n37 -.-> n273
-  n272 -.-> n273
-  n38 -.-> n273
-  n30 -.-> n274
-  n32 -.-> n275
-  n34 -.-> n275
-  n39 -.-> n275
-  n42 -.-> n275
+  n92 --> n270
+  n85 --> n270
+  n53 --> n270
+  n45 --> n270
+  n89 --> n270
+  n90 --> n270
+  n268 --> n270
+  n82 --> n270
+  n74 --> n270
+  n83 --> n270
+  n76 --> n270
+  n75 --> n270
+  n88 -.-> n270
+  n55 --> n271
+  n270 --> n271
+  n81 --> n271
+  n91 --> n271
+  n84 --> n271
+  n58 --> n271
+  n87 --> n271
+  n73 --> n271
+  n45 --> n271
+  n100 --> n271
+  n44 -.-> n272
+  n50 -.-> n272
+  n11 -.-> n273
+  n1 -.-> n274
+  n5 -.-> n274
+  n6 -.-> n274
+  n8 -.-> n274
+  n37 -.-> n274
+  n273 -.-> n274
+  n38 -.-> n274
+  n30 -.-> n275
+  n32 -.-> n276
+  n34 -.-> n276
+  n39 -.-> n276
+  n42 -.-> n276
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3401,6 +3407,14 @@ A credit union deducts bonus interest and allocations in proportion to borrowing
 Properties of a class used in different businesses, or in a business and to earn property income, are in separate classes; eligible non-residential buildings and Class 8 office equipment of $1,000 or more may be elected into classes of their own. Property acquired from a non-arm's length person or in a butterfly keeps the transferor's class, except that Class 41 property stays there only up to the transferor's Class 41 balance. Proven: different businesses never share a class, a rollover keeps the transferor's class, and the Class 41 split adds up to the cost without exceeding the transferor's balance.
 
 **Lean:** [`Canteen.ITA.ClassRules.Property.key`](../../Canteen/ITA/S13/ClassRules.lean#L56), [`Canteen.ITA.ClassRules.pools`](../../Canteen/ITA/S13/ClassRules.lean#L62), [`Canteen.ITA.ClassRules.officeEquipmentEligible`](../../Canteen/ITA/S13/ClassRules.lean#L67), [`Canteen.ITA.ClassRules.class41Split`](../../Canteen/ITA/S13/ClassRules.lean#L71), [`Canteen.ITA.ClassRules.separate_businesses`](../../Canteen/ITA/S13/ClassRules.lean#L83), [`Canteen.ITA.ClassRules.rollover_keeps`](../../Canteen/ITA/S13/ClassRules.lean#L90), [`Canteen.ITA.ClassRules.split_total`](../../Canteen/ITA/S13/ClassRules.lean#L95), [`Canteen.ITA.ClassRules.split_le`](../../Canteen/ITA/S13/ClassRules.lean#L100)
+
+### R237. Recapture of SR&ED investment tax credits
+
+**Status:** proven · **Citation:** ITA 127(27)-(35) · **Uses:** R166, R233
+
+Property whose cost earned an SR&ED investment tax credit, converted to commercial use or disposed of within 10 years, gives back the lesser of the credit and the credit rate on the proceeds (at arm's length) or value (25% or 50% of it for shared-use equipment); a transferor of the expenditure recaptures the transferee's credit the same way; a sale to a related researcher defers the recapture to that purchaser; a partnership's recapture reduces its credit, the excess going to its members. Proven: never more than the credit, nothing after 10 years or on a sale to a related researcher, all of it at full price, and a partnership has either a remaining credit or a member addition, not both.
+
+**Lean:** [`Canteen.ITA.ResearchCreditRecapture.SharedUse.pct`](../../Canteen/ITA/S127/ResearchCreditRecapture.lean#L31), [`Canteen.ITA.ResearchCreditRecapture.Event.base`](../../Canteen/ITA/S127/ResearchCreditRecapture.lean#L57), [`Canteen.ITA.ResearchCreditRecapture.Event.recapture`](../../Canteen/ITA/S127/ResearchCreditRecapture.lean#L62), [`Canteen.ITA.ResearchCreditRecapture.transferorRecapture`](../../Canteen/ITA/S127/ResearchCreditRecapture.lean#L66), [`Canteen.ITA.ResearchCreditRecapture.purchaserRecapture`](../../Canteen/ITA/S127/ResearchCreditRecapture.lean#L71), [`Canteen.ITA.ResearchCreditRecapture.partnership`](../../Canteen/ITA/S127/ResearchCreditRecapture.lean#L76), [`Canteen.ITA.ResearchCreditRecapture.recapture_le`](../../Canteen/ITA/S127/ResearchCreditRecapture.lean#L87), [`Canteen.ITA.ResearchCreditRecapture.after_ten`](../../Canteen/ITA/S127/ResearchCreditRecapture.lean#L93), [`Canteen.ITA.ResearchCreditRecapture.related_researcher`](../../Canteen/ITA/S127/ResearchCreditRecapture.lean#L97), [`Canteen.ITA.ResearchCreditRecapture.full_price`](../../Canteen/ITA/S127/ResearchCreditRecapture.lean#L101), [`Canteen.ITA.ResearchCreditRecapture.partnership_either`](../../Canteen/ITA/S127/ResearchCreditRecapture.lean#L107)
 
 ### R70. A corporation's year, to taxable income and tax
 
