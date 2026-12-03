@@ -205,6 +205,7 @@ import Canteen.ITA.S127_491.CleanElectricity
 import Canteen.ITA.S127_49.CleanManufacturing
 import Canteen.ITA.S127.CreditCarryover
 import Canteen.ITA.S127.InvestmentCredits
+import Canteen.ITA.S66.ForeignResource
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2350,6 +2351,14 @@ def blueprint : Blueprint where
           lean := [``InvestmentCredits.atlanticCredit, ``InvestmentCredits.resourceRate, ``InvestmentCredits.resourceCredit,
             ``InvestmentCredits.apprenticeship, ``InvestmentCredits.apprenticeships, ``InvestmentCredits.apprentice_cap,
             ``InvestmentCredits.full_cap, ``InvestmentCredits.elsewhere, ``InvestmentCredits.resource_ended], uses := ["R205"] },
+        { id := "R207", kind := .law, title := "Foreign resource expenses", citation := "ITA 66.21(1) \"adjusted cumulative foreign resource expense\", \"global foreign resource limit\", (3), (4)"
+          statement := "A resident taxpayer deducts, for each country, the greater of 10% of its foreign resource pool and the " ++
+            "least of 30% of it, its resource income from the country and its net foreign resource income, plus whatever part " ++
+            "of its global limit (its foreign resource income base, and 30% of all its pools, less those amounts) it designates " ++
+            "to the country; a negative pool is income. Proven: at least 10% of the pool, and never more than the pool."
+          lean := [``ForeignResource.paraA, ``ForeignResource.totalA, ``ForeignResource.globalLimit, ``ForeignResource.designationsValid,
+            ``ForeignResource.deduction, ``ForeignResource.negative, ``ForeignResource.floor, ``ForeignResource.deduction_le,
+            ``ForeignResource.paraA_le], uses := ["R169"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

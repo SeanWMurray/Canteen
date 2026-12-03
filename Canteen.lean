@@ -234,6 +234,7 @@ import Canteen.ITA.S127_491.CleanElectricity
 import Canteen.ITA.S127_49.CleanManufacturing
 import Canteen.ITA.S127.CreditCarryover
 import Canteen.ITA.S127.InvestmentCredits
+import Canteen.ITA.S66.ForeignResource
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -513,3 +514,4 @@ import Canteen.Tests.CleanElectricity
 import Canteen.Tests.CleanManufacturing
 import Canteen.Tests.CreditCarryover
 import Canteen.Tests.InvestmentCredits
+import Canteen.Tests.ForeignResource
