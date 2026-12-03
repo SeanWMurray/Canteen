@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 310 statements:** 291 proven, 16 encoded, 3 not formalized.
+**Status of the 311 statements:** 292 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -310,16 +310,17 @@ graph TD
   n297["R268 · The Canada emergency rent subsidy"]:::proven
   n298["R269 · The Canada recovery hiring program"]:::proven
   n299["R270 · SIFT trusts and partnerships"]:::proven
-  n300["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n301["R87 · The student loan interest credit"]:::proven
-  n302["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n303["R35 · An individual's year, to taxable income and tax"]:::proven
-  n304["R48 · The minimum tax"]:::proven
-  n305["R11 · The principal residence exemption"]:::proven
-  n306["R2 · Cost of the substituted property"]:::proven
-  n307["N1 · Inputs decided by other provisions"]:::notFormalized
-  n308["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n309["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n300["R271 · Weak currency debt"]:::proven
+  n301["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n302["R87 · The student loan interest credit"]:::proven
+  n303["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n304["R35 · An individual's year, to taxable income and tax"]:::proven
+  n305["R48 · The minimum tax"]:::proven
+  n306["R11 · The principal residence exemption"]:::proven
+  n307["R2 · Cost of the substituted property"]:::proven
+  n308["N1 · Inputs decided by other provisions"]:::notFormalized
+  n309["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n310["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -617,59 +618,62 @@ graph TD
   n121 --> n299
   n192 --> n299
   n298 --> n299
-  n44 --> n300
-  n45 --> n300
-  n57 --> n300
-  n60 --> n300
-  n77 --> n300
-  n78 --> n300
-  n80 --> n300
-  n101 --> n300
-  n102 --> n300
-  n103 --> n300
-  n44 --> n303
-  n45 --> n303
-  n53 --> n303
-  n55 --> n303
-  n56 --> n303
-  n58 --> n303
-  n73 --> n303
-  n74 --> n303
-  n75 --> n303
-  n76 --> n303
-  n81 --> n303
-  n82 --> n303
-  n83 --> n303
-  n84 --> n303
-  n85 --> n303
-  n87 --> n303
-  n88 --> n303
-  n89 --> n303
-  n90 --> n303
-  n91 --> n303
-  n92 --> n303
-  n93 --> n303
-  n94 --> n303
-  n97 --> n303
-  n100 --> n303
-  n301 --> n303
-  n302 --> n303
+  n81 --> n300
+  n254 --> n300
+  n299 --> n300
+  n44 --> n301
+  n45 --> n301
+  n57 --> n301
+  n60 --> n301
+  n77 --> n301
+  n78 --> n301
+  n80 --> n301
+  n101 --> n301
+  n102 --> n301
+  n103 --> n301
+  n44 --> n304
+  n45 --> n304
+  n53 --> n304
+  n55 --> n304
+  n56 --> n304
+  n58 --> n304
+  n73 --> n304
+  n74 --> n304
+  n75 --> n304
+  n76 --> n304
+  n81 --> n304
+  n82 --> n304
+  n83 --> n304
+  n84 --> n304
+  n85 --> n304
+  n87 --> n304
+  n88 --> n304
+  n89 --> n304
+  n90 --> n304
+  n91 --> n304
+  n92 --> n304
+  n93 --> n304
+  n94 --> n304
+  n97 --> n304
+  n100 --> n304
+  n302 --> n304
   n303 --> n304
-  n44 --> n305
-  n50 --> n305
-  n11 --> n306
-  n1 --> n307
-  n5 --> n307
-  n6 --> n307
-  n8 --> n307
-  n37 --> n307
-  n306 --> n307
-  n38 --> n307
-  n30 --> n308
-  n32 --> n309
-  n34 --> n309
-  n39 --> n309
-  n42 --> n309
+  n304 --> n305
+  n44 --> n306
+  n50 --> n306
+  n11 --> n307
+  n1 --> n308
+  n5 --> n308
+  n6 --> n308
+  n8 --> n308
+  n37 --> n308
+  n307 --> n308
+  n38 --> n308
+  n30 --> n309
+  n32 --> n310
+  n34 --> n310
+  n39 --> n310
+  n42 --> n310
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -986,16 +990,17 @@ graph TD
   n297["R268"]:::proven
   n298["R269"]:::proven
   n299["R270"]:::proven
-  n300["R70"]:::proven
-  n301["R87"]:::proven
-  n302["R94"]:::proven
-  n303["R35"]:::proven
-  n304["R48"]:::proven
-  n305["R11"]:::proven
-  n306["R2"]:::proven
-  n307["N1"]:::notFormalized
-  n308["N2"]:::notFormalized
-  n309["N4"]:::notFormalized
+  n300["R271"]:::proven
+  n301["R70"]:::proven
+  n302["R87"]:::proven
+  n303["R94"]:::proven
+  n304["R35"]:::proven
+  n305["R48"]:::proven
+  n306["R11"]:::proven
+  n307["R2"]:::proven
+  n308["N1"]:::notFormalized
+  n309["N2"]:::notFormalized
+  n310["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1373,68 +1378,71 @@ graph TD
   n121 -.-> n299
   n192 -.-> n299
   n298 -.-> n299
-  n44 --> n300
-  n57 --> n300
-  n45 --> n300
-  n101 --> n300
-  n102 --> n300
-  n103 --> n300
-  n78 --> n300
-  n77 --> n300
-  n80 --> n300
-  n60 -.-> n300
-  n93 --> n303
-  n55 --> n303
-  n94 --> n303
-  n81 --> n303
-  n91 --> n303
-  n84 --> n303
-  n58 --> n303
-  n87 --> n303
-  n97 --> n303
-  n302 --> n303
-  n44 --> n303
-  n73 --> n303
-  n56 --> n303
-  n100 --> n303
-  n92 --> n303
-  n85 --> n303
-  n53 --> n303
-  n45 --> n303
-  n89 --> n303
-  n90 --> n303
-  n301 --> n303
-  n82 --> n303
-  n74 --> n303
-  n83 --> n303
-  n76 --> n303
-  n75 --> n303
-  n88 -.-> n303
+  n81 -.-> n300
+  n254 -.-> n300
+  n299 -.-> n300
+  n44 --> n301
+  n57 --> n301
+  n45 --> n301
+  n101 --> n301
+  n102 --> n301
+  n103 --> n301
+  n78 --> n301
+  n77 --> n301
+  n80 --> n301
+  n60 -.-> n301
+  n93 --> n304
   n55 --> n304
-  n303 --> n304
+  n94 --> n304
   n81 --> n304
   n91 --> n304
   n84 --> n304
   n58 --> n304
   n87 --> n304
+  n97 --> n304
+  n303 --> n304
+  n44 --> n304
   n73 --> n304
-  n45 --> n304
+  n56 --> n304
   n100 --> n304
-  n44 -.-> n305
-  n50 -.-> n305
-  n11 -.-> n306
-  n1 -.-> n307
-  n5 -.-> n307
-  n6 -.-> n307
-  n8 -.-> n307
-  n37 -.-> n307
-  n306 -.-> n307
-  n38 -.-> n307
-  n30 -.-> n308
-  n32 -.-> n309
-  n34 -.-> n309
-  n39 -.-> n309
-  n42 -.-> n309
+  n92 --> n304
+  n85 --> n304
+  n53 --> n304
+  n45 --> n304
+  n89 --> n304
+  n90 --> n304
+  n302 --> n304
+  n82 --> n304
+  n74 --> n304
+  n83 --> n304
+  n76 --> n304
+  n75 --> n304
+  n88 -.-> n304
+  n55 --> n305
+  n304 --> n305
+  n81 --> n305
+  n91 --> n305
+  n84 --> n305
+  n58 --> n305
+  n87 --> n305
+  n73 --> n305
+  n45 --> n305
+  n100 --> n305
+  n44 -.-> n306
+  n50 -.-> n306
+  n11 -.-> n307
+  n1 -.-> n308
+  n5 -.-> n308
+  n6 -.-> n308
+  n8 -.-> n308
+  n37 -.-> n308
+  n307 -.-> n308
+  n38 -.-> n308
+  n30 -.-> n309
+  n32 -.-> n310
+  n34 -.-> n310
+  n39 -.-> n310
+  n42 -.-> n310
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3853,6 +3861,14 @@ From June 2021 to May 2022 a CCPC (or a partnership mostly held by them, or anot
 A Canadian resident trust or partnership whose units are listed and that holds a non-portfolio property (a large stake in a Canadian entity, mostly Canadian real or resource property, or property used in a Canadian business) is a SIFT, unless it is a REIT or an excluded subsidiary. A SIFT trust cannot deduct distributions to the extent of its non-portfolio earnings; those are taxed at the 15% net corporate rate plus the provincial SIFT rate, grossed up, and reach unitholders as taxable dividends pro rata. A SIFT partnership pays the same rate on the lesser of its income and its non-portfolio earnings, and its members receive the rest as a dividend. Proven: the 15% rate, no SIFT without a listing or a non-portfolio property, a REIT never a SIFT trust, the non-deductible amount the lesser of distributions and earnings, no unitholder's dividend above its distribution, taxable distributions within the amount taxable, ordinary trust tax without earnings, and the partnership's income split between members, tax and dividend.
 
 **Lean:** [`Canteen.ITA.SiftEntities.netCorporateRate`](../../Canteen/ITA/S122_1/SiftEntities.lean#L41), [`Canteen.ITA.SiftEntities.Holding.nonPortfolio`](../../Canteen/ITA/S122_1/SiftEntities.lean#L57), [`Canteen.ITA.SiftEntities.Entity.holdsNonPortfolio`](../../Canteen/ITA/S122_1/SiftEntities.lean#L74), [`Canteen.ITA.SiftEntities.ReitFacts.reit`](../../Canteen/ITA/S122_1/SiftEntities.lean#L89), [`Canteen.ITA.SiftEntities.Entity.siftTrust`](../../Canteen/ITA/S122_1/SiftEntities.lean#L93), [`Canteen.ITA.SiftEntities.Entity.siftPartnership`](../../Canteen/ITA/S122_1/SiftEntities.lean#L97), [`Canteen.ITA.SiftEntities.Earnings.amount`](../../Canteen/ITA/S122_1/SiftEntities.lean#L112), [`Canteen.ITA.SiftEntities.Trust.nonDeductible`](../../Canteen/ITA/S122_1/SiftEntities.lean#L130), [`Canteen.ITA.SiftEntities.Trust.deduction`](../../Canteen/ITA/S122_1/SiftEntities.lean#L133), [`Canteen.ITA.SiftEntities.Trust.dividends`](../../Canteen/ITA/S122_1/SiftEntities.lean#L136), [`Canteen.ITA.SiftEntities.Trust.taxableDistributions`](../../Canteen/ITA/S122_1/SiftEntities.lean#L140), [`Canteen.ITA.SiftEntities.Trust.tax`](../../Canteen/ITA/S122_1/SiftEntities.lean#L144), [`Canteen.ITA.SiftEntities.Partnership.taxable`](../../Canteen/ITA/S122_1/SiftEntities.lean#L157), [`Canteen.ITA.SiftEntities.Partnership.tax`](../../Canteen/ITA/S122_1/SiftEntities.lean#L160), [`Canteen.ITA.SiftEntities.Partnership.dividend`](../../Canteen/ITA/S122_1/SiftEntities.lean#L163), [`Canteen.ITA.SiftEntities.Partnership.allocable`](../../Canteen/ITA/S122_1/SiftEntities.lean#L166), [`Canteen.ITA.SiftEntities.netCorporateRate_eq`](../../Canteen/ITA/S122_1/SiftEntities.lean#L171), [`Canteen.ITA.SiftEntities.unlisted`](../../Canteen/ITA/S122_1/SiftEntities.lean#L173), [`Canteen.ITA.SiftEntities.portfolio`](../../Canteen/ITA/S122_1/SiftEntities.lean#L177), [`Canteen.ITA.SiftEntities.reit`](../../Canteen/ITA/S122_1/SiftEntities.lean#L181), [`Canteen.ITA.SiftEntities.nonDeductible_eq`](../../Canteen/ITA/S122_1/SiftEntities.lean#L189), [`Canteen.ITA.SiftEntities.deduction_eq`](../../Canteen/ITA/S122_1/SiftEntities.lean#L193), [`Canteen.ITA.SiftEntities.dividend_le`](../../Canteen/ITA/S122_1/SiftEntities.lean#L200), [`Canteen.ITA.SiftEntities.taxableDistributions_le`](../../Canteen/ITA/S122_1/SiftEntities.lean#L208), [`Canteen.ITA.SiftEntities.no_earnings`](../../Canteen/ITA/S122_1/SiftEntities.lean#L211), [`Canteen.ITA.SiftEntities.partnership_taxable_le`](../../Canteen/ITA/S122_1/SiftEntities.lean#L217), [`Canteen.ITA.SiftEntities.partnership_conserved`](../../Canteen/ITA/S122_1/SiftEntities.lean#L221)
+
+### R271. Weak currency debt
+
+**Status:** proven · **Citation:** ITA 20.3(1) "weak currency debt", (2) to (4) · **Uses:** R49, R225, R270
+
+A debt of over $500,000 in a high-interest foreign currency, used to earn income in another currency, at a rate more than two points above an equivalent debt in that currency, is a weak currency debt. Interest is deductible only up to what the equivalent debt would bear; the denied interest is treated as paid to settle the debt, and the foreign exchange gain or loss on settlement is business or property income. Hedges adjust the amounts paid. Proven: the deduction within the interest and within the equivalent interest, full deduction for a narrow spread, a small series or a financial institution, each period's interest split between deduction and denial, and over the life of the debt the deductions less the foreign exchange gain equal the whole cost of the borrowing.
+
+**Lean:** [`Canteen.ITA.WeakCurrencyDebt.Debt.weak`](../../Canteen/ITA/S20_3/WeakCurrencyDebt.lean#L43), [`Canteen.ITA.WeakCurrencyDebt.Debt.applies`](../../Canteen/ITA/S20_3/WeakCurrencyDebt.lean#L47), [`Canteen.ITA.WeakCurrencyDebt.Period.hedged`](../../Canteen/ITA/S20_3/WeakCurrencyDebt.lean#L58), [`Canteen.ITA.WeakCurrencyDebt.deduction`](../../Canteen/ITA/S20_3/WeakCurrencyDebt.lean#L61), [`Canteen.ITA.WeakCurrencyDebt.denied`](../../Canteen/ITA/S20_3/WeakCurrencyDebt.lean#L64), [`Canteen.ITA.WeakCurrencyDebt.fxGain`](../../Canteen/ITA/S20_3/WeakCurrencyDebt.lean#L67), [`Canteen.ITA.WeakCurrencyDebt.deduction_le`](../../Canteen/ITA/S20_3/WeakCurrencyDebt.lean#L74), [`Canteen.ITA.WeakCurrencyDebt.deduction_le_equivalent`](../../Canteen/ITA/S20_3/WeakCurrencyDebt.lean#L80), [`Canteen.ITA.WeakCurrencyDebt.not_weak`](../../Canteen/ITA/S20_3/WeakCurrencyDebt.lean#L85), [`Canteen.ITA.WeakCurrencyDebt.split`](../../Canteen/ITA/S20_3/WeakCurrencyDebt.lean#L98), [`Canteen.ITA.WeakCurrencyDebt.conserved`](../../Canteen/ITA/S20_3/WeakCurrencyDebt.lean#L122)
 
 ### R70. A corporation's year, to taxable income and tax
 

@@ -269,6 +269,7 @@ import Canteen.ITA.S125_7.WageSubsidy
 import Canteen.ITA.S125_7.RentSubsidy
 import Canteen.ITA.S125_7.RecoveryHiring
 import Canteen.ITA.S122_1.SiftEntities
+import Canteen.ITA.S20_3.WeakCurrencyDebt
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3396,6 +3397,21 @@ def blueprint : Blueprint where
             ``SiftEntities.dividend_le, ``SiftEntities.taxableDistributions_le, ``SiftEntities.no_earnings,
             ``SiftEntities.partnership_taxable_le, ``SiftEntities.partnership_conserved],
           uses := ["R91", "R163", "R269"] },
+        { id := "R271", kind := .law, title := "Weak currency debt", citation := "ITA 20.3(1) \"weak currency debt\", (2) to (4)"
+          statement := "A debt of over $500,000 in a high-interest foreign currency, used to earn income in another currency, at " ++
+            "a rate more than two points above an equivalent debt in that currency, is a weak currency debt. Interest " ++
+            "is deductible only up to what the equivalent debt would bear; the denied interest is treated as paid to " ++
+            "settle the debt, and the foreign exchange gain or loss on settlement is business or property income. " ++
+            "Hedges adjust the amounts paid. Proven: the deduction within the interest and within the equivalent " ++
+            "interest, full deduction for a narrow spread, a small series or a financial institution, each period's " ++
+            "interest split between deduction and denial, and over the life of the debt the deductions less the " ++
+            "foreign exchange gain equal the whole cost of the borrowing."
+          lean := [``WeakCurrencyDebt.Debt.weak, ``WeakCurrencyDebt.Debt.applies,
+            ``WeakCurrencyDebt.Period.hedged, ``WeakCurrencyDebt.deduction, ``WeakCurrencyDebt.denied,
+            ``WeakCurrencyDebt.fxGain, ``WeakCurrencyDebt.deduction_le,
+            ``WeakCurrencyDebt.deduction_le_equivalent, ``WeakCurrencyDebt.not_weak, ``WeakCurrencyDebt.split,
+            ``WeakCurrencyDebt.conserved],
+          uses := ["R49", "R225", "R270"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
