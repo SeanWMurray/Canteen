@@ -264,8 +264,9 @@ flowchart BT
   v255["250(4) corporate residence"]:::prov
   v256["138 insurance reserves"]:::prov
   v257["142.6 mark-to-market changes"]:::prov
-  v258["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v259["50(2) bad personal-use debts"]:::prov
+  v258["212(13.1) Part XIII deemed residence"]:::prov
+  v259["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v260["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -386,13 +387,14 @@ flowchart BT
   v81 --> v204
   v81 --> v205
   v173 --> v252
-  v19 --> v258
-  v20 --> v258
-  v32 --> v258
-  v80 --> v258
-  v71 --> v258
-  v81 --> v258
-  v73 --> v258
-  v35 --> v258
+  v91 --> v258
+  v19 --> v259
+  v20 --> v259
+  v32 --> v259
+  v80 --> v259
+  v71 --> v259
+  v81 --> v259
+  v73 --> v259
+  v35 --> v259
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

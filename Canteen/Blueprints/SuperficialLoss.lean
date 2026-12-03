@@ -249,6 +249,7 @@ import Canteen.ITA.S233.ForeignReporting
 import Canteen.ITA.S250.CorporateResidence
 import Canteen.ITA.S138.InsuranceReserves
 import Canteen.ITA.S142.MarkToMarketChanges
+import Canteen.ITA.S212.DeemedResidence
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2991,6 +2992,20 @@ def blueprint : Blueprint where
             ``MarkToMarketChanges.marked_income, ``MarkToMarketChanges.significant_crystallizes,
             ``MarkToMarketChanges.leaving],
           uses := ["R241", "R243"] },
+        { id := "R251", kind := .law, title := "Partnerships, non-residents and foreign banks under Part XIII", citation := "ITA 212(13.1)-(13.3)"
+          statement := "A partnership paying a non-resident is a resident payer for the part of the payment deductible against " ++
+            "its Canadian income; a foreign partnership paid by a resident is a non-resident payee, a Canadian " ++
+            "partnership is not; a non-resident paying another non-resident or a foreign partnership is a resident " ++
+            "payer for the part deductible against its non-treaty-protected Canadian income; an authorized foreign " ++
+            "bank is resident for its Canadian banking business, as payer and payee. Proven: the portion never " ++
+            "exceeds the payment, and Part XIII grows with the amount, so no payer owes more than a resident payer " ++
+            "would; treaty-protected deductions bear nothing; residents, Canadian partnerships and a foreign bank's " ++
+            "Canadian banking business are never taxed as payees."
+          lean := [``DeemedResidence.Payer, ``DeemedResidence.Payee, ``DeemedResidence.residentPortion,
+            ``DeemedResidence.Payee.nonResidentFor, ``DeemedResidence.partXIII, ``DeemedResidence.portion_le,
+            ``DeemedResidence.tax_mono, ``DeemedResidence.le_resident, ``DeemedResidence.treaty_protected,
+            ``DeemedResidence.resident_payees],
+          uses := ["R82"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
