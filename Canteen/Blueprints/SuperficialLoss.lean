@@ -236,6 +236,7 @@ import Canteen.ITA.S135.CooperativeShares
 import Canteen.ITA.S137.CreditUnions
 import Canteen.ITA.S13.ClassRules
 import Canteen.ITA.S127.ResearchCreditRecapture
+import Canteen.ITA.S95.AffiliateGainCurrency
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2762,6 +2763,21 @@ def blueprint : Blueprint where
             ``ResearchCreditRecapture.related_researcher, ``ResearchCreditRecapture.full_price,
             ``ResearchCreditRecapture.partnership_either],
           uses := ["R166", "R233"] },
+        { id := "R238", kind := .law, title := "Computing a foreign affiliate's gains, and in what currency", citation := "ITA 95(2)(f), (f.1), (f.12)-(f.15), (i)"
+          statement := "A foreign affiliate computes its capital gains and property income as if resident in Canada, without " ++
+            "what accrued before any specified person held the property. Gains on excluded property and active business " ++
+            "income are computed in its calculating currency (an excluded property gain converted at the disposition date " ++
+            "for foreign accrual property income); everything else in Canadian dollars, so currency movements on cost are " ++
+            "gains. Currency gains on debt used for excluded property or an active business (or refinancing or hedging it) " ++
+            "are excluded property gains, not foreign accrual property income. Proven: at a rate of one the measures agree; " ++
+            "a pure currency movement is a Canadian-dollar gain and not a calculating-currency one; the (f.1) gain never " ++
+            "exceeds the gain; active business debt gives no foreign accrual property income."
+          lean := [``AffiliateGainCurrency.Item.currency, ``AffiliateGainCurrency.convert, ``AffiliateGainCurrency.canadianGain,
+            ``AffiliateGainCurrency.calculatingGain, ``AffiliateGainCurrency.specifiedAccrual,
+            ``AffiliateGainCurrency.qualifyingDebt, ``AffiliateGainCurrency.fapiFromDebt,
+            ``AffiliateGainCurrency.same_rate, ``AffiliateGainCurrency.currency_gain, ``AffiliateGainCurrency.accrual_le,
+            ``AffiliateGainCurrency.active_debt],
+          uses := ["R173", "R225"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

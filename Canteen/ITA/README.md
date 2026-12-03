@@ -234,6 +234,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S137/CreditUnions.lean`: 137(2) to (7), credit unions
 - `S13/ClassRules.lean`: Regulations 1101(1), (1a), (5b.1), (5p), (5q) and 1102(14), (14.11), (14.12), which capital cost allowance class a property joins
 - `S127/ResearchCreditRecapture.lean`: 127(27) to (35), recapture of SR&ED investment tax credits
+- `S95/AffiliateGainCurrency.lean`: 95(2)(f), (f.1), (f.12) to (f.15) and (i), computing a foreign affiliate's gains, and in what currency
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
