@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 298 statements:** 279 proven, 16 encoded, 3 not formalized.
+**Status of the 299 statements:** 280 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -298,16 +298,17 @@ graph TD
   n285["R256 · A subsidiary's losses on its winding-up"]:::proven
   n286["R257 · Carrying costs of land and soft costs of construction"]:::proven
   n287["R258 · Electing to treat a lease as a purchase"]:::proven
-  n288["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n289["R87 · The student loan interest credit"]:::proven
-  n290["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n291["R35 · An individual's year, to taxable income and tax"]:::proven
-  n292["R48 · The minimum tax"]:::proven
-  n293["R11 · The principal residence exemption"]:::proven
-  n294["R2 · Cost of the substituted property"]:::proven
-  n295["N1 · Inputs decided by other provisions"]:::notFormalized
-  n296["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n297["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n288["R259 · Matchable expenditures"]:::proven
+  n289["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n290["R87 · The student loan interest credit"]:::proven
+  n291["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n292["R35 · An individual's year, to taxable income and tax"]:::proven
+  n293["R48 · The minimum tax"]:::proven
+  n294["R11 · The principal residence exemption"]:::proven
+  n295["R2 · Cost of the substituted property"]:::proven
+  n296["N1 · Inputs decided by other provisions"]:::notFormalized
+  n297["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n298["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -580,59 +581,60 @@ graph TD
   n125 --> n287
   n258 --> n287
   n286 --> n287
-  n44 --> n288
-  n45 --> n288
-  n57 --> n288
-  n60 --> n288
-  n77 --> n288
-  n78 --> n288
-  n80 --> n288
-  n101 --> n288
-  n102 --> n288
-  n103 --> n288
-  n44 --> n291
-  n45 --> n291
-  n53 --> n291
-  n55 --> n291
-  n56 --> n291
-  n58 --> n291
-  n73 --> n291
-  n74 --> n291
-  n75 --> n291
-  n76 --> n291
-  n81 --> n291
-  n82 --> n291
-  n83 --> n291
-  n84 --> n291
-  n85 --> n291
-  n87 --> n291
-  n88 --> n291
-  n89 --> n291
-  n90 --> n291
-  n91 --> n291
-  n92 --> n291
-  n93 --> n291
-  n94 --> n291
-  n97 --> n291
-  n100 --> n291
-  n289 --> n291
-  n290 --> n291
+  n287 --> n288
+  n44 --> n289
+  n45 --> n289
+  n57 --> n289
+  n60 --> n289
+  n77 --> n289
+  n78 --> n289
+  n80 --> n289
+  n101 --> n289
+  n102 --> n289
+  n103 --> n289
+  n44 --> n292
+  n45 --> n292
+  n53 --> n292
+  n55 --> n292
+  n56 --> n292
+  n58 --> n292
+  n73 --> n292
+  n74 --> n292
+  n75 --> n292
+  n76 --> n292
+  n81 --> n292
+  n82 --> n292
+  n83 --> n292
+  n84 --> n292
+  n85 --> n292
+  n87 --> n292
+  n88 --> n292
+  n89 --> n292
+  n90 --> n292
+  n91 --> n292
+  n92 --> n292
+  n93 --> n292
+  n94 --> n292
+  n97 --> n292
+  n100 --> n292
+  n290 --> n292
   n291 --> n292
-  n44 --> n293
-  n50 --> n293
-  n11 --> n294
-  n1 --> n295
-  n5 --> n295
-  n6 --> n295
-  n8 --> n295
-  n37 --> n295
-  n294 --> n295
-  n38 --> n295
-  n30 --> n296
-  n32 --> n297
-  n34 --> n297
-  n39 --> n297
-  n42 --> n297
+  n292 --> n293
+  n44 --> n294
+  n50 --> n294
+  n11 --> n295
+  n1 --> n296
+  n5 --> n296
+  n6 --> n296
+  n8 --> n296
+  n37 --> n296
+  n295 --> n296
+  n38 --> n296
+  n30 --> n297
+  n32 --> n298
+  n34 --> n298
+  n39 --> n298
+  n42 --> n298
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -937,16 +939,17 @@ graph TD
   n285["R256"]:::proven
   n286["R257"]:::proven
   n287["R258"]:::proven
-  n288["R70"]:::proven
-  n289["R87"]:::proven
-  n290["R94"]:::proven
-  n291["R35"]:::proven
-  n292["R48"]:::proven
-  n293["R11"]:::proven
-  n294["R2"]:::proven
-  n295["N1"]:::notFormalized
-  n296["N2"]:::notFormalized
-  n297["N4"]:::notFormalized
+  n288["R259"]:::proven
+  n289["R70"]:::proven
+  n290["R87"]:::proven
+  n291["R94"]:::proven
+  n292["R35"]:::proven
+  n293["R48"]:::proven
+  n294["R11"]:::proven
+  n295["R2"]:::proven
+  n296["N1"]:::notFormalized
+  n297["N2"]:::notFormalized
+  n298["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1299,68 +1302,69 @@ graph TD
   n125 -.-> n287
   n258 -.-> n287
   n286 -.-> n287
-  n44 --> n288
-  n57 --> n288
-  n45 --> n288
-  n101 --> n288
-  n102 --> n288
-  n103 --> n288
-  n78 --> n288
-  n77 --> n288
-  n80 --> n288
-  n60 -.-> n288
-  n93 --> n291
-  n55 --> n291
-  n94 --> n291
-  n81 --> n291
-  n91 --> n291
-  n84 --> n291
-  n58 --> n291
-  n87 --> n291
-  n97 --> n291
-  n290 --> n291
-  n44 --> n291
-  n73 --> n291
-  n56 --> n291
-  n100 --> n291
-  n92 --> n291
-  n85 --> n291
-  n53 --> n291
-  n45 --> n291
-  n89 --> n291
-  n90 --> n291
-  n289 --> n291
-  n82 --> n291
-  n74 --> n291
-  n83 --> n291
-  n76 --> n291
-  n75 --> n291
-  n88 -.-> n291
+  n287 -.-> n288
+  n44 --> n289
+  n57 --> n289
+  n45 --> n289
+  n101 --> n289
+  n102 --> n289
+  n103 --> n289
+  n78 --> n289
+  n77 --> n289
+  n80 --> n289
+  n60 -.-> n289
+  n93 --> n292
   n55 --> n292
-  n291 --> n292
+  n94 --> n292
   n81 --> n292
   n91 --> n292
   n84 --> n292
   n58 --> n292
   n87 --> n292
+  n97 --> n292
+  n291 --> n292
+  n44 --> n292
   n73 --> n292
-  n45 --> n292
+  n56 --> n292
   n100 --> n292
-  n44 -.-> n293
-  n50 -.-> n293
-  n11 -.-> n294
-  n1 -.-> n295
-  n5 -.-> n295
-  n6 -.-> n295
-  n8 -.-> n295
-  n37 -.-> n295
-  n294 -.-> n295
-  n38 -.-> n295
-  n30 -.-> n296
-  n32 -.-> n297
-  n34 -.-> n297
-  n39 -.-> n297
-  n42 -.-> n297
+  n92 --> n292
+  n85 --> n292
+  n53 --> n292
+  n45 --> n292
+  n89 --> n292
+  n90 --> n292
+  n290 --> n292
+  n82 --> n292
+  n74 --> n292
+  n83 --> n292
+  n76 --> n292
+  n75 --> n292
+  n88 -.-> n292
+  n55 --> n293
+  n292 --> n293
+  n81 --> n293
+  n91 --> n293
+  n84 --> n293
+  n58 --> n293
+  n87 --> n293
+  n73 --> n293
+  n45 --> n293
+  n100 --> n293
+  n44 -.-> n294
+  n50 -.-> n294
+  n11 -.-> n295
+  n1 -.-> n296
+  n5 -.-> n296
+  n6 -.-> n296
+  n8 -.-> n296
+  n37 -.-> n296
+  n295 -.-> n296
+  n38 -.-> n296
+  n30 -.-> n297
+  n32 -.-> n298
+  n34 -.-> n298
+  n39 -.-> n298
+  n42 -.-> n298
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3683,6 +3687,14 @@ Interest on debt to acquire land and property taxes on it are deductible only up
 A lessee of depreciable tangible property, leased for more than a year from an arm's length owner taxable in Canada on the lease, may jointly elect to be treated as having bought the property at its fair market value with a loan of that amount from the lessor, bearing interest at the prescribed rate compounded semi-annually. Its lease payments are blended payments: first interest on principal, then interest on unpaid interest, then principal, any excess being interest. When the lease ends, is assigned or the property is subleased, it disposes of the property for the loan plus amounts received on the cancellation or assignment, less the principal repaid and amounts paid; a related assignee continues it at that cost; an addition that raises the rent is a separate lease of the excess. Proven: each payment wholly interest or principal, principal repaid within the principal, principal outstanding plus repaid equal to the loan, the expiry proceeds equal to the principal outstanding, and no election for a term of a year or less.
 
 **Lean:** [`Canteen.ITA.LeaseElection.Lease.eligible`](../../Canteen/ITA/S16_1/LeaseElection.lean#L46), [`Canteen.ITA.LeaseElection.period`](../../Canteen/ITA/S16_1/LeaseElection.lean#L64), [`Canteen.ITA.LeaseElection.schedule`](../../Canteen/ITA/S16_1/LeaseElection.lean#L75), [`Canteen.ITA.LeaseElection.principalRepaid`](../../Canteen/ITA/S16_1/LeaseElection.lean#L82), [`Canteen.ITA.LeaseElection.interestPaid`](../../Canteen/ITA/S16_1/LeaseElection.lean#L84), [`Canteen.ITA.LeaseElection.proceeds`](../../Canteen/ITA/S16_1/LeaseElection.lean#L88), [`Canteen.ITA.LeaseElection.assigneeCost`](../../Canteen/ITA/S16_1/LeaseElection.lean#L91), [`Canteen.ITA.LeaseElection.additionalRent`](../../Canteen/ITA/S16_1/LeaseElection.lean#L94), [`Canteen.ITA.LeaseElection.split`](../../Canteen/ITA/S16_1/LeaseElection.lean#L104), [`Canteen.ITA.LeaseElection.repaid_le`](../../Canteen/ITA/S16_1/LeaseElection.lean#L110), [`Canteen.ITA.LeaseElection.principal_conserved`](../../Canteen/ITA/S16_1/LeaseElection.lean#L118), [`Canteen.ITA.LeaseElection.proceeds_outstanding`](../../Canteen/ITA/S16_1/LeaseElection.lean#L128), [`Canteen.ITA.LeaseElection.eligible_term`](../../Canteen/ITA/S16_1/LeaseElection.lean#L133)
+
+### R259. Matchable expenditures
+
+**Status:** proven · **Citation:** ITA 18.1(1) "matchable expenditure", "right to receive production", (2)-(5), (7), (8), (10), (14)-(17) · **Uses:** R258
+
+An expenditure to acquire, preserve or protect a right to amounts computed by reference to another's production, revenue, profit or similar is deductible each year only to the least of (a) the lesser of a fifth of it and its share for the year's months of the right's term (at most 240 months, renewals included, 240 if indefinite), (b) the year's income from the right, each with last year's unused amount, and (c) what would otherwise have been deductible to date less what has been deducted. On disposing of the right or its expiry the remainder is deducted, unless the taxpayer or an affiliate holds a substitute around then, in which case the least amount continues until the substitute is gone. A right with a certain return gives no deduction; ceded insurance commissions and expenditures not paid to buy the right from another, not tax shelter related and not for a tax benefit are outside the rules; (a) does not apply where 80% is recovered in the first year. Proven: the deduction within the remainder, total deductions within what was deferred, matched to income before the end, at most a fifth a year plus carry, nothing for a certain return, and the whole remainder on a clean end.
+
+**Lean:** [`Canteen.ITA.MatchableExpenditures.Right.b`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L45), [`Canteen.ITA.MatchableExpenditures.Right.aLimit`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L74), [`Canteen.ITA.MatchableExpenditures.remaining`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L78), [`Canteen.ITA.MatchableExpenditures.Right.a`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L81), [`Canteen.ITA.MatchableExpenditures.b`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L85), [`Canteen.ITA.MatchableExpenditures.releases`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L88), [`Canteen.ITA.MatchableExpenditures.deduction`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L92), [`Canteen.ITA.MatchableExpenditures.step`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L98), [`Canteen.ITA.MatchableExpenditures.run`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L103), [`Canteen.ITA.MatchableExpenditures.deduction_le`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L112), [`Canteen.ITA.MatchableExpenditures.deducted_le`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L123), [`Canteen.ITA.MatchableExpenditures.matched`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L130), [`Canteen.ITA.MatchableExpenditures.fifth`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L136), [`Canteen.ITA.MatchableExpenditures.certain`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L144), [`Canteen.ITA.MatchableExpenditures.ends_all`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L148)
 
 ### R70. A corporation's year, to taxable income and tax
 

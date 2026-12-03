@@ -257,6 +257,7 @@ import Canteen.ITA.S260.SecuritiesLending
 import Canteen.ITA.S88.WindingUpLosses
 import Canteen.ITA.S18.LandAndSoftCosts
 import Canteen.ITA.S16_1.LeaseElection
+import Canteen.ITA.S18_1.MatchableExpenditures
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3169,6 +3170,26 @@ def blueprint : Blueprint where
             ``LeaseElection.repaid_le, ``LeaseElection.principal_conserved,
             ``LeaseElection.proceeds_outstanding, ``LeaseElection.eligible_term],
           uses := ["R49", "R96", "R229", "R257"] },
+        { id := "R259", kind := .law, title := "Matchable expenditures", citation := "ITA 18.1(1) \"matchable expenditure\", \"right to receive production\", (2)-(5), (7), (8), (10), (14)-(17)"
+          statement := "An expenditure to acquire, preserve or protect a right to amounts computed by reference to another's " ++
+            "production, revenue, profit or similar is deductible each year only to the least of (a) the lesser of a " ++
+            "fifth of it and its share for the year's months of the right's term (at most 240 months, renewals " ++
+            "included, 240 if indefinite), (b) the year's income from the right, each with last year's unused amount, " ++
+            "and (c) what would otherwise have been deductible to date less what has been deducted. On disposing of " ++
+            "the right or its expiry the remainder is deducted, unless the taxpayer or an affiliate holds a " ++
+            "substitute around then, in which case the least amount continues until the substitute is gone. A right " ++
+            "with a certain return gives no deduction; ceded insurance commissions and expenditures not paid to buy " ++
+            "the right from another, not tax shelter related and not for a tax benefit are outside the rules; (a) " ++
+            "does not apply where 80% is recovered in the first year. Proven: the deduction within the remainder, " ++
+            "total deductions within what was deferred, matched to income before the end, at most a fifth a year plus " ++
+            "carry, nothing for a certain return, and the whole remainder on a clean end."
+          lean := [``MatchableExpenditures.Right.b, ``MatchableExpenditures.Right.aLimit,
+            ``MatchableExpenditures.remaining, ``MatchableExpenditures.Right.a, ``MatchableExpenditures.b,
+            ``MatchableExpenditures.releases, ``MatchableExpenditures.deduction, ``MatchableExpenditures.step,
+            ``MatchableExpenditures.run, ``MatchableExpenditures.deduction_le,
+            ``MatchableExpenditures.deducted_le, ``MatchableExpenditures.matched,
+            ``MatchableExpenditures.fifth, ``MatchableExpenditures.certain, ``MatchableExpenditures.ends_all],
+          uses := ["R258"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

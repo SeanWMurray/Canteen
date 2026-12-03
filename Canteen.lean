@@ -286,6 +286,7 @@ import Canteen.ITA.S260.SecuritiesLending
 import Canteen.ITA.S88.WindingUpLosses
 import Canteen.ITA.S18.LandAndSoftCosts
 import Canteen.ITA.S16_1.LeaseElection
+import Canteen.ITA.S18_1.MatchableExpenditures
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -617,3 +618,4 @@ import Canteen.Tests.SecuritiesLending
 import Canteen.Tests.WindingUpLosses
 import Canteen.Tests.LandAndSoftCosts
 import Canteen.Tests.LeaseElection
+import Canteen.Tests.MatchableExpenditures
