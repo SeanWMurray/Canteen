@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 245 statements:** 226 proven, 16 encoded, 3 not formalized.
+**Status of the 246 statements:** 227 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -245,16 +245,17 @@ graph TD
   n232["R203 · The clean electricity investment tax credit"]:::proven
   n233["R204 · The clean technology manufacturing credit, and one credit per property"]:::proven
   n234["R205 · Applying investment tax credits against tax"]:::proven
-  n235["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n236["R87 · The student loan interest credit"]:::proven
-  n237["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n238["R35 · An individual's year, to taxable income and tax"]:::proven
-  n239["R48 · The minimum tax"]:::proven
-  n240["R11 · The principal residence exemption"]:::proven
-  n241["R2 · Cost of the substituted property"]:::proven
-  n242["N1 · Inputs decided by other provisions"]:::notFormalized
-  n243["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n244["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n235["R206 · The Atlantic investment tax credit and the apprenticeship job creation credit"]:::proven
+  n236["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n237["R87 · The student loan interest credit"]:::proven
+  n238["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n239["R35 · An individual's year, to taxable income and tax"]:::proven
+  n240["R48 · The minimum tax"]:::proven
+  n241["R11 · The principal residence exemption"]:::proven
+  n242["R2 · Cost of the substituted property"]:::proven
+  n243["N1 · Inputs decided by other provisions"]:::notFormalized
+  n244["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n245["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -464,59 +465,60 @@ graph TD
   n231 --> n233
   n232 --> n233
   n195 --> n234
-  n44 --> n235
-  n45 --> n235
-  n57 --> n235
-  n60 --> n235
-  n77 --> n235
-  n78 --> n235
-  n80 --> n235
-  n101 --> n235
-  n102 --> n235
-  n103 --> n235
-  n44 --> n238
-  n45 --> n238
-  n53 --> n238
-  n55 --> n238
-  n56 --> n238
-  n58 --> n238
-  n73 --> n238
-  n74 --> n238
-  n75 --> n238
-  n76 --> n238
-  n81 --> n238
-  n82 --> n238
-  n83 --> n238
-  n84 --> n238
-  n85 --> n238
-  n87 --> n238
-  n88 --> n238
-  n89 --> n238
-  n90 --> n238
-  n91 --> n238
-  n92 --> n238
-  n93 --> n238
-  n94 --> n238
-  n97 --> n238
-  n100 --> n238
-  n236 --> n238
-  n237 --> n238
+  n234 --> n235
+  n44 --> n236
+  n45 --> n236
+  n57 --> n236
+  n60 --> n236
+  n77 --> n236
+  n78 --> n236
+  n80 --> n236
+  n101 --> n236
+  n102 --> n236
+  n103 --> n236
+  n44 --> n239
+  n45 --> n239
+  n53 --> n239
+  n55 --> n239
+  n56 --> n239
+  n58 --> n239
+  n73 --> n239
+  n74 --> n239
+  n75 --> n239
+  n76 --> n239
+  n81 --> n239
+  n82 --> n239
+  n83 --> n239
+  n84 --> n239
+  n85 --> n239
+  n87 --> n239
+  n88 --> n239
+  n89 --> n239
+  n90 --> n239
+  n91 --> n239
+  n92 --> n239
+  n93 --> n239
+  n94 --> n239
+  n97 --> n239
+  n100 --> n239
+  n237 --> n239
   n238 --> n239
-  n44 --> n240
-  n50 --> n240
-  n11 --> n241
-  n1 --> n242
-  n5 --> n242
-  n6 --> n242
-  n8 --> n242
-  n37 --> n242
-  n241 --> n242
-  n38 --> n242
-  n30 --> n243
-  n32 --> n244
-  n34 --> n244
-  n39 --> n244
-  n42 --> n244
+  n239 --> n240
+  n44 --> n241
+  n50 --> n241
+  n11 --> n242
+  n1 --> n243
+  n5 --> n243
+  n6 --> n243
+  n8 --> n243
+  n37 --> n243
+  n242 --> n243
+  n38 --> n243
+  n30 --> n244
+  n32 --> n245
+  n34 --> n245
+  n39 --> n245
+  n42 --> n245
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -768,16 +770,17 @@ graph TD
   n232["R203"]:::proven
   n233["R204"]:::proven
   n234["R205"]:::proven
-  n235["R70"]:::proven
-  n236["R87"]:::proven
-  n237["R94"]:::proven
-  n238["R35"]:::proven
-  n239["R48"]:::proven
-  n240["R11"]:::proven
-  n241["R2"]:::proven
-  n242["N1"]:::notFormalized
-  n243["N2"]:::notFormalized
-  n244["N4"]:::notFormalized
+  n235["R206"]:::proven
+  n236["R70"]:::proven
+  n237["R87"]:::proven
+  n238["R94"]:::proven
+  n239["R35"]:::proven
+  n240["R48"]:::proven
+  n241["R11"]:::proven
+  n242["R2"]:::proven
+  n243["N1"]:::notFormalized
+  n244["N2"]:::notFormalized
+  n245["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1067,68 +1070,69 @@ graph TD
   n231 -.-> n233
   n232 -.-> n233
   n195 -.-> n234
-  n44 --> n235
-  n57 --> n235
-  n45 --> n235
-  n101 --> n235
-  n102 --> n235
-  n103 --> n235
-  n78 --> n235
-  n77 --> n235
-  n80 --> n235
-  n60 -.-> n235
-  n93 --> n238
-  n55 --> n238
-  n94 --> n238
-  n81 --> n238
-  n91 --> n238
-  n84 --> n238
-  n58 --> n238
-  n87 --> n238
-  n97 --> n238
-  n237 --> n238
-  n44 --> n238
-  n73 --> n238
-  n56 --> n238
-  n100 --> n238
-  n92 --> n238
-  n85 --> n238
-  n53 --> n238
-  n45 --> n238
-  n89 --> n238
-  n90 --> n238
-  n236 --> n238
-  n82 --> n238
-  n74 --> n238
-  n83 --> n238
-  n76 --> n238
-  n75 --> n238
-  n88 -.-> n238
+  n234 -.-> n235
+  n44 --> n236
+  n57 --> n236
+  n45 --> n236
+  n101 --> n236
+  n102 --> n236
+  n103 --> n236
+  n78 --> n236
+  n77 --> n236
+  n80 --> n236
+  n60 -.-> n236
+  n93 --> n239
   n55 --> n239
-  n238 --> n239
+  n94 --> n239
   n81 --> n239
   n91 --> n239
   n84 --> n239
   n58 --> n239
   n87 --> n239
+  n97 --> n239
+  n238 --> n239
+  n44 --> n239
   n73 --> n239
-  n45 --> n239
+  n56 --> n239
   n100 --> n239
-  n44 -.-> n240
-  n50 -.-> n240
-  n11 -.-> n241
-  n1 -.-> n242
-  n5 -.-> n242
-  n6 -.-> n242
-  n8 -.-> n242
-  n37 -.-> n242
-  n241 -.-> n242
-  n38 -.-> n242
-  n30 -.-> n243
-  n32 -.-> n244
-  n34 -.-> n244
-  n39 -.-> n244
-  n42 -.-> n244
+  n92 --> n239
+  n85 --> n239
+  n53 --> n239
+  n45 --> n239
+  n89 --> n239
+  n90 --> n239
+  n237 --> n239
+  n82 --> n239
+  n74 --> n239
+  n83 --> n239
+  n76 --> n239
+  n75 --> n239
+  n88 -.-> n239
+  n55 --> n240
+  n239 --> n240
+  n81 --> n240
+  n91 --> n240
+  n84 --> n240
+  n58 --> n240
+  n87 --> n240
+  n73 --> n240
+  n45 --> n240
+  n100 --> n240
+  n44 -.-> n241
+  n50 -.-> n241
+  n11 -.-> n242
+  n1 -.-> n243
+  n5 -.-> n243
+  n6 -.-> n243
+  n8 -.-> n243
+  n37 -.-> n243
+  n242 -.-> n243
+  n38 -.-> n243
+  n30 -.-> n244
+  n32 -.-> n245
+  n34 -.-> n245
+  n39 -.-> n245
+  n42 -.-> n245
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3027,6 +3031,14 @@ Clean technology manufacturing and critical mineral processing equipment earns 3
 Investment tax credits are deducted from tax otherwise payable: first those of the year and earlier years within the carryforward window, oldest first, then those of the next 3 years carried back, never more than the tax; what is used reduces the ledger, and credits beyond the window expire. Proven: each step takes at most the room left, the claim never exceeds the tax, and with no tax nothing is used.
 
 **Lean:** [`Canteen.ITA.CreditCarryover.take`](../../Canteen/ITA/S127/CreditCarryover.lean#L28), [`Canteen.ITA.CreditCarryover.claim`](../../Canteen/ITA/S127/CreditCarryover.lean#L36), [`Canteen.ITA.CreditCarryover.expiring`](../../Canteen/ITA/S127/CreditCarryover.lean#L42), [`Canteen.ITA.CreditCarryover.take_le`](../../Canteen/ITA/S127/CreditCarryover.lean#L55), [`Canteen.ITA.CreditCarryover.claim_le`](../../Canteen/ITA/S127/CreditCarryover.lean#L65), [`Canteen.ITA.CreditCarryover.no_tax`](../../Canteen/ITA/S127/CreditCarryover.lean#L70)
+
+### R206. The Atlantic investment tax credit and the apprenticeship job creation credit
+
+**Status:** proven · **Citation:** ITA 127(9) "qualified property", "qualified resource property", "specified percentage" (a)(iii), (a.1), "apprenticeship expenditure", "eligible salary and wages" · **Uses:** R205
+
+New buildings, machinery and equipment for manufacturing, farming, fishing, logging and the like in the Atlantic provinces, the Gaspé and the offshore region earn a 10% credit (resource property: 10% to 2013, 5% in 2014 and 2015, then nil unless grandfathered, nil from 2017); each apprentice in the first two years earns the lesser of $2,000 and 10% of eligible wages. Proven: the $2,000 cap and when it is reached, no credit outside the region, and resource property earns nothing from 2017.
+
+**Lean:** [`Canteen.ITA.InvestmentCredits.atlanticCredit`](../../Canteen/ITA/S127/InvestmentCredits.lean#L28), [`Canteen.ITA.InvestmentCredits.resourceRate`](../../Canteen/ITA/S127/InvestmentCredits.lean#L31), [`Canteen.ITA.InvestmentCredits.resourceCredit`](../../Canteen/ITA/S127/InvestmentCredits.lean#L37), [`Canteen.ITA.InvestmentCredits.apprenticeship`](../../Canteen/ITA/S127/InvestmentCredits.lean#L40), [`Canteen.ITA.InvestmentCredits.apprenticeships`](../../Canteen/ITA/S127/InvestmentCredits.lean#L43), [`Canteen.ITA.InvestmentCredits.apprentice_cap`](../../Canteen/ITA/S127/InvestmentCredits.lean#L52), [`Canteen.ITA.InvestmentCredits.full_cap`](../../Canteen/ITA/S127/InvestmentCredits.lean#L55), [`Canteen.ITA.InvestmentCredits.elsewhere`](../../Canteen/ITA/S127/InvestmentCredits.lean#L61), [`Canteen.ITA.InvestmentCredits.resource_ended`](../../Canteen/ITA/S127/InvestmentCredits.lean#L64)
 
 ### R70. A corporation's year, to taxable income and tax
 

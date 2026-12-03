@@ -204,6 +204,7 @@ import Canteen.ITA.S127_44.CarbonCapture
 import Canteen.ITA.S127_491.CleanElectricity
 import Canteen.ITA.S127_49.CleanManufacturing
 import Canteen.ITA.S127.CreditCarryover
+import Canteen.ITA.S127.InvestmentCredits
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2340,6 +2341,15 @@ def blueprint : Blueprint where
             "room left, the claim never exceeds the tax, and with no tax nothing is used."
           lean := [``CreditCarryover.take, ``CreditCarryover.claim, ``CreditCarryover.expiring, ``CreditCarryover.take_le,
             ``CreditCarryover.claim_le, ``CreditCarryover.no_tax], uses := ["R166"] },
+        { id := "R206", kind := .law, title := "The Atlantic investment tax credit and the apprenticeship job creation credit", citation := "ITA 127(9) \"qualified property\", \"qualified resource property\", \"specified percentage\" (a)(iii), (a.1), \"apprenticeship expenditure\", \"eligible salary and wages\""
+          statement := "New buildings, machinery and equipment for manufacturing, farming, fishing, logging and the like in the " ++
+            "Atlantic provinces, the Gaspé and the offshore region earn a 10% credit (resource property: 10% to 2013, 5% in " ++
+            "2014 and 2015, then nil unless grandfathered, nil from 2017); each apprentice in the first two years earns the " ++
+            "lesser of $2,000 and 10% of eligible wages. Proven: the $2,000 cap and when it is reached, no credit outside the " ++
+            "region, and resource property earns nothing from 2017."
+          lean := [``InvestmentCredits.atlanticCredit, ``InvestmentCredits.resourceRate, ``InvestmentCredits.resourceCredit,
+            ``InvestmentCredits.apprenticeship, ``InvestmentCredits.apprenticeships, ``InvestmentCredits.apprentice_cap,
+            ``InvestmentCredits.full_cap, ``InvestmentCredits.elsewhere, ``InvestmentCredits.resource_ended], uses := ["R205"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
