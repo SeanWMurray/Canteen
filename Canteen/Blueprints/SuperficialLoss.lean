@@ -223,6 +223,7 @@ import Canteen.ITA.Reg5900.SurplusOrdering
 import Canteen.ITA.S227.SourceDeductions
 import Canteen.ITA.S261.FunctionalCurrency
 import Canteen.ITA.S66.LimitedPartnerResource
+import Canteen.ITA.S39.ForeignExchange
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2570,6 +2571,17 @@ def blueprint : Blueprint where
             ``LimitedPartnerResource.Shares.reduction, ``LimitedPartnerResource.Shares.deemed, ``LimitedPartnerResource.Shares.carry,
             ``LimitedPartnerResource.reductions_sum, ``LimitedPartnerResource.fully_at_risk, ``LimitedPartnerResource.reduced_le],
           uses := ["R101", "R169"] },
+        { id := "R225", kind := .law, title := "Foreign exchange gains and losses", citation := "ITA 39(1.1), (2), (2.01)-(2.03); 40(10), (11)"
+          statement := "A currency gain or loss not on income account is a capital gain or loss from disposing of foreign " ++
+            "currency (an individual nets them, ignoring the first $200); a foreign currency debt taken over by a " ++
+            "non-arm's length holder to avoid that is deemed settled for what the holder paid; and after 111(12) realizes a " ++
+            "loss or gain on such a debt at an acquisition of control, a later one is adjusted by it. Proven: never both an " ++
+            "individual gain and loss, a net within $200 is ignored, repayment at the original rate gives nothing, the " ++
+            "adjustment without history changes nothing, and a debt is never parked without an avoidance purpose."
+          lean := [``ForeignExchange.toCanadian, ``ForeignExchange.debtGain, ``ForeignExchange.capital,
+            ``ForeignExchange.individualNet, ``ForeignExchange.parked, ``ForeignExchange.parkingGain, ``ForeignExchange.adjusted,
+            ``ForeignExchange.not_both, ``ForeignExchange.within_200, ``ForeignExchange.same_rate, ``ForeignExchange.no_history,
+            ``ForeignExchange.no_purpose] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

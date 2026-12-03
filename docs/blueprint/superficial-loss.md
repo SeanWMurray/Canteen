@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 264 statements:** 245 proven, 16 encoded, 3 not formalized.
+**Status of the 265 statements:** 246 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -264,16 +264,17 @@ graph TD
   n251["R222 · Failing to withhold or remit, and directors' liability"]:::proven
   n252["R223 · Reporting in a functional currency"]:::proven
   n253["R224 · A limited partner's resource expenses"]:::proven
-  n254["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n255["R87 · The student loan interest credit"]:::proven
-  n256["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n257["R35 · An individual's year, to taxable income and tax"]:::proven
-  n258["R48 · The minimum tax"]:::proven
-  n259["R11 · The principal residence exemption"]:::proven
-  n260["R2 · Cost of the substituted property"]:::proven
-  n261["N1 · Inputs decided by other provisions"]:::notFormalized
-  n262["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n263["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n254["R225 · Foreign exchange gains and losses"]:::proven
+  n255["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n256["R87 · The student loan interest credit"]:::proven
+  n257["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n258["R35 · An individual's year, to taxable income and tax"]:::proven
+  n259["R48 · The minimum tax"]:::proven
+  n260["R11 · The principal residence exemption"]:::proven
+  n261["R2 · Cost of the substituted property"]:::proven
+  n262["N1 · Inputs decided by other provisions"]:::notFormalized
+  n263["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n264["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -505,59 +506,59 @@ graph TD
   n202 --> n250
   n130 --> n253
   n198 --> n253
-  n44 --> n254
-  n45 --> n254
-  n57 --> n254
-  n60 --> n254
-  n77 --> n254
-  n78 --> n254
-  n80 --> n254
-  n101 --> n254
-  n102 --> n254
-  n103 --> n254
-  n44 --> n257
-  n45 --> n257
-  n53 --> n257
-  n55 --> n257
-  n56 --> n257
-  n58 --> n257
-  n73 --> n257
-  n74 --> n257
-  n75 --> n257
-  n76 --> n257
-  n81 --> n257
-  n82 --> n257
-  n83 --> n257
-  n84 --> n257
-  n85 --> n257
-  n87 --> n257
-  n88 --> n257
-  n89 --> n257
-  n90 --> n257
-  n91 --> n257
-  n92 --> n257
-  n93 --> n257
-  n94 --> n257
-  n97 --> n257
-  n100 --> n257
-  n255 --> n257
-  n256 --> n257
+  n44 --> n255
+  n45 --> n255
+  n57 --> n255
+  n60 --> n255
+  n77 --> n255
+  n78 --> n255
+  n80 --> n255
+  n101 --> n255
+  n102 --> n255
+  n103 --> n255
+  n44 --> n258
+  n45 --> n258
+  n53 --> n258
+  n55 --> n258
+  n56 --> n258
+  n58 --> n258
+  n73 --> n258
+  n74 --> n258
+  n75 --> n258
+  n76 --> n258
+  n81 --> n258
+  n82 --> n258
+  n83 --> n258
+  n84 --> n258
+  n85 --> n258
+  n87 --> n258
+  n88 --> n258
+  n89 --> n258
+  n90 --> n258
+  n91 --> n258
+  n92 --> n258
+  n93 --> n258
+  n94 --> n258
+  n97 --> n258
+  n100 --> n258
+  n256 --> n258
   n257 --> n258
-  n44 --> n259
-  n50 --> n259
-  n11 --> n260
-  n1 --> n261
-  n5 --> n261
-  n6 --> n261
-  n8 --> n261
-  n37 --> n261
-  n260 --> n261
-  n38 --> n261
-  n30 --> n262
-  n32 --> n263
-  n34 --> n263
-  n39 --> n263
-  n42 --> n263
+  n258 --> n259
+  n44 --> n260
+  n50 --> n260
+  n11 --> n261
+  n1 --> n262
+  n5 --> n262
+  n6 --> n262
+  n8 --> n262
+  n37 --> n262
+  n261 --> n262
+  n38 --> n262
+  n30 --> n263
+  n32 --> n264
+  n34 --> n264
+  n39 --> n264
+  n42 --> n264
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -828,16 +829,17 @@ graph TD
   n251["R222"]:::proven
   n252["R223"]:::proven
   n253["R224"]:::proven
-  n254["R70"]:::proven
-  n255["R87"]:::proven
-  n256["R94"]:::proven
-  n257["R35"]:::proven
-  n258["R48"]:::proven
-  n259["R11"]:::proven
-  n260["R2"]:::proven
-  n261["N1"]:::notFormalized
-  n262["N2"]:::notFormalized
-  n263["N4"]:::notFormalized
+  n254["R225"]:::proven
+  n255["R70"]:::proven
+  n256["R87"]:::proven
+  n257["R94"]:::proven
+  n258["R35"]:::proven
+  n259["R48"]:::proven
+  n260["R11"]:::proven
+  n261["R2"]:::proven
+  n262["N1"]:::notFormalized
+  n263["N2"]:::notFormalized
+  n264["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1149,68 +1151,68 @@ graph TD
   n202 -.-> n250
   n130 -.-> n253
   n198 -.-> n253
-  n44 --> n254
-  n57 --> n254
-  n45 --> n254
-  n101 --> n254
-  n102 --> n254
-  n103 --> n254
-  n78 --> n254
-  n77 --> n254
-  n80 --> n254
-  n60 -.-> n254
-  n93 --> n257
-  n55 --> n257
-  n94 --> n257
-  n81 --> n257
-  n91 --> n257
-  n84 --> n257
-  n58 --> n257
-  n87 --> n257
-  n97 --> n257
-  n256 --> n257
-  n44 --> n257
-  n73 --> n257
-  n56 --> n257
-  n100 --> n257
-  n92 --> n257
-  n85 --> n257
-  n53 --> n257
-  n45 --> n257
-  n89 --> n257
-  n90 --> n257
-  n255 --> n257
-  n82 --> n257
-  n74 --> n257
-  n83 --> n257
-  n76 --> n257
-  n75 --> n257
-  n88 -.-> n257
+  n44 --> n255
+  n57 --> n255
+  n45 --> n255
+  n101 --> n255
+  n102 --> n255
+  n103 --> n255
+  n78 --> n255
+  n77 --> n255
+  n80 --> n255
+  n60 -.-> n255
+  n93 --> n258
   n55 --> n258
-  n257 --> n258
+  n94 --> n258
   n81 --> n258
   n91 --> n258
   n84 --> n258
   n58 --> n258
   n87 --> n258
+  n97 --> n258
+  n257 --> n258
+  n44 --> n258
   n73 --> n258
-  n45 --> n258
+  n56 --> n258
   n100 --> n258
-  n44 -.-> n259
-  n50 -.-> n259
-  n11 -.-> n260
-  n1 -.-> n261
-  n5 -.-> n261
-  n6 -.-> n261
-  n8 -.-> n261
-  n37 -.-> n261
-  n260 -.-> n261
-  n38 -.-> n261
-  n30 -.-> n262
-  n32 -.-> n263
-  n34 -.-> n263
-  n39 -.-> n263
-  n42 -.-> n263
+  n92 --> n258
+  n85 --> n258
+  n53 --> n258
+  n45 --> n258
+  n89 --> n258
+  n90 --> n258
+  n256 --> n258
+  n82 --> n258
+  n74 --> n258
+  n83 --> n258
+  n76 --> n258
+  n75 --> n258
+  n88 -.-> n258
+  n55 --> n259
+  n258 --> n259
+  n81 --> n259
+  n91 --> n259
+  n84 --> n259
+  n58 --> n259
+  n87 --> n259
+  n73 --> n259
+  n45 --> n259
+  n100 --> n259
+  n44 -.-> n260
+  n50 -.-> n260
+  n11 -.-> n261
+  n1 -.-> n262
+  n5 -.-> n262
+  n6 -.-> n262
+  n8 -.-> n262
+  n37 -.-> n262
+  n261 -.-> n262
+  n38 -.-> n262
+  n30 -.-> n263
+  n32 -.-> n264
+  n34 -.-> n264
+  n39 -.-> n264
+  n42 -.-> n264
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3261,6 +3263,14 @@ Tax results are computed in Canadian dollars, foreign amounts converted at the s
 A limited partner's shares of the partnership's resource expenses for a fiscal period are limited to its at-risk amount less its share of investment tax credits and farming losses; the excess reduces its shares of oil and gas property, then development, then exploration, then each country's foreign resource expenses, then global foreign expenses, and is carried to its shares of the same classes for the next fiscal period. Proven: the reductions total the lesser of the excess and the shares, a partner fully at risk has none, and they never exceed the shares.
 
 **Lean:** [`Canteen.ITA.LimitedPartnerResource.Shares.ordered`](../../Canteen/ITA/S66/LimitedPartnerResource.lean#L31), [`Canteen.ITA.LimitedPartnerResource.reductions`](../../Canteen/ITA/S66/LimitedPartnerResource.lean#L36), [`Canteen.ITA.LimitedPartnerResource.excess`](../../Canteen/ITA/S66/LimitedPartnerResource.lean#L41), [`Canteen.ITA.LimitedPartnerResource.Shares.reduction`](../../Canteen/ITA/S66/LimitedPartnerResource.lean#L50), [`Canteen.ITA.LimitedPartnerResource.Shares.deemed`](../../Canteen/ITA/S66/LimitedPartnerResource.lean#L54), [`Canteen.ITA.LimitedPartnerResource.Shares.carry`](../../Canteen/ITA/S66/LimitedPartnerResource.lean#L58), [`Canteen.ITA.LimitedPartnerResource.reductions_sum`](../../Canteen/ITA/S66/LimitedPartnerResource.lean#L75), [`Canteen.ITA.LimitedPartnerResource.fully_at_risk`](../../Canteen/ITA/S66/LimitedPartnerResource.lean#L84), [`Canteen.ITA.LimitedPartnerResource.reduced_le`](../../Canteen/ITA/S66/LimitedPartnerResource.lean#L88)
+
+### R225. Foreign exchange gains and losses
+
+**Status:** proven · **Citation:** ITA 39(1.1), (2), (2.01)-(2.03); 40(10), (11)
+
+A currency gain or loss not on income account is a capital gain or loss from disposing of foreign currency (an individual nets them, ignoring the first $200); a foreign currency debt taken over by a non-arm's length holder to avoid that is deemed settled for what the holder paid; and after 111(12) realizes a loss or gain on such a debt at an acquisition of control, a later one is adjusted by it. Proven: never both an individual gain and loss, a net within $200 is ignored, repayment at the original rate gives nothing, the adjustment without history changes nothing, and a debt is never parked without an avoidance purpose.
+
+**Lean:** [`Canteen.ITA.ForeignExchange.toCanadian`](../../Canteen/ITA/S39/ForeignExchange.lean#L29), [`Canteen.ITA.ForeignExchange.debtGain`](../../Canteen/ITA/S39/ForeignExchange.lean#L32), [`Canteen.ITA.ForeignExchange.capital`](../../Canteen/ITA/S39/ForeignExchange.lean#L37), [`Canteen.ITA.ForeignExchange.individualNet`](../../Canteen/ITA/S39/ForeignExchange.lean#L40), [`Canteen.ITA.ForeignExchange.parked`](../../Canteen/ITA/S39/ForeignExchange.lean#L44), [`Canteen.ITA.ForeignExchange.parkingGain`](../../Canteen/ITA/S39/ForeignExchange.lean#L48), [`Canteen.ITA.ForeignExchange.adjusted`](../../Canteen/ITA/S39/ForeignExchange.lean#L53), [`Canteen.ITA.ForeignExchange.not_both`](../../Canteen/ITA/S39/ForeignExchange.lean#L68), [`Canteen.ITA.ForeignExchange.within_200`](../../Canteen/ITA/S39/ForeignExchange.lean#L70), [`Canteen.ITA.ForeignExchange.same_rate`](../../Canteen/ITA/S39/ForeignExchange.lean#L74), [`Canteen.ITA.ForeignExchange.no_history`](../../Canteen/ITA/S39/ForeignExchange.lean#L77), [`Canteen.ITA.ForeignExchange.no_purpose`](../../Canteen/ITA/S39/ForeignExchange.lean#L80)
 
 ### R70. A corporation's year, to taxable income and tax
 
