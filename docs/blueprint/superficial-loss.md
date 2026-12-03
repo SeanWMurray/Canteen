@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 299 statements:** 280 proven, 16 encoded, 3 not formalized.
+**Status of the 300 statements:** 281 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -299,16 +299,17 @@ graph TD
   n286["R257 · Carrying costs of land and soft costs of construction"]:::proven
   n287["R258 · Electing to treat a lease as a purchase"]:::proven
   n288["R259 · Matchable expenditures"]:::proven
-  n289["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n290["R87 · The student loan interest credit"]:::proven
-  n291["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n292["R35 · An individual's year, to taxable income and tax"]:::proven
-  n293["R48 · The minimum tax"]:::proven
-  n294["R11 · The principal residence exemption"]:::proven
-  n295["R2 · Cost of the substituted property"]:::proven
-  n296["N1 · Inputs decided by other provisions"]:::notFormalized
-  n297["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n298["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n289["R260 · Tax shelter investments"]:::proven
+  n290["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n291["R87 · The student loan interest credit"]:::proven
+  n292["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n293["R35 · An individual's year, to taxable income and tax"]:::proven
+  n294["R48 · The minimum tax"]:::proven
+  n295["R11 · The principal residence exemption"]:::proven
+  n296["R2 · Cost of the substituted property"]:::proven
+  n297["N1 · Inputs decided by other provisions"]:::notFormalized
+  n298["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n299["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -582,59 +583,60 @@ graph TD
   n258 --> n287
   n286 --> n287
   n287 --> n288
-  n44 --> n289
-  n45 --> n289
-  n57 --> n289
-  n60 --> n289
-  n77 --> n289
-  n78 --> n289
-  n80 --> n289
-  n101 --> n289
-  n102 --> n289
-  n103 --> n289
-  n44 --> n292
-  n45 --> n292
-  n53 --> n292
-  n55 --> n292
-  n56 --> n292
-  n58 --> n292
-  n73 --> n292
-  n74 --> n292
-  n75 --> n292
-  n76 --> n292
-  n81 --> n292
-  n82 --> n292
-  n83 --> n292
-  n84 --> n292
-  n85 --> n292
-  n87 --> n292
-  n88 --> n292
-  n89 --> n292
-  n90 --> n292
-  n91 --> n292
-  n92 --> n292
-  n93 --> n292
-  n94 --> n292
-  n97 --> n292
-  n100 --> n292
-  n290 --> n292
-  n291 --> n292
+  n288 --> n289
+  n44 --> n290
+  n45 --> n290
+  n57 --> n290
+  n60 --> n290
+  n77 --> n290
+  n78 --> n290
+  n80 --> n290
+  n101 --> n290
+  n102 --> n290
+  n103 --> n290
+  n44 --> n293
+  n45 --> n293
+  n53 --> n293
+  n55 --> n293
+  n56 --> n293
+  n58 --> n293
+  n73 --> n293
+  n74 --> n293
+  n75 --> n293
+  n76 --> n293
+  n81 --> n293
+  n82 --> n293
+  n83 --> n293
+  n84 --> n293
+  n85 --> n293
+  n87 --> n293
+  n88 --> n293
+  n89 --> n293
+  n90 --> n293
+  n91 --> n293
+  n92 --> n293
+  n93 --> n293
+  n94 --> n293
+  n97 --> n293
+  n100 --> n293
+  n291 --> n293
   n292 --> n293
-  n44 --> n294
-  n50 --> n294
-  n11 --> n295
-  n1 --> n296
-  n5 --> n296
-  n6 --> n296
-  n8 --> n296
-  n37 --> n296
-  n295 --> n296
-  n38 --> n296
-  n30 --> n297
-  n32 --> n298
-  n34 --> n298
-  n39 --> n298
-  n42 --> n298
+  n293 --> n294
+  n44 --> n295
+  n50 --> n295
+  n11 --> n296
+  n1 --> n297
+  n5 --> n297
+  n6 --> n297
+  n8 --> n297
+  n37 --> n297
+  n296 --> n297
+  n38 --> n297
+  n30 --> n298
+  n32 --> n299
+  n34 --> n299
+  n39 --> n299
+  n42 --> n299
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -940,16 +942,17 @@ graph TD
   n286["R257"]:::proven
   n287["R258"]:::proven
   n288["R259"]:::proven
-  n289["R70"]:::proven
-  n290["R87"]:::proven
-  n291["R94"]:::proven
-  n292["R35"]:::proven
-  n293["R48"]:::proven
-  n294["R11"]:::proven
-  n295["R2"]:::proven
-  n296["N1"]:::notFormalized
-  n297["N2"]:::notFormalized
-  n298["N4"]:::notFormalized
+  n289["R260"]:::proven
+  n290["R70"]:::proven
+  n291["R87"]:::proven
+  n292["R94"]:::proven
+  n293["R35"]:::proven
+  n294["R48"]:::proven
+  n295["R11"]:::proven
+  n296["R2"]:::proven
+  n297["N1"]:::notFormalized
+  n298["N2"]:::notFormalized
+  n299["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1303,68 +1306,69 @@ graph TD
   n258 -.-> n287
   n286 -.-> n287
   n287 -.-> n288
-  n44 --> n289
-  n57 --> n289
-  n45 --> n289
-  n101 --> n289
-  n102 --> n289
-  n103 --> n289
-  n78 --> n289
-  n77 --> n289
-  n80 --> n289
-  n60 -.-> n289
-  n93 --> n292
-  n55 --> n292
-  n94 --> n292
-  n81 --> n292
-  n91 --> n292
-  n84 --> n292
-  n58 --> n292
-  n87 --> n292
-  n97 --> n292
-  n291 --> n292
-  n44 --> n292
-  n73 --> n292
-  n56 --> n292
-  n100 --> n292
-  n92 --> n292
-  n85 --> n292
-  n53 --> n292
-  n45 --> n292
-  n89 --> n292
-  n90 --> n292
-  n290 --> n292
-  n82 --> n292
-  n74 --> n292
-  n83 --> n292
-  n76 --> n292
-  n75 --> n292
-  n88 -.-> n292
+  n288 -.-> n289
+  n44 --> n290
+  n57 --> n290
+  n45 --> n290
+  n101 --> n290
+  n102 --> n290
+  n103 --> n290
+  n78 --> n290
+  n77 --> n290
+  n80 --> n290
+  n60 -.-> n290
+  n93 --> n293
   n55 --> n293
-  n292 --> n293
+  n94 --> n293
   n81 --> n293
   n91 --> n293
   n84 --> n293
   n58 --> n293
   n87 --> n293
+  n97 --> n293
+  n292 --> n293
+  n44 --> n293
   n73 --> n293
-  n45 --> n293
+  n56 --> n293
   n100 --> n293
-  n44 -.-> n294
-  n50 -.-> n294
-  n11 -.-> n295
-  n1 -.-> n296
-  n5 -.-> n296
-  n6 -.-> n296
-  n8 -.-> n296
-  n37 -.-> n296
-  n295 -.-> n296
-  n38 -.-> n296
-  n30 -.-> n297
-  n32 -.-> n298
-  n34 -.-> n298
-  n39 -.-> n298
-  n42 -.-> n298
+  n92 --> n293
+  n85 --> n293
+  n53 --> n293
+  n45 --> n293
+  n89 --> n293
+  n90 --> n293
+  n291 --> n293
+  n82 --> n293
+  n74 --> n293
+  n83 --> n293
+  n76 --> n293
+  n75 --> n293
+  n88 -.-> n293
+  n55 --> n294
+  n293 --> n294
+  n81 --> n294
+  n91 --> n294
+  n84 --> n294
+  n58 --> n294
+  n87 --> n294
+  n73 --> n294
+  n45 --> n294
+  n100 --> n294
+  n44 -.-> n295
+  n50 -.-> n295
+  n11 -.-> n296
+  n1 -.-> n297
+  n5 -.-> n297
+  n6 -.-> n297
+  n8 -.-> n297
+  n37 -.-> n297
+  n296 -.-> n297
+  n38 -.-> n297
+  n30 -.-> n298
+  n32 -.-> n299
+  n34 -.-> n299
+  n39 -.-> n299
+  n42 -.-> n299
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3695,6 +3699,14 @@ A lessee of depreciable tangible property, leased for more than a year from an a
 An expenditure to acquire, preserve or protect a right to amounts computed by reference to another's production, revenue, profit or similar is deductible each year only to the least of (a) the lesser of a fifth of it and its share for the year's months of the right's term (at most 240 months, renewals included, 240 if indefinite), (b) the year's income from the right, each with last year's unused amount, and (c) what would otherwise have been deductible to date less what has been deducted. On disposing of the right or its expiry the remainder is deducted, unless the taxpayer or an affiliate holds a substitute around then, in which case the least amount continues until the substitute is gone. A right with a certain return gives no deduction; ceded insurance commissions and expenditures not paid to buy the right from another, not tax shelter related and not for a tax benefit are outside the rules; (a) does not apply where 80% is recovered in the first year. Proven: the deduction within the remainder, total deductions within what was deferred, matched to income before the end, at most a fifth a year plus carry, nothing for a certain return, and the whole remainder on a clean end.
 
 **Lean:** [`Canteen.ITA.MatchableExpenditures.Right.b`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L45), [`Canteen.ITA.MatchableExpenditures.Right.aLimit`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L74), [`Canteen.ITA.MatchableExpenditures.remaining`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L78), [`Canteen.ITA.MatchableExpenditures.Right.a`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L81), [`Canteen.ITA.MatchableExpenditures.b`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L85), [`Canteen.ITA.MatchableExpenditures.releases`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L88), [`Canteen.ITA.MatchableExpenditures.deduction`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L92), [`Canteen.ITA.MatchableExpenditures.step`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L98), [`Canteen.ITA.MatchableExpenditures.run`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L103), [`Canteen.ITA.MatchableExpenditures.deduction_le`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L112), [`Canteen.ITA.MatchableExpenditures.deducted_le`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L123), [`Canteen.ITA.MatchableExpenditures.matched`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L130), [`Canteen.ITA.MatchableExpenditures.fifth`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L136), [`Canteen.ITA.MatchableExpenditures.certain`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L144), [`Canteen.ITA.MatchableExpenditures.ends_all`](../../Canteen/ITA/S18_1/MatchableExpenditures.lean#L148)
+
+### R260. Tax shelter investments
+
+**Status:** proven · **Citation:** ITA 143.2(1) "limited-recourse amount", (2)-(8), (10)-(13) · **Uses:** R259
+
+An expenditure on a tax shelter investment is reduced by the limited-recourse debt of the investor and non-arm's length persons relating to it, its at-risk adjustments and those of upper-tier holders. Debt is limited-recourse if recourse is limited, or is deemed so unless there was a bona fide written plan when it arose to repay it and its interest within ten years (not part of a longer series) and interest at least at the prescribed rate is payable annually and paid within 60 days of each year end; a partnership's debt is limited-recourse if recourse against any member is limited; a debt caught only by those deeming rules escapes if repaid within 60 days; one whose records are kept abroad out of the Minister's reach is always caught. At-risk adjustments are any benefits protecting against loss, rights to acquire property counting at least at its value and guarantees at least at the debt outstanding, except resource assistance, arm's length liability insurance, death and similar items. Repaying the debt makes the expenditure to that extent. Proven: the reduced expenditure within the original, commercial debt not caught, prompt repayment rescuing deemed debt but not actual limited recourse, hidden records always caught, the guarantee and right-to-acquire floors, and repayment never reducing the recognized expenditure.
+
+**Lean:** [`Canteen.ITA.TaxShelterInvestments.Debt.deemed`](../../Canteen/ITA/S143_2/TaxShelterInvestments.lean#L54), [`Canteen.ITA.TaxShelterInvestments.Debt.limitedRecourse`](../../Canteen/ITA/S143_2/TaxShelterInvestments.lean#L61), [`Canteen.ITA.TaxShelterInvestments.Debt.amount`](../../Canteen/ITA/S143_2/TaxShelterInvestments.lean#L64), [`Canteen.ITA.TaxShelterInvestments.Protection.amount`](../../Canteen/ITA/S143_2/TaxShelterInvestments.lean#L80), [`Canteen.ITA.TaxShelterInvestments.Expenditure.limitedRecourse`](../../Canteen/ITA/S143_2/TaxShelterInvestments.lean#L97), [`Canteen.ITA.TaxShelterInvestments.Expenditure.atRisk`](../../Canteen/ITA/S143_2/TaxShelterInvestments.lean#L99), [`Canteen.ITA.TaxShelterInvestments.Expenditure.reduced`](../../Canteen/ITA/S143_2/TaxShelterInvestments.lean#L101), [`Canteen.ITA.TaxShelterInvestments.Debt.repay`](../../Canteen/ITA/S143_2/TaxShelterInvestments.lean#L105), [`Canteen.ITA.TaxShelterInvestments.giftDebt`](../../Canteen/ITA/S143_2/TaxShelterInvestments.lean#L108), [`Canteen.ITA.TaxShelterInvestments.reduced_le`](../../Canteen/ITA/S143_2/TaxShelterInvestments.lean#L117), [`Canteen.ITA.TaxShelterInvestments.commercial`](../../Canteen/ITA/S143_2/TaxShelterInvestments.lean#L119), [`Canteen.ITA.TaxShelterInvestments.prompt`](../../Canteen/ITA/S143_2/TaxShelterInvestments.lean#L125), [`Canteen.ITA.TaxShelterInvestments.actual`](../../Canteen/ITA/S143_2/TaxShelterInvestments.lean#L130), [`Canteen.ITA.TaxShelterInvestments.hidden`](../../Canteen/ITA/S143_2/TaxShelterInvestments.lean#L134), [`Canteen.ITA.TaxShelterInvestments.guarantee_ge`](../../Canteen/ITA/S143_2/TaxShelterInvestments.lean#L138), [`Canteen.ITA.TaxShelterInvestments.right_ge`](../../Canteen/ITA/S143_2/TaxShelterInvestments.lean#L141), [`Canteen.ITA.TaxShelterInvestments.repay_mono`](../../Canteen/ITA/S143_2/TaxShelterInvestments.lean#L153)
 
 ### R70. A corporation's year, to taxable income and tax
 

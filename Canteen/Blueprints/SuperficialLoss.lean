@@ -258,6 +258,7 @@ import Canteen.ITA.S88.WindingUpLosses
 import Canteen.ITA.S18.LandAndSoftCosts
 import Canteen.ITA.S16_1.LeaseElection
 import Canteen.ITA.S18_1.MatchableExpenditures
+import Canteen.ITA.S143_2.TaxShelterInvestments
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3190,6 +3191,31 @@ def blueprint : Blueprint where
             ``MatchableExpenditures.deducted_le, ``MatchableExpenditures.matched,
             ``MatchableExpenditures.fifth, ``MatchableExpenditures.certain, ``MatchableExpenditures.ends_all],
           uses := ["R258"] },
+        { id := "R260", kind := .law, title := "Tax shelter investments", citation := "ITA 143.2(1) \"limited-recourse amount\", (2)-(8), (10)-(13)"
+          statement := "An expenditure on a tax shelter investment is reduced by the limited-recourse debt of the investor and " ++
+            "non-arm's length persons relating to it, its at-risk adjustments and those of upper-tier holders. Debt " ++
+            "is limited-recourse if recourse is limited, or is deemed so unless there was a bona fide written plan " ++
+            "when it arose to repay it and its interest within ten years (not part of a longer series) and interest " ++
+            "at least at the prescribed rate is payable annually and paid within 60 days of each year end; a " ++
+            "partnership's debt is limited-recourse if recourse against any member is limited; a debt caught only by " ++
+            "those deeming rules escapes if repaid within 60 days; one whose records are kept abroad out of the " ++
+            "Minister's reach is always caught. At-risk adjustments are any benefits protecting against loss, rights " ++
+            "to acquire property counting at least at its value and guarantees at least at the debt outstanding, " ++
+            "except resource assistance, arm's length liability insurance, death and similar items. Repaying the debt " ++
+            "makes the expenditure to that extent. Proven: the reduced expenditure within the original, commercial " ++
+            "debt not caught, prompt repayment rescuing deemed debt but not actual limited recourse, hidden records " ++
+            "always caught, the guarantee and right-to-acquire floors, and repayment never reducing the recognized " ++
+            "expenditure."
+          lean := [``TaxShelterInvestments.Debt.deemed, ``TaxShelterInvestments.Debt.limitedRecourse,
+            ``TaxShelterInvestments.Debt.amount, ``TaxShelterInvestments.Protection.amount,
+            ``TaxShelterInvestments.Expenditure.limitedRecourse, ``TaxShelterInvestments.Expenditure.atRisk,
+            ``TaxShelterInvestments.Expenditure.reduced, ``TaxShelterInvestments.Debt.repay,
+            ``TaxShelterInvestments.giftDebt, ``TaxShelterInvestments.reduced_le,
+            ``TaxShelterInvestments.commercial, ``TaxShelterInvestments.prompt,
+            ``TaxShelterInvestments.actual, ``TaxShelterInvestments.hidden,
+            ``TaxShelterInvestments.guarantee_ge, ``TaxShelterInvestments.right_ge,
+            ``TaxShelterInvestments.repay_mono],
+          uses := ["R259"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
