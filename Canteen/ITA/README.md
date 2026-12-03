@@ -249,6 +249,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S142/MarkToMarketChanges.lean`: 142.5(1), (2) and 142.6(1.3) to (1.6), (2), (3), (7), property moving in and out of mark-to-market
 - `S212/DeemedResidence.lean`: 212(13.1) to (13.3), partnerships, non-residents and authorized foreign banks as payers and payees under Part XIII
 - `S138/DesignatedInsuranceProperty.lean`: 138(9) and Regulations 2400, 2401, 2411 and 2412, a multinational insurer's designated insurance property and Canadian investment income
+- `S219/InsurerBranchTax.lean`: 219(4) to (8) and the 138(12) definition of surplus funds derived from operations, the branch tax on non-resident insurers
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

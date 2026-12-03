@@ -280,6 +280,7 @@ import Canteen.ITA.S138.InsuranceReserves
 import Canteen.ITA.S142.MarkToMarketChanges
 import Canteen.ITA.S212.DeemedResidence
 import Canteen.ITA.S138.DesignatedInsuranceProperty
+import Canteen.ITA.S219.InsurerBranchTax
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -605,3 +606,4 @@ import Canteen.Tests.InsuranceReserves
 import Canteen.Tests.MarkToMarketChanges
 import Canteen.Tests.DeemedResidence
 import Canteen.Tests.DesignatedInsuranceProperty
+import Canteen.Tests.InsurerBranchTax

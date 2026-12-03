@@ -266,8 +266,9 @@ flowchart BT
   v257["142.6 mark-to-market changes"]:::prov
   v258["212(13.1) Part XIII deemed residence"]:::prov
   v259["138(9) designated insurance property"]:::prov
-  v260["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v261["50(2) bad personal-use debts"]:::prov
+  v260["219(4)-(8) insurer branch tax"]:::prov
+  v261["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v262["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -389,13 +390,13 @@ flowchart BT
   v81 --> v205
   v173 --> v252
   v91 --> v258
-  v19 --> v260
-  v20 --> v260
-  v32 --> v260
-  v80 --> v260
-  v71 --> v260
-  v81 --> v260
-  v73 --> v260
-  v35 --> v260
+  v19 --> v261
+  v20 --> v261
+  v32 --> v261
+  v80 --> v261
+  v71 --> v261
+  v81 --> v261
+  v73 --> v261
+  v35 --> v261
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

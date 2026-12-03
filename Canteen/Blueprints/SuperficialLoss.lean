@@ -251,6 +251,7 @@ import Canteen.ITA.S138.InsuranceReserves
 import Canteen.ITA.S142.MarkToMarketChanges
 import Canteen.ITA.S212.DeemedResidence
 import Canteen.ITA.S138.DesignatedInsuranceProperty
+import Canteen.ITA.S219.InsurerBranchTax
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3029,6 +3030,24 @@ def blueprint : Blueprint where
             ``DesignatedInsuranceProperty.equity_le, ``DesignatedInsuranceProperty.each_le,
             ``DesignatedInsuranceProperty.no_shortfall, ``DesignatedInsuranceProperty.claim_reduces],
           uses := ["R249"] },
+        { id := "R253", kind := .law, title := "The branch tax on non-resident insurers", citation := "ITA 219(4), (5.1)-(5.3), (7) \"tax deferred account\", (8); 138(12) \"surplus funds derived from operations\""
+          statement := "A non-resident insurer pays no ordinary branch tax. It pays 25% of what it elects to take out of its " ++
+            "Canadian investment fund, up to its accumulated surplus funds derived from operations (incomes, gains " ++
+            "and deemed losses since 1969 less losses, taxes and gifts, plus pre-1988 transfer excesses, less amounts " ++
+            "already taxed, pre-1969 items and earlier rollover elections) beyond its attributed surplus. Ceasing an " ++
+            "insurance business, it pays 25% of the accumulated amount attributable to it, less what it and a " ++
+            "qualified related corporation that took the business for shares elect, up to the shares' paid-up capital " ++
+            "and contributed surplus; the elections form the corporation's tax deferred account, paid out as a deemed " ++
+            "dividend when it exceeds that capital or the corporation leaves the group. Proven: the tax within 25% of " ++
+            "the ceiling, nil without an election, a full rollover defers the whole tax, the account brought within " ++
+            "the capital, and emptied on ceasing to qualify."
+          lean := [``InsurerBranchTax.Operations.surplusFunds, ``InsurerBranchTax.Facts.accumulated,
+            ``InsurerBranchTax.Facts.ceiling, ``InsurerBranchTax.tax, ``InsurerBranchTax.maxElection,
+            ``InsurerBranchTax.cessationTax, ``InsurerBranchTax.taxDeferredAccount,
+            ``InsurerBranchTax.deemedDividend, ``InsurerBranchTax.qualifiedRelated, ``InsurerBranchTax.tax_le,
+            ``InsurerBranchTax.no_election, ``InsurerBranchTax.rollover_defers,
+            ``InsurerBranchTax.account_restored, ``InsurerBranchTax.ceases],
+          uses := ["R178", "R252"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
