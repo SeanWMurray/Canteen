@@ -253,6 +253,7 @@ import Canteen.ITA.S212.DeemedResidence
 import Canteen.ITA.S138.DesignatedInsuranceProperty
 import Canteen.ITA.S219.InsurerBranchTax
 import Canteen.ITA.S131.MutualFundCorporations
+import Canteen.ITA.S260.SecuritiesLending
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3075,6 +3076,33 @@ def blueprint : Blueprint where
             ``MutualFundCorporations.penalty_le, ``MutualFundCorporations.start_up,
             ``MutualFundCorporations.proRata_le],
           uses := ["R45", "R253"] },
+        { id := "R255", kind := .law, title := "Securities lending arrangements", citation := "ITA 260(1) \"securities lending arrangement\", \"specified securities lending arrangement\", \"qualified security\", (1.1)-(8.1), (8.3)"
+          statement := "Lending a qualified security (a listed share, public or government debt, an option on a listed share or " ++
+            "a listed trust unit) for compensation, with an identical security expected back, the lender's risk " ++
+            "unchanged, no avoidance purpose and, between related parties, an intended term of 270 days or less, is " ++
+            "not a disposition, until the lender takes other property for its right. Compensation from a Canadian " ++
+            "payer or dealer takes the underlying payment's character (a dividend, eligible for a resident if the " ++
+            "original was, trust income, or interest). The payer deducts 2/3 of dividend compensation if a registered " ++
+            "dealer (and is deemed to pay the other 1/3 as a dividend), none otherwise (the whole being a dividend " ++
+            "paid); interest compensation in full if the short sale is business income, otherwise up to what was " ++
+            "included. For Part XIII the payment is interest or a dividend as the underlying, but interest for a " ++
+            "foreign share lent between related parties without full collateral, and a lender without a reasonable " ++
+            "fee is deemed paid prescribed interest on cash collateral less its rebate. Proven: arm's length terms " ++
+            "unlimited, avoidance makes a disposition, the two arrangements exclusive, a dealer's deduction and " ++
+            "deemed dividend within the payment, deductions within the payment and the matched inclusion, no " ++
+            "character without a qualifying payer, Part XIII portions within the payment, the deemed fee within the " ++
+            "prescribed interest."
+          lean := [``SecuritiesLending.Security.qualified, ``SecuritiesLending.Arrangement.securitiesLending,
+            ``SecuritiesLending.Arrangement.specified, ``SecuritiesLending.Arrangement.disposition,
+            ``SecuritiesLending.settlementProceeds, ``SecuritiesLending.Receipt.character,
+            ``SecuritiesLending.Payment.deduction, ``SecuritiesLending.rentalDeduction,
+            ``SecuritiesLending.Payment.deemedDividendPaid, ``SecuritiesLending.partXIII,
+            ``SecuritiesLending.deemedFee, ``SecuritiesLending.portfolioHolding,
+            ``SecuritiesLending.arms_length_any_term, ``SecuritiesLending.avoidance_disposes,
+            ``SecuritiesLending.exclusive, ``SecuritiesLending.dealer_split, ``SecuritiesLending.matched,
+            ``SecuritiesLending.deduction_le, ``SecuritiesLending.ordinary_without_payer,
+            ``SecuritiesLending.portions_le, ``SecuritiesLending.fee_le],
+          uses := ["R45", "R82", "R254"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

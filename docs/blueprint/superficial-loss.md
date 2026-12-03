@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 294 statements:** 275 proven, 16 encoded, 3 not formalized.
+**Status of the 295 statements:** 276 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -294,16 +294,17 @@ graph TD
   n281["R252 · A multinational insurer's Canadian investment income"]:::proven
   n282["R253 · The branch tax on non-resident insurers"]:::proven
   n283["R254 · Mutual fund corporations"]:::proven
-  n284["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n285["R87 · The student loan interest credit"]:::proven
-  n286["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n287["R35 · An individual's year, to taxable income and tax"]:::proven
-  n288["R48 · The minimum tax"]:::proven
-  n289["R11 · The principal residence exemption"]:::proven
-  n290["R2 · Cost of the substituted property"]:::proven
-  n291["N1 · Inputs decided by other provisions"]:::notFormalized
-  n292["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n293["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n284["R255 · Securities lending arrangements"]:::proven
+  n285["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n286["R87 · The student loan interest credit"]:::proven
+  n287["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n288["R35 · An individual's year, to taxable income and tax"]:::proven
+  n289["R48 · The minimum tax"]:::proven
+  n290["R11 · The principal residence exemption"]:::proven
+  n291["R2 · Cost of the substituted property"]:::proven
+  n292["N1 · Inputs decided by other provisions"]:::notFormalized
+  n293["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n294["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -562,59 +563,62 @@ graph TD
   n281 --> n282
   n78 --> n283
   n282 --> n283
-  n44 --> n284
-  n45 --> n284
-  n57 --> n284
-  n60 --> n284
-  n77 --> n284
   n78 --> n284
-  n80 --> n284
-  n101 --> n284
-  n102 --> n284
-  n103 --> n284
-  n44 --> n287
-  n45 --> n287
-  n53 --> n287
-  n55 --> n287
-  n56 --> n287
-  n58 --> n287
-  n73 --> n287
-  n74 --> n287
-  n75 --> n287
-  n76 --> n287
-  n81 --> n287
-  n82 --> n287
-  n83 --> n287
-  n84 --> n287
-  n85 --> n287
-  n87 --> n287
-  n88 --> n287
-  n89 --> n287
-  n90 --> n287
-  n91 --> n287
-  n92 --> n287
-  n93 --> n287
-  n94 --> n287
-  n97 --> n287
-  n100 --> n287
-  n285 --> n287
-  n286 --> n287
+  n113 --> n284
+  n283 --> n284
+  n44 --> n285
+  n45 --> n285
+  n57 --> n285
+  n60 --> n285
+  n77 --> n285
+  n78 --> n285
+  n80 --> n285
+  n101 --> n285
+  n102 --> n285
+  n103 --> n285
+  n44 --> n288
+  n45 --> n288
+  n53 --> n288
+  n55 --> n288
+  n56 --> n288
+  n58 --> n288
+  n73 --> n288
+  n74 --> n288
+  n75 --> n288
+  n76 --> n288
+  n81 --> n288
+  n82 --> n288
+  n83 --> n288
+  n84 --> n288
+  n85 --> n288
+  n87 --> n288
+  n88 --> n288
+  n89 --> n288
+  n90 --> n288
+  n91 --> n288
+  n92 --> n288
+  n93 --> n288
+  n94 --> n288
+  n97 --> n288
+  n100 --> n288
+  n286 --> n288
   n287 --> n288
-  n44 --> n289
-  n50 --> n289
-  n11 --> n290
-  n1 --> n291
-  n5 --> n291
-  n6 --> n291
-  n8 --> n291
-  n37 --> n291
-  n290 --> n291
-  n38 --> n291
-  n30 --> n292
-  n32 --> n293
-  n34 --> n293
-  n39 --> n293
-  n42 --> n293
+  n288 --> n289
+  n44 --> n290
+  n50 --> n290
+  n11 --> n291
+  n1 --> n292
+  n5 --> n292
+  n6 --> n292
+  n8 --> n292
+  n37 --> n292
+  n291 --> n292
+  n38 --> n292
+  n30 --> n293
+  n32 --> n294
+  n34 --> n294
+  n39 --> n294
+  n42 --> n294
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -915,16 +919,17 @@ graph TD
   n281["R252"]:::proven
   n282["R253"]:::proven
   n283["R254"]:::proven
-  n284["R70"]:::proven
-  n285["R87"]:::proven
-  n286["R94"]:::proven
-  n287["R35"]:::proven
-  n288["R48"]:::proven
-  n289["R11"]:::proven
-  n290["R2"]:::proven
-  n291["N1"]:::notFormalized
-  n292["N2"]:::notFormalized
-  n293["N4"]:::notFormalized
+  n284["R255"]:::proven
+  n285["R70"]:::proven
+  n286["R87"]:::proven
+  n287["R94"]:::proven
+  n288["R35"]:::proven
+  n289["R48"]:::proven
+  n290["R11"]:::proven
+  n291["R2"]:::proven
+  n292["N1"]:::notFormalized
+  n293["N2"]:::notFormalized
+  n294["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1263,68 +1268,71 @@ graph TD
   n281 -.-> n282
   n78 -.-> n283
   n282 -.-> n283
-  n44 --> n284
-  n57 --> n284
-  n45 --> n284
-  n101 --> n284
-  n102 --> n284
-  n103 --> n284
-  n78 --> n284
-  n77 --> n284
-  n80 --> n284
-  n60 -.-> n284
-  n93 --> n287
-  n55 --> n287
-  n94 --> n287
-  n81 --> n287
-  n91 --> n287
-  n84 --> n287
-  n58 --> n287
-  n87 --> n287
-  n97 --> n287
-  n286 --> n287
-  n44 --> n287
-  n73 --> n287
-  n56 --> n287
-  n100 --> n287
-  n92 --> n287
-  n85 --> n287
-  n53 --> n287
-  n45 --> n287
-  n89 --> n287
-  n90 --> n287
-  n285 --> n287
-  n82 --> n287
-  n74 --> n287
-  n83 --> n287
-  n76 --> n287
-  n75 --> n287
-  n88 -.-> n287
+  n78 -.-> n284
+  n113 -.-> n284
+  n283 -.-> n284
+  n44 --> n285
+  n57 --> n285
+  n45 --> n285
+  n101 --> n285
+  n102 --> n285
+  n103 --> n285
+  n78 --> n285
+  n77 --> n285
+  n80 --> n285
+  n60 -.-> n285
+  n93 --> n288
   n55 --> n288
-  n287 --> n288
+  n94 --> n288
   n81 --> n288
   n91 --> n288
   n84 --> n288
   n58 --> n288
   n87 --> n288
+  n97 --> n288
+  n287 --> n288
+  n44 --> n288
   n73 --> n288
-  n45 --> n288
+  n56 --> n288
   n100 --> n288
-  n44 -.-> n289
-  n50 -.-> n289
-  n11 -.-> n290
-  n1 -.-> n291
-  n5 -.-> n291
-  n6 -.-> n291
-  n8 -.-> n291
-  n37 -.-> n291
-  n290 -.-> n291
-  n38 -.-> n291
-  n30 -.-> n292
-  n32 -.-> n293
-  n34 -.-> n293
-  n39 -.-> n293
-  n42 -.-> n293
+  n92 --> n288
+  n85 --> n288
+  n53 --> n288
+  n45 --> n288
+  n89 --> n288
+  n90 --> n288
+  n286 --> n288
+  n82 --> n288
+  n74 --> n288
+  n83 --> n288
+  n76 --> n288
+  n75 --> n288
+  n88 -.-> n288
+  n55 --> n289
+  n288 --> n289
+  n81 --> n289
+  n91 --> n289
+  n84 --> n289
+  n58 --> n289
+  n87 --> n289
+  n73 --> n289
+  n45 --> n289
+  n100 --> n289
+  n44 -.-> n290
+  n50 -.-> n290
+  n11 -.-> n291
+  n1 -.-> n292
+  n5 -.-> n292
+  n6 -.-> n292
+  n8 -.-> n292
+  n37 -.-> n292
+  n291 -.-> n292
+  n38 -.-> n292
+  n30 -.-> n293
+  n32 -.-> n294
+  n34 -.-> n294
+  n39 -.-> n294
+  n42 -.-> n294
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3615,6 +3623,14 @@ A non-resident insurer pays no ordinary branch tax. It pays 25% of what it elect
 A Canadian public corporation investing (or holding real capital property) with at least 95% of its share value redeemable on demand is a mutual fund corporation, unless maintained for non-residents while holding taxable Canadian property and issuing them shares, or held more than 10% by a controlling person or group (except in its first two years with that group's shares worth $5 million or less). Its elected dividends are capital gains dividends to the extent of its capital gains dividend account (late elections cost the lesser of 1% and $500 a year). Each year it adds the least of 28% of taxable income, 28% of taxed capital gains and its Part I tax to its refundable capital gains tax on hand, and recovers 14% of its capital gains dividends and capital gains redemptions (redemptions' share of that account grossed up and of its unrealized gains), up to the account; refunds reduce the dividend account by 100/14. Proven: the refund within the account, the addition within 28% of taxable income, capital gains dividends within the dividend account, refunds plus the account conserved, the late penalty within $500 a year, start-ups exempt from the concentration test, a pro rata portion within the balance.
 
 **Lean:** [`Canteen.ITA.MutualFundCorporations.Corporation.basic`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L60), [`Canteen.ITA.MutualFundCorporations.Corporation.nonResidentTaint`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L63), [`Canteen.ITA.MutualFundCorporations.Corporation.startUp`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L66), [`Canteen.ITA.MutualFundCorporations.Corporation.concentrated`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L69), [`Canteen.ITA.MutualFundCorporations.Corporation.mutualFund`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L72), [`Canteen.ITA.MutualFundCorporations.latePenalty`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L76), [`Canteen.ITA.MutualFundCorporations.Year.addition`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L102), [`Canteen.ITA.MutualFundCorporations.Year.capitalGainsRedemptions`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L106), [`Canteen.ITA.MutualFundCorporations.Year.refund`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L114), [`Canteen.ITA.MutualFundCorporations.step`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L134), [`Canteen.ITA.MutualFundCorporations.run`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L146), [`Canteen.ITA.MutualFundCorporations.tcpApplies`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L152), [`Canteen.ITA.MutualFundCorporations.tcpBalance`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L155), [`Canteen.ITA.MutualFundCorporations.proRata`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L159), [`Canteen.ITA.MutualFundCorporations.refund_le`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L164), [`Canteen.ITA.MutualFundCorporations.addition_le`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L166), [`Canteen.ITA.MutualFundCorporations.dividend_le`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L169), [`Canteen.ITA.MutualFundCorporations.conserved`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L173), [`Canteen.ITA.MutualFundCorporations.refunds_le`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L182), [`Canteen.ITA.MutualFundCorporations.penalty_le`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L187), [`Canteen.ITA.MutualFundCorporations.start_up`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L189), [`Canteen.ITA.MutualFundCorporations.proRata_le`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L193)
+
+### R255. Securities lending arrangements
+
+**Status:** proven · **Citation:** ITA 260(1) "securities lending arrangement", "specified securities lending arrangement", "qualified security", (1.1)-(8.1), (8.3) · **Uses:** R45, R82, R254
+
+Lending a qualified security (a listed share, public or government debt, an option on a listed share or a listed trust unit) for compensation, with an identical security expected back, the lender's risk unchanged, no avoidance purpose and, between related parties, an intended term of 270 days or less, is not a disposition, until the lender takes other property for its right. Compensation from a Canadian payer or dealer takes the underlying payment's character (a dividend, eligible for a resident if the original was, trust income, or interest). The payer deducts 2/3 of dividend compensation if a registered dealer (and is deemed to pay the other 1/3 as a dividend), none otherwise (the whole being a dividend paid); interest compensation in full if the short sale is business income, otherwise up to what was included. For Part XIII the payment is interest or a dividend as the underlying, but interest for a foreign share lent between related parties without full collateral, and a lender without a reasonable fee is deemed paid prescribed interest on cash collateral less its rebate. Proven: arm's length terms unlimited, avoidance makes a disposition, the two arrangements exclusive, a dealer's deduction and deemed dividend within the payment, deductions within the payment and the matched inclusion, no character without a qualifying payer, Part XIII portions within the payment, the deemed fee within the prescribed interest.
+
+**Lean:** [`Canteen.ITA.SecuritiesLending.Security.qualified`](../../Canteen/ITA/S260/SecuritiesLending.lean#L59), [`Canteen.ITA.SecuritiesLending.Arrangement.securitiesLending`](../../Canteen/ITA/S260/SecuritiesLending.lean#L75), [`Canteen.ITA.SecuritiesLending.Arrangement.specified`](../../Canteen/ITA/S260/SecuritiesLending.lean#L79), [`Canteen.ITA.SecuritiesLending.Arrangement.disposition`](../../Canteen/ITA/S260/SecuritiesLending.lean#L83), [`Canteen.ITA.SecuritiesLending.settlementProceeds`](../../Canteen/ITA/S260/SecuritiesLending.lean#L86), [`Canteen.ITA.SecuritiesLending.Receipt.character`](../../Canteen/ITA/S260/SecuritiesLending.lean#L116), [`Canteen.ITA.SecuritiesLending.Payment.deduction`](../../Canteen/ITA/S260/SecuritiesLending.lean#L137), [`Canteen.ITA.SecuritiesLending.rentalDeduction`](../../Canteen/ITA/S260/SecuritiesLending.lean#L143), [`Canteen.ITA.SecuritiesLending.Payment.deemedDividendPaid`](../../Canteen/ITA/S260/SecuritiesLending.lean#L146), [`Canteen.ITA.SecuritiesLending.partXIII`](../../Canteen/ITA/S260/SecuritiesLending.lean#L157), [`Canteen.ITA.SecuritiesLending.deemedFee`](../../Canteen/ITA/S260/SecuritiesLending.lean#L165), [`Canteen.ITA.SecuritiesLending.portfolioHolding`](../../Canteen/ITA/S260/SecuritiesLending.lean#L170), [`Canteen.ITA.SecuritiesLending.arms_length_any_term`](../../Canteen/ITA/S260/SecuritiesLending.lean#L175), [`Canteen.ITA.SecuritiesLending.avoidance_disposes`](../../Canteen/ITA/S260/SecuritiesLending.lean#L181), [`Canteen.ITA.SecuritiesLending.exclusive`](../../Canteen/ITA/S260/SecuritiesLending.lean#L185), [`Canteen.ITA.SecuritiesLending.dealer_split`](../../Canteen/ITA/S260/SecuritiesLending.lean#L191), [`Canteen.ITA.SecuritiesLending.matched`](../../Canteen/ITA/S260/SecuritiesLending.lean#L197), [`Canteen.ITA.SecuritiesLending.deduction_le`](../../Canteen/ITA/S260/SecuritiesLending.lean#L203), [`Canteen.ITA.SecuritiesLending.ordinary_without_payer`](../../Canteen/ITA/S260/SecuritiesLending.lean#L213), [`Canteen.ITA.SecuritiesLending.portions_le`](../../Canteen/ITA/S260/SecuritiesLending.lean#L219), [`Canteen.ITA.SecuritiesLending.fee_le`](../../Canteen/ITA/S260/SecuritiesLending.lean#L227)
 
 ### R70. A corporation's year, to taxable income and tax
 

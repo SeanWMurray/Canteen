@@ -268,8 +268,9 @@ flowchart BT
   v259["138(9) designated insurance property"]:::prov
   v260["219(4)-(8) insurer branch tax"]:::prov
   v261["131 mutual fund corporations"]:::prov
-  v262["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v263["50(2) bad personal-use debts"]:::prov
+  v262["260 securities lending"]:::prov
+  v263["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v264["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -391,13 +392,13 @@ flowchart BT
   v81 --> v205
   v173 --> v252
   v91 --> v258
-  v19 --> v262
-  v20 --> v262
-  v32 --> v262
-  v80 --> v262
-  v71 --> v262
-  v81 --> v262
-  v73 --> v262
-  v35 --> v262
+  v19 --> v263
+  v20 --> v263
+  v32 --> v263
+  v80 --> v263
+  v71 --> v263
+  v81 --> v263
+  v73 --> v263
+  v35 --> v263
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
