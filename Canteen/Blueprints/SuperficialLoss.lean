@@ -209,6 +209,7 @@ import Canteen.ITA.S66.ForeignResource
 import Canteen.ITA.S66.SuccessorPools
 import Canteen.ITA.S13.ImmediateExpensing
 import Canteen.ITA.S13.RentalPropertyCca
+import Canteen.ITA.S13.LeasingPropertyCca
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2389,6 +2390,16 @@ def blueprint : Blueprint where
           lean := [``RentalPropertyCca.limit, ``RentalPropertyCca.restricted, ``RentalPropertyCca.allowed, ``RentalPropertyCca.netRental,
             ``RentalPropertyCca.rentalProperty, ``RentalPropertyCca.separateClass, ``RentalPropertyCca.no_loss,
             ``RentalPropertyCca.real_estate, ``RentalPropertyCca.allowed_le], uses := ["R96"] },
+        { id := "R211", kind := .law, title := "Leasing property and specified leasing property", citation := "ITR 1100(1.1)-(1.12), (15)-(17)"
+          statement := "Capital cost allowance on leasing property is limited to net leasing income, except for corporations " ++
+            "whose principal business (90% of gross revenue) is leasing; and on specified leasing property (leased for over a " ++
+            "year at arm's length, worth over $25,000) to the principal that would have been repaid on a notional loan of its " ++
+            "value at the prescribed rate, compounded semi-annually, by the lease payments, nil in the year of acquisition if " ++
+            "first used by such a lease. Proven: the notional principal never exceeds the loan, the allowance never exceeds " ++
+            "the property's value, and a leasing corporation is not limited."
+          lean := [``LeasingPropertyCca.leasingAllowed, ``LeasingPropertyCca.leasingCorporation, ``LeasingPropertyCca.specified,
+            ``LeasingPropertyCca.amortize, ``LeasingPropertyCca.specifiedAllowed, ``LeasingPropertyCca.amortize_le,
+            ``LeasingPropertyCca.specified_le, ``LeasingPropertyCca.leasing_corp], uses := ["R96", "R210"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

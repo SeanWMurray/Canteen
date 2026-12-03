@@ -238,6 +238,7 @@ import Canteen.ITA.S66.ForeignResource
 import Canteen.ITA.S66.SuccessorPools
 import Canteen.ITA.S13.ImmediateExpensing
 import Canteen.ITA.S13.RentalPropertyCca
+import Canteen.ITA.S13.LeasingPropertyCca
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -521,3 +522,4 @@ import Canteen.Tests.ForeignResource
 import Canteen.Tests.SuccessorPools
 import Canteen.Tests.ImmediateExpensing
 import Canteen.Tests.RentalPropertyCca
+import Canteen.Tests.LeasingPropertyCca

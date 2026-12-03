@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 250 statements:** 231 proven, 16 encoded, 3 not formalized.
+**Status of the 251 statements:** 232 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -250,16 +250,17 @@ graph TD
   n237["R208 · Successor resource pools, and pools after an acquisition of control"]:::proven
   n238["R209 · Immediate expensing"]:::proven
   n239["R210 · Capital cost allowance on rental property"]:::proven
-  n240["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n241["R87 · The student loan interest credit"]:::proven
-  n242["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n243["R35 · An individual's year, to taxable income and tax"]:::proven
-  n244["R48 · The minimum tax"]:::proven
-  n245["R11 · The principal residence exemption"]:::proven
-  n246["R2 · Cost of the substituted property"]:::proven
-  n247["N1 · Inputs decided by other provisions"]:::notFormalized
-  n248["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n249["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n240["R211 · Leasing property and specified leasing property"]:::proven
+  n241["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n242["R87 · The student loan interest credit"]:::proven
+  n243["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n244["R35 · An individual's year, to taxable income and tax"]:::proven
+  n245["R48 · The minimum tax"]:::proven
+  n246["R11 · The principal residence exemption"]:::proven
+  n247["R2 · Cost of the substituted property"]:::proven
+  n248["N1 · Inputs decided by other provisions"]:::notFormalized
+  n249["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n250["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -474,59 +475,61 @@ graph TD
   n198 --> n237
   n125 --> n238
   n125 --> n239
-  n44 --> n240
-  n45 --> n240
-  n57 --> n240
-  n60 --> n240
-  n77 --> n240
-  n78 --> n240
-  n80 --> n240
-  n101 --> n240
-  n102 --> n240
-  n103 --> n240
-  n44 --> n243
-  n45 --> n243
-  n53 --> n243
-  n55 --> n243
-  n56 --> n243
-  n58 --> n243
-  n73 --> n243
-  n74 --> n243
-  n75 --> n243
-  n76 --> n243
-  n81 --> n243
-  n82 --> n243
-  n83 --> n243
-  n84 --> n243
-  n85 --> n243
-  n87 --> n243
-  n88 --> n243
-  n89 --> n243
-  n90 --> n243
-  n91 --> n243
-  n92 --> n243
-  n93 --> n243
-  n94 --> n243
-  n97 --> n243
-  n100 --> n243
-  n241 --> n243
-  n242 --> n243
+  n125 --> n240
+  n239 --> n240
+  n44 --> n241
+  n45 --> n241
+  n57 --> n241
+  n60 --> n241
+  n77 --> n241
+  n78 --> n241
+  n80 --> n241
+  n101 --> n241
+  n102 --> n241
+  n103 --> n241
+  n44 --> n244
+  n45 --> n244
+  n53 --> n244
+  n55 --> n244
+  n56 --> n244
+  n58 --> n244
+  n73 --> n244
+  n74 --> n244
+  n75 --> n244
+  n76 --> n244
+  n81 --> n244
+  n82 --> n244
+  n83 --> n244
+  n84 --> n244
+  n85 --> n244
+  n87 --> n244
+  n88 --> n244
+  n89 --> n244
+  n90 --> n244
+  n91 --> n244
+  n92 --> n244
+  n93 --> n244
+  n94 --> n244
+  n97 --> n244
+  n100 --> n244
+  n242 --> n244
   n243 --> n244
-  n44 --> n245
-  n50 --> n245
-  n11 --> n246
-  n1 --> n247
-  n5 --> n247
-  n6 --> n247
-  n8 --> n247
-  n37 --> n247
-  n246 --> n247
-  n38 --> n247
-  n30 --> n248
-  n32 --> n249
-  n34 --> n249
-  n39 --> n249
-  n42 --> n249
+  n244 --> n245
+  n44 --> n246
+  n50 --> n246
+  n11 --> n247
+  n1 --> n248
+  n5 --> n248
+  n6 --> n248
+  n8 --> n248
+  n37 --> n248
+  n247 --> n248
+  n38 --> n248
+  n30 --> n249
+  n32 --> n250
+  n34 --> n250
+  n39 --> n250
+  n42 --> n250
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -783,16 +786,17 @@ graph TD
   n237["R208"]:::proven
   n238["R209"]:::proven
   n239["R210"]:::proven
-  n240["R70"]:::proven
-  n241["R87"]:::proven
-  n242["R94"]:::proven
-  n243["R35"]:::proven
-  n244["R48"]:::proven
-  n245["R11"]:::proven
-  n246["R2"]:::proven
-  n247["N1"]:::notFormalized
-  n248["N2"]:::notFormalized
-  n249["N4"]:::notFormalized
+  n240["R211"]:::proven
+  n241["R70"]:::proven
+  n242["R87"]:::proven
+  n243["R94"]:::proven
+  n244["R35"]:::proven
+  n245["R48"]:::proven
+  n246["R11"]:::proven
+  n247["R2"]:::proven
+  n248["N1"]:::notFormalized
+  n249["N2"]:::notFormalized
+  n250["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1087,68 +1091,70 @@ graph TD
   n198 -.-> n237
   n125 -.-> n238
   n125 -.-> n239
-  n44 --> n240
-  n57 --> n240
-  n45 --> n240
-  n101 --> n240
-  n102 --> n240
-  n103 --> n240
-  n78 --> n240
-  n77 --> n240
-  n80 --> n240
-  n60 -.-> n240
-  n93 --> n243
-  n55 --> n243
-  n94 --> n243
-  n81 --> n243
-  n91 --> n243
-  n84 --> n243
-  n58 --> n243
-  n87 --> n243
-  n97 --> n243
-  n242 --> n243
-  n44 --> n243
-  n73 --> n243
-  n56 --> n243
-  n100 --> n243
-  n92 --> n243
-  n85 --> n243
-  n53 --> n243
-  n45 --> n243
-  n89 --> n243
-  n90 --> n243
-  n241 --> n243
-  n82 --> n243
-  n74 --> n243
-  n83 --> n243
-  n76 --> n243
-  n75 --> n243
-  n88 -.-> n243
+  n125 -.-> n240
+  n239 -.-> n240
+  n44 --> n241
+  n57 --> n241
+  n45 --> n241
+  n101 --> n241
+  n102 --> n241
+  n103 --> n241
+  n78 --> n241
+  n77 --> n241
+  n80 --> n241
+  n60 -.-> n241
+  n93 --> n244
   n55 --> n244
-  n243 --> n244
+  n94 --> n244
   n81 --> n244
   n91 --> n244
   n84 --> n244
   n58 --> n244
   n87 --> n244
+  n97 --> n244
+  n243 --> n244
+  n44 --> n244
   n73 --> n244
-  n45 --> n244
+  n56 --> n244
   n100 --> n244
-  n44 -.-> n245
-  n50 -.-> n245
-  n11 -.-> n246
-  n1 -.-> n247
-  n5 -.-> n247
-  n6 -.-> n247
-  n8 -.-> n247
-  n37 -.-> n247
-  n246 -.-> n247
-  n38 -.-> n247
-  n30 -.-> n248
-  n32 -.-> n249
-  n34 -.-> n249
-  n39 -.-> n249
-  n42 -.-> n249
+  n92 --> n244
+  n85 --> n244
+  n53 --> n244
+  n45 --> n244
+  n89 --> n244
+  n90 --> n244
+  n242 --> n244
+  n82 --> n244
+  n74 --> n244
+  n83 --> n244
+  n76 --> n244
+  n75 --> n244
+  n88 -.-> n244
+  n55 --> n245
+  n244 --> n245
+  n81 --> n245
+  n91 --> n245
+  n84 --> n245
+  n58 --> n245
+  n87 --> n245
+  n73 --> n245
+  n45 --> n245
+  n100 --> n245
+  n44 -.-> n246
+  n50 -.-> n246
+  n11 -.-> n247
+  n1 -.-> n248
+  n5 -.-> n248
+  n6 -.-> n248
+  n8 -.-> n248
+  n37 -.-> n248
+  n247 -.-> n248
+  n38 -.-> n248
+  n30 -.-> n249
+  n32 -.-> n250
+  n34 -.-> n250
+  n39 -.-> n250
+  n42 -.-> n250
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3087,6 +3093,14 @@ A CCPC (from April 19, 2021, property available for use before 2024) or a reside
 Capital cost allowance on classes with rental buildings is limited to net rental income before it, so it cannot create a rental loss, except for life insurers and real estate corporations (not on leaseholds leased to the landowner); a building is rental property if used principally to earn rent and not in an active business; and each rental building costing $50,000 or more is its own class. Proven: no rental loss is created, a real estate corporation is not limited, and never more than otherwise allowed.
 
 **Lean:** [`Canteen.ITA.RentalPropertyCca.limit`](../../Canteen/ITA/S13/RentalPropertyCca.lean#L39), [`Canteen.ITA.RentalPropertyCca.restricted`](../../Canteen/ITA/S13/RentalPropertyCca.lean#L42), [`Canteen.ITA.RentalPropertyCca.allowed`](../../Canteen/ITA/S13/RentalPropertyCca.lean#L45), [`Canteen.ITA.RentalPropertyCca.netRental`](../../Canteen/ITA/S13/RentalPropertyCca.lean#L48), [`Canteen.ITA.RentalPropertyCca.rentalProperty`](../../Canteen/ITA/S13/RentalPropertyCca.lean#L51), [`Canteen.ITA.RentalPropertyCca.separateClass`](../../Canteen/ITA/S13/RentalPropertyCca.lean#L55), [`Canteen.ITA.RentalPropertyCca.no_loss`](../../Canteen/ITA/S13/RentalPropertyCca.lean#L66), [`Canteen.ITA.RentalPropertyCca.real_estate`](../../Canteen/ITA/S13/RentalPropertyCca.lean#L75), [`Canteen.ITA.RentalPropertyCca.allowed_le`](../../Canteen/ITA/S13/RentalPropertyCca.lean#L80)
+
+### R211. Leasing property and specified leasing property
+
+**Status:** proven · **Citation:** ITR 1100(1.1)-(1.12), (15)-(17) · **Uses:** R96, R210
+
+Capital cost allowance on leasing property is limited to net leasing income, except for corporations whose principal business (90% of gross revenue) is leasing; and on specified leasing property (leased for over a year at arm's length, worth over $25,000) to the principal that would have been repaid on a notional loan of its value at the prescribed rate, compounded semi-annually, by the lease payments, nil in the year of acquisition if first used by such a lease. Proven: the notional principal never exceeds the loan, the allowance never exceeds the property's value, and a leasing corporation is not limited.
+
+**Lean:** [`Canteen.ITA.LeasingPropertyCca.leasingAllowed`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L28), [`Canteen.ITA.LeasingPropertyCca.leasingCorporation`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L32), [`Canteen.ITA.LeasingPropertyCca.specified`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L37), [`Canteen.ITA.LeasingPropertyCca.amortize`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L41), [`Canteen.ITA.LeasingPropertyCca.specifiedAllowed`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L51), [`Canteen.ITA.LeasingPropertyCca.amortize_le`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L66), [`Canteen.ITA.LeasingPropertyCca.specified_le`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L73), [`Canteen.ITA.LeasingPropertyCca.leasing_corp`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L79)
 
 ### R70. A corporation's year, to taxable income and tax
 
