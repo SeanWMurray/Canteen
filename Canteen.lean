@@ -243,6 +243,7 @@ import Canteen.ITA.S125.BusinessCharacter
 import Canteen.ITA.S90.UpstreamLoans
 import Canteen.ITA.S78.UnpaidAmounts
 import Canteen.ITA.S249.DeemedYearEnd
+import Canteen.ITA.S219.CorporateEmigration
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -531,3 +532,4 @@ import Canteen.Tests.BusinessCharacter
 import Canteen.Tests.UpstreamLoans
 import Canteen.Tests.UnpaidAmounts
 import Canteen.Tests.DeemedYearEnd
+import Canteen.Tests.CorporateEmigration

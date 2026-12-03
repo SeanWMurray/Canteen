@@ -214,6 +214,7 @@ import Canteen.ITA.S125.BusinessCharacter
 import Canteen.ITA.S90.UpstreamLoans
 import Canteen.ITA.S78.UnpaidAmounts
 import Canteen.ITA.S249.DeemedYearEnd
+import Canteen.ITA.S219.CorporateEmigration
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2449,6 +2450,17 @@ def blueprint : Blueprint where
             ``DeemedYearEnd.businessLimit, ``DeemedYearEnd.cca, ``DeemedYearEnd.new_year_begins, ``DeemedYearEnd.stub,
             ``DeemedYearEnd.stub_short, ``DeemedYearEnd.blocked, ``DeemedYearEnd.business_limit_le,
             ``DeemedYearEnd.start_of_day], uses := ["R109", "R136"] },
+        { id := "R216", kind := .law, title := "Corporate emigration", citation := "ITA 128.1(4)(a), (b); 219.1; 219.3"
+          statement := "A corporation ceasing to be resident in Canada ends its year and is deemed to dispose of all its " ++
+            "property at fair market value, then pays 25% (or a treaty's parent dividend rate, unless a main reason for the " ++
+            "move was to reduce the tax) of its property's value over its paid-up capital and debts, the paid-up capital " ++
+            "ignored where it becomes a foreign affiliate of a non-resident-controlled Canadian corporation. Proven: the tax " ++
+            "never exceeds 25% of the property's value, ignoring the paid-up capital never lowers it, and a corporation " ++
+            "whose capital and debts cover its property pays none."
+          lean := [``CorporateEmigration.Property.gain, ``CorporateEmigration.Property.income, ``CorporateEmigration.Facts.b,
+            ``CorporateEmigration.Facts.rateBp, ``CorporateEmigration.Facts.tax, ``CorporateEmigration.rate_le,
+            ``CorporateEmigration.tax_le, ``CorporateEmigration.dumping_raises, ``CorporateEmigration.no_surplus],
+          uses := ["R86", "R178", "R215"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

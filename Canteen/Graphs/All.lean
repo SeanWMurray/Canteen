@@ -201,6 +201,7 @@ import Canteen.ITA.S125.BusinessCharacter
 import Canteen.ITA.S90.UpstreamLoans
 import Canteen.ITA.S78.UnpaidAmounts
 import Canteen.ITA.S249.DeemedYearEnd
+import Canteen.ITA.S219.CorporateEmigration
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -517,6 +518,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S90.UpstreamLoans, "90(6)-(15) upstream loans"),
    (`Canteen.ITA.S78.UnpaidAmounts, "78 unpaid amounts"),
    (`Canteen.ITA.S249.DeemedYearEnd, "249(3.1), (4) deemed year-ends; short years"),
+   (`Canteen.ITA.S219.CorporateEmigration, "128.1(4), 219.1 corporate emigration"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
