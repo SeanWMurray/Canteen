@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 252 statements:** 233 proven, 16 encoded, 3 not formalized.
+**Status of the 253 statements:** 234 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -252,16 +252,17 @@ graph TD
   n239["R210 · Capital cost allowance on rental property"]:::proven
   n240["R211 · Leasing property and specified leasing property"]:::proven
   n241["R212 · Specified investment business and active business"]:::proven
-  n242["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n243["R87 · The student loan interest credit"]:::proven
-  n244["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n245["R35 · An individual's year, to taxable income and tax"]:::proven
-  n246["R48 · The minimum tax"]:::proven
-  n247["R11 · The principal residence exemption"]:::proven
-  n248["R2 · Cost of the substituted property"]:::proven
-  n249["N1 · Inputs decided by other provisions"]:::notFormalized
-  n250["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n251["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n242["R213 · Upstream loans from foreign affiliates"]:::proven
+  n243["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n244["R87 · The student loan interest credit"]:::proven
+  n245["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n246["R35 · An individual's year, to taxable income and tax"]:::proven
+  n247["R48 · The minimum tax"]:::proven
+  n248["R11 · The principal residence exemption"]:::proven
+  n249["R2 · Cost of the substituted property"]:::proven
+  n250["N1 · Inputs decided by other provisions"]:::notFormalized
+  n251["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n252["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -479,59 +480,61 @@ graph TD
   n125 --> n240
   n239 --> n240
   n165 --> n241
-  n44 --> n242
-  n45 --> n242
-  n57 --> n242
-  n60 --> n242
-  n77 --> n242
-  n78 --> n242
-  n80 --> n242
-  n101 --> n242
-  n102 --> n242
-  n103 --> n242
-  n44 --> n245
-  n45 --> n245
-  n53 --> n245
-  n55 --> n245
-  n56 --> n245
-  n58 --> n245
-  n73 --> n245
-  n74 --> n245
-  n75 --> n245
-  n76 --> n245
-  n81 --> n245
-  n82 --> n245
-  n83 --> n245
-  n84 --> n245
-  n85 --> n245
-  n87 --> n245
-  n88 --> n245
-  n89 --> n245
-  n90 --> n245
-  n91 --> n245
-  n92 --> n245
-  n93 --> n245
-  n94 --> n245
-  n97 --> n245
-  n100 --> n245
-  n243 --> n245
-  n244 --> n245
+  n79 --> n242
+  n202 --> n242
+  n44 --> n243
+  n45 --> n243
+  n57 --> n243
+  n60 --> n243
+  n77 --> n243
+  n78 --> n243
+  n80 --> n243
+  n101 --> n243
+  n102 --> n243
+  n103 --> n243
+  n44 --> n246
+  n45 --> n246
+  n53 --> n246
+  n55 --> n246
+  n56 --> n246
+  n58 --> n246
+  n73 --> n246
+  n74 --> n246
+  n75 --> n246
+  n76 --> n246
+  n81 --> n246
+  n82 --> n246
+  n83 --> n246
+  n84 --> n246
+  n85 --> n246
+  n87 --> n246
+  n88 --> n246
+  n89 --> n246
+  n90 --> n246
+  n91 --> n246
+  n92 --> n246
+  n93 --> n246
+  n94 --> n246
+  n97 --> n246
+  n100 --> n246
+  n244 --> n246
   n245 --> n246
-  n44 --> n247
-  n50 --> n247
-  n11 --> n248
-  n1 --> n249
-  n5 --> n249
-  n6 --> n249
-  n8 --> n249
-  n37 --> n249
-  n248 --> n249
-  n38 --> n249
-  n30 --> n250
-  n32 --> n251
-  n34 --> n251
-  n39 --> n251
-  n42 --> n251
+  n246 --> n247
+  n44 --> n248
+  n50 --> n248
+  n11 --> n249
+  n1 --> n250
+  n5 --> n250
+  n6 --> n250
+  n8 --> n250
+  n37 --> n250
+  n249 --> n250
+  n38 --> n250
+  n30 --> n251
+  n32 --> n252
+  n34 --> n252
+  n39 --> n252
+  n42 --> n252
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -790,16 +793,17 @@ graph TD
   n239["R210"]:::proven
   n240["R211"]:::proven
   n241["R212"]:::proven
-  n242["R70"]:::proven
-  n243["R87"]:::proven
-  n244["R94"]:::proven
-  n245["R35"]:::proven
-  n246["R48"]:::proven
-  n247["R11"]:::proven
-  n248["R2"]:::proven
-  n249["N1"]:::notFormalized
-  n250["N2"]:::notFormalized
-  n251["N4"]:::notFormalized
+  n242["R213"]:::proven
+  n243["R70"]:::proven
+  n244["R87"]:::proven
+  n245["R94"]:::proven
+  n246["R35"]:::proven
+  n247["R48"]:::proven
+  n248["R11"]:::proven
+  n249["R2"]:::proven
+  n250["N1"]:::notFormalized
+  n251["N2"]:::notFormalized
+  n252["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1097,68 +1101,70 @@ graph TD
   n125 -.-> n240
   n239 -.-> n240
   n165 -.-> n241
-  n44 --> n242
-  n57 --> n242
-  n45 --> n242
-  n101 --> n242
-  n102 --> n242
-  n103 --> n242
-  n78 --> n242
-  n77 --> n242
-  n80 --> n242
-  n60 -.-> n242
-  n93 --> n245
-  n55 --> n245
-  n94 --> n245
-  n81 --> n245
-  n91 --> n245
-  n84 --> n245
-  n58 --> n245
-  n87 --> n245
-  n97 --> n245
-  n244 --> n245
-  n44 --> n245
-  n73 --> n245
-  n56 --> n245
-  n100 --> n245
-  n92 --> n245
-  n85 --> n245
-  n53 --> n245
-  n45 --> n245
-  n89 --> n245
-  n90 --> n245
-  n243 --> n245
-  n82 --> n245
-  n74 --> n245
-  n83 --> n245
-  n76 --> n245
-  n75 --> n245
-  n88 -.-> n245
+  n79 -.-> n242
+  n202 -.-> n242
+  n44 --> n243
+  n57 --> n243
+  n45 --> n243
+  n101 --> n243
+  n102 --> n243
+  n103 --> n243
+  n78 --> n243
+  n77 --> n243
+  n80 --> n243
+  n60 -.-> n243
+  n93 --> n246
   n55 --> n246
-  n245 --> n246
+  n94 --> n246
   n81 --> n246
   n91 --> n246
   n84 --> n246
   n58 --> n246
   n87 --> n246
+  n97 --> n246
+  n245 --> n246
+  n44 --> n246
   n73 --> n246
-  n45 --> n246
+  n56 --> n246
   n100 --> n246
-  n44 -.-> n247
-  n50 -.-> n247
-  n11 -.-> n248
-  n1 -.-> n249
-  n5 -.-> n249
-  n6 -.-> n249
-  n8 -.-> n249
-  n37 -.-> n249
-  n248 -.-> n249
-  n38 -.-> n249
-  n30 -.-> n250
-  n32 -.-> n251
-  n34 -.-> n251
-  n39 -.-> n251
-  n42 -.-> n251
+  n92 --> n246
+  n85 --> n246
+  n53 --> n246
+  n45 --> n246
+  n89 --> n246
+  n90 --> n246
+  n244 --> n246
+  n82 --> n246
+  n74 --> n246
+  n83 --> n246
+  n76 --> n246
+  n75 --> n246
+  n88 -.-> n246
+  n55 --> n247
+  n246 --> n247
+  n81 --> n247
+  n91 --> n247
+  n84 --> n247
+  n58 --> n247
+  n87 --> n247
+  n73 --> n247
+  n45 --> n247
+  n100 --> n247
+  n44 -.-> n248
+  n50 -.-> n248
+  n11 -.-> n249
+  n1 -.-> n250
+  n5 -.-> n250
+  n6 -.-> n250
+  n8 -.-> n250
+  n37 -.-> n250
+  n249 -.-> n250
+  n38 -.-> n250
+  n30 -.-> n251
+  n32 -.-> n252
+  n34 -.-> n252
+  n39 -.-> n252
+  n42 -.-> n252
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3113,6 +3119,14 @@ Capital cost allowance on leasing property is limited to net leasing income, exc
 A business whose principal purpose is to earn income from property (not a credit union's, nor leasing movable property) is a specified investment business, unless it employs more than five full-time employees throughout the year or an associated corporation's services stand in for them (never for a prescribed labour-sponsored venture capital corporation); any other business, not a personal services business, is an active business. Proven: six full-time employees make it active, and a business not principally earning property income, or leasing equipment, is never a specified investment business.
 
 **Lean:** [`Canteen.ITA.BusinessCharacter.Business.specifiedInvestment`](../../Canteen/ITA/S125/BusinessCharacter.lean#L50), [`Canteen.ITA.BusinessCharacter.Business.character`](../../Canteen/ITA/S125/BusinessCharacter.lean#L55), [`Canteen.ITA.BusinessCharacter.activeIncome`](../../Canteen/ITA/S125/BusinessCharacter.lean#L59), [`Canteen.ITA.BusinessCharacter.investmentIncome`](../../Canteen/ITA/S125/BusinessCharacter.lean#L62), [`Canteen.ITA.BusinessCharacter.six_employees`](../../Canteen/ITA/S125/BusinessCharacter.lean#L75), [`Canteen.ITA.BusinessCharacter.not_property`](../../Canteen/ITA/S125/BusinessCharacter.lean#L80), [`Canteen.ITA.BusinessCharacter.equipment_leasing`](../../Canteen/ITA/S125/BusinessCharacter.lean#L84)
+
+### R213. Upstream loans from foreign affiliates
+
+**Status:** proven · **Citation:** ITA 90(6)-(15) · **Uses:** R46, R173
+
+A loan from a foreign affiliate (or its partnership) to a specified debtor, unless 15(2) applies or a 90(8) exception does (repaid within two years, ordinary course, an arm's length lending business), includes the loan times the surplus entitlement in the creditor less that in an affiliate debtor; back-to-back loans are traced to the initial lender; a Canadian corporation may reserve what the affiliate's surplus would have sheltered as a dividend, added back each next year, and deducts the specified amount pro rata as the loan is repaid. Proven: the specified amount never exceeds the loan, sister affiliates of equal entitlement give nothing, arm's length debtors and two-year repayments are never included, the reserve never exceeds the inclusion, back-to-back amounts reconcile, and full repayment deducts the whole specified amount.
+
+**Lean:** [`Canteen.ITA.UpstreamLoans.specifiedAmount`](../../Canteen/ITA/S90/UpstreamLoans.lean#L55), [`Canteen.ITA.UpstreamLoans.weighted`](../../Canteen/ITA/S90/UpstreamLoans.lean#L51), [`Canteen.ITA.UpstreamLoans.Debtor.specified`](../../Canteen/ITA/S90/UpstreamLoans.lean#L72), [`Canteen.ITA.UpstreamLoans.Exceptions.applies`](../../Canteen/ITA/S90/UpstreamLoans.lean#L94), [`Canteen.ITA.UpstreamLoans.Loan.inclusion`](../../Canteen/ITA/S90/UpstreamLoans.lean#L114), [`Canteen.ITA.UpstreamLoans.backToBack`](../../Canteen/ITA/S90/UpstreamLoans.lean#L124), [`Canteen.ITA.UpstreamLoans.Surplus.hybridCounts`](../../Canteen/ITA/S90/UpstreamLoans.lean#L148), [`Canteen.ITA.UpstreamLoans.Surplus.shelter`](../../Canteen/ITA/S90/UpstreamLoans.lean#L153), [`Canteen.ITA.UpstreamLoans.reserve`](../../Canteen/ITA/S90/UpstreamLoans.lean#L159), [`Canteen.ITA.UpstreamLoans.repaymentDeduction`](../../Canteen/ITA/S90/UpstreamLoans.lean#L166), [`Canteen.ITA.UpstreamLoans.schedule`](../../Canteen/ITA/S90/UpstreamLoans.lean#L179), [`Canteen.ITA.UpstreamLoans.specified_le`](../../Canteen/ITA/S90/UpstreamLoans.lean#L201), [`Canteen.ITA.UpstreamLoans.same_entitlement`](../../Canteen/ITA/S90/UpstreamLoans.lean#L206), [`Canteen.ITA.UpstreamLoans.arms_length`](../../Canteen/ITA/S90/UpstreamLoans.lean#L210), [`Canteen.ITA.UpstreamLoans.two_years`](../../Canteen/ITA/S90/UpstreamLoans.lean#L214), [`Canteen.ITA.UpstreamLoans.reserve_le`](../../Canteen/ITA/S90/UpstreamLoans.lean#L218), [`Canteen.ITA.UpstreamLoans.back_to_back`](../../Canteen/ITA/S90/UpstreamLoans.lean#L224), [`Canteen.ITA.UpstreamLoans.full_repayment`](../../Canteen/ITA/S90/UpstreamLoans.lean#L229)
 
 ### R70. A corporation's year, to taxable income and tax
 

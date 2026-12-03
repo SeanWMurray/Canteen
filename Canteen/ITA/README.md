@@ -209,6 +209,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S13/RentalPropertyCca.lean`: Regulations 1100(11) to (14.2) and 1101(1ac)
 - `S13/LeasingPropertyCca.lean`: Regulations 1100(1.1) to (1.12) and (15) to (17)
 - `S125/BusinessCharacter.lean`: 125(7) "specified investment business" and "active business carried on by a corporation"
+- `S90/UpstreamLoans.lean`: 90(6) to (15), upstream loans from foreign affiliates
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

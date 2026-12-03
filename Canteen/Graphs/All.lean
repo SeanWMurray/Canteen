@@ -198,6 +198,7 @@ import Canteen.ITA.S13.ImmediateExpensing
 import Canteen.ITA.S13.RentalPropertyCca
 import Canteen.ITA.S13.LeasingPropertyCca
 import Canteen.ITA.S125.BusinessCharacter
+import Canteen.ITA.S90.UpstreamLoans
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -511,6 +512,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S13.RentalPropertyCca, "ITR 1100(11), 1101(1ac) rental property CCA"),
    (`Canteen.ITA.S13.LeasingPropertyCca, "ITR 1100(1.1), (15) leasing property CCA"),
    (`Canteen.ITA.S125.BusinessCharacter, "125(7) specified investment business and active business"),
+   (`Canteen.ITA.S90.UpstreamLoans, "90(6)-(15) upstream loans"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

@@ -226,8 +226,9 @@ flowchart BT
   v217["ITR 1100(11), 1101(1ac) rental property CCA"]:::prov
   v218["ITR 1100(1.1), (15) leasing property CCA"]:::prov
   v219["125(7) specified investment business and active business"]:::prov
-  v220["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v221["50(2) bad personal-use debts"]:::prov
+  v220["90(6)-(15) upstream loans"]:::prov
+  v221["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v222["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -347,13 +348,13 @@ flowchart BT
   v184 --> v189
   v81 --> v204
   v81 --> v205
-  v19 --> v220
-  v20 --> v220
-  v32 --> v220
-  v80 --> v220
-  v71 --> v220
-  v81 --> v220
-  v73 --> v220
-  v35 --> v220
+  v19 --> v221
+  v20 --> v221
+  v32 --> v221
+  v80 --> v221
+  v71 --> v221
+  v81 --> v221
+  v73 --> v221
+  v35 --> v221
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

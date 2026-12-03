@@ -240,6 +240,7 @@ import Canteen.ITA.S13.ImmediateExpensing
 import Canteen.ITA.S13.RentalPropertyCca
 import Canteen.ITA.S13.LeasingPropertyCca
 import Canteen.ITA.S125.BusinessCharacter
+import Canteen.ITA.S90.UpstreamLoans
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -525,3 +526,4 @@ import Canteen.Tests.ImmediateExpensing
 import Canteen.Tests.RentalPropertyCca
 import Canteen.Tests.LeasingPropertyCca
 import Canteen.Tests.BusinessCharacter
+import Canteen.Tests.UpstreamLoans

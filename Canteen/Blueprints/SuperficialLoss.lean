@@ -211,6 +211,7 @@ import Canteen.ITA.S13.ImmediateExpensing
 import Canteen.ITA.S13.RentalPropertyCca
 import Canteen.ITA.S13.LeasingPropertyCca
 import Canteen.ITA.S125.BusinessCharacter
+import Canteen.ITA.S90.UpstreamLoans
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2411,6 +2412,21 @@ def blueprint : Blueprint where
           lean := [``BusinessCharacter.Business.specifiedInvestment, ``BusinessCharacter.Business.character,
             ``BusinessCharacter.activeIncome, ``BusinessCharacter.investmentIncome, ``BusinessCharacter.six_employees,
             ``BusinessCharacter.not_property, ``BusinessCharacter.equipment_leasing], uses := ["R136"] },
+        { id := "R213", kind := .law, title := "Upstream loans from foreign affiliates", citation := "ITA 90(6)-(15)"
+          statement := "A loan from a foreign affiliate (or its partnership) to a specified debtor, unless 15(2) applies or a " ++
+            "90(8) exception does (repaid within two years, ordinary course, an arm's length lending business), includes the " ++
+            "loan times the surplus entitlement in the creditor less that in an affiliate debtor; back-to-back loans are " ++
+            "traced to the initial lender; a Canadian corporation may reserve what the affiliate's surplus would have sheltered " ++
+            "as a dividend, added back each next year, and deducts the specified amount pro rata as the loan is repaid. " ++
+            "Proven: the specified amount never exceeds the loan, sister affiliates of equal entitlement give nothing, arm's " ++
+            "length debtors and two-year repayments are never included, the reserve never exceeds the inclusion, back-to-back " ++
+            "amounts reconcile, and full repayment deducts the whole specified amount."
+          lean := [``UpstreamLoans.specifiedAmount, ``UpstreamLoans.weighted, ``UpstreamLoans.Debtor.specified,
+            ``UpstreamLoans.Exceptions.applies, ``UpstreamLoans.Loan.inclusion, ``UpstreamLoans.backToBack,
+            ``UpstreamLoans.Surplus.hybridCounts, ``UpstreamLoans.Surplus.shelter, ``UpstreamLoans.reserve,
+            ``UpstreamLoans.repaymentDeduction, ``UpstreamLoans.schedule, ``UpstreamLoans.specified_le,
+            ``UpstreamLoans.same_entitlement, ``UpstreamLoans.arms_length, ``UpstreamLoans.two_years,
+            ``UpstreamLoans.reserve_le, ``UpstreamLoans.back_to_back, ``UpstreamLoans.full_repayment], uses := ["R46", "R173"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
