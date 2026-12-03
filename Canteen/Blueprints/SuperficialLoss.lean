@@ -206,6 +206,7 @@ import Canteen.ITA.S127_49.CleanManufacturing
 import Canteen.ITA.S127.CreditCarryover
 import Canteen.ITA.S127.InvestmentCredits
 import Canteen.ITA.S66.ForeignResource
+import Canteen.ITA.S66.SuccessorPools
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2359,6 +2360,15 @@ def blueprint : Blueprint where
           lean := [``ForeignResource.paraA, ``ForeignResource.totalA, ``ForeignResource.globalLimit, ``ForeignResource.designationsValid,
             ``ForeignResource.deduction, ``ForeignResource.negative, ``ForeignResource.floor, ``ForeignResource.deduction_le,
             ``ForeignResource.paraA_le], uses := ["R169"] },
+        { id := "R208", kind := .law, title := "Successor resource pools, and pools after an acquisition of control", citation := "ITA 66.7(3)-(5), (10)"
+          statement := "A corporation that acquires resource property may deduct the original owner's remaining exploration " ++
+            "pool in full, development pool at 30% and oil and gas property pool at 10%, but only against its income from the " ++
+            "acquired properties (less other successor claims); after an acquisition of control, a corporation's own pools " ++
+            "become successor pools, sheltering only income from the properties it then held. Proven: never more than the " ++
+            "income from the properties, nor than the remaining pool, and no old-property income shelters nothing."
+          lean := [``SuccessorPools.Pool.rate, ``SuccessorPools.Successor.paraA, ``SuccessorPools.Successor.paraB,
+            ``SuccessorPools.Successor.deduction, ``SuccessorPools.afterControl, ``SuccessorPools.deduction_le_income,
+            ``SuccessorPools.deduction_le_pool, ``SuccessorPools.no_old_income], uses := ["R169"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

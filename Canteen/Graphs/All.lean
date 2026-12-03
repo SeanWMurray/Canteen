@@ -193,6 +193,7 @@ import Canteen.ITA.S127_49.CleanManufacturing
 import Canteen.ITA.S127.CreditCarryover
 import Canteen.ITA.S127.InvestmentCredits
 import Canteen.ITA.S66.ForeignResource
+import Canteen.ITA.S66.SuccessorPools
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -501,6 +502,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S127.CreditCarryover, "127(5), 127(9) credit carryover"),
    (`Canteen.ITA.S127.InvestmentCredits, "127(9) Atlantic and apprenticeship credits"),
    (`Canteen.ITA.S66.ForeignResource, "66.21 foreign resource expenses"),
+   (`Canteen.ITA.S66.SuccessorPools, "66.7(3)-(5), (10) successor resource pools"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

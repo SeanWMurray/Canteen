@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 247 statements:** 228 proven, 16 encoded, 3 not formalized.
+**Status of the 248 statements:** 229 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -247,16 +247,17 @@ graph TD
   n234["R205 · Applying investment tax credits against tax"]:::proven
   n235["R206 · The Atlantic investment tax credit and the apprenticeship job creation credit"]:::proven
   n236["R207 · Foreign resource expenses"]:::proven
-  n237["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n238["R87 · The student loan interest credit"]:::proven
-  n239["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n240["R35 · An individual's year, to taxable income and tax"]:::proven
-  n241["R48 · The minimum tax"]:::proven
-  n242["R11 · The principal residence exemption"]:::proven
-  n243["R2 · Cost of the substituted property"]:::proven
-  n244["N1 · Inputs decided by other provisions"]:::notFormalized
-  n245["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n246["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n237["R208 · Successor resource pools, and pools after an acquisition of control"]:::proven
+  n238["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n239["R87 · The student loan interest credit"]:::proven
+  n240["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n241["R35 · An individual's year, to taxable income and tax"]:::proven
+  n242["R48 · The minimum tax"]:::proven
+  n243["R11 · The principal residence exemption"]:::proven
+  n244["R2 · Cost of the substituted property"]:::proven
+  n245["N1 · Inputs decided by other provisions"]:::notFormalized
+  n246["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n247["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -468,59 +469,60 @@ graph TD
   n195 --> n234
   n234 --> n235
   n198 --> n236
-  n44 --> n237
-  n45 --> n237
-  n57 --> n237
-  n60 --> n237
-  n77 --> n237
-  n78 --> n237
-  n80 --> n237
-  n101 --> n237
-  n102 --> n237
-  n103 --> n237
-  n44 --> n240
-  n45 --> n240
-  n53 --> n240
-  n55 --> n240
-  n56 --> n240
-  n58 --> n240
-  n73 --> n240
-  n74 --> n240
-  n75 --> n240
-  n76 --> n240
-  n81 --> n240
-  n82 --> n240
-  n83 --> n240
-  n84 --> n240
-  n85 --> n240
-  n87 --> n240
-  n88 --> n240
-  n89 --> n240
-  n90 --> n240
-  n91 --> n240
-  n92 --> n240
-  n93 --> n240
-  n94 --> n240
-  n97 --> n240
-  n100 --> n240
-  n238 --> n240
-  n239 --> n240
+  n198 --> n237
+  n44 --> n238
+  n45 --> n238
+  n57 --> n238
+  n60 --> n238
+  n77 --> n238
+  n78 --> n238
+  n80 --> n238
+  n101 --> n238
+  n102 --> n238
+  n103 --> n238
+  n44 --> n241
+  n45 --> n241
+  n53 --> n241
+  n55 --> n241
+  n56 --> n241
+  n58 --> n241
+  n73 --> n241
+  n74 --> n241
+  n75 --> n241
+  n76 --> n241
+  n81 --> n241
+  n82 --> n241
+  n83 --> n241
+  n84 --> n241
+  n85 --> n241
+  n87 --> n241
+  n88 --> n241
+  n89 --> n241
+  n90 --> n241
+  n91 --> n241
+  n92 --> n241
+  n93 --> n241
+  n94 --> n241
+  n97 --> n241
+  n100 --> n241
+  n239 --> n241
   n240 --> n241
-  n44 --> n242
-  n50 --> n242
-  n11 --> n243
-  n1 --> n244
-  n5 --> n244
-  n6 --> n244
-  n8 --> n244
-  n37 --> n244
-  n243 --> n244
-  n38 --> n244
-  n30 --> n245
-  n32 --> n246
-  n34 --> n246
-  n39 --> n246
-  n42 --> n246
+  n241 --> n242
+  n44 --> n243
+  n50 --> n243
+  n11 --> n244
+  n1 --> n245
+  n5 --> n245
+  n6 --> n245
+  n8 --> n245
+  n37 --> n245
+  n244 --> n245
+  n38 --> n245
+  n30 --> n246
+  n32 --> n247
+  n34 --> n247
+  n39 --> n247
+  n42 --> n247
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -774,16 +776,17 @@ graph TD
   n234["R205"]:::proven
   n235["R206"]:::proven
   n236["R207"]:::proven
-  n237["R70"]:::proven
-  n238["R87"]:::proven
-  n239["R94"]:::proven
-  n240["R35"]:::proven
-  n241["R48"]:::proven
-  n242["R11"]:::proven
-  n243["R2"]:::proven
-  n244["N1"]:::notFormalized
-  n245["N2"]:::notFormalized
-  n246["N4"]:::notFormalized
+  n237["R208"]:::proven
+  n238["R70"]:::proven
+  n239["R87"]:::proven
+  n240["R94"]:::proven
+  n241["R35"]:::proven
+  n242["R48"]:::proven
+  n243["R11"]:::proven
+  n244["R2"]:::proven
+  n245["N1"]:::notFormalized
+  n246["N2"]:::notFormalized
+  n247["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1075,68 +1078,69 @@ graph TD
   n195 -.-> n234
   n234 -.-> n235
   n198 -.-> n236
-  n44 --> n237
-  n57 --> n237
-  n45 --> n237
-  n101 --> n237
-  n102 --> n237
-  n103 --> n237
-  n78 --> n237
-  n77 --> n237
-  n80 --> n237
-  n60 -.-> n237
-  n93 --> n240
-  n55 --> n240
-  n94 --> n240
-  n81 --> n240
-  n91 --> n240
-  n84 --> n240
-  n58 --> n240
-  n87 --> n240
-  n97 --> n240
-  n239 --> n240
-  n44 --> n240
-  n73 --> n240
-  n56 --> n240
-  n100 --> n240
-  n92 --> n240
-  n85 --> n240
-  n53 --> n240
-  n45 --> n240
-  n89 --> n240
-  n90 --> n240
-  n238 --> n240
-  n82 --> n240
-  n74 --> n240
-  n83 --> n240
-  n76 --> n240
-  n75 --> n240
-  n88 -.-> n240
+  n198 -.-> n237
+  n44 --> n238
+  n57 --> n238
+  n45 --> n238
+  n101 --> n238
+  n102 --> n238
+  n103 --> n238
+  n78 --> n238
+  n77 --> n238
+  n80 --> n238
+  n60 -.-> n238
+  n93 --> n241
   n55 --> n241
-  n240 --> n241
+  n94 --> n241
   n81 --> n241
   n91 --> n241
   n84 --> n241
   n58 --> n241
   n87 --> n241
+  n97 --> n241
+  n240 --> n241
+  n44 --> n241
   n73 --> n241
-  n45 --> n241
+  n56 --> n241
   n100 --> n241
-  n44 -.-> n242
-  n50 -.-> n242
-  n11 -.-> n243
-  n1 -.-> n244
-  n5 -.-> n244
-  n6 -.-> n244
-  n8 -.-> n244
-  n37 -.-> n244
-  n243 -.-> n244
-  n38 -.-> n244
-  n30 -.-> n245
-  n32 -.-> n246
-  n34 -.-> n246
-  n39 -.-> n246
-  n42 -.-> n246
+  n92 --> n241
+  n85 --> n241
+  n53 --> n241
+  n45 --> n241
+  n89 --> n241
+  n90 --> n241
+  n239 --> n241
+  n82 --> n241
+  n74 --> n241
+  n83 --> n241
+  n76 --> n241
+  n75 --> n241
+  n88 -.-> n241
+  n55 --> n242
+  n241 --> n242
+  n81 --> n242
+  n91 --> n242
+  n84 --> n242
+  n58 --> n242
+  n87 --> n242
+  n73 --> n242
+  n45 --> n242
+  n100 --> n242
+  n44 -.-> n243
+  n50 -.-> n243
+  n11 -.-> n244
+  n1 -.-> n245
+  n5 -.-> n245
+  n6 -.-> n245
+  n8 -.-> n245
+  n37 -.-> n245
+  n244 -.-> n245
+  n38 -.-> n245
+  n30 -.-> n246
+  n32 -.-> n247
+  n34 -.-> n247
+  n39 -.-> n247
+  n42 -.-> n247
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3051,6 +3055,14 @@ New buildings, machinery and equipment for manufacturing, farming, fishing, logg
 A resident taxpayer deducts, for each country, the greater of 10% of its foreign resource pool and the least of 30% of it, its resource income from the country and its net foreign resource income, plus whatever part of its global limit (its foreign resource income base, and 30% of all its pools, less those amounts) it designates to the country; a negative pool is income. Proven: at least 10% of the pool, and never more than the pool.
 
 **Lean:** [`Canteen.ITA.ForeignResource.paraA`](../../Canteen/ITA/S66/ForeignResource.lean#L46), [`Canteen.ITA.ForeignResource.totalA`](../../Canteen/ITA/S66/ForeignResource.lean#L52), [`Canteen.ITA.ForeignResource.globalLimit`](../../Canteen/ITA/S66/ForeignResource.lean#L54), [`Canteen.ITA.ForeignResource.designationsValid`](../../Canteen/ITA/S66/ForeignResource.lean#L58), [`Canteen.ITA.ForeignResource.deduction`](../../Canteen/ITA/S66/ForeignResource.lean#L61), [`Canteen.ITA.ForeignResource.negative`](../../Canteen/ITA/S66/ForeignResource.lean#L65), [`Canteen.ITA.ForeignResource.floor`](../../Canteen/ITA/S66/ForeignResource.lean#L75), [`Canteen.ITA.ForeignResource.deduction_le`](../../Canteen/ITA/S66/ForeignResource.lean#L81), [`Canteen.ITA.ForeignResource.paraA_le`](../../Canteen/ITA/S66/ForeignResource.lean#L87)
+
+### R208. Successor resource pools, and pools after an acquisition of control
+
+**Status:** proven · **Citation:** ITA 66.7(3)-(5), (10) · **Uses:** R169
+
+A corporation that acquires resource property may deduct the original owner's remaining exploration pool in full, development pool at 30% and oil and gas property pool at 10%, but only against its income from the acquired properties (less other successor claims); after an acquisition of control, a corporation's own pools become successor pools, sheltering only income from the properties it then held. Proven: never more than the income from the properties, nor than the remaining pool, and no old-property income shelters nothing.
+
+**Lean:** [`Canteen.ITA.SuccessorPools.Pool.rate`](../../Canteen/ITA/S66/SuccessorPools.lean#L32), [`Canteen.ITA.SuccessorPools.Successor.paraA`](../../Canteen/ITA/S66/SuccessorPools.lean#L49), [`Canteen.ITA.SuccessorPools.Successor.paraB`](../../Canteen/ITA/S66/SuccessorPools.lean#L52), [`Canteen.ITA.SuccessorPools.Successor.deduction`](../../Canteen/ITA/S66/SuccessorPools.lean#L55), [`Canteen.ITA.SuccessorPools.afterControl`](../../Canteen/ITA/S66/SuccessorPools.lean#L58), [`Canteen.ITA.SuccessorPools.deduction_le_income`](../../Canteen/ITA/S66/SuccessorPools.lean#L70), [`Canteen.ITA.SuccessorPools.deduction_le_pool`](../../Canteen/ITA/S66/SuccessorPools.lean#L74), [`Canteen.ITA.SuccessorPools.no_old_income`](../../Canteen/ITA/S66/SuccessorPools.lean#L81)
 
 ### R70. A corporation's year, to taxable income and tax
 

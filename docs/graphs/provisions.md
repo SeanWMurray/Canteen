@@ -221,8 +221,9 @@ flowchart BT
   v212["127(5), 127(9) credit carryover"]:::prov
   v213["127(9) Atlantic and apprenticeship credits"]:::prov
   v214["66.21 foreign resource expenses"]:::prov
-  v215["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v216["50(2) bad personal-use debts"]:::prov
+  v215["66.7(3)-(5), (10) successor resource pools"]:::prov
+  v216["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v217["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -342,13 +343,13 @@ flowchart BT
   v184 --> v189
   v81 --> v204
   v81 --> v205
-  v19 --> v215
-  v20 --> v215
-  v32 --> v215
-  v80 --> v215
-  v71 --> v215
-  v81 --> v215
-  v73 --> v215
-  v35 --> v215
+  v19 --> v216
+  v20 --> v216
+  v32 --> v216
+  v80 --> v216
+  v71 --> v216
+  v81 --> v216
+  v73 --> v216
+  v35 --> v216
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
