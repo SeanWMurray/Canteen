@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 289 statements:** 270 proven, 16 encoded, 3 not formalized.
+**Status of the 290 statements:** 271 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -289,16 +289,17 @@ graph TD
   n276["R247 · Foreign property and foreign affiliate reporting"]:::proven
   n277["R248 · Corporate residence"]:::proven
   n278["R249 · Insurers' policy reserves and the IFRS 17 transition"]:::proven
-  n279["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n280["R87 · The student loan interest credit"]:::proven
-  n281["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n282["R35 · An individual's year, to taxable income and tax"]:::proven
-  n283["R48 · The minimum tax"]:::proven
-  n284["R11 · The principal residence exemption"]:::proven
-  n285["R2 · Cost of the substituted property"]:::proven
-  n286["N1 · Inputs decided by other provisions"]:::notFormalized
-  n287["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n288["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n279["R250 · Property moving in and out of mark-to-market"]:::proven
+  n280["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n281["R87 · The student loan interest credit"]:::proven
+  n282["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n283["R35 · An individual's year, to taxable income and tax"]:::proven
+  n284["R48 · The minimum tax"]:::proven
+  n285["R11 · The principal residence exemption"]:::proven
+  n286["R2 · Cost of the substituted property"]:::proven
+  n287["N1 · Inputs decided by other provisions"]:::notFormalized
+  n288["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n289["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -549,59 +550,61 @@ graph TD
   n195 --> n274
   n249 --> n275
   n245 --> n277
-  n44 --> n279
-  n45 --> n279
-  n57 --> n279
-  n60 --> n279
-  n77 --> n279
-  n78 --> n279
-  n80 --> n279
-  n101 --> n279
-  n102 --> n279
-  n103 --> n279
-  n44 --> n282
-  n45 --> n282
-  n53 --> n282
-  n55 --> n282
-  n56 --> n282
-  n58 --> n282
-  n73 --> n282
-  n74 --> n282
-  n75 --> n282
-  n76 --> n282
-  n81 --> n282
-  n82 --> n282
-  n83 --> n282
-  n84 --> n282
-  n85 --> n282
-  n87 --> n282
-  n88 --> n282
-  n89 --> n282
-  n90 --> n282
-  n91 --> n282
-  n92 --> n282
-  n93 --> n282
-  n94 --> n282
-  n97 --> n282
-  n100 --> n282
-  n280 --> n282
-  n281 --> n282
+  n270 --> n279
+  n272 --> n279
+  n44 --> n280
+  n45 --> n280
+  n57 --> n280
+  n60 --> n280
+  n77 --> n280
+  n78 --> n280
+  n80 --> n280
+  n101 --> n280
+  n102 --> n280
+  n103 --> n280
+  n44 --> n283
+  n45 --> n283
+  n53 --> n283
+  n55 --> n283
+  n56 --> n283
+  n58 --> n283
+  n73 --> n283
+  n74 --> n283
+  n75 --> n283
+  n76 --> n283
+  n81 --> n283
+  n82 --> n283
+  n83 --> n283
+  n84 --> n283
+  n85 --> n283
+  n87 --> n283
+  n88 --> n283
+  n89 --> n283
+  n90 --> n283
+  n91 --> n283
+  n92 --> n283
+  n93 --> n283
+  n94 --> n283
+  n97 --> n283
+  n100 --> n283
+  n281 --> n283
   n282 --> n283
-  n44 --> n284
-  n50 --> n284
-  n11 --> n285
-  n1 --> n286
-  n5 --> n286
-  n6 --> n286
-  n8 --> n286
-  n37 --> n286
-  n285 --> n286
-  n38 --> n286
-  n30 --> n287
-  n32 --> n288
-  n34 --> n288
-  n39 --> n288
-  n42 --> n288
+  n283 --> n284
+  n44 --> n285
+  n50 --> n285
+  n11 --> n286
+  n1 --> n287
+  n5 --> n287
+  n6 --> n287
+  n8 --> n287
+  n37 --> n287
+  n286 --> n287
+  n38 --> n287
+  n30 --> n288
+  n32 --> n289
+  n34 --> n289
+  n39 --> n289
+  n42 --> n289
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -897,16 +900,17 @@ graph TD
   n276["R247"]:::proven
   n277["R248"]:::proven
   n278["R249"]:::proven
-  n279["R70"]:::proven
-  n280["R87"]:::proven
-  n281["R94"]:::proven
-  n282["R35"]:::proven
-  n283["R48"]:::proven
-  n284["R11"]:::proven
-  n285["R2"]:::proven
-  n286["N1"]:::notFormalized
-  n287["N2"]:::notFormalized
-  n288["N4"]:::notFormalized
+  n279["R250"]:::proven
+  n280["R70"]:::proven
+  n281["R87"]:::proven
+  n282["R94"]:::proven
+  n283["R35"]:::proven
+  n284["R48"]:::proven
+  n285["R11"]:::proven
+  n286["R2"]:::proven
+  n287["N1"]:::notFormalized
+  n288["N2"]:::notFormalized
+  n289["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1237,68 +1241,70 @@ graph TD
   n195 --> n274
   n249 -.-> n275
   n245 -.-> n277
-  n44 --> n279
-  n57 --> n279
-  n45 --> n279
-  n101 --> n279
-  n102 --> n279
-  n103 --> n279
-  n78 --> n279
-  n77 --> n279
-  n80 --> n279
-  n60 -.-> n279
-  n93 --> n282
-  n55 --> n282
-  n94 --> n282
-  n81 --> n282
-  n91 --> n282
-  n84 --> n282
-  n58 --> n282
-  n87 --> n282
-  n97 --> n282
-  n281 --> n282
-  n44 --> n282
-  n73 --> n282
-  n56 --> n282
-  n100 --> n282
-  n92 --> n282
-  n85 --> n282
-  n53 --> n282
-  n45 --> n282
-  n89 --> n282
-  n90 --> n282
-  n280 --> n282
-  n82 --> n282
-  n74 --> n282
-  n83 --> n282
-  n76 --> n282
-  n75 --> n282
-  n88 -.-> n282
+  n270 -.-> n279
+  n272 -.-> n279
+  n44 --> n280
+  n57 --> n280
+  n45 --> n280
+  n101 --> n280
+  n102 --> n280
+  n103 --> n280
+  n78 --> n280
+  n77 --> n280
+  n80 --> n280
+  n60 -.-> n280
+  n93 --> n283
   n55 --> n283
-  n282 --> n283
+  n94 --> n283
   n81 --> n283
   n91 --> n283
   n84 --> n283
   n58 --> n283
   n87 --> n283
+  n97 --> n283
+  n282 --> n283
+  n44 --> n283
   n73 --> n283
-  n45 --> n283
+  n56 --> n283
   n100 --> n283
-  n44 -.-> n284
-  n50 -.-> n284
-  n11 -.-> n285
-  n1 -.-> n286
-  n5 -.-> n286
-  n6 -.-> n286
-  n8 -.-> n286
-  n37 -.-> n286
-  n285 -.-> n286
-  n38 -.-> n286
-  n30 -.-> n287
-  n32 -.-> n288
-  n34 -.-> n288
-  n39 -.-> n288
-  n42 -.-> n288
+  n92 --> n283
+  n85 --> n283
+  n53 --> n283
+  n45 --> n283
+  n89 --> n283
+  n90 --> n283
+  n281 --> n283
+  n82 --> n283
+  n74 --> n283
+  n83 --> n283
+  n76 --> n283
+  n75 --> n283
+  n88 -.-> n283
+  n55 --> n284
+  n283 --> n284
+  n81 --> n284
+  n91 --> n284
+  n84 --> n284
+  n58 --> n284
+  n87 --> n284
+  n73 --> n284
+  n45 --> n284
+  n100 --> n284
+  n44 -.-> n285
+  n50 -.-> n285
+  n11 -.-> n286
+  n1 -.-> n287
+  n5 -.-> n287
+  n6 -.-> n287
+  n8 -.-> n287
+  n37 -.-> n287
+  n286 -.-> n287
+  n38 -.-> n287
+  n30 -.-> n288
+  n32 -.-> n289
+  n34 -.-> n289
+  n39 -.-> n289
+  n42 -.-> n289
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3549,6 +3555,14 @@ A corporation incorporated in Canada after April 26, 1965 is deemed resident; on
 A life insurer deducts a policy reserve up to the positive IFRS 17 amount of Reg. 1404 (remaining coverage and incurred claims less 90% of the contractual service margin, net of reinsurance), and a property and casualty insurer up to that of Reg. 1400 (with 95% of incurred claims and reasonable special reserves); last year's reserve is included, and a negative amount is included and deducted the next year. Policy dividends paid within 12 months are deducted. The transition to IFRS 17 is measured by the base year's reserves recomputed under the new standard, included or deducted in the transition year and reversed over 1,825 days in proportion to each year's days. Proven: a claim never exceeds the maximum and never coexists with a negative amount; reserves only defer (the net inclusions over any run of years are the opening position less the closing one); the reversals never exceed the transition amount.
 
 **Lean:** [`Canteen.ITA.InsuranceReserves.LifeGroups.amount`](../../Canteen/ITA/S138/InsuranceReserves.lean#L50), [`Canteen.ITA.InsuranceReserves.OtherGroups.amount`](../../Canteen/ITA/S138/InsuranceReserves.lean#L69), [`Canteen.ITA.InsuranceReserves.maximum`](../../Canteen/ITA/S138/InsuranceReserves.lean#L74), [`Canteen.ITA.InsuranceReserves.negative`](../../Canteen/ITA/S138/InsuranceReserves.lean#L77), [`Canteen.ITA.InsuranceReserves.Year.claimed`](../../Canteen/ITA/S138/InsuranceReserves.lean#L89), [`Canteen.ITA.InsuranceReserves.Year.position`](../../Canteen/ITA/S138/InsuranceReserves.lean#L91), [`Canteen.ITA.InsuranceReserves.netInclusion`](../../Canteen/ITA/S138/InsuranceReserves.lean#L94), [`Canteen.ITA.InsuranceReserves.inclusions`](../../Canteen/ITA/S138/InsuranceReserves.lean#L99), [`Canteen.ITA.InsuranceReserves.policyDividends`](../../Canteen/ITA/S138/InsuranceReserves.lean#L107), [`Canteen.ITA.InsuranceReserves.Transition.amount`](../../Canteen/ITA/S138/InsuranceReserves.lean#L125), [`Canteen.ITA.InsuranceReserves.daysBefore`](../../Canteen/ITA/S138/InsuranceReserves.lean#L129), [`Canteen.ITA.InsuranceReserves.magnitudes`](../../Canteen/ITA/S138/InsuranceReserves.lean#L133), [`Canteen.ITA.InsuranceReserves.reversals`](../../Canteen/ITA/S138/InsuranceReserves.lean#L138), [`Canteen.ITA.InsuranceReserves.transitionSchedule`](../../Canteen/ITA/S138/InsuranceReserves.lean#L142), [`Canteen.ITA.InsuranceReserves.claimed_le`](../../Canteen/ITA/S138/InsuranceReserves.lean#L150), [`Canteen.ITA.InsuranceReserves.netInclusion_eq`](../../Canteen/ITA/S138/InsuranceReserves.lean#L159), [`Canteen.ITA.InsuranceReserves.telescopes`](../../Canteen/ITA/S138/InsuranceReserves.lean#L162), [`Canteen.ITA.InsuranceReserves.reversed_le`](../../Canteen/ITA/S138/InsuranceReserves.lean#L180)
+
+### R250. Property moving in and out of mark-to-market
+
+**Status:** proven · **Citation:** ITA 142.5(1), (2); 142.6(1.3)-(1.6), (2), (3), (7) · **Uses:** R241, R243
+
+A financial institution's mark-to-market property is income account and deemed sold and bought back at each year end. A payment card share or securities exchange investment that stops being prescribed is deemed sold at fair market value when it becomes mark-to-market, outside 142.5(1); so is a share at the end of a year of significant interest before it becomes mark-to-market. Property that leaves mark-to-market keeps its last year-end value as cost. These deemed dispositions do not change when a share was acquired; inventory excludes such property; 18(13) does not apply to it. Proven: across any history the amounts on income and own account add up to the final proceeds less the original cost; a marked year is all income account unless it became marked in the year; the significant-interest gain crystallizes at the year end; nothing is recognized after leaving until sale.
+
+**Lean:** [`Canteen.ITA.MarkToMarketChanges.Year`](../../Canteen/ITA/S142/MarkToMarketChanges.lean#L29), [`Canteen.ITA.MarkToMarketChanges.step`](../../Canteen/ITA/S142/MarkToMarketChanges.lean#L46), [`Canteen.ITA.MarkToMarketChanges.history`](../../Canteen/ITA/S142/MarkToMarketChanges.lean#L59), [`Canteen.ITA.MarkToMarketChanges.total`](../../Canteen/ITA/S142/MarkToMarketChanges.lean#L67), [`Canteen.ITA.MarkToMarketChanges.lastValue`](../../Canteen/ITA/S142/MarkToMarketChanges.lean#L71), [`Canteen.ITA.MarkToMarketChanges.inventory`](../../Canteen/ITA/S142/MarkToMarketChanges.lean#L76), [`Canteen.ITA.MarkToMarketChanges.superficialLossRule`](../../Canteen/ITA/S142/MarkToMarketChanges.lean#L79), [`Canteen.ITA.MarkToMarketChanges.conserved`](../../Canteen/ITA/S142/MarkToMarketChanges.lean#L101), [`Canteen.ITA.MarkToMarketChanges.marked_income`](../../Canteen/ITA/S142/MarkToMarketChanges.lean#L116), [`Canteen.ITA.MarkToMarketChanges.significant_crystallizes`](../../Canteen/ITA/S142/MarkToMarketChanges.lean#L122), [`Canteen.ITA.MarkToMarketChanges.leaving`](../../Canteen/ITA/S142/MarkToMarketChanges.lean#L128)
 
 ### R70. A corporation's year, to taxable income and tax
 

@@ -248,6 +248,7 @@ import Canteen.ITA.S161.LateTax
 import Canteen.ITA.S233.ForeignReporting
 import Canteen.ITA.S250.CorporateResidence
 import Canteen.ITA.S138.InsuranceReserves
+import Canteen.ITA.S142.MarkToMarketChanges
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2974,6 +2975,22 @@ def blueprint : Blueprint where
             ``InsuranceReserves.netInclusion_eq, ``InsuranceReserves.telescopes,
             ``InsuranceReserves.reversed_le],
           uses := [] },
+        { id := "R250", kind := .law, title := "Property moving in and out of mark-to-market", citation := "ITA 142.5(1), (2); 142.6(1.3)-(1.6), (2), (3), (7)"
+          statement := "A financial institution's mark-to-market property is income account and deemed sold and bought back at " ++
+            "each year end. A payment card share or securities exchange investment that stops being prescribed is " ++
+            "deemed sold at fair market value when it becomes mark-to-market, outside 142.5(1); so is a share at the " ++
+            "end of a year of significant interest before it becomes mark-to-market. Property that leaves " ++
+            "mark-to-market keeps its last year-end value as cost. These deemed dispositions do not change when a " ++
+            "share was acquired; inventory excludes such property; 18(13) does not apply to it. Proven: across any " ++
+            "history the amounts on income and own account add up to the final proceeds less the original cost; a " ++
+            "marked year is all income account unless it became marked in the year; the significant-interest gain " ++
+            "crystallizes at the year end; nothing is recognized after leaving until sale."
+          lean := [``MarkToMarketChanges.Year, ``MarkToMarketChanges.step, ``MarkToMarketChanges.history,
+            ``MarkToMarketChanges.total, ``MarkToMarketChanges.lastValue, ``MarkToMarketChanges.inventory,
+            ``MarkToMarketChanges.superficialLossRule, ``MarkToMarketChanges.conserved,
+            ``MarkToMarketChanges.marked_income, ``MarkToMarketChanges.significant_crystallizes,
+            ``MarkToMarketChanges.leaving],
+          uses := ["R241", "R243"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
