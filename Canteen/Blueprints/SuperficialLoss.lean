@@ -252,6 +252,7 @@ import Canteen.ITA.S142.MarkToMarketChanges
 import Canteen.ITA.S212.DeemedResidence
 import Canteen.ITA.S138.DesignatedInsuranceProperty
 import Canteen.ITA.S219.InsurerBranchTax
+import Canteen.ITA.S131.MutualFundCorporations
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3048,6 +3049,32 @@ def blueprint : Blueprint where
             ``InsurerBranchTax.no_election, ``InsurerBranchTax.rollover_defers,
             ``InsurerBranchTax.account_restored, ``InsurerBranchTax.ceases],
           uses := ["R178", "R252"] },
+        { id := "R254", kind := .law, title := "Mutual fund corporations", citation := "ITA 131(1), (1.1), (1.3), (2), (5.1), (5.2), (6) \"capital gains dividend account\", \"capital gains redemptions\", \"refundable capital gains tax on hand\", \"TCP gains balance\", \"pro rata portion\", (8)-(8.3)"
+          statement := "A Canadian public corporation investing (or holding real capital property) with at least 95% of its " ++
+            "share value redeemable on demand is a mutual fund corporation, unless maintained for non-residents while " ++
+            "holding taxable Canadian property and issuing them shares, or held more than 10% by a controlling person " ++
+            "or group (except in its first two years with that group's shares worth $5 million or less). Its elected " ++
+            "dividends are capital gains dividends to the extent of its capital gains dividend account (late " ++
+            "elections cost the lesser of 1% and $500 a year). Each year it adds the least of 28% of taxable income, " ++
+            "28% of taxed capital gains and its Part I tax to its refundable capital gains tax on hand, and recovers " ++
+            "14% of its capital gains dividends and capital gains redemptions (redemptions' share of that account " ++
+            "grossed up and of its unrealized gains), up to the account; refunds reduce the dividend account by " ++
+            "100/14. Proven: the refund within the account, the addition within 28% of taxable income, capital gains " ++
+            "dividends within the dividend account, refunds plus the account conserved, the late penalty within $500 " ++
+            "a year, start-ups exempt from the concentration test, a pro rata portion within the balance."
+          lean := [``MutualFundCorporations.Corporation.basic,
+            ``MutualFundCorporations.Corporation.nonResidentTaint,
+            ``MutualFundCorporations.Corporation.startUp, ``MutualFundCorporations.Corporation.concentrated,
+            ``MutualFundCorporations.Corporation.mutualFund, ``MutualFundCorporations.latePenalty,
+            ``MutualFundCorporations.Year.addition, ``MutualFundCorporations.Year.capitalGainsRedemptions,
+            ``MutualFundCorporations.Year.refund, ``MutualFundCorporations.step, ``MutualFundCorporations.run,
+            ``MutualFundCorporations.tcpApplies, ``MutualFundCorporations.tcpBalance,
+            ``MutualFundCorporations.proRata, ``MutualFundCorporations.refund_le,
+            ``MutualFundCorporations.addition_le, ``MutualFundCorporations.dividend_le,
+            ``MutualFundCorporations.conserved, ``MutualFundCorporations.refunds_le,
+            ``MutualFundCorporations.penalty_le, ``MutualFundCorporations.start_up,
+            ``MutualFundCorporations.proRata_le],
+          uses := ["R45", "R253"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

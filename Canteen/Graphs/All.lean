@@ -239,6 +239,7 @@ import Canteen.ITA.S142.MarkToMarketChanges
 import Canteen.ITA.S212.DeemedResidence
 import Canteen.ITA.S138.DesignatedInsuranceProperty
 import Canteen.ITA.S219.InsurerBranchTax
+import Canteen.ITA.S131.MutualFundCorporations
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -593,6 +594,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S212.DeemedResidence, "212(13.1) Part XIII deemed residence"),
    (`Canteen.ITA.S138.DesignatedInsuranceProperty, "138(9) designated insurance property"),
    (`Canteen.ITA.S219.InsurerBranchTax, "219(4)-(8) insurer branch tax"),
+   (`Canteen.ITA.S131.MutualFundCorporations, "131 mutual fund corporations"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
