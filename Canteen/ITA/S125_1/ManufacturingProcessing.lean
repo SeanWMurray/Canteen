@@ -36,7 +36,7 @@ the part of L directly engaged in them, at most L.
 
 The costs and their qualified portions, the resource adjustment and the activity tests are given; the relevant factor
 is 4. Each proportion and percentage is rounded down to the cent. The zero-emission technology manufacturing deduction
-(125.2, and 5202's ZETM costs) is not encoded.
+(125.2) is in `ZeroEmissionManufacturing`, its ZETM costs given.
 -/
 
 namespace Canteen.ITA.ManufacturingProcessing

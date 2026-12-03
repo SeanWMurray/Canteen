@@ -277,8 +277,9 @@ flowchart BT
   v268["80.02 distress preferred shares"]:::prov
   v269["125.6 journalism labour credit"]:::prov
   v270["183.1 dividend substitutes"]:::prov
-  v271["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v272["50(2) bad personal-use debts"]:::prov
+  v271["125.2 zero-emission manufacturing"]:::prov
+  v272["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v273["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -401,13 +402,13 @@ flowchart BT
   v173 --> v252
   v91 --> v258
   v144 --> v268
-  v19 --> v271
-  v20 --> v271
-  v32 --> v271
-  v80 --> v271
-  v71 --> v271
-  v81 --> v271
-  v73 --> v271
-  v35 --> v271
+  v19 --> v272
+  v20 --> v272
+  v32 --> v272
+  v80 --> v272
+  v71 --> v272
+  v81 --> v272
+  v73 --> v272
+  v35 --> v272
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

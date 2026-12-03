@@ -291,6 +291,7 @@ import Canteen.ITA.S143_2.TaxShelterInvestments
 import Canteen.ITA.S80.DistressPreferredShares
 import Canteen.ITA.S125_6.JournalismLabourCredit
 import Canteen.ITA.S183_1.DividendSubstitutes
+import Canteen.ITA.S125_2.ZeroEmissionManufacturing
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -627,3 +628,4 @@ import Canteen.Tests.TaxShelterInvestments
 import Canteen.Tests.DistressPreferredShares
 import Canteen.Tests.JournalismLabourCredit
 import Canteen.Tests.DividendSubstitutes
+import Canteen.Tests.ZeroEmissionManufacturing

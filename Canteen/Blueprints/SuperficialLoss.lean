@@ -262,6 +262,7 @@ import Canteen.ITA.S143_2.TaxShelterInvestments
 import Canteen.ITA.S80.DistressPreferredShares
 import Canteen.ITA.S125_6.JournalismLabourCredit
 import Canteen.ITA.S183_1.DividendSubstitutes
+import Canteen.ITA.S125_2.ZeroEmissionManufacturing
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3268,6 +3269,24 @@ def blueprint : Blueprint where
             ``DividendSubstitutes.no_purpose, ``DividendSubstitutes.mutual_fund,
             ``DividendSubstitutes.premium],
           uses := ["R254", "R262"] },
+        { id := "R264", kind := .law, title := "The zero-emission technology manufacturing deduction", citation := "ITA 125.2(1) \"zero-emission technology manufacturing profits\", (2)"
+          statement := "A corporation's zero-emission technology manufacturing profits are its adjusted business income times " ++
+            "its share of capital and labour costs in that manufacturing (all of it, if the share is at least 90%). " ++
+            "It deducts from its tax 7.5% of the profits taxed at the general rate (the least of those profits, its " ++
+            "adjusted business income less any small business amount, and its taxable income less that amount, its " ++
+            "investment income and grossed-up foreign tax credits) and, for a CCPC, 4.5% of the rest up to its small " ++
+            "business amount, for years beginning 2022 to 2031, the rates falling by a quarter each year to nil for " ++
+            "years beginning after 2034. Proven: the profits within adjusted business income, all of it at 90%, the " ++
+            "general-rate amount within the profits, the two amounts within the profits together, nothing at the " ++
+            "small business rate for a non-CCPC, nothing after the phase-out, and at most 7.5% of the profits."
+          lean := [``ZeroEmissionManufacturing.Facts.profits, ``ZeroEmissionManufacturing.rateA,
+            ``ZeroEmissionManufacturing.rateC, ``ZeroEmissionManufacturing.Facts.sbd,
+            ``ZeroEmissionManufacturing.Facts.b, ``ZeroEmissionManufacturing.Facts.d,
+            ``ZeroEmissionManufacturing.deduction, ``ZeroEmissionManufacturing.profits_le,
+            ``ZeroEmissionManufacturing.ninety, ``ZeroEmissionManufacturing.b_le,
+            ``ZeroEmissionManufacturing.split_le, ``ZeroEmissionManufacturing.non_ccpc,
+            ``ZeroEmissionManufacturing.expired, ``ZeroEmissionManufacturing.deduction_le],
+          uses := ["R136", "R168", "R263"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 303 statements:** 284 proven, 16 encoded, 3 not formalized.
+**Status of the 304 statements:** 285 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -303,16 +303,17 @@ graph TD
   n290["R261 · Distress preferred shares"]:::proven
   n291["R262 · The Canadian journalism labour tax credit"]:::proven
   n292["R263 · Tax on dividend substitutes"]:::proven
-  n293["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n294["R87 · The student loan interest credit"]:::proven
-  n295["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n296["R35 · An individual's year, to taxable income and tax"]:::proven
-  n297["R48 · The minimum tax"]:::proven
-  n298["R11 · The principal residence exemption"]:::proven
-  n299["R2 · Cost of the substituted property"]:::proven
-  n300["N1 · Inputs decided by other provisions"]:::notFormalized
-  n301["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n302["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n293["R264 · The zero-emission technology manufacturing deduction"]:::proven
+  n294["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n295["R87 · The student loan interest credit"]:::proven
+  n296["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n297["R35 · An individual's year, to taxable income and tax"]:::proven
+  n298["R48 · The minimum tax"]:::proven
+  n299["R11 · The principal residence exemption"]:::proven
+  n300["R2 · Cost of the substituted property"]:::proven
+  n301["N1 · Inputs decided by other provisions"]:::notFormalized
+  n302["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n303["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -594,59 +595,62 @@ graph TD
   n290 --> n291
   n283 --> n292
   n291 --> n292
-  n44 --> n293
-  n45 --> n293
-  n57 --> n293
-  n60 --> n293
-  n77 --> n293
-  n78 --> n293
-  n80 --> n293
-  n101 --> n293
-  n102 --> n293
-  n103 --> n293
-  n44 --> n296
-  n45 --> n296
-  n53 --> n296
-  n55 --> n296
-  n56 --> n296
-  n58 --> n296
-  n73 --> n296
-  n74 --> n296
-  n75 --> n296
-  n76 --> n296
-  n81 --> n296
-  n82 --> n296
-  n83 --> n296
-  n84 --> n296
-  n85 --> n296
-  n87 --> n296
-  n88 --> n296
-  n89 --> n296
-  n90 --> n296
-  n91 --> n296
-  n92 --> n296
-  n93 --> n296
-  n94 --> n296
-  n97 --> n296
-  n100 --> n296
-  n294 --> n296
-  n295 --> n296
+  n165 --> n293
+  n197 --> n293
+  n292 --> n293
+  n44 --> n294
+  n45 --> n294
+  n57 --> n294
+  n60 --> n294
+  n77 --> n294
+  n78 --> n294
+  n80 --> n294
+  n101 --> n294
+  n102 --> n294
+  n103 --> n294
+  n44 --> n297
+  n45 --> n297
+  n53 --> n297
+  n55 --> n297
+  n56 --> n297
+  n58 --> n297
+  n73 --> n297
+  n74 --> n297
+  n75 --> n297
+  n76 --> n297
+  n81 --> n297
+  n82 --> n297
+  n83 --> n297
+  n84 --> n297
+  n85 --> n297
+  n87 --> n297
+  n88 --> n297
+  n89 --> n297
+  n90 --> n297
+  n91 --> n297
+  n92 --> n297
+  n93 --> n297
+  n94 --> n297
+  n97 --> n297
+  n100 --> n297
+  n295 --> n297
   n296 --> n297
-  n44 --> n298
-  n50 --> n298
-  n11 --> n299
-  n1 --> n300
-  n5 --> n300
-  n6 --> n300
-  n8 --> n300
-  n37 --> n300
-  n299 --> n300
-  n38 --> n300
-  n30 --> n301
-  n32 --> n302
-  n34 --> n302
-  n39 --> n302
-  n42 --> n302
+  n297 --> n298
+  n44 --> n299
+  n50 --> n299
+  n11 --> n300
+  n1 --> n301
+  n5 --> n301
+  n6 --> n301
+  n8 --> n301
+  n37 --> n301
+  n300 --> n301
+  n38 --> n301
+  n30 --> n302
+  n32 --> n303
+  n34 --> n303
+  n39 --> n303
+  n42 --> n303
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -956,16 +960,17 @@ graph TD
   n290["R261"]:::proven
   n291["R262"]:::proven
   n292["R263"]:::proven
-  n293["R70"]:::proven
-  n294["R87"]:::proven
-  n295["R94"]:::proven
-  n296["R35"]:::proven
-  n297["R48"]:::proven
-  n298["R11"]:::proven
-  n299["R2"]:::proven
-  n300["N1"]:::notFormalized
-  n301["N2"]:::notFormalized
-  n302["N4"]:::notFormalized
+  n293["R264"]:::proven
+  n294["R70"]:::proven
+  n295["R87"]:::proven
+  n296["R94"]:::proven
+  n297["R35"]:::proven
+  n298["R48"]:::proven
+  n299["R11"]:::proven
+  n300["R2"]:::proven
+  n301["N1"]:::notFormalized
+  n302["N2"]:::notFormalized
+  n303["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1327,68 +1332,71 @@ graph TD
   n290 -.-> n291
   n283 -.-> n292
   n291 -.-> n292
-  n44 --> n293
-  n57 --> n293
-  n45 --> n293
-  n101 --> n293
-  n102 --> n293
-  n103 --> n293
-  n78 --> n293
-  n77 --> n293
-  n80 --> n293
-  n60 -.-> n293
-  n93 --> n296
-  n55 --> n296
-  n94 --> n296
-  n81 --> n296
-  n91 --> n296
-  n84 --> n296
-  n58 --> n296
-  n87 --> n296
-  n97 --> n296
-  n295 --> n296
-  n44 --> n296
-  n73 --> n296
-  n56 --> n296
-  n100 --> n296
-  n92 --> n296
-  n85 --> n296
-  n53 --> n296
-  n45 --> n296
-  n89 --> n296
-  n90 --> n296
-  n294 --> n296
-  n82 --> n296
-  n74 --> n296
-  n83 --> n296
-  n76 --> n296
-  n75 --> n296
-  n88 -.-> n296
+  n165 -.-> n293
+  n197 -.-> n293
+  n292 -.-> n293
+  n44 --> n294
+  n57 --> n294
+  n45 --> n294
+  n101 --> n294
+  n102 --> n294
+  n103 --> n294
+  n78 --> n294
+  n77 --> n294
+  n80 --> n294
+  n60 -.-> n294
+  n93 --> n297
   n55 --> n297
-  n296 --> n297
+  n94 --> n297
   n81 --> n297
   n91 --> n297
   n84 --> n297
   n58 --> n297
   n87 --> n297
+  n97 --> n297
+  n296 --> n297
+  n44 --> n297
   n73 --> n297
-  n45 --> n297
+  n56 --> n297
   n100 --> n297
-  n44 -.-> n298
-  n50 -.-> n298
-  n11 -.-> n299
-  n1 -.-> n300
-  n5 -.-> n300
-  n6 -.-> n300
-  n8 -.-> n300
-  n37 -.-> n300
-  n299 -.-> n300
-  n38 -.-> n300
-  n30 -.-> n301
-  n32 -.-> n302
-  n34 -.-> n302
-  n39 -.-> n302
-  n42 -.-> n302
+  n92 --> n297
+  n85 --> n297
+  n53 --> n297
+  n45 --> n297
+  n89 --> n297
+  n90 --> n297
+  n295 --> n297
+  n82 --> n297
+  n74 --> n297
+  n83 --> n297
+  n76 --> n297
+  n75 --> n297
+  n88 -.-> n297
+  n55 --> n298
+  n297 --> n298
+  n81 --> n298
+  n91 --> n298
+  n84 --> n298
+  n58 --> n298
+  n87 --> n298
+  n73 --> n298
+  n45 --> n298
+  n100 --> n298
+  n44 -.-> n299
+  n50 -.-> n299
+  n11 -.-> n300
+  n1 -.-> n301
+  n5 -.-> n301
+  n6 -.-> n301
+  n8 -.-> n301
+  n37 -.-> n301
+  n300 -.-> n301
+  n38 -.-> n301
+  n30 -.-> n302
+  n32 -.-> n303
+  n34 -.-> n303
+  n39 -.-> n303
+  n42 -.-> n303
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3751,6 +3759,14 @@ A qualified Canadian journalism organization without a broadcasting licence (and
 A public corporation, or a Canadian resident with openly traded shares (not a mutual fund corporation), pays 45% of any amount it or a non-arm's length person pays, directly or through another, as proceeds of disposition in place of dividends it would normally have paid, where a purpose was to let individual or non-resident shareholders take proceeds instead of dividends. A buyback premium over paid-up capital after a below-value stock dividend, and the part of a share's price paying for a declared unpaid dividend, are such substitutes; the shareholder's gain is then not eligible for the capital gains exemption. Proven: the tax within 45% of the proceeds, none without the purpose or for a mutual fund corporation, and at least 45% of the premium in the stock dividend case.
 
 **Lean:** [`Canteen.ITA.DividendSubstitutes.Corporation.subject`](../../Canteen/ITA/S183_1/DividendSubstitutes.lean#L32), [`Canteen.ITA.DividendSubstitutes.Payment.substitute`](../../Canteen/ITA/S183_1/DividendSubstitutes.lean#L49), [`Canteen.ITA.DividendSubstitutes.tax`](../../Canteen/ITA/S183_1/DividendSubstitutes.lean#L54), [`Canteen.ITA.DividendSubstitutes.exemptionDenied`](../../Canteen/ITA/S183_1/DividendSubstitutes.lean#L58), [`Canteen.ITA.DividendSubstitutes.tax_le`](../../Canteen/ITA/S183_1/DividendSubstitutes.lean#L63), [`Canteen.ITA.DividendSubstitutes.no_purpose`](../../Canteen/ITA/S183_1/DividendSubstitutes.lean#L69), [`Canteen.ITA.DividendSubstitutes.mutual_fund`](../../Canteen/ITA/S183_1/DividendSubstitutes.lean#L71), [`Canteen.ITA.DividendSubstitutes.premium`](../../Canteen/ITA/S183_1/DividendSubstitutes.lean#L74)
+
+### R264. The zero-emission technology manufacturing deduction
+
+**Status:** proven · **Citation:** ITA 125.2(1) "zero-emission technology manufacturing profits", (2) · **Uses:** R136, R168, R263
+
+A corporation's zero-emission technology manufacturing profits are its adjusted business income times its share of capital and labour costs in that manufacturing (all of it, if the share is at least 90%). It deducts from its tax 7.5% of the profits taxed at the general rate (the least of those profits, its adjusted business income less any small business amount, and its taxable income less that amount, its investment income and grossed-up foreign tax credits) and, for a CCPC, 4.5% of the rest up to its small business amount, for years beginning 2022 to 2031, the rates falling by a quarter each year to nil for years beginning after 2034. Proven: the profits within adjusted business income, all of it at 90%, the general-rate amount within the profits, the two amounts within the profits together, nothing at the small business rate for a non-CCPC, nothing after the phase-out, and at most 7.5% of the profits.
+
+**Lean:** [`Canteen.ITA.ZeroEmissionManufacturing.Facts.profits`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L43), [`Canteen.ITA.ZeroEmissionManufacturing.rateA`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L49), [`Canteen.ITA.ZeroEmissionManufacturing.rateC`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L53), [`Canteen.ITA.ZeroEmissionManufacturing.Facts.sbd`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L57), [`Canteen.ITA.ZeroEmissionManufacturing.Facts.b`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L59), [`Canteen.ITA.ZeroEmissionManufacturing.Facts.d`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L64), [`Canteen.ITA.ZeroEmissionManufacturing.deduction`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L67), [`Canteen.ITA.ZeroEmissionManufacturing.profits_le`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L73), [`Canteen.ITA.ZeroEmissionManufacturing.ninety`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L85), [`Canteen.ITA.ZeroEmissionManufacturing.b_le`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L104), [`Canteen.ITA.ZeroEmissionManufacturing.split_le`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L106), [`Canteen.ITA.ZeroEmissionManufacturing.non_ccpc`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L114), [`Canteen.ITA.ZeroEmissionManufacturing.expired`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L116), [`Canteen.ITA.ZeroEmissionManufacturing.deduction_le`](../../Canteen/ITA/S125_2/ZeroEmissionManufacturing.lean#L121)
 
 ### R70. A corporation's year, to taxable income and tax
 
