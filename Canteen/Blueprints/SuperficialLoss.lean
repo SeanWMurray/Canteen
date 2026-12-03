@@ -268,6 +268,7 @@ import Canteen.ITA.S80_3.LivestockDeferral
 import Canteen.ITA.S125_7.WageSubsidy
 import Canteen.ITA.S125_7.RentSubsidy
 import Canteen.ITA.S125_7.RecoveryHiring
+import Canteen.ITA.S122_1.SiftEntities
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3370,6 +3371,31 @@ def blueprint : Blueprint where
             ``RecoveryHiring.rate_le, ``RecoveryHiring.no_growth, ``RecoveryHiring.half,
             ``RecoveryHiring.non_ccpc],
           uses := ["R267", "R268"] },
+        { id := "R270", kind := .law, title := "SIFT trusts and partnerships", citation := "ITA 122.1(1) \"non-portfolio property\", \"non-portfolio earnings\", \"real estate investment trust\", \"SIFT trust\"; 104(6)(b)(ii), (16); 122(1)(b), (3) \"taxable SIFT trust distributions\"; 197(1), (2); 96(1.11)"
+          statement := "A Canadian resident trust or partnership whose units are listed and that holds a non-portfolio property " ++
+            "(a large stake in a Canadian entity, mostly Canadian real or resource property, or property used in a " ++
+            "Canadian business) is a SIFT, unless it is a REIT or an excluded subsidiary. A SIFT trust cannot deduct " ++
+            "distributions to the extent of its non-portfolio earnings; those are taxed at the 15% net corporate rate " ++
+            "plus the provincial SIFT rate, grossed up, and reach unitholders as taxable dividends pro rata. A SIFT " ++
+            "partnership pays the same rate on the lesser of its income and its non-portfolio earnings, and its " ++
+            "members receive the rest as a dividend. Proven: the 15% rate, no SIFT without a listing or a " ++
+            "non-portfolio property, a REIT never a SIFT trust, the non-deductible amount the lesser of distributions " ++
+            "and earnings, no unitholder's dividend above its distribution, taxable distributions within the amount " ++
+            "taxable, ordinary trust tax without earnings, and the partnership's income split between members, tax " ++
+            "and dividend."
+          lean := [``SiftEntities.netCorporateRate, ``SiftEntities.Holding.nonPortfolio,
+            ``SiftEntities.Entity.holdsNonPortfolio, ``SiftEntities.ReitFacts.reit,
+            ``SiftEntities.Entity.siftTrust, ``SiftEntities.Entity.siftPartnership,
+            ``SiftEntities.Earnings.amount, ``SiftEntities.Trust.nonDeductible,
+            ``SiftEntities.Trust.deduction, ``SiftEntities.Trust.dividends,
+            ``SiftEntities.Trust.taxableDistributions, ``SiftEntities.Trust.tax,
+            ``SiftEntities.Partnership.taxable, ``SiftEntities.Partnership.tax,
+            ``SiftEntities.Partnership.dividend, ``SiftEntities.Partnership.allocable,
+            ``SiftEntities.netCorporateRate_eq, ``SiftEntities.unlisted, ``SiftEntities.portfolio,
+            ``SiftEntities.reit, ``SiftEntities.nonDeductible_eq, ``SiftEntities.deduction_eq,
+            ``SiftEntities.dividend_le, ``SiftEntities.taxableDistributions_le, ``SiftEntities.no_earnings,
+            ``SiftEntities.partnership_taxable_le, ``SiftEntities.partnership_conserved],
+          uses := ["R91", "R163", "R269"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

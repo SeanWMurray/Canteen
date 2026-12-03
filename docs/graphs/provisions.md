@@ -283,8 +283,9 @@ flowchart BT
   v274["125.7 wage subsidy"]:::prov
   v275["125.7(2.1) rent subsidy"]:::prov
   v276["125.7(2.2) recovery hiring"]:::prov
-  v277["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v278["50(2) bad personal-use debts"]:::prov
+  v277["122.1 SIFT trusts and partnerships"]:::prov
+  v278["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v279["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -409,13 +410,13 @@ flowchart BT
   v144 --> v268
   v274 --> v275
   v274 --> v276
-  v19 --> v277
-  v20 --> v277
-  v32 --> v277
-  v80 --> v277
-  v71 --> v277
-  v81 --> v277
-  v73 --> v277
-  v35 --> v277
+  v19 --> v278
+  v20 --> v278
+  v32 --> v278
+  v80 --> v278
+  v71 --> v278
+  v81 --> v278
+  v73 --> v278
+  v35 --> v278
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
