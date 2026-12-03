@@ -258,6 +258,7 @@ import Canteen.ITA.S135.PatronageDividends
 import Canteen.ITA.S39.UpstreamLoanCurrency
 import Canteen.ITA.S20.LeaseCancellation
 import Canteen.ITA.S95.AffiliateReorganizations
+import Canteen.ITA.S190.FinancialInstitutionsCapitalTax
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -561,3 +562,4 @@ import Canteen.Tests.PatronageDividends
 import Canteen.Tests.UpstreamLoanCurrency
 import Canteen.Tests.LeaseCancellation
 import Canteen.Tests.AffiliateReorganizations
+import Canteen.Tests.FinancialInstitutionsCapitalTax

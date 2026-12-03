@@ -229,6 +229,7 @@ import Canteen.ITA.S135.PatronageDividends
 import Canteen.ITA.S39.UpstreamLoanCurrency
 import Canteen.ITA.S20.LeaseCancellation
 import Canteen.ITA.S95.AffiliateReorganizations
+import Canteen.ITA.S190.FinancialInstitutionsCapitalTax
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2649,6 +2650,24 @@ def blueprint : Blueprint where
             ``AffiliateReorganizations.designated_rollover, ``AffiliateReorganizations.designated_share,
             ``AffiliateReorganizations.designated_excluded_le],
           uses := ["R173"] },
+        { id := "R231", kind := .law, title := "The capital tax on financial institutions", citation := "ITA 190(1) \"financial institution\"; 190.1(1)-(6); 190.11(a); 190.12; 190.13(a); 190.14; 190.15"
+          statement := "A bank, trust company, deposit-taking mortgage lender, life insurer or holding corporation of them pays " ++
+            "1.25% of its taxable capital employed in Canada (capital less investments in related financial institutions, in " ++
+            "the proportion of its Canadian to total assets) above a $1 billion capital deduction shared within a related " ++
+            "group, prorated for a short year; less its Part I tax and its unused Part I tax credits of the 7 years before " ++
+            "and 3 after, claimed oldest first, and restricted across an acquisition of control. Proven: the credits claimed " ++
+            "never exceed the tax left, each is claimed only to the extent unclaimed, Part I tax at least the gross tax " ++
+            "leaves nothing payable, and capital employed under $1 billion bears no tax."
+          lean := [``FinancialInstitutionsCapitalTax.Kind.financialInstitution,
+            ``FinancialInstitutionsCapitalTax.Balance.capital, ``FinancialInstitutionsCapitalTax.Balance.taxableCapital,
+            ``FinancialInstitutionsCapitalTax.Balance.employedInCanada,
+            ``FinancialInstitutionsCapitalTax.capitalDeduction, ``FinancialInstitutionsCapitalTax.gross,
+            ``FinancialInstitutionsCapitalTax.unusedCredit, ``FinancialInstitutionsCapitalTax.claim,
+            ``FinancialInstitutionsCapitalTax.payable, ``FinancialInstitutionsCapitalTax.acrossControl,
+            ``FinancialInstitutionsCapitalTax.claim_le, ``FinancialInstitutionsCapitalTax.claim_each,
+            ``FinancialInstitutionsCapitalTax.part_I_covers, ``FinancialInstitutionsCapitalTax.under_deduction,
+            ``FinancialInstitutionsCapitalTax.payable_le, ``FinancialInstitutionsCapitalTax.across_le],
+          uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
