@@ -279,8 +279,9 @@ flowchart BT
   v270["183.1 dividend substitutes"]:::prov
   v271["125.2 zero-emission manufacturing"]:::prov
   v272["94.1 offshore investment funds"]:::prov
-  v273["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v274["50(2) bad personal-use debts"]:::prov
+  v273["80.3 livestock deferral"]:::prov
+  v274["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v275["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -403,13 +404,13 @@ flowchart BT
   v173 --> v252
   v91 --> v258
   v144 --> v268
-  v19 --> v273
-  v20 --> v273
-  v32 --> v273
-  v80 --> v273
-  v71 --> v273
-  v81 --> v273
-  v73 --> v273
-  v35 --> v273
+  v19 --> v274
+  v20 --> v274
+  v32 --> v274
+  v80 --> v274
+  v71 --> v274
+  v81 --> v274
+  v73 --> v274
+  v35 --> v274
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

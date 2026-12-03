@@ -264,6 +264,7 @@ import Canteen.ITA.S125_6.JournalismLabourCredit
 import Canteen.ITA.S183_1.DividendSubstitutes
 import Canteen.ITA.S125_2.ZeroEmissionManufacturing
 import Canteen.ITA.S94_1.OffshoreInvestmentFunds
+import Canteen.ITA.S80_3.LivestockDeferral
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3303,6 +3304,22 @@ def blueprint : Blueprint where
             ``OffshoreInvestmentFunds.not_applies, ``OffshoreInvestmentFunds.cfa,
             ``OffshoreInvestmentFunds.imputed_mono],
           uses := ["R264"] },
+        { id := "R266", kind := .law, title := "Livestock and bees in drought and flood regions", citation := "ITA 80.3(1) \"breeding herd\", (2) to (7)"
+          statement := "A farmer in a prescribed drought or flood region whose breeding herd (or breeding bee stock) falls to " ++
+            "85% or less over the year may deduct up to 30% of the net proceeds of breeding animals sold (less those " ++
+            "bought), or 90% if it falls to 70% or less; heifers count in the herd only up to half the cows. The " ++
+            "deferral comes back into income by election, and the rest in the first year beginning after the region " ++
+            "stops being prescribed, on emigration or on death. A forced-destruction payment may be deferred a year. " ++
+            "Proven: the deferral within 90% of the proceeds, nil without the reduction, outside a prescribed region " ++
+            "or in the year of death, the herd within the animals, never more brought back than deferred, and all of " ++
+            "it once the region ends."
+          lean := [``LivestockDeferral.Herd.halves, ``LivestockDeferral.Year.reduced,
+            ``LivestockDeferral.Year.rate, ``LivestockDeferral.Year.maxDeferral,
+            ``LivestockDeferral.forcedMax, ``LivestockDeferral.recapture, ``LivestockDeferral.maxDeferral_le,
+            ``LivestockDeferral.not_reduced, ``LivestockDeferral.excluded, ``LivestockDeferral.unprescribed,
+            ``LivestockDeferral.halves_le, ``LivestockDeferral.recapture_le,
+            ``LivestockDeferral.recapture_all],
+          uses := ["R79", "R167", "R265"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
