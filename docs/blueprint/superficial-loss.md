@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 254 statements:** 235 proven, 16 encoded, 3 not formalized.
+**Status of the 255 statements:** 236 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -254,16 +254,17 @@ graph TD
   n241["R212 · Specified investment business and active business"]:::proven
   n242["R213 · Upstream loans from foreign affiliates"]:::proven
   n243["R214 · Unpaid amounts"]:::proven
-  n244["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n245["R87 · The student loan interest credit"]:::proven
-  n246["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n247["R35 · An individual's year, to taxable income and tax"]:::proven
-  n248["R48 · The minimum tax"]:::proven
-  n249["R11 · The principal residence exemption"]:::proven
-  n250["R2 · Cost of the substituted property"]:::proven
-  n251["N1 · Inputs decided by other provisions"]:::notFormalized
-  n252["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n253["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n244["R215 · Deemed year-ends and short years"]:::proven
+  n245["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n246["R87 · The student loan interest credit"]:::proven
+  n247["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n248["R35 · An individual's year, to taxable income and tax"]:::proven
+  n249["R48 · The minimum tax"]:::proven
+  n250["R11 · The principal residence exemption"]:::proven
+  n251["R2 · Cost of the substituted property"]:::proven
+  n252["N1 · Inputs decided by other provisions"]:::notFormalized
+  n253["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n254["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -483,59 +484,61 @@ graph TD
   n165 --> n241
   n79 --> n242
   n202 --> n242
-  n44 --> n244
-  n45 --> n244
-  n57 --> n244
-  n60 --> n244
-  n77 --> n244
-  n78 --> n244
-  n80 --> n244
-  n101 --> n244
-  n102 --> n244
-  n103 --> n244
-  n44 --> n247
-  n45 --> n247
-  n53 --> n247
-  n55 --> n247
-  n56 --> n247
-  n58 --> n247
-  n73 --> n247
-  n74 --> n247
-  n75 --> n247
-  n76 --> n247
-  n81 --> n247
-  n82 --> n247
-  n83 --> n247
-  n84 --> n247
-  n85 --> n247
-  n87 --> n247
-  n88 --> n247
-  n89 --> n247
-  n90 --> n247
-  n91 --> n247
-  n92 --> n247
-  n93 --> n247
-  n94 --> n247
-  n97 --> n247
-  n100 --> n247
-  n245 --> n247
-  n246 --> n247
+  n138 --> n244
+  n165 --> n244
+  n44 --> n245
+  n45 --> n245
+  n57 --> n245
+  n60 --> n245
+  n77 --> n245
+  n78 --> n245
+  n80 --> n245
+  n101 --> n245
+  n102 --> n245
+  n103 --> n245
+  n44 --> n248
+  n45 --> n248
+  n53 --> n248
+  n55 --> n248
+  n56 --> n248
+  n58 --> n248
+  n73 --> n248
+  n74 --> n248
+  n75 --> n248
+  n76 --> n248
+  n81 --> n248
+  n82 --> n248
+  n83 --> n248
+  n84 --> n248
+  n85 --> n248
+  n87 --> n248
+  n88 --> n248
+  n89 --> n248
+  n90 --> n248
+  n91 --> n248
+  n92 --> n248
+  n93 --> n248
+  n94 --> n248
+  n97 --> n248
+  n100 --> n248
+  n246 --> n248
   n247 --> n248
-  n44 --> n249
-  n50 --> n249
-  n11 --> n250
-  n1 --> n251
-  n5 --> n251
-  n6 --> n251
-  n8 --> n251
-  n37 --> n251
-  n250 --> n251
-  n38 --> n251
-  n30 --> n252
-  n32 --> n253
-  n34 --> n253
-  n39 --> n253
-  n42 --> n253
+  n248 --> n249
+  n44 --> n250
+  n50 --> n250
+  n11 --> n251
+  n1 --> n252
+  n5 --> n252
+  n6 --> n252
+  n8 --> n252
+  n37 --> n252
+  n251 --> n252
+  n38 --> n252
+  n30 --> n253
+  n32 --> n254
+  n34 --> n254
+  n39 --> n254
+  n42 --> n254
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -796,16 +799,17 @@ graph TD
   n241["R212"]:::proven
   n242["R213"]:::proven
   n243["R214"]:::proven
-  n244["R70"]:::proven
-  n245["R87"]:::proven
-  n246["R94"]:::proven
-  n247["R35"]:::proven
-  n248["R48"]:::proven
-  n249["R11"]:::proven
-  n250["R2"]:::proven
-  n251["N1"]:::notFormalized
-  n252["N2"]:::notFormalized
-  n253["N4"]:::notFormalized
+  n244["R215"]:::proven
+  n245["R70"]:::proven
+  n246["R87"]:::proven
+  n247["R94"]:::proven
+  n248["R35"]:::proven
+  n249["R48"]:::proven
+  n250["R11"]:::proven
+  n251["R2"]:::proven
+  n252["N1"]:::notFormalized
+  n253["N2"]:::notFormalized
+  n254["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1105,68 +1109,70 @@ graph TD
   n165 -.-> n241
   n79 -.-> n242
   n202 -.-> n242
-  n44 --> n244
-  n57 --> n244
-  n45 --> n244
-  n101 --> n244
-  n102 --> n244
-  n103 --> n244
-  n78 --> n244
-  n77 --> n244
-  n80 --> n244
-  n60 -.-> n244
-  n93 --> n247
-  n55 --> n247
-  n94 --> n247
-  n81 --> n247
-  n91 --> n247
-  n84 --> n247
-  n58 --> n247
-  n87 --> n247
-  n97 --> n247
-  n246 --> n247
-  n44 --> n247
-  n73 --> n247
-  n56 --> n247
-  n100 --> n247
-  n92 --> n247
-  n85 --> n247
-  n53 --> n247
-  n45 --> n247
-  n89 --> n247
-  n90 --> n247
-  n245 --> n247
-  n82 --> n247
-  n74 --> n247
-  n83 --> n247
-  n76 --> n247
-  n75 --> n247
-  n88 -.-> n247
+  n138 -.-> n244
+  n165 -.-> n244
+  n44 --> n245
+  n57 --> n245
+  n45 --> n245
+  n101 --> n245
+  n102 --> n245
+  n103 --> n245
+  n78 --> n245
+  n77 --> n245
+  n80 --> n245
+  n60 -.-> n245
+  n93 --> n248
   n55 --> n248
-  n247 --> n248
+  n94 --> n248
   n81 --> n248
   n91 --> n248
   n84 --> n248
   n58 --> n248
   n87 --> n248
+  n97 --> n248
+  n247 --> n248
+  n44 --> n248
   n73 --> n248
-  n45 --> n248
+  n56 --> n248
   n100 --> n248
-  n44 -.-> n249
-  n50 -.-> n249
-  n11 -.-> n250
-  n1 -.-> n251
-  n5 -.-> n251
-  n6 -.-> n251
-  n8 -.-> n251
-  n37 -.-> n251
-  n250 -.-> n251
-  n38 -.-> n251
-  n30 -.-> n252
-  n32 -.-> n253
-  n34 -.-> n253
-  n39 -.-> n253
-  n42 -.-> n253
+  n92 --> n248
+  n85 --> n248
+  n53 --> n248
+  n45 --> n248
+  n89 --> n248
+  n90 --> n248
+  n246 --> n248
+  n82 --> n248
+  n74 --> n248
+  n83 --> n248
+  n76 --> n248
+  n75 --> n248
+  n88 -.-> n248
+  n55 --> n249
+  n248 --> n249
+  n81 --> n249
+  n91 --> n249
+  n84 --> n249
+  n58 --> n249
+  n87 --> n249
+  n73 --> n249
+  n45 --> n249
+  n100 --> n249
+  n44 -.-> n250
+  n50 -.-> n250
+  n11 -.-> n251
+  n1 -.-> n252
+  n5 -.-> n252
+  n6 -.-> n252
+  n8 -.-> n252
+  n37 -.-> n252
+  n251 -.-> n252
+  n38 -.-> n252
+  n30 -.-> n253
+  n32 -.-> n254
+  n34 -.-> n254
+  n39 -.-> n254
+  n42 -.-> n254
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3137,6 +3143,14 @@ A loan from a foreign affiliate (or its partnership) to a specified debtor, unle
 A deductible expense owed to a non-arm's length person and unpaid at the end of the second following year is included in the debtor's income for the third year, or, by a timely joint agreement, deemed paid and lent back (a late agreement also includes 25%); a corporation wound up before then includes it on winding-up; and remuneration unpaid 180 days after the year end is deductible only when paid, to the exclusion of 78(1). Proven: never more is included than the expense, a late agreement includes no more than none, remuneration is left to 78(4), an expense paid in time has no effect, and 78(4)'s two parts add up to the remuneration.
 
 **Lean:** [`Canteen.ITA.UnpaidAmounts.Expense.outcome`](../../Canteen/ITA/S78/UnpaidAmounts.lean#L64), [`Canteen.ITA.UnpaidAmounts.remunerationSplit`](../../Canteen/ITA/S78/UnpaidAmounts.lean#L78), [`Canteen.ITA.UnpaidAmounts.inclusion_le`](../../Canteen/ITA/S78/UnpaidAmounts.lean#L91), [`Canteen.ITA.UnpaidAmounts.late_le_none`](../../Canteen/ITA/S78/UnpaidAmounts.lean#L108), [`Canteen.ITA.UnpaidAmounts.remuneration_out`](../../Canteen/ITA/S78/UnpaidAmounts.lean#L121), [`Canteen.ITA.UnpaidAmounts.paid`](../../Canteen/ITA/S78/UnpaidAmounts.lean#L125), [`Canteen.ITA.UnpaidAmounts.split_sum`](../../Canteen/ITA/S78/UnpaidAmounts.lean#L134)
+
+### R215. Deemed year-ends and short years
+
+**Status:** proven · **Citation:** ITA 249(3.1), (4); 256(9); 125(5)(b); ITR 1100(3) · **Uses:** R109, R136
+
+An acquisition of control, or becoming or ceasing to be a CCPC, ends the taxation year immediately before and starts a new one, unless the previous year ended within seven days before and the corporation elects to extend it; control acquired during a day is deemed acquired at its start unless elected otherwise; and in a short year the business limit and capital cost allowance are prorated by days over 365. Proven: the new year always begins on the event's day, a stub the election could absorb is at most seven days, another acquisition of control in those days blocks the election, and the prorated limit never exceeds the full one.
+
+**Lean:** [`Canteen.ITA.DeemedYearEnd.years`](../../Canteen/ITA/S249/DeemedYearEnd.lean#L53), [`Canteen.ITA.DeemedYearEnd.withinSevenDays`](../../Canteen/ITA/S249/DeemedYearEnd.lean#L50), [`Canteen.ITA.DeemedYearEnd.controlTime`](../../Canteen/ITA/S249/DeemedYearEnd.lean#L61), [`Canteen.ITA.DeemedYearEnd.businessLimit`](../../Canteen/ITA/S249/DeemedYearEnd.lean#L65), [`Canteen.ITA.DeemedYearEnd.cca`](../../Canteen/ITA/S249/DeemedYearEnd.lean#L68), [`Canteen.ITA.DeemedYearEnd.new_year_begins`](../../Canteen/ITA/S249/DeemedYearEnd.lean#L79), [`Canteen.ITA.DeemedYearEnd.stub`](../../Canteen/ITA/S249/DeemedYearEnd.lean#L83), [`Canteen.ITA.DeemedYearEnd.stub_short`](../../Canteen/ITA/S249/DeemedYearEnd.lean#L87), [`Canteen.ITA.DeemedYearEnd.blocked`](../../Canteen/ITA/S249/DeemedYearEnd.lean#L92), [`Canteen.ITA.DeemedYearEnd.business_limit_le`](../../Canteen/ITA/S249/DeemedYearEnd.lean#L99), [`Canteen.ITA.DeemedYearEnd.start_of_day`](../../Canteen/ITA/S249/DeemedYearEnd.lean#L105)
 
 ### R70. A corporation's year, to taxable income and tax
 

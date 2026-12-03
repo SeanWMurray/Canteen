@@ -228,8 +228,9 @@ flowchart BT
   v219["125(7) specified investment business and active business"]:::prov
   v220["90(6)-(15) upstream loans"]:::prov
   v221["78 unpaid amounts"]:::prov
-  v222["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v223["50(2) bad personal-use debts"]:::prov
+  v222["249(3.1), (4) deemed year-ends; short years"]:::prov
+  v223["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v224["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -349,13 +350,13 @@ flowchart BT
   v184 --> v189
   v81 --> v204
   v81 --> v205
-  v19 --> v222
-  v20 --> v222
-  v32 --> v222
-  v80 --> v222
-  v71 --> v222
-  v81 --> v222
-  v73 --> v222
-  v35 --> v222
+  v19 --> v223
+  v20 --> v223
+  v32 --> v223
+  v80 --> v223
+  v71 --> v223
+  v81 --> v223
+  v73 --> v223
+  v35 --> v223
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

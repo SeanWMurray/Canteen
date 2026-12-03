@@ -213,6 +213,7 @@ import Canteen.ITA.S13.LeasingPropertyCca
 import Canteen.ITA.S125.BusinessCharacter
 import Canteen.ITA.S90.UpstreamLoans
 import Canteen.ITA.S78.UnpaidAmounts
+import Canteen.ITA.S249.DeemedYearEnd
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2437,6 +2438,17 @@ def blueprint : Blueprint where
             "left to 78(4), an expense paid in time has no effect, and 78(4)'s two parts add up to the remuneration."
           lean := [``UnpaidAmounts.Expense.outcome, ``UnpaidAmounts.remunerationSplit, ``UnpaidAmounts.inclusion_le,
             ``UnpaidAmounts.late_le_none, ``UnpaidAmounts.remuneration_out, ``UnpaidAmounts.paid, ``UnpaidAmounts.split_sum] },
+        { id := "R215", kind := .law, title := "Deemed year-ends and short years", citation := "ITA 249(3.1), (4); 256(9); 125(5)(b); ITR 1100(3)"
+          statement := "An acquisition of control, or becoming or ceasing to be a CCPC, ends the taxation year immediately " ++
+            "before and starts a new one, unless the previous year ended within seven days before and the corporation elects " ++
+            "to extend it; control acquired during a day is deemed acquired at its start unless elected otherwise; and in a " ++
+            "short year the business limit and capital cost allowance are prorated by days over 365. Proven: the new year " ++
+            "always begins on the event's day, a stub the election could absorb is at most seven days, another acquisition of " ++
+            "control in those days blocks the election, and the prorated limit never exceeds the full one."
+          lean := [``DeemedYearEnd.years, ``DeemedYearEnd.withinSevenDays, ``DeemedYearEnd.controlTime,
+            ``DeemedYearEnd.businessLimit, ``DeemedYearEnd.cca, ``DeemedYearEnd.new_year_begins, ``DeemedYearEnd.stub,
+            ``DeemedYearEnd.stub_short, ``DeemedYearEnd.blocked, ``DeemedYearEnd.business_limit_le,
+            ``DeemedYearEnd.start_of_day], uses := ["R109", "R136"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
