@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 265 statements:** 246 proven, 16 encoded, 3 not formalized.
+**Status of the 266 statements:** 247 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -265,16 +265,17 @@ graph TD
   n252["R223 · Reporting in a functional currency"]:::proven
   n253["R224 · A limited partner's resource expenses"]:::proven
   n254["R225 · Foreign exchange gains and losses"]:::proven
-  n255["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n256["R87 · The student loan interest credit"]:::proven
-  n257["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n258["R35 · An individual's year, to taxable income and tax"]:::proven
-  n259["R48 · The minimum tax"]:::proven
-  n260["R11 · The principal residence exemption"]:::proven
-  n261["R2 · Cost of the substituted property"]:::proven
-  n262["N1 · Inputs decided by other provisions"]:::notFormalized
-  n263["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n264["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n255["R226 · The base erosion rules for foreign affiliates"]:::proven
+  n256["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n257["R87 · The student loan interest credit"]:::proven
+  n258["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n259["R35 · An individual's year, to taxable income and tax"]:::proven
+  n260["R48 · The minimum tax"]:::proven
+  n261["R11 · The principal residence exemption"]:::proven
+  n262["R2 · Cost of the substituted property"]:::proven
+  n263["N1 · Inputs decided by other provisions"]:::notFormalized
+  n264["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n265["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -506,59 +507,61 @@ graph TD
   n202 --> n250
   n130 --> n253
   n198 --> n253
-  n44 --> n255
-  n45 --> n255
-  n57 --> n255
-  n60 --> n255
-  n77 --> n255
-  n78 --> n255
-  n80 --> n255
-  n101 --> n255
-  n102 --> n255
-  n103 --> n255
-  n44 --> n258
-  n45 --> n258
-  n53 --> n258
-  n55 --> n258
-  n56 --> n258
-  n58 --> n258
-  n73 --> n258
-  n74 --> n258
-  n75 --> n258
-  n76 --> n258
-  n81 --> n258
-  n82 --> n258
-  n83 --> n258
-  n84 --> n258
-  n85 --> n258
-  n87 --> n258
-  n88 --> n258
-  n89 --> n258
-  n90 --> n258
-  n91 --> n258
-  n92 --> n258
-  n93 --> n258
-  n94 --> n258
-  n97 --> n258
-  n100 --> n258
-  n256 --> n258
-  n257 --> n258
+  n202 --> n255
+  n212 --> n255
+  n44 --> n256
+  n45 --> n256
+  n57 --> n256
+  n60 --> n256
+  n77 --> n256
+  n78 --> n256
+  n80 --> n256
+  n101 --> n256
+  n102 --> n256
+  n103 --> n256
+  n44 --> n259
+  n45 --> n259
+  n53 --> n259
+  n55 --> n259
+  n56 --> n259
+  n58 --> n259
+  n73 --> n259
+  n74 --> n259
+  n75 --> n259
+  n76 --> n259
+  n81 --> n259
+  n82 --> n259
+  n83 --> n259
+  n84 --> n259
+  n85 --> n259
+  n87 --> n259
+  n88 --> n259
+  n89 --> n259
+  n90 --> n259
+  n91 --> n259
+  n92 --> n259
+  n93 --> n259
+  n94 --> n259
+  n97 --> n259
+  n100 --> n259
+  n257 --> n259
   n258 --> n259
-  n44 --> n260
-  n50 --> n260
-  n11 --> n261
-  n1 --> n262
-  n5 --> n262
-  n6 --> n262
-  n8 --> n262
-  n37 --> n262
-  n261 --> n262
-  n38 --> n262
-  n30 --> n263
-  n32 --> n264
-  n34 --> n264
-  n39 --> n264
-  n42 --> n264
+  n259 --> n260
+  n44 --> n261
+  n50 --> n261
+  n11 --> n262
+  n1 --> n263
+  n5 --> n263
+  n6 --> n263
+  n8 --> n263
+  n37 --> n263
+  n262 --> n263
+  n38 --> n263
+  n30 --> n264
+  n32 --> n265
+  n34 --> n265
+  n39 --> n265
+  n42 --> n265
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -830,16 +833,17 @@ graph TD
   n252["R223"]:::proven
   n253["R224"]:::proven
   n254["R225"]:::proven
-  n255["R70"]:::proven
-  n256["R87"]:::proven
-  n257["R94"]:::proven
-  n258["R35"]:::proven
-  n259["R48"]:::proven
-  n260["R11"]:::proven
-  n261["R2"]:::proven
-  n262["N1"]:::notFormalized
-  n263["N2"]:::notFormalized
-  n264["N4"]:::notFormalized
+  n255["R226"]:::proven
+  n256["R70"]:::proven
+  n257["R87"]:::proven
+  n258["R94"]:::proven
+  n259["R35"]:::proven
+  n260["R48"]:::proven
+  n261["R11"]:::proven
+  n262["R2"]:::proven
+  n263["N1"]:::notFormalized
+  n264["N2"]:::notFormalized
+  n265["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1151,68 +1155,70 @@ graph TD
   n202 -.-> n250
   n130 -.-> n253
   n198 -.-> n253
-  n44 --> n255
-  n57 --> n255
-  n45 --> n255
-  n101 --> n255
-  n102 --> n255
-  n103 --> n255
-  n78 --> n255
-  n77 --> n255
-  n80 --> n255
-  n60 -.-> n255
-  n93 --> n258
-  n55 --> n258
-  n94 --> n258
-  n81 --> n258
-  n91 --> n258
-  n84 --> n258
-  n58 --> n258
-  n87 --> n258
-  n97 --> n258
-  n257 --> n258
-  n44 --> n258
-  n73 --> n258
-  n56 --> n258
-  n100 --> n258
-  n92 --> n258
-  n85 --> n258
-  n53 --> n258
-  n45 --> n258
-  n89 --> n258
-  n90 --> n258
-  n256 --> n258
-  n82 --> n258
-  n74 --> n258
-  n83 --> n258
-  n76 --> n258
-  n75 --> n258
-  n88 -.-> n258
+  n202 -.-> n255
+  n212 -.-> n255
+  n44 --> n256
+  n57 --> n256
+  n45 --> n256
+  n101 --> n256
+  n102 --> n256
+  n103 --> n256
+  n78 --> n256
+  n77 --> n256
+  n80 --> n256
+  n60 -.-> n256
+  n93 --> n259
   n55 --> n259
-  n258 --> n259
+  n94 --> n259
   n81 --> n259
   n91 --> n259
   n84 --> n259
   n58 --> n259
   n87 --> n259
+  n97 --> n259
+  n258 --> n259
+  n44 --> n259
   n73 --> n259
-  n45 --> n259
+  n56 --> n259
   n100 --> n259
-  n44 -.-> n260
-  n50 -.-> n260
-  n11 -.-> n261
-  n1 -.-> n262
-  n5 -.-> n262
-  n6 -.-> n262
-  n8 -.-> n262
-  n37 -.-> n262
-  n261 -.-> n262
-  n38 -.-> n262
-  n30 -.-> n263
-  n32 -.-> n264
-  n34 -.-> n264
-  n39 -.-> n264
-  n42 -.-> n264
+  n92 --> n259
+  n85 --> n259
+  n53 --> n259
+  n45 --> n259
+  n89 --> n259
+  n90 --> n259
+  n257 --> n259
+  n82 --> n259
+  n74 --> n259
+  n83 --> n259
+  n76 --> n259
+  n75 --> n259
+  n88 -.-> n259
+  n55 --> n260
+  n259 --> n260
+  n81 --> n260
+  n91 --> n260
+  n84 --> n260
+  n58 --> n260
+  n87 --> n260
+  n73 --> n260
+  n45 --> n260
+  n100 --> n260
+  n44 -.-> n261
+  n50 -.-> n261
+  n11 -.-> n262
+  n1 -.-> n263
+  n5 -.-> n263
+  n6 -.-> n263
+  n8 -.-> n263
+  n37 -.-> n263
+  n262 -.-> n263
+  n38 -.-> n263
+  n30 -.-> n264
+  n32 -.-> n265
+  n34 -.-> n265
+  n39 -.-> n265
+  n42 -.-> n265
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3271,6 +3277,14 @@ A limited partner's shares of the partnership's resource expenses for a fiscal p
 A currency gain or loss not on income account is a capital gain or loss from disposing of foreign currency (an individual nets them, ignoring the first $200); a foreign currency debt taken over by a non-arm's length holder to avoid that is deemed settled for what the holder paid; and after 111(12) realizes a loss or gain on such a debt at an acquisition of control, a later one is adjusted by it. Proven: never both an individual gain and loss, a net within $200 is ignored, repayment at the original rate gives nothing, the adjustment without history changes nothing, and a debt is never parked without an avoidance purpose.
 
 **Lean:** [`Canteen.ITA.ForeignExchange.toCanadian`](../../Canteen/ITA/S39/ForeignExchange.lean#L29), [`Canteen.ITA.ForeignExchange.debtGain`](../../Canteen/ITA/S39/ForeignExchange.lean#L32), [`Canteen.ITA.ForeignExchange.capital`](../../Canteen/ITA/S39/ForeignExchange.lean#L37), [`Canteen.ITA.ForeignExchange.individualNet`](../../Canteen/ITA/S39/ForeignExchange.lean#L40), [`Canteen.ITA.ForeignExchange.parked`](../../Canteen/ITA/S39/ForeignExchange.lean#L44), [`Canteen.ITA.ForeignExchange.parkingGain`](../../Canteen/ITA/S39/ForeignExchange.lean#L48), [`Canteen.ITA.ForeignExchange.adjusted`](../../Canteen/ITA/S39/ForeignExchange.lean#L53), [`Canteen.ITA.ForeignExchange.not_both`](../../Canteen/ITA/S39/ForeignExchange.lean#L68), [`Canteen.ITA.ForeignExchange.within_200`](../../Canteen/ITA/S39/ForeignExchange.lean#L70), [`Canteen.ITA.ForeignExchange.same_rate`](../../Canteen/ITA/S39/ForeignExchange.lean#L74), [`Canteen.ITA.ForeignExchange.no_history`](../../Canteen/ITA/S39/ForeignExchange.lean#L77), [`Canteen.ITA.ForeignExchange.no_purpose`](../../Canteen/ITA/S39/ForeignExchange.lean#L80)
+
+### R226. The base erosion rules for foreign affiliates
+
+**Status:** proven · **Citation:** ITA 95(2)(a.1)-(a.4), (b) · **Uses:** R173, R183
+
+A foreign affiliate's income from selling property whose cost is relevant to a Canadian business (not made or located in its own country), from insuring Canadian risks, from Canadian debts and leases, and from services deductible in Canada or performed by Canadians, is income from a business other than an active business, unless (for sales, insurance and debts) more than 90% of the revenue is from arm's length (foreign) persons. Proven: never more than the sales or services income is caught, and goods made in the affiliate's own country never are.
+
+**Lean:** [`Canteen.ITA.BaseErosion.Sale.tainted`](../../Canteen/ITA/S95/BaseErosion.lean#L46), [`Canteen.ITA.BaseErosion.salesExcepted`](../../Canteen/ITA/S95/BaseErosion.lean#L48), [`Canteen.ITA.BaseErosion.salesIncluded`](../../Canteen/ITA/S95/BaseErosion.lean#L55), [`Canteen.ITA.BaseErosion.insuranceIncluded`](../../Canteen/ITA/S95/BaseErosion.lean#L61), [`Canteen.ITA.BaseErosion.debtIncluded`](../../Canteen/ITA/S95/BaseErosion.lean#L68), [`Canteen.ITA.BaseErosion.partnershipDebtIncluded`](../../Canteen/ITA/S95/BaseErosion.lean#L73), [`Canteen.ITA.BaseErosion.servicesIncluded`](../../Canteen/ITA/S95/BaseErosion.lean#L87), [`Canteen.ITA.BaseErosion.sales_le`](../../Canteen/ITA/S95/BaseErosion.lean#L108), [`Canteen.ITA.BaseErosion.local_goods`](../../Canteen/ITA/S95/BaseErosion.lean#L114), [`Canteen.ITA.BaseErosion.services_le`](../../Canteen/ITA/S95/BaseErosion.lean#L121)
 
 ### R70. A corporation's year, to taxable income and tax
 

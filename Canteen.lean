@@ -253,6 +253,7 @@ import Canteen.ITA.S227.SourceDeductions
 import Canteen.ITA.S261.FunctionalCurrency
 import Canteen.ITA.S66.LimitedPartnerResource
 import Canteen.ITA.S39.ForeignExchange
+import Canteen.ITA.S95.BaseErosion
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -551,3 +552,4 @@ import Canteen.Tests.SourceDeductions
 import Canteen.Tests.FunctionalCurrency
 import Canteen.Tests.LimitedPartnerResource
 import Canteen.Tests.ForeignExchange
+import Canteen.Tests.BaseErosion

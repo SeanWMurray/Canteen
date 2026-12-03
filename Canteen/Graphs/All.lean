@@ -211,6 +211,7 @@ import Canteen.ITA.S227.SourceDeductions
 import Canteen.ITA.S261.FunctionalCurrency
 import Canteen.ITA.S66.LimitedPartnerResource
 import Canteen.ITA.S39.ForeignExchange
+import Canteen.ITA.S95.BaseErosion
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -537,6 +538,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S261.FunctionalCurrency, "261 functional currency reporting"),
    (`Canteen.ITA.S66.LimitedPartnerResource, "66.8 limited partners' resource expenses"),
    (`Canteen.ITA.S39.ForeignExchange, "39(2), 40(10), (11) foreign exchange"),
+   (`Canteen.ITA.S95.BaseErosion, "95(2)(a.1)-(a.4), (b) base erosion"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

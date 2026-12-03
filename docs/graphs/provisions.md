@@ -239,8 +239,9 @@ flowchart BT
   v230["261 functional currency reporting"]:::prov
   v231["66.8 limited partners' resource expenses"]:::prov
   v232["39(2), 40(10), (11) foreign exchange"]:::prov
-  v233["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v234["50(2) bad personal-use debts"]:::prov
+  v233["95(2)(a.1)-(a.4), (b) base erosion"]:::prov
+  v234["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v235["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -360,13 +361,13 @@ flowchart BT
   v184 --> v189
   v81 --> v204
   v81 --> v205
-  v19 --> v233
-  v20 --> v233
-  v32 --> v233
-  v80 --> v233
-  v71 --> v233
-  v81 --> v233
-  v73 --> v233
-  v35 --> v233
+  v19 --> v234
+  v20 --> v234
+  v32 --> v234
+  v80 --> v234
+  v71 --> v234
+  v81 --> v234
+  v73 --> v234
+  v35 --> v234
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

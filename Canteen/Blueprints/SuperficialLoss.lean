@@ -224,6 +224,7 @@ import Canteen.ITA.S227.SourceDeductions
 import Canteen.ITA.S261.FunctionalCurrency
 import Canteen.ITA.S66.LimitedPartnerResource
 import Canteen.ITA.S39.ForeignExchange
+import Canteen.ITA.S95.BaseErosion
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2582,6 +2583,17 @@ def blueprint : Blueprint where
             ``ForeignExchange.individualNet, ``ForeignExchange.parked, ``ForeignExchange.parkingGain, ``ForeignExchange.adjusted,
             ``ForeignExchange.not_both, ``ForeignExchange.within_200, ``ForeignExchange.same_rate, ``ForeignExchange.no_history,
             ``ForeignExchange.no_purpose] },
+        { id := "R226", kind := .law, title := "The base erosion rules for foreign affiliates", citation := "ITA 95(2)(a.1)-(a.4), (b)"
+          statement := "A foreign affiliate's income from selling property whose cost is relevant to a Canadian business (not " ++
+            "made or located in its own country), from insuring Canadian risks, from Canadian debts and leases, and from " ++
+            "services deductible in Canada or performed by Canadians, is income from a business other than an active " ++
+            "business, unless (for sales, insurance and debts) more than 90% of the revenue is from arm's length (foreign) " ++
+            "persons. Proven: never more than the sales or services income is caught, and goods made in the affiliate's own " ++
+            "country never are."
+          lean := [``BaseErosion.Sale.tainted, ``BaseErosion.salesExcepted, ``BaseErosion.salesIncluded,
+            ``BaseErosion.insuranceIncluded, ``BaseErosion.debtIncluded, ``BaseErosion.partnershipDebtIncluded,
+            ``BaseErosion.servicesIncluded, ``BaseErosion.sales_le, ``BaseErosion.local_goods, ``BaseErosion.services_le],
+          uses := ["R173", "R183"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

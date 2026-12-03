@@ -222,6 +222,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S261/FunctionalCurrency.lean`: 261(1) to (9), reporting in a functional currency
 - `S66/LimitedPartnerResource.lean`: section 66.8, a limited partner's resource expenses
 - `S39/ForeignExchange.lean`: 39(1.1), (2) and (2.01) to (2.03), foreign exchange gains and losses; 40(10) and (11)
+- `S95/BaseErosion.lean`: 95(2)(a.1) to (a.4) and (b), the base erosion rules
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
