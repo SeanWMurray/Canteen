@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 278 statements:** 259 proven, 16 encoded, 3 not formalized.
+**Status of the 279 statements:** 260 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -278,16 +278,17 @@ graph TD
   n265["R236 · Which capital cost allowance class a property joins"]:::proven
   n266["R237 · Recapture of SR&ED investment tax credits"]:::proven
   n267["R238 · Computing a foreign affiliate's gains, and in what currency"]:::proven
-  n268["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n269["R87 · The student loan interest credit"]:::proven
-  n270["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n271["R35 · An individual's year, to taxable income and tax"]:::proven
-  n272["R48 · The minimum tax"]:::proven
-  n273["R11 · The principal residence exemption"]:::proven
-  n274["R2 · Cost of the substituted property"]:::proven
-  n275["N1 · Inputs decided by other provisions"]:::notFormalized
-  n276["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n277["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n268["R239 · The Canada Carbon Rebate for Small Businesses"]:::proven
+  n269["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n270["R87 · The student loan interest credit"]:::proven
+  n271["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n272["R35 · An individual's year, to taxable income and tax"]:::proven
+  n273["R48 · The minimum tax"]:::proven
+  n274["R11 · The principal residence exemption"]:::proven
+  n275["R2 · Cost of the substituted property"]:::proven
+  n276["N1 · Inputs decided by other provisions"]:::notFormalized
+  n277["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n278["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -533,59 +534,59 @@ graph TD
   n262 --> n266
   n202 --> n267
   n254 --> n267
-  n44 --> n268
-  n45 --> n268
-  n57 --> n268
-  n60 --> n268
-  n77 --> n268
-  n78 --> n268
-  n80 --> n268
-  n101 --> n268
-  n102 --> n268
-  n103 --> n268
-  n44 --> n271
-  n45 --> n271
-  n53 --> n271
-  n55 --> n271
-  n56 --> n271
-  n58 --> n271
-  n73 --> n271
-  n74 --> n271
-  n75 --> n271
-  n76 --> n271
-  n81 --> n271
-  n82 --> n271
-  n83 --> n271
-  n84 --> n271
-  n85 --> n271
-  n87 --> n271
-  n88 --> n271
-  n89 --> n271
-  n90 --> n271
-  n91 --> n271
-  n92 --> n271
-  n93 --> n271
-  n94 --> n271
-  n97 --> n271
-  n100 --> n271
-  n269 --> n271
-  n270 --> n271
+  n44 --> n269
+  n45 --> n269
+  n57 --> n269
+  n60 --> n269
+  n77 --> n269
+  n78 --> n269
+  n80 --> n269
+  n101 --> n269
+  n102 --> n269
+  n103 --> n269
+  n44 --> n272
+  n45 --> n272
+  n53 --> n272
+  n55 --> n272
+  n56 --> n272
+  n58 --> n272
+  n73 --> n272
+  n74 --> n272
+  n75 --> n272
+  n76 --> n272
+  n81 --> n272
+  n82 --> n272
+  n83 --> n272
+  n84 --> n272
+  n85 --> n272
+  n87 --> n272
+  n88 --> n272
+  n89 --> n272
+  n90 --> n272
+  n91 --> n272
+  n92 --> n272
+  n93 --> n272
+  n94 --> n272
+  n97 --> n272
+  n100 --> n272
+  n270 --> n272
   n271 --> n272
-  n44 --> n273
-  n50 --> n273
-  n11 --> n274
-  n1 --> n275
-  n5 --> n275
-  n6 --> n275
-  n8 --> n275
-  n37 --> n275
-  n274 --> n275
-  n38 --> n275
-  n30 --> n276
-  n32 --> n277
-  n34 --> n277
-  n39 --> n277
-  n42 --> n277
+  n272 --> n273
+  n44 --> n274
+  n50 --> n274
+  n11 --> n275
+  n1 --> n276
+  n5 --> n276
+  n6 --> n276
+  n8 --> n276
+  n37 --> n276
+  n275 --> n276
+  n38 --> n276
+  n30 --> n277
+  n32 --> n278
+  n34 --> n278
+  n39 --> n278
+  n42 --> n278
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -870,16 +871,17 @@ graph TD
   n265["R236"]:::proven
   n266["R237"]:::proven
   n267["R238"]:::proven
-  n268["R70"]:::proven
-  n269["R87"]:::proven
-  n270["R94"]:::proven
-  n271["R35"]:::proven
-  n272["R48"]:::proven
-  n273["R11"]:::proven
-  n274["R2"]:::proven
-  n275["N1"]:::notFormalized
-  n276["N2"]:::notFormalized
-  n277["N4"]:::notFormalized
+  n268["R239"]:::proven
+  n269["R70"]:::proven
+  n270["R87"]:::proven
+  n271["R94"]:::proven
+  n272["R35"]:::proven
+  n273["R48"]:::proven
+  n274["R11"]:::proven
+  n275["R2"]:::proven
+  n276["N1"]:::notFormalized
+  n277["N2"]:::notFormalized
+  n278["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1205,68 +1207,68 @@ graph TD
   n262 -.-> n266
   n202 -.-> n267
   n254 -.-> n267
-  n44 --> n268
-  n57 --> n268
-  n45 --> n268
-  n101 --> n268
-  n102 --> n268
-  n103 --> n268
-  n78 --> n268
-  n77 --> n268
-  n80 --> n268
-  n60 -.-> n268
-  n93 --> n271
-  n55 --> n271
-  n94 --> n271
-  n81 --> n271
-  n91 --> n271
-  n84 --> n271
-  n58 --> n271
-  n87 --> n271
-  n97 --> n271
-  n270 --> n271
-  n44 --> n271
-  n73 --> n271
-  n56 --> n271
-  n100 --> n271
-  n92 --> n271
-  n85 --> n271
-  n53 --> n271
-  n45 --> n271
-  n89 --> n271
-  n90 --> n271
-  n269 --> n271
-  n82 --> n271
-  n74 --> n271
-  n83 --> n271
-  n76 --> n271
-  n75 --> n271
-  n88 -.-> n271
+  n44 --> n269
+  n57 --> n269
+  n45 --> n269
+  n101 --> n269
+  n102 --> n269
+  n103 --> n269
+  n78 --> n269
+  n77 --> n269
+  n80 --> n269
+  n60 -.-> n269
+  n93 --> n272
   n55 --> n272
-  n271 --> n272
+  n94 --> n272
   n81 --> n272
   n91 --> n272
   n84 --> n272
   n58 --> n272
   n87 --> n272
+  n97 --> n272
+  n271 --> n272
+  n44 --> n272
   n73 --> n272
-  n45 --> n272
+  n56 --> n272
   n100 --> n272
-  n44 -.-> n273
-  n50 -.-> n273
-  n11 -.-> n274
-  n1 -.-> n275
-  n5 -.-> n275
-  n6 -.-> n275
-  n8 -.-> n275
-  n37 -.-> n275
-  n274 -.-> n275
-  n38 -.-> n275
-  n30 -.-> n276
-  n32 -.-> n277
-  n34 -.-> n277
-  n39 -.-> n277
-  n42 -.-> n277
+  n92 --> n272
+  n85 --> n272
+  n53 --> n272
+  n45 --> n272
+  n89 --> n272
+  n90 --> n272
+  n270 --> n272
+  n82 --> n272
+  n74 --> n272
+  n83 --> n272
+  n76 --> n272
+  n75 --> n272
+  n88 -.-> n272
+  n55 --> n273
+  n272 --> n273
+  n81 --> n273
+  n91 --> n273
+  n84 --> n273
+  n58 --> n273
+  n87 --> n273
+  n73 --> n273
+  n45 --> n273
+  n100 --> n273
+  n44 -.-> n274
+  n50 -.-> n274
+  n11 -.-> n275
+  n1 -.-> n276
+  n5 -.-> n276
+  n6 -.-> n276
+  n8 -.-> n276
+  n37 -.-> n276
+  n275 -.-> n276
+  n38 -.-> n276
+  n30 -.-> n277
+  n32 -.-> n278
+  n34 -.-> n278
+  n39 -.-> n278
+  n42 -.-> n278
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3429,6 +3431,14 @@ Property whose cost earned an SR&ED investment tax credit, converted to commerci
 A foreign affiliate computes its capital gains and property income as if resident in Canada, without what accrued before any specified person held the property. Gains on excluded property and active business income are computed in its calculating currency (an excluded property gain converted at the disposition date for foreign accrual property income); everything else in Canadian dollars, so currency movements on cost are gains. Currency gains on debt used for excluded property or an active business (or refinancing or hedging it) are excluded property gains, not foreign accrual property income. Proven: at a rate of one the measures agree; a pure currency movement is a Canadian-dollar gain and not a calculating-currency one; the (f.1) gain never exceeds the gain; active business debt gives no foreign accrual property income.
 
 **Lean:** [`Canteen.ITA.AffiliateGainCurrency.Item.currency`](../../Canteen/ITA/S95/AffiliateGainCurrency.lean#L47), [`Canteen.ITA.AffiliateGainCurrency.convert`](../../Canteen/ITA/S95/AffiliateGainCurrency.lean#L54), [`Canteen.ITA.AffiliateGainCurrency.canadianGain`](../../Canteen/ITA/S95/AffiliateGainCurrency.lean#L57), [`Canteen.ITA.AffiliateGainCurrency.calculatingGain`](../../Canteen/ITA/S95/AffiliateGainCurrency.lean#L62), [`Canteen.ITA.AffiliateGainCurrency.specifiedAccrual`](../../Canteen/ITA/S95/AffiliateGainCurrency.lean#L65), [`Canteen.ITA.AffiliateGainCurrency.qualifyingDebt`](../../Canteen/ITA/S95/AffiliateGainCurrency.lean#L70), [`Canteen.ITA.AffiliateGainCurrency.fapiFromDebt`](../../Canteen/ITA/S95/AffiliateGainCurrency.lean#L74), [`Canteen.ITA.AffiliateGainCurrency.same_rate`](../../Canteen/ITA/S95/AffiliateGainCurrency.lean#L85), [`Canteen.ITA.AffiliateGainCurrency.currency_gain`](../../Canteen/ITA/S95/AffiliateGainCurrency.lean#L89), [`Canteen.ITA.AffiliateGainCurrency.accrual_le`](../../Canteen/ITA/S95/AffiliateGainCurrency.lean#L94), [`Canteen.ITA.AffiliateGainCurrency.active_debt`](../../Canteen/ITA/S95/AffiliateGainCurrency.lean#L101)
+
+### R239. The Canada Carbon Rebate for Small Businesses
+
+**Status:** proven · **Citation:** ITA 127.421
+
+A corporation that was a CCPC throughout its year and filed in time is deemed to have paid, for each designated province and calendar year, the Minister's amount per employee times its employees there, unless it employed more than 499 people in Canada that year. Proven: nothing for a non-CCPC, a large employer's year, or a late return.
+
+**Lean:** [`Canteen.ITA.CarbonRebate.CalendarYear.rebate`](../../Canteen/ITA/S127/CarbonRebate.lean#L35), [`Canteen.ITA.CarbonRebate.deemedPaid`](../../Canteen/ITA/S127/CarbonRebate.lean#L40), [`Canteen.ITA.CarbonRebate.not_ccpc`](../../Canteen/ITA/S127/CarbonRebate.lean#L54), [`Canteen.ITA.CarbonRebate.large_employer`](../../Canteen/ITA/S127/CarbonRebate.lean#L62), [`Canteen.ITA.CarbonRebate.late`](../../Canteen/ITA/S127/CarbonRebate.lean#L66)
 
 ### R70. A corporation's year, to taxable income and tax
 

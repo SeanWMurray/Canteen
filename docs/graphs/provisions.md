@@ -252,8 +252,9 @@ flowchart BT
   v243["ITR 1101(1), 1102(14) class rules"]:::prov
   v244["127(27)-(35) SR&ED credit recapture"]:::prov
   v245["95(2)(f)-(i) affiliate gains and currency"]:::prov
-  v246["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v247["50(2) bad personal-use debts"]:::prov
+  v246["127.421 carbon rebate"]:::prov
+  v247["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v248["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -373,13 +374,13 @@ flowchart BT
   v184 --> v189
   v81 --> v204
   v81 --> v205
-  v19 --> v246
-  v20 --> v246
-  v32 --> v246
-  v80 --> v246
-  v71 --> v246
-  v81 --> v246
-  v73 --> v246
-  v35 --> v246
+  v19 --> v247
+  v20 --> v247
+  v32 --> v247
+  v80 --> v247
+  v71 --> v247
+  v81 --> v247
+  v73 --> v247
+  v35 --> v247
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

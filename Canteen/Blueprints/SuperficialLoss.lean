@@ -237,6 +237,7 @@ import Canteen.ITA.S137.CreditUnions
 import Canteen.ITA.S13.ClassRules
 import Canteen.ITA.S127.ResearchCreditRecapture
 import Canteen.ITA.S95.AffiliateGainCurrency
+import Canteen.ITA.S127.CarbonRebate
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -2778,6 +2779,13 @@ def blueprint : Blueprint where
             ``AffiliateGainCurrency.same_rate, ``AffiliateGainCurrency.currency_gain, ``AffiliateGainCurrency.accrual_le,
             ``AffiliateGainCurrency.active_debt],
           uses := ["R173", "R225"] },
+        { id := "R239", kind := .law, title := "The Canada Carbon Rebate for Small Businesses", citation := "ITA 127.421"
+          statement := "A corporation that was a CCPC throughout its year and filed in time is deemed to have paid, for each " ++
+            "designated province and calendar year, the Minister's amount per employee times its employees there, unless it " ++
+            "employed more than 499 people in Canada that year. Proven: nothing for a non-CCPC, a large employer's year, or " ++
+            "a late return."
+          lean := [``CarbonRebate.CalendarYear.rebate, ``CarbonRebate.deemedPaid, ``CarbonRebate.not_ccpc, ``CarbonRebate.large_employer, ``CarbonRebate.late],
+          uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
