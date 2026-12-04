@@ -361,6 +361,7 @@ Canteen/
     S95/FapiInstitutions.lean     95(2.1)-(3.2): FAPI financial institution rules
     S13/CcaAcquisitions.lean      13(3)-(43): deemed acquisitions and the class 14.1 transition
     S127/PartnershipCredits.lean  127(7)-(12.3): investment tax credits through trusts and partnerships
+    S127/ResearchTransfers.lean   127(10.4)-(25): SR&ED group limits and expenditure transfers
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

@@ -292,6 +292,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S95/FapiInstitutions.lean`: 95(2.1), (2.11), (2.3) to (2.5) and (3) to (3.2), the financial institution exceptions, base erosion details and eligible bank affiliate election
 - `S13/CcaAcquisitions.lean`: 13(3), (4.2), (4.3), (6), (7.3), (7.41) to (7.6), (8), (9), (25), (33) and (40) to (43), deemed acquisitions, fixed-place franchises and the class 14.1 transition
 - `S127/PartnershipCredits.lean`: 127(7), (8) to (8.5) and (12) to (12.3), investment tax credits through trusts and partnerships and the limited partner cap
+- `S127/ResearchTransfers.lean`: 127(10.4), (10.5), (10.61) to (10.64), (13) to (17), (21), (22), (24) and (25), SR&ED group expenditure limits, transfers of qualified expenditures and anti-avoidance
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

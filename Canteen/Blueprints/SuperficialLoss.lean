@@ -294,6 +294,7 @@ import Canteen.ITA.S95.AffiliateStatus
 import Canteen.ITA.S95.FapiInstitutions
 import Canteen.ITA.S13.CcaAcquisitions
 import Canteen.ITA.S127.PartnershipCredits
+import Canteen.ITA.S127.ResearchTransfers
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3981,6 +3982,34 @@ def blueprint : Blueprint where
             ``PartnershipCredits.lp_credit_le, ``PartnershipCredits.deduction_not_before,
             ``PartnershipCredits.explain],
           uses := ["R101", "R205", "R237", "R286", "R294"] },
+        { id := "R296", kind := .law, title := "SR&ED expenditure limits across groups, transfers of qualified expenditures, and anti-avoidance", citation := "ITA 127(10.4), (10.5), (10.61)-(10.64), (13)-(17), (21), (22), (24), (25)"
+          statement := "Associated CCPCs and consolidated groups of eligible Canadian public corporations share one expenditure " ++
+            "limit by agreement, or by the Minister's allocation if they do not agree within 30 days of notice; a " ++
+            "public corporation in a group has none otherwise. A second year ending in a calendar year keeps the " ++
+            "first's limit; short years prorate it, short fiscal years' revenue is annualized, and fewer than three " ++
+            "years are averaged over those there are. Non-arm's length taxpayers may transfer the least of the " ++
+            "specified amount, the transferor's pool and the would-be contract payments for the non-arm's length " ++
+            "work, nil if all agreements overcommit the pool, not filed if late, informal or amended, and not " ++
+            "received if the relationship was arranged for it; identified amounts keep their nature. Assistance for " ++
+            "work a non-arm's length person did is that person's assistance; routed payments are not qualified " ++
+            "expenditures, and receipts arranged away from being contract payments are. Proven: prorated limits " ++
+            "within the limit, transfers within the pool and the contract payments, overcommitted, unfiled or " ++
+            "arranged agreements transferring or receiving nothing, receipts within transfers, and deemed assistance " ++
+            "within the performer's expenditures."
+          lean := [``ResearchTransfers.memberLimit, ``ResearchTransfers.ministerValid,
+            ``ResearchTransfers.shortYearDays, ``ResearchTransfers.prorated,
+            ``ResearchTransfers.sameCalendarYear, ``ResearchTransfers.annualized,
+            ``ResearchTransfers.averageRevenue, ``ResearchTransfers.Agreement,
+            ``ResearchTransfers.Agreement.filed, ``ResearchTransfers.Agreement.transferred,
+            ``ResearchTransfers.Agreement.received, ``ResearchTransfers.identificationsValid,
+            ``ResearchTransfers.transferorCurrent, ``ResearchTransfers.deemedAssistance,
+            ``ResearchTransfers.qualifiedExpenditure, ``ResearchTransfers.contractPayment,
+            ``ResearchTransfers.minister_fallback, ``ResearchTransfers.prorated_le,
+            ``ResearchTransfers.transferred_le_pool, ``ResearchTransfers.transferred_le_payments,
+            ``ResearchTransfers.overcommitted, ``ResearchTransfers.unfiled_nothing,
+            ``ResearchTransfers.arranged_nothing, ``ResearchTransfers.received_le,
+            ``ResearchTransfers.assistance_le, ``ResearchTransfers.explain],
+          uses := ["R166", "R240", "R245", "R295"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 335 statements:** 316 proven, 16 encoded, 3 not formalized.
+**Status of the 336 statements:** 317 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -335,16 +335,17 @@ graph TD
   n322["R293 · FAPI financial institution rules, base erosion details and the eligible bank affiliate election"]:::proven
   n323["R294 · Deemed acquisitions, fixed-place franchises, misclassified property and the class 14.1 transition"]:::proven
   n324["R295 · Investment tax credits through trusts and partnerships, and the limited partner cap"]:::proven
-  n325["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n326["R87 · The student loan interest credit"]:::proven
-  n327["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n328["R35 · An individual's year, to taxable income and tax"]:::proven
-  n329["R48 · The minimum tax"]:::proven
-  n330["R11 · The principal residence exemption"]:::proven
-  n331["R2 · Cost of the substituted property"]:::proven
-  n332["N1 · Inputs decided by other provisions"]:::notFormalized
-  n333["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n334["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n325["R296 · SR&ED expenditure limits across groups, transfers of qualified expenditures, and anti-avoidance"]:::proven
+  n326["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n327["R87 · The student loan interest credit"]:::proven
+  n328["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n329["R35 · An individual's year, to taxable income and tax"]:::proven
+  n330["R48 · The minimum tax"]:::proven
+  n331["R11 · The principal residence exemption"]:::proven
+  n332["R2 · Cost of the substituted property"]:::proven
+  n333["N1 · Inputs decided by other provisions"]:::notFormalized
+  n334["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n335["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -707,59 +708,63 @@ graph TD
   n266 --> n324
   n315 --> n324
   n323 --> n324
-  n44 --> n325
-  n45 --> n325
-  n57 --> n325
-  n60 --> n325
-  n77 --> n325
-  n78 --> n325
-  n80 --> n325
-  n101 --> n325
-  n102 --> n325
-  n103 --> n325
-  n44 --> n328
-  n45 --> n328
-  n53 --> n328
-  n55 --> n328
-  n56 --> n328
-  n58 --> n328
-  n73 --> n328
-  n74 --> n328
-  n75 --> n328
-  n76 --> n328
-  n81 --> n328
-  n82 --> n328
-  n83 --> n328
-  n84 --> n328
-  n85 --> n328
-  n87 --> n328
-  n88 --> n328
-  n89 --> n328
-  n90 --> n328
-  n91 --> n328
-  n92 --> n328
-  n93 --> n328
-  n94 --> n328
-  n97 --> n328
-  n100 --> n328
-  n326 --> n328
-  n327 --> n328
+  n195 --> n325
+  n269 --> n325
+  n274 --> n325
+  n324 --> n325
+  n44 --> n326
+  n45 --> n326
+  n57 --> n326
+  n60 --> n326
+  n77 --> n326
+  n78 --> n326
+  n80 --> n326
+  n101 --> n326
+  n102 --> n326
+  n103 --> n326
+  n44 --> n329
+  n45 --> n329
+  n53 --> n329
+  n55 --> n329
+  n56 --> n329
+  n58 --> n329
+  n73 --> n329
+  n74 --> n329
+  n75 --> n329
+  n76 --> n329
+  n81 --> n329
+  n82 --> n329
+  n83 --> n329
+  n84 --> n329
+  n85 --> n329
+  n87 --> n329
+  n88 --> n329
+  n89 --> n329
+  n90 --> n329
+  n91 --> n329
+  n92 --> n329
+  n93 --> n329
+  n94 --> n329
+  n97 --> n329
+  n100 --> n329
+  n327 --> n329
   n328 --> n329
-  n44 --> n330
-  n50 --> n330
-  n11 --> n331
-  n1 --> n332
-  n5 --> n332
-  n6 --> n332
-  n8 --> n332
-  n37 --> n332
-  n331 --> n332
-  n38 --> n332
-  n30 --> n333
-  n32 --> n334
-  n34 --> n334
-  n39 --> n334
-  n42 --> n334
+  n329 --> n330
+  n44 --> n331
+  n50 --> n331
+  n11 --> n332
+  n1 --> n333
+  n5 --> n333
+  n6 --> n333
+  n8 --> n333
+  n37 --> n333
+  n332 --> n333
+  n38 --> n333
+  n30 --> n334
+  n32 --> n335
+  n34 --> n335
+  n39 --> n335
+  n42 --> n335
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1101,16 +1106,17 @@ graph TD
   n322["R293"]:::proven
   n323["R294"]:::proven
   n324["R295"]:::proven
-  n325["R70"]:::proven
-  n326["R87"]:::proven
-  n327["R94"]:::proven
-  n328["R35"]:::proven
-  n329["R48"]:::proven
-  n330["R11"]:::proven
-  n331["R2"]:::proven
-  n332["N1"]:::notFormalized
-  n333["N2"]:::notFormalized
-  n334["N4"]:::notFormalized
+  n325["R296"]:::proven
+  n326["R70"]:::proven
+  n327["R87"]:::proven
+  n328["R94"]:::proven
+  n329["R35"]:::proven
+  n330["R48"]:::proven
+  n331["R11"]:::proven
+  n332["R2"]:::proven
+  n333["N1"]:::notFormalized
+  n334["N2"]:::notFormalized
+  n335["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1553,68 +1559,72 @@ graph TD
   n266 -.-> n324
   n315 -.-> n324
   n323 -.-> n324
-  n44 --> n325
-  n57 --> n325
-  n45 --> n325
-  n101 --> n325
-  n102 --> n325
-  n103 --> n325
-  n78 --> n325
-  n77 --> n325
-  n80 --> n325
-  n60 -.-> n325
-  n93 --> n328
-  n55 --> n328
-  n94 --> n328
-  n81 --> n328
-  n91 --> n328
-  n84 --> n328
-  n58 --> n328
-  n87 --> n328
-  n97 --> n328
-  n327 --> n328
-  n44 --> n328
-  n73 --> n328
-  n56 --> n328
-  n100 --> n328
-  n92 --> n328
-  n85 --> n328
-  n53 --> n328
-  n45 --> n328
-  n89 --> n328
-  n90 --> n328
-  n326 --> n328
-  n82 --> n328
-  n74 --> n328
-  n83 --> n328
-  n76 --> n328
-  n75 --> n328
-  n88 -.-> n328
+  n195 -.-> n325
+  n269 -.-> n325
+  n274 -.-> n325
+  n324 -.-> n325
+  n44 --> n326
+  n57 --> n326
+  n45 --> n326
+  n101 --> n326
+  n102 --> n326
+  n103 --> n326
+  n78 --> n326
+  n77 --> n326
+  n80 --> n326
+  n60 -.-> n326
+  n93 --> n329
   n55 --> n329
-  n328 --> n329
+  n94 --> n329
   n81 --> n329
   n91 --> n329
   n84 --> n329
   n58 --> n329
   n87 --> n329
+  n97 --> n329
+  n328 --> n329
+  n44 --> n329
   n73 --> n329
-  n45 --> n329
+  n56 --> n329
   n100 --> n329
-  n44 -.-> n330
-  n50 -.-> n330
-  n11 -.-> n331
-  n1 -.-> n332
-  n5 -.-> n332
-  n6 -.-> n332
-  n8 -.-> n332
-  n37 -.-> n332
-  n331 -.-> n332
-  n38 -.-> n332
-  n30 -.-> n333
-  n32 -.-> n334
-  n34 -.-> n334
-  n39 -.-> n334
-  n42 -.-> n334
+  n92 --> n329
+  n85 --> n329
+  n53 --> n329
+  n45 --> n329
+  n89 --> n329
+  n90 --> n329
+  n327 --> n329
+  n82 --> n329
+  n74 --> n329
+  n83 --> n329
+  n76 --> n329
+  n75 --> n329
+  n88 -.-> n329
+  n55 --> n330
+  n329 --> n330
+  n81 --> n330
+  n91 --> n330
+  n84 --> n330
+  n58 --> n330
+  n87 --> n330
+  n73 --> n330
+  n45 --> n330
+  n100 --> n330
+  n44 -.-> n331
+  n50 -.-> n331
+  n11 -.-> n332
+  n1 -.-> n333
+  n5 -.-> n333
+  n6 -.-> n333
+  n8 -.-> n333
+  n37 -.-> n333
+  n332 -.-> n333
+  n38 -.-> n333
+  n30 -.-> n334
+  n32 -.-> n335
+  n34 -.-> n335
+  n39 -.-> n335
+  n42 -.-> n335
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4233,6 +4243,14 @@ An individual's off-calendar business computes recapture and terminal loss by fi
 Graduated rate estates designate credits to beneficiaries, deducting them; partnerships compute credits as if persons and members add their shares, specified members without the (a.1) and (e.1)(ii)-(iv) credits. A limited partner's share is capped at the credit on its expenditure base (at-risk amount at entry, contributions and net income, less distributions and earlier spending, limited to its proportion of the spending) and at its at-risk amount less clean economy credits; what is left goes to full-period non-specified members by investment; members may renounce part. Allocated credits are assistance reducing capital cost, current SR&ED pools and exploration pools, and deductions for later property are made in the later year. Proven: valid designations account for all the credits, a member's share within the credits and a specified member's within an ordinary one's, reallocation within what is left, the expenditure base within (a), the limited partner's credit within its at-risk amount and its (8) amount, and the deduction year never before the property's.
 
 **Lean:** [`Canteen.ITA.PartnershipCredits.designationsValid`](../../Canteen/ITA/S127/PartnershipCredits.lean#L37), [`Canteen.ITA.PartnershipCredits.trustAfter`](../../Canteen/ITA/S127/PartnershipCredits.lean#L39), [`Canteen.ITA.PartnershipCredits.Credits`](../../Canteen/ITA/S127/PartnershipCredits.lean#L43), [`Canteen.ITA.PartnershipCredits.Credits.total`](../../Canteen/ITA/S127/PartnershipCredits.lean#L51), [`Canteen.ITA.PartnershipCredits.memberShare`](../../Canteen/ITA/S127/PartnershipCredits.lean#L53), [`Canteen.ITA.PartnershipCredits.unallocated`](../../Canteen/ITA/S127/PartnershipCredits.lean#L57), [`Canteen.ITA.PartnershipCredits.reallocated`](../../Canteen/ITA/S127/PartnershipCredits.lean#L60), [`Canteen.ITA.PartnershipCredits.afterElection`](../../Canteen/ITA/S127/PartnershipCredits.lean#L64), [`Canteen.ITA.PartnershipCredits.LimitedPartner`](../../Canteen/ITA/S127/PartnershipCredits.lean#L69), [`Canteen.ITA.PartnershipCredits.LimitedPartner.paraA`](../../Canteen/ITA/S127/PartnershipCredits.lean#L87), [`Canteen.ITA.PartnershipCredits.LimitedPartner.base`](../../Canteen/ITA/S127/PartnershipCredits.lean#L91), [`Canteen.ITA.PartnershipCredits.LimitedPartner.credit`](../../Canteen/ITA/S127/PartnershipCredits.lean#L97), [`Canteen.ITA.PartnershipCredits.reduced`](../../Canteen/ITA/S127/PartnershipCredits.lean#L106), [`Canteen.ITA.PartnershipCredits.deductionYear`](../../Canteen/ITA/S127/PartnershipCredits.lean#L110), [`Canteen.ITA.PartnershipCredits.designations_total`](../../Canteen/ITA/S127/PartnershipCredits.lean#L117), [`Canteen.ITA.PartnershipCredits.share_le_total`](../../Canteen/ITA/S127/PartnershipCredits.lean#L125), [`Canteen.ITA.PartnershipCredits.specified_le`](../../Canteen/ITA/S127/PartnershipCredits.lean#L132), [`Canteen.ITA.PartnershipCredits.reallocated_le`](../../Canteen/ITA/S127/PartnershipCredits.lean#L137), [`Canteen.ITA.PartnershipCredits.base_le`](../../Canteen/ITA/S127/PartnershipCredits.lean#L143), [`Canteen.ITA.PartnershipCredits.lp_credit_le_at_risk`](../../Canteen/ITA/S127/PartnershipCredits.lean#L145), [`Canteen.ITA.PartnershipCredits.lp_credit_le`](../../Canteen/ITA/S127/PartnershipCredits.lean#L148), [`Canteen.ITA.PartnershipCredits.deduction_not_before`](../../Canteen/ITA/S127/PartnershipCredits.lean#L150), [`Canteen.ITA.PartnershipCredits.explain`](../../Canteen/ITA/S127/PartnershipCredits.lean#L152)
+
+### R296. SR&ED expenditure limits across groups, transfers of qualified expenditures, and anti-avoidance
+
+**Status:** proven · **Citation:** ITA 127(10.4), (10.5), (10.61)-(10.64), (13)-(17), (21), (22), (24), (25) · **Uses:** R166, R240, R245, R295
+
+Associated CCPCs and consolidated groups of eligible Canadian public corporations share one expenditure limit by agreement, or by the Minister's allocation if they do not agree within 30 days of notice; a public corporation in a group has none otherwise. A second year ending in a calendar year keeps the first's limit; short years prorate it, short fiscal years' revenue is annualized, and fewer than three years are averaged over those there are. Non-arm's length taxpayers may transfer the least of the specified amount, the transferor's pool and the would-be contract payments for the non-arm's length work, nil if all agreements overcommit the pool, not filed if late, informal or amended, and not received if the relationship was arranged for it; identified amounts keep their nature. Assistance for work a non-arm's length person did is that person's assistance; routed payments are not qualified expenditures, and receipts arranged away from being contract payments are. Proven: prorated limits within the limit, transfers within the pool and the contract payments, overcommitted, unfiled or arranged agreements transferring or receiving nothing, receipts within transfers, and deemed assistance within the performer's expenditures.
+
+**Lean:** [`Canteen.ITA.ResearchTransfers.memberLimit`](../../Canteen/ITA/S127/ResearchTransfers.lean#L42), [`Canteen.ITA.ResearchTransfers.ministerValid`](../../Canteen/ITA/S127/ResearchTransfers.lean#L49), [`Canteen.ITA.ResearchTransfers.shortYearDays`](../../Canteen/ITA/S127/ResearchTransfers.lean#L52), [`Canteen.ITA.ResearchTransfers.prorated`](../../Canteen/ITA/S127/ResearchTransfers.lean#L55), [`Canteen.ITA.ResearchTransfers.sameCalendarYear`](../../Canteen/ITA/S127/ResearchTransfers.lean#L58), [`Canteen.ITA.ResearchTransfers.annualized`](../../Canteen/ITA/S127/ResearchTransfers.lean#L62), [`Canteen.ITA.ResearchTransfers.averageRevenue`](../../Canteen/ITA/S127/ResearchTransfers.lean#L66), [`Canteen.ITA.ResearchTransfers.Agreement`](../../Canteen/ITA/S127/ResearchTransfers.lean#L73), [`Canteen.ITA.ResearchTransfers.Agreement.filed`](../../Canteen/ITA/S127/ResearchTransfers.lean#L90), [`Canteen.ITA.ResearchTransfers.Agreement.transferred`](../../Canteen/ITA/S127/ResearchTransfers.lean#L93), [`Canteen.ITA.ResearchTransfers.Agreement.received`](../../Canteen/ITA/S127/ResearchTransfers.lean#L98), [`Canteen.ITA.ResearchTransfers.identificationsValid`](../../Canteen/ITA/S127/ResearchTransfers.lean#L102), [`Canteen.ITA.ResearchTransfers.transferorCurrent`](../../Canteen/ITA/S127/ResearchTransfers.lean#L105), [`Canteen.ITA.ResearchTransfers.deemedAssistance`](../../Canteen/ITA/S127/ResearchTransfers.lean#L110), [`Canteen.ITA.ResearchTransfers.qualifiedExpenditure`](../../Canteen/ITA/S127/ResearchTransfers.lean#L114), [`Canteen.ITA.ResearchTransfers.contractPayment`](../../Canteen/ITA/S127/ResearchTransfers.lean#L117), [`Canteen.ITA.ResearchTransfers.minister_fallback`](../../Canteen/ITA/S127/ResearchTransfers.lean#L122), [`Canteen.ITA.ResearchTransfers.prorated_le`](../../Canteen/ITA/S127/ResearchTransfers.lean#L124), [`Canteen.ITA.ResearchTransfers.transferred_le_pool`](../../Canteen/ITA/S127/ResearchTransfers.lean#L133), [`Canteen.ITA.ResearchTransfers.transferred_le_payments`](../../Canteen/ITA/S127/ResearchTransfers.lean#L139), [`Canteen.ITA.ResearchTransfers.overcommitted`](../../Canteen/ITA/S127/ResearchTransfers.lean#L145), [`Canteen.ITA.ResearchTransfers.unfiled_nothing`](../../Canteen/ITA/S127/ResearchTransfers.lean#L149), [`Canteen.ITA.ResearchTransfers.arranged_nothing`](../../Canteen/ITA/S127/ResearchTransfers.lean#L152), [`Canteen.ITA.ResearchTransfers.received_le`](../../Canteen/ITA/S127/ResearchTransfers.lean#L155), [`Canteen.ITA.ResearchTransfers.assistance_le`](../../Canteen/ITA/S127/ResearchTransfers.lean#L161), [`Canteen.ITA.ResearchTransfers.explain`](../../Canteen/ITA/S127/ResearchTransfers.lean#L167)
 
 ### R70. A corporation's year, to taxable income and tax
 

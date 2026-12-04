@@ -309,8 +309,9 @@ flowchart BT
   v300["95(2.44) bank affiliate rules"]:::prov
   v301["13(40) CCA acquisitions"]:::prov
   v302["127(8) partnership credits"]:::prov
-  v303["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v304["50(2) bad personal-use debts"]:::prov
+  v303["127(13) SR&ED transfers"]:::prov
+  v304["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v305["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -439,13 +440,13 @@ flowchart BT
   v91 --> v288
   v163 --> v289
   v209 --> v294
-  v19 --> v303
-  v20 --> v303
-  v32 --> v303
-  v80 --> v303
-  v71 --> v303
-  v81 --> v303
-  v73 --> v303
-  v35 --> v303
+  v19 --> v304
+  v20 --> v304
+  v32 --> v304
+  v80 --> v304
+  v71 --> v304
+  v81 --> v304
+  v73 --> v304
+  v35 --> v304
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
