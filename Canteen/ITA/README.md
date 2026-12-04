@@ -280,6 +280,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S214/DeemedPayments.lean`: 214, amounts deemed paid to non-residents
 - `S191/ExcludedDividends.lean`: 191 and 191.3, excluded dividends, substantial interest and transfers of Part VI.1 tax
 - `S70/FarmFishingRollover.lean`: 70(9) to (9.21), (10) and 73(3) to (4.1), farm and fishing property passed to a child
+- `S212/BackToBack.lean`: 212(3.1) to (3.94), back-to-back loans and royalties under Part XIII
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

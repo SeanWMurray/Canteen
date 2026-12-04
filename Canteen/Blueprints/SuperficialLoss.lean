@@ -282,6 +282,7 @@ import Canteen.ITA.S256_1.AttributeTrading
 import Canteen.ITA.S214.DeemedPayments
 import Canteen.ITA.S191.ExcludedDividends
 import Canteen.ITA.S70.FarmFishingRollover
+import Canteen.ITA.S212.BackToBack
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3644,6 +3645,25 @@ def blueprint : Blueprint where
             ``FarmFishingRollover.no_gain, ``FarmFishingRollover.not_child,
             ``FarmFishingRollover.partnership_gift],
           uses := ["R14", "R19", "R282"] },
+        { id := "R284", kind := .law, title := "Back-to-back arrangements under Part XIII", citation := "ITA 212(3.1)-(3.7), (3.8) \"relevant funder\", \"relevant funding arrangement\", \"ultimate funder\", (3.9), (3.91), (3.94)"
+          statement := "Interest paid to an intermediary (such as an arm's length bank) whose funding is linked to a loan, " ++
+            "deposit, specified right, linked shares or a linked royalty of an ultimate funder taxed more heavily is " ++
+            "deemed paid to the ultimate funder, in proportion to the average funding traced to it over the average " ++
+            "debt and to the rate difference, once the intermediary's linked arrangements reach 25% of the debt; " ++
+            "ultimate funders may elect to route it all to one taxed at least as heavily. Over-funded relevant " ++
+            "funders are scaled, shared arrangements split, and linked shares or royalties treated as debt. Rents and " ++
+            "royalties paid through a linked sublicence to a related (or, for avoidance, unrelated) ultimate licensor " ++
+            "are deemed paid to it the same way. Proven: no deemed interest for a related Canadian lender, without " ++
+            "linkage, or without a higher rate, the deemed interest within the interest paid when the traced funding " ++
+            "is within the debt, scaling never increasing an amount, and no royalty deemed without linkage."
+          lean := [``BackToBack.avg, ``BackToBack.Funder, ``BackToBack.Interest,
+            ``BackToBack.Interest.twentyFive, ``BackToBack.Interest.applies, ``BackToBack.Interest.c,
+            ``BackToBack.Interest.deemed, ``BackToBack.Interest.deemedAll, ``BackToBack.elect,
+            ``BackToBack.scaled, ``BackToBack.split, ``BackToBack.characterDebt, ``BackToBack.Licensor,
+            ``BackToBack.Royalty, ``BackToBack.Royalty.applies, ``BackToBack.Royalty.deemed,
+            ``BackToBack.resident_related, ``BackToBack.not_linked, ``BackToBack.same_rate,
+            ``BackToBack.deemed_le, ``BackToBack.scaled_le, ``BackToBack.royalty_not_linked],
+          uses := ["R82", "R281", "R283"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

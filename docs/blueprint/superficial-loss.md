@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 323 statements:** 304 proven, 16 encoded, 3 not formalized.
+**Status of the 324 statements:** 305 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -323,16 +323,17 @@ graph TD
   n310["R281 · Amounts deemed paid to non-residents"]:::proven
   n311["R282 · Excluded dividends, substantial interest, and transfers of Part VI.1 tax"]:::proven
   n312["R283 · Farm and fishing property passed to a child"]:::proven
-  n313["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n314["R87 · The student loan interest credit"]:::proven
-  n315["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n316["R35 · An individual's year, to taxable income and tax"]:::proven
-  n317["R48 · The minimum tax"]:::proven
-  n318["R11 · The principal residence exemption"]:::proven
-  n319["R2 · Cost of the substituted property"]:::proven
-  n320["N1 · Inputs decided by other provisions"]:::notFormalized
-  n321["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n322["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n313["R284 · Back-to-back arrangements under Part XIII"]:::proven
+  n314["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n315["R87 · The student loan interest credit"]:::proven
+  n316["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n317["R35 · An individual's year, to taxable income and tax"]:::proven
+  n318["R48 · The minimum tax"]:::proven
+  n319["R11 · The principal residence exemption"]:::proven
+  n320["R2 · Cost of the substituted property"]:::proven
+  n321["N1 · Inputs decided by other provisions"]:::notFormalized
+  n322["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n323["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -662,59 +663,62 @@ graph TD
   n48 --> n312
   n53 --> n312
   n311 --> n312
-  n44 --> n313
-  n45 --> n313
-  n57 --> n313
-  n60 --> n313
-  n77 --> n313
-  n78 --> n313
-  n80 --> n313
-  n101 --> n313
-  n102 --> n313
-  n103 --> n313
-  n44 --> n316
-  n45 --> n316
-  n53 --> n316
-  n55 --> n316
-  n56 --> n316
-  n58 --> n316
-  n73 --> n316
-  n74 --> n316
-  n75 --> n316
-  n76 --> n316
-  n81 --> n316
-  n82 --> n316
-  n83 --> n316
-  n84 --> n316
-  n85 --> n316
-  n87 --> n316
-  n88 --> n316
-  n89 --> n316
-  n90 --> n316
-  n91 --> n316
-  n92 --> n316
-  n93 --> n316
-  n94 --> n316
-  n97 --> n316
-  n100 --> n316
-  n314 --> n316
-  n315 --> n316
+  n113 --> n313
+  n310 --> n313
+  n312 --> n313
+  n44 --> n314
+  n45 --> n314
+  n57 --> n314
+  n60 --> n314
+  n77 --> n314
+  n78 --> n314
+  n80 --> n314
+  n101 --> n314
+  n102 --> n314
+  n103 --> n314
+  n44 --> n317
+  n45 --> n317
+  n53 --> n317
+  n55 --> n317
+  n56 --> n317
+  n58 --> n317
+  n73 --> n317
+  n74 --> n317
+  n75 --> n317
+  n76 --> n317
+  n81 --> n317
+  n82 --> n317
+  n83 --> n317
+  n84 --> n317
+  n85 --> n317
+  n87 --> n317
+  n88 --> n317
+  n89 --> n317
+  n90 --> n317
+  n91 --> n317
+  n92 --> n317
+  n93 --> n317
+  n94 --> n317
+  n97 --> n317
+  n100 --> n317
+  n315 --> n317
   n316 --> n317
-  n44 --> n318
-  n50 --> n318
-  n11 --> n319
-  n1 --> n320
-  n5 --> n320
-  n6 --> n320
-  n8 --> n320
-  n37 --> n320
-  n319 --> n320
-  n38 --> n320
-  n30 --> n321
-  n32 --> n322
-  n34 --> n322
-  n39 --> n322
-  n42 --> n322
+  n317 --> n318
+  n44 --> n319
+  n50 --> n319
+  n11 --> n320
+  n1 --> n321
+  n5 --> n321
+  n6 --> n321
+  n8 --> n321
+  n37 --> n321
+  n320 --> n321
+  n38 --> n321
+  n30 --> n322
+  n32 --> n323
+  n34 --> n323
+  n39 --> n323
+  n42 --> n323
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1044,16 +1048,17 @@ graph TD
   n310["R281"]:::proven
   n311["R282"]:::proven
   n312["R283"]:::proven
-  n313["R70"]:::proven
-  n314["R87"]:::proven
-  n315["R94"]:::proven
-  n316["R35"]:::proven
-  n317["R48"]:::proven
-  n318["R11"]:::proven
-  n319["R2"]:::proven
-  n320["N1"]:::notFormalized
-  n321["N2"]:::notFormalized
-  n322["N4"]:::notFormalized
+  n313["R284"]:::proven
+  n314["R70"]:::proven
+  n315["R87"]:::proven
+  n316["R94"]:::proven
+  n317["R35"]:::proven
+  n318["R48"]:::proven
+  n319["R11"]:::proven
+  n320["R2"]:::proven
+  n321["N1"]:::notFormalized
+  n322["N2"]:::notFormalized
+  n323["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1463,68 +1468,71 @@ graph TD
   n48 -.-> n312
   n53 -.-> n312
   n311 -.-> n312
-  n44 --> n313
-  n57 --> n313
-  n45 --> n313
-  n101 --> n313
-  n102 --> n313
-  n103 --> n313
-  n78 --> n313
-  n77 --> n313
-  n80 --> n313
-  n60 -.-> n313
-  n93 --> n316
-  n55 --> n316
-  n94 --> n316
-  n81 --> n316
-  n91 --> n316
-  n84 --> n316
-  n58 --> n316
-  n87 --> n316
-  n97 --> n316
-  n315 --> n316
-  n44 --> n316
-  n73 --> n316
-  n56 --> n316
-  n100 --> n316
-  n92 --> n316
-  n85 --> n316
-  n53 --> n316
-  n45 --> n316
-  n89 --> n316
-  n90 --> n316
-  n314 --> n316
-  n82 --> n316
-  n74 --> n316
-  n83 --> n316
-  n76 --> n316
-  n75 --> n316
-  n88 -.-> n316
+  n113 -.-> n313
+  n310 -.-> n313
+  n312 -.-> n313
+  n44 --> n314
+  n57 --> n314
+  n45 --> n314
+  n101 --> n314
+  n102 --> n314
+  n103 --> n314
+  n78 --> n314
+  n77 --> n314
+  n80 --> n314
+  n60 -.-> n314
+  n93 --> n317
   n55 --> n317
-  n316 --> n317
+  n94 --> n317
   n81 --> n317
   n91 --> n317
   n84 --> n317
   n58 --> n317
   n87 --> n317
+  n97 --> n317
+  n316 --> n317
+  n44 --> n317
   n73 --> n317
-  n45 --> n317
+  n56 --> n317
   n100 --> n317
-  n44 -.-> n318
-  n50 -.-> n318
-  n11 -.-> n319
-  n1 -.-> n320
-  n5 -.-> n320
-  n6 -.-> n320
-  n8 -.-> n320
-  n37 -.-> n320
-  n319 -.-> n320
-  n38 -.-> n320
-  n30 -.-> n321
-  n32 -.-> n322
-  n34 -.-> n322
-  n39 -.-> n322
-  n42 -.-> n322
+  n92 --> n317
+  n85 --> n317
+  n53 --> n317
+  n45 --> n317
+  n89 --> n317
+  n90 --> n317
+  n315 --> n317
+  n82 --> n317
+  n74 --> n317
+  n83 --> n317
+  n76 --> n317
+  n75 --> n317
+  n88 -.-> n317
+  n55 --> n318
+  n317 --> n318
+  n81 --> n318
+  n91 --> n318
+  n84 --> n318
+  n58 --> n318
+  n87 --> n318
+  n73 --> n318
+  n45 --> n318
+  n100 --> n318
+  n44 -.-> n319
+  n50 -.-> n319
+  n11 -.-> n320
+  n1 -.-> n321
+  n5 -.-> n321
+  n6 -.-> n321
+  n8 -.-> n321
+  n37 -.-> n321
+  n320 -.-> n321
+  n38 -.-> n321
+  n30 -.-> n322
+  n32 -.-> n323
+  n34 -.-> n323
+  n39 -.-> n323
+  n42 -.-> n323
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4047,6 +4055,14 @@ Part VI.1 and Part IV.1 do not reach a dividend to a shareholder with a substant
 Farmland, farm or fishing depreciable property, family farm or fishing corporation shares and family farm or fishing partnership interests pass to a child (including a grandchild, a child's spouse or a dependant) resident in Canada without the deemed disposition at fair market value: on death, at adjusted cost base (or the lesser of capital cost and the property's share of the class's undepreciated capital cost), a partnership interest not disposed of at all, or at an elected amount between that and fair market value; during life, at the actual price but no less than the lesser and no more than the greater of cost and value, an elected gift of a partnership interest passing at cost. The child takes the same cost and keeps the capital cost of depreciable property. Proven: the designated or actual amount clamped to the range and unchanged within it, depreciable proceeds within capital cost, no gain without an election, fair market value for a non-child, and no disposition on an elected partnership gift.
 
 **Lean:** [`Canteen.ITA.FarmFishingRollover.Relation`](../../Canteen/ITA/S70/FarmFishingRollover.lean#L45), [`Canteen.ITA.FarmFishingRollover.Kind`](../../Canteen/ITA/S70/FarmFishingRollover.lean#L59), [`Canteen.ITA.FarmFishingRollover.Transfer`](../../Canteen/ITA/S70/FarmFishingRollover.lean#L68), [`Canteen.ITA.FarmFishingRollover.depreciableAmount`](../../Canteen/ITA/S70/FarmFishingRollover.lean#L80), [`Canteen.ITA.FarmFishingRollover.Kind.floor`](../../Canteen/ITA/S70/FarmFishingRollover.lean#L83), [`Canteen.ITA.FarmFishingRollover.clamp`](../../Canteen/ITA/S70/FarmFishingRollover.lean#L88), [`Canteen.ITA.FarmFishingRollover.deathApplies`](../../Canteen/ITA/S70/FarmFishingRollover.lean#L91), [`Canteen.ITA.FarmFishingRollover.deathProceeds`](../../Canteen/ITA/S70/FarmFishingRollover.lean#L94), [`Canteen.ITA.FarmFishingRollover.lifetimeApplies`](../../Canteen/ITA/S70/FarmFishingRollover.lean#L102), [`Canteen.ITA.FarmFishingRollover.lifetimeProceeds`](../../Canteen/ITA/S70/FarmFishingRollover.lean#L104), [`Canteen.ITA.FarmFishingRollover.childCost`](../../Canteen/ITA/S70/FarmFishingRollover.lean#L112), [`Canteen.ITA.FarmFishingRollover.childCapitalCost`](../../Canteen/ITA/S70/FarmFishingRollover.lean#L118), [`Canteen.ITA.FarmFishingRollover.gain`](../../Canteen/ITA/S70/FarmFishingRollover.lean#L124), [`Canteen.ITA.FarmFishingRollover.clamp_ge`](../../Canteen/ITA/S70/FarmFishingRollover.lean#L132), [`Canteen.ITA.FarmFishingRollover.clamp_le`](../../Canteen/ITA/S70/FarmFishingRollover.lean#L134), [`Canteen.ITA.FarmFishingRollover.clamp_within`](../../Canteen/ITA/S70/FarmFishingRollover.lean#L137), [`Canteen.ITA.FarmFishingRollover.depreciableAmount_le`](../../Canteen/ITA/S70/FarmFishingRollover.lean#L142), [`Canteen.ITA.FarmFishingRollover.no_gain`](../../Canteen/ITA/S70/FarmFishingRollover.lean#L144), [`Canteen.ITA.FarmFishingRollover.not_child`](../../Canteen/ITA/S70/FarmFishingRollover.lean#L149), [`Canteen.ITA.FarmFishingRollover.partnership_gift`](../../Canteen/ITA/S70/FarmFishingRollover.lean#L153)
+
+### R284. Back-to-back arrangements under Part XIII
+
+**Status:** proven · **Citation:** ITA 212(3.1)-(3.7), (3.8) "relevant funder", "relevant funding arrangement", "ultimate funder", (3.9), (3.91), (3.94) · **Uses:** R82, R281, R283
+
+Interest paid to an intermediary (such as an arm's length bank) whose funding is linked to a loan, deposit, specified right, linked shares or a linked royalty of an ultimate funder taxed more heavily is deemed paid to the ultimate funder, in proportion to the average funding traced to it over the average debt and to the rate difference, once the intermediary's linked arrangements reach 25% of the debt; ultimate funders may elect to route it all to one taxed at least as heavily. Over-funded relevant funders are scaled, shared arrangements split, and linked shares or royalties treated as debt. Rents and royalties paid through a linked sublicence to a related (or, for avoidance, unrelated) ultimate licensor are deemed paid to it the same way. Proven: no deemed interest for a related Canadian lender, without linkage, or without a higher rate, the deemed interest within the interest paid when the traced funding is within the debt, scaling never increasing an amount, and no royalty deemed without linkage.
+
+**Lean:** [`Canteen.ITA.BackToBack.avg`](../../Canteen/ITA/S212/BackToBack.lean#L43), [`Canteen.ITA.BackToBack.Funder`](../../Canteen/ITA/S212/BackToBack.lean#L45), [`Canteen.ITA.BackToBack.Interest`](../../Canteen/ITA/S212/BackToBack.lean#L54), [`Canteen.ITA.BackToBack.Interest.twentyFive`](../../Canteen/ITA/S212/BackToBack.lean#L73), [`Canteen.ITA.BackToBack.Interest.applies`](../../Canteen/ITA/S212/BackToBack.lean#L77), [`Canteen.ITA.BackToBack.Interest.c`](../../Canteen/ITA/S212/BackToBack.lean#L81), [`Canteen.ITA.BackToBack.Interest.deemed`](../../Canteen/ITA/S212/BackToBack.lean#L85), [`Canteen.ITA.BackToBack.Interest.deemedAll`](../../Canteen/ITA/S212/BackToBack.lean#L91), [`Canteen.ITA.BackToBack.elect`](../../Canteen/ITA/S212/BackToBack.lean#L93), [`Canteen.ITA.BackToBack.scaled`](../../Canteen/ITA/S212/BackToBack.lean#L102), [`Canteen.ITA.BackToBack.split`](../../Canteen/ITA/S212/BackToBack.lean#L105), [`Canteen.ITA.BackToBack.characterDebt`](../../Canteen/ITA/S212/BackToBack.lean#L108), [`Canteen.ITA.BackToBack.Licensor`](../../Canteen/ITA/S212/BackToBack.lean#L112), [`Canteen.ITA.BackToBack.Royalty`](../../Canteen/ITA/S212/BackToBack.lean#L119), [`Canteen.ITA.BackToBack.Royalty.applies`](../../Canteen/ITA/S212/BackToBack.lean#L127), [`Canteen.ITA.BackToBack.Royalty.deemed`](../../Canteen/ITA/S212/BackToBack.lean#L131), [`Canteen.ITA.BackToBack.resident_related`](../../Canteen/ITA/S212/BackToBack.lean#L143), [`Canteen.ITA.BackToBack.not_linked`](../../Canteen/ITA/S212/BackToBack.lean#L146), [`Canteen.ITA.BackToBack.same_rate`](../../Canteen/ITA/S212/BackToBack.lean#L149), [`Canteen.ITA.BackToBack.deemed_le`](../../Canteen/ITA/S212/BackToBack.lean#L163), [`Canteen.ITA.BackToBack.scaled_le`](../../Canteen/ITA/S212/BackToBack.lean#L171), [`Canteen.ITA.BackToBack.royalty_not_linked`](../../Canteen/ITA/S212/BackToBack.lean#L176)
 
 ### R70. A corporation's year, to taxable income and tax
 
