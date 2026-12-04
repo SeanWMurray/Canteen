@@ -304,6 +304,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S12/AccrualRules.lean`: 12(2) to (4.1), (9.1), (10.1) to (10.4), (11) and (12) to (14): interest accrual, investment contracts, strip bonds, NISA Fund No. 2 and flipped property
 - `S20/LendingReserves.lean`: 20(1)(l)(ii), (l.1) and (p)(ii), 12(1)(d.1), and 20(2.3), (2.4), (27) and (30): lenders' reserves and bad debts
 - `S20/DeductionRules.lean`: 20(4.1) to (28): special bad debts, land mortgages, conventions, foreign taxes, terminal loss limits, life insurance, assumed undertakings and buildings not yet in use
+- `S66/FlowThroughRules.lean`: 66(12.6001) to (12.75): flow-through shares, the rest: development expenses as exploration, prohibited relationships, filings and penalties
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

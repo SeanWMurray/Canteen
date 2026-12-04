@@ -306,6 +306,7 @@ import Canteen.ITA.S86_1.ForeignSpinOff
 import Canteen.ITA.S12.AccrualRules
 import Canteen.ITA.S20.LendingReserves
 import Canteen.ITA.S20.DeductionRules
+import Canteen.ITA.S66.FlowThroughRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4264,6 +4265,30 @@ def blueprint : Blueprint where
             ``DeductionRules.spread_ends, ``DeductionRules.car_no_loss, ``DeductionRules.elected_no_reserve,
             ``DeductionRules.building_le, ``DeductionRules.explain],
           uses := ["R24", "R151", "R174", "R306"] },
+        { id := "R308", kind := .law, title := "Flow-through shares: the 36-month window, development expenses as exploration, prohibited relationships, filings and penalties", citation := "ITA 66(12.6001)-(12.602), (12.63), (12.67)-(12.702), (12.731)-(12.75)"
+          statement := "Agreements from March 2018 through 2020 have 36 months to incur renounceable expenses. A corporation " ++
+            "with at most $15,000,000 of taxable capital (its own and its associated corporations', for their last " ++
+            "years ended more than 30 days before, with the allowance and amalgamation adjustments) could renounce " ++
+            "qualifying development expenses as exploration expenses, net of assistance, overhead and prior " ++
+            "renunciations, within the consideration, its cumulative development expense, and $1,000,000 a year for " ++
+            "the associated group. Renunciations do not stand for expenses from an unrelated corporation, for " ++
+            "(12.601) amounts to a trust, corporation or partnership with a prohibited relationship, or for " ++
+            "re-renounced (12.62) development expenses. The selling instrument, renunciation, partnership allocation " ++
+            "and assistance forms each have deadlines, and a missed one denies the expense or the flow-through; late " ++
+            "filings and renunciations within 90 days (or with the Minister's leave) are saved by a penalty of ¼% of " ++
+            "the amount, between $100 and $15,000. Proven: the penalty is at least $100 and at most $15,000; (12.601) " ++
+            "renunciations never exceed $1,000,000 and are nil above $15,000,000 of taxable capital; unrelated " ++
+            "corporations' expenses never pass on; and filings within 90 days with the penalty are saved."
+          lean := [``FlowThroughRules.windowMonths, ``FlowThroughRules.Capital,
+            ``FlowThroughRules.Capital.amount, ``FlowThroughRules.taxableCapitalAmount,
+            ``FlowThroughRules.CdeRenunciation, ``FlowThroughRules.CdeRenunciation.effective,
+            ``FlowThroughRules.Investor, ``FlowThroughRules.Investor.prohibited, ``FlowThroughRules.Source,
+            ``FlowThroughRules.standing, ``FlowThroughRules.Document, ``FlowThroughRules.Document.dueMonth,
+            ``FlowThroughRules.penalty, ``FlowThroughRules.lateOk, ``FlowThroughRules.afterFiling,
+            ``FlowThroughRules.lookbackTestYear, ``FlowThroughRules.penalty_ge, ``FlowThroughRules.penalty_le,
+            ``FlowThroughRules.cde_le_million, ``FlowThroughRules.large_nil, ``FlowThroughRules.unrelated_out,
+            ``FlowThroughRules.within_90, ``FlowThroughRules.explain],
+          uses := ["R169", "R170", "R197", "R307"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
