@@ -273,6 +273,7 @@ import Canteen.ITA.S20_3.WeakCurrencyDebt
 import Canteen.ITA.S144_1.EmployeeHealthTrusts
 import Canteen.ITA.S94_2.CommercialTrusts
 import Canteen.ITA.S160.TransfereeLiability
+import Canteen.ITA.S125_7.ExecutiveCompensation
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3466,6 +3467,19 @@ def blueprint : Blueprint where
             ``TransfereeLiability.series_ge, ``TransfereeLiability.transferor_payment,
             ``TransfereeLiability.penalty_le],
           uses := ["R21", "R176", "R273"] },
+        { id := "R275", kind := .law, title := "Repaying the wage subsidy for executive pay and dividends", citation := "ITA 125.7(1) \"executive compensation repayment amount\", \"executive remuneration\", (14), (14.1)"
+          statement := "A listed company (or one it controls) must repay wage subsidy for the 17th to 23rd periods up to the " ++
+            "rise in its named executive officers' pay from 2019 to 2021, and for later periods up to the further " ++
+            "rise to 2022 (or, if greater, the taxable dividends it paid to individual shareholders), shared within " ++
+            "the group by a filed agreement. Refunds are deemed excess refunds, the latest first, until the amount is " ++
+            "reached. Proven: the repayments total the lesser of the refunds and the amount, nothing for a private " ++
+            "company or without a rise in executive pay, and never more than the rise or the subsidies."
+          lean := [``ExecutiveCompensation.Facts.b17, ``ExecutiveCompensation.Facts.b24,
+            ``ExecutiveCompensation.Facts.amount17, ``ExecutiveCompensation.Facts.amount24,
+            ``ExecutiveCompensation.Facts.limit24, ``ExecutiveCompensation.excess,
+            ``ExecutiveCompensation.total, ``ExecutiveCompensation.not_public,
+            ``ExecutiveCompensation.no_increase, ``ExecutiveCompensation.amount17_le],
+          uses := ["R267", "R274"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

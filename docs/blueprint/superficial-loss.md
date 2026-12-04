@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 314 statements:** 295 proven, 16 encoded, 3 not formalized.
+**Status of the 315 statements:** 296 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -314,16 +314,17 @@ graph TD
   n301["R272 · Employee life and health trusts"]:::proven
   n302["R273 · Investments in non-resident commercial trusts"]:::proven
   n303["R274 · Transferee liability for a transferor's tax"]:::proven
-  n304["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n305["R87 · The student loan interest credit"]:::proven
-  n306["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n307["R35 · An individual's year, to taxable income and tax"]:::proven
-  n308["R48 · The minimum tax"]:::proven
-  n309["R11 · The principal residence exemption"]:::proven
-  n310["R2 · Cost of the substituted property"]:::proven
-  n311["N1 · Inputs decided by other provisions"]:::notFormalized
-  n312["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n313["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n304["R275 · Repaying the wage subsidy for executive pay and dividends"]:::proven
+  n305["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n306["R87 · The student loan interest credit"]:::proven
+  n307["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n308["R35 · An individual's year, to taxable income and tax"]:::proven
+  n309["R48 · The minimum tax"]:::proven
+  n310["R11 · The principal residence exemption"]:::proven
+  n311["R2 · Cost of the substituted property"]:::proven
+  n312["N1 · Inputs decided by other provisions"]:::notFormalized
+  n313["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n314["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -632,59 +633,61 @@ graph TD
   n55 --> n303
   n205 --> n303
   n302 --> n303
-  n44 --> n304
-  n45 --> n304
-  n57 --> n304
-  n60 --> n304
-  n77 --> n304
-  n78 --> n304
-  n80 --> n304
-  n101 --> n304
-  n102 --> n304
-  n103 --> n304
-  n44 --> n307
-  n45 --> n307
-  n53 --> n307
-  n55 --> n307
-  n56 --> n307
-  n58 --> n307
-  n73 --> n307
-  n74 --> n307
-  n75 --> n307
-  n76 --> n307
-  n81 --> n307
-  n82 --> n307
-  n83 --> n307
-  n84 --> n307
-  n85 --> n307
-  n87 --> n307
-  n88 --> n307
-  n89 --> n307
-  n90 --> n307
-  n91 --> n307
-  n92 --> n307
-  n93 --> n307
-  n94 --> n307
-  n97 --> n307
-  n100 --> n307
-  n305 --> n307
-  n306 --> n307
+  n296 --> n304
+  n303 --> n304
+  n44 --> n305
+  n45 --> n305
+  n57 --> n305
+  n60 --> n305
+  n77 --> n305
+  n78 --> n305
+  n80 --> n305
+  n101 --> n305
+  n102 --> n305
+  n103 --> n305
+  n44 --> n308
+  n45 --> n308
+  n53 --> n308
+  n55 --> n308
+  n56 --> n308
+  n58 --> n308
+  n73 --> n308
+  n74 --> n308
+  n75 --> n308
+  n76 --> n308
+  n81 --> n308
+  n82 --> n308
+  n83 --> n308
+  n84 --> n308
+  n85 --> n308
+  n87 --> n308
+  n88 --> n308
+  n89 --> n308
+  n90 --> n308
+  n91 --> n308
+  n92 --> n308
+  n93 --> n308
+  n94 --> n308
+  n97 --> n308
+  n100 --> n308
+  n306 --> n308
   n307 --> n308
-  n44 --> n309
-  n50 --> n309
-  n11 --> n310
-  n1 --> n311
-  n5 --> n311
-  n6 --> n311
-  n8 --> n311
-  n37 --> n311
-  n310 --> n311
-  n38 --> n311
-  n30 --> n312
-  n32 --> n313
-  n34 --> n313
-  n39 --> n313
-  n42 --> n313
+  n308 --> n309
+  n44 --> n310
+  n50 --> n310
+  n11 --> n311
+  n1 --> n312
+  n5 --> n312
+  n6 --> n312
+  n8 --> n312
+  n37 --> n312
+  n311 --> n312
+  n38 --> n312
+  n30 --> n313
+  n32 --> n314
+  n34 --> n314
+  n39 --> n314
+  n42 --> n314
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1005,16 +1008,17 @@ graph TD
   n301["R272"]:::proven
   n302["R273"]:::proven
   n303["R274"]:::proven
-  n304["R70"]:::proven
-  n305["R87"]:::proven
-  n306["R94"]:::proven
-  n307["R35"]:::proven
-  n308["R48"]:::proven
-  n309["R11"]:::proven
-  n310["R2"]:::proven
-  n311["N1"]:::notFormalized
-  n312["N2"]:::notFormalized
-  n313["N4"]:::notFormalized
+  n304["R275"]:::proven
+  n305["R70"]:::proven
+  n306["R87"]:::proven
+  n307["R94"]:::proven
+  n308["R35"]:::proven
+  n309["R48"]:::proven
+  n310["R11"]:::proven
+  n311["R2"]:::proven
+  n312["N1"]:::notFormalized
+  n313["N2"]:::notFormalized
+  n314["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1403,68 +1407,70 @@ graph TD
   n55 -.-> n303
   n205 -.-> n303
   n302 -.-> n303
-  n44 --> n304
-  n57 --> n304
-  n45 --> n304
-  n101 --> n304
-  n102 --> n304
-  n103 --> n304
-  n78 --> n304
-  n77 --> n304
-  n80 --> n304
-  n60 -.-> n304
-  n93 --> n307
-  n55 --> n307
-  n94 --> n307
-  n81 --> n307
-  n91 --> n307
-  n84 --> n307
-  n58 --> n307
-  n87 --> n307
-  n97 --> n307
-  n306 --> n307
-  n44 --> n307
-  n73 --> n307
-  n56 --> n307
-  n100 --> n307
-  n92 --> n307
-  n85 --> n307
-  n53 --> n307
-  n45 --> n307
-  n89 --> n307
-  n90 --> n307
-  n305 --> n307
-  n82 --> n307
-  n74 --> n307
-  n83 --> n307
-  n76 --> n307
-  n75 --> n307
-  n88 -.-> n307
+  n296 -.-> n304
+  n303 -.-> n304
+  n44 --> n305
+  n57 --> n305
+  n45 --> n305
+  n101 --> n305
+  n102 --> n305
+  n103 --> n305
+  n78 --> n305
+  n77 --> n305
+  n80 --> n305
+  n60 -.-> n305
+  n93 --> n308
   n55 --> n308
-  n307 --> n308
+  n94 --> n308
   n81 --> n308
   n91 --> n308
   n84 --> n308
   n58 --> n308
   n87 --> n308
+  n97 --> n308
+  n307 --> n308
+  n44 --> n308
   n73 --> n308
-  n45 --> n308
+  n56 --> n308
   n100 --> n308
-  n44 -.-> n309
-  n50 -.-> n309
-  n11 -.-> n310
-  n1 -.-> n311
-  n5 -.-> n311
-  n6 -.-> n311
-  n8 -.-> n311
-  n37 -.-> n311
-  n310 -.-> n311
-  n38 -.-> n311
-  n30 -.-> n312
-  n32 -.-> n313
-  n34 -.-> n313
-  n39 -.-> n313
-  n42 -.-> n313
+  n92 --> n308
+  n85 --> n308
+  n53 --> n308
+  n45 --> n308
+  n89 --> n308
+  n90 --> n308
+  n306 --> n308
+  n82 --> n308
+  n74 --> n308
+  n83 --> n308
+  n76 --> n308
+  n75 --> n308
+  n88 -.-> n308
+  n55 --> n309
+  n308 --> n309
+  n81 --> n309
+  n91 --> n309
+  n84 --> n309
+  n58 --> n309
+  n87 --> n309
+  n73 --> n309
+  n45 --> n309
+  n100 --> n309
+  n44 -.-> n310
+  n50 -.-> n310
+  n11 -.-> n311
+  n1 -.-> n312
+  n5 -.-> n312
+  n6 -.-> n312
+  n8 -.-> n312
+  n37 -.-> n312
+  n311 -.-> n312
+  n38 -.-> n312
+  n30 -.-> n313
+  n32 -.-> n314
+  n34 -.-> n314
+  n39 -.-> n314
+  n42 -.-> n314
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3915,6 +3921,14 @@ A Canadian resident beneficiary (or mutual fund, or controlled foreign affiliate
 A person who receives property from a spouse, a minor or a non-arm's length person (including one made non-arm's length in a series to avoid this rule) is jointly liable for the transferor's tax debts for the year of transfer and earlier (and later debts the transfer was meant to avoid) up to the shortfall of the consideration below the property's value, measured with the consideration at its lowest value in the series. A transfer on marriage breakdown is excepted. The transferor's payments relieve the transferee only once its debt falls below the joint amount. A planner of section 160 avoidance is liable to a penalty of the lesser of half the amount sought to be avoided and $100,000 plus its fees. Proven: the liability within the debts and within the shortfall, nil at arm's length without avoidance, for fair value and on separation, the series value never lowering the shortfall, the transferor's partial payments not reducing the joint amount, and the penalty limits.
 
 **Lean:** [`Canteen.ITA.TransfereeLiability.Transfer.covered`](../../Canteen/ITA/S160/TransfereeLiability.lean#L57), [`Canteen.ITA.TransfereeLiability.Transfer.excess`](../../Canteen/ITA/S160/TransfereeLiability.lean#L59), [`Canteen.ITA.TransfereeLiability.Transfer.debts`](../../Canteen/ITA/S160/TransfereeLiability.lean#L68), [`Canteen.ITA.TransfereeLiability.Transfer.liability`](../../Canteen/ITA/S160/TransfereeLiability.lean#L71), [`Canteen.ITA.TransfereeLiability.Transfer.attributed`](../../Canteen/ITA/S160/TransfereeLiability.lean#L74), [`Canteen.ITA.TransfereeLiability.remaining`](../../Canteen/ITA/S160/TransfereeLiability.lean#L77), [`Canteen.ITA.TransfereeLiability.penalty`](../../Canteen/ITA/S160/TransfereeLiability.lean#L81), [`Canteen.ITA.TransfereeLiability.liability_le_debts`](../../Canteen/ITA/S160/TransfereeLiability.lean#L87), [`Canteen.ITA.TransfereeLiability.liability_le_excess`](../../Canteen/ITA/S160/TransfereeLiability.lean#L93), [`Canteen.ITA.TransfereeLiability.arms_length`](../../Canteen/ITA/S160/TransfereeLiability.lean#L99), [`Canteen.ITA.TransfereeLiability.fair_value`](../../Canteen/ITA/S160/TransfereeLiability.lean#L103), [`Canteen.ITA.TransfereeLiability.separation`](../../Canteen/ITA/S160/TransfereeLiability.lean#L116), [`Canteen.ITA.TransfereeLiability.series_ge`](../../Canteen/ITA/S160/TransfereeLiability.lean#L120), [`Canteen.ITA.TransfereeLiability.transferor_payment`](../../Canteen/ITA/S160/TransfereeLiability.lean#L126), [`Canteen.ITA.TransfereeLiability.penalty_le`](../../Canteen/ITA/S160/TransfereeLiability.lean#L133)
+
+### R275. Repaying the wage subsidy for executive pay and dividends
+
+**Status:** proven · **Citation:** ITA 125.7(1) "executive compensation repayment amount", "executive remuneration", (14), (14.1) · **Uses:** R267, R274
+
+A listed company (or one it controls) must repay wage subsidy for the 17th to 23rd periods up to the rise in its named executive officers' pay from 2019 to 2021, and for later periods up to the further rise to 2022 (or, if greater, the taxable dividends it paid to individual shareholders), shared within the group by a filed agreement. Refunds are deemed excess refunds, the latest first, until the amount is reached. Proven: the repayments total the lesser of the refunds and the amount, nothing for a private company or without a rise in executive pay, and never more than the rise or the subsidies.
+
+**Lean:** [`Canteen.ITA.ExecutiveCompensation.Facts.b17`](../../Canteen/ITA/S125_7/ExecutiveCompensation.lean#L43), [`Canteen.ITA.ExecutiveCompensation.Facts.b24`](../../Canteen/ITA/S125_7/ExecutiveCompensation.lean#L46), [`Canteen.ITA.ExecutiveCompensation.Facts.amount17`](../../Canteen/ITA/S125_7/ExecutiveCompensation.lean#L50), [`Canteen.ITA.ExecutiveCompensation.Facts.amount24`](../../Canteen/ITA/S125_7/ExecutiveCompensation.lean#L52), [`Canteen.ITA.ExecutiveCompensation.Facts.limit24`](../../Canteen/ITA/S125_7/ExecutiveCompensation.lean#L54), [`Canteen.ITA.ExecutiveCompensation.excess`](../../Canteen/ITA/S125_7/ExecutiveCompensation.lean#L57), [`Canteen.ITA.ExecutiveCompensation.total`](../../Canteen/ITA/S125_7/ExecutiveCompensation.lean#L68), [`Canteen.ITA.ExecutiveCompensation.not_public`](../../Canteen/ITA/S125_7/ExecutiveCompensation.lean#L77), [`Canteen.ITA.ExecutiveCompensation.no_increase`](../../Canteen/ITA/S125_7/ExecutiveCompensation.lean#L81), [`Canteen.ITA.ExecutiveCompensation.amount17_le`](../../Canteen/ITA/S125_7/ExecutiveCompensation.lean#L85)
 
 ### R70. A corporation's year, to taxable income and tax
 
