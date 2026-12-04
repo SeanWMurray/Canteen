@@ -280,6 +280,7 @@ import Canteen.ITA.Reg400.ProvincialAllocation
 import Canteen.ITA.Reg2600.IndividualAllocation
 import Canteen.ITA.S256_1.AttributeTrading
 import Canteen.ITA.S214.DeemedPayments
+import Canteen.ITA.S191.ExcludedDividends
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3599,6 +3600,27 @@ def blueprint : Blueprint where
             ``DeemedPayments.excluded_no_discount, ``DeemedPayments.no_gain,
             ``DeemedPayments.between_nonresidents, ``DeemedPayments.liablePart_le],
           uses := ["R82", "R280"] },
+        { id := "R282", kind := .law, title := "Excluded dividends, substantial interest, and transfers of Part VI.1 tax", citation := "ITA 191(1) \"excluded dividend\", (2)-(6); 191.3(1), (1.1)"
+          statement := "Part VI.1 and Part IV.1 do not reach a dividend to a shareholder with a substantial interest in the " ++
+            "payer (related to it, or holding with related persons 25% of the votes and value, and 25% of the common " ++
+            "value or of each class), unless the interest was acquired mainly to avoid the tax, nor one paid by a " ++
+            "financial intermediary, private holding or mortgage investment corporation, nor a capital gains " ++
+            "dividend. A redemption dividend on a share whose specified redemption amount did not exceed the value it " ++
+            "was issued for (an estate freeze share) is excluded, and deductible despite 112(2.1), up to that amount. " ++
+            "A related corporation may take on another's Part VI.1 tax by agreement. Proven: relatedness gives a " ++
+            "substantial interest, avoidance removes it, mortgage investment corporation dividends excluded, a " ++
+            "redemption at the specified amount fully covered and one above the issue value not, and transfers " ++
+            "conserving the tax."
+          lean := [``ExcludedDividends.Share, ``ExcludedDividends.Holder, ``ExcludedDividends.ownershipTest,
+            ``ExcludedDividends.substantialInterest, ``ExcludedDividends.Payer, ``ExcludedDividends.excluded,
+            ``ExcludedDividends.Specified, ``ExcludedDividends.Specified.covered,
+            ``ExcludedDividends.Specified.excludedPart, ``ExcludedDividends.Specified.deductiblePart,
+            ``ExcludedDividends.memberDividend, ``ExcludedDividends.transferorTax,
+            ``ExcludedDividends.transfereeTax, ``ExcludedDividends.related_substantial,
+            ``ExcludedDividends.avoidance_none, ``ExcludedDividends.mic_excluded,
+            ``ExcludedDividends.covered_le, ``ExcludedDividends.covered_all, ``ExcludedDividends.over_value,
+            ``ExcludedDividends.transfer_conserved],
+          uses := ["R156", "R281"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

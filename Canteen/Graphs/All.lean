@@ -267,6 +267,7 @@ import Canteen.ITA.Reg400.ProvincialAllocation
 import Canteen.ITA.Reg2600.IndividualAllocation
 import Canteen.ITA.S256_1.AttributeTrading
 import Canteen.ITA.S214.DeemedPayments
+import Canteen.ITA.S191.ExcludedDividends
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -649,6 +650,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.Reg2600.IndividualAllocation, "120/ITR 2600 individual allocation"),
    (`Canteen.ITA.S256_1.AttributeTrading, "256.1 attribute trading"),
    (`Canteen.ITA.S214.DeemedPayments, "214 deemed payments to non-residents"),
+   (`Canteen.ITA.S191.ExcludedDividends, "191 excluded dividends"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
