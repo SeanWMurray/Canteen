@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 318 statements:** 299 proven, 16 encoded, 3 not formalized.
+**Status of the 319 statements:** 300 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -318,16 +318,17 @@ graph TD
   n305["R276 · The tax on life insurers' investment income"]:::proven
   n306["R277 · Demutualization of insurance corporations"]:::proven
   n307["R278 · Taxable income earned in a province"]:::proven
-  n308["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n309["R87 · The student loan interest credit"]:::proven
-  n310["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n311["R35 · An individual's year, to taxable income and tax"]:::proven
-  n312["R48 · The minimum tax"]:::proven
-  n313["R11 · The principal residence exemption"]:::proven
-  n314["R2 · Cost of the substituted property"]:::proven
-  n315["N1 · Inputs decided by other provisions"]:::notFormalized
-  n316["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n317["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n308["R279 · Income earned in a province by an individual"]:::proven
+  n309["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n310["R87 · The student loan interest credit"]:::proven
+  n311["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n312["R35 · An individual's year, to taxable income and tax"]:::proven
+  n313["R48 · The minimum tax"]:::proven
+  n314["R11 · The principal residence exemption"]:::proven
+  n315["R2 · Cost of the substituted property"]:::proven
+  n316["N1 · Inputs decided by other provisions"]:::notFormalized
+  n317["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n318["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -645,59 +646,61 @@ graph TD
   n305 --> n306
   n77 --> n307
   n306 --> n307
-  n44 --> n308
-  n45 --> n308
-  n57 --> n308
-  n60 --> n308
-  n77 --> n308
-  n78 --> n308
-  n80 --> n308
-  n101 --> n308
-  n102 --> n308
-  n103 --> n308
-  n44 --> n311
-  n45 --> n311
-  n53 --> n311
-  n55 --> n311
-  n56 --> n311
-  n58 --> n311
-  n73 --> n311
-  n74 --> n311
-  n75 --> n311
-  n76 --> n311
-  n81 --> n311
-  n82 --> n311
-  n83 --> n311
-  n84 --> n311
-  n85 --> n311
-  n87 --> n311
-  n88 --> n311
-  n89 --> n311
-  n90 --> n311
-  n91 --> n311
-  n92 --> n311
-  n93 --> n311
-  n94 --> n311
-  n97 --> n311
-  n100 --> n311
-  n309 --> n311
-  n310 --> n311
+  n74 --> n308
+  n307 --> n308
+  n44 --> n309
+  n45 --> n309
+  n57 --> n309
+  n60 --> n309
+  n77 --> n309
+  n78 --> n309
+  n80 --> n309
+  n101 --> n309
+  n102 --> n309
+  n103 --> n309
+  n44 --> n312
+  n45 --> n312
+  n53 --> n312
+  n55 --> n312
+  n56 --> n312
+  n58 --> n312
+  n73 --> n312
+  n74 --> n312
+  n75 --> n312
+  n76 --> n312
+  n81 --> n312
+  n82 --> n312
+  n83 --> n312
+  n84 --> n312
+  n85 --> n312
+  n87 --> n312
+  n88 --> n312
+  n89 --> n312
+  n90 --> n312
+  n91 --> n312
+  n92 --> n312
+  n93 --> n312
+  n94 --> n312
+  n97 --> n312
+  n100 --> n312
+  n310 --> n312
   n311 --> n312
-  n44 --> n313
-  n50 --> n313
-  n11 --> n314
-  n1 --> n315
-  n5 --> n315
-  n6 --> n315
-  n8 --> n315
-  n37 --> n315
-  n314 --> n315
-  n38 --> n315
-  n30 --> n316
-  n32 --> n317
-  n34 --> n317
-  n39 --> n317
-  n42 --> n317
+  n312 --> n313
+  n44 --> n314
+  n50 --> n314
+  n11 --> n315
+  n1 --> n316
+  n5 --> n316
+  n6 --> n316
+  n8 --> n316
+  n37 --> n316
+  n315 --> n316
+  n38 --> n316
+  n30 --> n317
+  n32 --> n318
+  n34 --> n318
+  n39 --> n318
+  n42 --> n318
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1022,16 +1025,17 @@ graph TD
   n305["R276"]:::proven
   n306["R277"]:::proven
   n307["R278"]:::proven
-  n308["R70"]:::proven
-  n309["R87"]:::proven
-  n310["R94"]:::proven
-  n311["R35"]:::proven
-  n312["R48"]:::proven
-  n313["R11"]:::proven
-  n314["R2"]:::proven
-  n315["N1"]:::notFormalized
-  n316["N2"]:::notFormalized
-  n317["N4"]:::notFormalized
+  n308["R279"]:::proven
+  n309["R70"]:::proven
+  n310["R87"]:::proven
+  n311["R94"]:::proven
+  n312["R35"]:::proven
+  n313["R48"]:::proven
+  n314["R11"]:::proven
+  n315["R2"]:::proven
+  n316["N1"]:::notFormalized
+  n317["N2"]:::notFormalized
+  n318["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1429,68 +1433,70 @@ graph TD
   n305 -.-> n306
   n77 -.-> n307
   n306 -.-> n307
-  n44 --> n308
-  n57 --> n308
-  n45 --> n308
-  n101 --> n308
-  n102 --> n308
-  n103 --> n308
-  n78 --> n308
-  n77 --> n308
-  n80 --> n308
-  n60 -.-> n308
-  n93 --> n311
-  n55 --> n311
-  n94 --> n311
-  n81 --> n311
-  n91 --> n311
-  n84 --> n311
-  n58 --> n311
-  n87 --> n311
-  n97 --> n311
-  n310 --> n311
-  n44 --> n311
-  n73 --> n311
-  n56 --> n311
-  n100 --> n311
-  n92 --> n311
-  n85 --> n311
-  n53 --> n311
-  n45 --> n311
-  n89 --> n311
-  n90 --> n311
-  n309 --> n311
-  n82 --> n311
-  n74 --> n311
-  n83 --> n311
-  n76 --> n311
-  n75 --> n311
-  n88 -.-> n311
+  n307 --> n308
+  n74 -.-> n308
+  n44 --> n309
+  n57 --> n309
+  n45 --> n309
+  n101 --> n309
+  n102 --> n309
+  n103 --> n309
+  n78 --> n309
+  n77 --> n309
+  n80 --> n309
+  n60 -.-> n309
+  n93 --> n312
   n55 --> n312
-  n311 --> n312
+  n94 --> n312
   n81 --> n312
   n91 --> n312
   n84 --> n312
   n58 --> n312
   n87 --> n312
+  n97 --> n312
+  n311 --> n312
+  n44 --> n312
   n73 --> n312
-  n45 --> n312
+  n56 --> n312
   n100 --> n312
-  n44 -.-> n313
-  n50 -.-> n313
-  n11 -.-> n314
-  n1 -.-> n315
-  n5 -.-> n315
-  n6 -.-> n315
-  n8 -.-> n315
-  n37 -.-> n315
-  n314 -.-> n315
-  n38 -.-> n315
-  n30 -.-> n316
-  n32 -.-> n317
-  n34 -.-> n317
-  n39 -.-> n317
-  n42 -.-> n317
+  n92 --> n312
+  n85 --> n312
+  n53 --> n312
+  n45 --> n312
+  n89 --> n312
+  n90 --> n312
+  n310 --> n312
+  n82 --> n312
+  n74 --> n312
+  n83 --> n312
+  n76 --> n312
+  n75 --> n312
+  n88 -.-> n312
+  n55 --> n313
+  n312 --> n313
+  n81 --> n313
+  n91 --> n313
+  n84 --> n313
+  n58 --> n313
+  n87 --> n313
+  n73 --> n313
+  n45 --> n313
+  n100 --> n313
+  n44 -.-> n314
+  n50 -.-> n314
+  n11 -.-> n315
+  n1 -.-> n316
+  n5 -.-> n316
+  n6 -.-> n316
+  n8 -.-> n316
+  n37 -.-> n316
+  n315 -.-> n316
+  n38 -.-> n316
+  n30 -.-> n317
+  n32 -.-> n318
+  n34 -.-> n318
+  n39 -.-> n318
+  n42 -.-> n318
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3973,6 +3979,14 @@ When a mutual insurer converts to a stock company, policyholders' ownership righ
 A corporation's 10% abatement applies to its taxable income earned in a province, allocated among the provinces where it has permanent establishments: all of it where it has establishments in only one, none where it has none, and otherwise half in proportion to gross revenue and half in proportion to salaries and wages (only one if the other total is nil). Sales go to the establishment in the destination province, else to the negotiator's, and exports to a country with no establishment go where the goods were made; partnership revenue and wages count by the partner's share. Insurers, banks, railways, airlines, carriers and pipelines use their own formulas. Proven: nothing allocated without an establishment, everything with only one, no place over the total, and the bank and airline formulas within the total.
 
 **Lean:** [`Canteen.ITA.ProvincialAllocation.share`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L42), [`Canteen.ITA.ProvincialAllocation.Establishment`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L45), [`Canteen.ITA.ProvincialAllocation.totalRevenue`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L54), [`Canteen.ITA.ProvincialAllocation.totalWages`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L55), [`Canteen.ITA.ProvincialAllocation.allocate`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L57), [`Canteen.ITA.ProvincialAllocation.abatement`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L67), [`Canteen.ITA.ProvincialAllocation.Sale`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L73), [`Canteen.ITA.ProvincialAllocation.attributeSale`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L85), [`Canteen.ITA.ProvincialAllocation.partnershipShare`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L93), [`Canteen.ITA.ProvincialAllocation.insurer`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L98), [`Canteen.ITA.ProvincialAllocation.bank`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L101), [`Canteen.ITA.ProvincialAllocation.halves`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L105), [`Canteen.ITA.ProvincialAllocation.airline`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L108), [`Canteen.ITA.ProvincialAllocation.share_le`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L114), [`Canteen.ITA.ProvincialAllocation.none_here`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L120), [`Canteen.ITA.ProvincialAllocation.only_here`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L128), [`Canteen.ITA.ProvincialAllocation.allocate_le`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L148), [`Canteen.ITA.ProvincialAllocation.bank_le`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L167), [`Canteen.ITA.ProvincialAllocation.airline_le`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L170)
+
+### R279. Income earned in a province by an individual
+
+**Status:** proven · **Citation:** ITA 120(1), (2), (4); ITR 2601(1)-(4), 2602, 2603(1)-(3), 2604, 2605, 2606(1), 2607 · **Uses:** R41, R278
+
+An individual's income is earned in the province where they reside on the last day of the year, except business income allocated to permanent establishments in other provinces or countries: all of a business's income where its establishments are all in one place, none where it has none, and otherwise half by gross revenue (miles, for truckers and bus operators) and half by wages, each business separately, prorated if the total exceeds income. A non-resident's employment and business income in each province is prorated to their taxable income earned in Canada. Income not earned in a province bears a 48% federal surtax; income earned in Quebec gives a 3% deemed payment. Proven: all income at home and no surtax when every establishment is there, the prorated amount within the allocation, and the surtax and deemed payment within 48% and 3% of the tax.
+
+**Lean:** [`Canteen.ITA.IndividualAllocation.Business`](../../Canteen/ITA/Reg2600/IndividualAllocation.lean#L30), [`Canteen.ITA.IndividualAllocation.rawIn`](../../Canteen/ITA/Reg2600/IndividualAllocation.lean#L37), [`Canteen.ITA.IndividualAllocation.places`](../../Canteen/ITA/Reg2600/IndividualAllocation.lean#L40), [`Canteen.ITA.IndividualAllocation.rawTotal`](../../Canteen/ITA/Reg2600/IndividualAllocation.lean#L44), [`Canteen.ITA.IndividualAllocation.earnedIn`](../../Canteen/ITA/Reg2600/IndividualAllocation.lean#L46), [`Canteen.ITA.IndividualAllocation.onlyAtHome`](../../Canteen/ITA/Reg2600/IndividualAllocation.lean#L50), [`Canteen.ITA.IndividualAllocation.incomeIn`](../../Canteen/ITA/Reg2600/IndividualAllocation.lean#L53), [`Canteen.ITA.IndividualAllocation.inProvinces`](../../Canteen/ITA/Reg2600/IndividualAllocation.lean#L60), [`Canteen.ITA.IndividualAllocation.surtax`](../../Canteen/ITA/Reg2600/IndividualAllocation.lean#L64), [`Canteen.ITA.IndividualAllocation.schoolingCredit`](../../Canteen/ITA/Reg2600/IndividualAllocation.lean#L68), [`Canteen.ITA.IndividualAllocation.nonResidentRaw`](../../Canteen/ITA/Reg2600/IndividualAllocation.lean#L72), [`Canteen.ITA.IndividualAllocation.nonResidentIn`](../../Canteen/ITA/Reg2600/IndividualAllocation.lean#L77), [`Canteen.ITA.IndividualAllocation.earnedIn_le`](../../Canteen/ITA/Reg2600/IndividualAllocation.lean#L84), [`Canteen.ITA.IndividualAllocation.at_home`](../../Canteen/ITA/Reg2600/IndividualAllocation.lean#L93), [`Canteen.ITA.IndividualAllocation.no_surtax`](../../Canteen/ITA/Reg2600/IndividualAllocation.lean#L100), [`Canteen.ITA.IndividualAllocation.surtax_le`](../../Canteen/ITA/Reg2600/IndividualAllocation.lean#L114), [`Canteen.ITA.IndividualAllocation.schoolingCredit_le`](../../Canteen/ITA/Reg2600/IndividualAllocation.lean#L121)
 
 ### R70. A corporation's year, to taxable income and tax
 

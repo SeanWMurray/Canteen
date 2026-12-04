@@ -277,6 +277,7 @@ import Canteen.ITA.S125_7.ExecutiveCompensation
 import Canteen.ITA.S211.LifeInvestmentIncome
 import Canteen.ITA.S139_1.Demutualization
 import Canteen.ITA.Reg400.ProvincialAllocation
+import Canteen.ITA.Reg2600.IndividualAllocation
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3539,6 +3540,25 @@ def blueprint : Blueprint where
             ``ProvincialAllocation.only_here, ``ProvincialAllocation.allocate_le,
             ``ProvincialAllocation.bank_le, ``ProvincialAllocation.airline_le],
           uses := ["R44", "R277"] },
+        { id := "R279", kind := .law, title := "Income earned in a province by an individual", citation := "ITA 120(1), (2), (4); ITR 2601(1)-(4), 2602, 2603(1)-(3), 2604, 2605, 2606(1), 2607"
+          statement := "An individual's income is earned in the province where they reside on the last day of the year, except " ++
+            "business income allocated to permanent establishments in other provinces or countries: all of a " ++
+            "business's income where its establishments are all in one place, none where it has none, and otherwise " ++
+            "half by gross revenue (miles, for truckers and bus operators) and half by wages, each business " ++
+            "separately, prorated if the total exceeds income. A non-resident's employment and business income in " ++
+            "each province is prorated to their taxable income earned in Canada. Income not earned in a province " ++
+            "bears a 48% federal surtax; income earned in Quebec gives a 3% deemed payment. Proven: all income at " ++
+            "home and no surtax when every establishment is there, the prorated amount within the allocation, and the " ++
+            "surtax and deemed payment within 48% and 3% of the tax."
+          lean := [``IndividualAllocation.Business, ``IndividualAllocation.rawIn,
+            ``IndividualAllocation.places, ``IndividualAllocation.rawTotal, ``IndividualAllocation.earnedIn,
+            ``IndividualAllocation.onlyAtHome, ``IndividualAllocation.incomeIn,
+            ``IndividualAllocation.inProvinces, ``IndividualAllocation.surtax,
+            ``IndividualAllocation.schoolingCredit, ``IndividualAllocation.nonResidentRaw,
+            ``IndividualAllocation.nonResidentIn, ``IndividualAllocation.earnedIn_le,
+            ``IndividualAllocation.at_home, ``IndividualAllocation.no_surtax,
+            ``IndividualAllocation.surtax_le, ``IndividualAllocation.schoolingCredit_le],
+          uses := ["R41", "R278"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

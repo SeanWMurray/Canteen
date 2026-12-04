@@ -306,6 +306,7 @@ import Canteen.ITA.S125_7.ExecutiveCompensation
 import Canteen.ITA.S211.LifeInvestmentIncome
 import Canteen.ITA.S139_1.Demutualization
 import Canteen.ITA.Reg400.ProvincialAllocation
+import Canteen.ITA.Reg2600.IndividualAllocation
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -657,3 +658,4 @@ import Canteen.Tests.ExecutiveCompensation
 import Canteen.Tests.LifeInvestmentIncome
 import Canteen.Tests.Demutualization
 import Canteen.Tests.ProvincialAllocation
+import Canteen.Tests.IndividualAllocation
