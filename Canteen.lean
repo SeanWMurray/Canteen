@@ -330,6 +330,7 @@ import Canteen.ITA.S96.PartnershipRules
 import Canteen.ITA.S37.ResearchRules
 import Canteen.ITA.S129.RefundTiming
 import Canteen.ITA.S89.AccountResets
+import Canteen.ITA.S247.TransferPricingRules
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -705,3 +706,4 @@ import Canteen.Tests.PartnershipRules
 import Canteen.Tests.ResearchRules
 import Canteen.Tests.RefundTiming
 import Canteen.Tests.AccountResets
+import Canteen.Tests.TransferPricingRules

@@ -299,6 +299,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S37/ResearchRules.lean`: 37(1.1) to (7) and (10) to (13), the rest of the SR&ED rules: related businesses, foreign salary, foreign SR&ED, filing and non-arm's length work
 - `S129/RefundTiming.lean`: 129(2) to (2.2), (3.1), (5), (5.1), (7) and (8): set-off and interest on dividend refunds, the 1981 relief, and the opening eligible and non-eligible refundable dividend tax accounts
 - `S89/AccountResets.lean`: 89(1.01) to (3), (7), (12), (13) and (14.1) to (15): capital dividend account resets, simultaneous dividends, the 2006 opening general rate income pool, and revoking the 89(11) election
+- `S247/TransferPricingRules.lean`: 247(1.1), (1.2), (2.03) to (2.1), (4.1), (5) to (7.1), (9), (11), (14) and (15): the rest of transfer pricing
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

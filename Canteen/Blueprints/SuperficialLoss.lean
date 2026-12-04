@@ -301,6 +301,7 @@ import Canteen.ITA.S96.PartnershipRules
 import Canteen.ITA.S37.ResearchRules
 import Canteen.ITA.S129.RefundTiming
 import Canteen.ITA.S89.AccountResets
+import Canteen.ITA.S247.TransferPricingRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4152,6 +4153,27 @@ def blueprint : Blueprint where
             ``AccountResets.no_consent_invalid, ``AccountResets.late_revocation, ``AccountResets.three_years,
             ``AccountResets.explain],
           uses := ["R26", "R47", "R159", "R301"] },
+        { id := "R303", kind := .law, title := "Transfer pricing: order of operations, the documentation exemption, gross revenue, and affiliate carve-outs", citation := "ITA 247(1.1), (1.2), (2.03), (2.04), (2.1), (4.1), (5)-(7.1), (9), (11), (14), (15)"
+          statement := "Transactions are analyzed by their economically relevant characteristics, consistently with the Transfer " ++
+            "Pricing Guidelines and their most appropriate method; the (2.02) adjustments are made before the other " ++
+            "provisions (245 included) apply to the adjusted amounts. (4) does not apply where prescribed conditions " ++
+            "and documentation are met. For the penalty threshold, a member's gross revenue includes its income-share " ++
+            "of a partnership's gross revenue (a deemed $1,000,000 income when nil), through tiers, and ignores " ++
+            "transactions meant to inflate it. Interest on, and guarantee fees for, 17(8)(a) or (b) amounts owed by a " ++
+            "controlled foreign affiliate are not adjusted. The Minister may reduce (13)(b) interest; and sections " ++
+            "15, 56(2), 212.3(2) and 246 do not reach amounts deemed a (12) dividend. Proven: a member's share never " ++
+            "exceeds the partnership's revenue; inflating transactions add nothing; carved-out transactions are not " ++
+            "adjusted; the Minister can only reduce interest; and tiers never raise a share."
+          lean := [``TransferPricingRules.adjustedAmounts, ``TransferPricingRules.documentationRequired,
+            ``TransferPricingRules.Interest, ``TransferPricingRules.Interest.grossRevenue,
+            ``TransferPricingRules.throughTiers, ``TransferPricingRules.Revenue,
+            ``TransferPricingRules.grossRevenue, ``TransferPricingRules.Carveout,
+            ``TransferPricingRules.Carveout.applies, ``TransferPricingRules.withCarveouts,
+            ``TransferPricingRules.interestAfter, ``TransferPricingRules.stillReached,
+            ``TransferPricingRules.share_le, ``TransferPricingRules.inflate_nil,
+            ``TransferPricingRules.carveout_nil, ``TransferPricingRules.interest_le,
+            ``TransferPricingRules.tiers_le, ``TransferPricingRules.explain],
+          uses := ["R101", "R171", "R175", "R302"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

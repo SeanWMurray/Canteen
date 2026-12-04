@@ -1,0 +1,33 @@
+Income Tax Act, subsections 247(1.1), (1.2), (2.03), (2.04), (2.1), (4.1), (5) to (7.1), (9), (11), (14) and (15)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+247(1.1) For the purposes of this section, a transaction or series of transactions is to be analyzed and determined with reference to the economically relevant characteristics of the transaction or series.
+
+247(1.2) For the purposes of the definitions actual conditions and arm’s length conditions in subsection (1), the word “conditions” is to be interpreted broadly, and includes, but is not limited to, price, rate, gross margin, net margin, the division of profit, contributions to costs and any commercial or financial information relevant to the determination of the quantum or nature of initial amounts or adjusted amounts, as the case may be.
+
+247(2.03) For the purposes of determining the effect of this Part in relation to a taxpayer or a partnership, each of the analysis and determination of a transaction or series of transactions under subsection (1.1), the identification of arm’s length conditions under paragraph (2)(b) and the determination of amounts under subsection (2.02) are to be made so as to best achieve consistency with the Transfer Pricing Guidelines.
+
+247(2.04) For the purposes of this Part, whether a transaction or series of transactions includes actual conditions that differ from arm’s length conditions is to be determined through an analysis where the most appropriate method is selected and applied in accordance with the Transfer Pricing Guidelines.
+
+247(2.1) For the purpose of applying subsection (2.02) in the context of the other provisions of this Act, the following order is to be applied:(a)first determine each of the initial amounts;(b)then make the adjustments, if any, to each of the initial amounts; and(c)then apply each of the provisions of this Act (other than subsection (2.02) and, for greater certainty, including section 245) using the adjusted amounts.
+
+247(4.1) Subsection (4) does not apply to a taxpayer or partnership for a particular taxation year or fiscal period in respect of a transaction or series if the taxpayer or partnership(a)meets prescribed conditions; and(b)makes, obtains and provides prescribed documentation in prescribed manner.
+
+247(5) For the purpose of subparagraph 247(3)(b)(i), where a taxpayer is a member of a partnership in a taxation year, the taxpayer’s gross revenue for the year as a member of the partnership from any activities carried on by means of the partnership is deemed to be that proportion of the amount that would be the partnership’s gross revenue from the activities if it were a taxpayer (to the extent that amount does not include amounts received or receivable from other partnerships of which the taxpayer is a member in the year), for a fiscal period of the partnership that ends in the year, that(a)the taxpayer’s share of the income or loss of the partnership from its activities for the periodis of(b)the income or loss of the partnership from its activities for the period,and where the income and loss of the partnership from its activities are nil for the period, the income of the partnership from its activities for the period is deemed to be $1,000,000 for the purpose of determining a taxpayer’s share of the partnership’s income from its activities for the purpose of this subsection.
+
+247(6) For the purposes of this section, where a person is a member of a partnership that is a member of another partnership,(a)the person is deemed to be a member of the other partnership; and(b)the person’s share of the income or loss of the other partnership is deemed to be equal to the amount of that income or loss to which the person is directly or indirectly entitled.
+
+247(7) Where, in a taxation year of a corporation resident in Canada, a non-resident person owes an amount to the corporation, the non-resident person is a controlled foreign affiliate of the corporation for the purpose of section 17 throughout the period in the year during which the amount is owing and it is established that the amount owing is an amount owing described in paragraph 17(8)(a) or (b), subsection (2.02) does not apply to adjust the amount of interest paid, payable or accruing in the year on the amount owing.
+
+247(7.1) Subsection (2.02) does not apply to adjust an amount of consideration paid, payable or accruing to a corporation resident in Canada (in this subsection referred to as the “parent”) in a taxation year of the parent for the provision of a guarantee to a person or partnership (in this subsection referred to as the “lender”) for the repayment, in whole or in part, of a particular amount owing to the lender by a non-resident person, if(a)the non-resident person is a controlled foreign affiliate of the parent for the purposes of section 17 throughout the period in the year during which the particular amount is owing; and(b)it is established that the particular amount would be an amount owing described in paragraph 17(8)(a) or (b) if it were owed to the parent.
+
+247(9) For the purposes of determining a taxpayer’s gross revenue under subparagraph 247(3)(b)(i) and subsection 247(5), a transaction or series of transactions is deemed not to have occurred, if one of the purposes of the transaction or series was to increase the taxpayer’s gross revenue for the purpose of subsection 247(3).
+
+247(11) Sections 152, 158, 159, 162 to 167 and Division J of Part I apply to this Part, with such modifications as the circumstances require.
+
+247(14) If the amount of a dividend is reduced under paragraph (13)(a), the amount of interest payable by a taxpayer because of paragraph (13)(b) may be reduced to the amount that the Minister considers appropriate, having regard to all the circumstances, including the provision of reciprocal treatment by the country in which the non-resident person referred to in subsection (13) is resident.
+
+247(15) Section 15, subsections 56(2) and 212.3(2) and section 246 do not apply in respect of an amount to the extent that a dividend is deemed by subsection (12) (determined without reference to subsection (13)) to have been paid in respect of the amount.
