@@ -319,8 +319,9 @@ flowchart BT
   v310["247(5) gross revenue"]:::prov
   v311["86.1 foreign spin-offs"]:::prov
   v312["12(3) interest accrual"]:::prov
-  v313["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v314["50(2) bad personal-use debts"]:::prov
+  v313["20(1)(l)(ii) lenders reserve"]:::prov
+  v314["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v315["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -450,13 +451,13 @@ flowchart BT
   v163 --> v289
   v209 --> v294
   v182 --> v310
-  v19 --> v313
-  v20 --> v313
-  v32 --> v313
-  v80 --> v313
-  v71 --> v313
-  v81 --> v313
-  v73 --> v313
-  v35 --> v313
+  v19 --> v314
+  v20 --> v314
+  v32 --> v314
+  v80 --> v314
+  v71 --> v314
+  v81 --> v314
+  v73 --> v314
+  v35 --> v314
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

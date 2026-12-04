@@ -333,6 +333,7 @@ import Canteen.ITA.S89.AccountResets
 import Canteen.ITA.S247.TransferPricingRules
 import Canteen.ITA.S86_1.ForeignSpinOff
 import Canteen.ITA.S12.AccrualRules
+import Canteen.ITA.S20.LendingReserves
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -711,3 +712,4 @@ import Canteen.Tests.AccountResets
 import Canteen.Tests.TransferPricingRules
 import Canteen.Tests.ForeignSpinOff
 import Canteen.Tests.AccrualRules
+import Canteen.Tests.LendingReserves

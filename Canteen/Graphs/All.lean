@@ -291,6 +291,7 @@ import Canteen.ITA.S89.AccountResets
 import Canteen.ITA.S247.TransferPricingRules
 import Canteen.ITA.S86_1.ForeignSpinOff
 import Canteen.ITA.S12.AccrualRules
+import Canteen.ITA.S20.LendingReserves
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -697,6 +698,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S247.TransferPricingRules, "247(5) gross revenue"),
    (`Canteen.ITA.S86_1.ForeignSpinOff, "86.1 foreign spin-offs"),
    (`Canteen.ITA.S12.AccrualRules, "12(3) interest accrual"),
+   (`Canteen.ITA.S20.LendingReserves, "20(1)(l)(ii) lenders reserve"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

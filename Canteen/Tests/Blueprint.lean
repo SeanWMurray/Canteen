@@ -403,6 +403,7 @@ R302: proven
 R303: proven
 R304: proven
 R305: proven
+R306: proven
 R70: proven
 R87: proven
 R94: proven

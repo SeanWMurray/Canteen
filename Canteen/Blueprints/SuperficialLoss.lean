@@ -304,6 +304,7 @@ import Canteen.ITA.S89.AccountResets
 import Canteen.ITA.S247.TransferPricingRules
 import Canteen.ITA.S86_1.ForeignSpinOff
 import Canteen.ITA.S12.AccrualRules
+import Canteen.ITA.S20.LendingReserves
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4215,6 +4216,27 @@ def blueprint : Blueprint where
             ``AccrualRules.income_bond, ``AccrualRules.year_not_flip, ``AccrualRules.flip_loss_nil,
             ``AccrualRules.explain],
           uses := ["R49", "R151", "R304"] },
+        { id := "R306", kind := .law, title := "Lenders' reserves and bad debts", citation := "ITA 20(1)(l)(ii), (l.1), (p)(ii); 12(1)(d.1); 20(2.3), (2.4), (27), (30)"
+          statement := "A financial institution or lender deducts a reserve for impaired loans (its specified debt obligations, " ++
+            "or loans made in the ordinary course of lending), not mark-to-market, of the percentage claimed of its " ++
+            "prescribed reserve amount plus its specified percentage of the lesser of the reasonable non-sectoral " ++
+            "reserves for the other impaired loans and 0.9 × its GAAP impairment allowance less the cumulative " ++
+            "specified reserve adjustments (0.1 × carrying amount × effective rate × days impaired / 365). Insurers " ++
+            "and lenders also deduct a credit risk reserve on guarantees and similar instruments of the lesser of a " ++
+            "reasonable amount and 90% of GAAP, included back next year, and write off the uncollectible part of " ++
+            "qualifying loans. A loan bought at fair market value from a related lender that made it in the ordinary " ++
+            "course is deemed in the ordinary course. Proven: (D) never exceeds 90% of the GAAP allowance; " ++
+            "mark-to-market property never counts; the credit risk reserve never exceeds 90% of GAAP; and a " ++
+            "non-lender has no reserve."
+          lean := [``LendingReserves.Lender, ``LendingReserves.Lender.qualifies, ``LendingReserves.Loan,
+            ``LendingReserves.Loan.inOrdinaryCourse, ``LendingReserves.eligible,
+            ``LendingReserves.Loan.adjustment, ``LendingReserves.Year, ``LendingReserves.Year.specifiedPct,
+            ``LendingReserves.Year.paraC, ``LendingReserves.Year.impaired, ``LendingReserves.Year.n,
+            ``LendingReserves.Year.capII, ``LendingReserves.Year.paraD, ``LendingReserves.Year.reserve,
+            ``LendingReserves.Year.uncollectible, ``LendingReserves.creditRisk, ``LendingReserves.reversal,
+            ``LendingReserves.paraD_le, ``LendingReserves.mtm_out, ``LendingReserves.creditRisk_le,
+            ``LendingReserves.nonlender_nil, ``LendingReserves.explain],
+          uses := ["R77", "R241", "R305"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
