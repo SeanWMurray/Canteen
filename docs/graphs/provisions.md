@@ -291,8 +291,9 @@ flowchart BT
   v282["125.7(14) executive pay repayment"]:::prov
   v283["211.1 life investment income tax"]:::prov
   v284["139.1 demutualization"]:::prov
-  v285["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v286["50(2) bad personal-use debts"]:::prov
+  v285["124/ITR 400 provincial allocation"]:::prov
+  v286["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v287["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -417,13 +418,13 @@ flowchart BT
   v144 --> v268
   v274 --> v275
   v274 --> v276
-  v19 --> v285
-  v20 --> v285
-  v32 --> v285
-  v80 --> v285
-  v71 --> v285
-  v81 --> v285
-  v73 --> v285
-  v35 --> v285
+  v19 --> v286
+  v20 --> v286
+  v32 --> v286
+  v80 --> v286
+  v71 --> v286
+  v81 --> v286
+  v73 --> v286
+  v35 --> v286
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

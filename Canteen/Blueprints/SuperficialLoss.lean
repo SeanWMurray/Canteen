@@ -276,6 +276,7 @@ import Canteen.ITA.S160.TransfereeLiability
 import Canteen.ITA.S125_7.ExecutiveCompensation
 import Canteen.ITA.S211.LifeInvestmentIncome
 import Canteen.ITA.S139_1.Demutualization
+import Canteen.ITA.Reg400.ProvincialAllocation
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3519,6 +3520,25 @@ def blueprint : Blueprint where
             ``Demutualization.presentValue_le, ``Demutualization.no_increase,
             ``Demutualization.controlled_holding],
           uses := ["R109", "R276"] },
+        { id := "R278", kind := .law, title := "Taxable income earned in a province", citation := "ITA 124(1), (4); ITR 400(2), 402(1)-(4), (6), 403, 404, 406, 407, 409, 411, 413"
+          statement := "A corporation's 10% abatement applies to its taxable income earned in a province, allocated among the " ++
+            "provinces where it has permanent establishments: all of it where it has establishments in only one, none " ++
+            "where it has none, and otherwise half in proportion to gross revenue and half in proportion to salaries " ++
+            "and wages (only one if the other total is nil). Sales go to the establishment in the destination " ++
+            "province, else to the negotiator's, and exports to a country with no establishment go where the goods " ++
+            "were made; partnership revenue and wages count by the partner's share. Insurers, banks, railways, " ++
+            "airlines, carriers and pipelines use their own formulas. Proven: nothing allocated without an " ++
+            "establishment, everything with only one, no place over the total, and the bank and airline formulas " ++
+            "within the total."
+          lean := [``ProvincialAllocation.share, ``ProvincialAllocation.Establishment,
+            ``ProvincialAllocation.totalRevenue, ``ProvincialAllocation.totalWages,
+            ``ProvincialAllocation.allocate, ``ProvincialAllocation.abatement, ``ProvincialAllocation.Sale,
+            ``ProvincialAllocation.attributeSale, ``ProvincialAllocation.partnershipShare,
+            ``ProvincialAllocation.insurer, ``ProvincialAllocation.bank, ``ProvincialAllocation.halves,
+            ``ProvincialAllocation.airline, ``ProvincialAllocation.share_le, ``ProvincialAllocation.none_here,
+            ``ProvincialAllocation.only_here, ``ProvincialAllocation.allocate_le,
+            ``ProvincialAllocation.bank_le, ``ProvincialAllocation.airline_le],
+          uses := ["R44", "R277"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

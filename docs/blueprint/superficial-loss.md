@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 317 statements:** 298 proven, 16 encoded, 3 not formalized.
+**Status of the 318 statements:** 299 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -317,16 +317,17 @@ graph TD
   n304["R275 · Repaying the wage subsidy for executive pay and dividends"]:::proven
   n305["R276 · The tax on life insurers' investment income"]:::proven
   n306["R277 · Demutualization of insurance corporations"]:::proven
-  n307["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n308["R87 · The student loan interest credit"]:::proven
-  n309["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n310["R35 · An individual's year, to taxable income and tax"]:::proven
-  n311["R48 · The minimum tax"]:::proven
-  n312["R11 · The principal residence exemption"]:::proven
-  n313["R2 · Cost of the substituted property"]:::proven
-  n314["N1 · Inputs decided by other provisions"]:::notFormalized
-  n315["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n316["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n307["R278 · Taxable income earned in a province"]:::proven
+  n308["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n309["R87 · The student loan interest credit"]:::proven
+  n310["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n311["R35 · An individual's year, to taxable income and tax"]:::proven
+  n312["R48 · The minimum tax"]:::proven
+  n313["R11 · The principal residence exemption"]:::proven
+  n314["R2 · Cost of the substituted property"]:::proven
+  n315["N1 · Inputs decided by other provisions"]:::notFormalized
+  n316["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n317["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -642,59 +643,61 @@ graph TD
   n304 --> n305
   n138 --> n306
   n305 --> n306
-  n44 --> n307
-  n45 --> n307
-  n57 --> n307
-  n60 --> n307
   n77 --> n307
-  n78 --> n307
-  n80 --> n307
-  n101 --> n307
-  n102 --> n307
-  n103 --> n307
-  n44 --> n310
-  n45 --> n310
-  n53 --> n310
-  n55 --> n310
-  n56 --> n310
-  n58 --> n310
-  n73 --> n310
-  n74 --> n310
-  n75 --> n310
-  n76 --> n310
-  n81 --> n310
-  n82 --> n310
-  n83 --> n310
-  n84 --> n310
-  n85 --> n310
-  n87 --> n310
-  n88 --> n310
-  n89 --> n310
-  n90 --> n310
-  n91 --> n310
-  n92 --> n310
-  n93 --> n310
-  n94 --> n310
-  n97 --> n310
-  n100 --> n310
-  n308 --> n310
-  n309 --> n310
+  n306 --> n307
+  n44 --> n308
+  n45 --> n308
+  n57 --> n308
+  n60 --> n308
+  n77 --> n308
+  n78 --> n308
+  n80 --> n308
+  n101 --> n308
+  n102 --> n308
+  n103 --> n308
+  n44 --> n311
+  n45 --> n311
+  n53 --> n311
+  n55 --> n311
+  n56 --> n311
+  n58 --> n311
+  n73 --> n311
+  n74 --> n311
+  n75 --> n311
+  n76 --> n311
+  n81 --> n311
+  n82 --> n311
+  n83 --> n311
+  n84 --> n311
+  n85 --> n311
+  n87 --> n311
+  n88 --> n311
+  n89 --> n311
+  n90 --> n311
+  n91 --> n311
+  n92 --> n311
+  n93 --> n311
+  n94 --> n311
+  n97 --> n311
+  n100 --> n311
+  n309 --> n311
   n310 --> n311
-  n44 --> n312
-  n50 --> n312
-  n11 --> n313
-  n1 --> n314
-  n5 --> n314
-  n6 --> n314
-  n8 --> n314
-  n37 --> n314
-  n313 --> n314
-  n38 --> n314
-  n30 --> n315
-  n32 --> n316
-  n34 --> n316
-  n39 --> n316
-  n42 --> n316
+  n311 --> n312
+  n44 --> n313
+  n50 --> n313
+  n11 --> n314
+  n1 --> n315
+  n5 --> n315
+  n6 --> n315
+  n8 --> n315
+  n37 --> n315
+  n314 --> n315
+  n38 --> n315
+  n30 --> n316
+  n32 --> n317
+  n34 --> n317
+  n39 --> n317
+  n42 --> n317
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1018,16 +1021,17 @@ graph TD
   n304["R275"]:::proven
   n305["R276"]:::proven
   n306["R277"]:::proven
-  n307["R70"]:::proven
-  n308["R87"]:::proven
-  n309["R94"]:::proven
-  n310["R35"]:::proven
-  n311["R48"]:::proven
-  n312["R11"]:::proven
-  n313["R2"]:::proven
-  n314["N1"]:::notFormalized
-  n315["N2"]:::notFormalized
-  n316["N4"]:::notFormalized
+  n307["R278"]:::proven
+  n308["R70"]:::proven
+  n309["R87"]:::proven
+  n310["R94"]:::proven
+  n311["R35"]:::proven
+  n312["R48"]:::proven
+  n313["R11"]:::proven
+  n314["R2"]:::proven
+  n315["N1"]:::notFormalized
+  n316["N2"]:::notFormalized
+  n317["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1423,68 +1427,70 @@ graph TD
   n304 -.-> n305
   n138 -.-> n306
   n305 -.-> n306
-  n44 --> n307
-  n57 --> n307
-  n45 --> n307
-  n101 --> n307
-  n102 --> n307
-  n103 --> n307
-  n78 --> n307
-  n77 --> n307
-  n80 --> n307
-  n60 -.-> n307
-  n93 --> n310
-  n55 --> n310
-  n94 --> n310
-  n81 --> n310
-  n91 --> n310
-  n84 --> n310
-  n58 --> n310
-  n87 --> n310
-  n97 --> n310
-  n309 --> n310
-  n44 --> n310
-  n73 --> n310
-  n56 --> n310
-  n100 --> n310
-  n92 --> n310
-  n85 --> n310
-  n53 --> n310
-  n45 --> n310
-  n89 --> n310
-  n90 --> n310
-  n308 --> n310
-  n82 --> n310
-  n74 --> n310
-  n83 --> n310
-  n76 --> n310
-  n75 --> n310
-  n88 -.-> n310
+  n77 -.-> n307
+  n306 -.-> n307
+  n44 --> n308
+  n57 --> n308
+  n45 --> n308
+  n101 --> n308
+  n102 --> n308
+  n103 --> n308
+  n78 --> n308
+  n77 --> n308
+  n80 --> n308
+  n60 -.-> n308
+  n93 --> n311
   n55 --> n311
-  n310 --> n311
+  n94 --> n311
   n81 --> n311
   n91 --> n311
   n84 --> n311
   n58 --> n311
   n87 --> n311
+  n97 --> n311
+  n310 --> n311
+  n44 --> n311
   n73 --> n311
-  n45 --> n311
+  n56 --> n311
   n100 --> n311
-  n44 -.-> n312
-  n50 -.-> n312
-  n11 -.-> n313
-  n1 -.-> n314
-  n5 -.-> n314
-  n6 -.-> n314
-  n8 -.-> n314
-  n37 -.-> n314
-  n313 -.-> n314
-  n38 -.-> n314
-  n30 -.-> n315
-  n32 -.-> n316
-  n34 -.-> n316
-  n39 -.-> n316
-  n42 -.-> n316
+  n92 --> n311
+  n85 --> n311
+  n53 --> n311
+  n45 --> n311
+  n89 --> n311
+  n90 --> n311
+  n309 --> n311
+  n82 --> n311
+  n74 --> n311
+  n83 --> n311
+  n76 --> n311
+  n75 --> n311
+  n88 -.-> n311
+  n55 --> n312
+  n311 --> n312
+  n81 --> n312
+  n91 --> n312
+  n84 --> n312
+  n58 --> n312
+  n87 --> n312
+  n73 --> n312
+  n45 --> n312
+  n100 --> n312
+  n44 -.-> n313
+  n50 -.-> n313
+  n11 -.-> n314
+  n1 -.-> n315
+  n5 -.-> n315
+  n6 -.-> n315
+  n8 -.-> n315
+  n37 -.-> n315
+  n314 -.-> n315
+  n38 -.-> n315
+  n30 -.-> n316
+  n32 -.-> n317
+  n34 -.-> n317
+  n39 -.-> n317
+  n42 -.-> n317
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3959,6 +3965,14 @@ A life insurer pays 15% of the investment income it is deemed to earn on behalf 
 When a mutual insurer converts to a stock company, policyholders' ownership rights are disposed of at no gain or loss; shares of the insurer or its holding corporation received for them cost nil and are not taxed now; any other benefit (cash, policy enhancements, premium reductions valued at their present value) is a dividend from the insurer, costing its value, and an insurance benefit is also a premium paid to the insurer. A group policyholder passing benefits on to the individuals covered shifts the dividend to them, or adds the payment to the cost of its tax-free shares. The insurer's paid-up capital excludes the increase, and a widely held, mostly liquid holding corporation does not acquire control. Proven: shares bring no dividend and nil cost, the dividend split between stakeholder and individuals without doubling, matching deemed premiums, the present value within the reductions, the paid-up capital increase ground out, and a controlled holding corporation acquiring control.
 
 **Lean:** [`Canteen.ITA.Demutualization.Kind.taxable`](../../Canteen/ITA/S139_1/Demutualization.lean#L43), [`Canteen.ITA.Demutualization.Kind.specified`](../../Canteen/ITA/S139_1/Demutualization.lean#L48), [`Canteen.ITA.Demutualization.presentValue`](../../Canteen/ITA/S139_1/Demutualization.lean#L53), [`Canteen.ITA.Demutualization.Benefit.dividend`](../../Canteen/ITA/S139_1/Demutualization.lean#L68), [`Canteen.ITA.Demutualization.Benefit.individualDividends`](../../Canteen/ITA/S139_1/Demutualization.lean#L71), [`Canteen.ITA.Demutualization.Benefit.cost`](../../Canteen/ITA/S139_1/Demutualization.lean#L74), [`Canteen.ITA.Demutualization.Benefit.insurerPremium`](../../Canteen/ITA/S139_1/Demutualization.lean#L78), [`Canteen.ITA.Demutualization.sharePayment`](../../Canteen/ITA/S139_1/Demutualization.lean#L81), [`Canteen.ITA.Demutualization.paidUpCapital`](../../Canteen/ITA/S139_1/Demutualization.lean#L86), [`Canteen.ITA.Demutualization.Holding.noAcquisition`](../../Canteen/ITA/S139_1/Demutualization.lean#L96), [`Canteen.ITA.Demutualization.shares`](../../Canteen/ITA/S139_1/Demutualization.lean#L101), [`Canteen.ITA.Demutualization.split`](../../Canteen/ITA/S139_1/Demutualization.lean#L105), [`Canteen.ITA.Demutualization.premiums_match`](../../Canteen/ITA/S139_1/Demutualization.lean#L112), [`Canteen.ITA.Demutualization.presentValue_le`](../../Canteen/ITA/S139_1/Demutualization.lean#L116), [`Canteen.ITA.Demutualization.no_increase`](../../Canteen/ITA/S139_1/Demutualization.lean#L127), [`Canteen.ITA.Demutualization.controlled_holding`](../../Canteen/ITA/S139_1/Demutualization.lean#L133)
+
+### R278. Taxable income earned in a province
+
+**Status:** proven · **Citation:** ITA 124(1), (4); ITR 400(2), 402(1)-(4), (6), 403, 404, 406, 407, 409, 411, 413 · **Uses:** R44, R277
+
+A corporation's 10% abatement applies to its taxable income earned in a province, allocated among the provinces where it has permanent establishments: all of it where it has establishments in only one, none where it has none, and otherwise half in proportion to gross revenue and half in proportion to salaries and wages (only one if the other total is nil). Sales go to the establishment in the destination province, else to the negotiator's, and exports to a country with no establishment go where the goods were made; partnership revenue and wages count by the partner's share. Insurers, banks, railways, airlines, carriers and pipelines use their own formulas. Proven: nothing allocated without an establishment, everything with only one, no place over the total, and the bank and airline formulas within the total.
+
+**Lean:** [`Canteen.ITA.ProvincialAllocation.share`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L42), [`Canteen.ITA.ProvincialAllocation.Establishment`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L45), [`Canteen.ITA.ProvincialAllocation.totalRevenue`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L54), [`Canteen.ITA.ProvincialAllocation.totalWages`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L55), [`Canteen.ITA.ProvincialAllocation.allocate`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L57), [`Canteen.ITA.ProvincialAllocation.abatement`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L67), [`Canteen.ITA.ProvincialAllocation.Sale`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L73), [`Canteen.ITA.ProvincialAllocation.attributeSale`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L85), [`Canteen.ITA.ProvincialAllocation.partnershipShare`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L93), [`Canteen.ITA.ProvincialAllocation.insurer`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L98), [`Canteen.ITA.ProvincialAllocation.bank`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L101), [`Canteen.ITA.ProvincialAllocation.halves`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L105), [`Canteen.ITA.ProvincialAllocation.airline`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L108), [`Canteen.ITA.ProvincialAllocation.share_le`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L114), [`Canteen.ITA.ProvincialAllocation.none_here`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L120), [`Canteen.ITA.ProvincialAllocation.only_here`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L128), [`Canteen.ITA.ProvincialAllocation.allocate_le`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L148), [`Canteen.ITA.ProvincialAllocation.bank_le`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L167), [`Canteen.ITA.ProvincialAllocation.airline_le`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L170)
 
 ### R70. A corporation's year, to taxable income and tax
 
