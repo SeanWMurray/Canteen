@@ -305,6 +305,7 @@ import Canteen.ITA.S247.TransferPricingRules
 import Canteen.ITA.S86_1.ForeignSpinOff
 import Canteen.ITA.S12.AccrualRules
 import Canteen.ITA.S20.LendingReserves
+import Canteen.ITA.S20.DeductionRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4237,6 +4238,32 @@ def blueprint : Blueprint where
             ``LendingReserves.paraD_le, ``LendingReserves.mtm_out, ``LendingReserves.creditRisk_le,
             ``LendingReserves.nonlender_nil, ``LendingReserves.explain],
           uses := ["R77", "R241", "R305"] },
+        { id := "R307", kind := .law, title := "Special bad debts, land mortgages, conventions, foreign taxes, terminal loss limits and assumed undertakings", citation := "ITA 20(1.1), (1.2), (4.1), (4.11), (5), (5.1), (9), (10), (12), (12.1), (13), (14.2), (16.1)-(16.3), (19), (20), (24), (25), (27.1), (28)"
+          statement := "Bad debts for timber resource property proceeds are deductible, and for zero-emission vehicles to the " ++
+            "lesser of the 13(7)(i)(ii) share of the amount owing and the capital cost less that share of what was " ++
+            "realized. A seller of depreciable property who took a land mortgage and sells it at a loss deducts the " ++
+            "shortfall, less any gain over capital cost (all of it for timber). 20(1)(cc) amounts may be spread over " ++
+            "ten years; two conventions a year are deductible; foreign non-business-income tax and 126(4.1) foreign " ++
+            "tax may be deducted within limits; the accrued interest on a transferred discounted obligation is " ++
+            "computed; 20(16) terminal losses are barred for expensive cars, replaced 13(4.3) property and continuing " ++
+            "Class 14.1, with fiscal-period timing for individuals; life insurance dispositions give a loss up to " ++
+            "amounts included; a reasonable payment to assume an undertaking is deductible on a timely joint " ++
+            "election, with no reserve; and rental income from a building not yet in use can be sheltered by CCA. " ++
+            "Proven: the vehicle deduction never exceeds its capital cost; the mortgage deduction never exceeds the " ++
+            "shortfall; the spread ends after ten years; expensive cars have no terminal loss; an elected assumption " ++
+            "ends the reserve; and the building CCA never exceeds the rent."
+          lean := [``DeductionRules.timberBadDebt, ``DeductionRules.zevProceeds, ``DeductionRules.zevBadDebt,
+            ``DeductionRules.Mortgage, ``DeductionRules.Mortgage.shortfall,
+            ``DeductionRules.Mortgage.deduction, ``DeductionRules.spread, ``DeductionRules.Convention,
+            ``DeductionRules.conventions, ``DeductionRules.foreignTax12, ``DeductionRules.foreignTax12_1,
+            ``DeductionRules.accruedOnTransfer, ``DeductionRules.TerminalFacts,
+            ``DeductionRules.TerminalFacts.allowed, ``DeductionRules.fiscalPeriodBasis,
+            ``DeductionRules.lifePolicyLoss, ``DeductionRules.Assumption, ``DeductionRules.Assumption.valid,
+            ``DeductionRules.Assumption.deduction, ``DeductionRules.Assumption.reserveAllowed,
+            ``DeductionRules.buildingCca, ``DeductionRules.zev_le, ``DeductionRules.mortgage_le,
+            ``DeductionRules.spread_ends, ``DeductionRules.car_no_loss, ``DeductionRules.elected_no_reserve,
+            ``DeductionRules.building_le, ``DeductionRules.explain],
+          uses := ["R24", "R151", "R174", "R306"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

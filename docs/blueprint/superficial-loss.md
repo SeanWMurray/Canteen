@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 346 statements:** 327 proven, 16 encoded, 3 not formalized.
+**Status of the 347 statements:** 328 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -346,16 +346,17 @@ graph TD
   n333["R304 · Foreign spin-offs"]:::proven
   n334["R305 · Interest accrual, investment contracts, strip bonds, NISA Fund No. 2 and flipped property"]:::proven
   n335["R306 · Lenders' reserves and bad debts"]:::proven
-  n336["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n337["R87 · The student loan interest credit"]:::proven
-  n338["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n339["R35 · An individual's year, to taxable income and tax"]:::proven
-  n340["R48 · The minimum tax"]:::proven
-  n341["R11 · The principal residence exemption"]:::proven
-  n342["R2 · Cost of the substituted property"]:::proven
-  n343["N1 · Inputs decided by other provisions"]:::notFormalized
-  n344["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n345["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n336["R307 · Special bad debts, land mortgages, conventions, foreign taxes, terminal loss limits and assumed undertakings"]:::proven
+  n337["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n338["R87 · The student loan interest credit"]:::proven
+  n339["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n340["R35 · An individual's year, to taxable income and tax"]:::proven
+  n341["R48 · The minimum tax"]:::proven
+  n342["R11 · The principal residence exemption"]:::proven
+  n343["R2 · Cost of the substituted property"]:::proven
+  n344["N1 · Inputs decided by other provisions"]:::notFormalized
+  n345["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n346["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -756,59 +757,63 @@ graph TD
   n108 --> n335
   n270 --> n335
   n334 --> n335
-  n44 --> n336
-  n45 --> n336
-  n57 --> n336
-  n60 --> n336
-  n77 --> n336
-  n78 --> n336
-  n80 --> n336
-  n101 --> n336
-  n102 --> n336
-  n103 --> n336
-  n44 --> n339
-  n45 --> n339
-  n53 --> n339
-  n55 --> n339
-  n56 --> n339
-  n58 --> n339
-  n73 --> n339
-  n74 --> n339
-  n75 --> n339
-  n76 --> n339
-  n81 --> n339
-  n82 --> n339
-  n83 --> n339
-  n84 --> n339
-  n85 --> n339
-  n87 --> n339
-  n88 --> n339
-  n89 --> n339
-  n90 --> n339
-  n91 --> n339
-  n92 --> n339
-  n93 --> n339
-  n94 --> n339
-  n97 --> n339
-  n100 --> n339
-  n337 --> n339
-  n338 --> n339
+  n58 --> n336
+  n180 --> n336
+  n203 --> n336
+  n335 --> n336
+  n44 --> n337
+  n45 --> n337
+  n57 --> n337
+  n60 --> n337
+  n77 --> n337
+  n78 --> n337
+  n80 --> n337
+  n101 --> n337
+  n102 --> n337
+  n103 --> n337
+  n44 --> n340
+  n45 --> n340
+  n53 --> n340
+  n55 --> n340
+  n56 --> n340
+  n58 --> n340
+  n73 --> n340
+  n74 --> n340
+  n75 --> n340
+  n76 --> n340
+  n81 --> n340
+  n82 --> n340
+  n83 --> n340
+  n84 --> n340
+  n85 --> n340
+  n87 --> n340
+  n88 --> n340
+  n89 --> n340
+  n90 --> n340
+  n91 --> n340
+  n92 --> n340
+  n93 --> n340
+  n94 --> n340
+  n97 --> n340
+  n100 --> n340
+  n338 --> n340
   n339 --> n340
-  n44 --> n341
-  n50 --> n341
-  n11 --> n342
-  n1 --> n343
-  n5 --> n343
-  n6 --> n343
-  n8 --> n343
-  n37 --> n343
-  n342 --> n343
-  n38 --> n343
-  n30 --> n344
-  n32 --> n345
-  n34 --> n345
-  n39 --> n345
-  n42 --> n345
+  n340 --> n341
+  n44 --> n342
+  n50 --> n342
+  n11 --> n343
+  n1 --> n344
+  n5 --> n344
+  n6 --> n344
+  n8 --> n344
+  n37 --> n344
+  n343 --> n344
+  n38 --> n344
+  n30 --> n345
+  n32 --> n346
+  n34 --> n346
+  n39 --> n346
+  n42 --> n346
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1161,16 +1166,17 @@ graph TD
   n333["R304"]:::proven
   n334["R305"]:::proven
   n335["R306"]:::proven
-  n336["R70"]:::proven
-  n337["R87"]:::proven
-  n338["R94"]:::proven
-  n339["R35"]:::proven
-  n340["R48"]:::proven
-  n341["R11"]:::proven
-  n342["R2"]:::proven
-  n343["N1"]:::notFormalized
-  n344["N2"]:::notFormalized
-  n345["N4"]:::notFormalized
+  n336["R307"]:::proven
+  n337["R70"]:::proven
+  n338["R87"]:::proven
+  n339["R94"]:::proven
+  n340["R35"]:::proven
+  n341["R48"]:::proven
+  n342["R11"]:::proven
+  n343["R2"]:::proven
+  n344["N1"]:::notFormalized
+  n345["N2"]:::notFormalized
+  n346["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1651,68 +1657,72 @@ graph TD
   n108 -.-> n335
   n270 -.-> n335
   n334 -.-> n335
-  n44 --> n336
-  n57 --> n336
-  n45 --> n336
-  n101 --> n336
-  n102 --> n336
-  n103 --> n336
-  n78 --> n336
-  n77 --> n336
-  n80 --> n336
-  n60 -.-> n336
-  n93 --> n339
-  n55 --> n339
-  n94 --> n339
-  n81 --> n339
-  n91 --> n339
-  n84 --> n339
-  n58 --> n339
-  n87 --> n339
-  n97 --> n339
-  n338 --> n339
-  n44 --> n339
-  n73 --> n339
-  n56 --> n339
-  n100 --> n339
-  n92 --> n339
-  n85 --> n339
-  n53 --> n339
-  n45 --> n339
-  n89 --> n339
-  n90 --> n339
-  n337 --> n339
-  n82 --> n339
-  n74 --> n339
-  n83 --> n339
-  n76 --> n339
-  n75 --> n339
-  n88 -.-> n339
+  n58 -.-> n336
+  n180 -.-> n336
+  n203 -.-> n336
+  n335 -.-> n336
+  n44 --> n337
+  n57 --> n337
+  n45 --> n337
+  n101 --> n337
+  n102 --> n337
+  n103 --> n337
+  n78 --> n337
+  n77 --> n337
+  n80 --> n337
+  n60 -.-> n337
+  n93 --> n340
   n55 --> n340
-  n339 --> n340
+  n94 --> n340
   n81 --> n340
   n91 --> n340
   n84 --> n340
   n58 --> n340
   n87 --> n340
+  n97 --> n340
+  n339 --> n340
+  n44 --> n340
   n73 --> n340
-  n45 --> n340
+  n56 --> n340
   n100 --> n340
-  n44 -.-> n341
-  n50 -.-> n341
-  n11 -.-> n342
-  n1 -.-> n343
-  n5 -.-> n343
-  n6 -.-> n343
-  n8 -.-> n343
-  n37 -.-> n343
-  n342 -.-> n343
-  n38 -.-> n343
-  n30 -.-> n344
-  n32 -.-> n345
-  n34 -.-> n345
-  n39 -.-> n345
-  n42 -.-> n345
+  n92 --> n340
+  n85 --> n340
+  n53 --> n340
+  n45 --> n340
+  n89 --> n340
+  n90 --> n340
+  n338 --> n340
+  n82 --> n340
+  n74 --> n340
+  n83 --> n340
+  n76 --> n340
+  n75 --> n340
+  n88 -.-> n340
+  n55 --> n341
+  n340 --> n341
+  n81 --> n341
+  n91 --> n341
+  n84 --> n341
+  n58 --> n341
+  n87 --> n341
+  n73 --> n341
+  n45 --> n341
+  n100 --> n341
+  n44 -.-> n342
+  n50 -.-> n342
+  n11 -.-> n343
+  n1 -.-> n344
+  n5 -.-> n344
+  n6 -.-> n344
+  n8 -.-> n344
+  n37 -.-> n344
+  n343 -.-> n344
+  n38 -.-> n344
+  n30 -.-> n345
+  n32 -.-> n346
+  n34 -.-> n346
+  n39 -.-> n346
+  n42 -.-> n346
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4419,6 +4429,14 @@ Corporations, partnerships and similar holders include interest on a debt obliga
 A financial institution or lender deducts a reserve for impaired loans (its specified debt obligations, or loans made in the ordinary course of lending), not mark-to-market, of the percentage claimed of its prescribed reserve amount plus its specified percentage of the lesser of the reasonable non-sectoral reserves for the other impaired loans and 0.9 × its GAAP impairment allowance less the cumulative specified reserve adjustments (0.1 × carrying amount × effective rate × days impaired / 365). Insurers and lenders also deduct a credit risk reserve on guarantees and similar instruments of the lesser of a reasonable amount and 90% of GAAP, included back next year, and write off the uncollectible part of qualifying loans. A loan bought at fair market value from a related lender that made it in the ordinary course is deemed in the ordinary course. Proven: (D) never exceeds 90% of the GAAP allowance; mark-to-market property never counts; the credit risk reserve never exceeds 90% of GAAP; and a non-lender has no reserve.
 
 **Lean:** [`Canteen.ITA.LendingReserves.Lender`](../../Canteen/ITA/S20/LendingReserves.lean#L41), [`Canteen.ITA.LendingReserves.Lender.qualifies`](../../Canteen/ITA/S20/LendingReserves.lean#L49), [`Canteen.ITA.LendingReserves.Loan`](../../Canteen/ITA/S20/LendingReserves.lean#L51), [`Canteen.ITA.LendingReserves.Loan.inOrdinaryCourse`](../../Canteen/ITA/S20/LendingReserves.lean#L75), [`Canteen.ITA.LendingReserves.eligible`](../../Canteen/ITA/S20/LendingReserves.lean#L78), [`Canteen.ITA.LendingReserves.Loan.adjustment`](../../Canteen/ITA/S20/LendingReserves.lean#L82), [`Canteen.ITA.LendingReserves.Year`](../../Canteen/ITA/S20/LendingReserves.lean#L87), [`Canteen.ITA.LendingReserves.Year.specifiedPct`](../../Canteen/ITA/S20/LendingReserves.lean#L101), [`Canteen.ITA.LendingReserves.Year.paraC`](../../Canteen/ITA/S20/LendingReserves.lean#L106), [`Canteen.ITA.LendingReserves.Year.impaired`](../../Canteen/ITA/S20/LendingReserves.lean#L111), [`Canteen.ITA.LendingReserves.Year.n`](../../Canteen/ITA/S20/LendingReserves.lean#L114), [`Canteen.ITA.LendingReserves.Year.capII`](../../Canteen/ITA/S20/LendingReserves.lean#L117), [`Canteen.ITA.LendingReserves.Year.paraD`](../../Canteen/ITA/S20/LendingReserves.lean#L120), [`Canteen.ITA.LendingReserves.Year.reserve`](../../Canteen/ITA/S20/LendingReserves.lean#L124), [`Canteen.ITA.LendingReserves.Year.uncollectible`](../../Canteen/ITA/S20/LendingReserves.lean#L127), [`Canteen.ITA.LendingReserves.creditRisk`](../../Canteen/ITA/S20/LendingReserves.lean#L131), [`Canteen.ITA.LendingReserves.reversal`](../../Canteen/ITA/S20/LendingReserves.lean#L139), [`Canteen.ITA.LendingReserves.paraD_le`](../../Canteen/ITA/S20/LendingReserves.lean#L142), [`Canteen.ITA.LendingReserves.mtm_out`](../../Canteen/ITA/S20/LendingReserves.lean#L155), [`Canteen.ITA.LendingReserves.creditRisk_le`](../../Canteen/ITA/S20/LendingReserves.lean#L159), [`Canteen.ITA.LendingReserves.nonlender_nil`](../../Canteen/ITA/S20/LendingReserves.lean#L169), [`Canteen.ITA.LendingReserves.explain`](../../Canteen/ITA/S20/LendingReserves.lean#L173)
+
+### R307. Special bad debts, land mortgages, conventions, foreign taxes, terminal loss limits and assumed undertakings
+
+**Status:** proven · **Citation:** ITA 20(1.1), (1.2), (4.1), (4.11), (5), (5.1), (9), (10), (12), (12.1), (13), (14.2), (16.1)-(16.3), (19), (20), (24), (25), (27.1), (28) · **Uses:** R24, R151, R174, R306
+
+Bad debts for timber resource property proceeds are deductible, and for zero-emission vehicles to the lesser of the 13(7)(i)(ii) share of the amount owing and the capital cost less that share of what was realized. A seller of depreciable property who took a land mortgage and sells it at a loss deducts the shortfall, less any gain over capital cost (all of it for timber). 20(1)(cc) amounts may be spread over ten years; two conventions a year are deductible; foreign non-business-income tax and 126(4.1) foreign tax may be deducted within limits; the accrued interest on a transferred discounted obligation is computed; 20(16) terminal losses are barred for expensive cars, replaced 13(4.3) property and continuing Class 14.1, with fiscal-period timing for individuals; life insurance dispositions give a loss up to amounts included; a reasonable payment to assume an undertaking is deductible on a timely joint election, with no reserve; and rental income from a building not yet in use can be sheltered by CCA. Proven: the vehicle deduction never exceeds its capital cost; the mortgage deduction never exceeds the shortfall; the spread ends after ten years; expensive cars have no terminal loss; an elected assumption ends the reserve; and the building CCA never exceeds the rent.
+
+**Lean:** [`Canteen.ITA.DeductionRules.timberBadDebt`](../../Canteen/ITA/S20/DeductionRules.lean#L58), [`Canteen.ITA.DeductionRules.zevProceeds`](../../Canteen/ITA/S20/DeductionRules.lean#L61), [`Canteen.ITA.DeductionRules.zevBadDebt`](../../Canteen/ITA/S20/DeductionRules.lean#L65), [`Canteen.ITA.DeductionRules.Mortgage`](../../Canteen/ITA/S20/DeductionRules.lean#L69), [`Canteen.ITA.DeductionRules.Mortgage.shortfall`](../../Canteen/ITA/S20/DeductionRules.lean#L81), [`Canteen.ITA.DeductionRules.Mortgage.deduction`](../../Canteen/ITA/S20/DeductionRules.lean#L84), [`Canteen.ITA.DeductionRules.spread`](../../Canteen/ITA/S20/DeductionRules.lean#L90), [`Canteen.ITA.DeductionRules.Convention`](../../Canteen/ITA/S20/DeductionRules.lean#L93), [`Canteen.ITA.DeductionRules.conventions`](../../Canteen/ITA/S20/DeductionRules.lean#L105), [`Canteen.ITA.DeductionRules.foreignTax12`](../../Canteen/ITA/S20/DeductionRules.lean#L109), [`Canteen.ITA.DeductionRules.foreignTax12_1`](../../Canteen/ITA/S20/DeductionRules.lean#L112), [`Canteen.ITA.DeductionRules.accruedOnTransfer`](../../Canteen/ITA/S20/DeductionRules.lean#L115), [`Canteen.ITA.DeductionRules.TerminalFacts`](../../Canteen/ITA/S20/DeductionRules.lean#L118), [`Canteen.ITA.DeductionRules.TerminalFacts.allowed`](../../Canteen/ITA/S20/DeductionRules.lean#L127), [`Canteen.ITA.DeductionRules.fiscalPeriodBasis`](../../Canteen/ITA/S20/DeductionRules.lean#L131), [`Canteen.ITA.DeductionRules.lifePolicyLoss`](../../Canteen/ITA/S20/DeductionRules.lean#L135), [`Canteen.ITA.DeductionRules.Assumption`](../../Canteen/ITA/S20/DeductionRules.lean#L138), [`Canteen.ITA.DeductionRules.Assumption.valid`](../../Canteen/ITA/S20/DeductionRules.lean#L147), [`Canteen.ITA.DeductionRules.Assumption.deduction`](../../Canteen/ITA/S20/DeductionRules.lean#L150), [`Canteen.ITA.DeductionRules.Assumption.reserveAllowed`](../../Canteen/ITA/S20/DeductionRules.lean#L153), [`Canteen.ITA.DeductionRules.buildingCca`](../../Canteen/ITA/S20/DeductionRules.lean#L156), [`Canteen.ITA.DeductionRules.zev_le`](../../Canteen/ITA/S20/DeductionRules.lean#L159), [`Canteen.ITA.DeductionRules.mortgage_le`](../../Canteen/ITA/S20/DeductionRules.lean#L163), [`Canteen.ITA.DeductionRules.spread_ends`](../../Canteen/ITA/S20/DeductionRules.lean#L171), [`Canteen.ITA.DeductionRules.car_no_loss`](../../Canteen/ITA/S20/DeductionRules.lean#L176), [`Canteen.ITA.DeductionRules.elected_no_reserve`](../../Canteen/ITA/S20/DeductionRules.lean#L180), [`Canteen.ITA.DeductionRules.building_le`](../../Canteen/ITA/S20/DeductionRules.lean#L184), [`Canteen.ITA.DeductionRules.explain`](../../Canteen/ITA/S20/DeductionRules.lean#L188)
 
 ### R70. A corporation's year, to taxable income and tax
 
