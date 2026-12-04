@@ -308,6 +308,7 @@ import Canteen.ITA.S139_1.Demutualization
 import Canteen.ITA.Reg400.ProvincialAllocation
 import Canteen.ITA.Reg2600.IndividualAllocation
 import Canteen.ITA.S256_1.AttributeTrading
+import Canteen.ITA.S214.DeemedPayments
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -661,3 +662,4 @@ import Canteen.Tests.Demutualization
 import Canteen.Tests.ProvincialAllocation
 import Canteen.Tests.IndividualAllocation
 import Canteen.Tests.AttributeTrading
+import Canteen.Tests.DeemedPayments

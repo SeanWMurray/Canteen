@@ -279,6 +279,7 @@ import Canteen.ITA.S139_1.Demutualization
 import Canteen.ITA.Reg400.ProvincialAllocation
 import Canteen.ITA.Reg2600.IndividualAllocation
 import Canteen.ITA.S256_1.AttributeTrading
+import Canteen.ITA.S214.DeemedPayments
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3578,6 +3579,26 @@ def blueprint : Blueprint where
             ``AttributeTrading.no_avoidance, ``AttributeTrading.self_caught,
             ``AttributeTrading.relation_restored, ``AttributeTrading.restricted_of_applies],
           uses := ["R20", "R109", "R279"] },
+        { id := "R281", kind := .law, title := "Amounts deemed paid to non-residents", citation := "ITA 214(1), (3)(a), (e), (f), (3.1), (6)-(10), (14), (15)"
+          statement := "For Part XIII, a shareholder benefit to a non-resident is a dividend, a mortgage investment corporation " ++
+            "dividend is interest, and trust income is paid on the earliest of payment, 90 days after the trust's " ++
+            "year end and an emigration year end. Guarantee, standby and restructuring fees are interest. When a " ++
+            "non-resident sells or redeems a Canadian-issued debt to a resident, the accrued interest and, unless it " ++
+            "is an excluded obligation (issued at 97% or more with a yield no more than 4/3 of its coupon, public " ++
+            "issue or fully exempt), the discount over the issue price are deemed interest; a round trip from a " ++
+            "resident measures the gain from the earlier price; and a non-resident who bought from a resident is " ++
+            "liable only for the days it held. Proven: benefits are dividends and fees interest, trust income deemed " ++
+            "paid by 90 days after the year end, no discount on excluded obligations or without a gain, nothing " ++
+            "between non-residents, and the liable part within the tax."
+          lean := [``DeemedPayments.Inclusion, ``DeemedPayments.deemedKind, ``DeemedPayments.deemedPayment,
+            ``DeemedPayments.trustPaymentDay, ``DeemedPayments.Obligation,
+            ``DeemedPayments.Obligation.excluded8c, ``DeemedPayments.Obligation.excluded,
+            ``DeemedPayments.Transfer, ``DeemedPayments.Transfer.six, ``DeemedPayments.Transfer.seven,
+            ``DeemedPayments.Transfer.deemedInterest, ``DeemedPayments.Transfer.liablePart,
+            ``DeemedPayments.benefit_dividend, ``DeemedPayments.fees_interest, ``DeemedPayments.trust_day_le,
+            ``DeemedPayments.excluded_no_discount, ``DeemedPayments.no_gain,
+            ``DeemedPayments.between_nonresidents, ``DeemedPayments.liablePart_le],
+          uses := ["R82", "R280"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

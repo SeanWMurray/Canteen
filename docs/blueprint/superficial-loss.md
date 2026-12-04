@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 320 statements:** 301 proven, 16 encoded, 3 not formalized.
+**Status of the 321 statements:** 302 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -320,16 +320,17 @@ graph TD
   n307["R278 · Taxable income earned in a province"]:::proven
   n308["R279 · Income earned in a province by an individual"]:::proven
   n309["R280 · Deemed acquisition of control: attribute trading"]:::proven
-  n310["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n311["R87 · The student loan interest credit"]:::proven
-  n312["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n313["R35 · An individual's year, to taxable income and tax"]:::proven
-  n314["R48 · The minimum tax"]:::proven
-  n315["R11 · The principal residence exemption"]:::proven
-  n316["R2 · Cost of the substituted property"]:::proven
-  n317["N1 · Inputs decided by other provisions"]:::notFormalized
-  n318["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n319["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n310["R281 · Amounts deemed paid to non-residents"]:::proven
+  n311["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n312["R87 · The student loan interest credit"]:::proven
+  n313["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n314["R35 · An individual's year, to taxable income and tax"]:::proven
+  n315["R48 · The minimum tax"]:::proven
+  n316["R11 · The principal residence exemption"]:::proven
+  n317["R2 · Cost of the substituted property"]:::proven
+  n318["N1 · Inputs decided by other provisions"]:::notFormalized
+  n319["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n320["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -652,59 +653,61 @@ graph TD
   n54 --> n309
   n138 --> n309
   n308 --> n309
-  n44 --> n310
-  n45 --> n310
-  n57 --> n310
-  n60 --> n310
-  n77 --> n310
-  n78 --> n310
-  n80 --> n310
-  n101 --> n310
-  n102 --> n310
-  n103 --> n310
-  n44 --> n313
-  n45 --> n313
-  n53 --> n313
-  n55 --> n313
-  n56 --> n313
-  n58 --> n313
-  n73 --> n313
-  n74 --> n313
-  n75 --> n313
-  n76 --> n313
-  n81 --> n313
-  n82 --> n313
-  n83 --> n313
-  n84 --> n313
-  n85 --> n313
-  n87 --> n313
-  n88 --> n313
-  n89 --> n313
-  n90 --> n313
-  n91 --> n313
-  n92 --> n313
-  n93 --> n313
-  n94 --> n313
-  n97 --> n313
-  n100 --> n313
-  n311 --> n313
-  n312 --> n313
+  n113 --> n310
+  n309 --> n310
+  n44 --> n311
+  n45 --> n311
+  n57 --> n311
+  n60 --> n311
+  n77 --> n311
+  n78 --> n311
+  n80 --> n311
+  n101 --> n311
+  n102 --> n311
+  n103 --> n311
+  n44 --> n314
+  n45 --> n314
+  n53 --> n314
+  n55 --> n314
+  n56 --> n314
+  n58 --> n314
+  n73 --> n314
+  n74 --> n314
+  n75 --> n314
+  n76 --> n314
+  n81 --> n314
+  n82 --> n314
+  n83 --> n314
+  n84 --> n314
+  n85 --> n314
+  n87 --> n314
+  n88 --> n314
+  n89 --> n314
+  n90 --> n314
+  n91 --> n314
+  n92 --> n314
+  n93 --> n314
+  n94 --> n314
+  n97 --> n314
+  n100 --> n314
+  n312 --> n314
   n313 --> n314
-  n44 --> n315
-  n50 --> n315
-  n11 --> n316
-  n1 --> n317
-  n5 --> n317
-  n6 --> n317
-  n8 --> n317
-  n37 --> n317
-  n316 --> n317
-  n38 --> n317
-  n30 --> n318
-  n32 --> n319
-  n34 --> n319
-  n39 --> n319
-  n42 --> n319
+  n314 --> n315
+  n44 --> n316
+  n50 --> n316
+  n11 --> n317
+  n1 --> n318
+  n5 --> n318
+  n6 --> n318
+  n8 --> n318
+  n37 --> n318
+  n317 --> n318
+  n38 --> n318
+  n30 --> n319
+  n32 --> n320
+  n34 --> n320
+  n39 --> n320
+  n42 --> n320
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1031,16 +1034,17 @@ graph TD
   n307["R278"]:::proven
   n308["R279"]:::proven
   n309["R280"]:::proven
-  n310["R70"]:::proven
-  n311["R87"]:::proven
-  n312["R94"]:::proven
-  n313["R35"]:::proven
-  n314["R48"]:::proven
-  n315["R11"]:::proven
-  n316["R2"]:::proven
-  n317["N1"]:::notFormalized
-  n318["N2"]:::notFormalized
-  n319["N4"]:::notFormalized
+  n310["R281"]:::proven
+  n311["R70"]:::proven
+  n312["R87"]:::proven
+  n313["R94"]:::proven
+  n314["R35"]:::proven
+  n315["R48"]:::proven
+  n316["R11"]:::proven
+  n317["R2"]:::proven
+  n318["N1"]:::notFormalized
+  n319["N2"]:::notFormalized
+  n320["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1443,68 +1447,70 @@ graph TD
   n54 -.-> n309
   n138 -.-> n309
   n308 -.-> n309
-  n44 --> n310
-  n57 --> n310
-  n45 --> n310
-  n101 --> n310
-  n102 --> n310
-  n103 --> n310
-  n78 --> n310
-  n77 --> n310
-  n80 --> n310
-  n60 -.-> n310
-  n93 --> n313
-  n55 --> n313
-  n94 --> n313
-  n81 --> n313
-  n91 --> n313
-  n84 --> n313
-  n58 --> n313
-  n87 --> n313
-  n97 --> n313
-  n312 --> n313
-  n44 --> n313
-  n73 --> n313
-  n56 --> n313
-  n100 --> n313
-  n92 --> n313
-  n85 --> n313
-  n53 --> n313
-  n45 --> n313
-  n89 --> n313
-  n90 --> n313
-  n311 --> n313
-  n82 --> n313
-  n74 --> n313
-  n83 --> n313
-  n76 --> n313
-  n75 --> n313
-  n88 -.-> n313
+  n113 -.-> n310
+  n309 -.-> n310
+  n44 --> n311
+  n57 --> n311
+  n45 --> n311
+  n101 --> n311
+  n102 --> n311
+  n103 --> n311
+  n78 --> n311
+  n77 --> n311
+  n80 --> n311
+  n60 -.-> n311
+  n93 --> n314
   n55 --> n314
-  n313 --> n314
+  n94 --> n314
   n81 --> n314
   n91 --> n314
   n84 --> n314
   n58 --> n314
   n87 --> n314
+  n97 --> n314
+  n313 --> n314
+  n44 --> n314
   n73 --> n314
-  n45 --> n314
+  n56 --> n314
   n100 --> n314
-  n44 -.-> n315
-  n50 -.-> n315
-  n11 -.-> n316
-  n1 -.-> n317
-  n5 -.-> n317
-  n6 -.-> n317
-  n8 -.-> n317
-  n37 -.-> n317
-  n316 -.-> n317
-  n38 -.-> n317
-  n30 -.-> n318
-  n32 -.-> n319
-  n34 -.-> n319
-  n39 -.-> n319
-  n42 -.-> n319
+  n92 --> n314
+  n85 --> n314
+  n53 --> n314
+  n45 --> n314
+  n89 --> n314
+  n90 --> n314
+  n312 --> n314
+  n82 --> n314
+  n74 --> n314
+  n83 --> n314
+  n76 --> n314
+  n75 --> n314
+  n88 -.-> n314
+  n55 --> n315
+  n314 --> n315
+  n81 --> n315
+  n91 --> n315
+  n84 --> n315
+  n58 --> n315
+  n87 --> n315
+  n73 --> n315
+  n45 --> n315
+  n100 --> n315
+  n44 -.-> n316
+  n50 -.-> n316
+  n11 -.-> n317
+  n1 -.-> n318
+  n5 -.-> n318
+  n6 -.-> n318
+  n8 -.-> n318
+  n37 -.-> n318
+  n317 -.-> n318
+  n38 -.-> n318
+  n30 -.-> n319
+  n32 -.-> n320
+  n34 -.-> n320
+  n39 -.-> n320
+  n42 -.-> n320
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4003,6 +4009,14 @@ An individual's income is earned in the province where they reside on the last d
 A person or group that comes to hold shares worth more than 75% of a corporation's equity, having held no more than 75% immediately before, without controlling it, where one of the main reasons for not controlling it is to avoid the loss and tax-attribute restrictions, is deemed to acquire control of it and of each corporation it controls, and those corporations are deemed unrelated to and unaffiliated with their former relations while the 75% threshold is met. Rights to acquire shares are deemed exercised, transactions to stay under 75% are disregarded, and nil-value shares are valued on a deemed $100,000 of net assets and income. Control acquired in a series mainly to avoid those restrictions triggers them even if otherwise excepted. Proven: no deemed acquisition with control, at or below 75%, above 75% before, or without the avoidance purpose; the corporation itself always caught; and the relations restored once the threshold is no longer met.
 
 **Lean:** [`Canteen.ITA.AttributeTrading.Holding`](../../Canteen/ITA/S256_1/AttributeTrading.lean#L41), [`Canteen.ITA.AttributeTrading.Facts`](../../Canteen/ITA/S256_1/AttributeTrading.lean#L52), [`Canteen.ITA.AttributeTrading.values`](../../Canteen/ITA/S256_1/AttributeTrading.lean#L68), [`Canteen.ITA.AttributeTrading.over`](../../Canteen/ITA/S256_1/AttributeTrading.lean#L73), [`Canteen.ITA.AttributeTrading.applies`](../../Canteen/ITA/S256_1/AttributeTrading.lean#L79), [`Canteen.ITA.AttributeTrading.deemedAcquired`](../../Canteen/ITA/S256_1/AttributeTrading.lean#L82), [`Canteen.ITA.AttributeTrading.deemedUnrelated`](../../Canteen/ITA/S256_1/AttributeTrading.lean#L85), [`Canteen.ITA.AttributeTrading.sixApplies`](../../Canteen/ITA/S256_1/AttributeTrading.lean#L89), [`Canteen.ITA.AttributeTrading.restricted`](../../Canteen/ITA/S256_1/AttributeTrading.lean#L93), [`Canteen.ITA.AttributeTrading.controlled_no`](../../Canteen/ITA/S256_1/AttributeTrading.lean#L101), [`Canteen.ITA.AttributeTrading.already_over`](../../Canteen/ITA/S256_1/AttributeTrading.lean#L104), [`Canteen.ITA.AttributeTrading.not_over`](../../Canteen/ITA/S256_1/AttributeTrading.lean#L107), [`Canteen.ITA.AttributeTrading.no_avoidance`](../../Canteen/ITA/S256_1/AttributeTrading.lean#L110), [`Canteen.ITA.AttributeTrading.self_caught`](../../Canteen/ITA/S256_1/AttributeTrading.lean#L113), [`Canteen.ITA.AttributeTrading.relation_restored`](../../Canteen/ITA/S256_1/AttributeTrading.lean#L117), [`Canteen.ITA.AttributeTrading.restricted_of_applies`](../../Canteen/ITA/S256_1/AttributeTrading.lean#L120)
+
+### R281. Amounts deemed paid to non-residents
+
+**Status:** proven · **Citation:** ITA 214(1), (3)(a), (e), (f), (3.1), (6)-(10), (14), (15) · **Uses:** R82, R280
+
+For Part XIII, a shareholder benefit to a non-resident is a dividend, a mortgage investment corporation dividend is interest, and trust income is paid on the earliest of payment, 90 days after the trust's year end and an emigration year end. Guarantee, standby and restructuring fees are interest. When a non-resident sells or redeems a Canadian-issued debt to a resident, the accrued interest and, unless it is an excluded obligation (issued at 97% or more with a yield no more than 4/3 of its coupon, public issue or fully exempt), the discount over the issue price are deemed interest; a round trip from a resident measures the gain from the earlier price; and a non-resident who bought from a resident is liable only for the days it held. Proven: benefits are dividends and fees interest, trust income deemed paid by 90 days after the year end, no discount on excluded obligations or without a gain, nothing between non-residents, and the liable part within the tax.
+
+**Lean:** [`Canteen.ITA.DeemedPayments.Inclusion`](../../Canteen/ITA/S214/DeemedPayments.lean#L40), [`Canteen.ITA.DeemedPayments.deemedKind`](../../Canteen/ITA/S214/DeemedPayments.lean#L52), [`Canteen.ITA.DeemedPayments.deemedPayment`](../../Canteen/ITA/S214/DeemedPayments.lean#L57), [`Canteen.ITA.DeemedPayments.trustPaymentDay`](../../Canteen/ITA/S214/DeemedPayments.lean#L61), [`Canteen.ITA.DeemedPayments.Obligation`](../../Canteen/ITA/S214/DeemedPayments.lean#L70), [`Canteen.ITA.DeemedPayments.Obligation.excluded8c`](../../Canteen/ITA/S214/DeemedPayments.lean#L85), [`Canteen.ITA.DeemedPayments.Obligation.excluded`](../../Canteen/ITA/S214/DeemedPayments.lean#L88), [`Canteen.ITA.DeemedPayments.Transfer`](../../Canteen/ITA/S214/DeemedPayments.lean#L91), [`Canteen.ITA.DeemedPayments.Transfer.six`](../../Canteen/ITA/S214/DeemedPayments.lean#L106), [`Canteen.ITA.DeemedPayments.Transfer.seven`](../../Canteen/ITA/S214/DeemedPayments.lean#L111), [`Canteen.ITA.DeemedPayments.Transfer.deemedInterest`](../../Canteen/ITA/S214/DeemedPayments.lean#L115), [`Canteen.ITA.DeemedPayments.Transfer.liablePart`](../../Canteen/ITA/S214/DeemedPayments.lean#L121), [`Canteen.ITA.DeemedPayments.benefit_dividend`](../../Canteen/ITA/S214/DeemedPayments.lean#L131), [`Canteen.ITA.DeemedPayments.fees_interest`](../../Canteen/ITA/S214/DeemedPayments.lean#L133), [`Canteen.ITA.DeemedPayments.trust_day_le`](../../Canteen/ITA/S214/DeemedPayments.lean#L136), [`Canteen.ITA.DeemedPayments.excluded_no_discount`](../../Canteen/ITA/S214/DeemedPayments.lean#L150), [`Canteen.ITA.DeemedPayments.no_gain`](../../Canteen/ITA/S214/DeemedPayments.lean#L154), [`Canteen.ITA.DeemedPayments.between_nonresidents`](../../Canteen/ITA/S214/DeemedPayments.lean#L161), [`Canteen.ITA.DeemedPayments.liablePart_le`](../../Canteen/ITA/S214/DeemedPayments.lean#L166)
 
 ### R70. A corporation's year, to taxable income and tax
 

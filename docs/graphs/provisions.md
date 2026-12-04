@@ -294,8 +294,9 @@ flowchart BT
   v285["124/ITR 400 provincial allocation"]:::prov
   v286["120/ITR 2600 individual allocation"]:::prov
   v287["256.1 attribute trading"]:::prov
-  v288["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v289["50(2) bad personal-use debts"]:::prov
+  v288["214 deemed payments to non-residents"]:::prov
+  v289["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v290["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -421,13 +422,14 @@ flowchart BT
   v274 --> v275
   v274 --> v276
   v285 --> v286
-  v19 --> v288
-  v20 --> v288
-  v32 --> v288
-  v80 --> v288
-  v71 --> v288
-  v81 --> v288
-  v73 --> v288
-  v35 --> v288
+  v91 --> v288
+  v19 --> v289
+  v20 --> v289
+  v32 --> v289
+  v80 --> v289
+  v71 --> v289
+  v81 --> v289
+  v73 --> v289
+  v35 --> v289
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
