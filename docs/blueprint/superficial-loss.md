@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 349 statements:** 330 proven, 16 encoded, 3 not formalized.
+**Status of the 350 statements:** 331 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -349,16 +349,17 @@ graph TD
   n336["R307 · Special bad debts, land mortgages, conventions, foreign taxes, terminal loss limits and assumed undertakings"]:::proven
   n337["R308 · Flow-through shares: the 36-month window, development expenses as exploration, prohibited relationships, filings and penalties"]:::proven
   n338["R309 · Resource pool adjustments: receivables, unitizations, foreign recoveries, short years, the offset designation and partnership timing"]:::proven
-  n339["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n340["R87 · The student loan interest credit"]:::proven
-  n341["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n342["R35 · An individual's year, to taxable income and tax"]:::proven
-  n343["R48 · The minimum tax"]:::proven
-  n344["R11 · The principal residence exemption"]:::proven
-  n345["R2 · Cost of the substituted property"]:::proven
-  n346["N1 · Inputs decided by other provisions"]:::notFormalized
-  n347["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n348["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n339["R310 · Wells reclassified, partners' pool amounts, and shares issued for resource expenses: cost and paid-up capital"]:::proven
+  n340["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n341["R87 · The student loan interest credit"]:::proven
+  n342["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n343["R35 · An individual's year, to taxable income and tax"]:::proven
+  n344["R48 · The minimum tax"]:::proven
+  n345["R11 · The principal residence exemption"]:::proven
+  n346["R2 · Cost of the substituted property"]:::proven
+  n347["N1 · Inputs decided by other provisions"]:::notFormalized
+  n348["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n349["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -770,59 +771,62 @@ graph TD
   n198 --> n338
   n199 --> n338
   n337 --> n338
-  n44 --> n339
-  n45 --> n339
-  n57 --> n339
-  n60 --> n339
-  n77 --> n339
-  n78 --> n339
-  n80 --> n339
-  n101 --> n339
-  n102 --> n339
-  n103 --> n339
-  n44 --> n342
-  n45 --> n342
-  n53 --> n342
-  n55 --> n342
-  n56 --> n342
-  n58 --> n342
-  n73 --> n342
-  n74 --> n342
-  n75 --> n342
-  n76 --> n342
-  n81 --> n342
-  n82 --> n342
-  n83 --> n342
-  n84 --> n342
-  n85 --> n342
-  n87 --> n342
-  n88 --> n342
-  n89 --> n342
-  n90 --> n342
-  n91 --> n342
-  n92 --> n342
-  n93 --> n342
-  n94 --> n342
-  n97 --> n342
-  n100 --> n342
-  n340 --> n342
-  n341 --> n342
+  n198 --> n339
+  n199 --> n339
+  n338 --> n339
+  n44 --> n340
+  n45 --> n340
+  n57 --> n340
+  n60 --> n340
+  n77 --> n340
+  n78 --> n340
+  n80 --> n340
+  n101 --> n340
+  n102 --> n340
+  n103 --> n340
+  n44 --> n343
+  n45 --> n343
+  n53 --> n343
+  n55 --> n343
+  n56 --> n343
+  n58 --> n343
+  n73 --> n343
+  n74 --> n343
+  n75 --> n343
+  n76 --> n343
+  n81 --> n343
+  n82 --> n343
+  n83 --> n343
+  n84 --> n343
+  n85 --> n343
+  n87 --> n343
+  n88 --> n343
+  n89 --> n343
+  n90 --> n343
+  n91 --> n343
+  n92 --> n343
+  n93 --> n343
+  n94 --> n343
+  n97 --> n343
+  n100 --> n343
+  n341 --> n343
   n342 --> n343
-  n44 --> n344
-  n50 --> n344
-  n11 --> n345
-  n1 --> n346
-  n5 --> n346
-  n6 --> n346
-  n8 --> n346
-  n37 --> n346
-  n345 --> n346
-  n38 --> n346
-  n30 --> n347
-  n32 --> n348
-  n34 --> n348
-  n39 --> n348
-  n42 --> n348
+  n343 --> n344
+  n44 --> n345
+  n50 --> n345
+  n11 --> n346
+  n1 --> n347
+  n5 --> n347
+  n6 --> n347
+  n8 --> n347
+  n37 --> n347
+  n346 --> n347
+  n38 --> n347
+  n30 --> n348
+  n32 --> n349
+  n34 --> n349
+  n39 --> n349
+  n42 --> n349
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1178,16 +1182,17 @@ graph TD
   n336["R307"]:::proven
   n337["R308"]:::proven
   n338["R309"]:::proven
-  n339["R70"]:::proven
-  n340["R87"]:::proven
-  n341["R94"]:::proven
-  n342["R35"]:::proven
-  n343["R48"]:::proven
-  n344["R11"]:::proven
-  n345["R2"]:::proven
-  n346["N1"]:::notFormalized
-  n347["N2"]:::notFormalized
-  n348["N4"]:::notFormalized
+  n339["R310"]:::proven
+  n340["R70"]:::proven
+  n341["R87"]:::proven
+  n342["R94"]:::proven
+  n343["R35"]:::proven
+  n344["R48"]:::proven
+  n345["R11"]:::proven
+  n346["R2"]:::proven
+  n347["N1"]:::notFormalized
+  n348["N2"]:::notFormalized
+  n349["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1679,68 +1684,71 @@ graph TD
   n198 -.-> n338
   n199 -.-> n338
   n337 -.-> n338
-  n44 --> n339
-  n57 --> n339
-  n45 --> n339
-  n101 --> n339
-  n102 --> n339
-  n103 --> n339
-  n78 --> n339
-  n77 --> n339
-  n80 --> n339
-  n60 -.-> n339
-  n93 --> n342
-  n55 --> n342
-  n94 --> n342
-  n81 --> n342
-  n91 --> n342
-  n84 --> n342
-  n58 --> n342
-  n87 --> n342
-  n97 --> n342
-  n341 --> n342
-  n44 --> n342
-  n73 --> n342
-  n56 --> n342
-  n100 --> n342
-  n92 --> n342
-  n85 --> n342
-  n53 --> n342
-  n45 --> n342
-  n89 --> n342
-  n90 --> n342
-  n340 --> n342
-  n82 --> n342
-  n74 --> n342
-  n83 --> n342
-  n76 --> n342
-  n75 --> n342
-  n88 -.-> n342
+  n198 -.-> n339
+  n199 -.-> n339
+  n338 -.-> n339
+  n44 --> n340
+  n57 --> n340
+  n45 --> n340
+  n101 --> n340
+  n102 --> n340
+  n103 --> n340
+  n78 --> n340
+  n77 --> n340
+  n80 --> n340
+  n60 -.-> n340
+  n93 --> n343
   n55 --> n343
-  n342 --> n343
+  n94 --> n343
   n81 --> n343
   n91 --> n343
   n84 --> n343
   n58 --> n343
   n87 --> n343
+  n97 --> n343
+  n342 --> n343
+  n44 --> n343
   n73 --> n343
-  n45 --> n343
+  n56 --> n343
   n100 --> n343
-  n44 -.-> n344
-  n50 -.-> n344
-  n11 -.-> n345
-  n1 -.-> n346
-  n5 -.-> n346
-  n6 -.-> n346
-  n8 -.-> n346
-  n37 -.-> n346
-  n345 -.-> n346
-  n38 -.-> n346
-  n30 -.-> n347
-  n32 -.-> n348
-  n34 -.-> n348
-  n39 -.-> n348
-  n42 -.-> n348
+  n92 --> n343
+  n85 --> n343
+  n53 --> n343
+  n45 --> n343
+  n89 --> n343
+  n90 --> n343
+  n341 --> n343
+  n82 --> n343
+  n74 --> n343
+  n83 --> n343
+  n76 --> n343
+  n75 --> n343
+  n88 -.-> n343
+  n55 --> n344
+  n343 --> n344
+  n81 --> n344
+  n91 --> n344
+  n84 --> n344
+  n58 --> n344
+  n87 --> n344
+  n73 --> n344
+  n45 --> n344
+  n100 --> n344
+  n44 -.-> n345
+  n50 -.-> n345
+  n11 -.-> n346
+  n1 -.-> n347
+  n5 -.-> n347
+  n6 -.-> n347
+  n8 -.-> n347
+  n37 -.-> n347
+  n346 -.-> n347
+  n38 -.-> n347
+  n30 -.-> n348
+  n32 -.-> n349
+  n34 -.-> n349
+  n39 -.-> n349
+  n42 -.-> n349
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4471,6 +4479,14 @@ Agreements from March 2018 through 2020 have 36 months to incur renounceable exp
 Amounts receivable for property or services whose cost was primarily exploration or development expense reduce the matching pool; unitization payments reduce the recipient's pool and are the payer's expense; foreign recoveries reduce foreign exploration and development expenses, any excess (less amounts designated to a country's pools) being income; a partnership's receivables are its members'. An outlay is deducted under one provision only; rate-based limits are prorated in short years; a corporation may designate up to 30% of its prescribed development expense into its cumulative offset account; late or amended designations cost the lesser of ¼% per month and $100 per month, at most $8,000. A partnership is a person for flow-through purposes, is not at arm's length with a corporation whose look-back expense returns to it, and its members incur their shares at the fiscal period end; renunciations must also work on real timing; and lithium brine wells are mines. Proven: share consideration moves nothing; the designation never exceeds 30% of prescribed development expense; the penalty never exceeds $8,000; short years never raise a limit; and income clears the foreign pool.
 
 **Lean:** [`Canteen.ITA.ResourceAdjustments.Pool`](../../Canteen/ITA/S66/ResourceAdjustments.lean#L50), [`Canteen.ITA.ResourceAdjustments.Receivable`](../../Canteen/ITA/S66/ResourceAdjustments.lean#L58), [`Canteen.ITA.ResourceAdjustments.Receivable.toPool`](../../Canteen/ITA/S66/ResourceAdjustments.lean#L69), [`Canteen.ITA.ResourceAdjustments.payerExpense`](../../Canteen/ITA/S66/ResourceAdjustments.lean#L77), [`Canteen.ITA.ResourceAdjustments.ForeignRecovery`](../../Canteen/ITA/S66/ResourceAdjustments.lean#L81), [`Canteen.ITA.ResourceAdjustments.ForeignRecovery.income`](../../Canteen/ITA/S66/ResourceAdjustments.lean#L90), [`Canteen.ITA.ResourceAdjustments.ForeignRecovery.remaining`](../../Canteen/ITA/S66/ResourceAdjustments.lean#L93), [`Canteen.ITA.ResourceAdjustments.ForeignRecovery.toCountry`](../../Canteen/ITA/S66/ResourceAdjustments.lean#L97), [`Canteen.ITA.ResourceAdjustments.memberShare`](../../Canteen/ITA/S66/ResourceAdjustments.lean#L100), [`Canteen.ITA.ResourceAdjustments.shortYear`](../../Canteen/ITA/S66/ResourceAdjustments.lean#L103), [`Canteen.ITA.ResourceAdjustments.Offset`](../../Canteen/ITA/S66/ResourceAdjustments.lean#L106), [`Canteen.ITA.ResourceAdjustments.Offset.room`](../../Canteen/ITA/S66/ResourceAdjustments.lean#L116), [`Canteen.ITA.ResourceAdjustments.Offset.designate`](../../Canteen/ITA/S66/ResourceAdjustments.lean#L121), [`Canteen.ITA.ResourceAdjustments.designationPenalty`](../../Canteen/ITA/S66/ResourceAdjustments.lean#L124), [`Canteen.ITA.ResourceAdjustments.armsLength17`](../../Canteen/ITA/S66/ResourceAdjustments.lean#L128), [`Canteen.ITA.ResourceAdjustments.incurredOn`](../../Canteen/ITA/S66/ResourceAdjustments.lean#L132), [`Canteen.ITA.ResourceAdjustments.mayRenounce`](../../Canteen/ITA/S66/ResourceAdjustments.lean#L135), [`Canteen.ITA.ResourceAdjustments.mines`](../../Canteen/ITA/S66/ResourceAdjustments.lean#L138), [`Canteen.ITA.ResourceAdjustments.share_none`](../../Canteen/ITA/S66/ResourceAdjustments.lean#L142), [`Canteen.ITA.ResourceAdjustments.designate_le`](../../Canteen/ITA/S66/ResourceAdjustments.lean#L146), [`Canteen.ITA.ResourceAdjustments.penalty_le`](../../Canteen/ITA/S66/ResourceAdjustments.lean#L153), [`Canteen.ITA.ResourceAdjustments.short_le`](../../Canteen/ITA/S66/ResourceAdjustments.lean#L157), [`Canteen.ITA.ResourceAdjustments.income_clears`](../../Canteen/ITA/S66/ResourceAdjustments.lean#L163), [`Canteen.ITA.ResourceAdjustments.explain`](../../Canteen/ITA/S66/ResourceAdjustments.lean#L167)
+
+### R310. Wells reclassified, partners' pool amounts, and shares issued for resource expenses: cost and paid-up capital
+
+**Status:** proven · **Citation:** ITA 66.1(6.1)-(10), 66.2(5.1)-(8), 66.21(2), (5), 66.3, 66.4(5.1)-(7), 66.5 · **Uses:** R169, R170, R309
+
+On a first discovery, 24 months without production, or abandonment of a dry well, the well's renounced, unitized and earlier own development expenses (not restricted, nor, for a discovery, recent ones) less assistance become exploration expense; a well certificate is void on early production or misinformation. A partner's share of the partnership's pool amounts is its own for its year containing the partnership's year end (or a 115(4) deemed year end). Shares acquired for resource expenses, and flow-through shares, cost nil; the issuer's paid-up capital is ground by the increase less the excess of the consideration over half the expenses, with an add-back for the extra deemed dividends the grind causes. The pre-1995 cumulative offset account deduction is limited after an acquisition of control. Proven: the grind never exceeds the increase; a share sold for at most half the expenses is fully ground; flow-through shares cost nil; restricted expenses never move; and the offset deduction never exceeds the claim.
+
+**Lean:** [`Canteen.ITA.ResourcePoolRules.WellEvent`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L44), [`Canteen.ITA.ResourcePoolRules.WellExpense`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L54), [`Canteen.ITA.ResourcePoolRules.WellExpense.late`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L63), [`Canteen.ITA.ResourcePoolRules.reclassified`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L67), [`Canteen.ITA.ResourcePoolRules.certificateStands`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L73), [`Canteen.ITA.ResourcePoolRules.attributedYear`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L76), [`Canteen.ITA.ResourcePoolRules.memberShare`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L80), [`Canteen.ITA.ResourcePoolRules.pre1980Arrangement`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L83), [`Canteen.ITA.ResourcePoolRules.ShareTreatment`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L86), [`Canteen.ITA.ResourcePoolRules.acquired`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L92), [`Canteen.ITA.ResourcePoolRules.grind`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L94), [`Canteen.ITA.ResourcePoolRules.addBack`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L97), [`Canteen.ITA.ResourcePoolRules.pucAfter`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L100), [`Canteen.ITA.ResourcePoolRules.offsetDeduction`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L105), [`Canteen.ITA.ResourcePoolRules.grind_le`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L113), [`Canteen.ITA.ResourcePoolRules.full_grind`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L116), [`Canteen.ITA.ResourcePoolRules.nil_cost`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L122), [`Canteen.ITA.ResourcePoolRules.restricted_out`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L125), [`Canteen.ITA.ResourcePoolRules.offset_le`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L130), [`Canteen.ITA.ResourcePoolRules.explain`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L136)
 
 ### R70. A corporation's year, to taxable income and tax
 

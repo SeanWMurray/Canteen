@@ -306,6 +306,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S20/DeductionRules.lean`: 20(4.1) to (28): special bad debts, land mortgages, conventions, foreign taxes, terminal loss limits, life insurance, assumed undertakings and buildings not yet in use
 - `S66/FlowThroughRules.lean`: 66(12.6001) to (12.75): flow-through shares, the rest: development expenses as exploration, prohibited relationships, filings and penalties
 - `S66/ResourceAdjustments.lean`: 66(12.1) to (12.5), (13), (13.1), (14.2) to (14.6) and (16) to (21): resource pool adjustments, the cumulative offset designation and partnership timing
+- `S66/ResourcePoolRules.lean`: 66.1(6.1) to (10), 66.2(5.1) to (8), 66.21(2) and (5), 66.3, 66.4(5.1) to (7) and 66.5: reclassified wells, partners' pool amounts, and the cost and paid-up capital of shares issued for resource expenses
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

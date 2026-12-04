@@ -295,6 +295,7 @@ import Canteen.ITA.S20.LendingReserves
 import Canteen.ITA.S20.DeductionRules
 import Canteen.ITA.S66.FlowThroughRules
 import Canteen.ITA.S66.ResourceAdjustments
+import Canteen.ITA.S66.ResourcePoolRules
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -705,6 +706,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S20.DeductionRules, "20(5) land mortgages"),
    (`Canteen.ITA.S66.FlowThroughRules, "66(12.601) CDE as CEE"),
    (`Canteen.ITA.S66.ResourceAdjustments, "66(12.1) receivables"),
+   (`Canteen.ITA.S66.ResourcePoolRules, "66.3 resource shares"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

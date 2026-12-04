@@ -375,6 +375,7 @@ Canteen/
     S20/DeductionRules.lean       20(4.1)-(28): the rest of section 20
     S66/FlowThroughRules.lean     66(12.6001)-(12.75): flow-through shares, the rest
     S66/ResourceAdjustments.lean  66(12.1)-(21): resource pool adjustments
+    S66/ResourcePoolRules.lean    66.1-66.5: wells, partners' pools, resource shares
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

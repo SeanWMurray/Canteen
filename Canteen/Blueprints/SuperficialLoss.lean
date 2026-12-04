@@ -308,6 +308,7 @@ import Canteen.ITA.S20.LendingReserves
 import Canteen.ITA.S20.DeductionRules
 import Canteen.ITA.S66.FlowThroughRules
 import Canteen.ITA.S66.ResourceAdjustments
+import Canteen.ITA.S66.ResourcePoolRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4315,6 +4316,26 @@ def blueprint : Blueprint where
             ``ResourceAdjustments.penalty_le, ``ResourceAdjustments.short_le,
             ``ResourceAdjustments.income_clears, ``ResourceAdjustments.explain],
           uses := ["R169", "R170", "R308"] },
+        { id := "R310", kind := .law, title := "Wells reclassified, partners' pool amounts, and shares issued for resource expenses: cost and paid-up capital", citation := "ITA 66.1(6.1)-(10), 66.2(5.1)-(8), 66.21(2), (5), 66.3, 66.4(5.1)-(7), 66.5"
+          statement := "On a first discovery, 24 months without production, or abandonment of a dry well, the well's renounced, " ++
+            "unitized and earlier own development expenses (not restricted, nor, for a discovery, recent ones) less " ++
+            "assistance become exploration expense; a well certificate is void on early production or misinformation. " ++
+            "A partner's share of the partnership's pool amounts is its own for its year containing the partnership's " ++
+            "year end (or a 115(4) deemed year end). Shares acquired for resource expenses, and flow-through shares, " ++
+            "cost nil; the issuer's paid-up capital is ground by the increase less the excess of the consideration " ++
+            "over half the expenses, with an add-back for the extra deemed dividends the grind causes. The pre-1995 " ++
+            "cumulative offset account deduction is limited after an acquisition of control. Proven: the grind never " ++
+            "exceeds the increase; a share sold for at most half the expenses is fully ground; flow-through shares " ++
+            "cost nil; restricted expenses never move; and the offset deduction never exceeds the claim."
+          lean := [``ResourcePoolRules.WellEvent, ``ResourcePoolRules.WellExpense,
+            ``ResourcePoolRules.WellExpense.late, ``ResourcePoolRules.reclassified,
+            ``ResourcePoolRules.certificateStands, ``ResourcePoolRules.attributedYear,
+            ``ResourcePoolRules.memberShare, ``ResourcePoolRules.pre1980Arrangement,
+            ``ResourcePoolRules.ShareTreatment, ``ResourcePoolRules.acquired, ``ResourcePoolRules.grind,
+            ``ResourcePoolRules.addBack, ``ResourcePoolRules.pucAfter, ``ResourcePoolRules.offsetDeduction,
+            ``ResourcePoolRules.grind_le, ``ResourcePoolRules.full_grind, ``ResourcePoolRules.nil_cost,
+            ``ResourcePoolRules.restricted_out, ``ResourcePoolRules.offset_le, ``ResourcePoolRules.explain],
+          uses := ["R169", "R170", "R309"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
