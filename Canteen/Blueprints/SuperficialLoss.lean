@@ -302,6 +302,7 @@ import Canteen.ITA.S37.ResearchRules
 import Canteen.ITA.S129.RefundTiming
 import Canteen.ITA.S89.AccountResets
 import Canteen.ITA.S247.TransferPricingRules
+import Canteen.ITA.S86_1.ForeignSpinOff
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4174,6 +4175,25 @@ def blueprint : Blueprint where
             ``TransferPricingRules.carveout_nil, ``TransferPricingRules.interest_le,
             ``TransferPricingRules.tiers_le, ``TransferPricingRules.explain],
           uses := ["R101", "R171", "R175", "R302"] },
+        { id := "R304", kind := .law, title := "Foreign spin-offs", citation := "ITA 86.1"
+          statement := "An eligible distribution is not income and 52(2) does not apply. It must be on all the taxpayer's common " ++
+            "shares and consist solely of common shares of another corporation the distributor owned; for a " ++
+            "non-prescribed distribution both corporations are US-resident, never Canadian, the class widely held and " ++
+            "US-listed or SEC-registered, and US shareholders untaxed under the Code; for a prescribed one, the same " ++
+            "in another treaty country; the distributor informs the Minister within six months and the taxpayer " ++
+            "elects with its return. The original share's cost is split by value immediately after, the spin-off " ++
+            "share taking the part moved; a dealer's spin-off share is not an inventory acquisition; and the Minister " ++
+            "may reassess at any time if foreign tax-free status fails. Proven: the reduction never exceeds the cost, " ++
+            "cost is conserved, an eligible distribution adds no income, and a once-Canadian corporation or a missing " ++
+            "election rules it out."
+          lean := [``ForeignSpinOff.Distribution, ``ForeignSpinOff.Distribution.paraC,
+            ``ForeignSpinOff.Distribution.paraD, ``ForeignSpinOff.Distribution.informed,
+            ``ForeignSpinOff.Distribution.eligible, ``ForeignSpinOff.included, ``ForeignSpinOff.reduction,
+            ``ForeignSpinOff.allocate, ``ForeignSpinOff.inventoryAcquisitions,
+            ``ForeignSpinOff.openReassessment, ``ForeignSpinOff.reduction_le, ``ForeignSpinOff.cost_conserved,
+            ``ForeignSpinOff.eligible_nil, ``ForeignSpinOff.once_canadian, ``ForeignSpinOff.no_election,
+            ``ForeignSpinOff.explain],
+          uses := ["R27", "R65", "R303"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

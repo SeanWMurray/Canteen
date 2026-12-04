@@ -317,8 +317,9 @@ flowchart BT
   v308["129(5) opening ERDTOH"]:::prov
   v309["89(7) 2006 opening GRIP"]:::prov
   v310["247(5) gross revenue"]:::prov
-  v311["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v312["50(2) bad personal-use debts"]:::prov
+  v311["86.1 foreign spin-offs"]:::prov
+  v312["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v313["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -448,13 +449,13 @@ flowchart BT
   v163 --> v289
   v209 --> v294
   v182 --> v310
-  v19 --> v311
-  v20 --> v311
-  v32 --> v311
-  v80 --> v311
-  v71 --> v311
-  v81 --> v311
-  v73 --> v311
-  v35 --> v311
+  v19 --> v312
+  v20 --> v312
+  v32 --> v312
+  v80 --> v312
+  v71 --> v312
+  v81 --> v312
+  v73 --> v312
+  v35 --> v312
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

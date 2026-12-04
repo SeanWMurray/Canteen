@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 343 statements:** 324 proven, 16 encoded, 3 not formalized.
+**Status of the 344 statements:** 325 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -343,16 +343,17 @@ graph TD
   n330["R301 · Dividend refunds: set-off, interest, the 1981 relief and the opening eligible and non-eligible accounts"]:::proven
   n331["R302 · Capital dividend account resets, simultaneous dividends, the 2006 opening pool, and 89(11) revocations"]:::proven
   n332["R303 · Transfer pricing: order of operations, the documentation exemption, gross revenue, and affiliate carve-outs"]:::proven
-  n333["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n334["R87 · The student loan interest credit"]:::proven
-  n335["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n336["R35 · An individual's year, to taxable income and tax"]:::proven
-  n337["R48 · The minimum tax"]:::proven
-  n338["R11 · The principal residence exemption"]:::proven
-  n339["R2 · Cost of the substituted property"]:::proven
-  n340["N1 · Inputs decided by other provisions"]:::notFormalized
-  n341["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n342["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n333["R304 · Foreign spin-offs"]:::proven
+  n334["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n335["R87 · The student loan interest credit"]:::proven
+  n336["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n337["R35 · An individual's year, to taxable income and tax"]:::proven
+  n338["R48 · The minimum tax"]:::proven
+  n339["R11 · The principal residence exemption"]:::proven
+  n340["R2 · Cost of the substituted property"]:::proven
+  n341["N1 · Inputs decided by other provisions"]:::notFormalized
+  n342["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n343["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -744,59 +745,62 @@ graph TD
   n200 --> n332
   n204 --> n332
   n331 --> n332
-  n44 --> n333
-  n45 --> n333
-  n57 --> n333
-  n60 --> n333
-  n77 --> n333
-  n78 --> n333
-  n80 --> n333
-  n101 --> n333
-  n102 --> n333
-  n103 --> n333
-  n44 --> n336
-  n45 --> n336
-  n53 --> n336
-  n55 --> n336
-  n56 --> n336
-  n58 --> n336
-  n73 --> n336
-  n74 --> n336
-  n75 --> n336
-  n76 --> n336
-  n81 --> n336
-  n82 --> n336
-  n83 --> n336
-  n84 --> n336
-  n85 --> n336
-  n87 --> n336
-  n88 --> n336
-  n89 --> n336
-  n90 --> n336
-  n91 --> n336
-  n92 --> n336
-  n93 --> n336
-  n94 --> n336
-  n97 --> n336
-  n100 --> n336
-  n334 --> n336
-  n335 --> n336
+  n61 --> n333
+  n97 --> n333
+  n332 --> n333
+  n44 --> n334
+  n45 --> n334
+  n57 --> n334
+  n60 --> n334
+  n77 --> n334
+  n78 --> n334
+  n80 --> n334
+  n101 --> n334
+  n102 --> n334
+  n103 --> n334
+  n44 --> n337
+  n45 --> n337
+  n53 --> n337
+  n55 --> n337
+  n56 --> n337
+  n58 --> n337
+  n73 --> n337
+  n74 --> n337
+  n75 --> n337
+  n76 --> n337
+  n81 --> n337
+  n82 --> n337
+  n83 --> n337
+  n84 --> n337
+  n85 --> n337
+  n87 --> n337
+  n88 --> n337
+  n89 --> n337
+  n90 --> n337
+  n91 --> n337
+  n92 --> n337
+  n93 --> n337
+  n94 --> n337
+  n97 --> n337
+  n100 --> n337
+  n335 --> n337
   n336 --> n337
-  n44 --> n338
-  n50 --> n338
-  n11 --> n339
-  n1 --> n340
-  n5 --> n340
-  n6 --> n340
-  n8 --> n340
-  n37 --> n340
-  n339 --> n340
-  n38 --> n340
-  n30 --> n341
-  n32 --> n342
-  n34 --> n342
-  n39 --> n342
-  n42 --> n342
+  n337 --> n338
+  n44 --> n339
+  n50 --> n339
+  n11 --> n340
+  n1 --> n341
+  n5 --> n341
+  n6 --> n341
+  n8 --> n341
+  n37 --> n341
+  n340 --> n341
+  n38 --> n341
+  n30 --> n342
+  n32 --> n343
+  n34 --> n343
+  n39 --> n343
+  n42 --> n343
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1146,16 +1150,17 @@ graph TD
   n330["R301"]:::proven
   n331["R302"]:::proven
   n332["R303"]:::proven
-  n333["R70"]:::proven
-  n334["R87"]:::proven
-  n335["R94"]:::proven
-  n336["R35"]:::proven
-  n337["R48"]:::proven
-  n338["R11"]:::proven
-  n339["R2"]:::proven
-  n340["N1"]:::notFormalized
-  n341["N2"]:::notFormalized
-  n342["N4"]:::notFormalized
+  n333["R304"]:::proven
+  n334["R70"]:::proven
+  n335["R87"]:::proven
+  n336["R94"]:::proven
+  n337["R35"]:::proven
+  n338["R48"]:::proven
+  n339["R11"]:::proven
+  n340["R2"]:::proven
+  n341["N1"]:::notFormalized
+  n342["N2"]:::notFormalized
+  n343["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1627,68 +1632,71 @@ graph TD
   n200 -.-> n332
   n204 -.-> n332
   n331 -.-> n332
-  n44 --> n333
-  n57 --> n333
-  n45 --> n333
-  n101 --> n333
-  n102 --> n333
-  n103 --> n333
-  n78 --> n333
-  n77 --> n333
-  n80 --> n333
-  n60 -.-> n333
-  n93 --> n336
-  n55 --> n336
-  n94 --> n336
-  n81 --> n336
-  n91 --> n336
-  n84 --> n336
-  n58 --> n336
-  n87 --> n336
-  n97 --> n336
-  n335 --> n336
-  n44 --> n336
-  n73 --> n336
-  n56 --> n336
-  n100 --> n336
-  n92 --> n336
-  n85 --> n336
-  n53 --> n336
-  n45 --> n336
-  n89 --> n336
-  n90 --> n336
-  n334 --> n336
-  n82 --> n336
-  n74 --> n336
-  n83 --> n336
-  n76 --> n336
-  n75 --> n336
-  n88 -.-> n336
+  n61 -.-> n333
+  n97 -.-> n333
+  n332 -.-> n333
+  n44 --> n334
+  n57 --> n334
+  n45 --> n334
+  n101 --> n334
+  n102 --> n334
+  n103 --> n334
+  n78 --> n334
+  n77 --> n334
+  n80 --> n334
+  n60 -.-> n334
+  n93 --> n337
   n55 --> n337
-  n336 --> n337
+  n94 --> n337
   n81 --> n337
   n91 --> n337
   n84 --> n337
   n58 --> n337
   n87 --> n337
+  n97 --> n337
+  n336 --> n337
+  n44 --> n337
   n73 --> n337
-  n45 --> n337
+  n56 --> n337
   n100 --> n337
-  n44 -.-> n338
-  n50 -.-> n338
-  n11 -.-> n339
-  n1 -.-> n340
-  n5 -.-> n340
-  n6 -.-> n340
-  n8 -.-> n340
-  n37 -.-> n340
-  n339 -.-> n340
-  n38 -.-> n340
-  n30 -.-> n341
-  n32 -.-> n342
-  n34 -.-> n342
-  n39 -.-> n342
-  n42 -.-> n342
+  n92 --> n337
+  n85 --> n337
+  n53 --> n337
+  n45 --> n337
+  n89 --> n337
+  n90 --> n337
+  n335 --> n337
+  n82 --> n337
+  n74 --> n337
+  n83 --> n337
+  n76 --> n337
+  n75 --> n337
+  n88 -.-> n337
+  n55 --> n338
+  n337 --> n338
+  n81 --> n338
+  n91 --> n338
+  n84 --> n338
+  n58 --> n338
+  n87 --> n338
+  n73 --> n338
+  n45 --> n338
+  n100 --> n338
+  n44 -.-> n339
+  n50 -.-> n339
+  n11 -.-> n340
+  n1 -.-> n341
+  n5 -.-> n341
+  n6 -.-> n341
+  n8 -.-> n341
+  n37 -.-> n341
+  n340 -.-> n341
+  n38 -.-> n341
+  n30 -.-> n342
+  n32 -.-> n343
+  n34 -.-> n343
+  n39 -.-> n343
+  n42 -.-> n343
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4371,6 +4379,14 @@ A formerly non-resident-controlled private corporation becoming a CCPC (other th
 Transactions are analyzed by their economically relevant characteristics, consistently with the Transfer Pricing Guidelines and their most appropriate method; the (2.02) adjustments are made before the other provisions (245 included) apply to the adjusted amounts. (4) does not apply where prescribed conditions and documentation are met. For the penalty threshold, a member's gross revenue includes its income-share of a partnership's gross revenue (a deemed $1,000,000 income when nil), through tiers, and ignores transactions meant to inflate it. Interest on, and guarantee fees for, 17(8)(a) or (b) amounts owed by a controlled foreign affiliate are not adjusted. The Minister may reduce (13)(b) interest; and sections 15, 56(2), 212.3(2) and 246 do not reach amounts deemed a (12) dividend. Proven: a member's share never exceeds the partnership's revenue; inflating transactions add nothing; carved-out transactions are not adjusted; the Minister can only reduce interest; and tiers never raise a share.
 
 **Lean:** [`Canteen.ITA.TransferPricingRules.adjustedAmounts`](../../Canteen/ITA/S247/TransferPricingRules.lean#L48), [`Canteen.ITA.TransferPricingRules.documentationRequired`](../../Canteen/ITA/S247/TransferPricingRules.lean#L52), [`Canteen.ITA.TransferPricingRules.Interest`](../../Canteen/ITA/S247/TransferPricingRules.lean#L56), [`Canteen.ITA.TransferPricingRules.Interest.grossRevenue`](../../Canteen/ITA/S247/TransferPricingRules.lean#L70), [`Canteen.ITA.TransferPricingRules.throughTiers`](../../Canteen/ITA/S247/TransferPricingRules.lean#L75), [`Canteen.ITA.TransferPricingRules.Revenue`](../../Canteen/ITA/S247/TransferPricingRules.lean#L80), [`Canteen.ITA.TransferPricingRules.grossRevenue`](../../Canteen/ITA/S247/TransferPricingRules.lean#L87), [`Canteen.ITA.TransferPricingRules.Carveout`](../../Canteen/ITA/S247/TransferPricingRules.lean#L91), [`Canteen.ITA.TransferPricingRules.Carveout.applies`](../../Canteen/ITA/S247/TransferPricingRules.lean#L99), [`Canteen.ITA.TransferPricingRules.withCarveouts`](../../Canteen/ITA/S247/TransferPricingRules.lean#L101), [`Canteen.ITA.TransferPricingRules.interestAfter`](../../Canteen/ITA/S247/TransferPricingRules.lean#L105), [`Canteen.ITA.TransferPricingRules.stillReached`](../../Canteen/ITA/S247/TransferPricingRules.lean#L111), [`Canteen.ITA.TransferPricingRules.share_le`](../../Canteen/ITA/S247/TransferPricingRules.lean#L119), [`Canteen.ITA.TransferPricingRules.inflate_nil`](../../Canteen/ITA/S247/TransferPricingRules.lean#L127), [`Canteen.ITA.TransferPricingRules.carveout_nil`](../../Canteen/ITA/S247/TransferPricingRules.lean#L132), [`Canteen.ITA.TransferPricingRules.interest_le`](../../Canteen/ITA/S247/TransferPricingRules.lean#L137), [`Canteen.ITA.TransferPricingRules.tiers_le`](../../Canteen/ITA/S247/TransferPricingRules.lean#L143), [`Canteen.ITA.TransferPricingRules.explain`](../../Canteen/ITA/S247/TransferPricingRules.lean#L153)
+
+### R304. Foreign spin-offs
+
+**Status:** proven · **Citation:** ITA 86.1 · **Uses:** R27, R65, R303
+
+An eligible distribution is not income and 52(2) does not apply. It must be on all the taxpayer's common shares and consist solely of common shares of another corporation the distributor owned; for a non-prescribed distribution both corporations are US-resident, never Canadian, the class widely held and US-listed or SEC-registered, and US shareholders untaxed under the Code; for a prescribed one, the same in another treaty country; the distributor informs the Minister within six months and the taxpayer elects with its return. The original share's cost is split by value immediately after, the spin-off share taking the part moved; a dealer's spin-off share is not an inventory acquisition; and the Minister may reassess at any time if foreign tax-free status fails. Proven: the reduction never exceeds the cost, cost is conserved, an eligible distribution adds no income, and a once-Canadian corporation or a missing election rules it out.
+
+**Lean:** [`Canteen.ITA.ForeignSpinOff.Distribution`](../../Canteen/ITA/S86_1/ForeignSpinOff.lean#L41), [`Canteen.ITA.ForeignSpinOff.Distribution.paraC`](../../Canteen/ITA/S86_1/ForeignSpinOff.lean#L68), [`Canteen.ITA.ForeignSpinOff.Distribution.paraD`](../../Canteen/ITA/S86_1/ForeignSpinOff.lean#L72), [`Canteen.ITA.ForeignSpinOff.Distribution.informed`](../../Canteen/ITA/S86_1/ForeignSpinOff.lean#L76), [`Canteen.ITA.ForeignSpinOff.Distribution.eligible`](../../Canteen/ITA/S86_1/ForeignSpinOff.lean#L82), [`Canteen.ITA.ForeignSpinOff.included`](../../Canteen/ITA/S86_1/ForeignSpinOff.lean#L86), [`Canteen.ITA.ForeignSpinOff.reduction`](../../Canteen/ITA/S86_1/ForeignSpinOff.lean#L89), [`Canteen.ITA.ForeignSpinOff.allocate`](../../Canteen/ITA/S86_1/ForeignSpinOff.lean#L93), [`Canteen.ITA.ForeignSpinOff.inventoryAcquisitions`](../../Canteen/ITA/S86_1/ForeignSpinOff.lean#L98), [`Canteen.ITA.ForeignSpinOff.openReassessment`](../../Canteen/ITA/S86_1/ForeignSpinOff.lean#L102), [`Canteen.ITA.ForeignSpinOff.reduction_le`](../../Canteen/ITA/S86_1/ForeignSpinOff.lean#L112), [`Canteen.ITA.ForeignSpinOff.cost_conserved`](../../Canteen/ITA/S86_1/ForeignSpinOff.lean#L118), [`Canteen.ITA.ForeignSpinOff.eligible_nil`](../../Canteen/ITA/S86_1/ForeignSpinOff.lean#L122), [`Canteen.ITA.ForeignSpinOff.once_canadian`](../../Canteen/ITA/S86_1/ForeignSpinOff.lean#L126), [`Canteen.ITA.ForeignSpinOff.no_election`](../../Canteen/ITA/S86_1/ForeignSpinOff.lean#L130), [`Canteen.ITA.ForeignSpinOff.explain`](../../Canteen/ITA/S86_1/ForeignSpinOff.lean#L134)
 
 ### R70. A corporation's year, to taxable income and tax
 
