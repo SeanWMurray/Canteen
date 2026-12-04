@@ -370,6 +370,7 @@ Canteen/
     S89/AccountResets.lean        89(1.1)-(15): the rest of section 89
     S247/TransferPricingRules.lean247(1.1)-(15): transfer pricing, the rest of section 247
     S86_1/ForeignSpinOff.lean     86.1: foreign spin-offs
+    S12/AccrualRules.lean         12(2)-(14): interest accrual, strip bonds, flipped property
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

@@ -301,6 +301,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S89/AccountResets.lean`: 89(1.01) to (3), (7), (12), (13) and (14.1) to (15): capital dividend account resets, simultaneous dividends, the 2006 opening general rate income pool, and revoking the 89(11) election
 - `S247/TransferPricingRules.lean`: 247(1.1), (1.2), (2.03) to (2.1), (4.1), (5) to (7.1), (9), (11), (14) and (15): the rest of transfer pricing
 - `S86_1/ForeignSpinOff.lean`: 86.1: foreign spin-offs, the eligibility conditions and the cost split
+- `S12/AccrualRules.lean`: 12(2) to (4.1), (9.1), (10.1) to (10.4), (11) and (12) to (14): interest accrual, investment contracts, strip bonds, NISA Fund No. 2 and flipped property
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

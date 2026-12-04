@@ -303,6 +303,7 @@ import Canteen.ITA.S129.RefundTiming
 import Canteen.ITA.S89.AccountResets
 import Canteen.ITA.S247.TransferPricingRules
 import Canteen.ITA.S86_1.ForeignSpinOff
+import Canteen.ITA.S12.AccrualRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4194,6 +4195,26 @@ def blueprint : Blueprint where
             ``ForeignSpinOff.eligible_nil, ``ForeignSpinOff.once_canadian, ``ForeignSpinOff.no_election,
             ``ForeignSpinOff.explain],
           uses := ["R27", "R65", "R303"] },
+        { id := "R305", kind := .law, title := "Interest accrual, investment contracts, strip bonds, NISA Fund No. 2 and flipped property", citation := "ITA 12(2)-(4.1), (9.1), (10.1), (10.3), (10.4), (11) \"anniversary day\", \"investment contract\", (12)-(14)"
+          statement := "Corporations, partnerships and similar holders include interest on a debt obligation (other than income " ++
+            "bonds and debentures, NISA and indexed debt obligations) as it accrues, or earlier when received or " ++
+            "receivable, to the extent not included before; other holders include interest accrued on investment " ++
+            "contracts to each anniversary day; neither applies to the part of a year an obligation is impaired with " ++
+            "a 20(1)(l)(ii) deduction. The cost-recovery part of a strip bond's proceeds is not income; inducements " ++
+            "paid to a member for a partnership's activities are the partnership's; NISA Fund No. 2 balances are " ++
+            "deemed paid out before an acquisition of control; and a Canadian housing unit held under 365 days, " ++
+            "absent a listed life event, is business inventory whose loss is nil. Proven: impaired obligations accrue " ++
+            "nothing; received interest is always included by an annual accrual holder; income bonds never accrue; a " ++
+            "year's holding is never a flip; and a flip's loss is nil."
+          lean := [``AccrualRules.Holder, ``AccrualRules.Kind, ``AccrualRules.excludedFrom3,
+            ``AccrualRules.investmentContract, ``AccrualRules.anniversaries, ``AccrualRules.Obligation,
+            ``AccrualRules.Obligation.inclusion, ``AccrualRules.stripIncome,
+            ``AccrualRules.inducementRecipient, ``AccrualRules.nisaPaidOut, ``AccrualRules.LifeEvent,
+            ``AccrualRules.Flip, ``AccrualRules.Flip.excused, ``AccrualRules.Flip.flipped,
+            ``AccrualRules.Flip.businessResult, ``AccrualRules.impaired_nil, ``AccrualRules.received_included,
+            ``AccrualRules.income_bond, ``AccrualRules.year_not_flip, ``AccrualRules.flip_loss_nil,
+            ``AccrualRules.explain],
+          uses := ["R49", "R151", "R304"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
