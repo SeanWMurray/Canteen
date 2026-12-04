@@ -314,6 +314,7 @@ import Canteen.ITA.S70.FarmFishingRollover
 import Canteen.ITA.S212.BackToBack
 import Canteen.ITA.S18.StapledSecurities
 import Canteen.ITA.S127_46.LabourRequirements
+import Canteen.ITA.S127_44.CcusRecovery
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -673,3 +674,4 @@ import Canteen.Tests.FarmFishingRollover
 import Canteen.Tests.BackToBack
 import Canteen.Tests.StapledSecurities
 import Canteen.Tests.LabourRequirements
+import Canteen.Tests.CcusRecovery

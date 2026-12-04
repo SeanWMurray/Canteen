@@ -300,8 +300,9 @@ flowchart BT
   v291["212(3.1) back-to-back"]:::prov
   v292["18.3 stapled securities"]:::prov
   v293["127.46 labour requirements"]:::prov
-  v294["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v295["50(2) bad personal-use debts"]:::prov
+  v294["211.92 CCUS recovery"]:::prov
+  v295["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v296["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -429,13 +430,14 @@ flowchart BT
   v285 --> v286
   v91 --> v288
   v163 --> v289
-  v19 --> v294
-  v20 --> v294
-  v32 --> v294
-  v80 --> v294
-  v71 --> v294
-  v81 --> v294
-  v73 --> v294
-  v35 --> v294
+  v209 --> v294
+  v19 --> v295
+  v20 --> v295
+  v32 --> v295
+  v80 --> v295
+  v71 --> v295
+  v81 --> v295
+  v73 --> v295
+  v35 --> v295
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

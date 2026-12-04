@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 326 statements:** 307 proven, 16 encoded, 3 not formalized.
+**Status of the 327 statements:** 308 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -326,16 +326,17 @@ graph TD
   n313["R284 · Back-to-back arrangements under Part XIII"]:::proven
   n314["R285 · Stapled securities"]:::proven
   n315["R286 · Labour requirements and partnership allocations for the clean economy credits"]:::proven
-  n316["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n317["R87 · The student loan interest credit"]:::proven
-  n318["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n319["R35 · An individual's year, to taxable income and tax"]:::proven
-  n320["R48 · The minimum tax"]:::proven
-  n321["R11 · The principal residence exemption"]:::proven
-  n322["R2 · Cost of the substituted property"]:::proven
-  n323["N1 · Inputs decided by other provisions"]:::notFormalized
-  n324["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n325["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n316["R287 · CCUS credit recovery on dispositions, outages and reporting"]:::proven
+  n317["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n318["R87 · The student loan interest credit"]:::proven
+  n319["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n320["R35 · An individual's year, to taxable income and tax"]:::proven
+  n321["R48 · The minimum tax"]:::proven
+  n322["R11 · The principal residence exemption"]:::proven
+  n323["R2 · Cost of the substituted property"]:::proven
+  n324["N1 · Inputs decided by other provisions"]:::notFormalized
+  n325["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n326["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -672,59 +673,61 @@ graph TD
   n313 --> n314
   n229 --> n315
   n314 --> n315
-  n44 --> n316
-  n45 --> n316
-  n57 --> n316
-  n60 --> n316
-  n77 --> n316
-  n78 --> n316
-  n80 --> n316
-  n101 --> n316
-  n102 --> n316
-  n103 --> n316
-  n44 --> n319
-  n45 --> n319
-  n53 --> n319
-  n55 --> n319
-  n56 --> n319
-  n58 --> n319
-  n73 --> n319
-  n74 --> n319
-  n75 --> n319
-  n76 --> n319
-  n81 --> n319
-  n82 --> n319
-  n83 --> n319
-  n84 --> n319
-  n85 --> n319
-  n87 --> n319
-  n88 --> n319
-  n89 --> n319
-  n90 --> n319
-  n91 --> n319
-  n92 --> n319
-  n93 --> n319
-  n94 --> n319
-  n97 --> n319
-  n100 --> n319
-  n317 --> n319
-  n318 --> n319
+  n231 --> n316
+  n315 --> n316
+  n44 --> n317
+  n45 --> n317
+  n57 --> n317
+  n60 --> n317
+  n77 --> n317
+  n78 --> n317
+  n80 --> n317
+  n101 --> n317
+  n102 --> n317
+  n103 --> n317
+  n44 --> n320
+  n45 --> n320
+  n53 --> n320
+  n55 --> n320
+  n56 --> n320
+  n58 --> n320
+  n73 --> n320
+  n74 --> n320
+  n75 --> n320
+  n76 --> n320
+  n81 --> n320
+  n82 --> n320
+  n83 --> n320
+  n84 --> n320
+  n85 --> n320
+  n87 --> n320
+  n88 --> n320
+  n89 --> n320
+  n90 --> n320
+  n91 --> n320
+  n92 --> n320
+  n93 --> n320
+  n94 --> n320
+  n97 --> n320
+  n100 --> n320
+  n318 --> n320
   n319 --> n320
-  n44 --> n321
-  n50 --> n321
-  n11 --> n322
-  n1 --> n323
-  n5 --> n323
-  n6 --> n323
-  n8 --> n323
-  n37 --> n323
-  n322 --> n323
-  n38 --> n323
-  n30 --> n324
-  n32 --> n325
-  n34 --> n325
-  n39 --> n325
-  n42 --> n325
+  n320 --> n321
+  n44 --> n322
+  n50 --> n322
+  n11 --> n323
+  n1 --> n324
+  n5 --> n324
+  n6 --> n324
+  n8 --> n324
+  n37 --> n324
+  n323 --> n324
+  n38 --> n324
+  n30 --> n325
+  n32 --> n326
+  n34 --> n326
+  n39 --> n326
+  n42 --> n326
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1057,16 +1060,17 @@ graph TD
   n313["R284"]:::proven
   n314["R285"]:::proven
   n315["R286"]:::proven
-  n316["R70"]:::proven
-  n317["R87"]:::proven
-  n318["R94"]:::proven
-  n319["R35"]:::proven
-  n320["R48"]:::proven
-  n321["R11"]:::proven
-  n322["R2"]:::proven
-  n323["N1"]:::notFormalized
-  n324["N2"]:::notFormalized
-  n325["N4"]:::notFormalized
+  n316["R287"]:::proven
+  n317["R70"]:::proven
+  n318["R87"]:::proven
+  n319["R94"]:::proven
+  n320["R35"]:::proven
+  n321["R48"]:::proven
+  n322["R11"]:::proven
+  n323["R2"]:::proven
+  n324["N1"]:::notFormalized
+  n325["N2"]:::notFormalized
+  n326["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1483,68 +1487,70 @@ graph TD
   n313 -.-> n314
   n229 -.-> n315
   n314 -.-> n315
-  n44 --> n316
-  n57 --> n316
-  n45 --> n316
-  n101 --> n316
-  n102 --> n316
-  n103 --> n316
-  n78 --> n316
-  n77 --> n316
-  n80 --> n316
-  n60 -.-> n316
-  n93 --> n319
-  n55 --> n319
-  n94 --> n319
-  n81 --> n319
-  n91 --> n319
-  n84 --> n319
-  n58 --> n319
-  n87 --> n319
-  n97 --> n319
-  n318 --> n319
-  n44 --> n319
-  n73 --> n319
-  n56 --> n319
-  n100 --> n319
-  n92 --> n319
-  n85 --> n319
-  n53 --> n319
-  n45 --> n319
-  n89 --> n319
-  n90 --> n319
-  n317 --> n319
-  n82 --> n319
-  n74 --> n319
-  n83 --> n319
-  n76 --> n319
-  n75 --> n319
-  n88 -.-> n319
+  n231 --> n316
+  n315 -.-> n316
+  n44 --> n317
+  n57 --> n317
+  n45 --> n317
+  n101 --> n317
+  n102 --> n317
+  n103 --> n317
+  n78 --> n317
+  n77 --> n317
+  n80 --> n317
+  n60 -.-> n317
+  n93 --> n320
   n55 --> n320
-  n319 --> n320
+  n94 --> n320
   n81 --> n320
   n91 --> n320
   n84 --> n320
   n58 --> n320
   n87 --> n320
+  n97 --> n320
+  n319 --> n320
+  n44 --> n320
   n73 --> n320
-  n45 --> n320
+  n56 --> n320
   n100 --> n320
-  n44 -.-> n321
-  n50 -.-> n321
-  n11 -.-> n322
-  n1 -.-> n323
-  n5 -.-> n323
-  n6 -.-> n323
-  n8 -.-> n323
-  n37 -.-> n323
-  n322 -.-> n323
-  n38 -.-> n323
-  n30 -.-> n324
-  n32 -.-> n325
-  n34 -.-> n325
-  n39 -.-> n325
-  n42 -.-> n325
+  n92 --> n320
+  n85 --> n320
+  n53 --> n320
+  n45 --> n320
+  n89 --> n320
+  n90 --> n320
+  n318 --> n320
+  n82 --> n320
+  n74 --> n320
+  n83 --> n320
+  n76 --> n320
+  n75 --> n320
+  n88 -.-> n320
+  n55 --> n321
+  n320 --> n321
+  n81 --> n321
+  n91 --> n321
+  n84 --> n321
+  n58 --> n321
+  n87 --> n321
+  n73 --> n321
+  n45 --> n321
+  n100 --> n321
+  n44 -.-> n322
+  n50 -.-> n322
+  n11 -.-> n323
+  n1 -.-> n324
+  n5 -.-> n324
+  n6 -.-> n324
+  n8 -.-> n324
+  n37 -.-> n324
+  n323 -.-> n324
+  n38 -.-> n324
+  n30 -.-> n325
+  n32 -.-> n326
+  n34 -.-> n326
+  n39 -.-> n326
+  n42 -.-> n326
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4091,6 +4097,14 @@ A security that must be transferred with, or trades under one symbol with, a ref
 The CCUS, clean technology, clean hydrogen and clean electricity credits are 10 points lower unless the claimant elects to pay covered workers prevailing wages and to have registered Red Seal apprentices work 10% of Red Seal hours (or the most a law or agreement allows, with job postings deeming hours met). Electing and falling short adds $20 a day for each underpaid worker and $50 for each apprentice hour short; a knowing or grossly negligent failure instead denies the regular rate and costs half the credit difference; a notified underpayment must be topped up with interest or attract a 120% penalty. Class 43.1(d)(i) and 56 property is outside these rules. A partner's credit is the reasonable share, a limited partner's capped at its at-risk amount, and no member takes two credits on one property except CCUS with clean hydrogen. Proven: no election means the reduced rate and no additions, excluded property the regular rate, gross negligence displacing the daily and hourly amounts, required apprentice hours within 10%, and a limited partner's credit within its at-risk amount.
 
 **Lean:** [`Canteen.ITA.LabourRequirements.Worker`](../../Canteen/ITA/S127_46/LabourRequirements.lean#L41), [`Canteen.ITA.LabourRequirements.Worker.topUp`](../../Canteen/ITA/S127_46/LabourRequirements.lean#L53), [`Canteen.ITA.LabourRequirements.Site`](../../Canteen/ITA/S127_46/LabourRequirements.lean#L56), [`Canteen.ITA.LabourRequirements.Claim`](../../Canteen/ITA/S127_46/LabourRequirements.lean#L66), [`Canteen.ITA.LabourRequirements.Site.required`](../../Canteen/ITA/S127_46/LabourRequirements.lean#L86), [`Canteen.ITA.LabourRequirements.Site.shortfall`](../../Canteen/ITA/S127_46/LabourRequirements.lean#L89), [`Canteen.ITA.LabourRequirements.Claim.applies`](../../Canteen/ITA/S127_46/LabourRequirements.lean#L92), [`Canteen.ITA.LabourRequirements.Claim.negligent`](../../Canteen/ITA/S127_46/LabourRequirements.lean#L94), [`Canteen.ITA.LabourRequirements.Claim.credit`](../../Canteen/ITA/S127_46/LabourRequirements.lean#L96), [`Canteen.ITA.LabourRequirements.Claim.wageTax`](../../Canteen/ITA/S127_46/LabourRequirements.lean#L100), [`Canteen.ITA.LabourRequirements.Claim.apprenticeTax`](../../Canteen/ITA/S127_46/LabourRequirements.lean#L104), [`Canteen.ITA.LabourRequirements.Claim.negligencePenalty`](../../Canteen/ITA/S127_46/LabourRequirements.lean#L108), [`Canteen.ITA.LabourRequirements.Claim.topUpPenalty`](../../Canteen/ITA/S127_46/LabourRequirements.lean#L111), [`Canteen.ITA.LabourRequirements.Credit`](../../Canteen/ITA/S127_46/LabourRequirements.lean#L118), [`Canteen.ITA.LabourRequirements.memberCredit`](../../Canteen/ITA/S127_46/LabourRequirements.lean#L126), [`Canteen.ITA.LabourRequirements.allowedCombination`](../../Canteen/ITA/S127_46/LabourRequirements.lean#L131), [`Canteen.ITA.LabourRequirements.not_elected`](../../Canteen/ITA/S127_46/LabourRequirements.lean#L137), [`Canteen.ITA.LabourRequirements.excluded_regular`](../../Canteen/ITA/S127_46/LabourRequirements.lean#L142), [`Canteen.ITA.LabourRequirements.negligent_no_daily`](../../Canteen/ITA/S127_46/LabourRequirements.lean#L146), [`Canteen.ITA.LabourRequirements.shortfall_zero`](../../Canteen/ITA/S127_46/LabourRequirements.lean#L150), [`Canteen.ITA.LabourRequirements.required_le`](../../Canteen/ITA/S127_46/LabourRequirements.lean#L153), [`Canteen.ITA.LabourRequirements.limited_capped`](../../Canteen/ITA/S127_46/LabourRequirements.lean#L160), [`Canteen.ITA.LabourRequirements.two_clean_tech_denied`](../../Canteen/ITA/S127_46/LabourRequirements.lean#L163)
+
+### R287. CCUS credit recovery on dispositions, outages and reporting
+
+**Status:** proven · **Citation:** ITA 211.92(1) "actual eligible use percentage", "first project period", (5)-(16); 211.93(1), (4), (5), (7) · **Uses:** R202, R286
+
+A CCUS project's actual eligible use percentage is the share of captured carbon stored or used in eligible uses, ignoring time lost to accepted extraordinary circumstances or inoperation (and nothing is recovered if they took substantially the whole period); until the annual carbon reports are filed it is nil. The refurbishment credit is recovered like the development credit. Disposing of or exporting credited property during the review period recovers the credit in proportion to the proceeds (or value, if not at arm's length) over capital cost, less earlier recovery, unless the project is sold under a joint election. Partnerships' recovery flows to members, a former member's capped at the credits it received. Missing knowledge sharing reports cost $2,000,000; missing climate disclosure, 4% of the credits up to $1,000,000. Proven: the percentage within 100%, nil without reports, nothing recovered for a wholly affected period or an elected sale, proceeds capped at capital cost, the disclosure penalty within $1,000,000, and a former member's share within its credits.
+
+**Lean:** [`Canteen.ITA.CcusRecovery.Segment`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L41), [`Canteen.ITA.CcusRecovery.actualBp`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L49), [`Canteen.ITA.CcusRecovery.Period`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L55), [`Canteen.ITA.CcusRecovery.Period.actual`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L65), [`Canteen.ITA.CcusRecovery.Period.recovery`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L67), [`Canteen.ITA.CcusRecovery.firstPeriodEnd`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L71), [`Canteen.ITA.CcusRecovery.periodEnds`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L74), [`Canteen.ITA.CcusRecovery.Disposal`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L79), [`Canteen.ITA.CcusRecovery.Disposal.c`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L94), [`Canteen.ITA.CcusRecovery.Disposal.tax`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L96), [`Canteen.ITA.CcusRecovery.memberTax`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L100), [`Canteen.ITA.CcusRecovery.knowledgePenalty`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L106), [`Canteen.ITA.CcusRecovery.disclosurePenalty`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L109), [`Canteen.ITA.CcusRecovery.actualBp_le`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L122), [`Canteen.ITA.CcusRecovery.no_reports`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L132), [`Canteen.ITA.CcusRecovery.whole_period`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L135), [`Canteen.ITA.CcusRecovery.elected_none`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L138), [`Canteen.ITA.CcusRecovery.c_le`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L140), [`Canteen.ITA.CcusRecovery.disclosure_le`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L142), [`Canteen.ITA.CcusRecovery.former_capped`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L147)
 
 ### R70. A corporation's year, to taxable income and tax
 

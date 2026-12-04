@@ -285,6 +285,7 @@ import Canteen.ITA.S70.FarmFishingRollover
 import Canteen.ITA.S212.BackToBack
 import Canteen.ITA.S18.StapledSecurities
 import Canteen.ITA.S127_46.LabourRequirements
+import Canteen.ITA.S127_44.CcusRecovery
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3709,6 +3710,26 @@ def blueprint : Blueprint where
             ``LabourRequirements.shortfall_zero, ``LabourRequirements.required_le,
             ``LabourRequirements.limited_capped, ``LabourRequirements.two_clean_tech_denied],
           uses := ["R200", "R285"] },
+        { id := "R287", kind := .law, title := "CCUS credit recovery on dispositions, outages and reporting", citation := "ITA 211.92(1) \"actual eligible use percentage\", \"first project period\", (5)-(16); 211.93(1), (4), (5), (7)"
+          statement := "A CCUS project's actual eligible use percentage is the share of captured carbon stored or used in " ++
+            "eligible uses, ignoring time lost to accepted extraordinary circumstances or inoperation (and nothing is " ++
+            "recovered if they took substantially the whole period); until the annual carbon reports are filed it is " ++
+            "nil. The refurbishment credit is recovered like the development credit. Disposing of or exporting " ++
+            "credited property during the review period recovers the credit in proportion to the proceeds (or value, " ++
+            "if not at arm's length) over capital cost, less earlier recovery, unless the project is sold under a " ++
+            "joint election. Partnerships' recovery flows to members, a former member's capped at the credits it " ++
+            "received. Missing knowledge sharing reports cost $2,000,000; missing climate disclosure, 4% of the " ++
+            "credits up to $1,000,000. Proven: the percentage within 100%, nil without reports, nothing recovered for " ++
+            "a wholly affected period or an elected sale, proceeds capped at capital cost, the disclosure penalty " ++
+            "within $1,000,000, and a former member's share within its credits."
+          lean := [``CcusRecovery.Segment, ``CcusRecovery.actualBp, ``CcusRecovery.Period,
+            ``CcusRecovery.Period.actual, ``CcusRecovery.Period.recovery, ``CcusRecovery.firstPeriodEnd,
+            ``CcusRecovery.periodEnds, ``CcusRecovery.Disposal, ``CcusRecovery.Disposal.c,
+            ``CcusRecovery.Disposal.tax, ``CcusRecovery.memberTax, ``CcusRecovery.knowledgePenalty,
+            ``CcusRecovery.disclosurePenalty, ``CcusRecovery.actualBp_le, ``CcusRecovery.no_reports,
+            ``CcusRecovery.whole_period, ``CcusRecovery.elected_none, ``CcusRecovery.c_le,
+            ``CcusRecovery.disclosure_le, ``CcusRecovery.former_capped],
+          uses := ["R202", "R286"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
