@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 341 statements:** 322 proven, 16 encoded, 3 not formalized.
+**Status of the 342 statements:** 323 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -341,16 +341,17 @@ graph TD
   n328["R299 · Partnerships: leaving members, income rights, inclusion rates, at-risk anti-avoidance, elections, becoming Canadian"]:::proven
   n329["R300 · SR&ED: related businesses, availability for use, foreign salary, foreign SR&ED, filing, non-arm's length work"]:::proven
   n330["R301 · Dividend refunds: set-off, interest, the 1981 relief and the opening eligible and non-eligible accounts"]:::proven
-  n331["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n332["R87 · The student loan interest credit"]:::proven
-  n333["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n334["R35 · An individual's year, to taxable income and tax"]:::proven
-  n335["R48 · The minimum tax"]:::proven
-  n336["R11 · The principal residence exemption"]:::proven
-  n337["R2 · Cost of the substituted property"]:::proven
-  n338["N1 · Inputs decided by other provisions"]:::notFormalized
-  n339["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n340["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n331["R302 · Capital dividend account resets, simultaneous dividends, the 2006 opening pool, and 89(11) revocations"]:::proven
+  n332["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n333["R87 · The student loan interest credit"]:::proven
+  n334["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n335["R35 · An individual's year, to taxable income and tax"]:::proven
+  n336["R48 · The minimum tax"]:::proven
+  n337["R11 · The principal residence exemption"]:::proven
+  n338["R2 · Cost of the substituted property"]:::proven
+  n339["N1 · Inputs decided by other provisions"]:::notFormalized
+  n340["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n341["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -734,59 +735,63 @@ graph TD
   n80 --> n330
   n184 --> n330
   n329 --> n330
-  n44 --> n331
-  n45 --> n331
-  n57 --> n331
   n60 --> n331
-  n77 --> n331
-  n78 --> n331
   n80 --> n331
-  n101 --> n331
-  n102 --> n331
-  n103 --> n331
-  n44 --> n334
-  n45 --> n334
-  n53 --> n334
-  n55 --> n334
-  n56 --> n334
-  n58 --> n334
-  n73 --> n334
-  n74 --> n334
-  n75 --> n334
-  n76 --> n334
-  n81 --> n334
-  n82 --> n334
-  n83 --> n334
-  n84 --> n334
-  n85 --> n334
-  n87 --> n334
-  n88 --> n334
-  n89 --> n334
-  n90 --> n334
-  n91 --> n334
-  n92 --> n334
-  n93 --> n334
-  n94 --> n334
-  n97 --> n334
-  n100 --> n334
-  n332 --> n334
-  n333 --> n334
+  n188 --> n331
+  n330 --> n331
+  n44 --> n332
+  n45 --> n332
+  n57 --> n332
+  n60 --> n332
+  n77 --> n332
+  n78 --> n332
+  n80 --> n332
+  n101 --> n332
+  n102 --> n332
+  n103 --> n332
+  n44 --> n335
+  n45 --> n335
+  n53 --> n335
+  n55 --> n335
+  n56 --> n335
+  n58 --> n335
+  n73 --> n335
+  n74 --> n335
+  n75 --> n335
+  n76 --> n335
+  n81 --> n335
+  n82 --> n335
+  n83 --> n335
+  n84 --> n335
+  n85 --> n335
+  n87 --> n335
+  n88 --> n335
+  n89 --> n335
+  n90 --> n335
+  n91 --> n335
+  n92 --> n335
+  n93 --> n335
+  n94 --> n335
+  n97 --> n335
+  n100 --> n335
+  n333 --> n335
   n334 --> n335
-  n44 --> n336
-  n50 --> n336
-  n11 --> n337
-  n1 --> n338
-  n5 --> n338
-  n6 --> n338
-  n8 --> n338
-  n37 --> n338
-  n337 --> n338
-  n38 --> n338
-  n30 --> n339
-  n32 --> n340
-  n34 --> n340
-  n39 --> n340
-  n42 --> n340
+  n335 --> n336
+  n44 --> n337
+  n50 --> n337
+  n11 --> n338
+  n1 --> n339
+  n5 --> n339
+  n6 --> n339
+  n8 --> n339
+  n37 --> n339
+  n338 --> n339
+  n38 --> n339
+  n30 --> n340
+  n32 --> n341
+  n34 --> n341
+  n39 --> n341
+  n42 --> n341
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1134,16 +1139,17 @@ graph TD
   n328["R299"]:::proven
   n329["R300"]:::proven
   n330["R301"]:::proven
-  n331["R70"]:::proven
-  n332["R87"]:::proven
-  n333["R94"]:::proven
-  n334["R35"]:::proven
-  n335["R48"]:::proven
-  n336["R11"]:::proven
-  n337["R2"]:::proven
-  n338["N1"]:::notFormalized
-  n339["N2"]:::notFormalized
-  n340["N4"]:::notFormalized
+  n331["R302"]:::proven
+  n332["R70"]:::proven
+  n333["R87"]:::proven
+  n334["R94"]:::proven
+  n335["R35"]:::proven
+  n336["R48"]:::proven
+  n337["R11"]:::proven
+  n338["R2"]:::proven
+  n339["N1"]:::notFormalized
+  n340["N2"]:::notFormalized
+  n341["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1607,68 +1613,72 @@ graph TD
   n80 -.-> n330
   n184 -.-> n330
   n329 -.-> n330
-  n44 --> n331
-  n57 --> n331
-  n45 --> n331
-  n101 --> n331
-  n102 --> n331
-  n103 --> n331
-  n78 --> n331
-  n77 --> n331
-  n80 --> n331
   n60 -.-> n331
-  n93 --> n334
-  n55 --> n334
-  n94 --> n334
-  n81 --> n334
-  n91 --> n334
-  n84 --> n334
-  n58 --> n334
-  n87 --> n334
-  n97 --> n334
-  n333 --> n334
-  n44 --> n334
-  n73 --> n334
-  n56 --> n334
-  n100 --> n334
-  n92 --> n334
-  n85 --> n334
-  n53 --> n334
-  n45 --> n334
-  n89 --> n334
-  n90 --> n334
-  n332 --> n334
-  n82 --> n334
-  n74 --> n334
-  n83 --> n334
-  n76 --> n334
-  n75 --> n334
-  n88 -.-> n334
+  n80 -.-> n331
+  n188 -.-> n331
+  n330 -.-> n331
+  n44 --> n332
+  n57 --> n332
+  n45 --> n332
+  n101 --> n332
+  n102 --> n332
+  n103 --> n332
+  n78 --> n332
+  n77 --> n332
+  n80 --> n332
+  n60 -.-> n332
+  n93 --> n335
   n55 --> n335
-  n334 --> n335
+  n94 --> n335
   n81 --> n335
   n91 --> n335
   n84 --> n335
   n58 --> n335
   n87 --> n335
+  n97 --> n335
+  n334 --> n335
+  n44 --> n335
   n73 --> n335
-  n45 --> n335
+  n56 --> n335
   n100 --> n335
-  n44 -.-> n336
-  n50 -.-> n336
-  n11 -.-> n337
-  n1 -.-> n338
-  n5 -.-> n338
-  n6 -.-> n338
-  n8 -.-> n338
-  n37 -.-> n338
-  n337 -.-> n338
-  n38 -.-> n338
-  n30 -.-> n339
-  n32 -.-> n340
-  n34 -.-> n340
-  n39 -.-> n340
-  n42 -.-> n340
+  n92 --> n335
+  n85 --> n335
+  n53 --> n335
+  n45 --> n335
+  n89 --> n335
+  n90 --> n335
+  n333 --> n335
+  n82 --> n335
+  n74 --> n335
+  n83 --> n335
+  n76 --> n335
+  n75 --> n335
+  n88 -.-> n335
+  n55 --> n336
+  n335 --> n336
+  n81 --> n336
+  n91 --> n336
+  n84 --> n336
+  n58 --> n336
+  n87 --> n336
+  n73 --> n336
+  n45 --> n336
+  n100 --> n336
+  n44 -.-> n337
+  n50 -.-> n337
+  n11 -.-> n338
+  n1 -.-> n339
+  n5 -.-> n339
+  n6 -.-> n339
+  n8 -.-> n339
+  n37 -.-> n339
+  n338 -.-> n339
+  n38 -.-> n339
+  n30 -.-> n340
+  n32 -.-> n341
+  n34 -.-> n341
+  n39 -.-> n341
+  n42 -.-> n341
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4335,6 +4345,14 @@ SR&ED for a related, actively engaged corporation's business is related to the t
 The Minister may apply a dividend refund to another liability instead of paying it; interest runs from the later of 120 days after the year end and, for a late return, 30 days after filing, to payment, and interest paid on a refund later reduced becomes payable back. A private non-CCPC with pre-November 13, 1981 dispositions computes its refundable amount as a CCPC, capped at the disposition alone. In the first year of the eligible and non-eligible refundable dividend tax accounts, a CCPC throughout both years with no 89(11) election opens its eligible account at the lesser of RDTOH less the dividend refund and (GRIP less net eligible dividends) × 38⅓%, the rest non-eligible; any other corporation opens it at RDTOH less the refund; (5.1) extends this to amalgamations; capital gains dividends are not taxable dividends here. Proven: the amount applied and paid out add up to the refund; interest never starts before 120 days, and at 120 days for an on-time return; the two opening balances add up to RDTOH less the refund; the eligible balance never exceeds it; the 1981 relief is capped; and capital gains dividends add nothing.
 
 **Lean:** [`Canteen.ITA.RefundTiming.applied`](../../Canteen/ITA/S129/RefundTiming.lean#L45), [`Canteen.ITA.RefundTiming.paidOut`](../../Canteen/ITA/S129/RefundTiming.lean#L49), [`Canteen.ITA.RefundTiming.interestStart`](../../Canteen/ITA/S129/RefundTiming.lean#L53), [`Canteen.ITA.RefundTiming.interestDays`](../../Canteen/ITA/S129/RefundTiming.lean#L58), [`Canteen.ITA.RefundTiming.interestOverpaid`](../../Canteen/ITA/S129/RefundTiming.lean#L62), [`Canteen.ITA.RefundTiming.Transitional`](../../Canteen/ITA/S129/RefundTiming.lean#L66), [`Canteen.ITA.RefundTiming.Transitional.applies`](../../Canteen/ITA/S129/RefundTiming.lean#L80), [`Canteen.ITA.RefundTiming.refundable`](../../Canteen/ITA/S129/RefundTiming.lean#L84), [`Canteen.ITA.RefundTiming.Prior`](../../Canteen/ITA/S129/RefundTiming.lean#L89), [`Canteen.ITA.RefundTiming.Prior.clauseA`](../../Canteen/ITA/S129/RefundTiming.lean#L107), [`Canteen.ITA.RefundTiming.Prior.clauseB`](../../Canteen/ITA/S129/RefundTiming.lean#L110), [`Canteen.ITA.RefundTiming.Prior.paraA`](../../Canteen/ITA/S129/RefundTiming.lean#L113), [`Canteen.ITA.RefundTiming.openingEligible`](../../Canteen/ITA/S129/RefundTiming.lean#L116), [`Canteen.ITA.RefundTiming.openingNonEligible`](../../Canteen/ITA/S129/RefundTiming.lean#L119), [`Canteen.ITA.RefundTiming.amalgamationApplies`](../../Canteen/ITA/S129/RefundTiming.lean#L124), [`Canteen.ITA.RefundTiming.Dividend`](../../Canteen/ITA/S129/RefundTiming.lean#L128), [`Canteen.ITA.RefundTiming.counted`](../../Canteen/ITA/S129/RefundTiming.lean#L136), [`Canteen.ITA.RefundTiming.applied_add_paid`](../../Canteen/ITA/S129/RefundTiming.lean#L142), [`Canteen.ITA.RefundTiming.start_after_120`](../../Canteen/ITA/S129/RefundTiming.lean#L147), [`Canteen.ITA.RefundTiming.on_time_120`](../../Canteen/ITA/S129/RefundTiming.lean#L151), [`Canteen.ITA.RefundTiming.opening_split`](../../Canteen/ITA/S129/RefundTiming.lean#L155), [`Canteen.ITA.RefundTiming.eligible_le`](../../Canteen/ITA/S129/RefundTiming.lean#L161), [`Canteen.ITA.RefundTiming.relief_capped`](../../Canteen/ITA/S129/RefundTiming.lean#L167), [`Canteen.ITA.RefundTiming.capital_gains_nil`](../../Canteen/ITA/S129/RefundTiming.lean#L171), [`Canteen.ITA.RefundTiming.explain`](../../Canteen/ITA/S129/RefundTiming.lean#L176)
+
+### R302. Capital dividend account resets, simultaneous dividends, the 2006 opening pool, and 89(11) revocations
+
+**Status:** proven · **Citation:** ITA 89(1.01)-(3), (7), (12), (13), (14.1)-(15) · **Uses:** R26, R47, R159, R301
+
+A formerly non-resident-controlled private corporation becoming a CCPC (other than by a shareholder's move) and a corporation ceasing to be exempt each have their capital dividend account reset; 1982 life insurance grandfathering is lost on a prescribed premium or increase, and passes to an amalgamated or parent corporation; dividends payable at once on several classes are ordered by the corporation's timely designation or else the Minister's; a CCPC throughout its first 2006 year opens its general rate income pool at 63% of its 2001-2005 full rate taxable income plus attributable connected dividends, less taxable dividends paid, not below nil; an 89(11) election is revoked by a timely notice, after which later changes need the Minister's written consent; late 89(14) designations may be accepted within three years (six for the ERDTOH (a)(iii) case); and (15) reads the deposit insurance corporation test. Proven: the (1.1) and (1.2) resets, the opening pool never above A, invalidity of later changes without consent and of late revocations, and the three-year limit.
+
+**Lean:** [`Canteen.ITA.AccountResets.Reset`](../../Canteen/ITA/S89/AccountResets.lean#L44), [`Canteen.ITA.AccountResets.afterReset`](../../Canteen/ITA/S89/AccountResets.lean#L52), [`Canteen.ITA.AccountResets.grandfathered`](../../Canteen/ITA/S89/AccountResets.lean#L60), [`Canteen.ITA.AccountResets.beneficiarySince`](../../Canteen/ITA/S89/AccountResets.lean#L64), [`Canteen.ITA.AccountResets.payableOrder`](../../Canteen/ITA/S89/AccountResets.lean#L68), [`Canteen.ITA.AccountResets.Opening2006`](../../Canteen/ITA/S89/AccountResets.lean#L75), [`Canteen.ITA.AccountResets.Opening2006.a`](../../Canteen/ITA/S89/AccountResets.lean#L89), [`Canteen.ITA.AccountResets.Opening2006.pool`](../../Canteen/ITA/S89/AccountResets.lean#L92), [`Canteen.ITA.AccountResets.Change`](../../Canteen/ITA/S89/AccountResets.lean#L96), [`Canteen.ITA.AccountResets.validity`](../../Canteen/ITA/S89/AccountResets.lean#L106), [`Canteen.ITA.AccountResets.lateDesignationOk`](../../Canteen/ITA/S89/AccountResets.lean#L114), [`Canteen.ITA.AccountResets.depositInsurance`](../../Canteen/ITA/S89/AccountResets.lean#L118), [`Canteen.ITA.AccountResets.ccpc_reset`](../../Canteen/ITA/S89/AccountResets.lean#L121), [`Canteen.ITA.AccountResets.exempt_nil`](../../Canteen/ITA/S89/AccountResets.lean#L124), [`Canteen.ITA.AccountResets.pool_le_a`](../../Canteen/ITA/S89/AccountResets.lean#L127), [`Canteen.ITA.AccountResets.no_consent_invalid`](../../Canteen/ITA/S89/AccountResets.lean#L133), [`Canteen.ITA.AccountResets.late_revocation`](../../Canteen/ITA/S89/AccountResets.lean#L138), [`Canteen.ITA.AccountResets.three_years`](../../Canteen/ITA/S89/AccountResets.lean#L144), [`Canteen.ITA.AccountResets.explain`](../../Canteen/ITA/S89/AccountResets.lean#L151)
 
 ### R70. A corporation's year, to taxable income and tax
 

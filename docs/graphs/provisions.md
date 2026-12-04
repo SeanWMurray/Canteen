@@ -315,8 +315,9 @@ flowchart BT
   v306["96(2.7) partnership rules"]:::prov
   v307["37(1.5) SR&ED rules"]:::prov
   v308["129(5) opening ERDTOH"]:::prov
-  v309["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v310["50(2) bad personal-use debts"]:::prov
+  v309["89(7) 2006 opening GRIP"]:::prov
+  v310["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v311["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -445,13 +446,13 @@ flowchart BT
   v91 --> v288
   v163 --> v289
   v209 --> v294
-  v19 --> v309
-  v20 --> v309
-  v32 --> v309
-  v80 --> v309
-  v71 --> v309
-  v81 --> v309
-  v73 --> v309
-  v35 --> v309
+  v19 --> v310
+  v20 --> v310
+  v32 --> v310
+  v80 --> v310
+  v71 --> v310
+  v81 --> v310
+  v73 --> v310
+  v35 --> v310
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

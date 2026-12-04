@@ -300,6 +300,7 @@ import Canteen.ITA.S18.EifelRules
 import Canteen.ITA.S96.PartnershipRules
 import Canteen.ITA.S37.ResearchRules
 import Canteen.ITA.S129.RefundTiming
+import Canteen.ITA.S89.AccountResets
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4131,6 +4132,26 @@ def blueprint : Blueprint where
             ``RefundTiming.opening_split, ``RefundTiming.eligible_le, ``RefundTiming.relief_capped,
             ``RefundTiming.capital_gains_nil, ``RefundTiming.explain],
           uses := ["R45", "R47", "R155", "R300"] },
+        { id := "R302", kind := .law, title := "Capital dividend account resets, simultaneous dividends, the 2006 opening pool, and 89(11) revocations", citation := "ITA 89(1.01)-(3), (7), (12), (13), (14.1)-(15)"
+          statement := "A formerly non-resident-controlled private corporation becoming a CCPC (other than by a shareholder's " ++
+            "move) and a corporation ceasing to be exempt each have their capital dividend account reset; 1982 life " ++
+            "insurance grandfathering is lost on a prescribed premium or increase, and passes to an amalgamated or " ++
+            "parent corporation; dividends payable at once on several classes are ordered by the corporation's timely " ++
+            "designation or else the Minister's; a CCPC throughout its first 2006 year opens its general rate income " ++
+            "pool at 63% of its 2001-2005 full rate taxable income plus attributable connected dividends, less " ++
+            "taxable dividends paid, not below nil; an 89(11) election is revoked by a timely notice, after which " ++
+            "later changes need the Minister's written consent; late 89(14) designations may be accepted within three " ++
+            "years (six for the ERDTOH (a)(iii) case); and (15) reads the deposit insurance corporation test. Proven: " ++
+            "the (1.1) and (1.2) resets, the opening pool never above A, invalidity of later changes without consent " ++
+            "and of late revocations, and the three-year limit."
+          lean := [``AccountResets.Reset, ``AccountResets.afterReset, ``AccountResets.grandfathered,
+            ``AccountResets.beneficiarySince, ``AccountResets.payableOrder, ``AccountResets.Opening2006,
+            ``AccountResets.Opening2006.a, ``AccountResets.Opening2006.pool, ``AccountResets.Change,
+            ``AccountResets.validity, ``AccountResets.lateDesignationOk, ``AccountResets.depositInsurance,
+            ``AccountResets.ccpc_reset, ``AccountResets.exempt_nil, ``AccountResets.pool_le_a,
+            ``AccountResets.no_consent_invalid, ``AccountResets.late_revocation, ``AccountResets.three_years,
+            ``AccountResets.explain],
+          uses := ["R26", "R47", "R159", "R301"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
