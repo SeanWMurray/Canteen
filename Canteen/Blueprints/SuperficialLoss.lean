@@ -281,6 +281,7 @@ import Canteen.ITA.Reg2600.IndividualAllocation
 import Canteen.ITA.S256_1.AttributeTrading
 import Canteen.ITA.S214.DeemedPayments
 import Canteen.ITA.S191.ExcludedDividends
+import Canteen.ITA.S70.FarmFishingRollover
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3621,6 +3622,28 @@ def blueprint : Blueprint where
             ``ExcludedDividends.covered_le, ``ExcludedDividends.covered_all, ``ExcludedDividends.over_value,
             ``ExcludedDividends.transfer_conserved],
           uses := ["R156", "R281"] },
+        { id := "R283", kind := .law, title := "Farm and fishing property passed to a child", citation := "ITA 70(9), (9.01), (9.2), (9.21), (10) \"child\", \"interest in a family farm or fishing partnership\", \"share of the capital stock of a family farm or fishing corporation\"; 73(3), (3.1), (4), (4.1)"
+          statement := "Farmland, farm or fishing depreciable property, family farm or fishing corporation shares and family " ++
+            "farm or fishing partnership interests pass to a child (including a grandchild, a child's spouse or a " ++
+            "dependant) resident in Canada without the deemed disposition at fair market value: on death, at adjusted " ++
+            "cost base (or the lesser of capital cost and the property's share of the class's undepreciated capital " ++
+            "cost), a partnership interest not disposed of at all, or at an elected amount between that and fair " ++
+            "market value; during life, at the actual price but no less than the lesser and no more than the greater " ++
+            "of cost and value, an elected gift of a partnership interest passing at cost. The child takes the same " ++
+            "cost and keeps the capital cost of depreciable property. Proven: the designated or actual amount clamped " ++
+            "to the range and unchanged within it, depreciable proceeds within capital cost, no gain without an " ++
+            "election, fair market value for a non-child, and no disposition on an elected partnership gift."
+          lean := [``FarmFishingRollover.Relation, ``FarmFishingRollover.Kind, ``FarmFishingRollover.Transfer,
+            ``FarmFishingRollover.depreciableAmount, ``FarmFishingRollover.Kind.floor,
+            ``FarmFishingRollover.clamp, ``FarmFishingRollover.deathApplies,
+            ``FarmFishingRollover.deathProceeds, ``FarmFishingRollover.lifetimeApplies,
+            ``FarmFishingRollover.lifetimeProceeds, ``FarmFishingRollover.childCost,
+            ``FarmFishingRollover.childCapitalCost, ``FarmFishingRollover.gain,
+            ``FarmFishingRollover.clamp_ge, ``FarmFishingRollover.clamp_le,
+            ``FarmFishingRollover.clamp_within, ``FarmFishingRollover.depreciableAmount_le,
+            ``FarmFishingRollover.no_gain, ``FarmFishingRollover.not_child,
+            ``FarmFishingRollover.partnership_gift],
+          uses := ["R14", "R19", "R282"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

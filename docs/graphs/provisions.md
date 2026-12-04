@@ -296,8 +296,9 @@ flowchart BT
   v287["256.1 attribute trading"]:::prov
   v288["214 deemed payments to non-residents"]:::prov
   v289["191 excluded dividends"]:::prov
-  v290["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v291["50(2) bad personal-use debts"]:::prov
+  v290["70(9)/73(3) farm rollover"]:::prov
+  v291["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v292["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -425,13 +426,13 @@ flowchart BT
   v285 --> v286
   v91 --> v288
   v163 --> v289
-  v19 --> v290
-  v20 --> v290
-  v32 --> v290
-  v80 --> v290
-  v71 --> v290
-  v81 --> v290
-  v73 --> v290
-  v35 --> v290
+  v19 --> v291
+  v20 --> v291
+  v32 --> v291
+  v80 --> v291
+  v71 --> v291
+  v81 --> v291
+  v73 --> v291
+  v35 --> v291
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
