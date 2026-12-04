@@ -257,6 +257,7 @@ import Canteen.ITA.S125_7.RentSubsidy
 import Canteen.ITA.S125_7.RecoveryHiring
 import Canteen.ITA.S122_1.SiftEntities
 import Canteen.ITA.S20_3.WeakCurrencyDebt
+import Canteen.ITA.S144_1.EmployeeHealthTrusts
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -629,6 +630,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S125_7.RecoveryHiring, "125.7(2.2) recovery hiring"),
    (`Canteen.ITA.S122_1.SiftEntities, "122.1 SIFT trusts and partnerships"),
    (`Canteen.ITA.S20_3.WeakCurrencyDebt, "20.3 weak currency debt"),
+   (`Canteen.ITA.S144_1.EmployeeHealthTrusts, "144.1 employee life and health trusts"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

@@ -299,6 +299,7 @@ import Canteen.ITA.S125_7.RentSubsidy
 import Canteen.ITA.S125_7.RecoveryHiring
 import Canteen.ITA.S122_1.SiftEntities
 import Canteen.ITA.S20_3.WeakCurrencyDebt
+import Canteen.ITA.S144_1.EmployeeHealthTrusts
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -643,3 +644,4 @@ import Canteen.Tests.RentSubsidy
 import Canteen.Tests.RecoveryHiring
 import Canteen.Tests.SiftEntities
 import Canteen.Tests.WeakCurrencyDebt
+import Canteen.Tests.EmployeeHealthTrusts

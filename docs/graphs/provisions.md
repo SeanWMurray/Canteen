@@ -285,8 +285,9 @@ flowchart BT
   v276["125.7(2.2) recovery hiring"]:::prov
   v277["122.1 SIFT trusts and partnerships"]:::prov
   v278["20.3 weak currency debt"]:::prov
-  v279["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v280["50(2) bad personal-use debts"]:::prov
+  v279["144.1 employee life and health trusts"]:::prov
+  v280["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v281["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -411,13 +412,13 @@ flowchart BT
   v144 --> v268
   v274 --> v275
   v274 --> v276
-  v19 --> v279
-  v20 --> v279
-  v32 --> v279
-  v80 --> v279
-  v71 --> v279
-  v81 --> v279
-  v73 --> v279
-  v35 --> v279
+  v19 --> v280
+  v20 --> v280
+  v32 --> v280
+  v80 --> v280
+  v71 --> v280
+  v81 --> v280
+  v73 --> v280
+  v35 --> v280
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

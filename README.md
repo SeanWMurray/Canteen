@@ -337,6 +337,7 @@ Canteen/
     S125_7/RecoveryHiring.lean    125.7(2.2): the Canada recovery hiring program
     S122_1/SiftEntities.lean      122.1, 197: SIFT trusts and partnerships
     S20_3/WeakCurrencyDebt.lean   20.3: weak currency debt
+    S144_1/EmployeeHealthTrusts.lean144.1: employee life and health trusts
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

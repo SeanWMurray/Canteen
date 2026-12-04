@@ -270,6 +270,7 @@ import Canteen.ITA.S125_7.RentSubsidy
 import Canteen.ITA.S125_7.RecoveryHiring
 import Canteen.ITA.S122_1.SiftEntities
 import Canteen.ITA.S20_3.WeakCurrencyDebt
+import Canteen.ITA.S144_1.EmployeeHealthTrusts
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3412,6 +3413,22 @@ def blueprint : Blueprint where
             ``WeakCurrencyDebt.deduction_le_equivalent, ``WeakCurrencyDebt.not_weak, ``WeakCurrencyDebt.split,
             ``WeakCurrencyDebt.conserved],
           uses := ["R49", "R225", "R270"] },
+        { id := "R272", kind := .law, title := "Employee life and health trusts", citation := "ITA 144.1(2) to (8)"
+          statement := "A trust providing designated employee benefits to employees and their families is an employee life and " ++
+            "health trust if its terms restrict its purpose, beneficiaries, wind-up and employer rights, have no " ++
+            "majority of non-arm's length trustees, and either include a broad class (at least 25% of employees, at " ++
+            "least 75% of them not key employees) or cap key employees' health benefits at $2,500 per covered person. " ++
+            "An employer deducts contributions as they fund the year's (or earlier years') premiums and benefits, " ++
+            "prefunded amounts in the later year whose benefits they fund, and fixed-formula negotiated contributions " ++
+            "as required, never more in total than contributed. Proven: each year's deduction within the " ++
+            "contributions not yet deducted and (outside (6)) within the benefits funded, the total deducted within " ++
+            "the total contributed, and the full-year key employee cap."
+          lean := [``EmployeeHealthTrusts.Terms.broadClass, ``EmployeeHealthTrusts.keyCap,
+            ``EmployeeHealthTrusts.Terms.elht, ``EmployeeHealthTrusts.trustMayDeduct,
+            ``EmployeeHealthTrusts.deduction, ``EmployeeHealthTrusts.run, ``EmployeeHealthTrusts.deduction_le,
+            ``EmployeeHealthTrusts.deduction_le_benefits, ``EmployeeHealthTrusts.total_le,
+            ``EmployeeHealthTrusts.keyCap_full],
+          uses := ["R244", "R271"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

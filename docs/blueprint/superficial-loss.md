@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 311 statements:** 292 proven, 16 encoded, 3 not formalized.
+**Status of the 312 statements:** 293 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -311,16 +311,17 @@ graph TD
   n298["R269 · The Canada recovery hiring program"]:::proven
   n299["R270 · SIFT trusts and partnerships"]:::proven
   n300["R271 · Weak currency debt"]:::proven
-  n301["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n302["R87 · The student loan interest credit"]:::proven
-  n303["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n304["R35 · An individual's year, to taxable income and tax"]:::proven
-  n305["R48 · The minimum tax"]:::proven
-  n306["R11 · The principal residence exemption"]:::proven
-  n307["R2 · Cost of the substituted property"]:::proven
-  n308["N1 · Inputs decided by other provisions"]:::notFormalized
-  n309["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n310["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n301["R272 · Employee life and health trusts"]:::proven
+  n302["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n303["R87 · The student loan interest credit"]:::proven
+  n304["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n305["R35 · An individual's year, to taxable income and tax"]:::proven
+  n306["R48 · The minimum tax"]:::proven
+  n307["R11 · The principal residence exemption"]:::proven
+  n308["R2 · Cost of the substituted property"]:::proven
+  n309["N1 · Inputs decided by other provisions"]:::notFormalized
+  n310["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n311["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -621,59 +622,61 @@ graph TD
   n81 --> n300
   n254 --> n300
   n299 --> n300
-  n44 --> n301
-  n45 --> n301
-  n57 --> n301
-  n60 --> n301
-  n77 --> n301
-  n78 --> n301
-  n80 --> n301
-  n101 --> n301
-  n102 --> n301
-  n103 --> n301
-  n44 --> n304
-  n45 --> n304
-  n53 --> n304
-  n55 --> n304
-  n56 --> n304
-  n58 --> n304
-  n73 --> n304
-  n74 --> n304
-  n75 --> n304
-  n76 --> n304
-  n81 --> n304
-  n82 --> n304
-  n83 --> n304
-  n84 --> n304
-  n85 --> n304
-  n87 --> n304
-  n88 --> n304
-  n89 --> n304
-  n90 --> n304
-  n91 --> n304
-  n92 --> n304
-  n93 --> n304
-  n94 --> n304
-  n97 --> n304
-  n100 --> n304
-  n302 --> n304
-  n303 --> n304
+  n273 --> n301
+  n300 --> n301
+  n44 --> n302
+  n45 --> n302
+  n57 --> n302
+  n60 --> n302
+  n77 --> n302
+  n78 --> n302
+  n80 --> n302
+  n101 --> n302
+  n102 --> n302
+  n103 --> n302
+  n44 --> n305
+  n45 --> n305
+  n53 --> n305
+  n55 --> n305
+  n56 --> n305
+  n58 --> n305
+  n73 --> n305
+  n74 --> n305
+  n75 --> n305
+  n76 --> n305
+  n81 --> n305
+  n82 --> n305
+  n83 --> n305
+  n84 --> n305
+  n85 --> n305
+  n87 --> n305
+  n88 --> n305
+  n89 --> n305
+  n90 --> n305
+  n91 --> n305
+  n92 --> n305
+  n93 --> n305
+  n94 --> n305
+  n97 --> n305
+  n100 --> n305
+  n303 --> n305
   n304 --> n305
-  n44 --> n306
-  n50 --> n306
-  n11 --> n307
-  n1 --> n308
-  n5 --> n308
-  n6 --> n308
-  n8 --> n308
-  n37 --> n308
-  n307 --> n308
-  n38 --> n308
-  n30 --> n309
-  n32 --> n310
-  n34 --> n310
-  n39 --> n310
-  n42 --> n310
+  n305 --> n306
+  n44 --> n307
+  n50 --> n307
+  n11 --> n308
+  n1 --> n309
+  n5 --> n309
+  n6 --> n309
+  n8 --> n309
+  n37 --> n309
+  n308 --> n309
+  n38 --> n309
+  n30 --> n310
+  n32 --> n311
+  n34 --> n311
+  n39 --> n311
+  n42 --> n311
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -991,16 +994,17 @@ graph TD
   n298["R269"]:::proven
   n299["R270"]:::proven
   n300["R271"]:::proven
-  n301["R70"]:::proven
-  n302["R87"]:::proven
-  n303["R94"]:::proven
-  n304["R35"]:::proven
-  n305["R48"]:::proven
-  n306["R11"]:::proven
-  n307["R2"]:::proven
-  n308["N1"]:::notFormalized
-  n309["N2"]:::notFormalized
-  n310["N4"]:::notFormalized
+  n301["R272"]:::proven
+  n302["R70"]:::proven
+  n303["R87"]:::proven
+  n304["R94"]:::proven
+  n305["R35"]:::proven
+  n306["R48"]:::proven
+  n307["R11"]:::proven
+  n308["R2"]:::proven
+  n309["N1"]:::notFormalized
+  n310["N2"]:::notFormalized
+  n311["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1381,68 +1385,70 @@ graph TD
   n81 -.-> n300
   n254 -.-> n300
   n299 -.-> n300
-  n44 --> n301
-  n57 --> n301
-  n45 --> n301
-  n101 --> n301
-  n102 --> n301
-  n103 --> n301
-  n78 --> n301
-  n77 --> n301
-  n80 --> n301
-  n60 -.-> n301
-  n93 --> n304
-  n55 --> n304
-  n94 --> n304
-  n81 --> n304
-  n91 --> n304
-  n84 --> n304
-  n58 --> n304
-  n87 --> n304
-  n97 --> n304
-  n303 --> n304
-  n44 --> n304
-  n73 --> n304
-  n56 --> n304
-  n100 --> n304
-  n92 --> n304
-  n85 --> n304
-  n53 --> n304
-  n45 --> n304
-  n89 --> n304
-  n90 --> n304
-  n302 --> n304
-  n82 --> n304
-  n74 --> n304
-  n83 --> n304
-  n76 --> n304
-  n75 --> n304
-  n88 -.-> n304
+  n273 -.-> n301
+  n300 -.-> n301
+  n44 --> n302
+  n57 --> n302
+  n45 --> n302
+  n101 --> n302
+  n102 --> n302
+  n103 --> n302
+  n78 --> n302
+  n77 --> n302
+  n80 --> n302
+  n60 -.-> n302
+  n93 --> n305
   n55 --> n305
-  n304 --> n305
+  n94 --> n305
   n81 --> n305
   n91 --> n305
   n84 --> n305
   n58 --> n305
   n87 --> n305
+  n97 --> n305
+  n304 --> n305
+  n44 --> n305
   n73 --> n305
-  n45 --> n305
+  n56 --> n305
   n100 --> n305
-  n44 -.-> n306
-  n50 -.-> n306
-  n11 -.-> n307
-  n1 -.-> n308
-  n5 -.-> n308
-  n6 -.-> n308
-  n8 -.-> n308
-  n37 -.-> n308
-  n307 -.-> n308
-  n38 -.-> n308
-  n30 -.-> n309
-  n32 -.-> n310
-  n34 -.-> n310
-  n39 -.-> n310
-  n42 -.-> n310
+  n92 --> n305
+  n85 --> n305
+  n53 --> n305
+  n45 --> n305
+  n89 --> n305
+  n90 --> n305
+  n303 --> n305
+  n82 --> n305
+  n74 --> n305
+  n83 --> n305
+  n76 --> n305
+  n75 --> n305
+  n88 -.-> n305
+  n55 --> n306
+  n305 --> n306
+  n81 --> n306
+  n91 --> n306
+  n84 --> n306
+  n58 --> n306
+  n87 --> n306
+  n73 --> n306
+  n45 --> n306
+  n100 --> n306
+  n44 -.-> n307
+  n50 -.-> n307
+  n11 -.-> n308
+  n1 -.-> n309
+  n5 -.-> n309
+  n6 -.-> n309
+  n8 -.-> n309
+  n37 -.-> n309
+  n308 -.-> n309
+  n38 -.-> n309
+  n30 -.-> n310
+  n32 -.-> n311
+  n34 -.-> n311
+  n39 -.-> n311
+  n42 -.-> n311
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3869,6 +3875,14 @@ A Canadian resident trust or partnership whose units are listed and that holds a
 A debt of over $500,000 in a high-interest foreign currency, used to earn income in another currency, at a rate more than two points above an equivalent debt in that currency, is a weak currency debt. Interest is deductible only up to what the equivalent debt would bear; the denied interest is treated as paid to settle the debt, and the foreign exchange gain or loss on settlement is business or property income. Hedges adjust the amounts paid. Proven: the deduction within the interest and within the equivalent interest, full deduction for a narrow spread, a small series or a financial institution, each period's interest split between deduction and denial, and over the life of the debt the deductions less the foreign exchange gain equal the whole cost of the borrowing.
 
 **Lean:** [`Canteen.ITA.WeakCurrencyDebt.Debt.weak`](../../Canteen/ITA/S20_3/WeakCurrencyDebt.lean#L43), [`Canteen.ITA.WeakCurrencyDebt.Debt.applies`](../../Canteen/ITA/S20_3/WeakCurrencyDebt.lean#L47), [`Canteen.ITA.WeakCurrencyDebt.Period.hedged`](../../Canteen/ITA/S20_3/WeakCurrencyDebt.lean#L58), [`Canteen.ITA.WeakCurrencyDebt.deduction`](../../Canteen/ITA/S20_3/WeakCurrencyDebt.lean#L61), [`Canteen.ITA.WeakCurrencyDebt.denied`](../../Canteen/ITA/S20_3/WeakCurrencyDebt.lean#L64), [`Canteen.ITA.WeakCurrencyDebt.fxGain`](../../Canteen/ITA/S20_3/WeakCurrencyDebt.lean#L67), [`Canteen.ITA.WeakCurrencyDebt.deduction_le`](../../Canteen/ITA/S20_3/WeakCurrencyDebt.lean#L74), [`Canteen.ITA.WeakCurrencyDebt.deduction_le_equivalent`](../../Canteen/ITA/S20_3/WeakCurrencyDebt.lean#L80), [`Canteen.ITA.WeakCurrencyDebt.not_weak`](../../Canteen/ITA/S20_3/WeakCurrencyDebt.lean#L85), [`Canteen.ITA.WeakCurrencyDebt.split`](../../Canteen/ITA/S20_3/WeakCurrencyDebt.lean#L98), [`Canteen.ITA.WeakCurrencyDebt.conserved`](../../Canteen/ITA/S20_3/WeakCurrencyDebt.lean#L122)
+
+### R272. Employee life and health trusts
+
+**Status:** proven · **Citation:** ITA 144.1(2) to (8) · **Uses:** R244, R271
+
+A trust providing designated employee benefits to employees and their families is an employee life and health trust if its terms restrict its purpose, beneficiaries, wind-up and employer rights, have no majority of non-arm's length trustees, and either include a broad class (at least 25% of employees, at least 75% of them not key employees) or cap key employees' health benefits at $2,500 per covered person. An employer deducts contributions as they fund the year's (or earlier years') premiums and benefits, prefunded amounts in the later year whose benefits they fund, and fixed-formula negotiated contributions as required, never more in total than contributed. Proven: each year's deduction within the contributions not yet deducted and (outside (6)) within the benefits funded, the total deducted within the total contributed, and the full-year key employee cap.
+
+**Lean:** [`Canteen.ITA.EmployeeHealthTrusts.Terms.broadClass`](../../Canteen/ITA/S144_1/EmployeeHealthTrusts.lean#L55), [`Canteen.ITA.EmployeeHealthTrusts.keyCap`](../../Canteen/ITA/S144_1/EmployeeHealthTrusts.lean#L59), [`Canteen.ITA.EmployeeHealthTrusts.Terms.elht`](../../Canteen/ITA/S144_1/EmployeeHealthTrusts.lean#L63), [`Canteen.ITA.EmployeeHealthTrusts.trustMayDeduct`](../../Canteen/ITA/S144_1/EmployeeHealthTrusts.lean#L68), [`Canteen.ITA.EmployeeHealthTrusts.deduction`](../../Canteen/ITA/S144_1/EmployeeHealthTrusts.lean#L82), [`Canteen.ITA.EmployeeHealthTrusts.run`](../../Canteen/ITA/S144_1/EmployeeHealthTrusts.lean#L89), [`Canteen.ITA.EmployeeHealthTrusts.deduction_le`](../../Canteen/ITA/S144_1/EmployeeHealthTrusts.lean#L96), [`Canteen.ITA.EmployeeHealthTrusts.deduction_le_benefits`](../../Canteen/ITA/S144_1/EmployeeHealthTrusts.lean#L101), [`Canteen.ITA.EmployeeHealthTrusts.total_le`](../../Canteen/ITA/S144_1/EmployeeHealthTrusts.lean#L109), [`Canteen.ITA.EmployeeHealthTrusts.keyCap_full`](../../Canteen/ITA/S144_1/EmployeeHealthTrusts.lean#L117)
 
 ### R70. A corporation's year, to taxable income and tax
 
