@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 336 statements:** 317 proven, 16 encoded, 3 not formalized.
+**Status of the 337 statements:** 318 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -336,16 +336,17 @@ graph TD
   n323["R294 · Deemed acquisitions, fixed-place franchises, misclassified property and the class 14.1 transition"]:::proven
   n324["R295 · Investment tax credits through trusts and partnerships, and the limited partner cap"]:::proven
   n325["R296 · SR&ED expenditure limits across groups, transfers of qualified expenditures, and anti-avoidance"]:::proven
-  n326["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n327["R87 · The student loan interest credit"]:::proven
-  n328["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n329["R35 · An individual's year, to taxable income and tax"]:::proven
-  n330["R48 · The minimum tax"]:::proven
-  n331["R11 · The principal residence exemption"]:::proven
-  n332["R2 · Cost of the substituted property"]:::proven
-  n333["N1 · Inputs decided by other provisions"]:::notFormalized
-  n334["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n335["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n326["R297 · Hybrid mismatch extensions and deductible foreign affiliate dividends"]:::proven
+  n327["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n328["R87 · The student loan interest credit"]:::proven
+  n329["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n330["R35 · An individual's year, to taxable income and tax"]:::proven
+  n331["R48 · The minimum tax"]:::proven
+  n332["R11 · The principal residence exemption"]:::proven
+  n333["R2 · Cost of the substituted property"]:::proven
+  n334["N1 · Inputs decided by other provisions"]:::notFormalized
+  n335["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n336["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -712,59 +713,63 @@ graph TD
   n269 --> n325
   n274 --> n325
   n324 --> n325
-  n44 --> n326
-  n45 --> n326
-  n57 --> n326
-  n60 --> n326
-  n77 --> n326
-  n78 --> n326
-  n80 --> n326
-  n101 --> n326
-  n102 --> n326
-  n103 --> n326
-  n44 --> n329
-  n45 --> n329
-  n53 --> n329
-  n55 --> n329
-  n56 --> n329
-  n58 --> n329
-  n73 --> n329
-  n74 --> n329
-  n75 --> n329
-  n76 --> n329
-  n81 --> n329
-  n82 --> n329
-  n83 --> n329
-  n84 --> n329
-  n85 --> n329
-  n87 --> n329
-  n88 --> n329
-  n89 --> n329
-  n90 --> n329
-  n91 --> n329
-  n92 --> n329
-  n93 --> n329
-  n94 --> n329
-  n97 --> n329
-  n100 --> n329
-  n327 --> n329
-  n328 --> n329
+  n215 --> n326
+  n250 --> n326
+  n320 --> n326
+  n325 --> n326
+  n44 --> n327
+  n45 --> n327
+  n57 --> n327
+  n60 --> n327
+  n77 --> n327
+  n78 --> n327
+  n80 --> n327
+  n101 --> n327
+  n102 --> n327
+  n103 --> n327
+  n44 --> n330
+  n45 --> n330
+  n53 --> n330
+  n55 --> n330
+  n56 --> n330
+  n58 --> n330
+  n73 --> n330
+  n74 --> n330
+  n75 --> n330
+  n76 --> n330
+  n81 --> n330
+  n82 --> n330
+  n83 --> n330
+  n84 --> n330
+  n85 --> n330
+  n87 --> n330
+  n88 --> n330
+  n89 --> n330
+  n90 --> n330
+  n91 --> n330
+  n92 --> n330
+  n93 --> n330
+  n94 --> n330
+  n97 --> n330
+  n100 --> n330
+  n328 --> n330
   n329 --> n330
-  n44 --> n331
-  n50 --> n331
-  n11 --> n332
-  n1 --> n333
-  n5 --> n333
-  n6 --> n333
-  n8 --> n333
-  n37 --> n333
-  n332 --> n333
-  n38 --> n333
-  n30 --> n334
-  n32 --> n335
-  n34 --> n335
-  n39 --> n335
-  n42 --> n335
+  n330 --> n331
+  n44 --> n332
+  n50 --> n332
+  n11 --> n333
+  n1 --> n334
+  n5 --> n334
+  n6 --> n334
+  n8 --> n334
+  n37 --> n334
+  n333 --> n334
+  n38 --> n334
+  n30 --> n335
+  n32 --> n336
+  n34 --> n336
+  n39 --> n336
+  n42 --> n336
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1107,16 +1112,17 @@ graph TD
   n323["R294"]:::proven
   n324["R295"]:::proven
   n325["R296"]:::proven
-  n326["R70"]:::proven
-  n327["R87"]:::proven
-  n328["R94"]:::proven
-  n329["R35"]:::proven
-  n330["R48"]:::proven
-  n331["R11"]:::proven
-  n332["R2"]:::proven
-  n333["N1"]:::notFormalized
-  n334["N2"]:::notFormalized
-  n335["N4"]:::notFormalized
+  n326["R297"]:::proven
+  n327["R70"]:::proven
+  n328["R87"]:::proven
+  n329["R94"]:::proven
+  n330["R35"]:::proven
+  n331["R48"]:::proven
+  n332["R11"]:::proven
+  n333["R2"]:::proven
+  n334["N1"]:::notFormalized
+  n335["N2"]:::notFormalized
+  n336["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1563,68 +1569,72 @@ graph TD
   n269 -.-> n325
   n274 -.-> n325
   n324 -.-> n325
-  n44 --> n326
-  n57 --> n326
-  n45 --> n326
-  n101 --> n326
-  n102 --> n326
-  n103 --> n326
-  n78 --> n326
-  n77 --> n326
-  n80 --> n326
-  n60 -.-> n326
-  n93 --> n329
-  n55 --> n329
-  n94 --> n329
-  n81 --> n329
-  n91 --> n329
-  n84 --> n329
-  n58 --> n329
-  n87 --> n329
-  n97 --> n329
-  n328 --> n329
-  n44 --> n329
-  n73 --> n329
-  n56 --> n329
-  n100 --> n329
-  n92 --> n329
-  n85 --> n329
-  n53 --> n329
-  n45 --> n329
-  n89 --> n329
-  n90 --> n329
-  n327 --> n329
-  n82 --> n329
-  n74 --> n329
-  n83 --> n329
-  n76 --> n329
-  n75 --> n329
-  n88 -.-> n329
+  n215 -.-> n326
+  n250 -.-> n326
+  n320 -.-> n326
+  n325 -.-> n326
+  n44 --> n327
+  n57 --> n327
+  n45 --> n327
+  n101 --> n327
+  n102 --> n327
+  n103 --> n327
+  n78 --> n327
+  n77 --> n327
+  n80 --> n327
+  n60 -.-> n327
+  n93 --> n330
   n55 --> n330
-  n329 --> n330
+  n94 --> n330
   n81 --> n330
   n91 --> n330
   n84 --> n330
   n58 --> n330
   n87 --> n330
+  n97 --> n330
+  n329 --> n330
+  n44 --> n330
   n73 --> n330
-  n45 --> n330
+  n56 --> n330
   n100 --> n330
-  n44 -.-> n331
-  n50 -.-> n331
-  n11 -.-> n332
-  n1 -.-> n333
-  n5 -.-> n333
-  n6 -.-> n333
-  n8 -.-> n333
-  n37 -.-> n333
-  n332 -.-> n333
-  n38 -.-> n333
-  n30 -.-> n334
-  n32 -.-> n335
-  n34 -.-> n335
-  n39 -.-> n335
-  n42 -.-> n335
+  n92 --> n330
+  n85 --> n330
+  n53 --> n330
+  n45 --> n330
+  n89 --> n330
+  n90 --> n330
+  n328 --> n330
+  n82 --> n330
+  n74 --> n330
+  n83 --> n330
+  n76 --> n330
+  n75 --> n330
+  n88 -.-> n330
+  n55 --> n331
+  n330 --> n331
+  n81 --> n331
+  n91 --> n331
+  n84 --> n331
+  n58 --> n331
+  n87 --> n331
+  n73 --> n331
+  n45 --> n331
+  n100 --> n331
+  n44 -.-> n332
+  n50 -.-> n332
+  n11 -.-> n333
+  n1 -.-> n334
+  n5 -.-> n334
+  n6 -.-> n334
+  n8 -.-> n334
+  n37 -.-> n334
+  n333 -.-> n334
+  n38 -.-> n334
+  n30 -.-> n335
+  n32 -.-> n336
+  n34 -.-> n336
+  n39 -.-> n336
+  n42 -.-> n336
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4251,6 +4261,14 @@ Graduated rate estates designate credits to beneficiaries, deducting them; partn
 Associated CCPCs and consolidated groups of eligible Canadian public corporations share one expenditure limit by agreement, or by the Minister's allocation if they do not agree within 30 days of notice; a public corporation in a group has none otherwise. A second year ending in a calendar year keeps the first's limit; short years prorate it, short fiscal years' revenue is annualized, and fewer than three years are averaged over those there are. Non-arm's length taxpayers may transfer the least of the specified amount, the transferor's pool and the would-be contract payments for the non-arm's length work, nil if all agreements overcommit the pool, not filed if late, informal or amended, and not received if the relationship was arranged for it; identified amounts keep their nature. Assistance for work a non-arm's length person did is that person's assistance; routed payments are not qualified expenditures, and receipts arranged away from being contract payments are. Proven: prorated limits within the limit, transfers within the pool and the contract payments, overcommitted, unfiled or arranged agreements transferring or receiving nothing, receipts within transfers, and deemed assistance within the performer's expenditures.
 
 **Lean:** [`Canteen.ITA.ResearchTransfers.memberLimit`](../../Canteen/ITA/S127/ResearchTransfers.lean#L42), [`Canteen.ITA.ResearchTransfers.ministerValid`](../../Canteen/ITA/S127/ResearchTransfers.lean#L49), [`Canteen.ITA.ResearchTransfers.shortYearDays`](../../Canteen/ITA/S127/ResearchTransfers.lean#L52), [`Canteen.ITA.ResearchTransfers.prorated`](../../Canteen/ITA/S127/ResearchTransfers.lean#L55), [`Canteen.ITA.ResearchTransfers.sameCalendarYear`](../../Canteen/ITA/S127/ResearchTransfers.lean#L58), [`Canteen.ITA.ResearchTransfers.annualized`](../../Canteen/ITA/S127/ResearchTransfers.lean#L62), [`Canteen.ITA.ResearchTransfers.averageRevenue`](../../Canteen/ITA/S127/ResearchTransfers.lean#L66), [`Canteen.ITA.ResearchTransfers.Agreement`](../../Canteen/ITA/S127/ResearchTransfers.lean#L73), [`Canteen.ITA.ResearchTransfers.Agreement.filed`](../../Canteen/ITA/S127/ResearchTransfers.lean#L90), [`Canteen.ITA.ResearchTransfers.Agreement.transferred`](../../Canteen/ITA/S127/ResearchTransfers.lean#L93), [`Canteen.ITA.ResearchTransfers.Agreement.received`](../../Canteen/ITA/S127/ResearchTransfers.lean#L98), [`Canteen.ITA.ResearchTransfers.identificationsValid`](../../Canteen/ITA/S127/ResearchTransfers.lean#L102), [`Canteen.ITA.ResearchTransfers.transferorCurrent`](../../Canteen/ITA/S127/ResearchTransfers.lean#L105), [`Canteen.ITA.ResearchTransfers.deemedAssistance`](../../Canteen/ITA/S127/ResearchTransfers.lean#L110), [`Canteen.ITA.ResearchTransfers.qualifiedExpenditure`](../../Canteen/ITA/S127/ResearchTransfers.lean#L114), [`Canteen.ITA.ResearchTransfers.contractPayment`](../../Canteen/ITA/S127/ResearchTransfers.lean#L117), [`Canteen.ITA.ResearchTransfers.minister_fallback`](../../Canteen/ITA/S127/ResearchTransfers.lean#L122), [`Canteen.ITA.ResearchTransfers.prorated_le`](../../Canteen/ITA/S127/ResearchTransfers.lean#L124), [`Canteen.ITA.ResearchTransfers.transferred_le_pool`](../../Canteen/ITA/S127/ResearchTransfers.lean#L133), [`Canteen.ITA.ResearchTransfers.transferred_le_payments`](../../Canteen/ITA/S127/ResearchTransfers.lean#L139), [`Canteen.ITA.ResearchTransfers.overcommitted`](../../Canteen/ITA/S127/ResearchTransfers.lean#L145), [`Canteen.ITA.ResearchTransfers.unfiled_nothing`](../../Canteen/ITA/S127/ResearchTransfers.lean#L149), [`Canteen.ITA.ResearchTransfers.arranged_nothing`](../../Canteen/ITA/S127/ResearchTransfers.lean#L152), [`Canteen.ITA.ResearchTransfers.received_le`](../../Canteen/ITA/S127/ResearchTransfers.lean#L155), [`Canteen.ITA.ResearchTransfers.assistance_le`](../../Canteen/ITA/S127/ResearchTransfers.lean#L161), [`Canteen.ITA.ResearchTransfers.explain`](../../Canteen/ITA/S127/ResearchTransfers.lean#L167)
+
+### R297. Hybrid mismatch extensions and deductible foreign affiliate dividends
+
+**Status:** proven · **Citation:** ITA 18.4(8), (9), (14)-(21); 113(2)-(7) · **Uses:** R186, R221, R291, R296
+
+Ordinary income counts once per payment. A notional interest deduction abroad is a deemed payment whose mismatch is deemed hybrid. A substitute payment arrangement (a lent or transferred instrument, a related or structured payment reflecting its return, a hybrid underlying return, a non-resident party) has a mismatch of the lesser of the mismatch and the reflecting part. Specified entities count deemed-exercised rights, except to safeguard a loan; partnership tiers look through; several recipients get several payments; avoidance of the primary, secondary or dividend rule is recharacterized away. A foreign affiliate dividend deductible abroad is not a dividend for section 113, but the corporation deducts the lesser of it and the non-business-income tax on it times the relevant tax factor; 1975 holdings keep an adjusted cost base deduction and 1972-1975 dividends are exempt surplus. Proven: deduplicated inclusions within their total, notional mismatches within the deduction, the substitute payment mismatch within the reflecting part, safeguarding lenders not specified, the dividend split exactly, the foreign tax deduction within the non-dividend amount, and the 1975 deduction within the 1975 cost.
+
+**Lean:** [`Canteen.ITA.HybridExtensions.counted`](../../Canteen/ITA/S18/HybridExtensions.lean#L43), [`Canteen.ITA.HybridExtensions.notionalMismatch`](../../Canteen/ITA/S18/HybridExtensions.lean#L48), [`Canteen.ITA.HybridExtensions.Substitute`](../../Canteen/ITA/S18/HybridExtensions.lean#L55), [`Canteen.ITA.HybridExtensions.Substitute.applies`](../../Canteen/ITA/S18/HybridExtensions.lean#L72), [`Canteen.ITA.HybridExtensions.Substitute.amount`](../../Canteen/ITA/S18/HybridExtensions.lean#L75), [`Canteen.ITA.HybridExtensions.specifiedEntity`](../../Canteen/ITA/S18/HybridExtensions.lean#L80), [`Canteen.ITA.HybridExtensions.throughTiers`](../../Canteen/ITA/S18/HybridExtensions.lean#L85), [`Canteen.ITA.HybridExtensions.separatePayments`](../../Canteen/ITA/S18/HybridExtensions.lean#L90), [`Canteen.ITA.HybridExtensions.antiAvoidance`](../../Canteen/ITA/S18/HybridExtensions.lean#L93), [`Canteen.ITA.HybridExtensions.formRequired`](../../Canteen/ITA/S18/HybridExtensions.lean#L97), [`Canteen.ITA.HybridExtensions.nonDividend`](../../Canteen/ITA/S18/HybridExtensions.lean#L102), [`Canteen.ITA.HybridExtensions.dividendPart`](../../Canteen/ITA/S18/HybridExtensions.lean#L104), [`Canteen.ITA.HybridExtensions.foreignTaxDeduction`](../../Canteen/ITA/S18/HybridExtensions.lean#L106), [`Canteen.ITA.HybridExtensions.deduction1975`](../../Canteen/ITA/S18/HybridExtensions.lean#L111), [`Canteen.ITA.HybridExtensions.exemptFrom1972`](../../Canteen/ITA/S18/HybridExtensions.lean#L115), [`Canteen.ITA.HybridExtensions.counted_nil`](../../Canteen/ITA/S18/HybridExtensions.lean#L120), [`Canteen.ITA.HybridExtensions.counted_le`](../../Canteen/ITA/S18/HybridExtensions.lean#L122), [`Canteen.ITA.HybridExtensions.notional_le`](../../Canteen/ITA/S18/HybridExtensions.lean#L130), [`Canteen.ITA.HybridExtensions.substitute_le`](../../Canteen/ITA/S18/HybridExtensions.lean#L136), [`Canteen.ITA.HybridExtensions.safeguard_not_specified`](../../Canteen/ITA/S18/HybridExtensions.lean#L142), [`Canteen.ITA.HybridExtensions.dividend_split`](../../Canteen/ITA/S18/HybridExtensions.lean#L148), [`Canteen.ITA.HybridExtensions.foreign_tax_le`](../../Canteen/ITA/S18/HybridExtensions.lean#L150), [`Canteen.ITA.HybridExtensions.deduction1975_le`](../../Canteen/ITA/S18/HybridExtensions.lean#L152), [`Canteen.ITA.HybridExtensions.explain`](../../Canteen/ITA/S18/HybridExtensions.lean#L155)
 
 ### R70. A corporation's year, to taxable income and tax
 

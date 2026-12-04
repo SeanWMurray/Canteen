@@ -295,6 +295,7 @@ import Canteen.ITA.S95.FapiInstitutions
 import Canteen.ITA.S13.CcaAcquisitions
 import Canteen.ITA.S127.PartnershipCredits
 import Canteen.ITA.S127.ResearchTransfers
+import Canteen.ITA.S18.HybridExtensions
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4010,6 +4011,32 @@ def blueprint : Blueprint where
             ``ResearchTransfers.arranged_nothing, ``ResearchTransfers.received_le,
             ``ResearchTransfers.assistance_le, ``ResearchTransfers.explain],
           uses := ["R166", "R240", "R245", "R295"] },
+        { id := "R297", kind := .law, title := "Hybrid mismatch extensions and deductible foreign affiliate dividends", citation := "ITA 18.4(8), (9), (14)-(21); 113(2)-(7)"
+          statement := "Ordinary income counts once per payment. A notional interest deduction abroad is a deemed payment whose " ++
+            "mismatch is deemed hybrid. A substitute payment arrangement (a lent or transferred instrument, a related " ++
+            "or structured payment reflecting its return, a hybrid underlying return, a non-resident party) has a " ++
+            "mismatch of the lesser of the mismatch and the reflecting part. Specified entities count " ++
+            "deemed-exercised rights, except to safeguard a loan; partnership tiers look through; several recipients " ++
+            "get several payments; avoidance of the primary, secondary or dividend rule is recharacterized away. A " ++
+            "foreign affiliate dividend deductible abroad is not a dividend for section 113, but the corporation " ++
+            "deducts the lesser of it and the non-business-income tax on it times the relevant tax factor; 1975 " ++
+            "holdings keep an adjusted cost base deduction and 1972-1975 dividends are exempt surplus. Proven: " ++
+            "deduplicated inclusions within their total, notional mismatches within the deduction, the substitute " ++
+            "payment mismatch within the reflecting part, safeguarding lenders not specified, the dividend split " ++
+            "exactly, the foreign tax deduction within the non-dividend amount, and the 1975 deduction within the " ++
+            "1975 cost."
+          lean := [``HybridExtensions.counted, ``HybridExtensions.notionalMismatch,
+            ``HybridExtensions.Substitute, ``HybridExtensions.Substitute.applies,
+            ``HybridExtensions.Substitute.amount, ``HybridExtensions.specifiedEntity,
+            ``HybridExtensions.throughTiers, ``HybridExtensions.separatePayments,
+            ``HybridExtensions.antiAvoidance, ``HybridExtensions.formRequired, ``HybridExtensions.nonDividend,
+            ``HybridExtensions.dividendPart, ``HybridExtensions.foreignTaxDeduction,
+            ``HybridExtensions.deduction1975, ``HybridExtensions.exemptFrom1972,
+            ``HybridExtensions.counted_nil, ``HybridExtensions.counted_le, ``HybridExtensions.notional_le,
+            ``HybridExtensions.substitute_le, ``HybridExtensions.safeguard_not_specified,
+            ``HybridExtensions.dividend_split, ``HybridExtensions.foreign_tax_le,
+            ``HybridExtensions.deduction1975_le, ``HybridExtensions.explain],
+          uses := ["R186", "R221", "R291", "R296"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

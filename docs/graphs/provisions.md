@@ -310,8 +310,9 @@ flowchart BT
   v301["13(40) CCA acquisitions"]:::prov
   v302["127(8) partnership credits"]:::prov
   v303["127(13) SR&ED transfers"]:::prov
-  v304["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v305["50(2) bad personal-use debts"]:::prov
+  v304["113(5) hybrid dividends"]:::prov
+  v305["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v306["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -440,13 +441,13 @@ flowchart BT
   v91 --> v288
   v163 --> v289
   v209 --> v294
-  v19 --> v304
-  v20 --> v304
-  v32 --> v304
-  v80 --> v304
-  v71 --> v304
-  v81 --> v304
-  v73 --> v304
-  v35 --> v304
+  v19 --> v305
+  v20 --> v305
+  v32 --> v305
+  v80 --> v305
+  v71 --> v305
+  v81 --> v305
+  v73 --> v305
+  v35 --> v305
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

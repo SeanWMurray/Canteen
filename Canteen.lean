@@ -324,6 +324,7 @@ import Canteen.ITA.S95.FapiInstitutions
 import Canteen.ITA.S13.CcaAcquisitions
 import Canteen.ITA.S127.PartnershipCredits
 import Canteen.ITA.S127.ResearchTransfers
+import Canteen.ITA.S18.HybridExtensions
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -693,3 +694,4 @@ import Canteen.Tests.FapiInstitutions
 import Canteen.Tests.CcaAcquisitions
 import Canteen.Tests.PartnershipCredits
 import Canteen.Tests.ResearchTransfers
+import Canteen.Tests.HybridExtensions
