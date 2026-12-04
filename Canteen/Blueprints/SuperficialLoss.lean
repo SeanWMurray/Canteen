@@ -292,6 +292,7 @@ import Canteen.ITA.S66.SuccessorRules
 import Canteen.ITA.S93.PartnershipAffiliates
 import Canteen.ITA.S95.AffiliateStatus
 import Canteen.ITA.S95.FapiInstitutions
+import Canteen.ITA.S13.CcaAcquisitions
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3922,6 +3923,38 @@ def blueprint : Blueprint where
             ``FapiInstitutions.value_split, ``FapiInstitutions.transport_not_service,
             ``FapiInstitutions.explain],
           uses := ["R183", "R226", "R292"] },
+        { id := "R294", kind := .law, title := "Deemed acquisitions, fixed-place franchises, misclassified property and the class 14.1 transition", citation := "ITA 13(3), (4.2), (4.3), (6), (7.3), (7.41)-(7.6), (8), (9), (25), (33), (40)-(43)"
+          statement := "An individual's off-calendar business computes recapture and terminal loss by fiscal period, unless the " ++
+            "property was disposed of after the business ceased. A fixed-place franchise, concession or licence " ++
+            "transferred under a written agreement with a joint election keeps its remaining life and draws the " ++
+            "goodwill amounts out of class 14.1. Misclassified property can be put back in its class; " ++
+            "estate-controlled corporations of unrelated testators are not related. Government payments for " ++
+            "prescribed property (and capital costs otherwise outside the classes) are deemed capital costs, " ++
+            "intangibles taking A x B / C; class 59 and 60 expenditures are deemed property; transferred-property " ++
+            "cost is capped at its value. Assistance repaid after 2016 joins class 14.1 from the year of repayment; " ++
+            "class 14.1 property reacquired in a series after a (39) disposition carries deemed allowances of the " ++
+            "lesser of the (39) cost and a quarter of its own; former eligible capital property's cost for gains is " ++
+            "grossed up 4/3; and pre-2016 earn-out amounts can be elected business income, still counting for the " ++
+            "capital dividend account. Proven: the franchise amount split exactly, the transferee's own life without " ++
+            "an election, the intangible share within the payment, the transfer cost within value, repaid assistance " ++
+            "not grossed above itself, deemed allowances within a quarter, the earn-out split exactly, and estates of " ++
+            "unrelated testators unrelated."
+          lean := [``CcaAcquisitions.byFiscalPeriod, ``CcaAcquisitions.Franchise,
+            ``CcaAcquisitions.Franchise.applies, ``CcaAcquisitions.Franchise.remainingLife,
+            ``CcaAcquisitions.Franchise.toFormerProperty, ``CcaAcquisitions.Franchise.toClass14_1,
+            ``CcaAcquisitions.classBefore, ``CcaAcquisitions.relatedThroughEstate,
+            ``CcaAcquisitions.paymentCost, ``CcaAcquisitions.acquisitionDay,
+            ``CcaAcquisitions.intangibleShare, ``CcaAcquisitions.owned, ``CcaAcquisitions.deemedProperty,
+            ``CcaAcquisitions.transferCost, ``CcaAcquisitions.existedThroughout,
+            ``CcaAcquisitions.repaidToClass, ``CcaAcquisitions.deductibleIn, ``CcaAcquisitions.deemedAllowed,
+            ``CcaAcquisitions.costForGains, ``CcaAcquisitions.Contingent,
+            ``CcaAcquisitions.Contingent.businessIncome, ``CcaAcquisitions.Contingent.capitalGain,
+            ``CcaAcquisitions.Contingent.forCda, ``CcaAcquisitions.franchise_split,
+            ``CcaAcquisitions.no_election_life, ``CcaAcquisitions.intangible_le,
+            ``CcaAcquisitions.transferCost_le, ``CcaAcquisitions.repaid_le,
+            ``CcaAcquisitions.deemed_le_quarter, ``CcaAcquisitions.contingent_split,
+            ``CcaAcquisitions.estate_unrelated, ``CcaAcquisitions.explain],
+          uses := ["R109", "R122", "R196", "R293"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

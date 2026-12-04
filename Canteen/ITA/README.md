@@ -290,6 +290,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S93/PartnershipAffiliates.lean`: 93(1.1) to (1.3) and (2.02) to (7) and 93.1, foreign affiliate shares held through partnerships, stop-loss variants, exchanges and late elections
 - `S95/AffiliateStatus.lean`: 95(1) "foreign affiliate" and "controlled foreign affiliate", 95(2)(m), (2.01) to (2.21), (4) to (7) and (9) to (13), foreign affiliate status
 - `S95/FapiInstitutions.lean`: 95(2.1), (2.11), (2.3) to (2.5) and (3) to (3.2), the financial institution exceptions, base erosion details and eligible bank affiliate election
+- `S13/CcaAcquisitions.lean`: 13(3), (4.2), (4.3), (6), (7.3), (7.41) to (7.6), (8), (9), (25), (33) and (40) to (43), deemed acquisitions, fixed-place franchises and the class 14.1 transition
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
