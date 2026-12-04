@@ -289,6 +289,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S66/SuccessorRules.lean`: 66.7(1) to (2.3), (6) to (9), (10.1) and (11) to (18), foreign and pre-1972 successor pools and the original and predecessor owner rules
 - `S93/PartnershipAffiliates.lean`: 93(1.1) to (1.3) and (2.02) to (7) and 93.1, foreign affiliate shares held through partnerships, stop-loss variants, exchanges and late elections
 - `S95/AffiliateStatus.lean`: 95(1) "foreign affiliate" and "controlled foreign affiliate", 95(2)(m), (2.01) to (2.21), (4) to (7) and (9) to (13), foreign affiliate status
+- `S95/FapiInstitutions.lean`: 95(2.1), (2.11), (2.3) to (2.5) and (3) to (3.2), the financial institution exceptions, base erosion details and eligible bank affiliate election
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

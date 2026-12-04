@@ -291,6 +291,7 @@ import Canteen.ITA.S110_6.QsbcRules
 import Canteen.ITA.S66.SuccessorRules
 import Canteen.ITA.S93.PartnershipAffiliates
 import Canteen.ITA.S95.AffiliateStatus
+import Canteen.ITA.S95.FapiInstitutions
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3883,6 +3884,44 @@ def blueprint : Blueprint where
             ``AffiliateStatus.tracking_exclusive, ``AffiliateStatus.stock_dividend_nil,
             ``AffiliateStatus.explain],
           uses := ["R173", "R230", "R291"] },
+        { id := "R293", kind := .law, title := "FAPI financial institution rules, base erosion details and the eligible bank affiliate election", citation := "ITA 95(2.1), (2.11), (2.3)-(2.5), (3)-(3.2)"
+          statement := "Regulated Canadian financial institutions and their affiliates deal at arm's length for currency " ++
+            "derivatives in regulated arm's length foreign businesses; the regulated foreign financial institution " ++
+            "exception to investment business is open only to regulated Canadian groups with $2 billion of equity or " ++
+            "mostly regulated Canadian capital. Currency sales, a bank affiliate's securities trading for customers " ++
+            "(other than Canadian shares, debt or Canada-only listings held over 10 days) and the related services, " ++
+            "debt trading by a regulated affiliate with market presence and competitors, and a life insurer's " ++
+            "affiliate's Canadian debt funding a mostly non-resident foreign life business are outside the base " ++
+            "erosion rules; certain income is excluded income. An eligible Canadian bank may elect to move an " ++
+            "eligible bank affiliate's net income from upstream deposits and Canadian government debt, beyond the " ++
+            "part funded by excess liquidity, from FAPI to active business income, with arm's length treatment at 90% " ++
+            "excess liquidity and the debts' value split for excluded property. Services exclude transport, goods " ++
+            "trading, foreign transmission and toll manufacturing; designated property and contract manufacturing are " ++
+            "defined. Proven: the exception needs a qualifying group, specified property is never excepted, debt " ++
+            "trading relief within the debt income, D within E, the election within FAPI and the income, nil without " ++
+            "excess liquidity, and the debts' value split exactly."
+          lean := [``FapiInstitutions.Regulation, ``FapiInstitutions.Regulation.ok,
+            ``FapiInstitutions.canadianInstitution, ``FapiInstitutions.currencyArmsLength,
+            ``FapiInstitutions.Group, ``FapiInstitutions.Group.mayEstablish,
+            ``FapiInstitutions.currencySaleExcepted, ``FapiInstitutions.Security,
+            ``FapiInstitutions.specified, ``FapiInstitutions.Trade, ``FapiInstitutions.Trade.excepted,
+            ``FapiInstitutions.Trade.servicesExcepted, ``FapiInstitutions.DebtTrading,
+            ``FapiInstitutions.DebtTrading.excepted, ``FapiInstitutions.lifeExcepted,
+            ``FapiInstitutions.canadianPart, ``FapiInstitutions.Source, ``FapiInstitutions.excluded,
+            ``FapiInstitutions.average, ``FapiInstitutions.excessLiquidity, ``FapiInstitutions.aboveBenchmark,
+            ``FapiInstitutions.Election, ``FapiInstitutions.Election.e, ``FapiInstitutions.Election.d,
+            ``FapiInstitutions.Election.formula, ``FapiInstitutions.Election.deduction,
+            ``FapiInstitutions.Election.active, ``FapiInstitutions.Election.armsLength,
+            ``FapiInstitutions.excludedValue, ``FapiInstitutions.otherValue, ``FapiInstitutions.Service,
+            ``FapiInstitutions.Service.counts, ``FapiInstitutions.relevantPerson, ``FapiInstitutions.Origin,
+            ``FapiInstitutions.designated, ``FapiInstitutions.deemedManufactured,
+            ``FapiInstitutions.establish_needs_member, ``FapiInstitutions.specified_short,
+            ``FapiInstitutions.specified_not_excepted, ``FapiInstitutions.debt_excepted_le,
+            ``FapiInstitutions.d_le_e, ``FapiInstitutions.deduction_le_fapi,
+            ``FapiInstitutions.deduction_le_income, ``FapiInstitutions.no_liquidity,
+            ``FapiInstitutions.value_split, ``FapiInstitutions.transport_not_service,
+            ``FapiInstitutions.explain],
+          uses := ["R183", "R226", "R292"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

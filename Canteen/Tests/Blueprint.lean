@@ -390,6 +390,7 @@ R289: proven
 R290: proven
 R291: proven
 R292: proven
+R293: proven
 R70: proven
 R87: proven
 R94: proven

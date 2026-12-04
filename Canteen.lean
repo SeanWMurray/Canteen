@@ -320,6 +320,7 @@ import Canteen.ITA.S110_6.QsbcRules
 import Canteen.ITA.S66.SuccessorRules
 import Canteen.ITA.S93.PartnershipAffiliates
 import Canteen.ITA.S95.AffiliateStatus
+import Canteen.ITA.S95.FapiInstitutions
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -685,3 +686,4 @@ import Canteen.Tests.QsbcRules
 import Canteen.Tests.SuccessorRules
 import Canteen.Tests.PartnershipAffiliates
 import Canteen.Tests.AffiliateStatus
+import Canteen.Tests.FapiInstitutions
