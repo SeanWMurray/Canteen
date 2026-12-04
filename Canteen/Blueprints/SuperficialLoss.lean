@@ -275,6 +275,7 @@ import Canteen.ITA.S94_2.CommercialTrusts
 import Canteen.ITA.S160.TransfereeLiability
 import Canteen.ITA.S125_7.ExecutiveCompensation
 import Canteen.ITA.S211.LifeInvestmentIncome
+import Canteen.ITA.S139_1.Demutualization
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3498,6 +3499,26 @@ def blueprint : Blueprint where
             ``LifeInvestmentIncome.phaseIn_le, ``LifeInvestmentIncome.full_year,
             ``LifeInvestmentIncome.loss_year, ``LifeInvestmentIncome.instalment_le],
           uses := ["R249", "R253", "R275"] },
+        { id := "R277", kind := .law, title := "Demutualization of insurance corporations", citation := "ITA 139.1(1) \"conversion benefit\", \"taxable conversion benefit\", \"specified insurance benefit\", (3)(b), (4), (6), (9), (10), (14), (16)-(18)"
+          statement := "When a mutual insurer converts to a stock company, policyholders' ownership rights are disposed of at no " ++
+            "gain or loss; shares of the insurer or its holding corporation received for them cost nil and are not " ++
+            "taxed now; any other benefit (cash, policy enhancements, premium reductions valued at their present " ++
+            "value) is a dividend from the insurer, costing its value, and an insurance benefit is also a premium " ++
+            "paid to the insurer. A group policyholder passing benefits on to the individuals covered shifts the " ++
+            "dividend to them, or adds the payment to the cost of its tax-free shares. The insurer's paid-up capital " ++
+            "excludes the increase, and a widely held, mostly liquid holding corporation does not acquire control. " ++
+            "Proven: shares bring no dividend and nil cost, the dividend split between stakeholder and individuals " ++
+            "without doubling, matching deemed premiums, the present value within the reductions, the paid-up capital " ++
+            "increase ground out, and a controlled holding corporation acquiring control."
+          lean := [``Demutualization.Kind.taxable, ``Demutualization.Kind.specified,
+            ``Demutualization.presentValue, ``Demutualization.Benefit.dividend,
+            ``Demutualization.Benefit.individualDividends, ``Demutualization.Benefit.cost,
+            ``Demutualization.Benefit.insurerPremium, ``Demutualization.sharePayment,
+            ``Demutualization.paidUpCapital, ``Demutualization.Holding.noAcquisition,
+            ``Demutualization.shares, ``Demutualization.split, ``Demutualization.premiums_match,
+            ``Demutualization.presentValue_le, ``Demutualization.no_increase,
+            ``Demutualization.controlled_holding],
+          uses := ["R109", "R276"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

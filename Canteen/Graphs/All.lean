@@ -262,6 +262,7 @@ import Canteen.ITA.S94_2.CommercialTrusts
 import Canteen.ITA.S160.TransfereeLiability
 import Canteen.ITA.S125_7.ExecutiveCompensation
 import Canteen.ITA.S211.LifeInvestmentIncome
+import Canteen.ITA.S139_1.Demutualization
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -639,6 +640,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S160.TransfereeLiability, "160 transferee liability"),
    (`Canteen.ITA.S125_7.ExecutiveCompensation, "125.7(14) executive pay repayment"),
    (`Canteen.ITA.S211.LifeInvestmentIncome, "211.1 life investment income tax"),
+   (`Canteen.ITA.S139_1.Demutualization, "139.1 demutualization"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

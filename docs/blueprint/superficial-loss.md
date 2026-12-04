@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 316 statements:** 297 proven, 16 encoded, 3 not formalized.
+**Status of the 317 statements:** 298 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -316,16 +316,17 @@ graph TD
   n303["R274 · Transferee liability for a transferor's tax"]:::proven
   n304["R275 · Repaying the wage subsidy for executive pay and dividends"]:::proven
   n305["R276 · The tax on life insurers' investment income"]:::proven
-  n306["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n307["R87 · The student loan interest credit"]:::proven
-  n308["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n309["R35 · An individual's year, to taxable income and tax"]:::proven
-  n310["R48 · The minimum tax"]:::proven
-  n311["R11 · The principal residence exemption"]:::proven
-  n312["R2 · Cost of the substituted property"]:::proven
-  n313["N1 · Inputs decided by other provisions"]:::notFormalized
-  n314["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n315["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n306["R277 · Demutualization of insurance corporations"]:::proven
+  n307["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n308["R87 · The student loan interest credit"]:::proven
+  n309["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n310["R35 · An individual's year, to taxable income and tax"]:::proven
+  n311["R48 · The minimum tax"]:::proven
+  n312["R11 · The principal residence exemption"]:::proven
+  n313["R2 · Cost of the substituted property"]:::proven
+  n314["N1 · Inputs decided by other provisions"]:::notFormalized
+  n315["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n316["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -639,59 +640,61 @@ graph TD
   n278 --> n305
   n282 --> n305
   n304 --> n305
-  n44 --> n306
-  n45 --> n306
-  n57 --> n306
-  n60 --> n306
-  n77 --> n306
-  n78 --> n306
-  n80 --> n306
-  n101 --> n306
-  n102 --> n306
-  n103 --> n306
-  n44 --> n309
-  n45 --> n309
-  n53 --> n309
-  n55 --> n309
-  n56 --> n309
-  n58 --> n309
-  n73 --> n309
-  n74 --> n309
-  n75 --> n309
-  n76 --> n309
-  n81 --> n309
-  n82 --> n309
-  n83 --> n309
-  n84 --> n309
-  n85 --> n309
-  n87 --> n309
-  n88 --> n309
-  n89 --> n309
-  n90 --> n309
-  n91 --> n309
-  n92 --> n309
-  n93 --> n309
-  n94 --> n309
-  n97 --> n309
-  n100 --> n309
-  n307 --> n309
-  n308 --> n309
+  n138 --> n306
+  n305 --> n306
+  n44 --> n307
+  n45 --> n307
+  n57 --> n307
+  n60 --> n307
+  n77 --> n307
+  n78 --> n307
+  n80 --> n307
+  n101 --> n307
+  n102 --> n307
+  n103 --> n307
+  n44 --> n310
+  n45 --> n310
+  n53 --> n310
+  n55 --> n310
+  n56 --> n310
+  n58 --> n310
+  n73 --> n310
+  n74 --> n310
+  n75 --> n310
+  n76 --> n310
+  n81 --> n310
+  n82 --> n310
+  n83 --> n310
+  n84 --> n310
+  n85 --> n310
+  n87 --> n310
+  n88 --> n310
+  n89 --> n310
+  n90 --> n310
+  n91 --> n310
+  n92 --> n310
+  n93 --> n310
+  n94 --> n310
+  n97 --> n310
+  n100 --> n310
+  n308 --> n310
   n309 --> n310
-  n44 --> n311
-  n50 --> n311
-  n11 --> n312
-  n1 --> n313
-  n5 --> n313
-  n6 --> n313
-  n8 --> n313
-  n37 --> n313
-  n312 --> n313
-  n38 --> n313
-  n30 --> n314
-  n32 --> n315
-  n34 --> n315
-  n39 --> n315
-  n42 --> n315
+  n310 --> n311
+  n44 --> n312
+  n50 --> n312
+  n11 --> n313
+  n1 --> n314
+  n5 --> n314
+  n6 --> n314
+  n8 --> n314
+  n37 --> n314
+  n313 --> n314
+  n38 --> n314
+  n30 --> n315
+  n32 --> n316
+  n34 --> n316
+  n39 --> n316
+  n42 --> n316
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1014,16 +1017,17 @@ graph TD
   n303["R274"]:::proven
   n304["R275"]:::proven
   n305["R276"]:::proven
-  n306["R70"]:::proven
-  n307["R87"]:::proven
-  n308["R94"]:::proven
-  n309["R35"]:::proven
-  n310["R48"]:::proven
-  n311["R11"]:::proven
-  n312["R2"]:::proven
-  n313["N1"]:::notFormalized
-  n314["N2"]:::notFormalized
-  n315["N4"]:::notFormalized
+  n306["R277"]:::proven
+  n307["R70"]:::proven
+  n308["R87"]:::proven
+  n309["R94"]:::proven
+  n310["R35"]:::proven
+  n311["R48"]:::proven
+  n312["R11"]:::proven
+  n313["R2"]:::proven
+  n314["N1"]:::notFormalized
+  n315["N2"]:::notFormalized
+  n316["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1417,68 +1421,70 @@ graph TD
   n278 -.-> n305
   n282 -.-> n305
   n304 -.-> n305
-  n44 --> n306
-  n57 --> n306
-  n45 --> n306
-  n101 --> n306
-  n102 --> n306
-  n103 --> n306
-  n78 --> n306
-  n77 --> n306
-  n80 --> n306
-  n60 -.-> n306
-  n93 --> n309
-  n55 --> n309
-  n94 --> n309
-  n81 --> n309
-  n91 --> n309
-  n84 --> n309
-  n58 --> n309
-  n87 --> n309
-  n97 --> n309
-  n308 --> n309
-  n44 --> n309
-  n73 --> n309
-  n56 --> n309
-  n100 --> n309
-  n92 --> n309
-  n85 --> n309
-  n53 --> n309
-  n45 --> n309
-  n89 --> n309
-  n90 --> n309
-  n307 --> n309
-  n82 --> n309
-  n74 --> n309
-  n83 --> n309
-  n76 --> n309
-  n75 --> n309
-  n88 -.-> n309
+  n138 -.-> n306
+  n305 -.-> n306
+  n44 --> n307
+  n57 --> n307
+  n45 --> n307
+  n101 --> n307
+  n102 --> n307
+  n103 --> n307
+  n78 --> n307
+  n77 --> n307
+  n80 --> n307
+  n60 -.-> n307
+  n93 --> n310
   n55 --> n310
-  n309 --> n310
+  n94 --> n310
   n81 --> n310
   n91 --> n310
   n84 --> n310
   n58 --> n310
   n87 --> n310
+  n97 --> n310
+  n309 --> n310
+  n44 --> n310
   n73 --> n310
-  n45 --> n310
+  n56 --> n310
   n100 --> n310
-  n44 -.-> n311
-  n50 -.-> n311
-  n11 -.-> n312
-  n1 -.-> n313
-  n5 -.-> n313
-  n6 -.-> n313
-  n8 -.-> n313
-  n37 -.-> n313
-  n312 -.-> n313
-  n38 -.-> n313
-  n30 -.-> n314
-  n32 -.-> n315
-  n34 -.-> n315
-  n39 -.-> n315
-  n42 -.-> n315
+  n92 --> n310
+  n85 --> n310
+  n53 --> n310
+  n45 --> n310
+  n89 --> n310
+  n90 --> n310
+  n308 --> n310
+  n82 --> n310
+  n74 --> n310
+  n83 --> n310
+  n76 --> n310
+  n75 --> n310
+  n88 -.-> n310
+  n55 --> n311
+  n310 --> n311
+  n81 --> n311
+  n91 --> n311
+  n84 --> n311
+  n58 --> n311
+  n87 --> n311
+  n73 --> n311
+  n45 --> n311
+  n100 --> n311
+  n44 -.-> n312
+  n50 -.-> n312
+  n11 -.-> n313
+  n1 -.-> n314
+  n5 -.-> n314
+  n6 -.-> n314
+  n8 -.-> n314
+  n37 -.-> n314
+  n313 -.-> n314
+  n38 -.-> n314
+  n30 -.-> n315
+  n32 -.-> n316
+  n34 -.-> n316
+  n39 -.-> n316
+  n42 -.-> n316
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3945,6 +3951,14 @@ A listed company (or one it controls) must repay wage subsidy for the 17th to 23
 A life insurer pays 15% of the investment income it is deemed to earn on behalf of holders of taxable life insurance policies: 55% of the five-year average long bond yield (65% of the excess over the guaranteed rate, at least 4%, for benefits guaranteed in 1988) times the average policy reserves, plus the bond yield times the average Reg. 1401(1)(c.1) amounts, less the accrued income already taxed to policyholders, with losses carried forward 20 years and short years prorated, paid in monthly instalments. Proven: the guaranteed-benefit rate at most 65% of the yield above 4%, the ordinary rate 55%, the phase-in at most 50%, a full year unprorated, no tax in a loss year, and each instalment within a twelfth of last year's annualized tax.
 
 **Lean:** [`Canteen.ITA.LifeInvestmentIncome.netInterestRate`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L33), [`Canteen.ITA.LifeInvestmentIncome.phaseIn`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L58), [`Canteen.ITA.LifeInvestmentIncome.Year.prorate`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L69), [`Canteen.ITA.LifeInvestmentIncome.Year.a`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L71), [`Canteen.ITA.LifeInvestmentIncome.Year.d`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L75), [`Canteen.ITA.LifeInvestmentIncome.Year.c`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L80), [`Canteen.ITA.LifeInvestmentIncome.Year.income`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L83), [`Canteen.ITA.LifeInvestmentIncome.run`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L86), [`Canteen.ITA.LifeInvestmentIncome.annualized`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L101), [`Canteen.ITA.LifeInvestmentIncome.instalment`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L104), [`Canteen.ITA.LifeInvestmentIncome.guaranteed_le`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L109), [`Canteen.ITA.LifeInvestmentIncome.ordinary`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L113), [`Canteen.ITA.LifeInvestmentIncome.phaseIn_le`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L116), [`Canteen.ITA.LifeInvestmentIncome.full_year`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L118), [`Canteen.ITA.LifeInvestmentIncome.loss_year`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L121), [`Canteen.ITA.LifeInvestmentIncome.instalment_le`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L125)
+
+### R277. Demutualization of insurance corporations
+
+**Status:** proven · **Citation:** ITA 139.1(1) "conversion benefit", "taxable conversion benefit", "specified insurance benefit", (3)(b), (4), (6), (9), (10), (14), (16)-(18) · **Uses:** R109, R276
+
+When a mutual insurer converts to a stock company, policyholders' ownership rights are disposed of at no gain or loss; shares of the insurer or its holding corporation received for them cost nil and are not taxed now; any other benefit (cash, policy enhancements, premium reductions valued at their present value) is a dividend from the insurer, costing its value, and an insurance benefit is also a premium paid to the insurer. A group policyholder passing benefits on to the individuals covered shifts the dividend to them, or adds the payment to the cost of its tax-free shares. The insurer's paid-up capital excludes the increase, and a widely held, mostly liquid holding corporation does not acquire control. Proven: shares bring no dividend and nil cost, the dividend split between stakeholder and individuals without doubling, matching deemed premiums, the present value within the reductions, the paid-up capital increase ground out, and a controlled holding corporation acquiring control.
+
+**Lean:** [`Canteen.ITA.Demutualization.Kind.taxable`](../../Canteen/ITA/S139_1/Demutualization.lean#L43), [`Canteen.ITA.Demutualization.Kind.specified`](../../Canteen/ITA/S139_1/Demutualization.lean#L48), [`Canteen.ITA.Demutualization.presentValue`](../../Canteen/ITA/S139_1/Demutualization.lean#L53), [`Canteen.ITA.Demutualization.Benefit.dividend`](../../Canteen/ITA/S139_1/Demutualization.lean#L68), [`Canteen.ITA.Demutualization.Benefit.individualDividends`](../../Canteen/ITA/S139_1/Demutualization.lean#L71), [`Canteen.ITA.Demutualization.Benefit.cost`](../../Canteen/ITA/S139_1/Demutualization.lean#L74), [`Canteen.ITA.Demutualization.Benefit.insurerPremium`](../../Canteen/ITA/S139_1/Demutualization.lean#L78), [`Canteen.ITA.Demutualization.sharePayment`](../../Canteen/ITA/S139_1/Demutualization.lean#L81), [`Canteen.ITA.Demutualization.paidUpCapital`](../../Canteen/ITA/S139_1/Demutualization.lean#L86), [`Canteen.ITA.Demutualization.Holding.noAcquisition`](../../Canteen/ITA/S139_1/Demutualization.lean#L96), [`Canteen.ITA.Demutualization.shares`](../../Canteen/ITA/S139_1/Demutualization.lean#L101), [`Canteen.ITA.Demutualization.split`](../../Canteen/ITA/S139_1/Demutualization.lean#L105), [`Canteen.ITA.Demutualization.premiums_match`](../../Canteen/ITA/S139_1/Demutualization.lean#L112), [`Canteen.ITA.Demutualization.presentValue_le`](../../Canteen/ITA/S139_1/Demutualization.lean#L116), [`Canteen.ITA.Demutualization.no_increase`](../../Canteen/ITA/S139_1/Demutualization.lean#L127), [`Canteen.ITA.Demutualization.controlled_holding`](../../Canteen/ITA/S139_1/Demutualization.lean#L133)
 
 ### R70. A corporation's year, to taxable income and tax
 

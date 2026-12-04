@@ -273,6 +273,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S160/TransfereeLiability.lean`: 160 and 160.01, transferee liability for a transferor's tax
 - `S125_7/ExecutiveCompensation.lean`: 125.7(14), (14.1), repaying the wage subsidy for executive pay and dividends
 - `S211/LifeInvestmentIncome.lean`: 211 to 211.5, the tax on life insurers' investment income (Part XII.3)
+- `S139_1/Demutualization.lean`: 139.1, demutualization of insurance corporations
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
