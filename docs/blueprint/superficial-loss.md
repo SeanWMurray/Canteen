@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 313 statements:** 294 proven, 16 encoded, 3 not formalized.
+**Status of the 314 statements:** 295 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -313,16 +313,17 @@ graph TD
   n300["R271 · Weak currency debt"]:::proven
   n301["R272 · Employee life and health trusts"]:::proven
   n302["R273 · Investments in non-resident commercial trusts"]:::proven
-  n303["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n304["R87 · The student loan interest credit"]:::proven
-  n305["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n306["R35 · An individual's year, to taxable income and tax"]:::proven
-  n307["R48 · The minimum tax"]:::proven
-  n308["R11 · The principal residence exemption"]:::proven
-  n309["R2 · Cost of the substituted property"]:::proven
-  n310["N1 · Inputs decided by other provisions"]:::notFormalized
-  n311["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n312["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n303["R274 · Transferee liability for a transferor's tax"]:::proven
+  n304["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n305["R87 · The student loan interest credit"]:::proven
+  n306["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n307["R35 · An individual's year, to taxable income and tax"]:::proven
+  n308["R48 · The minimum tax"]:::proven
+  n309["R11 · The principal residence exemption"]:::proven
+  n310["R2 · Cost of the substituted property"]:::proven
+  n311["N1 · Inputs decided by other provisions"]:::notFormalized
+  n312["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n313["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -628,59 +629,62 @@ graph TD
   n202 --> n302
   n294 --> n302
   n301 --> n302
-  n44 --> n303
-  n45 --> n303
-  n57 --> n303
-  n60 --> n303
-  n77 --> n303
-  n78 --> n303
-  n80 --> n303
-  n101 --> n303
-  n102 --> n303
-  n103 --> n303
-  n44 --> n306
-  n45 --> n306
-  n53 --> n306
-  n55 --> n306
-  n56 --> n306
-  n58 --> n306
-  n73 --> n306
-  n74 --> n306
-  n75 --> n306
-  n76 --> n306
-  n81 --> n306
-  n82 --> n306
-  n83 --> n306
-  n84 --> n306
-  n85 --> n306
-  n87 --> n306
-  n88 --> n306
-  n89 --> n306
-  n90 --> n306
-  n91 --> n306
-  n92 --> n306
-  n93 --> n306
-  n94 --> n306
-  n97 --> n306
-  n100 --> n306
-  n304 --> n306
-  n305 --> n306
+  n55 --> n303
+  n205 --> n303
+  n302 --> n303
+  n44 --> n304
+  n45 --> n304
+  n57 --> n304
+  n60 --> n304
+  n77 --> n304
+  n78 --> n304
+  n80 --> n304
+  n101 --> n304
+  n102 --> n304
+  n103 --> n304
+  n44 --> n307
+  n45 --> n307
+  n53 --> n307
+  n55 --> n307
+  n56 --> n307
+  n58 --> n307
+  n73 --> n307
+  n74 --> n307
+  n75 --> n307
+  n76 --> n307
+  n81 --> n307
+  n82 --> n307
+  n83 --> n307
+  n84 --> n307
+  n85 --> n307
+  n87 --> n307
+  n88 --> n307
+  n89 --> n307
+  n90 --> n307
+  n91 --> n307
+  n92 --> n307
+  n93 --> n307
+  n94 --> n307
+  n97 --> n307
+  n100 --> n307
+  n305 --> n307
   n306 --> n307
-  n44 --> n308
-  n50 --> n308
-  n11 --> n309
-  n1 --> n310
-  n5 --> n310
-  n6 --> n310
-  n8 --> n310
-  n37 --> n310
-  n309 --> n310
-  n38 --> n310
-  n30 --> n311
-  n32 --> n312
-  n34 --> n312
-  n39 --> n312
-  n42 --> n312
+  n307 --> n308
+  n44 --> n309
+  n50 --> n309
+  n11 --> n310
+  n1 --> n311
+  n5 --> n311
+  n6 --> n311
+  n8 --> n311
+  n37 --> n311
+  n310 --> n311
+  n38 --> n311
+  n30 --> n312
+  n32 --> n313
+  n34 --> n313
+  n39 --> n313
+  n42 --> n313
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1000,16 +1004,17 @@ graph TD
   n300["R271"]:::proven
   n301["R272"]:::proven
   n302["R273"]:::proven
-  n303["R70"]:::proven
-  n304["R87"]:::proven
-  n305["R94"]:::proven
-  n306["R35"]:::proven
-  n307["R48"]:::proven
-  n308["R11"]:::proven
-  n309["R2"]:::proven
-  n310["N1"]:::notFormalized
-  n311["N2"]:::notFormalized
-  n312["N4"]:::notFormalized
+  n303["R274"]:::proven
+  n304["R70"]:::proven
+  n305["R87"]:::proven
+  n306["R94"]:::proven
+  n307["R35"]:::proven
+  n308["R48"]:::proven
+  n309["R11"]:::proven
+  n310["R2"]:::proven
+  n311["N1"]:::notFormalized
+  n312["N2"]:::notFormalized
+  n313["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1395,68 +1400,71 @@ graph TD
   n202 -.-> n302
   n294 -.-> n302
   n301 -.-> n302
-  n44 --> n303
-  n57 --> n303
-  n45 --> n303
-  n101 --> n303
-  n102 --> n303
-  n103 --> n303
-  n78 --> n303
-  n77 --> n303
-  n80 --> n303
-  n60 -.-> n303
-  n93 --> n306
-  n55 --> n306
-  n94 --> n306
-  n81 --> n306
-  n91 --> n306
-  n84 --> n306
-  n58 --> n306
-  n87 --> n306
-  n97 --> n306
-  n305 --> n306
-  n44 --> n306
-  n73 --> n306
-  n56 --> n306
-  n100 --> n306
-  n92 --> n306
-  n85 --> n306
-  n53 --> n306
-  n45 --> n306
-  n89 --> n306
-  n90 --> n306
-  n304 --> n306
-  n82 --> n306
-  n74 --> n306
-  n83 --> n306
-  n76 --> n306
-  n75 --> n306
-  n88 -.-> n306
+  n55 -.-> n303
+  n205 -.-> n303
+  n302 -.-> n303
+  n44 --> n304
+  n57 --> n304
+  n45 --> n304
+  n101 --> n304
+  n102 --> n304
+  n103 --> n304
+  n78 --> n304
+  n77 --> n304
+  n80 --> n304
+  n60 -.-> n304
+  n93 --> n307
   n55 --> n307
-  n306 --> n307
+  n94 --> n307
   n81 --> n307
   n91 --> n307
   n84 --> n307
   n58 --> n307
   n87 --> n307
+  n97 --> n307
+  n306 --> n307
+  n44 --> n307
   n73 --> n307
-  n45 --> n307
+  n56 --> n307
   n100 --> n307
-  n44 -.-> n308
-  n50 -.-> n308
-  n11 -.-> n309
-  n1 -.-> n310
-  n5 -.-> n310
-  n6 -.-> n310
-  n8 -.-> n310
-  n37 -.-> n310
-  n309 -.-> n310
-  n38 -.-> n310
-  n30 -.-> n311
-  n32 -.-> n312
-  n34 -.-> n312
-  n39 -.-> n312
-  n42 -.-> n312
+  n92 --> n307
+  n85 --> n307
+  n53 --> n307
+  n45 --> n307
+  n89 --> n307
+  n90 --> n307
+  n305 --> n307
+  n82 --> n307
+  n74 --> n307
+  n83 --> n307
+  n76 --> n307
+  n75 --> n307
+  n88 -.-> n307
+  n55 --> n308
+  n307 --> n308
+  n81 --> n308
+  n91 --> n308
+  n84 --> n308
+  n58 --> n308
+  n87 --> n308
+  n73 --> n308
+  n45 --> n308
+  n100 --> n308
+  n44 -.-> n309
+  n50 -.-> n309
+  n11 -.-> n310
+  n1 -.-> n311
+  n5 -.-> n311
+  n6 -.-> n311
+  n8 -.-> n311
+  n37 -.-> n311
+  n310 -.-> n311
+  n38 -.-> n311
+  n30 -.-> n312
+  n32 -.-> n313
+  n34 -.-> n313
+  n39 -.-> n313
+  n42 -.-> n313
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3899,6 +3907,14 @@ A trust providing designated employee benefits to employees and their families i
 A Canadian resident beneficiary (or mutual fund, or controlled foreign affiliate) that, with non-arm's length persons, holds at least 10% by value of a class of fixed interests in a foreign commercial trust, or has contributed restricted property to it, is treated for the foreign affiliate rules as holding shares of a controlled non-resident corporation: 100 shares for each class, held in proportion to value. The trust's FAPI is reduced by the income payable to its beneficiaries before it is attributed. Proven: outside the section below 10% without restricted property and for non-commercial trusts, at most 100 deemed shares, the FAPI and payable income together the whole, nothing attributed when all is distributed, and the inclusion within the FAPI.
 
 **Lean:** [`Canteen.ITA.CommercialTrusts.FixedClass.tenPercent`](../../Canteen/ITA/S94_2/CommercialTrusts.lean#L44), [`Canteen.ITA.CommercialTrusts.Facts.applies`](../../Canteen/ITA/S94_2/CommercialTrusts.lean#L56), [`Canteen.ITA.CommercialTrusts.Facts.controlled`](../../Canteen/ITA/S94_2/CommercialTrusts.lean#L60), [`Canteen.ITA.CommercialTrusts.FixedClass.shares`](../../Canteen/ITA/S94_2/CommercialTrusts.lean#L64), [`Canteen.ITA.CommercialTrusts.Year.adjusted`](../../Canteen/ITA/S94_2/CommercialTrusts.lean#L74), [`Canteen.ITA.CommercialTrusts.inclusion`](../../Canteen/ITA/S94_2/CommercialTrusts.lean#L77), [`Canteen.ITA.CommercialTrusts.below_ten`](../../Canteen/ITA/S94_2/CommercialTrusts.lean#L83), [`Canteen.ITA.CommercialTrusts.noncommercial`](../../Canteen/ITA/S94_2/CommercialTrusts.lean#L92), [`Canteen.ITA.CommercialTrusts.shares_le`](../../Canteen/ITA/S94_2/CommercialTrusts.lean#L96), [`Canteen.ITA.CommercialTrusts.adjusted_add`](../../Canteen/ITA/S94_2/CommercialTrusts.lean#L103), [`Canteen.ITA.CommercialTrusts.distributed`](../../Canteen/ITA/S94_2/CommercialTrusts.lean#L106), [`Canteen.ITA.CommercialTrusts.inclusion_le`](../../Canteen/ITA/S94_2/CommercialTrusts.lean#L112)
+
+### R274. Transferee liability for a transferor's tax
+
+**Status:** proven · **Citation:** ITA 160(1)(d), (e), (3), (4), (5); 160.01(2), (3) · **Uses:** R21, R176, R273
+
+A person who receives property from a spouse, a minor or a non-arm's length person (including one made non-arm's length in a series to avoid this rule) is jointly liable for the transferor's tax debts for the year of transfer and earlier (and later debts the transfer was meant to avoid) up to the shortfall of the consideration below the property's value, measured with the consideration at its lowest value in the series. A transfer on marriage breakdown is excepted. The transferor's payments relieve the transferee only once its debt falls below the joint amount. A planner of section 160 avoidance is liable to a penalty of the lesser of half the amount sought to be avoided and $100,000 plus its fees. Proven: the liability within the debts and within the shortfall, nil at arm's length without avoidance, for fair value and on separation, the series value never lowering the shortfall, the transferor's partial payments not reducing the joint amount, and the penalty limits.
+
+**Lean:** [`Canteen.ITA.TransfereeLiability.Transfer.covered`](../../Canteen/ITA/S160/TransfereeLiability.lean#L57), [`Canteen.ITA.TransfereeLiability.Transfer.excess`](../../Canteen/ITA/S160/TransfereeLiability.lean#L59), [`Canteen.ITA.TransfereeLiability.Transfer.debts`](../../Canteen/ITA/S160/TransfereeLiability.lean#L68), [`Canteen.ITA.TransfereeLiability.Transfer.liability`](../../Canteen/ITA/S160/TransfereeLiability.lean#L71), [`Canteen.ITA.TransfereeLiability.Transfer.attributed`](../../Canteen/ITA/S160/TransfereeLiability.lean#L74), [`Canteen.ITA.TransfereeLiability.remaining`](../../Canteen/ITA/S160/TransfereeLiability.lean#L77), [`Canteen.ITA.TransfereeLiability.penalty`](../../Canteen/ITA/S160/TransfereeLiability.lean#L81), [`Canteen.ITA.TransfereeLiability.liability_le_debts`](../../Canteen/ITA/S160/TransfereeLiability.lean#L87), [`Canteen.ITA.TransfereeLiability.liability_le_excess`](../../Canteen/ITA/S160/TransfereeLiability.lean#L93), [`Canteen.ITA.TransfereeLiability.arms_length`](../../Canteen/ITA/S160/TransfereeLiability.lean#L99), [`Canteen.ITA.TransfereeLiability.fair_value`](../../Canteen/ITA/S160/TransfereeLiability.lean#L103), [`Canteen.ITA.TransfereeLiability.separation`](../../Canteen/ITA/S160/TransfereeLiability.lean#L116), [`Canteen.ITA.TransfereeLiability.series_ge`](../../Canteen/ITA/S160/TransfereeLiability.lean#L120), [`Canteen.ITA.TransfereeLiability.transferor_payment`](../../Canteen/ITA/S160/TransfereeLiability.lean#L126), [`Canteen.ITA.TransfereeLiability.penalty_le`](../../Canteen/ITA/S160/TransfereeLiability.lean#L133)
 
 ### R70. A corporation's year, to taxable income and tax
 

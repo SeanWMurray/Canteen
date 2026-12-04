@@ -287,8 +287,9 @@ flowchart BT
   v278["20.3 weak currency debt"]:::prov
   v279["144.1 employee life and health trusts"]:::prov
   v280["94.2 commercial trusts"]:::prov
-  v281["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v282["50(2) bad personal-use debts"]:::prov
+  v281["160 transferee liability"]:::prov
+  v282["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v283["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -413,13 +414,13 @@ flowchart BT
   v144 --> v268
   v274 --> v275
   v274 --> v276
-  v19 --> v281
-  v20 --> v281
-  v32 --> v281
-  v80 --> v281
-  v71 --> v281
-  v81 --> v281
-  v73 --> v281
-  v35 --> v281
+  v19 --> v282
+  v20 --> v282
+  v32 --> v282
+  v80 --> v282
+  v71 --> v282
+  v81 --> v282
+  v73 --> v282
+  v35 --> v282
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

@@ -272,6 +272,7 @@ import Canteen.ITA.S122_1.SiftEntities
 import Canteen.ITA.S20_3.WeakCurrencyDebt
 import Canteen.ITA.S144_1.EmployeeHealthTrusts
 import Canteen.ITA.S94_2.CommercialTrusts
+import Canteen.ITA.S160.TransfereeLiability
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3445,6 +3446,26 @@ def blueprint : Blueprint where
             ``CommercialTrusts.noncommercial, ``CommercialTrusts.shares_le, ``CommercialTrusts.adjusted_add,
             ``CommercialTrusts.distributed, ``CommercialTrusts.inclusion_le],
           uses := ["R173", "R265", "R272"] },
+        { id := "R274", kind := .law, title := "Transferee liability for a transferor's tax", citation := "ITA 160(1)(d), (e), (3), (4), (5); 160.01(2), (3)"
+          statement := "A person who receives property from a spouse, a minor or a non-arm's length person (including one made " ++
+            "non-arm's length in a series to avoid this rule) is jointly liable for the transferor's tax debts for " ++
+            "the year of transfer and earlier (and later debts the transfer was meant to avoid) up to the shortfall " ++
+            "of the consideration below the property's value, measured with the consideration at its lowest value in " ++
+            "the series. A transfer on marriage breakdown is excepted. The transferor's payments relieve the " ++
+            "transferee only once its debt falls below the joint amount. A planner of section 160 avoidance is liable " ++
+            "to a penalty of the lesser of half the amount sought to be avoided and $100,000 plus its fees. Proven: " ++
+            "the liability within the debts and within the shortfall, nil at arm's length without avoidance, for fair " ++
+            "value and on separation, the series value never lowering the shortfall, the transferor's partial " ++
+            "payments not reducing the joint amount, and the penalty limits."
+          lean := [``TransfereeLiability.Transfer.covered, ``TransfereeLiability.Transfer.excess,
+            ``TransfereeLiability.Transfer.debts, ``TransfereeLiability.Transfer.liability,
+            ``TransfereeLiability.Transfer.attributed, ``TransfereeLiability.remaining,
+            ``TransfereeLiability.penalty, ``TransfereeLiability.liability_le_debts,
+            ``TransfereeLiability.liability_le_excess, ``TransfereeLiability.arms_length,
+            ``TransfereeLiability.fair_value, ``TransfereeLiability.separation,
+            ``TransfereeLiability.series_ge, ``TransfereeLiability.transferor_payment,
+            ``TransfereeLiability.penalty_le],
+          uses := ["R21", "R176", "R273"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
