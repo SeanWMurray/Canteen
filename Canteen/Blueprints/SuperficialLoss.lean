@@ -286,6 +286,7 @@ import Canteen.ITA.S212.BackToBack
 import Canteen.ITA.S18.StapledSecurities
 import Canteen.ITA.S127_46.LabourRequirements
 import Canteen.ITA.S127_44.CcusRecovery
+import Canteen.ITA.S18.ThinCapExtensions
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3730,6 +3731,31 @@ def blueprint : Blueprint where
             ``CcusRecovery.whole_period, ``CcusRecovery.elected_none, ``CcusRecovery.c_le,
             ``CcusRecovery.disclosure_le, ``CcusRecovery.former_capped],
           uses := ["R202", "R286"] },
+        { id := "R288", kind := .law, title := "Thin capitalization: trusts, non-residents, back-to-back loans and partnerships", citation := "ITA 18(4); 18(5) \"equity amount\" (b), (c), \"outstanding debts to specified non-residents\", \"specified beneficiary\", \"specified shareholder\"; 18(5.1)-(8); 12(1)(l.1)"
+          statement := "Thin capitalization reaches trusts (equity: specified non-resident beneficiaries' contributions and " ++
+            "tax-paid earnings less non-income distributions to them) and non-resident corporations and trusts (40% " ++
+            "of Canadian business property cost less related debts). Specified shareholders and beneficiaries hold " ++
+            "25% with related persons and rights, unless only safeguarding a loan; debts to a non-resident insurer's " ++
+            "designated property, an authorized foreign bank's Canadian business, or funding a pertinent loan do not " ++
+            "count. A loan through an arm's length intermediary backed by a linked debt to a specified non-resident " ++
+            "reaching 25% is treated, in proportion, as owed to that non-resident, with its interest. Partners owe " ++
+            "their specified proportion of partnership debts and include the denied share of partnership interest, " ++
+            "less related FAPI; interest denied on a controlled foreign affiliate's loan is deductible against FAPI " ++
+            "in respect of it. Proven: nothing denied within 1.5 times equity, the denial within the interest, " ++
+            "safeguarding shareholders excluded, the deemed debt within the intermediary debt and nil when the rule " ++
+            "does not apply, the FAPI relief within the denial, and only non-resident lenders counting."
+          lean := [``ThinCapExtensions.quarter, ``ThinCapExtensions.specifiedShareholder,
+            ``ThinCapExtensions.specifiedBeneficiary, ``ThinCapExtensions.Lender,
+            ``ThinCapExtensions.Lender.counts, ``ThinCapExtensions.trustEquity,
+            ``ThinCapExtensions.nonResidentEquity, ``ThinCapExtensions.denied, ``ThinCapExtensions.cfaRelief,
+            ``ThinCapExtensions.BackToBack, ``ThinCapExtensions.BackToBack.total,
+            ``ThinCapExtensions.BackToBack.applies, ``ThinCapExtensions.BackToBack.deemedDebt,
+            ``ThinCapExtensions.deemedInterest, ``ThinCapExtensions.debtAmount,
+            ``ThinCapExtensions.partnershipInclusion, ``ThinCapExtensions.within_ratio,
+            ``ThinCapExtensions.denied_le, ``ThinCapExtensions.safeguard_not_specified,
+            ``ThinCapExtensions.not_applies_zero, ``ThinCapExtensions.deemed_le_intermediary,
+            ``ThinCapExtensions.cfaRelief_le, ``ThinCapExtensions.nonResident_lender_only],
+          uses := ["R81", "R284", "R287"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

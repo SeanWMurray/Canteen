@@ -284,6 +284,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S18/StapledSecurities.lean`: 18.3 and 12.6, stapled securities
 - `S127_46/LabourRequirements.lean`: 127.46 and 127.47, labour requirements and partnership allocations for the clean economy credits
 - `S127_44/CcusRecovery.lean`: 211.92 and 211.93, CCUS credit recovery on dispositions, outages and reporting
+- `S18/ThinCapExtensions.lean`: 18(4) to (8) and 12(1)(l.1), thin capitalization for trusts, non-residents, back-to-back loans and partnerships
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

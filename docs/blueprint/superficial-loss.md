@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 327 statements:** 308 proven, 16 encoded, 3 not formalized.
+**Status of the 328 statements:** 309 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -327,16 +327,17 @@ graph TD
   n314["R285 · Stapled securities"]:::proven
   n315["R286 · Labour requirements and partnership allocations for the clean economy credits"]:::proven
   n316["R287 · CCUS credit recovery on dispositions, outages and reporting"]:::proven
-  n317["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n318["R87 · The student loan interest credit"]:::proven
-  n319["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n320["R35 · An individual's year, to taxable income and tax"]:::proven
-  n321["R48 · The minimum tax"]:::proven
-  n322["R11 · The principal residence exemption"]:::proven
-  n323["R2 · Cost of the substituted property"]:::proven
-  n324["N1 · Inputs decided by other provisions"]:::notFormalized
-  n325["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n326["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n317["R288 · Thin capitalization: trusts, non-residents, back-to-back loans and partnerships"]:::proven
+  n318["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n319["R87 · The student loan interest credit"]:::proven
+  n320["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n321["R35 · An individual's year, to taxable income and tax"]:::proven
+  n322["R48 · The minimum tax"]:::proven
+  n323["R11 · The principal residence exemption"]:::proven
+  n324["R2 · Cost of the substituted property"]:::proven
+  n325["N1 · Inputs decided by other provisions"]:::notFormalized
+  n326["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n327["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -675,59 +676,62 @@ graph TD
   n314 --> n315
   n231 --> n316
   n315 --> n316
-  n44 --> n317
-  n45 --> n317
-  n57 --> n317
-  n60 --> n317
-  n77 --> n317
-  n78 --> n317
-  n80 --> n317
-  n101 --> n317
-  n102 --> n317
-  n103 --> n317
-  n44 --> n320
-  n45 --> n320
-  n53 --> n320
-  n55 --> n320
-  n56 --> n320
-  n58 --> n320
-  n73 --> n320
-  n74 --> n320
-  n75 --> n320
-  n76 --> n320
-  n81 --> n320
-  n82 --> n320
-  n83 --> n320
-  n84 --> n320
-  n85 --> n320
-  n87 --> n320
-  n88 --> n320
-  n89 --> n320
-  n90 --> n320
-  n91 --> n320
-  n92 --> n320
-  n93 --> n320
-  n94 --> n320
-  n97 --> n320
-  n100 --> n320
-  n318 --> n320
-  n319 --> n320
+  n112 --> n317
+  n313 --> n317
+  n316 --> n317
+  n44 --> n318
+  n45 --> n318
+  n57 --> n318
+  n60 --> n318
+  n77 --> n318
+  n78 --> n318
+  n80 --> n318
+  n101 --> n318
+  n102 --> n318
+  n103 --> n318
+  n44 --> n321
+  n45 --> n321
+  n53 --> n321
+  n55 --> n321
+  n56 --> n321
+  n58 --> n321
+  n73 --> n321
+  n74 --> n321
+  n75 --> n321
+  n76 --> n321
+  n81 --> n321
+  n82 --> n321
+  n83 --> n321
+  n84 --> n321
+  n85 --> n321
+  n87 --> n321
+  n88 --> n321
+  n89 --> n321
+  n90 --> n321
+  n91 --> n321
+  n92 --> n321
+  n93 --> n321
+  n94 --> n321
+  n97 --> n321
+  n100 --> n321
+  n319 --> n321
   n320 --> n321
-  n44 --> n322
-  n50 --> n322
-  n11 --> n323
-  n1 --> n324
-  n5 --> n324
-  n6 --> n324
-  n8 --> n324
-  n37 --> n324
-  n323 --> n324
-  n38 --> n324
-  n30 --> n325
-  n32 --> n326
-  n34 --> n326
-  n39 --> n326
-  n42 --> n326
+  n321 --> n322
+  n44 --> n323
+  n50 --> n323
+  n11 --> n324
+  n1 --> n325
+  n5 --> n325
+  n6 --> n325
+  n8 --> n325
+  n37 --> n325
+  n324 --> n325
+  n38 --> n325
+  n30 --> n326
+  n32 --> n327
+  n34 --> n327
+  n39 --> n327
+  n42 --> n327
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1061,16 +1065,17 @@ graph TD
   n314["R285"]:::proven
   n315["R286"]:::proven
   n316["R287"]:::proven
-  n317["R70"]:::proven
-  n318["R87"]:::proven
-  n319["R94"]:::proven
-  n320["R35"]:::proven
-  n321["R48"]:::proven
-  n322["R11"]:::proven
-  n323["R2"]:::proven
-  n324["N1"]:::notFormalized
-  n325["N2"]:::notFormalized
-  n326["N4"]:::notFormalized
+  n317["R288"]:::proven
+  n318["R70"]:::proven
+  n319["R87"]:::proven
+  n320["R94"]:::proven
+  n321["R35"]:::proven
+  n322["R48"]:::proven
+  n323["R11"]:::proven
+  n324["R2"]:::proven
+  n325["N1"]:::notFormalized
+  n326["N2"]:::notFormalized
+  n327["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1489,68 +1494,71 @@ graph TD
   n314 -.-> n315
   n231 --> n316
   n315 -.-> n316
-  n44 --> n317
-  n57 --> n317
-  n45 --> n317
-  n101 --> n317
-  n102 --> n317
-  n103 --> n317
-  n78 --> n317
-  n77 --> n317
-  n80 --> n317
-  n60 -.-> n317
-  n93 --> n320
-  n55 --> n320
-  n94 --> n320
-  n81 --> n320
-  n91 --> n320
-  n84 --> n320
-  n58 --> n320
-  n87 --> n320
-  n97 --> n320
-  n319 --> n320
-  n44 --> n320
-  n73 --> n320
-  n56 --> n320
-  n100 --> n320
-  n92 --> n320
-  n85 --> n320
-  n53 --> n320
-  n45 --> n320
-  n89 --> n320
-  n90 --> n320
-  n318 --> n320
-  n82 --> n320
-  n74 --> n320
-  n83 --> n320
-  n76 --> n320
-  n75 --> n320
-  n88 -.-> n320
+  n112 -.-> n317
+  n313 -.-> n317
+  n316 -.-> n317
+  n44 --> n318
+  n57 --> n318
+  n45 --> n318
+  n101 --> n318
+  n102 --> n318
+  n103 --> n318
+  n78 --> n318
+  n77 --> n318
+  n80 --> n318
+  n60 -.-> n318
+  n93 --> n321
   n55 --> n321
-  n320 --> n321
+  n94 --> n321
   n81 --> n321
   n91 --> n321
   n84 --> n321
   n58 --> n321
   n87 --> n321
+  n97 --> n321
+  n320 --> n321
+  n44 --> n321
   n73 --> n321
-  n45 --> n321
+  n56 --> n321
   n100 --> n321
-  n44 -.-> n322
-  n50 -.-> n322
-  n11 -.-> n323
-  n1 -.-> n324
-  n5 -.-> n324
-  n6 -.-> n324
-  n8 -.-> n324
-  n37 -.-> n324
-  n323 -.-> n324
-  n38 -.-> n324
-  n30 -.-> n325
-  n32 -.-> n326
-  n34 -.-> n326
-  n39 -.-> n326
-  n42 -.-> n326
+  n92 --> n321
+  n85 --> n321
+  n53 --> n321
+  n45 --> n321
+  n89 --> n321
+  n90 --> n321
+  n319 --> n321
+  n82 --> n321
+  n74 --> n321
+  n83 --> n321
+  n76 --> n321
+  n75 --> n321
+  n88 -.-> n321
+  n55 --> n322
+  n321 --> n322
+  n81 --> n322
+  n91 --> n322
+  n84 --> n322
+  n58 --> n322
+  n87 --> n322
+  n73 --> n322
+  n45 --> n322
+  n100 --> n322
+  n44 -.-> n323
+  n50 -.-> n323
+  n11 -.-> n324
+  n1 -.-> n325
+  n5 -.-> n325
+  n6 -.-> n325
+  n8 -.-> n325
+  n37 -.-> n325
+  n324 -.-> n325
+  n38 -.-> n325
+  n30 -.-> n326
+  n32 -.-> n327
+  n34 -.-> n327
+  n39 -.-> n327
+  n42 -.-> n327
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4105,6 +4113,14 @@ The CCUS, clean technology, clean hydrogen and clean electricity credits are 10 
 A CCUS project's actual eligible use percentage is the share of captured carbon stored or used in eligible uses, ignoring time lost to accepted extraordinary circumstances or inoperation (and nothing is recovered if they took substantially the whole period); until the annual carbon reports are filed it is nil. The refurbishment credit is recovered like the development credit. Disposing of or exporting credited property during the review period recovers the credit in proportion to the proceeds (or value, if not at arm's length) over capital cost, less earlier recovery, unless the project is sold under a joint election. Partnerships' recovery flows to members, a former member's capped at the credits it received. Missing knowledge sharing reports cost $2,000,000; missing climate disclosure, 4% of the credits up to $1,000,000. Proven: the percentage within 100%, nil without reports, nothing recovered for a wholly affected period or an elected sale, proceeds capped at capital cost, the disclosure penalty within $1,000,000, and a former member's share within its credits.
 
 **Lean:** [`Canteen.ITA.CcusRecovery.Segment`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L41), [`Canteen.ITA.CcusRecovery.actualBp`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L49), [`Canteen.ITA.CcusRecovery.Period`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L55), [`Canteen.ITA.CcusRecovery.Period.actual`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L65), [`Canteen.ITA.CcusRecovery.Period.recovery`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L67), [`Canteen.ITA.CcusRecovery.firstPeriodEnd`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L71), [`Canteen.ITA.CcusRecovery.periodEnds`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L74), [`Canteen.ITA.CcusRecovery.Disposal`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L79), [`Canteen.ITA.CcusRecovery.Disposal.c`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L94), [`Canteen.ITA.CcusRecovery.Disposal.tax`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L96), [`Canteen.ITA.CcusRecovery.memberTax`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L100), [`Canteen.ITA.CcusRecovery.knowledgePenalty`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L106), [`Canteen.ITA.CcusRecovery.disclosurePenalty`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L109), [`Canteen.ITA.CcusRecovery.actualBp_le`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L122), [`Canteen.ITA.CcusRecovery.no_reports`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L132), [`Canteen.ITA.CcusRecovery.whole_period`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L135), [`Canteen.ITA.CcusRecovery.elected_none`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L138), [`Canteen.ITA.CcusRecovery.c_le`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L140), [`Canteen.ITA.CcusRecovery.disclosure_le`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L142), [`Canteen.ITA.CcusRecovery.former_capped`](../../Canteen/ITA/S127_44/CcusRecovery.lean#L147)
+
+### R288. Thin capitalization: trusts, non-residents, back-to-back loans and partnerships
+
+**Status:** proven · **Citation:** ITA 18(4); 18(5) "equity amount" (b), (c), "outstanding debts to specified non-residents", "specified beneficiary", "specified shareholder"; 18(5.1)-(8); 12(1)(l.1) · **Uses:** R81, R284, R287
+
+Thin capitalization reaches trusts (equity: specified non-resident beneficiaries' contributions and tax-paid earnings less non-income distributions to them) and non-resident corporations and trusts (40% of Canadian business property cost less related debts). Specified shareholders and beneficiaries hold 25% with related persons and rights, unless only safeguarding a loan; debts to a non-resident insurer's designated property, an authorized foreign bank's Canadian business, or funding a pertinent loan do not count. A loan through an arm's length intermediary backed by a linked debt to a specified non-resident reaching 25% is treated, in proportion, as owed to that non-resident, with its interest. Partners owe their specified proportion of partnership debts and include the denied share of partnership interest, less related FAPI; interest denied on a controlled foreign affiliate's loan is deductible against FAPI in respect of it. Proven: nothing denied within 1.5 times equity, the denial within the interest, safeguarding shareholders excluded, the deemed debt within the intermediary debt and nil when the rule does not apply, the FAPI relief within the denial, and only non-resident lenders counting.
+
+**Lean:** [`Canteen.ITA.ThinCapExtensions.quarter`](../../Canteen/ITA/S18/ThinCapExtensions.lean#L41), [`Canteen.ITA.ThinCapExtensions.specifiedShareholder`](../../Canteen/ITA/S18/ThinCapExtensions.lean#L44), [`Canteen.ITA.ThinCapExtensions.specifiedBeneficiary`](../../Canteen/ITA/S18/ThinCapExtensions.lean#L49), [`Canteen.ITA.ThinCapExtensions.Lender`](../../Canteen/ITA/S18/ThinCapExtensions.lean#L53), [`Canteen.ITA.ThinCapExtensions.Lender.counts`](../../Canteen/ITA/S18/ThinCapExtensions.lean#L67), [`Canteen.ITA.ThinCapExtensions.trustEquity`](../../Canteen/ITA/S18/ThinCapExtensions.lean#L71), [`Canteen.ITA.ThinCapExtensions.nonResidentEquity`](../../Canteen/ITA/S18/ThinCapExtensions.lean#L75), [`Canteen.ITA.ThinCapExtensions.denied`](../../Canteen/ITA/S18/ThinCapExtensions.lean#L78), [`Canteen.ITA.ThinCapExtensions.cfaRelief`](../../Canteen/ITA/S18/ThinCapExtensions.lean#L82), [`Canteen.ITA.ThinCapExtensions.BackToBack`](../../Canteen/ITA/S18/ThinCapExtensions.lean#L85), [`Canteen.ITA.ThinCapExtensions.BackToBack.total`](../../Canteen/ITA/S18/ThinCapExtensions.lean#L98), [`Canteen.ITA.ThinCapExtensions.BackToBack.applies`](../../Canteen/ITA/S18/ThinCapExtensions.lean#L100), [`Canteen.ITA.ThinCapExtensions.BackToBack.deemedDebt`](../../Canteen/ITA/S18/ThinCapExtensions.lean#L103), [`Canteen.ITA.ThinCapExtensions.deemedInterest`](../../Canteen/ITA/S18/ThinCapExtensions.lean#L110), [`Canteen.ITA.ThinCapExtensions.debtAmount`](../../Canteen/ITA/S18/ThinCapExtensions.lean#L114), [`Canteen.ITA.ThinCapExtensions.partnershipInclusion`](../../Canteen/ITA/S18/ThinCapExtensions.lean#L118), [`Canteen.ITA.ThinCapExtensions.within_ratio`](../../Canteen/ITA/S18/ThinCapExtensions.lean#L124), [`Canteen.ITA.ThinCapExtensions.denied_le`](../../Canteen/ITA/S18/ThinCapExtensions.lean#L131), [`Canteen.ITA.ThinCapExtensions.safeguard_not_specified`](../../Canteen/ITA/S18/ThinCapExtensions.lean#L140), [`Canteen.ITA.ThinCapExtensions.not_applies_zero`](../../Canteen/ITA/S18/ThinCapExtensions.lean#L145), [`Canteen.ITA.ThinCapExtensions.deemed_le_intermediary`](../../Canteen/ITA/S18/ThinCapExtensions.lean#L148), [`Canteen.ITA.ThinCapExtensions.cfaRelief_le`](../../Canteen/ITA/S18/ThinCapExtensions.lean#L156), [`Canteen.ITA.ThinCapExtensions.nonResident_lender_only`](../../Canteen/ITA/S18/ThinCapExtensions.lean#L158)
 
 ### R70. A corporation's year, to taxable income and tax
 

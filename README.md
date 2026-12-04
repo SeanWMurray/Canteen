@@ -353,6 +353,7 @@ Canteen/
     S18/StapledSecurities.lean    18.3, 12.6: stapled securities
     S127_46/LabourRequirements.lean127.46, 127.47: clean economy labour rules and partnerships
     S127_44/CcusRecovery.lean     211.92, 211.93: CCUS recovery and reporting
+    S18/ThinCapExtensions.lean    18(4)-(8), 12(1)(l.1): thin capitalization extensions
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not
