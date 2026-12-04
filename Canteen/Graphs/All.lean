@@ -270,6 +270,7 @@ import Canteen.ITA.S214.DeemedPayments
 import Canteen.ITA.S191.ExcludedDividends
 import Canteen.ITA.S70.FarmFishingRollover
 import Canteen.ITA.S212.BackToBack
+import Canteen.ITA.S18.StapledSecurities
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -655,6 +656,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S191.ExcludedDividends, "191 excluded dividends"),
    (`Canteen.ITA.S70.FarmFishingRollover, "70(9)/73(3) farm rollover"),
    (`Canteen.ITA.S212.BackToBack, "212(3.1) back-to-back"),
+   (`Canteen.ITA.S18.StapledSecurities, "18.3 stapled securities"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

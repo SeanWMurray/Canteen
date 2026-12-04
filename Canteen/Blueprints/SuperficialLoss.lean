@@ -283,6 +283,7 @@ import Canteen.ITA.S214.DeemedPayments
 import Canteen.ITA.S191.ExcludedDividends
 import Canteen.ITA.S70.FarmFishingRollover
 import Canteen.ITA.S212.BackToBack
+import Canteen.ITA.S18.StapledSecurities
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3664,6 +3665,25 @@ def blueprint : Blueprint where
             ``BackToBack.resident_related, ``BackToBack.not_linked, ``BackToBack.same_rate,
             ``BackToBack.deemed_le, ``BackToBack.scaled_le, ``BackToBack.royalty_not_linked],
           uses := ["R82", "R281", "R283"] },
+        { id := "R285", kind := .law, title := "Stapled securities", citation := "ITA 18.3(1) \"security\", \"stapled security\", \"subsidiary\", (2), (3); 12.6(2), (3)"
+          statement := "A security that must be transferred with, or trades under one symbol with, a reference security, either " ++
+            "of them publicly traded, is stapled where both are of one corporation, SIFT trust or SIFT partnership, " ++
+            "of two entities one the other's subsidiary (more than 10% of equity value, through chains) with either a " ++
+            "corporation or SIFT, or of two entities either of which is a REIT or a REIT's subsidiary. Interest on a " ++
+            "stapled liability is not deductible unless every reference security is a liability, and where a security " ++
+            "of the payer's group is stapled to a REIT group security, amounts paid to the REIT group (or on " ++
+            "condition of such a payment) are not deductible. On re-stapling, amounts deducted since destapling that " ++
+            "would have been denied are included in income. Proven: unlisted securities are not stapled, debt-only " ++
+            "staples and shares leave interest deductible, and the recapture within the amounts deducted."
+          lean := [``StapledSecurities.EntityKind, ``StapledSecurities.Entity, ``StapledSecurities.Holding,
+            ``StapledSecurities.World, ``StapledSecurities.World.direct,
+            ``StapledSecurities.World.subsidiaries, ``StapledSecurities.World.reitOrSub,
+            ``StapledSecurities.SecurityKind, ``StapledSecurities.Security, ``StapledSecurities.Staple,
+            ``StapledSecurities.stapledTo, ``StapledSecurities.Staple.stapled,
+            ``StapledSecurities.interestDenied, ``StapledSecurities.paymentDenied,
+            ``StapledSecurities.recapture, ``StapledSecurities.unlisted, ``StapledSecurities.all_debt,
+            ``StapledSecurities.share_no_interest, ``StapledSecurities.recapture_le],
+          uses := ["R270", "R284"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -350,6 +350,7 @@ Canteen/
     S191/ExcludedDividends.lean   191, 191.3: excluded dividends and Part VI.1 transfers
     S70/FarmFishingRollover.lean  70(9)-(9.21), 73(3)-(4.1): farm and fishing property to a child
     S212/BackToBack.lean          212(3.1)-(3.94): back-to-back arrangements
+    S18/StapledSecurities.lean    18.3, 12.6: stapled securities
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not
