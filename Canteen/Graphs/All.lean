@@ -274,6 +274,7 @@ import Canteen.ITA.S18.StapledSecurities
 import Canteen.ITA.S127_46.LabourRequirements
 import Canteen.ITA.S127_44.CcusRecovery
 import Canteen.ITA.S18.ThinCapExtensions
+import Canteen.ITA.S110_6.QsbcRules
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -663,6 +664,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S127_46.LabourRequirements, "127.46 labour requirements"),
    (`Canteen.ITA.S127_44.CcusRecovery, "211.92 CCUS recovery"),
    (`Canteen.ITA.S18.ThinCapExtensions, "18(6) thin cap extensions"),
+   (`Canteen.ITA.S110_6.QsbcRules, "110.6(14) QSBC rules"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

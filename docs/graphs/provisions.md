@@ -302,8 +302,9 @@ flowchart BT
   v293["127.46 labour requirements"]:::prov
   v294["211.92 CCUS recovery"]:::prov
   v295["18(6) thin cap extensions"]:::prov
-  v296["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v297["50(2) bad personal-use debts"]:::prov
+  v296["110.6(14) QSBC rules"]:::prov
+  v297["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v298["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -432,13 +433,13 @@ flowchart BT
   v91 --> v288
   v163 --> v289
   v209 --> v294
-  v19 --> v296
-  v20 --> v296
-  v32 --> v296
-  v80 --> v296
-  v71 --> v296
-  v81 --> v296
-  v73 --> v296
-  v35 --> v296
+  v19 --> v297
+  v20 --> v297
+  v32 --> v297
+  v80 --> v297
+  v71 --> v297
+  v81 --> v297
+  v73 --> v297
+  v35 --> v297
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

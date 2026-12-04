@@ -287,6 +287,7 @@ import Canteen.ITA.S18.StapledSecurities
 import Canteen.ITA.S127_46.LabourRequirements
 import Canteen.ITA.S127_44.CcusRecovery
 import Canteen.ITA.S18.ThinCapExtensions
+import Canteen.ITA.S110_6.QsbcRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3756,6 +3757,27 @@ def blueprint : Blueprint where
             ``ThinCapExtensions.not_applies_zero, ``ThinCapExtensions.deemed_le_intermediary,
             ``ThinCapExtensions.cfaRelief_le, ``ThinCapExtensions.nonResident_lender_only],
           uses := ["R81", "R284", "R287"] },
+        { id := "R289", kind := .law, title := "Qualified small business corporation shares: holding, relatedness and valuation rules", citation := "ITA 110.6(14)-(16)"
+          statement := "For qualified small business corporation shares, identical shares leave in the order acquired; trusts " ++
+            "are related to their beneficiaries (and, on disposing of shares, to a transferor all of whose " ++
+            "beneficiaries are related to), partnerships to their members, and a corporation to a person it pays all " ++
+            "or substantially all in common shares. Shares issued after June 13, 1988 are deemed owned before issue " ++
+            "by an unrelated person, so they fail the 24-month test, unless issued for other shares, for all or " ++
+            "substantially all of an active business's assets (or such a partnership interest), or as a stock " ++
+            "dividend. On death, a share failing only the holding test qualifies if it qualified in the prior 12 " ++
+            "months. A corporate-owned life insurance policy on a shareholder counts at its cash surrender value, and " ++
+            "proceeds used to redeem the deceased's shares count at no more than that during the window; shares and " ++
+            "debt of a corporation connected only in the qualified-share sense are nil. Proven: FIFO takes no more " ++
+            "than the disposition, rollover issues keep the holding test, cash issues within 24 months fail, the " ++
+            "policy counts at cash surrender value before death, and connected holdings are nil."
+          lean := [``QsbcRules.monthIndex, ``QsbcRules.held24, ``QsbcRules.fifo, ``QsbcRules.Issue,
+            ``QsbcRules.deemedUnrelatedBefore, ``QsbcRules.holdingTest, ``QsbcRules.Relation,
+            ``QsbcRules.Relation.holds, ``QsbcRules.onDeath, ``QsbcRules.policyValue,
+            ``QsbcRules.connectedValue, ``QsbcRules.ninety, ``QsbcRules.overHalf, ``QsbcRules.fifo_nil,
+            ``QsbcRules.fifo_total, ``QsbcRules.cash_issue_unrelated, ``QsbcRules.rollover_issue,
+            ``QsbcRules.fresh_cash, ``QsbcRules.policy_before, ``QsbcRules.connected_nil,
+            ``QsbcRules.explain],
+          uses := ["R160", "R288"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -316,6 +316,7 @@ import Canteen.ITA.S18.StapledSecurities
 import Canteen.ITA.S127_46.LabourRequirements
 import Canteen.ITA.S127_44.CcusRecovery
 import Canteen.ITA.S18.ThinCapExtensions
+import Canteen.ITA.S110_6.QsbcRules
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -677,3 +678,4 @@ import Canteen.Tests.StapledSecurities
 import Canteen.Tests.LabourRequirements
 import Canteen.Tests.CcusRecovery
 import Canteen.Tests.ThinCapExtensions
+import Canteen.Tests.QsbcRules
