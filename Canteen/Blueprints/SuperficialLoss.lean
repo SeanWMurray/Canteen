@@ -284,6 +284,7 @@ import Canteen.ITA.S191.ExcludedDividends
 import Canteen.ITA.S70.FarmFishingRollover
 import Canteen.ITA.S212.BackToBack
 import Canteen.ITA.S18.StapledSecurities
+import Canteen.ITA.S127_46.LabourRequirements
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3684,6 +3685,30 @@ def blueprint : Blueprint where
             ``StapledSecurities.recapture, ``StapledSecurities.unlisted, ``StapledSecurities.all_debt,
             ``StapledSecurities.share_no_interest, ``StapledSecurities.recapture_le],
           uses := ["R270", "R284"] },
+        { id := "R286", kind := .law, title := "Labour requirements and partnership allocations for the clean economy credits", citation := "ITA 127.46(1) \"reduced tax credit rate\", (2)-(16); 127.47(2), (3), (4.1)"
+          statement := "The CCUS, clean technology, clean hydrogen and clean electricity credits are 10 points lower unless the " ++
+            "claimant elects to pay covered workers prevailing wages and to have registered Red Seal apprentices work " ++
+            "10% of Red Seal hours (or the most a law or agreement allows, with job postings deeming hours met). " ++
+            "Electing and falling short adds $20 a day for each underpaid worker and $50 for each apprentice hour " ++
+            "short; a knowing or grossly negligent failure instead denies the regular rate and costs half the credit " ++
+            "difference; a notified underpayment must be topped up with interest or attract a 120% penalty. Class " ++
+            "43.1(d)(i) and 56 property is outside these rules. A partner's credit is the reasonable share, a limited " ++
+            "partner's capped at its at-risk amount, and no member takes two credits on one property except CCUS with " ++
+            "clean hydrogen. Proven: no election means the reduced rate and no additions, excluded property the " ++
+            "regular rate, gross negligence displacing the daily and hourly amounts, required apprentice hours within " ++
+            "10%, and a limited partner's credit within its at-risk amount."
+          lean := [``LabourRequirements.Worker, ``LabourRequirements.Worker.topUp, ``LabourRequirements.Site,
+            ``LabourRequirements.Claim, ``LabourRequirements.Site.required,
+            ``LabourRequirements.Site.shortfall, ``LabourRequirements.Claim.applies,
+            ``LabourRequirements.Claim.negligent, ``LabourRequirements.Claim.credit,
+            ``LabourRequirements.Claim.wageTax, ``LabourRequirements.Claim.apprenticeTax,
+            ``LabourRequirements.Claim.negligencePenalty, ``LabourRequirements.Claim.topUpPenalty,
+            ``LabourRequirements.Credit, ``LabourRequirements.memberCredit,
+            ``LabourRequirements.allowedCombination, ``LabourRequirements.not_elected,
+            ``LabourRequirements.excluded_regular, ``LabourRequirements.negligent_no_daily,
+            ``LabourRequirements.shortfall_zero, ``LabourRequirements.required_le,
+            ``LabourRequirements.limited_capped, ``LabourRequirements.two_clean_tech_denied],
+          uses := ["R200", "R285"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
