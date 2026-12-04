@@ -309,6 +309,7 @@ import Canteen.ITA.S20.DeductionRules
 import Canteen.ITA.S66.FlowThroughRules
 import Canteen.ITA.S66.ResourceAdjustments
 import Canteen.ITA.S66.ResourcePoolRules
+import Canteen.ITA.S127.CreditRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4336,6 +4337,23 @@ def blueprint : Blueprint where
             ``ResourcePoolRules.grind_le, ``ResourcePoolRules.full_grind, ``ResourcePoolRules.nil_cost,
             ``ResourcePoolRules.restricted_out, ``ResourcePoolRules.offset_le, ``ResourcePoolRules.explain],
           uses := ["R169", "R170", "R309"] },
+        { id := "R311", kind := .law, title := "The logging tax credit, the 20-year carry-forward, expenditure limit association, and qualified property rules", citation := "ITA 127(1), (2), (9.01), (9.02), (10), (10.22), (10.23), (10.31), (11), (11.2)-(11.4), (36)"
+          statement := "A taxpayer deducts, for each province, the lesser of 2/3 of the provincial logging tax and 6⅔% of its " ++
+            "logging income there, in total at most 6⅔% of its adjusted taxable income. Investment tax credits carry " ++
+            "forward 10 years, plus one for each year beyond 11 ended after 1997, up to 20. CCPCs associated only " ++
+            "through 256(1.2)(a) with differing shareholders are unassociated for the expenditure limit if the " ++
+            "Minister is satisfied; a standalone CCPC may elect the revenue-based limit. Qualified property excludes " ++
+            "non-manufacturing activities and counts only once available for use; and an apprentice working for " ++
+            "related employers counts only for the one they designate. Proven: the logging credit is capped; the " ++
+            "carry-forward never exceeds 20 years and is 10 for taxpayers with at most 11 post-1997 years; the " ++
+            "Minister's satisfaction is required; and undesignated apprentice wages are nil."
+          lean := [``CreditRules.Logging, ``CreditRules.Logging.credit, ``CreditRules.loggingCredit,
+            ``CreditRules.carryForward, ``CreditRules.Pair, ``CreditRules.Pair.unassociated,
+            ``CreditRules.revenueElection, ``CreditRules.Activity, ``CreditRules.Activity.qualifies,
+            ``CreditRules.acquiredFor127, ``CreditRules.apprenticeWages, ``CreditRules.logging_le,
+            ``CreditRules.carry_le, ``CreditRules.carry_ten, ``CreditRules.minister_needed,
+            ``CreditRules.undesignated_nil, ``CreditRules.explain],
+          uses := ["R166", "R206", "R310"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

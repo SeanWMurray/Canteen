@@ -324,8 +324,9 @@ flowchart BT
   v315["66(12.601) CDE as CEE"]:::prov
   v316["66(12.1) receivables"]:::prov
   v317["66.3 resource shares"]:::prov
-  v318["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v319["50(2) bad personal-use debts"]:::prov
+  v318["127(1) logging credit"]:::prov
+  v319["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v320["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -455,13 +456,13 @@ flowchart BT
   v163 --> v289
   v209 --> v294
   v182 --> v310
-  v19 --> v318
-  v20 --> v318
-  v32 --> v318
-  v80 --> v318
-  v71 --> v318
-  v81 --> v318
-  v73 --> v318
-  v35 --> v318
+  v19 --> v319
+  v20 --> v319
+  v32 --> v319
+  v80 --> v319
+  v71 --> v319
+  v81 --> v319
+  v73 --> v319
+  v35 --> v319
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

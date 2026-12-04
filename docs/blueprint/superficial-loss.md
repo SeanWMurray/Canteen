@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 350 statements:** 331 proven, 16 encoded, 3 not formalized.
+**Status of the 351 statements:** 332 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -350,16 +350,17 @@ graph TD
   n337["R308 · Flow-through shares: the 36-month window, development expenses as exploration, prohibited relationships, filings and penalties"]:::proven
   n338["R309 · Resource pool adjustments: receivables, unitizations, foreign recoveries, short years, the offset designation and partnership timing"]:::proven
   n339["R310 · Wells reclassified, partners' pool amounts, and shares issued for resource expenses: cost and paid-up capital"]:::proven
-  n340["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n341["R87 · The student loan interest credit"]:::proven
-  n342["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n343["R35 · An individual's year, to taxable income and tax"]:::proven
-  n344["R48 · The minimum tax"]:::proven
-  n345["R11 · The principal residence exemption"]:::proven
-  n346["R2 · Cost of the substituted property"]:::proven
-  n347["N1 · Inputs decided by other provisions"]:::notFormalized
-  n348["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n349["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n340["R311 · The logging tax credit, the 20-year carry-forward, expenditure limit association, and qualified property rules"]:::proven
+  n341["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n342["R87 · The student loan interest credit"]:::proven
+  n343["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n344["R35 · An individual's year, to taxable income and tax"]:::proven
+  n345["R48 · The minimum tax"]:::proven
+  n346["R11 · The principal residence exemption"]:::proven
+  n347["R2 · Cost of the substituted property"]:::proven
+  n348["N1 · Inputs decided by other provisions"]:::notFormalized
+  n349["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n350["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -774,59 +775,62 @@ graph TD
   n198 --> n339
   n199 --> n339
   n338 --> n339
-  n44 --> n340
-  n45 --> n340
-  n57 --> n340
-  n60 --> n340
-  n77 --> n340
-  n78 --> n340
-  n80 --> n340
-  n101 --> n340
-  n102 --> n340
-  n103 --> n340
-  n44 --> n343
-  n45 --> n343
-  n53 --> n343
-  n55 --> n343
-  n56 --> n343
-  n58 --> n343
-  n73 --> n343
-  n74 --> n343
-  n75 --> n343
-  n76 --> n343
-  n81 --> n343
-  n82 --> n343
-  n83 --> n343
-  n84 --> n343
-  n85 --> n343
-  n87 --> n343
-  n88 --> n343
-  n89 --> n343
-  n90 --> n343
-  n91 --> n343
-  n92 --> n343
-  n93 --> n343
-  n94 --> n343
-  n97 --> n343
-  n100 --> n343
-  n341 --> n343
-  n342 --> n343
+  n195 --> n340
+  n235 --> n340
+  n339 --> n340
+  n44 --> n341
+  n45 --> n341
+  n57 --> n341
+  n60 --> n341
+  n77 --> n341
+  n78 --> n341
+  n80 --> n341
+  n101 --> n341
+  n102 --> n341
+  n103 --> n341
+  n44 --> n344
+  n45 --> n344
+  n53 --> n344
+  n55 --> n344
+  n56 --> n344
+  n58 --> n344
+  n73 --> n344
+  n74 --> n344
+  n75 --> n344
+  n76 --> n344
+  n81 --> n344
+  n82 --> n344
+  n83 --> n344
+  n84 --> n344
+  n85 --> n344
+  n87 --> n344
+  n88 --> n344
+  n89 --> n344
+  n90 --> n344
+  n91 --> n344
+  n92 --> n344
+  n93 --> n344
+  n94 --> n344
+  n97 --> n344
+  n100 --> n344
+  n342 --> n344
   n343 --> n344
-  n44 --> n345
-  n50 --> n345
-  n11 --> n346
-  n1 --> n347
-  n5 --> n347
-  n6 --> n347
-  n8 --> n347
-  n37 --> n347
-  n346 --> n347
-  n38 --> n347
-  n30 --> n348
-  n32 --> n349
-  n34 --> n349
-  n39 --> n349
-  n42 --> n349
+  n344 --> n345
+  n44 --> n346
+  n50 --> n346
+  n11 --> n347
+  n1 --> n348
+  n5 --> n348
+  n6 --> n348
+  n8 --> n348
+  n37 --> n348
+  n347 --> n348
+  n38 --> n348
+  n30 --> n349
+  n32 --> n350
+  n34 --> n350
+  n39 --> n350
+  n42 --> n350
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1183,16 +1187,17 @@ graph TD
   n337["R308"]:::proven
   n338["R309"]:::proven
   n339["R310"]:::proven
-  n340["R70"]:::proven
-  n341["R87"]:::proven
-  n342["R94"]:::proven
-  n343["R35"]:::proven
-  n344["R48"]:::proven
-  n345["R11"]:::proven
-  n346["R2"]:::proven
-  n347["N1"]:::notFormalized
-  n348["N2"]:::notFormalized
-  n349["N4"]:::notFormalized
+  n340["R311"]:::proven
+  n341["R70"]:::proven
+  n342["R87"]:::proven
+  n343["R94"]:::proven
+  n344["R35"]:::proven
+  n345["R48"]:::proven
+  n346["R11"]:::proven
+  n347["R2"]:::proven
+  n348["N1"]:::notFormalized
+  n349["N2"]:::notFormalized
+  n350["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1687,68 +1692,71 @@ graph TD
   n198 -.-> n339
   n199 -.-> n339
   n338 -.-> n339
-  n44 --> n340
-  n57 --> n340
-  n45 --> n340
-  n101 --> n340
-  n102 --> n340
-  n103 --> n340
-  n78 --> n340
-  n77 --> n340
-  n80 --> n340
-  n60 -.-> n340
-  n93 --> n343
-  n55 --> n343
-  n94 --> n343
-  n81 --> n343
-  n91 --> n343
-  n84 --> n343
-  n58 --> n343
-  n87 --> n343
-  n97 --> n343
-  n342 --> n343
-  n44 --> n343
-  n73 --> n343
-  n56 --> n343
-  n100 --> n343
-  n92 --> n343
-  n85 --> n343
-  n53 --> n343
-  n45 --> n343
-  n89 --> n343
-  n90 --> n343
-  n341 --> n343
-  n82 --> n343
-  n74 --> n343
-  n83 --> n343
-  n76 --> n343
-  n75 --> n343
-  n88 -.-> n343
+  n195 -.-> n340
+  n235 -.-> n340
+  n339 -.-> n340
+  n44 --> n341
+  n57 --> n341
+  n45 --> n341
+  n101 --> n341
+  n102 --> n341
+  n103 --> n341
+  n78 --> n341
+  n77 --> n341
+  n80 --> n341
+  n60 -.-> n341
+  n93 --> n344
   n55 --> n344
-  n343 --> n344
+  n94 --> n344
   n81 --> n344
   n91 --> n344
   n84 --> n344
   n58 --> n344
   n87 --> n344
+  n97 --> n344
+  n343 --> n344
+  n44 --> n344
   n73 --> n344
-  n45 --> n344
+  n56 --> n344
   n100 --> n344
-  n44 -.-> n345
-  n50 -.-> n345
-  n11 -.-> n346
-  n1 -.-> n347
-  n5 -.-> n347
-  n6 -.-> n347
-  n8 -.-> n347
-  n37 -.-> n347
-  n346 -.-> n347
-  n38 -.-> n347
-  n30 -.-> n348
-  n32 -.-> n349
-  n34 -.-> n349
-  n39 -.-> n349
-  n42 -.-> n349
+  n92 --> n344
+  n85 --> n344
+  n53 --> n344
+  n45 --> n344
+  n89 --> n344
+  n90 --> n344
+  n342 --> n344
+  n82 --> n344
+  n74 --> n344
+  n83 --> n344
+  n76 --> n344
+  n75 --> n344
+  n88 -.-> n344
+  n55 --> n345
+  n344 --> n345
+  n81 --> n345
+  n91 --> n345
+  n84 --> n345
+  n58 --> n345
+  n87 --> n345
+  n73 --> n345
+  n45 --> n345
+  n100 --> n345
+  n44 -.-> n346
+  n50 -.-> n346
+  n11 -.-> n347
+  n1 -.-> n348
+  n5 -.-> n348
+  n6 -.-> n348
+  n8 -.-> n348
+  n37 -.-> n348
+  n347 -.-> n348
+  n38 -.-> n348
+  n30 -.-> n349
+  n32 -.-> n350
+  n34 -.-> n350
+  n39 -.-> n350
+  n42 -.-> n350
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4487,6 +4495,14 @@ Amounts receivable for property or services whose cost was primarily exploration
 On a first discovery, 24 months without production, or abandonment of a dry well, the well's renounced, unitized and earlier own development expenses (not restricted, nor, for a discovery, recent ones) less assistance become exploration expense; a well certificate is void on early production or misinformation. A partner's share of the partnership's pool amounts is its own for its year containing the partnership's year end (or a 115(4) deemed year end). Shares acquired for resource expenses, and flow-through shares, cost nil; the issuer's paid-up capital is ground by the increase less the excess of the consideration over half the expenses, with an add-back for the extra deemed dividends the grind causes. The pre-1995 cumulative offset account deduction is limited after an acquisition of control. Proven: the grind never exceeds the increase; a share sold for at most half the expenses is fully ground; flow-through shares cost nil; restricted expenses never move; and the offset deduction never exceeds the claim.
 
 **Lean:** [`Canteen.ITA.ResourcePoolRules.WellEvent`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L44), [`Canteen.ITA.ResourcePoolRules.WellExpense`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L54), [`Canteen.ITA.ResourcePoolRules.WellExpense.late`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L63), [`Canteen.ITA.ResourcePoolRules.reclassified`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L67), [`Canteen.ITA.ResourcePoolRules.certificateStands`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L73), [`Canteen.ITA.ResourcePoolRules.attributedYear`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L76), [`Canteen.ITA.ResourcePoolRules.memberShare`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L80), [`Canteen.ITA.ResourcePoolRules.pre1980Arrangement`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L83), [`Canteen.ITA.ResourcePoolRules.ShareTreatment`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L86), [`Canteen.ITA.ResourcePoolRules.acquired`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L92), [`Canteen.ITA.ResourcePoolRules.grind`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L94), [`Canteen.ITA.ResourcePoolRules.addBack`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L97), [`Canteen.ITA.ResourcePoolRules.pucAfter`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L100), [`Canteen.ITA.ResourcePoolRules.offsetDeduction`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L105), [`Canteen.ITA.ResourcePoolRules.grind_le`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L113), [`Canteen.ITA.ResourcePoolRules.full_grind`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L116), [`Canteen.ITA.ResourcePoolRules.nil_cost`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L122), [`Canteen.ITA.ResourcePoolRules.restricted_out`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L125), [`Canteen.ITA.ResourcePoolRules.offset_le`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L130), [`Canteen.ITA.ResourcePoolRules.explain`](../../Canteen/ITA/S66/ResourcePoolRules.lean#L136)
+
+### R311. The logging tax credit, the 20-year carry-forward, expenditure limit association, and qualified property rules
+
+**Status:** proven · **Citation:** ITA 127(1), (2), (9.01), (9.02), (10), (10.22), (10.23), (10.31), (11), (11.2)-(11.4), (36) · **Uses:** R166, R206, R310
+
+A taxpayer deducts, for each province, the lesser of 2/3 of the provincial logging tax and 6⅔% of its logging income there, in total at most 6⅔% of its adjusted taxable income. Investment tax credits carry forward 10 years, plus one for each year beyond 11 ended after 1997, up to 20. CCPCs associated only through 256(1.2)(a) with differing shareholders are unassociated for the expenditure limit if the Minister is satisfied; a standalone CCPC may elect the revenue-based limit. Qualified property excludes non-manufacturing activities and counts only once available for use; and an apprentice working for related employers counts only for the one they designate. Proven: the logging credit is capped; the carry-forward never exceeds 20 years and is 10 for taxpayers with at most 11 post-1997 years; the Minister's satisfaction is required; and undesignated apprentice wages are nil.
+
+**Lean:** [`Canteen.ITA.CreditRules.Logging`](../../Canteen/ITA/S127/CreditRules.lean#L43), [`Canteen.ITA.CreditRules.Logging.credit`](../../Canteen/ITA/S127/CreditRules.lean#L50), [`Canteen.ITA.CreditRules.loggingCredit`](../../Canteen/ITA/S127/CreditRules.lean#L53), [`Canteen.ITA.CreditRules.carryForward`](../../Canteen/ITA/S127/CreditRules.lean#L57), [`Canteen.ITA.CreditRules.Pair`](../../Canteen/ITA/S127/CreditRules.lean#L60), [`Canteen.ITA.CreditRules.Pair.unassociated`](../../Canteen/ITA/S127/CreditRules.lean#L74), [`Canteen.ITA.CreditRules.revenueElection`](../../Canteen/ITA/S127/CreditRules.lean#L77), [`Canteen.ITA.CreditRules.Activity`](../../Canteen/ITA/S127/CreditRules.lean#L81), [`Canteen.ITA.CreditRules.Activity.qualifies`](../../Canteen/ITA/S127/CreditRules.lean#L96), [`Canteen.ITA.CreditRules.acquiredFor127`](../../Canteen/ITA/S127/CreditRules.lean#L100), [`Canteen.ITA.CreditRules.apprenticeWages`](../../Canteen/ITA/S127/CreditRules.lean#L103), [`Canteen.ITA.CreditRules.logging_le`](../../Canteen/ITA/S127/CreditRules.lean#L112), [`Canteen.ITA.CreditRules.carry_le`](../../Canteen/ITA/S127/CreditRules.lean#L115), [`Canteen.ITA.CreditRules.carry_ten`](../../Canteen/ITA/S127/CreditRules.lean#L118), [`Canteen.ITA.CreditRules.minister_needed`](../../Canteen/ITA/S127/CreditRules.lean#L122), [`Canteen.ITA.CreditRules.undesignated_nil`](../../Canteen/ITA/S127/CreditRules.lean#L126), [`Canteen.ITA.CreditRules.explain`](../../Canteen/ITA/S127/CreditRules.lean#L130)
 
 ### R70. A corporation's year, to taxable income and tax
 
