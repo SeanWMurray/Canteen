@@ -296,6 +296,7 @@ import Canteen.ITA.S13.CcaAcquisitions
 import Canteen.ITA.S127.PartnershipCredits
 import Canteen.ITA.S127.ResearchTransfers
 import Canteen.ITA.S18.HybridExtensions
+import Canteen.ITA.S18.EifelRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4037,6 +4038,29 @@ def blueprint : Blueprint where
             ``HybridExtensions.dividend_split, ``HybridExtensions.foreign_tax_le,
             ``HybridExtensions.deduction1975_le, ``HybridExtensions.explain],
           uses := ["R186", "R221", "R291", "R296"] },
+        { id := "R298", kind := .law, title := "EIFEL details: denied capitalized interest, capacity transfers, exclusions, groups and inter-affiliate interest", citation := "ITA 18.2(3), (5)-(8), (10)-(19)"
+          statement := "Capitalized interest denied under the EIFEL rule is deemed deducted for the capital cost and resource " ++
+            "pools. Capacity-transfer elections may be extended or amended where reasonable and equitable, are " ++
+            "reported in an information return (or a designated group filer's), confer no benefit, and consideration " ++
+            "for them is a disposition at value with no income to the transferor. Interest from non-controlled " ++
+            "affiliates' FAPI deductions, from related excluded entities, individuals and (for others) financial " ++
+            "entities, or arranged to be included, is not interest and financing revenue; interposed parties are " ++
+            "tax-indifferent investors; eligible group entities of a common third are each other's; government and " ++
+            "charity links do not count. Interest between controlled foreign affiliates is counted as the payer's " ++
+            "expense only to the ownership-difference part plus its net-revenue part, and as the recipient's revenue " ++
+            "in proportion. Proven: pools never increase, no transferor income, interest from related individuals " ++
+            "always excluded, both inter-affiliate inclusions within the interest, no ownership-difference part with " ++
+            "equal ownership, and government-only links not counting."
+          lean := [``EifelRules.poolAfter, ``EifelRules.extensionAllowed, ``EifelRules.returnFiled,
+            ``EifelRules.transfereeGain, ``EifelRules.transferorCost, ``EifelRules.transferorIncome,
+            ``EifelRules.throughTiers, ``EifelRules.Counterparty, ``EifelRules.excludedFromRevenue,
+            ``EifelRules.taxIndifferent, ``EifelRules.eligibleGroup, ``EifelRules.countsForGroup,
+            ``EifelRules.InterAffiliate, ``EifelRules.InterAffiliate.a, ``EifelRules.InterAffiliate.b,
+            ``EifelRules.InterAffiliate.payerExpense, ``EifelRules.InterAffiliate.recipientRevenue,
+            ``EifelRules.poolAfter_le, ``EifelRules.transferor_no_income, ``EifelRules.individual_excluded,
+            ``EifelRules.payer_le, ``EifelRules.recipient_le, ``EifelRules.same_ownership,
+            ``EifelRules.government_only, ``EifelRules.explain],
+          uses := ["R144", "R165", "R292", "R297"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
