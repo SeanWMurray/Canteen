@@ -297,6 +297,8 @@ import Canteen.ITA.S66.FlowThroughRules
 import Canteen.ITA.S66.ResourceAdjustments
 import Canteen.ITA.S66.ResourcePoolRules
 import Canteen.ITA.S127.CreditRules
+import Canteen.ITA.S53.ForgivenBaseCarryover
+import Canteen.ITA.S218_2.BranchInterestTax
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -709,6 +711,8 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S66.ResourceAdjustments, "66(12.1) receivables"),
    (`Canteen.ITA.S66.ResourcePoolRules, "66.3 resource shares"),
    (`Canteen.ITA.S127.CreditRules, "127(1) logging credit"),
+   (`Canteen.ITA.S53.ForgivenBaseCarryover, "53(4) g.1 carry-over"),
+   (`Canteen.ITA.S218_2.BranchInterestTax, "218.2 branch interest tax"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

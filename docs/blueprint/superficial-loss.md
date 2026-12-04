@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 351 statements:** 332 proven, 16 encoded, 3 not formalized.
+**Status of the 353 statements:** 334 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -351,16 +351,18 @@ graph TD
   n338["R309 · Resource pool adjustments: receivables, unitizations, foreign recoveries, short years, the offset designation and partnership timing"]:::proven
   n339["R310 · Wells reclassified, partners' pool amounts, and shares issued for resource expenses: cost and paid-up capital"]:::proven
   n340["R311 · The logging tax credit, the 20-year carry-forward, expenditure limit association, and qualified property rules"]:::proven
-  n341["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n342["R87 · The student loan interest credit"]:::proven
-  n343["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n344["R35 · An individual's year, to taxable income and tax"]:::proven
-  n345["R48 · The minimum tax"]:::proven
-  n346["R11 · The principal residence exemption"]:::proven
-  n347["R2 · Cost of the substituted property"]:::proven
-  n348["N1 · Inputs decided by other provisions"]:::notFormalized
-  n349["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n350["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n341["R312 · Carrying debt-forgiveness reductions of adjusted cost base over to a transferee"]:::proven
+  n342["R313 · The branch interest tax on authorized foreign banks"]:::proven
+  n343["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n344["R87 · The student loan interest credit"]:::proven
+  n345["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n346["R35 · An individual's year, to taxable income and tax"]:::proven
+  n347["R48 · The minimum tax"]:::proven
+  n348["R11 · The principal residence exemption"]:::proven
+  n349["R2 · Cost of the substituted property"]:::proven
+  n350["N1 · Inputs decided by other provisions"]:::notFormalized
+  n351["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n352["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -778,59 +780,64 @@ graph TD
   n195 --> n340
   n235 --> n340
   n339 --> n340
-  n44 --> n341
-  n45 --> n341
-  n57 --> n341
-  n60 --> n341
-  n77 --> n341
-  n78 --> n341
-  n80 --> n341
-  n101 --> n341
-  n102 --> n341
-  n103 --> n341
-  n44 --> n344
-  n45 --> n344
-  n53 --> n344
-  n55 --> n344
-  n56 --> n344
-  n58 --> n344
-  n73 --> n344
-  n74 --> n344
-  n75 --> n344
-  n76 --> n344
-  n81 --> n344
-  n82 --> n344
-  n83 --> n344
-  n84 --> n344
-  n85 --> n344
-  n87 --> n344
-  n88 --> n344
-  n89 --> n344
-  n90 --> n344
-  n91 --> n344
-  n92 --> n344
-  n93 --> n344
-  n94 --> n344
-  n97 --> n344
-  n100 --> n344
-  n342 --> n344
-  n343 --> n344
-  n344 --> n345
+  n166 --> n341
+  n340 --> n341
+  n81 --> n342
+  n113 --> n342
+  n341 --> n342
+  n44 --> n343
+  n45 --> n343
+  n57 --> n343
+  n60 --> n343
+  n77 --> n343
+  n78 --> n343
+  n80 --> n343
+  n101 --> n343
+  n102 --> n343
+  n103 --> n343
   n44 --> n346
-  n50 --> n346
-  n11 --> n347
-  n1 --> n348
-  n5 --> n348
-  n6 --> n348
-  n8 --> n348
-  n37 --> n348
-  n347 --> n348
-  n38 --> n348
-  n30 --> n349
-  n32 --> n350
-  n34 --> n350
-  n39 --> n350
-  n42 --> n350
+  n45 --> n346
+  n53 --> n346
+  n55 --> n346
+  n56 --> n346
+  n58 --> n346
+  n73 --> n346
+  n74 --> n346
+  n75 --> n346
+  n76 --> n346
+  n81 --> n346
+  n82 --> n346
+  n83 --> n346
+  n84 --> n346
+  n85 --> n346
+  n87 --> n346
+  n88 --> n346
+  n89 --> n346
+  n90 --> n346
+  n91 --> n346
+  n92 --> n346
+  n93 --> n346
+  n94 --> n346
+  n97 --> n346
+  n100 --> n346
+  n344 --> n346
+  n345 --> n346
+  n346 --> n347
+  n44 --> n348
+  n50 --> n348
+  n11 --> n349
+  n1 --> n350
+  n5 --> n350
+  n6 --> n350
+  n8 --> n350
+  n37 --> n350
+  n349 --> n350
+  n38 --> n350
+  n30 --> n351
+  n32 --> n352
+  n34 --> n352
+  n39 --> n352
+  n42 --> n352
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1188,16 +1195,18 @@ graph TD
   n338["R309"]:::proven
   n339["R310"]:::proven
   n340["R311"]:::proven
-  n341["R70"]:::proven
-  n342["R87"]:::proven
-  n343["R94"]:::proven
-  n344["R35"]:::proven
-  n345["R48"]:::proven
-  n346["R11"]:::proven
-  n347["R2"]:::proven
-  n348["N1"]:::notFormalized
-  n349["N2"]:::notFormalized
-  n350["N4"]:::notFormalized
+  n341["R312"]:::proven
+  n342["R313"]:::proven
+  n343["R70"]:::proven
+  n344["R87"]:::proven
+  n345["R94"]:::proven
+  n346["R35"]:::proven
+  n347["R48"]:::proven
+  n348["R11"]:::proven
+  n349["R2"]:::proven
+  n350["N1"]:::notFormalized
+  n351["N2"]:::notFormalized
+  n352["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1695,68 +1704,73 @@ graph TD
   n195 -.-> n340
   n235 -.-> n340
   n339 -.-> n340
-  n44 --> n341
-  n57 --> n341
-  n45 --> n341
-  n101 --> n341
-  n102 --> n341
-  n103 --> n341
-  n78 --> n341
-  n77 --> n341
-  n80 --> n341
-  n60 -.-> n341
-  n93 --> n344
-  n55 --> n344
-  n94 --> n344
-  n81 --> n344
-  n91 --> n344
-  n84 --> n344
-  n58 --> n344
-  n87 --> n344
-  n97 --> n344
-  n343 --> n344
-  n44 --> n344
-  n73 --> n344
-  n56 --> n344
-  n100 --> n344
-  n92 --> n344
-  n85 --> n344
-  n53 --> n344
-  n45 --> n344
-  n89 --> n344
-  n90 --> n344
-  n342 --> n344
-  n82 --> n344
-  n74 --> n344
-  n83 --> n344
-  n76 --> n344
-  n75 --> n344
-  n88 -.-> n344
-  n55 --> n345
-  n344 --> n345
-  n81 --> n345
-  n91 --> n345
-  n84 --> n345
-  n58 --> n345
-  n87 --> n345
-  n73 --> n345
-  n45 --> n345
-  n100 --> n345
-  n44 -.-> n346
-  n50 -.-> n346
-  n11 -.-> n347
-  n1 -.-> n348
-  n5 -.-> n348
-  n6 -.-> n348
-  n8 -.-> n348
-  n37 -.-> n348
-  n347 -.-> n348
-  n38 -.-> n348
-  n30 -.-> n349
-  n32 -.-> n350
-  n34 -.-> n350
-  n39 -.-> n350
-  n42 -.-> n350
+  n166 -.-> n341
+  n340 -.-> n341
+  n81 -.-> n342
+  n113 -.-> n342
+  n341 -.-> n342
+  n44 --> n343
+  n57 --> n343
+  n45 --> n343
+  n101 --> n343
+  n102 --> n343
+  n103 --> n343
+  n78 --> n343
+  n77 --> n343
+  n80 --> n343
+  n60 -.-> n343
+  n93 --> n346
+  n55 --> n346
+  n94 --> n346
+  n81 --> n346
+  n91 --> n346
+  n84 --> n346
+  n58 --> n346
+  n87 --> n346
+  n97 --> n346
+  n345 --> n346
+  n44 --> n346
+  n73 --> n346
+  n56 --> n346
+  n100 --> n346
+  n92 --> n346
+  n85 --> n346
+  n53 --> n346
+  n45 --> n346
+  n89 --> n346
+  n90 --> n346
+  n344 --> n346
+  n82 --> n346
+  n74 --> n346
+  n83 --> n346
+  n76 --> n346
+  n75 --> n346
+  n88 -.-> n346
+  n55 --> n347
+  n346 --> n347
+  n81 --> n347
+  n91 --> n347
+  n84 --> n347
+  n58 --> n347
+  n87 --> n347
+  n73 --> n347
+  n45 --> n347
+  n100 --> n347
+  n44 -.-> n348
+  n50 -.-> n348
+  n11 -.-> n349
+  n1 -.-> n350
+  n5 -.-> n350
+  n6 -.-> n350
+  n8 -.-> n350
+  n37 -.-> n350
+  n349 -.-> n350
+  n38 -.-> n350
+  n30 -.-> n351
+  n32 -.-> n352
+  n34 -.-> n352
+  n39 -.-> n352
+  n42 -.-> n352
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4503,6 +4517,22 @@ On a first discovery, 24 months without production, or abandonment of a dry well
 A taxpayer deducts, for each province, the lesser of 2/3 of the provincial logging tax and 6⅔% of its logging income there, in total at most 6⅔% of its adjusted taxable income. Investment tax credits carry forward 10 years, plus one for each year beyond 11 ended after 1997, up to 20. CCPCs associated only through 256(1.2)(a) with differing shareholders are unassociated for the expenditure limit if the Minister is satisfied; a standalone CCPC may elect the revenue-based limit. Qualified property excludes non-manufacturing activities and counts only once available for use; and an apprentice working for related employers counts only for the one they designate. Proven: the logging credit is capped; the carry-forward never exceeds 20 years and is 10 for taxpayers with at most 11 post-1997 years; the Minister's satisfaction is required; and undesignated apprentice wages are nil.
 
 **Lean:** [`Canteen.ITA.CreditRules.Logging`](../../Canteen/ITA/S127/CreditRules.lean#L43), [`Canteen.ITA.CreditRules.Logging.credit`](../../Canteen/ITA/S127/CreditRules.lean#L50), [`Canteen.ITA.CreditRules.loggingCredit`](../../Canteen/ITA/S127/CreditRules.lean#L53), [`Canteen.ITA.CreditRules.carryForward`](../../Canteen/ITA/S127/CreditRules.lean#L57), [`Canteen.ITA.CreditRules.Pair`](../../Canteen/ITA/S127/CreditRules.lean#L60), [`Canteen.ITA.CreditRules.Pair.unassociated`](../../Canteen/ITA/S127/CreditRules.lean#L74), [`Canteen.ITA.CreditRules.revenueElection`](../../Canteen/ITA/S127/CreditRules.lean#L77), [`Canteen.ITA.CreditRules.Activity`](../../Canteen/ITA/S127/CreditRules.lean#L81), [`Canteen.ITA.CreditRules.Activity.qualifies`](../../Canteen/ITA/S127/CreditRules.lean#L96), [`Canteen.ITA.CreditRules.acquiredFor127`](../../Canteen/ITA/S127/CreditRules.lean#L100), [`Canteen.ITA.CreditRules.apprenticeWages`](../../Canteen/ITA/S127/CreditRules.lean#L103), [`Canteen.ITA.CreditRules.logging_le`](../../Canteen/ITA/S127/CreditRules.lean#L112), [`Canteen.ITA.CreditRules.carry_le`](../../Canteen/ITA/S127/CreditRules.lean#L115), [`Canteen.ITA.CreditRules.carry_ten`](../../Canteen/ITA/S127/CreditRules.lean#L118), [`Canteen.ITA.CreditRules.minister_needed`](../../Canteen/ITA/S127/CreditRules.lean#L122), [`Canteen.ITA.CreditRules.undesignated_nil`](../../Canteen/ITA/S127/CreditRules.lean#L126), [`Canteen.ITA.CreditRules.explain`](../../Canteen/ITA/S127/CreditRules.lean#L130)
+
+### R312. Carrying debt-forgiveness reductions of adjusted cost base over to a transferee
+
+**Status:** proven · **Citation:** ITA 53(1.1), (1.2), (4)-(6) · **Uses:** R137, R311
+
+A pre-1974 section 85 transfer for non-share consideration is a contribution of capital of the agreed amount less the consideration's value; flow-through entity interests all worth nil are worth $1 each. Where a specified property whose adjusted cost base was reduced under 53(2)(g.1) passes by a listed rollover, to a non-arm's length transferee, or on an amalgamation, the reductions (less the vendor's gain) are carried over to the transferee, deducted and added back so its base keeps the record. Proven: the carry-over never exceeds the vendor's reductions; arm's length sales carry nothing; a vendor gain at least the reductions absorbs them; and nil values become $1 each.
+
+**Lean:** [`Canteen.ITA.ForgivenBaseCarryover.contribution`](../../Canteen/ITA/S53/ForgivenBaseCarryover.lean#L32), [`Canteen.ITA.ForgivenBaseCarryover.valueEach`](../../Canteen/ITA/S53/ForgivenBaseCarryover.lean#L36), [`Canteen.ITA.ForgivenBaseCarryover.Route`](../../Canteen/ITA/S53/ForgivenBaseCarryover.lean#L40), [`Canteen.ITA.ForgivenBaseCarryover.Transfer`](../../Canteen/ITA/S53/ForgivenBaseCarryover.lean#L51), [`Canteen.ITA.ForgivenBaseCarryover.Transfer.carried`](../../Canteen/ITA/S53/ForgivenBaseCarryover.lean#L62), [`Canteen.ITA.ForgivenBaseCarryover.Transfer.transfereeBase`](../../Canteen/ITA/S53/ForgivenBaseCarryover.lean#L71), [`Canteen.ITA.ForgivenBaseCarryover.carried_le`](../../Canteen/ITA/S53/ForgivenBaseCarryover.lean#L75), [`Canteen.ITA.ForgivenBaseCarryover.arms_length_nil`](../../Canteen/ITA/S53/ForgivenBaseCarryover.lean#L79), [`Canteen.ITA.ForgivenBaseCarryover.gain_absorbs`](../../Canteen/ITA/S53/ForgivenBaseCarryover.lean#L83), [`Canteen.ITA.ForgivenBaseCarryover.nil_to_dollar`](../../Canteen/ITA/S53/ForgivenBaseCarryover.lean#L87), [`Canteen.ITA.ForgivenBaseCarryover.explain`](../../Canteen/ITA/S53/ForgivenBaseCarryover.lean#L96)
+
+### R313. The branch interest tax on authorized foreign banks
+
+**Status:** proven · **Citation:** ITA 218.2 · **Uses:** R49, R82, R312
+
+An authorized foreign bank pays 25% (or the treaty's rate for this Part, or else its rate on related-party interest) on 15% of the interest it deducted under 20.2 beyond interest on its liabilities to others, unless its treaty country imposes nothing similar on Canadian banks. Proven: a branch funded only by outside borrowing has no taxable interest expense; reciprocity exempts; and without a treaty the rate is 25%.
+
+**Lean:** [`Canteen.ITA.BranchInterestTax.Treaty`](../../Canteen/ITA/S218_2/BranchInterestTax.lean#L24), [`Canteen.ITA.BranchInterestTax.Bank`](../../Canteen/ITA/S218_2/BranchInterestTax.lean#L34), [`Canteen.ITA.BranchInterestTax.Bank.taxableInterestExpense`](../../Canteen/ITA/S218_2/BranchInterestTax.lean#L42), [`Canteen.ITA.BranchInterestTax.Bank.rateBp`](../../Canteen/ITA/S218_2/BranchInterestTax.lean#L45), [`Canteen.ITA.BranchInterestTax.Bank.tax`](../../Canteen/ITA/S218_2/BranchInterestTax.lean#L54), [`Canteen.ITA.BranchInterestTax.external_nil`](../../Canteen/ITA/S218_2/BranchInterestTax.lean#L60), [`Canteen.ITA.BranchInterestTax.reciprocal_nil`](../../Canteen/ITA/S218_2/BranchInterestTax.lean#L65), [`Canteen.ITA.BranchInterestTax.no_treaty_25`](../../Canteen/ITA/S218_2/BranchInterestTax.lean#L69), [`Canteen.ITA.BranchInterestTax.explain`](../../Canteen/ITA/S218_2/BranchInterestTax.lean#L73)
 
 ### R70. A corporation's year, to taxable income and tax
 

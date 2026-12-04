@@ -310,6 +310,8 @@ import Canteen.ITA.S66.FlowThroughRules
 import Canteen.ITA.S66.ResourceAdjustments
 import Canteen.ITA.S66.ResourcePoolRules
 import Canteen.ITA.S127.CreditRules
+import Canteen.ITA.S53.ForgivenBaseCarryover
+import Canteen.ITA.S218_2.BranchInterestTax
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4354,6 +4356,33 @@ def blueprint : Blueprint where
             ``CreditRules.carry_le, ``CreditRules.carry_ten, ``CreditRules.minister_needed,
             ``CreditRules.undesignated_nil, ``CreditRules.explain],
           uses := ["R166", "R206", "R310"] },
+        { id := "R312", kind := .law, title := "Carrying debt-forgiveness reductions of adjusted cost base over to a transferee", citation := "ITA 53(1.1), (1.2), (4)-(6)"
+          statement := "A pre-1974 section 85 transfer for non-share consideration is a contribution of capital of the agreed " ++
+            "amount less the consideration's value; flow-through entity interests all worth nil are worth $1 each. " ++
+            "Where a specified property whose adjusted cost base was reduced under 53(2)(g.1) passes by a listed " ++
+            "rollover, to a non-arm's length transferee, or on an amalgamation, the reductions (less the vendor's " ++
+            "gain) are carried over to the transferee, deducted and added back so its base keeps the record. Proven: " ++
+            "the carry-over never exceeds the vendor's reductions; arm's length sales carry nothing; a vendor gain at " ++
+            "least the reductions absorbs them; and nil values become $1 each."
+          lean := [``ForgivenBaseCarryover.contribution, ``ForgivenBaseCarryover.valueEach,
+            ``ForgivenBaseCarryover.Route, ``ForgivenBaseCarryover.Transfer,
+            ``ForgivenBaseCarryover.Transfer.carried, ``ForgivenBaseCarryover.Transfer.transfereeBase,
+            ``ForgivenBaseCarryover.carried_le, ``ForgivenBaseCarryover.arms_length_nil,
+            ``ForgivenBaseCarryover.gain_absorbs, ``ForgivenBaseCarryover.nil_to_dollar,
+            ``ForgivenBaseCarryover.explain],
+          uses := ["R137", "R311"] },
+        { id := "R313", kind := .law, title := "The branch interest tax on authorized foreign banks", citation := "ITA 218.2"
+          statement := "An authorized foreign bank pays 25% (or the treaty's rate for this Part, or else its rate on " ++
+            "related-party interest) on 15% of the interest it deducted under 20.2 beyond interest on its liabilities " ++
+            "to others, unless its treaty country imposes nothing similar on Canadian banks. Proven: a branch funded " ++
+            "only by outside borrowing has no taxable interest expense; reciprocity exempts; and without a treaty the " ++
+            "rate is 25%."
+          lean := [``BranchInterestTax.Treaty, ``BranchInterestTax.Bank,
+            ``BranchInterestTax.Bank.taxableInterestExpense, ``BranchInterestTax.Bank.rateBp,
+            ``BranchInterestTax.Bank.tax, ``BranchInterestTax.external_nil,
+            ``BranchInterestTax.reciprocal_nil, ``BranchInterestTax.no_treaty_25,
+            ``BranchInterestTax.explain],
+          uses := ["R49", "R82", "R312"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
