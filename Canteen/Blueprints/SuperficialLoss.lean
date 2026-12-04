@@ -278,6 +278,7 @@ import Canteen.ITA.S211.LifeInvestmentIncome
 import Canteen.ITA.S139_1.Demutualization
 import Canteen.ITA.Reg400.ProvincialAllocation
 import Canteen.ITA.Reg2600.IndividualAllocation
+import Canteen.ITA.S256_1.AttributeTrading
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3559,6 +3560,24 @@ def blueprint : Blueprint where
             ``IndividualAllocation.at_home, ``IndividualAllocation.no_surtax,
             ``IndividualAllocation.surtax_le, ``IndividualAllocation.schoolingCredit_le],
           uses := ["R41", "R278"] },
+        { id := "R280", kind := .law, title := "Deemed acquisition of control: attribute trading", citation := "ITA 256.1(1) \"attribute trading restriction\", \"specified provision\", (2)-(6)"
+          statement := "A person or group that comes to hold shares worth more than 75% of a corporation's equity, having held " ++
+            "no more than 75% immediately before, without controlling it, where one of the main reasons for not " ++
+            "controlling it is to avoid the loss and tax-attribute restrictions, is deemed to acquire control of it " ++
+            "and of each corporation it controls, and those corporations are deemed unrelated to and unaffiliated " ++
+            "with their former relations while the 75% threshold is met. Rights to acquire shares are deemed " ++
+            "exercised, transactions to stay under 75% are disregarded, and nil-value shares are valued on a deemed " ++
+            "$100,000 of net assets and income. Control acquired in a series mainly to avoid those restrictions " ++
+            "triggers them even if otherwise excepted. Proven: no deemed acquisition with control, at or below 75%, " ++
+            "above 75% before, or without the avoidance purpose; the corporation itself always caught; and the " ++
+            "relations restored once the threshold is no longer met."
+          lean := [``AttributeTrading.Holding, ``AttributeTrading.Facts, ``AttributeTrading.values,
+            ``AttributeTrading.over, ``AttributeTrading.applies, ``AttributeTrading.deemedAcquired,
+            ``AttributeTrading.deemedUnrelated, ``AttributeTrading.sixApplies, ``AttributeTrading.restricted,
+            ``AttributeTrading.controlled_no, ``AttributeTrading.already_over, ``AttributeTrading.not_over,
+            ``AttributeTrading.no_avoidance, ``AttributeTrading.self_caught,
+            ``AttributeTrading.relation_restored, ``AttributeTrading.restricted_of_applies],
+          uses := ["R20", "R109", "R279"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

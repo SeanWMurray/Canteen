@@ -345,6 +345,7 @@ Canteen/
     S139_1/Demutualization.lean   139.1: demutualization of insurers
     Reg400/ProvincialAllocation.lean124, Reg 400-413: provincial allocation
     Reg2600/IndividualAllocation.lean120, Reg 2600-2607: individual provincial allocation
+    S256_1/AttributeTrading.lean  256.1: deemed acquisition of control
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not
