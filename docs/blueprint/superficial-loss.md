@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 315 statements:** 296 proven, 16 encoded, 3 not formalized.
+**Status of the 316 statements:** 297 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -315,16 +315,17 @@ graph TD
   n302["R273 · Investments in non-resident commercial trusts"]:::proven
   n303["R274 · Transferee liability for a transferor's tax"]:::proven
   n304["R275 · Repaying the wage subsidy for executive pay and dividends"]:::proven
-  n305["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n306["R87 · The student loan interest credit"]:::proven
-  n307["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n308["R35 · An individual's year, to taxable income and tax"]:::proven
-  n309["R48 · The minimum tax"]:::proven
-  n310["R11 · The principal residence exemption"]:::proven
-  n311["R2 · Cost of the substituted property"]:::proven
-  n312["N1 · Inputs decided by other provisions"]:::notFormalized
-  n313["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n314["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n305["R276 · The tax on life insurers' investment income"]:::proven
+  n306["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n307["R87 · The student loan interest credit"]:::proven
+  n308["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n309["R35 · An individual's year, to taxable income and tax"]:::proven
+  n310["R48 · The minimum tax"]:::proven
+  n311["R11 · The principal residence exemption"]:::proven
+  n312["R2 · Cost of the substituted property"]:::proven
+  n313["N1 · Inputs decided by other provisions"]:::notFormalized
+  n314["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n315["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -635,59 +636,62 @@ graph TD
   n302 --> n303
   n296 --> n304
   n303 --> n304
-  n44 --> n305
-  n45 --> n305
-  n57 --> n305
-  n60 --> n305
-  n77 --> n305
-  n78 --> n305
-  n80 --> n305
-  n101 --> n305
-  n102 --> n305
-  n103 --> n305
-  n44 --> n308
-  n45 --> n308
-  n53 --> n308
-  n55 --> n308
-  n56 --> n308
-  n58 --> n308
-  n73 --> n308
-  n74 --> n308
-  n75 --> n308
-  n76 --> n308
-  n81 --> n308
-  n82 --> n308
-  n83 --> n308
-  n84 --> n308
-  n85 --> n308
-  n87 --> n308
-  n88 --> n308
-  n89 --> n308
-  n90 --> n308
-  n91 --> n308
-  n92 --> n308
-  n93 --> n308
-  n94 --> n308
-  n97 --> n308
-  n100 --> n308
-  n306 --> n308
-  n307 --> n308
+  n278 --> n305
+  n282 --> n305
+  n304 --> n305
+  n44 --> n306
+  n45 --> n306
+  n57 --> n306
+  n60 --> n306
+  n77 --> n306
+  n78 --> n306
+  n80 --> n306
+  n101 --> n306
+  n102 --> n306
+  n103 --> n306
+  n44 --> n309
+  n45 --> n309
+  n53 --> n309
+  n55 --> n309
+  n56 --> n309
+  n58 --> n309
+  n73 --> n309
+  n74 --> n309
+  n75 --> n309
+  n76 --> n309
+  n81 --> n309
+  n82 --> n309
+  n83 --> n309
+  n84 --> n309
+  n85 --> n309
+  n87 --> n309
+  n88 --> n309
+  n89 --> n309
+  n90 --> n309
+  n91 --> n309
+  n92 --> n309
+  n93 --> n309
+  n94 --> n309
+  n97 --> n309
+  n100 --> n309
+  n307 --> n309
   n308 --> n309
-  n44 --> n310
-  n50 --> n310
-  n11 --> n311
-  n1 --> n312
-  n5 --> n312
-  n6 --> n312
-  n8 --> n312
-  n37 --> n312
-  n311 --> n312
-  n38 --> n312
-  n30 --> n313
-  n32 --> n314
-  n34 --> n314
-  n39 --> n314
-  n42 --> n314
+  n309 --> n310
+  n44 --> n311
+  n50 --> n311
+  n11 --> n312
+  n1 --> n313
+  n5 --> n313
+  n6 --> n313
+  n8 --> n313
+  n37 --> n313
+  n312 --> n313
+  n38 --> n313
+  n30 --> n314
+  n32 --> n315
+  n34 --> n315
+  n39 --> n315
+  n42 --> n315
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1009,16 +1013,17 @@ graph TD
   n302["R273"]:::proven
   n303["R274"]:::proven
   n304["R275"]:::proven
-  n305["R70"]:::proven
-  n306["R87"]:::proven
-  n307["R94"]:::proven
-  n308["R35"]:::proven
-  n309["R48"]:::proven
-  n310["R11"]:::proven
-  n311["R2"]:::proven
-  n312["N1"]:::notFormalized
-  n313["N2"]:::notFormalized
-  n314["N4"]:::notFormalized
+  n305["R276"]:::proven
+  n306["R70"]:::proven
+  n307["R87"]:::proven
+  n308["R94"]:::proven
+  n309["R35"]:::proven
+  n310["R48"]:::proven
+  n311["R11"]:::proven
+  n312["R2"]:::proven
+  n313["N1"]:::notFormalized
+  n314["N2"]:::notFormalized
+  n315["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1409,68 +1414,71 @@ graph TD
   n302 -.-> n303
   n296 -.-> n304
   n303 -.-> n304
-  n44 --> n305
-  n57 --> n305
-  n45 --> n305
-  n101 --> n305
-  n102 --> n305
-  n103 --> n305
-  n78 --> n305
-  n77 --> n305
-  n80 --> n305
-  n60 -.-> n305
-  n93 --> n308
-  n55 --> n308
-  n94 --> n308
-  n81 --> n308
-  n91 --> n308
-  n84 --> n308
-  n58 --> n308
-  n87 --> n308
-  n97 --> n308
-  n307 --> n308
-  n44 --> n308
-  n73 --> n308
-  n56 --> n308
-  n100 --> n308
-  n92 --> n308
-  n85 --> n308
-  n53 --> n308
-  n45 --> n308
-  n89 --> n308
-  n90 --> n308
-  n306 --> n308
-  n82 --> n308
-  n74 --> n308
-  n83 --> n308
-  n76 --> n308
-  n75 --> n308
-  n88 -.-> n308
+  n278 -.-> n305
+  n282 -.-> n305
+  n304 -.-> n305
+  n44 --> n306
+  n57 --> n306
+  n45 --> n306
+  n101 --> n306
+  n102 --> n306
+  n103 --> n306
+  n78 --> n306
+  n77 --> n306
+  n80 --> n306
+  n60 -.-> n306
+  n93 --> n309
   n55 --> n309
-  n308 --> n309
+  n94 --> n309
   n81 --> n309
   n91 --> n309
   n84 --> n309
   n58 --> n309
   n87 --> n309
+  n97 --> n309
+  n308 --> n309
+  n44 --> n309
   n73 --> n309
-  n45 --> n309
+  n56 --> n309
   n100 --> n309
-  n44 -.-> n310
-  n50 -.-> n310
-  n11 -.-> n311
-  n1 -.-> n312
-  n5 -.-> n312
-  n6 -.-> n312
-  n8 -.-> n312
-  n37 -.-> n312
-  n311 -.-> n312
-  n38 -.-> n312
-  n30 -.-> n313
-  n32 -.-> n314
-  n34 -.-> n314
-  n39 -.-> n314
-  n42 -.-> n314
+  n92 --> n309
+  n85 --> n309
+  n53 --> n309
+  n45 --> n309
+  n89 --> n309
+  n90 --> n309
+  n307 --> n309
+  n82 --> n309
+  n74 --> n309
+  n83 --> n309
+  n76 --> n309
+  n75 --> n309
+  n88 -.-> n309
+  n55 --> n310
+  n309 --> n310
+  n81 --> n310
+  n91 --> n310
+  n84 --> n310
+  n58 --> n310
+  n87 --> n310
+  n73 --> n310
+  n45 --> n310
+  n100 --> n310
+  n44 -.-> n311
+  n50 -.-> n311
+  n11 -.-> n312
+  n1 -.-> n313
+  n5 -.-> n313
+  n6 -.-> n313
+  n8 -.-> n313
+  n37 -.-> n313
+  n312 -.-> n313
+  n38 -.-> n313
+  n30 -.-> n314
+  n32 -.-> n315
+  n34 -.-> n315
+  n39 -.-> n315
+  n42 -.-> n315
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -3929,6 +3937,14 @@ A person who receives property from a spouse, a minor or a non-arm's length pers
 A listed company (or one it controls) must repay wage subsidy for the 17th to 23rd periods up to the rise in its named executive officers' pay from 2019 to 2021, and for later periods up to the further rise to 2022 (or, if greater, the taxable dividends it paid to individual shareholders), shared within the group by a filed agreement. Refunds are deemed excess refunds, the latest first, until the amount is reached. Proven: the repayments total the lesser of the refunds and the amount, nothing for a private company or without a rise in executive pay, and never more than the rise or the subsidies.
 
 **Lean:** [`Canteen.ITA.ExecutiveCompensation.Facts.b17`](../../Canteen/ITA/S125_7/ExecutiveCompensation.lean#L43), [`Canteen.ITA.ExecutiveCompensation.Facts.b24`](../../Canteen/ITA/S125_7/ExecutiveCompensation.lean#L46), [`Canteen.ITA.ExecutiveCompensation.Facts.amount17`](../../Canteen/ITA/S125_7/ExecutiveCompensation.lean#L50), [`Canteen.ITA.ExecutiveCompensation.Facts.amount24`](../../Canteen/ITA/S125_7/ExecutiveCompensation.lean#L52), [`Canteen.ITA.ExecutiveCompensation.Facts.limit24`](../../Canteen/ITA/S125_7/ExecutiveCompensation.lean#L54), [`Canteen.ITA.ExecutiveCompensation.excess`](../../Canteen/ITA/S125_7/ExecutiveCompensation.lean#L57), [`Canteen.ITA.ExecutiveCompensation.total`](../../Canteen/ITA/S125_7/ExecutiveCompensation.lean#L68), [`Canteen.ITA.ExecutiveCompensation.not_public`](../../Canteen/ITA/S125_7/ExecutiveCompensation.lean#L77), [`Canteen.ITA.ExecutiveCompensation.no_increase`](../../Canteen/ITA/S125_7/ExecutiveCompensation.lean#L81), [`Canteen.ITA.ExecutiveCompensation.amount17_le`](../../Canteen/ITA/S125_7/ExecutiveCompensation.lean#L85)
+
+### R276. The tax on life insurers' investment income
+
+**Status:** proven · **Citation:** ITA 211(1) "net interest rate", "taxable life insurance policy"; 211.1(1) to (4); 211.3 · **Uses:** R249, R253, R275
+
+A life insurer pays 15% of the investment income it is deemed to earn on behalf of holders of taxable life insurance policies: 55% of the five-year average long bond yield (65% of the excess over the guaranteed rate, at least 4%, for benefits guaranteed in 1988) times the average policy reserves, plus the bond yield times the average Reg. 1401(1)(c.1) amounts, less the accrued income already taxed to policyholders, with losses carried forward 20 years and short years prorated, paid in monthly instalments. Proven: the guaranteed-benefit rate at most 65% of the yield above 4%, the ordinary rate 55%, the phase-in at most 50%, a full year unprorated, no tax in a loss year, and each instalment within a twelfth of last year's annualized tax.
+
+**Lean:** [`Canteen.ITA.LifeInvestmentIncome.netInterestRate`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L33), [`Canteen.ITA.LifeInvestmentIncome.phaseIn`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L58), [`Canteen.ITA.LifeInvestmentIncome.Year.prorate`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L69), [`Canteen.ITA.LifeInvestmentIncome.Year.a`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L71), [`Canteen.ITA.LifeInvestmentIncome.Year.d`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L75), [`Canteen.ITA.LifeInvestmentIncome.Year.c`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L80), [`Canteen.ITA.LifeInvestmentIncome.Year.income`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L83), [`Canteen.ITA.LifeInvestmentIncome.run`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L86), [`Canteen.ITA.LifeInvestmentIncome.annualized`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L101), [`Canteen.ITA.LifeInvestmentIncome.instalment`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L104), [`Canteen.ITA.LifeInvestmentIncome.guaranteed_le`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L109), [`Canteen.ITA.LifeInvestmentIncome.ordinary`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L113), [`Canteen.ITA.LifeInvestmentIncome.phaseIn_le`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L116), [`Canteen.ITA.LifeInvestmentIncome.full_year`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L118), [`Canteen.ITA.LifeInvestmentIncome.loss_year`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L121), [`Canteen.ITA.LifeInvestmentIncome.instalment_le`](../../Canteen/ITA/S211/LifeInvestmentIncome.lean#L125)
 
 ### R70. A corporation's year, to taxable income and tax
 

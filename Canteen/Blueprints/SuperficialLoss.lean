@@ -274,6 +274,7 @@ import Canteen.ITA.S144_1.EmployeeHealthTrusts
 import Canteen.ITA.S94_2.CommercialTrusts
 import Canteen.ITA.S160.TransfereeLiability
 import Canteen.ITA.S125_7.ExecutiveCompensation
+import Canteen.ITA.S211.LifeInvestmentIncome
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3480,6 +3481,23 @@ def blueprint : Blueprint where
             ``ExecutiveCompensation.total, ``ExecutiveCompensation.not_public,
             ``ExecutiveCompensation.no_increase, ``ExecutiveCompensation.amount17_le],
           uses := ["R267", "R274"] },
+        { id := "R276", kind := .law, title := "The tax on life insurers' investment income", citation := "ITA 211(1) \"net interest rate\", \"taxable life insurance policy\"; 211.1(1) to (4); 211.3"
+          statement := "A life insurer pays 15% of the investment income it is deemed to earn on behalf of holders of taxable " ++
+            "life insurance policies: 55% of the five-year average long bond yield (65% of the excess over the " ++
+            "guaranteed rate, at least 4%, for benefits guaranteed in 1988) times the average policy reserves, plus " ++
+            "the bond yield times the average Reg. 1401(1)(c.1) amounts, less the accrued income already taxed to " ++
+            "policyholders, with losses carried forward 20 years and short years prorated, paid in monthly " ++
+            "instalments. Proven: the guaranteed-benefit rate at most 65% of the yield above 4%, the ordinary rate " ++
+            "55%, the phase-in at most 50%, a full year unprorated, no tax in a loss year, and each instalment within " ++
+            "a twelfth of last year's annualized tax."
+          lean := [``LifeInvestmentIncome.netInterestRate, ``LifeInvestmentIncome.phaseIn,
+            ``LifeInvestmentIncome.Year.prorate, ``LifeInvestmentIncome.Year.a, ``LifeInvestmentIncome.Year.d,
+            ``LifeInvestmentIncome.Year.c, ``LifeInvestmentIncome.Year.income, ``LifeInvestmentIncome.run,
+            ``LifeInvestmentIncome.annualized, ``LifeInvestmentIncome.instalment,
+            ``LifeInvestmentIncome.guaranteed_le, ``LifeInvestmentIncome.ordinary,
+            ``LifeInvestmentIncome.phaseIn_le, ``LifeInvestmentIncome.full_year,
+            ``LifeInvestmentIncome.loss_year, ``LifeInvestmentIncome.instalment_le],
+          uses := ["R249", "R253", "R275"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

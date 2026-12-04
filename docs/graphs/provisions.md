@@ -289,8 +289,9 @@ flowchart BT
   v280["94.2 commercial trusts"]:::prov
   v281["160 transferee liability"]:::prov
   v282["125.7(14) executive pay repayment"]:::prov
-  v283["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v284["50(2) bad personal-use debts"]:::prov
+  v283["211.1 life investment income tax"]:::prov
+  v284["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v285["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -415,13 +416,13 @@ flowchart BT
   v144 --> v268
   v274 --> v275
   v274 --> v276
-  v19 --> v283
-  v20 --> v283
-  v32 --> v283
-  v80 --> v283
-  v71 --> v283
-  v81 --> v283
-  v73 --> v283
-  v35 --> v283
+  v19 --> v284
+  v20 --> v284
+  v32 --> v284
+  v80 --> v284
+  v71 --> v284
+  v81 --> v284
+  v73 --> v284
+  v35 --> v284
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
