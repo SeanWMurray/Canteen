@@ -357,6 +357,7 @@ Canteen/
     S110_6/QsbcRules.lean         110.6(14)-(16): qualified small business corporation share rules
     S66/SuccessorRules.lean       66.7(1)-(2.3), (6)-(18): successor resource rules
     S93/PartnershipAffiliates.lean93(1.1)-(7), 93.1: foreign affiliate shares through partnerships
+    S95/AffiliateStatus.lean      95(1), (2)(m), (2.01)-(13): foreign affiliate status
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

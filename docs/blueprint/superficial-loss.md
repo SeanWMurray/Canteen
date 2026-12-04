@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 331 statements:** 312 proven, 16 encoded, 3 not formalized.
+**Status of the 332 statements:** 313 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -331,16 +331,17 @@ graph TD
   n318["R289 · Qualified small business corporation shares: holding, relatedness and valuation rules"]:::proven
   n319["R290 · Successor resource rules: foreign and pre-1972 pools, conditions, original and predecessor owners"]:::proven
   n320["R291 · Foreign affiliate shares through partnerships: elections, stop-loss variants, exchanges, late elections"]:::proven
-  n321["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n322["R87 · The student loan interest credit"]:::proven
-  n323["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n324["R35 · An individual's year, to taxable income and tax"]:::proven
-  n325["R48 · The minimum tax"]:::proven
-  n326["R11 · The principal residence exemption"]:::proven
-  n327["R2 · Cost of the substituted property"]:::proven
-  n328["N1 · Inputs decided by other provisions"]:::notFormalized
-  n329["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n330["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n321["R292 · Foreign affiliate status: equity percentages, controlled foreign affiliates, qualifying interests, tracking interests"]:::proven
+  n322["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n323["R87 · The student loan interest credit"]:::proven
+  n324["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n325["R35 · An individual's year, to taxable income and tax"]:::proven
+  n326["R48 · The minimum tax"]:::proven
+  n327["R11 · The principal residence exemption"]:::proven
+  n328["R2 · Cost of the substituted property"]:::proven
+  n329["N1 · Inputs decided by other provisions"]:::notFormalized
+  n330["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n331["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -688,59 +689,62 @@ graph TD
   n318 --> n319
   n210 --> n320
   n319 --> n320
-  n44 --> n321
-  n45 --> n321
-  n57 --> n321
-  n60 --> n321
-  n77 --> n321
-  n78 --> n321
-  n80 --> n321
-  n101 --> n321
-  n102 --> n321
-  n103 --> n321
-  n44 --> n324
-  n45 --> n324
-  n53 --> n324
-  n55 --> n324
-  n56 --> n324
-  n58 --> n324
-  n73 --> n324
-  n74 --> n324
-  n75 --> n324
-  n76 --> n324
-  n81 --> n324
-  n82 --> n324
-  n83 --> n324
-  n84 --> n324
-  n85 --> n324
-  n87 --> n324
-  n88 --> n324
-  n89 --> n324
-  n90 --> n324
-  n91 --> n324
-  n92 --> n324
-  n93 --> n324
-  n94 --> n324
-  n97 --> n324
-  n100 --> n324
-  n322 --> n324
-  n323 --> n324
+  n202 --> n321
+  n259 --> n321
+  n320 --> n321
+  n44 --> n322
+  n45 --> n322
+  n57 --> n322
+  n60 --> n322
+  n77 --> n322
+  n78 --> n322
+  n80 --> n322
+  n101 --> n322
+  n102 --> n322
+  n103 --> n322
+  n44 --> n325
+  n45 --> n325
+  n53 --> n325
+  n55 --> n325
+  n56 --> n325
+  n58 --> n325
+  n73 --> n325
+  n74 --> n325
+  n75 --> n325
+  n76 --> n325
+  n81 --> n325
+  n82 --> n325
+  n83 --> n325
+  n84 --> n325
+  n85 --> n325
+  n87 --> n325
+  n88 --> n325
+  n89 --> n325
+  n90 --> n325
+  n91 --> n325
+  n92 --> n325
+  n93 --> n325
+  n94 --> n325
+  n97 --> n325
+  n100 --> n325
+  n323 --> n325
   n324 --> n325
-  n44 --> n326
-  n50 --> n326
-  n11 --> n327
-  n1 --> n328
-  n5 --> n328
-  n6 --> n328
-  n8 --> n328
-  n37 --> n328
-  n327 --> n328
-  n38 --> n328
-  n30 --> n329
-  n32 --> n330
-  n34 --> n330
-  n39 --> n330
-  n42 --> n330
+  n325 --> n326
+  n44 --> n327
+  n50 --> n327
+  n11 --> n328
+  n1 --> n329
+  n5 --> n329
+  n6 --> n329
+  n8 --> n329
+  n37 --> n329
+  n328 --> n329
+  n38 --> n329
+  n30 --> n330
+  n32 --> n331
+  n34 --> n331
+  n39 --> n331
+  n42 --> n331
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1078,16 +1082,17 @@ graph TD
   n318["R289"]:::proven
   n319["R290"]:::proven
   n320["R291"]:::proven
-  n321["R70"]:::proven
-  n322["R87"]:::proven
-  n323["R94"]:::proven
-  n324["R35"]:::proven
-  n325["R48"]:::proven
-  n326["R11"]:::proven
-  n327["R2"]:::proven
-  n328["N1"]:::notFormalized
-  n329["N2"]:::notFormalized
-  n330["N4"]:::notFormalized
+  n321["R292"]:::proven
+  n322["R70"]:::proven
+  n323["R87"]:::proven
+  n324["R94"]:::proven
+  n325["R35"]:::proven
+  n326["R48"]:::proven
+  n327["R11"]:::proven
+  n328["R2"]:::proven
+  n329["N1"]:::notFormalized
+  n330["N2"]:::notFormalized
+  n331["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1515,68 +1520,71 @@ graph TD
   n318 -.-> n319
   n210 -.-> n320
   n319 -.-> n320
-  n44 --> n321
-  n57 --> n321
-  n45 --> n321
-  n101 --> n321
-  n102 --> n321
-  n103 --> n321
-  n78 --> n321
-  n77 --> n321
-  n80 --> n321
-  n60 -.-> n321
-  n93 --> n324
-  n55 --> n324
-  n94 --> n324
-  n81 --> n324
-  n91 --> n324
-  n84 --> n324
-  n58 --> n324
-  n87 --> n324
-  n97 --> n324
-  n323 --> n324
-  n44 --> n324
-  n73 --> n324
-  n56 --> n324
-  n100 --> n324
-  n92 --> n324
-  n85 --> n324
-  n53 --> n324
-  n45 --> n324
-  n89 --> n324
-  n90 --> n324
-  n322 --> n324
-  n82 --> n324
-  n74 --> n324
-  n83 --> n324
-  n76 --> n324
-  n75 --> n324
-  n88 -.-> n324
+  n202 -.-> n321
+  n259 -.-> n321
+  n320 -.-> n321
+  n44 --> n322
+  n57 --> n322
+  n45 --> n322
+  n101 --> n322
+  n102 --> n322
+  n103 --> n322
+  n78 --> n322
+  n77 --> n322
+  n80 --> n322
+  n60 -.-> n322
+  n93 --> n325
   n55 --> n325
-  n324 --> n325
+  n94 --> n325
   n81 --> n325
   n91 --> n325
   n84 --> n325
   n58 --> n325
   n87 --> n325
+  n97 --> n325
+  n324 --> n325
+  n44 --> n325
   n73 --> n325
-  n45 --> n325
+  n56 --> n325
   n100 --> n325
-  n44 -.-> n326
-  n50 -.-> n326
-  n11 -.-> n327
-  n1 -.-> n328
-  n5 -.-> n328
-  n6 -.-> n328
-  n8 -.-> n328
-  n37 -.-> n328
-  n327 -.-> n328
-  n38 -.-> n328
-  n30 -.-> n329
-  n32 -.-> n330
-  n34 -.-> n330
-  n39 -.-> n330
-  n42 -.-> n330
+  n92 --> n325
+  n85 --> n325
+  n53 --> n325
+  n45 --> n325
+  n89 --> n325
+  n90 --> n325
+  n323 --> n325
+  n82 --> n325
+  n74 --> n325
+  n83 --> n325
+  n76 --> n325
+  n75 --> n325
+  n88 -.-> n325
+  n55 --> n326
+  n325 --> n326
+  n81 --> n326
+  n91 --> n326
+  n84 --> n326
+  n58 --> n326
+  n87 --> n326
+  n73 --> n326
+  n45 --> n326
+  n100 --> n326
+  n44 -.-> n327
+  n50 -.-> n327
+  n11 -.-> n328
+  n1 -.-> n329
+  n5 -.-> n329
+  n6 -.-> n329
+  n8 -.-> n329
+  n37 -.-> n329
+  n328 -.-> n329
+  n38 -.-> n329
+  n30 -.-> n330
+  n32 -.-> n331
+  n34 -.-> n331
+  n39 -.-> n331
+  n42 -.-> n331
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4163,6 +4171,14 @@ A successor deducts an original owner's pre-1972 pool, foreign exploration and d
 Elections under 93(1) are deemed made at the prescribed amount on an affiliate's gain or a 90(3) deemed gain; a member of a partnership disposing of affiliate shares may designate up to its share of the partnership's taxable gain, twice which is a dividend, its own taxable gain reduced by it. The stop-loss applies to allowable capital losses on a partnership's disposition of the shares, to losses on interests in partnerships holding them, and to a partnership's disposition of such interests, with dividends and hedge gains halved for allowable capital losses and earlier reductions converted between the measures; hedges that were themselves hedged do not count. Share-for-share exchanges among affiliates deny the loss and bump the new shares' cost by class value per share. Late elections carry a penalty of the lesser of 1/4% a month and $100 a month up to $8,000. Partnership members own and receive by the value of their interests, through tiers; a partnership of affiliates is a non-resident corporation; a related partnership shares a member's affiliates. Proven: the designation within the cap, the gain only reduced, the loss within itself when the currency part is, no hedge relief without a currency part, a conversion round trip never growing, specified gains excluded, the $8,000 cap, and value shares within the whole.
 
 **Lean:** [`Canteen.ITA.PartnershipAffiliates.deemedElection`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L50), [`Canteen.ITA.PartnershipAffiliates.PartnershipSale`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L53), [`Canteen.ITA.PartnershipAffiliates.PartnershipSale.disposed`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L70), [`Canteen.ITA.PartnershipAffiliates.PartnershipSale.cap`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L72), [`Canteen.ITA.PartnershipAffiliates.PartnershipSale.amount`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L76), [`Canteen.ITA.PartnershipAffiliates.PartnershipSale.dividend`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L79), [`Canteen.ITA.PartnershipAffiliates.PartnershipSale.gainAfter`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L82), [`Canteen.ITA.PartnershipAffiliates.Route`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L87), [`Canteen.ITA.PartnershipAffiliates.Route.halved`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L99), [`Canteen.ITA.PartnershipAffiliates.Prior`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L103), [`Canteen.ITA.PartnershipAffiliates.convert`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L109), [`Canteen.ITA.PartnershipAffiliates.Hedge`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L117), [`Canteen.ITA.PartnershipAffiliates.Hedge.counts`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L131), [`Canteen.ITA.PartnershipAffiliates.hedgeTotal`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L133), [`Canteen.ITA.PartnershipAffiliates.Loss`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L135), [`Canteen.ITA.PartnershipAffiliates.Loss.b`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L149), [`Canteen.ITA.PartnershipAffiliates.Loss.c`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L150), [`Canteen.ITA.PartnershipAffiliates.Loss.formula`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L151), [`Canteen.ITA.PartnershipAffiliates.Loss.hedgeAmount`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L152), [`Canteen.ITA.PartnershipAffiliates.Loss.reduced`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L155), [`Canteen.ITA.PartnershipAffiliates.Loss.reduction`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L158), [`Canteen.ITA.PartnershipAffiliates.exemptBetweenAffiliates`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L161), [`Canteen.ITA.PartnershipAffiliates.exchangeApplies`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L166), [`Canteen.ITA.PartnershipAffiliates.bump`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L171), [`Canteen.ITA.PartnershipAffiliates.lateValid`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L178), [`Canteen.ITA.PartnershipAffiliates.penalty`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L181), [`Canteen.ITA.PartnershipAffiliates.penaltyOwing`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L185), [`Canteen.ITA.PartnershipAffiliates.byValue`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L190), [`Canteen.ITA.PartnershipAffiliates.perShare`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L193), [`Canteen.ITA.PartnershipAffiliates.indirect`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L196), [`Canteen.ITA.PartnershipAffiliates.deemedCorporation`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L201), [`Canteen.ITA.PartnershipAffiliates.deemedResident`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L204), [`Canteen.ITA.PartnershipAffiliates.assumedShares`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L207), [`Canteen.ITA.PartnershipAffiliates.sharesAffiliates`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L209), [`Canteen.ITA.PartnershipAffiliates.amount_le_cap`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L213), [`Canteen.ITA.PartnershipAffiliates.gainAfter_le`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L217), [`Canteen.ITA.PartnershipAffiliates.reduced_no_currency`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L219), [`Canteen.ITA.PartnershipAffiliates.reduced_le`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L222), [`Canteen.ITA.PartnershipAffiliates.convert_round`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L229), [`Canteen.ITA.PartnershipAffiliates.specified_excluded`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L232), [`Canteen.ITA.PartnershipAffiliates.penalty_cap`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L235), [`Canteen.ITA.PartnershipAffiliates.byValue_le`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L238), [`Canteen.ITA.PartnershipAffiliates.indirect_nil`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L244), [`Canteen.ITA.PartnershipAffiliates.explain`](../../Canteen/ITA/S93/PartnershipAffiliates.lean#L246)
+
+### R292. Foreign affiliate status: equity percentages, controlled foreign affiliates, qualifying interests, tracking interests
+
+**Status:** proven · **Citation:** ITA 95(1) "controlled foreign affiliate", "foreign affiliate"; 95(2)(m), (2.01)-(2.21), (4)-(7), (9)-(13) · **Uses:** R173, R230, R291
+
+Equity percentages run through chains of corporations (the largest class proportion at each tier, multiplied down). A foreign affiliate is a non-resident corporation with a 1% equity percentage and 10% with related persons (not counting paths through them). A controlled foreign affiliate is controlled by the taxpayer, or would be with the shares of non-arm's length persons, any set of up to four other Canadian-resident shareholders and persons not at arm's length with them, looking through corporations, partnerships and fixed trusts by value and discretionary trusts in full. A qualifying interest is 10% of votes and value. Status gained or lost in a year by a share trade holds all year if held at either end. Foreign income bonds are shares unless deductible abroad; rights and trades to relate corporations or avoid tax are ignored or treated as exercised; stock dividends are nil; eligible controlled foreign affiliates may elect relevant cost base up to value; tracking interests make separate businesses, separate corporations or controlled foreign affiliates where avoiding FAPI is a purpose. Proven: direct within equity percentage, a foreign affiliate at least 1%, none of a non-resident-owned investment corporation, control by the taxpayer alone sufficing, look-through within the shares held, the relevant cost base at least the surplus-neutral value, and the tracking rules exclusive.
+
+**Lean:** [`Canteen.ITA.AffiliateStatus.ppm`](../../Canteen/ITA/S95/AffiliateStatus.lean#L49), [`Canteen.ITA.AffiliateStatus.directEquity`](../../Canteen/ITA/S95/AffiliateStatus.lean#L52), [`Canteen.ITA.AffiliateStatus.World`](../../Canteen/ITA/S95/AffiliateStatus.lean#L56), [`Canteen.ITA.AffiliateStatus.World.equityVia`](../../Canteen/ITA/S95/AffiliateStatus.lean#L61), [`Canteen.ITA.AffiliateStatus.World.equity`](../../Canteen/ITA/S95/AffiliateStatus.lean#L68), [`Canteen.ITA.AffiliateStatus.foreignAffiliate`](../../Canteen/ITA/S95/AffiliateStatus.lean#L70), [`Canteen.ITA.AffiliateStatus.qualifyingInterest`](../../Canteen/ITA/S95/AffiliateStatus.lean#L77), [`Canteen.ITA.AffiliateStatus.throughPartnership`](../../Canteen/ITA/S95/AffiliateStatus.lean#L81), [`Canteen.ITA.AffiliateStatus.Holder`](../../Canteen/ITA/S95/AffiliateStatus.lean#L86), [`Canteen.ITA.AffiliateStatus.lookThrough`](../../Canteen/ITA/S95/AffiliateStatus.lean#L94), [`Canteen.ITA.AffiliateStatus.Shareholder`](../../Canteen/ITA/S95/AffiliateStatus.lean#L101), [`Canteen.ITA.AffiliateStatus.subsets`](../../Canteen/ITA/S95/AffiliateStatus.lean#L113), [`Canteen.ITA.AffiliateStatus.votesOf`](../../Canteen/ITA/S95/AffiliateStatus.lean#L118), [`Canteen.ITA.AffiliateStatus.countedVotes`](../../Canteen/ITA/S95/AffiliateStatus.lean#L120), [`Canteen.ITA.AffiliateStatus.candidates`](../../Canteen/ITA/S95/AffiliateStatus.lean#L126), [`Canteen.ITA.AffiliateStatus.controlled`](../../Canteen/ITA/S95/AffiliateStatus.lean#L130), [`Canteen.ITA.AffiliateStatus.deemedThroughout`](../../Canteen/ITA/S95/AffiliateStatus.lean#L137), [`Canteen.ITA.AffiliateStatus.countedIncome`](../../Canteen/ITA/S95/AffiliateStatus.lean#L140), [`Canteen.ITA.AffiliateStatus.incomeBondIsShare`](../../Canteen/ITA/S95/AffiliateStatus.lean#L145), [`Canteen.ITA.AffiliateStatus.relatedFor95_2a`](../../Canteen/ITA/S95/AffiliateStatus.lean#L148), [`Canteen.ITA.AffiliateStatus.deemedOwned`](../../Canteen/ITA/S95/AffiliateStatus.lean#L151), [`Canteen.ITA.AffiliateStatus.afterTrade`](../../Canteen/ITA/S95/AffiliateStatus.lean#L155), [`Canteen.ITA.AffiliateStatus.stockDividend`](../../Canteen/ITA/S95/AffiliateStatus.lean#L158), [`Canteen.ITA.AffiliateStatus.eligibleCfa`](../../Canteen/ITA/S95/AffiliateStatus.lean#L161), [`Canteen.ITA.AffiliateStatus.relevantCostBase`](../../Canteen/ITA/S95/AffiliateStatus.lean#L165), [`Canteen.ITA.AffiliateStatus.separateBusiness`](../../Canteen/ITA/S95/AffiliateStatus.lean#L169), [`Canteen.ITA.AffiliateStatus.separateCorporation`](../../Canteen/ITA/S95/AffiliateStatus.lean#L172), [`Canteen.ITA.AffiliateStatus.trackingCfa`](../../Canteen/ITA/S95/AffiliateStatus.lean#L176), [`Canteen.ITA.AffiliateStatus.equity_zero`](../../Canteen/ITA/S95/AffiliateStatus.lean#L183), [`Canteen.ITA.AffiliateStatus.direct_le_equity`](../../Canteen/ITA/S95/AffiliateStatus.lean#L185), [`Canteen.ITA.AffiliateStatus.affiliate_one_percent`](../../Canteen/ITA/S95/AffiliateStatus.lean#L190), [`Canteen.ITA.AffiliateStatus.nroic_none`](../../Canteen/ITA/S95/AffiliateStatus.lean#L196), [`Canteen.ITA.AffiliateStatus.controlled_by_taxpayer`](../../Canteen/ITA/S95/AffiliateStatus.lean#L199), [`Canteen.ITA.AffiliateStatus.lookThrough_le`](../../Canteen/ITA/S95/AffiliateStatus.lean#L204), [`Canteen.ITA.AffiliateStatus.relevantCostBase_ge`](../../Canteen/ITA/S95/AffiliateStatus.lean#L212), [`Canteen.ITA.AffiliateStatus.not_eligible_rcb`](../../Canteen/ITA/S95/AffiliateStatus.lean#L215), [`Canteen.ITA.AffiliateStatus.tracking_exclusive`](../../Canteen/ITA/S95/AffiliateStatus.lean#L218), [`Canteen.ITA.AffiliateStatus.stock_dividend_nil`](../../Canteen/ITA/S95/AffiliateStatus.lean#L220), [`Canteen.ITA.AffiliateStatus.explain`](../../Canteen/ITA/S95/AffiliateStatus.lean#L222)
 
 ### R70. A corporation's year, to taxable income and tax
 

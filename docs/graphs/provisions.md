@@ -305,8 +305,9 @@ flowchart BT
   v296["110.6(14) QSBC rules"]:::prov
   v297["66.7 successor rules"]:::prov
   v298["93(2.11) FA partnership rules"]:::prov
-  v299["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v300["50(2) bad personal-use debts"]:::prov
+  v299["95(1) affiliate status"]:::prov
+  v300["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v301["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -435,13 +436,13 @@ flowchart BT
   v91 --> v288
   v163 --> v289
   v209 --> v294
-  v19 --> v299
-  v20 --> v299
-  v32 --> v299
-  v80 --> v299
-  v71 --> v299
-  v81 --> v299
-  v73 --> v299
-  v35 --> v299
+  v19 --> v300
+  v20 --> v300
+  v32 --> v300
+  v80 --> v300
+  v71 --> v300
+  v81 --> v300
+  v73 --> v300
+  v35 --> v300
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

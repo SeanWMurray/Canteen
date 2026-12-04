@@ -290,6 +290,7 @@ import Canteen.ITA.S18.ThinCapExtensions
 import Canteen.ITA.S110_6.QsbcRules
 import Canteen.ITA.S66.SuccessorRules
 import Canteen.ITA.S93.PartnershipAffiliates
+import Canteen.ITA.S95.AffiliateStatus
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3849,6 +3850,39 @@ def blueprint : Blueprint where
             ``PartnershipAffiliates.penalty_cap, ``PartnershipAffiliates.byValue_le,
             ``PartnershipAffiliates.indirect_nil, ``PartnershipAffiliates.explain],
           uses := ["R181", "R290"] },
+        { id := "R292", kind := .law, title := "Foreign affiliate status: equity percentages, controlled foreign affiliates, qualifying interests, tracking interests", citation := "ITA 95(1) \"controlled foreign affiliate\", \"foreign affiliate\"; 95(2)(m), (2.01)-(2.21), (4)-(7), (9)-(13)"
+          statement := "Equity percentages run through chains of corporations (the largest class proportion at each tier, " ++
+            "multiplied down). A foreign affiliate is a non-resident corporation with a 1% equity percentage and 10% " ++
+            "with related persons (not counting paths through them). A controlled foreign affiliate is controlled by " ++
+            "the taxpayer, or would be with the shares of non-arm's length persons, any set of up to four other " ++
+            "Canadian-resident shareholders and persons not at arm's length with them, looking through corporations, " ++
+            "partnerships and fixed trusts by value and discretionary trusts in full. A qualifying interest is 10% of " ++
+            "votes and value. Status gained or lost in a year by a share trade holds all year if held at either end. " ++
+            "Foreign income bonds are shares unless deductible abroad; rights and trades to relate corporations or " ++
+            "avoid tax are ignored or treated as exercised; stock dividends are nil; eligible controlled foreign " ++
+            "affiliates may elect relevant cost base up to value; tracking interests make separate businesses, " ++
+            "separate corporations or controlled foreign affiliates where avoiding FAPI is a purpose. Proven: direct " ++
+            "within equity percentage, a foreign affiliate at least 1%, none of a non-resident-owned investment " ++
+            "corporation, control by the taxpayer alone sufficing, look-through within the shares held, the relevant " ++
+            "cost base at least the surplus-neutral value, and the tracking rules exclusive."
+          lean := [``AffiliateStatus.ppm, ``AffiliateStatus.directEquity, ``AffiliateStatus.World,
+            ``AffiliateStatus.World.equityVia, ``AffiliateStatus.World.equity,
+            ``AffiliateStatus.foreignAffiliate, ``AffiliateStatus.qualifyingInterest,
+            ``AffiliateStatus.throughPartnership, ``AffiliateStatus.Holder, ``AffiliateStatus.lookThrough,
+            ``AffiliateStatus.Shareholder, ``AffiliateStatus.subsets, ``AffiliateStatus.votesOf,
+            ``AffiliateStatus.countedVotes, ``AffiliateStatus.candidates, ``AffiliateStatus.controlled,
+            ``AffiliateStatus.deemedThroughout, ``AffiliateStatus.countedIncome,
+            ``AffiliateStatus.incomeBondIsShare, ``AffiliateStatus.relatedFor95_2a,
+            ``AffiliateStatus.deemedOwned, ``AffiliateStatus.afterTrade, ``AffiliateStatus.stockDividend,
+            ``AffiliateStatus.eligibleCfa, ``AffiliateStatus.relevantCostBase,
+            ``AffiliateStatus.separateBusiness, ``AffiliateStatus.separateCorporation,
+            ``AffiliateStatus.trackingCfa, ``AffiliateStatus.equity_zero, ``AffiliateStatus.direct_le_equity,
+            ``AffiliateStatus.affiliate_one_percent, ``AffiliateStatus.nroic_none,
+            ``AffiliateStatus.controlled_by_taxpayer, ``AffiliateStatus.lookThrough_le,
+            ``AffiliateStatus.relevantCostBase_ge, ``AffiliateStatus.not_eligible_rcb,
+            ``AffiliateStatus.tracking_exclusive, ``AffiliateStatus.stock_dividend_nil,
+            ``AffiliateStatus.explain],
+          uses := ["R173", "R230", "R291"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
