@@ -288,6 +288,7 @@ import Canteen.ITA.S127_46.LabourRequirements
 import Canteen.ITA.S127_44.CcusRecovery
 import Canteen.ITA.S18.ThinCapExtensions
 import Canteen.ITA.S110_6.QsbcRules
+import Canteen.ITA.S66.SuccessorRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3778,6 +3779,39 @@ def blueprint : Blueprint where
             ``QsbcRules.fresh_cash, ``QsbcRules.policy_before, ``QsbcRules.connected_nil,
             ``QsbcRules.explain],
           uses := ["R160", "R288"] },
+        { id := "R290", kind := .law, title := "Successor resource rules: foreign and pre-1972 pools, conditions, original and predecessor owners", citation := "ITA 66.7(1)-(2.3), (6)-(9), (10.1), (11)-(18)"
+          statement := "A successor deducts an original owner's pre-1972 pool, foreign exploration and development expenses, and " ++
+            "30% of its cumulative foreign resource expense for a country, each against income from the acquired " ++
+            "property (plus, for foreign pools, Canadian production income designated up to 10% of the pool), nil in " ++
+            "the year of a non-arm's length acquisition for the country pool, sourced to countries reasonably. The " ++
+            "rules apply only where all or substantially all the resource properties were acquired or an election was " ++
+            "filed, never on a vertical amalgamation or winding-up. A development expense that would become " ++
+            "exploration expense moves between the owner's pools; on an amalgamation, a partnership share of resource " ++
+            "properties passes, its income limited to the wind-up share; acquisitions to avoid the limits are " ++
+            "ignored. An original owner disposing of all its properties loses its pools, the year's claim deemed " ++
+            "taken from them up to the specified amount; predecessors are deemed never to have acquired the " ++
+            "properties (except for the year's deduction where allowed); an acquisition outside the rules breaks the " ++
+            "chain; pre-June 6, 1987 dispositions bar later deductions. Proven: each deduction within its pool, the " ++
+            "pre-1972 deduction within income, nil on a non-arm's length acquisition, the designation within 10%, " ++
+            "vertical amalgamations excluded, reclassification preserving the total, amalgamated income within the " ++
+            "actual share, the deemed claims within the specified amount, no predecessor exception for foreign " ++
+            "exploration and development expenses, and a break resetting the chain."
+          lean := [``SuccessorRules.Cede, ``SuccessorRules.Cede.paraB, ``SuccessorRules.Cede.deduction,
+            ``SuccessorRules.Foreign, ``SuccessorRules.Foreign.fedeA, ``SuccessorRules.Foreign.freA,
+            ``SuccessorRules.Foreign.designatedPart, ``SuccessorRules.Foreign.fedeB,
+            ``SuccessorRules.Foreign.freB, ``SuccessorRules.Foreign.fede, ``SuccessorRules.Foreign.fre,
+            ``SuccessorRules.sourced, ``SuccessorRules.Acquisition, ``SuccessorRules.Acquisition.applies,
+            ``SuccessorRules.reclassify, ``SuccessorRules.portion, ``SuccessorRules.amalgamatedIncome,
+            ``SuccessorRules.deemedNotAcquired, ``SuccessorRules.ownerPool, ``SuccessorRules.specified,
+            ``SuccessorRules.deemedClaimed, ``SuccessorRules.successorBase, ``SuccessorRules.Kind,
+            ``SuccessorRules.predecessorKeeps, ``SuccessorRules.recognized, ``SuccessorRules.barred,
+            ``SuccessorRules.cede_le_remaining, ``SuccessorRules.cede_le_income,
+            ``SuccessorRules.fede_le_pool, ``SuccessorRules.fre_le_pool, ``SuccessorRules.fre_non_arms_length,
+            ``SuccessorRules.designated_le, ``SuccessorRules.vertical_excluded,
+            ``SuccessorRules.reclassify_total, ``SuccessorRules.amalgamated_le,
+            ``SuccessorRules.deemedClaimed_le, ``SuccessorRules.fede_predecessor,
+            ``SuccessorRules.recognized_le, ``SuccessorRules.break_resets, ``SuccessorRules.explain],
+          uses := ["R208", "R289"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
