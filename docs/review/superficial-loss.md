@@ -950,7 +950,7 @@ It cannot prove that the definitions match the Act. That is what this review is 
 
 354. **Back-to-back arrangements (212(3.1) to (3.94)).** The (3.1)(c) and (3.6) linkage tests and the (3.9)(b) non-arm's-length or main-purpose test are facts or judgment calls; amounts owed to and by each funder and the immediate funder's arrangements are given at each sampled time of the period (C and D averaging the samples), and Part XIII rates are whole percentages. (3.81), (3.92), (3.93) and the definitions' tracing through chains of funders are not modelled: the caller identifies the relevant and ultimate funders and licensors.
 
-355. **Stapled securities (18.3, 12.6).** The required-transfer or single-symbol link, listing (directly or through a receipt under (2)), entity types (from 122.1(1)), equity values and holdings are given; the right-to-control limb of \"security\", the transition periods (all ended by 2016) and 12.6(4)'s interest are not modelled, and the 12.6(2) history is given as the amounts deducted since destapling, each marked as one (3) would have denied.
+355. **Stapled securities (18.3, 12.6).** The required-transfer or single-symbol link, listing (directly or through a receipt under (2)), entity types (from 122.1(1)), equity values and holdings are given; the right-to-control limb of "security", the transition periods (all ended by 2016) and 12.6(4)'s interest are not modelled, and the 12.6(2) history is given as the amounts deducted since destapling, each marked as one (3) would have denied.
 
 ## Reviewer checklist
 
