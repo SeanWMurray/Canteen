@@ -327,6 +327,7 @@ import Canteen.ITA.S127.ResearchTransfers
 import Canteen.ITA.S18.HybridExtensions
 import Canteen.ITA.S18.EifelRules
 import Canteen.ITA.S96.PartnershipRules
+import Canteen.ITA.S37.ResearchRules
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -699,3 +700,4 @@ import Canteen.Tests.ResearchTransfers
 import Canteen.Tests.HybridExtensions
 import Canteen.Tests.EifelRules
 import Canteen.Tests.PartnershipRules
+import Canteen.Tests.ResearchRules

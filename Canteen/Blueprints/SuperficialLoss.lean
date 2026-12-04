@@ -298,6 +298,7 @@ import Canteen.ITA.S127.ResearchTransfers
 import Canteen.ITA.S18.HybridExtensions
 import Canteen.ITA.S18.EifelRules
 import Canteen.ITA.S96.PartnershipRules
+import Canteen.ITA.S37.ResearchRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4086,6 +4087,26 @@ def blueprint : Blueprint where
             ``PartnershipRules.penalty_cap, ``PartnershipRules.reset_le, ``PartnershipRules.avoidance_ignored,
             ``PartnershipRules.explain],
           uses := ["R101", "R298"] },
+        { id := "R300", kind := .law, title := "SR&ED: related businesses, availability for use, foreign salary, foreign SR&ED, filing, non-arm's length work", citation := "ITA 37(1.1)-(7), (10)-(13)"
+          statement := "SR&ED for a related, actively engaged corporation's business is related to the taxpayer's; capital " ++
+            "expenditures are made when the property is available for use; SR&ED in Canada's exclusive economic zone " ++
+            "in a Canadian business is in Canada; Canadian-resident employees' salary for supporting SR&ED abroad " ++
+            "counts as Canadian up to 10% of the Canadian SR&ED salary. Other current foreign SR&ED, and payments to " ++
+            "approved institutions with rights to the results, are deductible against business income. Rights bought " ++
+            "are not deductible, gifts deductible here get no charitable relief, capital claims are capital cost " ++
+            "allowance on a separate class, and expenditures need a prescribed form with claim-preparer information " ++
+            "within 12 months after the filing-due date or they are not SR&ED. Work for a non-arm's length person " ++
+            "that would be SR&ED for it is SR&ED. Proven: the foreign salary within 10% of the Canadian salary, " ++
+            "capital expenditures never made before availability, late forms claiming nothing, purchased rights not " ++
+            "deductible, and the economic zone needing a Canadian business."
+          lean := [``ResearchRules.relatedToBusiness, ``ResearchRules.madeOn, ``ResearchRules.Place,
+            ``ResearchRules.inCanada, ``ResearchRules.ForeignSalary, ``ResearchRules.ForeignSalary.qualifies,
+            ``ResearchRules.deemedCanadian, ``ResearchRules.foreignDeduction, ``ResearchRules.deductible,
+            ``ResearchRules.giftClaim, ``ResearchRules.formTimely, ``ResearchRules.claimable,
+            ``ResearchRules.isResearch, ``ResearchRules.deemed_le_tenth, ``ResearchRules.not_before_available,
+            ``ResearchRules.late_form_nil, ``ResearchRules.rights_nil, ``ResearchRules.zone_needs_business,
+            ``ResearchRules.explain],
+          uses := ["R166", "R233", "R296"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
