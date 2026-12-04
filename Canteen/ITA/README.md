@@ -269,6 +269,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S122_1/SiftEntities.lean`: 122.1, 104(16), 122(1)(b), 197 and 96(1.11), SIFT trusts and partnerships
 - `S20_3/WeakCurrencyDebt.lean`: 20.3, weak currency debt
 - `S144_1/EmployeeHealthTrusts.lean`: 144.1, employee life and health trusts
+- `S94_2/CommercialTrusts.lean`: 94.2, investments in non-resident commercial trusts
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

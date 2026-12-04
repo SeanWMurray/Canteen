@@ -271,6 +271,7 @@ import Canteen.ITA.S125_7.RecoveryHiring
 import Canteen.ITA.S122_1.SiftEntities
 import Canteen.ITA.S20_3.WeakCurrencyDebt
 import Canteen.ITA.S144_1.EmployeeHealthTrusts
+import Canteen.ITA.S94_2.CommercialTrusts
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3429,6 +3430,21 @@ def blueprint : Blueprint where
             ``EmployeeHealthTrusts.deduction_le_benefits, ``EmployeeHealthTrusts.total_le,
             ``EmployeeHealthTrusts.keyCap_full],
           uses := ["R244", "R271"] },
+        { id := "R273", kind := .law, title := "Investments in non-resident commercial trusts", citation := "ITA 94.2(1) to (5)"
+          statement := "A Canadian resident beneficiary (or mutual fund, or controlled foreign affiliate) that, with non-arm's " ++
+            "length persons, holds at least 10% by value of a class of fixed interests in a foreign commercial trust, " ++
+            "or has contributed restricted property to it, is treated for the foreign affiliate rules as holding " ++
+            "shares of a controlled non-resident corporation: 100 shares for each class, held in proportion to value. " ++
+            "The trust's FAPI is reduced by the income payable to its beneficiaries before it is attributed. Proven: " ++
+            "outside the section below 10% without restricted property and for non-commercial trusts, at most 100 " ++
+            "deemed shares, the FAPI and payable income together the whole, nothing attributed when all is " ++
+            "distributed, and the inclusion within the FAPI."
+          lean := [``CommercialTrusts.FixedClass.tenPercent, ``CommercialTrusts.Facts.applies,
+            ``CommercialTrusts.Facts.controlled, ``CommercialTrusts.FixedClass.shares,
+            ``CommercialTrusts.Year.adjusted, ``CommercialTrusts.inclusion, ``CommercialTrusts.below_ten,
+            ``CommercialTrusts.noncommercial, ``CommercialTrusts.shares_le, ``CommercialTrusts.adjusted_add,
+            ``CommercialTrusts.distributed, ``CommercialTrusts.inclusion_le],
+          uses := ["R173", "R265", "R272"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

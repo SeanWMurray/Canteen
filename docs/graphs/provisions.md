@@ -286,8 +286,9 @@ flowchart BT
   v277["122.1 SIFT trusts and partnerships"]:::prov
   v278["20.3 weak currency debt"]:::prov
   v279["144.1 employee life and health trusts"]:::prov
-  v280["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v281["50(2) bad personal-use debts"]:::prov
+  v280["94.2 commercial trusts"]:::prov
+  v281["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v282["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -412,13 +413,13 @@ flowchart BT
   v144 --> v268
   v274 --> v275
   v274 --> v276
-  v19 --> v280
-  v20 --> v280
-  v32 --> v280
-  v80 --> v280
-  v71 --> v280
-  v81 --> v280
-  v73 --> v280
-  v35 --> v280
+  v19 --> v281
+  v20 --> v281
+  v32 --> v281
+  v80 --> v281
+  v71 --> v281
+  v81 --> v281
+  v73 --> v281
+  v35 --> v281
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
