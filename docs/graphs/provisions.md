@@ -322,8 +322,9 @@ flowchart BT
   v313["20(1)(l)(ii) lenders reserve"]:::prov
   v314["20(5) land mortgages"]:::prov
   v315["66(12.601) CDE as CEE"]:::prov
-  v316["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v317["50(2) bad personal-use debts"]:::prov
+  v316["66(12.1) receivables"]:::prov
+  v317["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v318["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -453,13 +454,13 @@ flowchart BT
   v163 --> v289
   v209 --> v294
   v182 --> v310
-  v19 --> v316
-  v20 --> v316
-  v32 --> v316
-  v80 --> v316
-  v71 --> v316
-  v81 --> v316
-  v73 --> v316
-  v35 --> v316
+  v19 --> v317
+  v20 --> v317
+  v32 --> v317
+  v80 --> v317
+  v71 --> v317
+  v81 --> v317
+  v73 --> v317
+  v35 --> v317
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

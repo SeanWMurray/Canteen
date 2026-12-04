@@ -307,6 +307,7 @@ import Canteen.ITA.S12.AccrualRules
 import Canteen.ITA.S20.LendingReserves
 import Canteen.ITA.S20.DeductionRules
 import Canteen.ITA.S66.FlowThroughRules
+import Canteen.ITA.S66.ResourceAdjustments
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4289,6 +4290,31 @@ def blueprint : Blueprint where
             ``FlowThroughRules.cde_le_million, ``FlowThroughRules.large_nil, ``FlowThroughRules.unrelated_out,
             ``FlowThroughRules.within_90, ``FlowThroughRules.explain],
           uses := ["R169", "R170", "R197", "R307"] },
+        { id := "R309", kind := .law, title := "Resource pool adjustments: receivables, unitizations, foreign recoveries, short years, the offset designation and partnership timing", citation := "ITA 66(12.1)-(12.5), (13), (13.1), (14.2)-(14.6), (16)-(21)"
+          statement := "Amounts receivable for property or services whose cost was primarily exploration or development expense " ++
+            "reduce the matching pool; unitization payments reduce the recipient's pool and are the payer's expense; " ++
+            "foreign recoveries reduce foreign exploration and development expenses, any excess (less amounts " ++
+            "designated to a country's pools) being income; a partnership's receivables are its members'. An outlay " ++
+            "is deducted under one provision only; rate-based limits are prorated in short years; a corporation may " ++
+            "designate up to 30% of its prescribed development expense into its cumulative offset account; late or " ++
+            "amended designations cost the lesser of ¼% per month and $100 per month, at most $8,000. A partnership " ++
+            "is a person for flow-through purposes, is not at arm's length with a corporation whose look-back expense " ++
+            "returns to it, and its members incur their shares at the fiscal period end; renunciations must also work " ++
+            "on real timing; and lithium brine wells are mines. Proven: share consideration moves nothing; the " ++
+            "designation never exceeds 30% of prescribed development expense; the penalty never exceeds $8,000; short " ++
+            "years never raise a limit; and income clears the foreign pool."
+          lean := [``ResourceAdjustments.Pool, ``ResourceAdjustments.Receivable,
+            ``ResourceAdjustments.Receivable.toPool, ``ResourceAdjustments.payerExpense,
+            ``ResourceAdjustments.ForeignRecovery, ``ResourceAdjustments.ForeignRecovery.income,
+            ``ResourceAdjustments.ForeignRecovery.remaining, ``ResourceAdjustments.ForeignRecovery.toCountry,
+            ``ResourceAdjustments.memberShare, ``ResourceAdjustments.shortYear, ``ResourceAdjustments.Offset,
+            ``ResourceAdjustments.Offset.room, ``ResourceAdjustments.Offset.designate,
+            ``ResourceAdjustments.designationPenalty, ``ResourceAdjustments.armsLength17,
+            ``ResourceAdjustments.incurredOn, ``ResourceAdjustments.mayRenounce, ``ResourceAdjustments.mines,
+            ``ResourceAdjustments.share_none, ``ResourceAdjustments.designate_le,
+            ``ResourceAdjustments.penalty_le, ``ResourceAdjustments.short_le,
+            ``ResourceAdjustments.income_clears, ``ResourceAdjustments.explain],
+          uses := ["R169", "R170", "R308"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

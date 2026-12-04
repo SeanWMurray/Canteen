@@ -336,6 +336,7 @@ import Canteen.ITA.S12.AccrualRules
 import Canteen.ITA.S20.LendingReserves
 import Canteen.ITA.S20.DeductionRules
 import Canteen.ITA.S66.FlowThroughRules
+import Canteen.ITA.S66.ResourceAdjustments
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -717,3 +718,4 @@ import Canteen.Tests.AccrualRules
 import Canteen.Tests.LendingReserves
 import Canteen.Tests.DeductionRules
 import Canteen.Tests.FlowThroughRules
+import Canteen.Tests.ResourceAdjustments
