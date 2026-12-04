@@ -366,6 +366,7 @@ Canteen/
     S18/EifelRules.lean           18.2(3)-(19): EIFEL details and inter-affiliate interest
     S96/PartnershipRules.lean     96(1.01)-(9): partnership rules
     S37/ResearchRules.lean        37(1.1)-(13): SR&ED, the rest of section 37
+    S129/RefundTiming.lean        129(2)-(8): dividend refunds, the rest of section 129
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

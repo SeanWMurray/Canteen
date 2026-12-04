@@ -299,6 +299,7 @@ import Canteen.ITA.S18.HybridExtensions
 import Canteen.ITA.S18.EifelRules
 import Canteen.ITA.S96.PartnershipRules
 import Canteen.ITA.S37.ResearchRules
+import Canteen.ITA.S129.RefundTiming
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4107,6 +4108,29 @@ def blueprint : Blueprint where
             ``ResearchRules.late_form_nil, ``ResearchRules.rights_nil, ``ResearchRules.zone_needs_business,
             ``ResearchRules.explain],
           uses := ["R166", "R233", "R296"] },
+        { id := "R301", kind := .law, title := "Dividend refunds: set-off, interest, the 1981 relief and the opening eligible and non-eligible accounts", citation := "ITA 129(2)-(2.2), (3.1), (5), (5.1), (7), (8)"
+          statement := "The Minister may apply a dividend refund to another liability instead of paying it; interest runs from " ++
+            "the later of 120 days after the year end and, for a late return, 30 days after filing, to payment, and " ++
+            "interest paid on a refund later reduced becomes payable back. A private non-CCPC with pre-November 13, " ++
+            "1981 dispositions computes its refundable amount as a CCPC, capped at the disposition alone. In the " ++
+            "first year of the eligible and non-eligible refundable dividend tax accounts, a CCPC throughout both " ++
+            "years with no 89(11) election opens its eligible account at the lesser of RDTOH less the dividend refund " ++
+            "and (GRIP less net eligible dividends) × 38⅓%, the rest non-eligible; any other corporation opens it at " ++
+            "RDTOH less the refund; (5.1) extends this to amalgamations; capital gains dividends are not taxable " ++
+            "dividends here. Proven: the amount applied and paid out add up to the refund; interest never starts " ++
+            "before 120 days, and at 120 days for an on-time return; the two opening balances add up to RDTOH less " ++
+            "the refund; the eligible balance never exceeds it; the 1981 relief is capped; and capital gains " ++
+            "dividends add nothing."
+          lean := [``RefundTiming.applied, ``RefundTiming.paidOut, ``RefundTiming.interestStart,
+            ``RefundTiming.interestDays, ``RefundTiming.interestOverpaid, ``RefundTiming.Transitional,
+            ``RefundTiming.Transitional.applies, ``RefundTiming.refundable, ``RefundTiming.Prior,
+            ``RefundTiming.Prior.clauseA, ``RefundTiming.Prior.clauseB, ``RefundTiming.Prior.paraA,
+            ``RefundTiming.openingEligible, ``RefundTiming.openingNonEligible,
+            ``RefundTiming.amalgamationApplies, ``RefundTiming.Dividend, ``RefundTiming.counted,
+            ``RefundTiming.applied_add_paid, ``RefundTiming.start_after_120, ``RefundTiming.on_time_120,
+            ``RefundTiming.opening_split, ``RefundTiming.eligible_le, ``RefundTiming.relief_capped,
+            ``RefundTiming.capital_gains_nil, ``RefundTiming.explain],
+          uses := ["R45", "R47", "R155", "R300"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -286,6 +286,7 @@ import Canteen.ITA.S18.HybridExtensions
 import Canteen.ITA.S18.EifelRules
 import Canteen.ITA.S96.PartnershipRules
 import Canteen.ITA.S37.ResearchRules
+import Canteen.ITA.S129.RefundTiming
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -687,6 +688,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S18.EifelRules, "18.2(19) EIFEL details"),
    (`Canteen.ITA.S96.PartnershipRules, "96(2.7) partnership rules"),
    (`Canteen.ITA.S37.ResearchRules, "37(1.5) SR&ED rules"),
+   (`Canteen.ITA.S129.RefundTiming, "129(5) opening ERDTOH"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
