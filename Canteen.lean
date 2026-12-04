@@ -318,6 +318,7 @@ import Canteen.ITA.S127_44.CcusRecovery
 import Canteen.ITA.S18.ThinCapExtensions
 import Canteen.ITA.S110_6.QsbcRules
 import Canteen.ITA.S66.SuccessorRules
+import Canteen.ITA.S93.PartnershipAffiliates
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -681,3 +682,4 @@ import Canteen.Tests.CcusRecovery
 import Canteen.Tests.ThinCapExtensions
 import Canteen.Tests.QsbcRules
 import Canteen.Tests.SuccessorRules
+import Canteen.Tests.PartnershipAffiliates

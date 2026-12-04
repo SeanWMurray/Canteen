@@ -289,6 +289,7 @@ import Canteen.ITA.S127_44.CcusRecovery
 import Canteen.ITA.S18.ThinCapExtensions
 import Canteen.ITA.S110_6.QsbcRules
 import Canteen.ITA.S66.SuccessorRules
+import Canteen.ITA.S93.PartnershipAffiliates
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3812,6 +3813,42 @@ def blueprint : Blueprint where
             ``SuccessorRules.deemedClaimed_le, ``SuccessorRules.fede_predecessor,
             ``SuccessorRules.recognized_le, ``SuccessorRules.break_resets, ``SuccessorRules.explain],
           uses := ["R208", "R289"] },
+        { id := "R291", kind := .law, title := "Foreign affiliate shares through partnerships: elections, stop-loss variants, exchanges, late elections", citation := "ITA 93(1.1)-(1.3), (2.02)-(7); 93.1"
+          statement := "Elections under 93(1) are deemed made at the prescribed amount on an affiliate's gain or a 90(3) deemed " ++
+            "gain; a member of a partnership disposing of affiliate shares may designate up to its share of the " ++
+            "partnership's taxable gain, twice which is a dividend, its own taxable gain reduced by it. The stop-loss " ++
+            "applies to allowable capital losses on a partnership's disposition of the shares, to losses on interests " ++
+            "in partnerships holding them, and to a partnership's disposition of such interests, with dividends and " ++
+            "hedge gains halved for allowable capital losses and earlier reductions converted between the measures; " ++
+            "hedges that were themselves hedged do not count. Share-for-share exchanges among affiliates deny the " ++
+            "loss and bump the new shares' cost by class value per share. Late elections carry a penalty of the " ++
+            "lesser of 1/4% a month and $100 a month up to $8,000. Partnership members own and receive by the value " ++
+            "of their interests, through tiers; a partnership of affiliates is a non-resident corporation; a related " ++
+            "partnership shares a member's affiliates. Proven: the designation within the cap, the gain only reduced, " ++
+            "the loss within itself when the currency part is, no hedge relief without a currency part, a conversion " ++
+            "round trip never growing, specified gains excluded, the $8,000 cap, and value shares within the whole."
+          lean := [``PartnershipAffiliates.deemedElection, ``PartnershipAffiliates.PartnershipSale,
+            ``PartnershipAffiliates.PartnershipSale.disposed, ``PartnershipAffiliates.PartnershipSale.cap,
+            ``PartnershipAffiliates.PartnershipSale.amount, ``PartnershipAffiliates.PartnershipSale.dividend,
+            ``PartnershipAffiliates.PartnershipSale.gainAfter, ``PartnershipAffiliates.Route,
+            ``PartnershipAffiliates.Route.halved, ``PartnershipAffiliates.Prior,
+            ``PartnershipAffiliates.convert, ``PartnershipAffiliates.Hedge,
+            ``PartnershipAffiliates.Hedge.counts, ``PartnershipAffiliates.hedgeTotal,
+            ``PartnershipAffiliates.Loss, ``PartnershipAffiliates.Loss.b, ``PartnershipAffiliates.Loss.c,
+            ``PartnershipAffiliates.Loss.formula, ``PartnershipAffiliates.Loss.hedgeAmount,
+            ``PartnershipAffiliates.Loss.reduced, ``PartnershipAffiliates.Loss.reduction,
+            ``PartnershipAffiliates.exemptBetweenAffiliates, ``PartnershipAffiliates.exchangeApplies,
+            ``PartnershipAffiliates.bump, ``PartnershipAffiliates.lateValid, ``PartnershipAffiliates.penalty,
+            ``PartnershipAffiliates.penaltyOwing, ``PartnershipAffiliates.byValue,
+            ``PartnershipAffiliates.perShare, ``PartnershipAffiliates.indirect,
+            ``PartnershipAffiliates.deemedCorporation, ``PartnershipAffiliates.deemedResident,
+            ``PartnershipAffiliates.assumedShares, ``PartnershipAffiliates.sharesAffiliates,
+            ``PartnershipAffiliates.amount_le_cap, ``PartnershipAffiliates.gainAfter_le,
+            ``PartnershipAffiliates.reduced_no_currency, ``PartnershipAffiliates.reduced_le,
+            ``PartnershipAffiliates.convert_round, ``PartnershipAffiliates.specified_excluded,
+            ``PartnershipAffiliates.penalty_cap, ``PartnershipAffiliates.byValue_le,
+            ``PartnershipAffiliates.indirect_nil, ``PartnershipAffiliates.explain],
+          uses := ["R181", "R290"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

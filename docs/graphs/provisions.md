@@ -304,8 +304,9 @@ flowchart BT
   v295["18(6) thin cap extensions"]:::prov
   v296["110.6(14) QSBC rules"]:::prov
   v297["66.7 successor rules"]:::prov
-  v298["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v299["50(2) bad personal-use debts"]:::prov
+  v298["93(2.11) FA partnership rules"]:::prov
+  v299["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v300["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -434,13 +435,13 @@ flowchart BT
   v91 --> v288
   v163 --> v289
   v209 --> v294
-  v19 --> v298
-  v20 --> v298
-  v32 --> v298
-  v80 --> v298
-  v71 --> v298
-  v81 --> v298
-  v73 --> v298
-  v35 --> v298
+  v19 --> v299
+  v20 --> v299
+  v32 --> v299
+  v80 --> v299
+  v71 --> v299
+  v81 --> v299
+  v73 --> v299
+  v35 --> v299
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
