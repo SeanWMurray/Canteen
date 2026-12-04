@@ -322,6 +322,7 @@ import Canteen.ITA.S93.PartnershipAffiliates
 import Canteen.ITA.S95.AffiliateStatus
 import Canteen.ITA.S95.FapiInstitutions
 import Canteen.ITA.S13.CcaAcquisitions
+import Canteen.ITA.S127.PartnershipCredits
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -689,3 +690,4 @@ import Canteen.Tests.PartnershipAffiliates
 import Canteen.Tests.AffiliateStatus
 import Canteen.Tests.FapiInstitutions
 import Canteen.Tests.CcaAcquisitions
+import Canteen.Tests.PartnershipCredits

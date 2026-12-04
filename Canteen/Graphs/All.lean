@@ -280,6 +280,7 @@ import Canteen.ITA.S93.PartnershipAffiliates
 import Canteen.ITA.S95.AffiliateStatus
 import Canteen.ITA.S95.FapiInstitutions
 import Canteen.ITA.S13.CcaAcquisitions
+import Canteen.ITA.S127.PartnershipCredits
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -675,6 +676,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S95.AffiliateStatus, "95(1) affiliate status"),
    (`Canteen.ITA.S95.FapiInstitutions, "95(2.44) bank affiliate rules"),
    (`Canteen.ITA.S13.CcaAcquisitions, "13(40) CCA acquisitions"),
+   (`Canteen.ITA.S127.PartnershipCredits, "127(8) partnership credits"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

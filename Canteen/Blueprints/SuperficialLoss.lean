@@ -293,6 +293,7 @@ import Canteen.ITA.S93.PartnershipAffiliates
 import Canteen.ITA.S95.AffiliateStatus
 import Canteen.ITA.S95.FapiInstitutions
 import Canteen.ITA.S13.CcaAcquisitions
+import Canteen.ITA.S127.PartnershipCredits
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -3955,6 +3956,31 @@ def blueprint : Blueprint where
             ``CcaAcquisitions.deemed_le_quarter, ``CcaAcquisitions.contingent_split,
             ``CcaAcquisitions.estate_unrelated, ``CcaAcquisitions.explain],
           uses := ["R109", "R122", "R196", "R293"] },
+        { id := "R295", kind := .law, title := "Investment tax credits through trusts and partnerships, and the limited partner cap", citation := "ITA 127(7), (8)-(8.5), (12)-(12.3)"
+          statement := "Graduated rate estates designate credits to beneficiaries, deducting them; partnerships compute credits " ++
+            "as if persons and members add their shares, specified members without the (a.1) and (e.1)(ii)-(iv) " ++
+            "credits. A limited partner's share is capped at the credit on its expenditure base (at-risk amount at " ++
+            "entry, contributions and net income, less distributions and earlier spending, limited to its proportion " ++
+            "of the spending) and at its at-risk amount less clean economy credits; what is left goes to full-period " ++
+            "non-specified members by investment; members may renounce part. Allocated credits are assistance " ++
+            "reducing capital cost, current SR&ED pools and exploration pools, and deductions for later property are " ++
+            "made in the later year. Proven: valid designations account for all the credits, a member's share within " ++
+            "the credits and a specified member's within an ordinary one's, reallocation within what is left, the " ++
+            "expenditure base within (a), the limited partner's credit within its at-risk amount and its (8) amount, " ++
+            "and the deduction year never before the property's."
+          lean := [``PartnershipCredits.designationsValid, ``PartnershipCredits.trustAfter,
+            ``PartnershipCredits.Credits, ``PartnershipCredits.Credits.total,
+            ``PartnershipCredits.memberShare, ``PartnershipCredits.unallocated,
+            ``PartnershipCredits.reallocated, ``PartnershipCredits.afterElection,
+            ``PartnershipCredits.LimitedPartner, ``PartnershipCredits.LimitedPartner.paraA,
+            ``PartnershipCredits.LimitedPartner.base, ``PartnershipCredits.LimitedPartner.credit,
+            ``PartnershipCredits.reduced, ``PartnershipCredits.deductionYear,
+            ``PartnershipCredits.designations_total, ``PartnershipCredits.share_le_total,
+            ``PartnershipCredits.specified_le, ``PartnershipCredits.reallocated_le,
+            ``PartnershipCredits.base_le, ``PartnershipCredits.lp_credit_le_at_risk,
+            ``PartnershipCredits.lp_credit_le, ``PartnershipCredits.deduction_not_before,
+            ``PartnershipCredits.explain],
+          uses := ["R101", "R205", "R237", "R286", "R294"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

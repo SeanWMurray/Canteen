@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 334 statements:** 315 proven, 16 encoded, 3 not formalized.
+**Status of the 335 statements:** 316 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -334,16 +334,17 @@ graph TD
   n321["R292 · Foreign affiliate status: equity percentages, controlled foreign affiliates, qualifying interests, tracking interests"]:::proven
   n322["R293 · FAPI financial institution rules, base erosion details and the eligible bank affiliate election"]:::proven
   n323["R294 · Deemed acquisitions, fixed-place franchises, misclassified property and the class 14.1 transition"]:::proven
-  n324["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n325["R87 · The student loan interest credit"]:::proven
-  n326["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n327["R35 · An individual's year, to taxable income and tax"]:::proven
-  n328["R48 · The minimum tax"]:::proven
-  n329["R11 · The principal residence exemption"]:::proven
-  n330["R2 · Cost of the substituted property"]:::proven
-  n331["N1 · Inputs decided by other provisions"]:::notFormalized
-  n332["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n333["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n324["R295 · Investment tax credits through trusts and partnerships, and the limited partner cap"]:::proven
+  n325["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n326["R87 · The student loan interest credit"]:::proven
+  n327["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n328["R35 · An individual's year, to taxable income and tax"]:::proven
+  n329["R48 · The minimum tax"]:::proven
+  n330["R11 · The principal residence exemption"]:::proven
+  n331["R2 · Cost of the substituted property"]:::proven
+  n332["N1 · Inputs decided by other provisions"]:::notFormalized
+  n333["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n334["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -701,59 +702,64 @@ graph TD
   n151 --> n323
   n225 --> n323
   n322 --> n323
-  n44 --> n324
-  n45 --> n324
-  n57 --> n324
-  n60 --> n324
-  n77 --> n324
-  n78 --> n324
-  n80 --> n324
-  n101 --> n324
-  n102 --> n324
-  n103 --> n324
-  n44 --> n327
-  n45 --> n327
-  n53 --> n327
-  n55 --> n327
-  n56 --> n327
-  n58 --> n327
-  n73 --> n327
-  n74 --> n327
-  n75 --> n327
-  n76 --> n327
-  n81 --> n327
-  n82 --> n327
-  n83 --> n327
-  n84 --> n327
-  n85 --> n327
-  n87 --> n327
-  n88 --> n327
-  n89 --> n327
-  n90 --> n327
-  n91 --> n327
-  n92 --> n327
-  n93 --> n327
-  n94 --> n327
-  n97 --> n327
-  n100 --> n327
-  n325 --> n327
-  n326 --> n327
+  n130 --> n324
+  n234 --> n324
+  n266 --> n324
+  n315 --> n324
+  n323 --> n324
+  n44 --> n325
+  n45 --> n325
+  n57 --> n325
+  n60 --> n325
+  n77 --> n325
+  n78 --> n325
+  n80 --> n325
+  n101 --> n325
+  n102 --> n325
+  n103 --> n325
+  n44 --> n328
+  n45 --> n328
+  n53 --> n328
+  n55 --> n328
+  n56 --> n328
+  n58 --> n328
+  n73 --> n328
+  n74 --> n328
+  n75 --> n328
+  n76 --> n328
+  n81 --> n328
+  n82 --> n328
+  n83 --> n328
+  n84 --> n328
+  n85 --> n328
+  n87 --> n328
+  n88 --> n328
+  n89 --> n328
+  n90 --> n328
+  n91 --> n328
+  n92 --> n328
+  n93 --> n328
+  n94 --> n328
+  n97 --> n328
+  n100 --> n328
+  n326 --> n328
   n327 --> n328
-  n44 --> n329
-  n50 --> n329
-  n11 --> n330
-  n1 --> n331
-  n5 --> n331
-  n6 --> n331
-  n8 --> n331
-  n37 --> n331
-  n330 --> n331
-  n38 --> n331
-  n30 --> n332
-  n32 --> n333
-  n34 --> n333
-  n39 --> n333
-  n42 --> n333
+  n328 --> n329
+  n44 --> n330
+  n50 --> n330
+  n11 --> n331
+  n1 --> n332
+  n5 --> n332
+  n6 --> n332
+  n8 --> n332
+  n37 --> n332
+  n331 --> n332
+  n38 --> n332
+  n30 --> n333
+  n32 --> n334
+  n34 --> n334
+  n39 --> n334
+  n42 --> n334
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1094,16 +1100,17 @@ graph TD
   n321["R292"]:::proven
   n322["R293"]:::proven
   n323["R294"]:::proven
-  n324["R70"]:::proven
-  n325["R87"]:::proven
-  n326["R94"]:::proven
-  n327["R35"]:::proven
-  n328["R48"]:::proven
-  n329["R11"]:::proven
-  n330["R2"]:::proven
-  n331["N1"]:::notFormalized
-  n332["N2"]:::notFormalized
-  n333["N4"]:::notFormalized
+  n324["R295"]:::proven
+  n325["R70"]:::proven
+  n326["R87"]:::proven
+  n327["R94"]:::proven
+  n328["R35"]:::proven
+  n329["R48"]:::proven
+  n330["R11"]:::proven
+  n331["R2"]:::proven
+  n332["N1"]:::notFormalized
+  n333["N2"]:::notFormalized
+  n334["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1541,68 +1548,73 @@ graph TD
   n151 -.-> n323
   n225 -.-> n323
   n322 -.-> n323
-  n44 --> n324
-  n57 --> n324
-  n45 --> n324
-  n101 --> n324
-  n102 --> n324
-  n103 --> n324
-  n78 --> n324
-  n77 --> n324
-  n80 --> n324
-  n60 -.-> n324
-  n93 --> n327
-  n55 --> n327
-  n94 --> n327
-  n81 --> n327
-  n91 --> n327
-  n84 --> n327
-  n58 --> n327
-  n87 --> n327
-  n97 --> n327
-  n326 --> n327
-  n44 --> n327
-  n73 --> n327
-  n56 --> n327
-  n100 --> n327
-  n92 --> n327
-  n85 --> n327
-  n53 --> n327
-  n45 --> n327
-  n89 --> n327
-  n90 --> n327
-  n325 --> n327
-  n82 --> n327
-  n74 --> n327
-  n83 --> n327
-  n76 --> n327
-  n75 --> n327
-  n88 -.-> n327
+  n130 -.-> n324
+  n234 -.-> n324
+  n266 -.-> n324
+  n315 -.-> n324
+  n323 -.-> n324
+  n44 --> n325
+  n57 --> n325
+  n45 --> n325
+  n101 --> n325
+  n102 --> n325
+  n103 --> n325
+  n78 --> n325
+  n77 --> n325
+  n80 --> n325
+  n60 -.-> n325
+  n93 --> n328
   n55 --> n328
-  n327 --> n328
+  n94 --> n328
   n81 --> n328
   n91 --> n328
   n84 --> n328
   n58 --> n328
   n87 --> n328
+  n97 --> n328
+  n327 --> n328
+  n44 --> n328
   n73 --> n328
-  n45 --> n328
+  n56 --> n328
   n100 --> n328
-  n44 -.-> n329
-  n50 -.-> n329
-  n11 -.-> n330
-  n1 -.-> n331
-  n5 -.-> n331
-  n6 -.-> n331
-  n8 -.-> n331
-  n37 -.-> n331
-  n330 -.-> n331
-  n38 -.-> n331
-  n30 -.-> n332
-  n32 -.-> n333
-  n34 -.-> n333
-  n39 -.-> n333
-  n42 -.-> n333
+  n92 --> n328
+  n85 --> n328
+  n53 --> n328
+  n45 --> n328
+  n89 --> n328
+  n90 --> n328
+  n326 --> n328
+  n82 --> n328
+  n74 --> n328
+  n83 --> n328
+  n76 --> n328
+  n75 --> n328
+  n88 -.-> n328
+  n55 --> n329
+  n328 --> n329
+  n81 --> n329
+  n91 --> n329
+  n84 --> n329
+  n58 --> n329
+  n87 --> n329
+  n73 --> n329
+  n45 --> n329
+  n100 --> n329
+  n44 -.-> n330
+  n50 -.-> n330
+  n11 -.-> n331
+  n1 -.-> n332
+  n5 -.-> n332
+  n6 -.-> n332
+  n8 -.-> n332
+  n37 -.-> n332
+  n331 -.-> n332
+  n38 -.-> n332
+  n30 -.-> n333
+  n32 -.-> n334
+  n34 -.-> n334
+  n39 -.-> n334
+  n42 -.-> n334
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4213,6 +4225,14 @@ Regulated Canadian financial institutions and their affiliates deal at arm's len
 An individual's off-calendar business computes recapture and terminal loss by fiscal period, unless the property was disposed of after the business ceased. A fixed-place franchise, concession or licence transferred under a written agreement with a joint election keeps its remaining life and draws the goodwill amounts out of class 14.1. Misclassified property can be put back in its class; estate-controlled corporations of unrelated testators are not related. Government payments for prescribed property (and capital costs otherwise outside the classes) are deemed capital costs, intangibles taking A x B / C; class 59 and 60 expenditures are deemed property; transferred-property cost is capped at its value. Assistance repaid after 2016 joins class 14.1 from the year of repayment; class 14.1 property reacquired in a series after a (39) disposition carries deemed allowances of the lesser of the (39) cost and a quarter of its own; former eligible capital property's cost for gains is grossed up 4/3; and pre-2016 earn-out amounts can be elected business income, still counting for the capital dividend account. Proven: the franchise amount split exactly, the transferee's own life without an election, the intangible share within the payment, the transfer cost within value, repaid assistance not grossed above itself, deemed allowances within a quarter, the earn-out split exactly, and estates of unrelated testators unrelated.
 
 **Lean:** [`Canteen.ITA.CcaAcquisitions.byFiscalPeriod`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L49), [`Canteen.ITA.CcaAcquisitions.Franchise`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L55), [`Canteen.ITA.CcaAcquisitions.Franchise.applies`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L68), [`Canteen.ITA.CcaAcquisitions.Franchise.remainingLife`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L70), [`Canteen.ITA.CcaAcquisitions.Franchise.toFormerProperty`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L74), [`Canteen.ITA.CcaAcquisitions.Franchise.toClass14_1`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L76), [`Canteen.ITA.CcaAcquisitions.classBefore`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L80), [`Canteen.ITA.CcaAcquisitions.relatedThroughEstate`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L83), [`Canteen.ITA.CcaAcquisitions.paymentCost`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L90), [`Canteen.ITA.CcaAcquisitions.acquisitionDay`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L92), [`Canteen.ITA.CcaAcquisitions.intangibleShare`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L94), [`Canteen.ITA.CcaAcquisitions.owned`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L98), [`Canteen.ITA.CcaAcquisitions.deemedProperty`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L101), [`Canteen.ITA.CcaAcquisitions.transferCost`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L105), [`Canteen.ITA.CcaAcquisitions.existedThroughout`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L110), [`Canteen.ITA.CcaAcquisitions.repaidToClass`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L115), [`Canteen.ITA.CcaAcquisitions.deductibleIn`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L118), [`Canteen.ITA.CcaAcquisitions.deemedAllowed`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L121), [`Canteen.ITA.CcaAcquisitions.costForGains`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L125), [`Canteen.ITA.CcaAcquisitions.Contingent`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L128), [`Canteen.ITA.CcaAcquisitions.Contingent.businessIncome`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L139), [`Canteen.ITA.CcaAcquisitions.Contingent.capitalGain`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L141), [`Canteen.ITA.CcaAcquisitions.Contingent.forCda`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L142), [`Canteen.ITA.CcaAcquisitions.franchise_split`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L149), [`Canteen.ITA.CcaAcquisitions.no_election_life`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L157), [`Canteen.ITA.CcaAcquisitions.intangible_le`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L160), [`Canteen.ITA.CcaAcquisitions.transferCost_le`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L169), [`Canteen.ITA.CcaAcquisitions.repaid_le`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L173), [`Canteen.ITA.CcaAcquisitions.deemed_le_quarter`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L175), [`Canteen.ITA.CcaAcquisitions.contingent_split`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L181), [`Canteen.ITA.CcaAcquisitions.estate_unrelated`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L189), [`Canteen.ITA.CcaAcquisitions.explain`](../../Canteen/ITA/S13/CcaAcquisitions.lean#L192)
+
+### R295. Investment tax credits through trusts and partnerships, and the limited partner cap
+
+**Status:** proven · **Citation:** ITA 127(7), (8)-(8.5), (12)-(12.3) · **Uses:** R101, R205, R237, R286, R294
+
+Graduated rate estates designate credits to beneficiaries, deducting them; partnerships compute credits as if persons and members add their shares, specified members without the (a.1) and (e.1)(ii)-(iv) credits. A limited partner's share is capped at the credit on its expenditure base (at-risk amount at entry, contributions and net income, less distributions and earlier spending, limited to its proportion of the spending) and at its at-risk amount less clean economy credits; what is left goes to full-period non-specified members by investment; members may renounce part. Allocated credits are assistance reducing capital cost, current SR&ED pools and exploration pools, and deductions for later property are made in the later year. Proven: valid designations account for all the credits, a member's share within the credits and a specified member's within an ordinary one's, reallocation within what is left, the expenditure base within (a), the limited partner's credit within its at-risk amount and its (8) amount, and the deduction year never before the property's.
+
+**Lean:** [`Canteen.ITA.PartnershipCredits.designationsValid`](../../Canteen/ITA/S127/PartnershipCredits.lean#L37), [`Canteen.ITA.PartnershipCredits.trustAfter`](../../Canteen/ITA/S127/PartnershipCredits.lean#L39), [`Canteen.ITA.PartnershipCredits.Credits`](../../Canteen/ITA/S127/PartnershipCredits.lean#L43), [`Canteen.ITA.PartnershipCredits.Credits.total`](../../Canteen/ITA/S127/PartnershipCredits.lean#L51), [`Canteen.ITA.PartnershipCredits.memberShare`](../../Canteen/ITA/S127/PartnershipCredits.lean#L53), [`Canteen.ITA.PartnershipCredits.unallocated`](../../Canteen/ITA/S127/PartnershipCredits.lean#L57), [`Canteen.ITA.PartnershipCredits.reallocated`](../../Canteen/ITA/S127/PartnershipCredits.lean#L60), [`Canteen.ITA.PartnershipCredits.afterElection`](../../Canteen/ITA/S127/PartnershipCredits.lean#L64), [`Canteen.ITA.PartnershipCredits.LimitedPartner`](../../Canteen/ITA/S127/PartnershipCredits.lean#L69), [`Canteen.ITA.PartnershipCredits.LimitedPartner.paraA`](../../Canteen/ITA/S127/PartnershipCredits.lean#L87), [`Canteen.ITA.PartnershipCredits.LimitedPartner.base`](../../Canteen/ITA/S127/PartnershipCredits.lean#L91), [`Canteen.ITA.PartnershipCredits.LimitedPartner.credit`](../../Canteen/ITA/S127/PartnershipCredits.lean#L97), [`Canteen.ITA.PartnershipCredits.reduced`](../../Canteen/ITA/S127/PartnershipCredits.lean#L106), [`Canteen.ITA.PartnershipCredits.deductionYear`](../../Canteen/ITA/S127/PartnershipCredits.lean#L110), [`Canteen.ITA.PartnershipCredits.designations_total`](../../Canteen/ITA/S127/PartnershipCredits.lean#L117), [`Canteen.ITA.PartnershipCredits.share_le_total`](../../Canteen/ITA/S127/PartnershipCredits.lean#L125), [`Canteen.ITA.PartnershipCredits.specified_le`](../../Canteen/ITA/S127/PartnershipCredits.lean#L132), [`Canteen.ITA.PartnershipCredits.reallocated_le`](../../Canteen/ITA/S127/PartnershipCredits.lean#L137), [`Canteen.ITA.PartnershipCredits.base_le`](../../Canteen/ITA/S127/PartnershipCredits.lean#L143), [`Canteen.ITA.PartnershipCredits.lp_credit_le_at_risk`](../../Canteen/ITA/S127/PartnershipCredits.lean#L145), [`Canteen.ITA.PartnershipCredits.lp_credit_le`](../../Canteen/ITA/S127/PartnershipCredits.lean#L148), [`Canteen.ITA.PartnershipCredits.deduction_not_before`](../../Canteen/ITA/S127/PartnershipCredits.lean#L150), [`Canteen.ITA.PartnershipCredits.explain`](../../Canteen/ITA/S127/PartnershipCredits.lean#L152)
 
 ### R70. A corporation's year, to taxable income and tax
 
