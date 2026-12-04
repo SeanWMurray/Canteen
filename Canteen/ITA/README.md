@@ -295,6 +295,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S127/ResearchTransfers.lean`: 127(10.4), (10.5), (10.61) to (10.64), (13) to (17), (21), (22), (24) and (25), SR&ED group expenditure limits, transfers of qualified expenditures and anti-avoidance
 - `S18/HybridExtensions.lean`: 18.4(8), (9) and (14) to (21) and 113(2) to (7), hybrid mismatch extensions and deductible foreign affiliate dividends
 - `S18/EifelRules.lean`: 18.2(3), (5) to (8) and (10) to (19), EIFEL details: denied capitalized interest, capacity transfers, exclusions, groups and inter-affiliate interest
+- `S96/PartnershipRules.lean`: 96(1.01), (1.2) to (1.8), (2), (2.01), (2.11), (2.6), (2.7), (3) and (5) to (9), the rest of the partnership rules
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

@@ -297,6 +297,7 @@ import Canteen.ITA.S127.PartnershipCredits
 import Canteen.ITA.S127.ResearchTransfers
 import Canteen.ITA.S18.HybridExtensions
 import Canteen.ITA.S18.EifelRules
+import Canteen.ITA.S96.PartnershipRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4061,6 +4062,30 @@ def blueprint : Blueprint where
             ``EifelRules.payer_le, ``EifelRules.recipient_le, ``EifelRules.same_ownership,
             ``EifelRules.government_only, ``EifelRules.explain],
           uses := ["R144", "R165", "R292", "R297"] },
+        { id := "R299", kind := .law, title := "Partnerships: leaving members, income rights, inclusion rates, at-risk anti-avoidance, elections, becoming Canadian", citation := "ITA 96(1.01), (1.2)-(1.8), (2), (2.01), (2.11), (2.6), (2.7), (3), (5)-(9)"
+          statement := "A leaving member shares the period's income but its at-risk and cost computations end just before it " ++
+            "left. A retired partner selling its income right includes the proceeds, deducting the right's undeducted " ++
+            "cost; the right is not capital property. Partnership capital gains are rescaled from the partnership's " ++
+            "inclusion fraction to the member's. Specified members' shares on transferred interests are attributed. " ++
+            "For the at-risk amount, debts repaid and contributions returned in a series of loans do not count. " ++
+            "Partnership elections bind only if made for all members with authority. Late 97(2) and 98(3) elections " ++
+            "cost the lesser of 1/4% a month of the excess and $100 a month up to $8,000. A foreign partnership " ++
+            "gaining a Canadian member resets foreign property to the lesser of cost and value and forgets earlier " ++
+            "losses on it. Proven: the leaving member's period never later, the right deduction within the inclusion, " ++
+            "the same fraction leaving gains unchanged, contributions never increased, the $8,000 cap, reset cost " ++
+            "within cost, and avoidance residents ignored."
+          lean := [``PartnershipRules.periodEndFor, ``PartnershipRules.rightDeduction,
+            ``PartnershipRules.rightIncome, ``PartnershipRules.rescale, ``PartnershipRules.Era,
+            ``PartnershipRules.Era.fraction, ``PartnershipRules.attributed, ``PartnershipRules.costAddBack,
+            ``PartnershipRules.effectiveContribution, ``PartnershipRules.stillOwing,
+            ``PartnershipRules.electionValid, ``PartnershipRules.lateValid, ``PartnershipRules.penalty,
+            ``PartnershipRules.excess97, ``PartnershipRules.excess98, ``PartnershipRules.resetCost,
+            ``PartnershipRules.earlierLoss, ``PartnershipRules.becomesCanadian,
+            ``PartnershipRules.period_not_later, ``PartnershipRules.rightDeduction_le,
+            ``PartnershipRules.rescale_same, ``PartnershipRules.contribution_le,
+            ``PartnershipRules.penalty_cap, ``PartnershipRules.reset_le, ``PartnershipRules.avoidance_ignored,
+            ``PartnershipRules.explain],
+          uses := ["R101", "R298"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

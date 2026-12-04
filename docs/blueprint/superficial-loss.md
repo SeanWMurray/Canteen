@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 338 statements:** 319 proven, 16 encoded, 3 not formalized.
+**Status of the 339 statements:** 320 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -338,16 +338,17 @@ graph TD
   n325["R296 · SR&ED expenditure limits across groups, transfers of qualified expenditures, and anti-avoidance"]:::proven
   n326["R297 · Hybrid mismatch extensions and deductible foreign affiliate dividends"]:::proven
   n327["R298 · EIFEL details: denied capitalized interest, capacity transfers, exclusions, groups and inter-affiliate interest"]:::proven
-  n328["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n329["R87 · The student loan interest credit"]:::proven
-  n330["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n331["R35 · An individual's year, to taxable income and tax"]:::proven
-  n332["R48 · The minimum tax"]:::proven
-  n333["R11 · The principal residence exemption"]:::proven
-  n334["R2 · Cost of the substituted property"]:::proven
-  n335["N1 · Inputs decided by other provisions"]:::notFormalized
-  n336["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n337["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n328["R299 · Partnerships: leaving members, income rights, inclusion rates, at-risk anti-avoidance, elections, becoming Canadian"]:::proven
+  n329["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n330["R87 · The student loan interest credit"]:::proven
+  n331["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n332["R35 · An individual's year, to taxable income and tax"]:::proven
+  n333["R48 · The minimum tax"]:::proven
+  n334["R11 · The principal residence exemption"]:::proven
+  n335["R2 · Cost of the substituted property"]:::proven
+  n336["N1 · Inputs decided by other provisions"]:::notFormalized
+  n337["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n338["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -722,59 +723,61 @@ graph TD
   n194 --> n327
   n321 --> n327
   n326 --> n327
-  n44 --> n328
-  n45 --> n328
-  n57 --> n328
-  n60 --> n328
-  n77 --> n328
-  n78 --> n328
-  n80 --> n328
-  n101 --> n328
-  n102 --> n328
-  n103 --> n328
-  n44 --> n331
-  n45 --> n331
-  n53 --> n331
-  n55 --> n331
-  n56 --> n331
-  n58 --> n331
-  n73 --> n331
-  n74 --> n331
-  n75 --> n331
-  n76 --> n331
-  n81 --> n331
-  n82 --> n331
-  n83 --> n331
-  n84 --> n331
-  n85 --> n331
-  n87 --> n331
-  n88 --> n331
-  n89 --> n331
-  n90 --> n331
-  n91 --> n331
-  n92 --> n331
-  n93 --> n331
-  n94 --> n331
-  n97 --> n331
-  n100 --> n331
-  n329 --> n331
-  n330 --> n331
+  n130 --> n328
+  n327 --> n328
+  n44 --> n329
+  n45 --> n329
+  n57 --> n329
+  n60 --> n329
+  n77 --> n329
+  n78 --> n329
+  n80 --> n329
+  n101 --> n329
+  n102 --> n329
+  n103 --> n329
+  n44 --> n332
+  n45 --> n332
+  n53 --> n332
+  n55 --> n332
+  n56 --> n332
+  n58 --> n332
+  n73 --> n332
+  n74 --> n332
+  n75 --> n332
+  n76 --> n332
+  n81 --> n332
+  n82 --> n332
+  n83 --> n332
+  n84 --> n332
+  n85 --> n332
+  n87 --> n332
+  n88 --> n332
+  n89 --> n332
+  n90 --> n332
+  n91 --> n332
+  n92 --> n332
+  n93 --> n332
+  n94 --> n332
+  n97 --> n332
+  n100 --> n332
+  n330 --> n332
   n331 --> n332
-  n44 --> n333
-  n50 --> n333
-  n11 --> n334
-  n1 --> n335
-  n5 --> n335
-  n6 --> n335
-  n8 --> n335
-  n37 --> n335
-  n334 --> n335
-  n38 --> n335
-  n30 --> n336
-  n32 --> n337
-  n34 --> n337
-  n39 --> n337
-  n42 --> n337
+  n332 --> n333
+  n44 --> n334
+  n50 --> n334
+  n11 --> n335
+  n1 --> n336
+  n5 --> n336
+  n6 --> n336
+  n8 --> n336
+  n37 --> n336
+  n335 --> n336
+  n38 --> n336
+  n30 --> n337
+  n32 --> n338
+  n34 --> n338
+  n39 --> n338
+  n42 --> n338
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1119,16 +1122,17 @@ graph TD
   n325["R296"]:::proven
   n326["R297"]:::proven
   n327["R298"]:::proven
-  n328["R70"]:::proven
-  n329["R87"]:::proven
-  n330["R94"]:::proven
-  n331["R35"]:::proven
-  n332["R48"]:::proven
-  n333["R11"]:::proven
-  n334["R2"]:::proven
-  n335["N1"]:::notFormalized
-  n336["N2"]:::notFormalized
-  n337["N4"]:::notFormalized
+  n328["R299"]:::proven
+  n329["R70"]:::proven
+  n330["R87"]:::proven
+  n331["R94"]:::proven
+  n332["R35"]:::proven
+  n333["R48"]:::proven
+  n334["R11"]:::proven
+  n335["R2"]:::proven
+  n336["N1"]:::notFormalized
+  n337["N2"]:::notFormalized
+  n338["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1583,68 +1587,70 @@ graph TD
   n194 -.-> n327
   n321 -.-> n327
   n326 -.-> n327
-  n44 --> n328
-  n57 --> n328
-  n45 --> n328
-  n101 --> n328
-  n102 --> n328
-  n103 --> n328
-  n78 --> n328
-  n77 --> n328
-  n80 --> n328
-  n60 -.-> n328
-  n93 --> n331
-  n55 --> n331
-  n94 --> n331
-  n81 --> n331
-  n91 --> n331
-  n84 --> n331
-  n58 --> n331
-  n87 --> n331
-  n97 --> n331
-  n330 --> n331
-  n44 --> n331
-  n73 --> n331
-  n56 --> n331
-  n100 --> n331
-  n92 --> n331
-  n85 --> n331
-  n53 --> n331
-  n45 --> n331
-  n89 --> n331
-  n90 --> n331
-  n329 --> n331
-  n82 --> n331
-  n74 --> n331
-  n83 --> n331
-  n76 --> n331
-  n75 --> n331
-  n88 -.-> n331
+  n130 -.-> n328
+  n327 -.-> n328
+  n44 --> n329
+  n57 --> n329
+  n45 --> n329
+  n101 --> n329
+  n102 --> n329
+  n103 --> n329
+  n78 --> n329
+  n77 --> n329
+  n80 --> n329
+  n60 -.-> n329
+  n93 --> n332
   n55 --> n332
-  n331 --> n332
+  n94 --> n332
   n81 --> n332
   n91 --> n332
   n84 --> n332
   n58 --> n332
   n87 --> n332
+  n97 --> n332
+  n331 --> n332
+  n44 --> n332
   n73 --> n332
-  n45 --> n332
+  n56 --> n332
   n100 --> n332
-  n44 -.-> n333
-  n50 -.-> n333
-  n11 -.-> n334
-  n1 -.-> n335
-  n5 -.-> n335
-  n6 -.-> n335
-  n8 -.-> n335
-  n37 -.-> n335
-  n334 -.-> n335
-  n38 -.-> n335
-  n30 -.-> n336
-  n32 -.-> n337
-  n34 -.-> n337
-  n39 -.-> n337
-  n42 -.-> n337
+  n92 --> n332
+  n85 --> n332
+  n53 --> n332
+  n45 --> n332
+  n89 --> n332
+  n90 --> n332
+  n330 --> n332
+  n82 --> n332
+  n74 --> n332
+  n83 --> n332
+  n76 --> n332
+  n75 --> n332
+  n88 -.-> n332
+  n55 --> n333
+  n332 --> n333
+  n81 --> n333
+  n91 --> n333
+  n84 --> n333
+  n58 --> n333
+  n87 --> n333
+  n73 --> n333
+  n45 --> n333
+  n100 --> n333
+  n44 -.-> n334
+  n50 -.-> n334
+  n11 -.-> n335
+  n1 -.-> n336
+  n5 -.-> n336
+  n6 -.-> n336
+  n8 -.-> n336
+  n37 -.-> n336
+  n335 -.-> n336
+  n38 -.-> n336
+  n30 -.-> n337
+  n32 -.-> n338
+  n34 -.-> n338
+  n39 -.-> n338
+  n42 -.-> n338
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4287,6 +4293,14 @@ Ordinary income counts once per payment. A notional interest deduction abroad is
 Capitalized interest denied under the EIFEL rule is deemed deducted for the capital cost and resource pools. Capacity-transfer elections may be extended or amended where reasonable and equitable, are reported in an information return (or a designated group filer's), confer no benefit, and consideration for them is a disposition at value with no income to the transferor. Interest from non-controlled affiliates' FAPI deductions, from related excluded entities, individuals and (for others) financial entities, or arranged to be included, is not interest and financing revenue; interposed parties are tax-indifferent investors; eligible group entities of a common third are each other's; government and charity links do not count. Interest between controlled foreign affiliates is counted as the payer's expense only to the ownership-difference part plus its net-revenue part, and as the recipient's revenue in proportion. Proven: pools never increase, no transferor income, interest from related individuals always excluded, both inter-affiliate inclusions within the interest, no ownership-difference part with equal ownership, and government-only links not counting.
 
 **Lean:** [`Canteen.ITA.EifelRules.poolAfter`](../../Canteen/ITA/S18/EifelRules.lean#L41), [`Canteen.ITA.EifelRules.extensionAllowed`](../../Canteen/ITA/S18/EifelRules.lean#L44), [`Canteen.ITA.EifelRules.returnFiled`](../../Canteen/ITA/S18/EifelRules.lean#L48), [`Canteen.ITA.EifelRules.transfereeGain`](../../Canteen/ITA/S18/EifelRules.lean#L52), [`Canteen.ITA.EifelRules.transferorCost`](../../Canteen/ITA/S18/EifelRules.lean#L54), [`Canteen.ITA.EifelRules.transferorIncome`](../../Canteen/ITA/S18/EifelRules.lean#L55), [`Canteen.ITA.EifelRules.throughTiers`](../../Canteen/ITA/S18/EifelRules.lean#L57), [`Canteen.ITA.EifelRules.Counterparty`](../../Canteen/ITA/S18/EifelRules.lean#L62), [`Canteen.ITA.EifelRules.excludedFromRevenue`](../../Canteen/ITA/S18/EifelRules.lean#L72), [`Canteen.ITA.EifelRules.taxIndifferent`](../../Canteen/ITA/S18/EifelRules.lean#L82), [`Canteen.ITA.EifelRules.eligibleGroup`](../../Canteen/ITA/S18/EifelRules.lean#L85), [`Canteen.ITA.EifelRules.countsForGroup`](../../Canteen/ITA/S18/EifelRules.lean#L88), [`Canteen.ITA.EifelRules.InterAffiliate`](../../Canteen/ITA/S18/EifelRules.lean#L95), [`Canteen.ITA.EifelRules.InterAffiliate.a`](../../Canteen/ITA/S18/EifelRules.lean#L109), [`Canteen.ITA.EifelRules.InterAffiliate.b`](../../Canteen/ITA/S18/EifelRules.lean#L112), [`Canteen.ITA.EifelRules.InterAffiliate.payerExpense`](../../Canteen/ITA/S18/EifelRules.lean#L116), [`Canteen.ITA.EifelRules.InterAffiliate.recipientRevenue`](../../Canteen/ITA/S18/EifelRules.lean#L119), [`Canteen.ITA.EifelRules.poolAfter_le`](../../Canteen/ITA/S18/EifelRules.lean#L125), [`Canteen.ITA.EifelRules.transferor_no_income`](../../Canteen/ITA/S18/EifelRules.lean#L127), [`Canteen.ITA.EifelRules.individual_excluded`](../../Canteen/ITA/S18/EifelRules.lean#L129), [`Canteen.ITA.EifelRules.payer_le`](../../Canteen/ITA/S18/EifelRules.lean#L132), [`Canteen.ITA.EifelRules.recipient_le`](../../Canteen/ITA/S18/EifelRules.lean#L134), [`Canteen.ITA.EifelRules.same_ownership`](../../Canteen/ITA/S18/EifelRules.lean#L136), [`Canteen.ITA.EifelRules.government_only`](../../Canteen/ITA/S18/EifelRules.lean#L140), [`Canteen.ITA.EifelRules.explain`](../../Canteen/ITA/S18/EifelRules.lean#L142)
+
+### R299. Partnerships: leaving members, income rights, inclusion rates, at-risk anti-avoidance, elections, becoming Canadian
+
+**Status:** proven · **Citation:** ITA 96(1.01), (1.2)-(1.8), (2), (2.01), (2.11), (2.6), (2.7), (3), (5)-(9) · **Uses:** R101, R298
+
+A leaving member shares the period's income but its at-risk and cost computations end just before it left. A retired partner selling its income right includes the proceeds, deducting the right's undeducted cost; the right is not capital property. Partnership capital gains are rescaled from the partnership's inclusion fraction to the member's. Specified members' shares on transferred interests are attributed. For the at-risk amount, debts repaid and contributions returned in a series of loans do not count. Partnership elections bind only if made for all members with authority. Late 97(2) and 98(3) elections cost the lesser of 1/4% a month of the excess and $100 a month up to $8,000. A foreign partnership gaining a Canadian member resets foreign property to the lesser of cost and value and forgets earlier losses on it. Proven: the leaving member's period never later, the right deduction within the inclusion, the same fraction leaving gains unchanged, contributions never increased, the $8,000 cap, reset cost within cost, and avoidance residents ignored.
+
+**Lean:** [`Canteen.ITA.PartnershipRules.periodEndFor`](../../Canteen/ITA/S96/PartnershipRules.lean#L40), [`Canteen.ITA.PartnershipRules.rightDeduction`](../../Canteen/ITA/S96/PartnershipRules.lean#L46), [`Canteen.ITA.PartnershipRules.rightIncome`](../../Canteen/ITA/S96/PartnershipRules.lean#L49), [`Canteen.ITA.PartnershipRules.rescale`](../../Canteen/ITA/S96/PartnershipRules.lean#L55), [`Canteen.ITA.PartnershipRules.Era`](../../Canteen/ITA/S96/PartnershipRules.lean#L59), [`Canteen.ITA.PartnershipRules.Era.fraction`](../../Canteen/ITA/S96/PartnershipRules.lean#L68), [`Canteen.ITA.PartnershipRules.attributed`](../../Canteen/ITA/S96/PartnershipRules.lean#L75), [`Canteen.ITA.PartnershipRules.costAddBack`](../../Canteen/ITA/S96/PartnershipRules.lean#L79), [`Canteen.ITA.PartnershipRules.effectiveContribution`](../../Canteen/ITA/S96/PartnershipRules.lean#L84), [`Canteen.ITA.PartnershipRules.stillOwing`](../../Canteen/ITA/S96/PartnershipRules.lean#L88), [`Canteen.ITA.PartnershipRules.electionValid`](../../Canteen/ITA/S96/PartnershipRules.lean#L93), [`Canteen.ITA.PartnershipRules.lateValid`](../../Canteen/ITA/S96/PartnershipRules.lean#L98), [`Canteen.ITA.PartnershipRules.penalty`](../../Canteen/ITA/S96/PartnershipRules.lean#L101), [`Canteen.ITA.PartnershipRules.excess97`](../../Canteen/ITA/S96/PartnershipRules.lean#L103), [`Canteen.ITA.PartnershipRules.excess98`](../../Canteen/ITA/S96/PartnershipRules.lean#L104), [`Canteen.ITA.PartnershipRules.resetCost`](../../Canteen/ITA/S96/PartnershipRules.lean#L108), [`Canteen.ITA.PartnershipRules.earlierLoss`](../../Canteen/ITA/S96/PartnershipRules.lean#L111), [`Canteen.ITA.PartnershipRules.becomesCanadian`](../../Canteen/ITA/S96/PartnershipRules.lean#L114), [`Canteen.ITA.PartnershipRules.period_not_later`](../../Canteen/ITA/S96/PartnershipRules.lean#L120), [`Canteen.ITA.PartnershipRules.rightDeduction_le`](../../Canteen/ITA/S96/PartnershipRules.lean#L126), [`Canteen.ITA.PartnershipRules.rescale_same`](../../Canteen/ITA/S96/PartnershipRules.lean#L132), [`Canteen.ITA.PartnershipRules.contribution_le`](../../Canteen/ITA/S96/PartnershipRules.lean#L138), [`Canteen.ITA.PartnershipRules.penalty_cap`](../../Canteen/ITA/S96/PartnershipRules.lean#L144), [`Canteen.ITA.PartnershipRules.reset_le`](../../Canteen/ITA/S96/PartnershipRules.lean#L147), [`Canteen.ITA.PartnershipRules.avoidance_ignored`](../../Canteen/ITA/S96/PartnershipRules.lean#L149), [`Canteen.ITA.PartnershipRules.explain`](../../Canteen/ITA/S96/PartnershipRules.lean#L151)
 
 ### R70. A corporation's year, to taxable income and tax
 

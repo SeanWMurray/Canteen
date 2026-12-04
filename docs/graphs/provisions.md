@@ -312,8 +312,9 @@ flowchart BT
   v303["127(13) SR&ED transfers"]:::prov
   v304["113(5) hybrid dividends"]:::prov
   v305["18.2(19) EIFEL details"]:::prov
-  v306["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v307["50(2) bad personal-use debts"]:::prov
+  v306["96(2.7) partnership rules"]:::prov
+  v307["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v308["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -442,13 +443,13 @@ flowchart BT
   v91 --> v288
   v163 --> v289
   v209 --> v294
-  v19 --> v306
-  v20 --> v306
-  v32 --> v306
-  v80 --> v306
-  v71 --> v306
-  v81 --> v306
-  v73 --> v306
-  v35 --> v306
+  v19 --> v307
+  v20 --> v307
+  v32 --> v307
+  v80 --> v307
+  v71 --> v307
+  v81 --> v307
+  v73 --> v307
+  v35 --> v307
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
