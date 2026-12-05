@@ -392,6 +392,7 @@ Canteen/
     S127_491/ElectricityRules.lean127.491(4)-(36): clean electricity credit, the rest
     S127_45/TechnologyRules.lean  127.45(1.1)-(20): clean technology credit, the rest
     S127_44/CcusRules.lean        127.44(3)-(17): CCUS credit, the rest
+    S127_49/ManufacturingRules.lean127.49(2.1)-(19): clean technology manufacturing credit, the rest
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

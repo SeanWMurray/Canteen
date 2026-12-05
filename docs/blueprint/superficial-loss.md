@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 366 statements:** 347 proven, 16 encoded, 3 not formalized.
+**Status of the 367 statements:** 348 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -366,16 +366,17 @@ graph TD
   n353["R324 · Clean electricity credit: leaseholds, capital cost, compliance, related transfers and temporary failures"]:::proven
   n354["R325 · Clean technology credit: leaseholds, filing, non-compliance, failures, timing and partnership recapture"]:::proven
   n355["R326 · CCUS credit: development and refurbishment credits, qualified expenditures, storage jurisdictions"]:::proven
-  n356["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n357["R87 · The student loan interest credit"]:::proven
-  n358["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n359["R35 · An individual's year, to taxable income and tax"]:::proven
-  n360["R48 · The minimum tax"]:::proven
-  n361["R11 · The principal residence exemption"]:::proven
-  n362["R2 · Cost of the substituted property"]:::proven
-  n363["N1 · Inputs decided by other provisions"]:::notFormalized
-  n364["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n365["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n356["R327 · Clean technology manufacturing credit: critical mineral certification, cost, transfers and partnerships"]:::proven
+  n357["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n358["R87 · The student loan interest credit"]:::proven
+  n359["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n360["R35 · An individual's year, to taxable income and tax"]:::proven
+  n361["R48 · The minimum tax"]:::proven
+  n362["R11 · The principal residence exemption"]:::proven
+  n363["R2 · Cost of the substituted property"]:::proven
+  n364["N1 · Inputs decided by other provisions"]:::notFormalized
+  n365["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n366["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -833,59 +834,61 @@ graph TD
   n353 --> n354
   n231 --> n355
   n354 --> n355
-  n44 --> n356
-  n45 --> n356
-  n57 --> n356
-  n60 --> n356
-  n77 --> n356
-  n78 --> n356
-  n80 --> n356
-  n101 --> n356
-  n102 --> n356
-  n103 --> n356
-  n44 --> n359
-  n45 --> n359
-  n53 --> n359
-  n55 --> n359
-  n56 --> n359
-  n58 --> n359
-  n73 --> n359
-  n74 --> n359
-  n75 --> n359
-  n76 --> n359
-  n81 --> n359
-  n82 --> n359
-  n83 --> n359
-  n84 --> n359
-  n85 --> n359
-  n87 --> n359
-  n88 --> n359
-  n89 --> n359
-  n90 --> n359
-  n91 --> n359
-  n92 --> n359
-  n93 --> n359
-  n94 --> n359
-  n97 --> n359
-  n100 --> n359
-  n357 --> n359
-  n358 --> n359
+  n233 --> n356
+  n355 --> n356
+  n44 --> n357
+  n45 --> n357
+  n57 --> n357
+  n60 --> n357
+  n77 --> n357
+  n78 --> n357
+  n80 --> n357
+  n101 --> n357
+  n102 --> n357
+  n103 --> n357
+  n44 --> n360
+  n45 --> n360
+  n53 --> n360
+  n55 --> n360
+  n56 --> n360
+  n58 --> n360
+  n73 --> n360
+  n74 --> n360
+  n75 --> n360
+  n76 --> n360
+  n81 --> n360
+  n82 --> n360
+  n83 --> n360
+  n84 --> n360
+  n85 --> n360
+  n87 --> n360
+  n88 --> n360
+  n89 --> n360
+  n90 --> n360
+  n91 --> n360
+  n92 --> n360
+  n93 --> n360
+  n94 --> n360
+  n97 --> n360
+  n100 --> n360
+  n358 --> n360
   n359 --> n360
-  n44 --> n361
-  n50 --> n361
-  n11 --> n362
-  n1 --> n363
-  n5 --> n363
-  n6 --> n363
-  n8 --> n363
-  n37 --> n363
-  n362 --> n363
-  n38 --> n363
-  n30 --> n364
-  n32 --> n365
-  n34 --> n365
-  n39 --> n365
-  n42 --> n365
+  n360 --> n361
+  n44 --> n362
+  n50 --> n362
+  n11 --> n363
+  n1 --> n364
+  n5 --> n364
+  n6 --> n364
+  n8 --> n364
+  n37 --> n364
+  n363 --> n364
+  n38 --> n364
+  n30 --> n365
+  n32 --> n366
+  n34 --> n366
+  n39 --> n366
+  n42 --> n366
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1258,16 +1261,17 @@ graph TD
   n353["R324"]:::proven
   n354["R325"]:::proven
   n355["R326"]:::proven
-  n356["R70"]:::proven
-  n357["R87"]:::proven
-  n358["R94"]:::proven
-  n359["R35"]:::proven
-  n360["R48"]:::proven
-  n361["R11"]:::proven
-  n362["R2"]:::proven
-  n363["N1"]:::notFormalized
-  n364["N2"]:::notFormalized
-  n365["N4"]:::notFormalized
+  n356["R327"]:::proven
+  n357["R70"]:::proven
+  n358["R87"]:::proven
+  n359["R94"]:::proven
+  n360["R35"]:::proven
+  n361["R48"]:::proven
+  n362["R11"]:::proven
+  n363["R2"]:::proven
+  n364["N1"]:::notFormalized
+  n365["N2"]:::notFormalized
+  n366["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1805,68 +1809,70 @@ graph TD
   n353 -.-> n354
   n231 --> n355
   n354 -.-> n355
-  n44 --> n356
-  n57 --> n356
-  n45 --> n356
-  n101 --> n356
-  n102 --> n356
-  n103 --> n356
-  n78 --> n356
-  n77 --> n356
-  n80 --> n356
-  n60 -.-> n356
-  n93 --> n359
-  n55 --> n359
-  n94 --> n359
-  n81 --> n359
-  n91 --> n359
-  n84 --> n359
-  n58 --> n359
-  n87 --> n359
-  n97 --> n359
-  n358 --> n359
-  n44 --> n359
-  n73 --> n359
-  n56 --> n359
-  n100 --> n359
-  n92 --> n359
-  n85 --> n359
-  n53 --> n359
-  n45 --> n359
-  n89 --> n359
-  n90 --> n359
-  n357 --> n359
-  n82 --> n359
-  n74 --> n359
-  n83 --> n359
-  n76 --> n359
-  n75 --> n359
-  n88 -.-> n359
+  n233 -.-> n356
+  n355 -.-> n356
+  n44 --> n357
+  n57 --> n357
+  n45 --> n357
+  n101 --> n357
+  n102 --> n357
+  n103 --> n357
+  n78 --> n357
+  n77 --> n357
+  n80 --> n357
+  n60 -.-> n357
+  n93 --> n360
   n55 --> n360
-  n359 --> n360
+  n94 --> n360
   n81 --> n360
   n91 --> n360
   n84 --> n360
   n58 --> n360
   n87 --> n360
+  n97 --> n360
+  n359 --> n360
+  n44 --> n360
   n73 --> n360
-  n45 --> n360
+  n56 --> n360
   n100 --> n360
-  n44 -.-> n361
-  n50 -.-> n361
-  n11 -.-> n362
-  n1 -.-> n363
-  n5 -.-> n363
-  n6 -.-> n363
-  n8 -.-> n363
-  n37 -.-> n363
-  n362 -.-> n363
-  n38 -.-> n363
-  n30 -.-> n364
-  n32 -.-> n365
-  n34 -.-> n365
-  n39 -.-> n365
-  n42 -.-> n365
+  n92 --> n360
+  n85 --> n360
+  n53 --> n360
+  n45 --> n360
+  n89 --> n360
+  n90 --> n360
+  n358 --> n360
+  n82 --> n360
+  n74 --> n360
+  n83 --> n360
+  n76 --> n360
+  n75 --> n360
+  n88 -.-> n360
+  n55 --> n361
+  n360 --> n361
+  n81 --> n361
+  n91 --> n361
+  n84 --> n361
+  n58 --> n361
+  n87 --> n361
+  n73 --> n361
+  n45 --> n361
+  n100 --> n361
+  n44 -.-> n362
+  n50 -.-> n362
+  n11 -.-> n363
+  n1 -.-> n364
+  n5 -.-> n364
+  n6 -.-> n364
+  n8 -.-> n364
+  n37 -.-> n364
+  n363 -.-> n364
+  n38 -.-> n364
+  n30 -.-> n365
+  n32 -.-> n366
+  n34 -.-> n366
+  n39 -.-> n366
+  n42 -.-> n366
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4733,6 +4739,14 @@ A small nuclear leasehold is the property for the clean technology credit; the f
 The cumulative CCUS development credit is the specified percentage of qualified expenditures before commercial operations, and the refurbishment credit that of later ones, capped at 10% of the earlier; qualified expenditures exclude amounts before 2022 or after 2040, used, already-credited or otherwise-credited property, preliminary work, section 21 interest and property flipped in the year, are net of non-government assistance, and are incurred in the later of the expense and acquisition (or import) years; a revised plan is required on a fall of more than five points or a ministerial request, the projected percentage nil while overdue; British Columbia, Saskatchewan and Alberta are designated storage jurisdictions, others from designation until a revocation at least 30 days out, with storage grandfathered from earlier expenditures. Proven: post-commercial expenditures never exceed 10% of pre-commercial ones, and an overdue plan yields no credit.
 
 **Lean:** [`Canteen.ITA.CcusRules.Spend`](../../Canteen/ITA/S127_44/CcusRules.lean#L45), [`Canteen.ITA.CcusRules.postCommercialAllowed`](../../Canteen/ITA/S127_44/CcusRules.lean#L71), [`Canteen.ITA.CcusRules.post_capped`](../../Canteen/ITA/S127_44/CcusRules.lean#L77), [`Canteen.ITA.CcusRules.development`](../../Canteen/ITA/S127_44/CcusRules.lean#L85), [`Canteen.ITA.CcusRules.refurbishment`](../../Canteen/ITA/S127_44/CcusRules.lean#L90), [`Canteen.ITA.CcusRules.revisionRequired`](../../Canteen/ITA/S127_44/CcusRules.lean#L97), [`Canteen.ITA.CcusRules.projected`](../../Canteen/ITA/S127_44/CcusRules.lean#L101), [`Canteen.ITA.CcusRules.overdue_no_credit`](../../Canteen/ITA/S127_44/CcusRules.lean#L104), [`Canteen.ITA.CcusRules.Jurisdiction`](../../Canteen/ITA/S127_44/CcusRules.lean#L109), [`Canteen.ITA.CcusRules.revocationEffective`](../../Canteen/ITA/S127_44/CcusRules.lean#L121), [`Canteen.ITA.CcusRules.storageCounts`](../../Canteen/ITA/S127_44/CcusRules.lean#L124), [`Canteen.ITA.CcusRules.memberShare`](../../Canteen/ITA/S127_44/CcusRules.lean#L131), [`Canteen.ITA.CcusRules.creditAllowed`](../../Canteen/ITA/S127_44/CcusRules.lean#L135), [`Canteen.ITA.CcusRules.formAccepted`](../../Canteen/ITA/S127_44/CcusRules.lean#L137), [`Canteen.ITA.CcusRules.explain`](../../Canteen/ITA/S127_44/CcusRules.lean#L139)
+
+### R327. Clean technology manufacturing credit: critical mineral certification, cost, transfers and partnerships
+
+**Status:** proven · **Citation:** ITA 127.49(2.1)-(8), (13)-(19) · **Uses:** R204, R326
+
+The clean technology manufacturing credit on critical mineral extraction property is nil without an independent certification that it serves a particular site under a plan primarily targeting qualifying materials by the value of expected outputs, valued by the elected fair market value or safe harbour price method; the form is due within a year of the filing-due date (or by 2026); capital cost excludes other credited amounts and section 21 interest and is net of assistance; there is no recapture on a related transfer for a CTM use; and a partnership's members add their shares of the lesser of the credit included and the credit percentage of proceeds or value. Proven: the capital cost never exceeds cost and the partnership amount never exceeds the credit included.
+
+**Lean:** [`Canteen.ITA.ManufacturingRules.Method`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L35), [`Canteen.ITA.ManufacturingRules.Output`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L38), [`Canteen.ITA.ManufacturingRules.qualifyingValue`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L51), [`Canteen.ITA.ManufacturingRules.totalValue`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L52), [`Canteen.ITA.ManufacturingRules.primarilyTargets`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L54), [`Canteen.ITA.ManufacturingRules.miningCredit`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L57), [`Canteen.ITA.ManufacturingRules.formTimely`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L63), [`Canteen.ITA.ManufacturingRules.acquiredAt`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L65), [`Canteen.ITA.ManufacturingRules.capitalCost`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L67), [`Canteen.ITA.ManufacturingRules.cost_le`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L73), [`Canteen.ITA.ManufacturingRules.laterCost`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L78), [`Canteen.ITA.ManufacturingRules.memberShare`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L82), [`Canteen.ITA.ManufacturingRules.recaptureApplies`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L85), [`Canteen.ITA.ManufacturingRules.partnershipAmount`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L88), [`Canteen.ITA.ManufacturingRules.partnership_le`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L93), [`Canteen.ITA.ManufacturingRules.formerMemberLimit`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L99), [`Canteen.ITA.ManufacturingRules.explain`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L101)
 
 ### R70. A corporation's year, to taxable income and tax
 

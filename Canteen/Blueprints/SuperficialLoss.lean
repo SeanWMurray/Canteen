@@ -325,6 +325,7 @@ import Canteen.ITA.S127_48.HydrogenRules
 import Canteen.ITA.S127_491.ElectricityRules
 import Canteen.ITA.S127_45.TechnologyRules
 import Canteen.ITA.S127_44.CcusRules
+import Canteen.ITA.S127_49.ManufacturingRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4614,6 +4615,24 @@ def blueprint : Blueprint where
             ``CcusRules.revocationEffective, ``CcusRules.storageCounts, ``CcusRules.memberShare,
             ``CcusRules.creditAllowed, ``CcusRules.formAccepted, ``CcusRules.explain],
           uses := ["R202", "R325"] },
+        { id := "R327", kind := .law, title := "Clean technology manufacturing credit: critical mineral certification, cost, transfers and partnerships", citation := "ITA 127.49(2.1)-(8), (13)-(19)"
+          statement := "The clean technology manufacturing credit on critical mineral extraction property is nil without an " ++
+            "independent certification that it serves a particular site under a plan primarily targeting qualifying " ++
+            "materials by the value of expected outputs, valued by the elected fair market value or safe harbour " ++
+            "price method; the form is due within a year of the filing-due date (or by 2026); capital cost excludes " ++
+            "other credited amounts and section 21 interest and is net of assistance; there is no recapture on a " ++
+            "related transfer for a CTM use; and a partnership's members add their shares of the lesser of the credit " ++
+            "included and the credit percentage of proceeds or value. Proven: the capital cost never exceeds cost and " ++
+            "the partnership amount never exceeds the credit included."
+          lean := [``ManufacturingRules.Method, ``ManufacturingRules.Output,
+            ``ManufacturingRules.qualifyingValue, ``ManufacturingRules.totalValue,
+            ``ManufacturingRules.primarilyTargets, ``ManufacturingRules.miningCredit,
+            ``ManufacturingRules.formTimely, ``ManufacturingRules.acquiredAt,
+            ``ManufacturingRules.capitalCost, ``ManufacturingRules.cost_le, ``ManufacturingRules.laterCost,
+            ``ManufacturingRules.memberShare, ``ManufacturingRules.recaptureApplies,
+            ``ManufacturingRules.partnershipAmount, ``ManufacturingRules.partnership_le,
+            ``ManufacturingRules.formerMemberLimit, ``ManufacturingRules.explain],
+          uses := ["R204", "R326"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

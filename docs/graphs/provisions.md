@@ -340,8 +340,9 @@ flowchart BT
   v331["127.491 electricity rules"]:::prov
   v332["127.45(17) partnership recapture"]:::prov
   v333["127.44(4) CCUS development credit"]:::prov
-  v334["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v335["50(2) bad personal-use debts"]:::prov
+  v334["127.49(2.1) critical mineral certification"]:::prov
+  v335["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v336["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -474,13 +475,13 @@ flowchart BT
   v208 --> v330
   v210 --> v331
   v209 --> v333
-  v19 --> v334
-  v20 --> v334
-  v32 --> v334
-  v80 --> v334
-  v71 --> v334
-  v81 --> v334
-  v73 --> v334
-  v35 --> v334
+  v19 --> v335
+  v20 --> v335
+  v32 --> v335
+  v80 --> v335
+  v71 --> v335
+  v81 --> v335
+  v73 --> v335
+  v35 --> v335
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

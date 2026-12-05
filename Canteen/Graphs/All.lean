@@ -312,6 +312,7 @@ import Canteen.ITA.S127_48.HydrogenRules
 import Canteen.ITA.S127_491.ElectricityRules
 import Canteen.ITA.S127_45.TechnologyRules
 import Canteen.ITA.S127_44.CcusRules
+import Canteen.ITA.S127_49.ManufacturingRules
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -739,6 +740,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S127_491.ElectricityRules, "127.491 electricity rules"),
    (`Canteen.ITA.S127_45.TechnologyRules, "127.45(17) partnership recapture"),
    (`Canteen.ITA.S127_44.CcusRules, "127.44(4) CCUS development credit"),
+   (`Canteen.ITA.S127_49.ManufacturingRules, "127.49(2.1) critical mineral certification"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

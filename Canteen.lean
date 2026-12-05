@@ -354,6 +354,7 @@ import Canteen.ITA.S127_48.HydrogenRules
 import Canteen.ITA.S127_491.ElectricityRules
 import Canteen.ITA.S127_45.TechnologyRules
 import Canteen.ITA.S127_44.CcusRules
+import Canteen.ITA.S127_49.ManufacturingRules
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -753,3 +754,4 @@ import Canteen.Tests.HydrogenRules
 import Canteen.Tests.ElectricityRules
 import Canteen.Tests.TechnologyRules
 import Canteen.Tests.CcusRules
+import Canteen.Tests.ManufacturingRules
