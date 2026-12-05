@@ -320,6 +320,7 @@ import Canteen.ITA.S10_1.DerivativesMarkToMarket
 import Canteen.ITA.S212.WithholdingRest
 import Canteen.ITA.S135.PatronageRules
 import Canteen.ITA.S130_1.MortgageInvestment
+import Canteen.ITA.S66.ExplorationRules
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -755,6 +756,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S212.WithholdingRest, "212(19) dealers tax"),
    (`Canteen.ITA.S135.PatronageRules, "135(4) patronage allocation"),
    (`Canteen.ITA.S130_1.MortgageInvestment, "130.1 MICs"),
+   (`Canteen.ITA.S66.ExplorationRules, "66(10.4) joint exploration"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

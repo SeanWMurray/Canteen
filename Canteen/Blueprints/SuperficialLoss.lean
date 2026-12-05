@@ -333,6 +333,7 @@ import Canteen.ITA.S10_1.DerivativesMarkToMarket
 import Canteen.ITA.S212.WithholdingRest
 import Canteen.ITA.S135.PatronageRules
 import Canteen.ITA.S130_1.MortgageInvestment
+import Canteen.ITA.S66.ExplorationRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4745,6 +4746,23 @@ def blueprint : Blueprint where
             ``MortgageInvestment.Character, ``MortgageInvestment.character, ``MortgageInvestment.flow_through,
             ``MortgageInvestment.explain],
           uses := ["R254", "R333"] },
+        { id := "R335", kind := .law, title := "Pre-1972 exploration expenses, foreign allocations, dealers, joint exploration corporations, trust LREs", citation := "ITA 66(1), (3), (4.1)-(4.3), (5), (10.4), (11.5), (11.6), (15.1)"
+          statement := "A principal-business corporation deducts pre-1972 Canadian exploration and development expenses up to " ++
+            "its income net of intercorporate dividend deductions, others as they choose; foreign exploration " ++
+            "deductions are allocated among countries reasonably; dealers in resource rights get no resource " ++
+            "deductions; expenses renounced by a joint exploration corporation reduce the cost of what the payer " ++
+            "received, any excess being a capital gain or entering 59(3.2); and a trust subject to a loss restriction " ++
+            "event becomes a successor of its own resource pools, its partnership property and production income " ++
+            "measured by its wind-up share. Proven: the deduction never exceeds the pool, and a renunciation is split " ++
+            "exactly between cost reduction and gain."
+          lean := [``ExplorationRules.principalBusiness, ``ExplorationRules.other,
+            ``ExplorationRules.resourceDeductionsAllowed, ``ExplorationRules.pbc_le,
+            ``ExplorationRules.allocate, ``ExplorationRules.Consideration, ``ExplorationRules.Renunciation,
+            ``ExplorationRules.renounce, ``ExplorationRules.capital_split,
+            ``ExplorationRules.affiliatedThroughout, ``ExplorationRules.deemedHolding,
+            ``ExplorationRules.productionIncome, ``ExplorationRules.laterSuccessor,
+            ``ExplorationRules.counted, ``ExplorationRules.explain],
+          uses := ["R169", "R290", "R334"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
