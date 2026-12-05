@@ -306,6 +306,7 @@ import Canteen.ITA.S85_1.ForeignShareExchange
 import Canteen.ITA.S128_1.CorporateImmigration
 import Canteen.ITA.S18.ThinCapAttribution
 import Canteen.ITA.S111.LossRules
+import Canteen.ITA.S183_3.RepurchaseTax
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -727,6 +728,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S128_1.CorporateImmigration, "128.1(2) corporate immigration"),
    (`Canteen.ITA.S18.ThinCapAttribution, "18(5.3) thin cap attribution"),
    (`Canteen.ITA.S111.LossRules, "111(9) non-resident losses"),
+   (`Canteen.ITA.S183_3.RepurchaseTax, "183.3 equity repurchase tax"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

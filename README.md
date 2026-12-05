@@ -386,6 +386,7 @@ Canteen/
     S128_1/CorporateImmigration.lean128.1(1)(a), (c.1)-(c.3), (1.1)-(3): corporate immigration
     S18/ThinCapAttribution.lean   18(5.2)-(5.4), (10), (11): thin cap attribution, plans abroad, registered-plan borrowing
     S111/LossRules.lean           111(5.01), (6), (7), (9), (11): capacity after an LRE, farm losses, non-residents
+    S183_3/RepurchaseTax.lean     183.3, 183.4: tax on repurchases of equity
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

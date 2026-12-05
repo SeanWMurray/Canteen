@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 360 statements:** 341 proven, 16 encoded, 3 not formalized.
+**Status of the 361 statements:** 342 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -360,16 +360,17 @@ graph TD
   n347["R318 · Corporations becoming resident: immigration dividends and paid-up capital"]:::proven
   n348["R319 · Thin capitalization of non-residents and trusts; benefit plans abroad; borrowing for registered plans"]:::proven
   n349["R320 · Excess capacity after a loss restriction event, farm losses used elsewhere, non-residents' losses"]:::proven
-  n350["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n351["R87 · The student loan interest credit"]:::proven
-  n352["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n353["R35 · An individual's year, to taxable income and tax"]:::proven
-  n354["R48 · The minimum tax"]:::proven
-  n355["R11 · The principal residence exemption"]:::proven
-  n356["R2 · Cost of the substituted property"]:::proven
-  n357["N1 · Inputs decided by other provisions"]:::notFormalized
-  n358["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n359["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n350["R321 · Tax on repurchases of equity"]:::proven
+  n351["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n352["R87 · The student loan interest credit"]:::proven
+  n353["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n354["R35 · An individual's year, to taxable income and tax"]:::proven
+  n355["R48 · The minimum tax"]:::proven
+  n356["R11 · The principal residence exemption"]:::proven
+  n357["R2 · Cost of the substituted property"]:::proven
+  n358["N1 · Inputs decided by other provisions"]:::notFormalized
+  n359["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n360["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -813,59 +814,62 @@ graph TD
   n138 --> n349
   n173 --> n349
   n348 --> n349
-  n44 --> n350
-  n45 --> n350
-  n57 --> n350
-  n60 --> n350
-  n77 --> n350
-  n78 --> n350
-  n80 --> n350
-  n101 --> n350
-  n102 --> n350
-  n103 --> n350
-  n44 --> n353
-  n45 --> n353
-  n53 --> n353
-  n55 --> n353
-  n56 --> n353
-  n58 --> n353
-  n73 --> n353
-  n74 --> n353
-  n75 --> n353
-  n76 --> n353
-  n81 --> n353
-  n82 --> n353
-  n83 --> n353
-  n84 --> n353
-  n85 --> n353
-  n87 --> n353
-  n88 --> n353
-  n89 --> n353
-  n90 --> n353
-  n91 --> n353
-  n92 --> n353
-  n93 --> n353
-  n94 --> n353
-  n97 --> n353
-  n100 --> n353
-  n351 --> n353
-  n352 --> n353
+  n292 --> n350
+  n299 --> n350
+  n349 --> n350
+  n44 --> n351
+  n45 --> n351
+  n57 --> n351
+  n60 --> n351
+  n77 --> n351
+  n78 --> n351
+  n80 --> n351
+  n101 --> n351
+  n102 --> n351
+  n103 --> n351
+  n44 --> n354
+  n45 --> n354
+  n53 --> n354
+  n55 --> n354
+  n56 --> n354
+  n58 --> n354
+  n73 --> n354
+  n74 --> n354
+  n75 --> n354
+  n76 --> n354
+  n81 --> n354
+  n82 --> n354
+  n83 --> n354
+  n84 --> n354
+  n85 --> n354
+  n87 --> n354
+  n88 --> n354
+  n89 --> n354
+  n90 --> n354
+  n91 --> n354
+  n92 --> n354
+  n93 --> n354
+  n94 --> n354
+  n97 --> n354
+  n100 --> n354
+  n352 --> n354
   n353 --> n354
-  n44 --> n355
-  n50 --> n355
-  n11 --> n356
-  n1 --> n357
-  n5 --> n357
-  n6 --> n357
-  n8 --> n357
-  n37 --> n357
-  n356 --> n357
-  n38 --> n357
-  n30 --> n358
-  n32 --> n359
-  n34 --> n359
-  n39 --> n359
-  n42 --> n359
+  n354 --> n355
+  n44 --> n356
+  n50 --> n356
+  n11 --> n357
+  n1 --> n358
+  n5 --> n358
+  n6 --> n358
+  n8 --> n358
+  n37 --> n358
+  n357 --> n358
+  n38 --> n358
+  n30 --> n359
+  n32 --> n360
+  n34 --> n360
+  n39 --> n360
+  n42 --> n360
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1232,16 +1236,17 @@ graph TD
   n347["R318"]:::proven
   n348["R319"]:::proven
   n349["R320"]:::proven
-  n350["R70"]:::proven
-  n351["R87"]:::proven
-  n352["R94"]:::proven
-  n353["R35"]:::proven
-  n354["R48"]:::proven
-  n355["R11"]:::proven
-  n356["R2"]:::proven
-  n357["N1"]:::notFormalized
-  n358["N2"]:::notFormalized
-  n359["N4"]:::notFormalized
+  n350["R321"]:::proven
+  n351["R70"]:::proven
+  n352["R87"]:::proven
+  n353["R94"]:::proven
+  n354["R35"]:::proven
+  n355["R48"]:::proven
+  n356["R11"]:::proven
+  n357["R2"]:::proven
+  n358["N1"]:::notFormalized
+  n359["N2"]:::notFormalized
+  n360["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1765,68 +1770,71 @@ graph TD
   n138 -.-> n349
   n173 -.-> n349
   n348 -.-> n349
-  n44 --> n350
-  n57 --> n350
-  n45 --> n350
-  n101 --> n350
-  n102 --> n350
-  n103 --> n350
-  n78 --> n350
-  n77 --> n350
-  n80 --> n350
-  n60 -.-> n350
-  n93 --> n353
-  n55 --> n353
-  n94 --> n353
-  n81 --> n353
-  n91 --> n353
-  n84 --> n353
-  n58 --> n353
-  n87 --> n353
-  n97 --> n353
-  n352 --> n353
-  n44 --> n353
-  n73 --> n353
-  n56 --> n353
-  n100 --> n353
-  n92 --> n353
-  n85 --> n353
-  n53 --> n353
-  n45 --> n353
-  n89 --> n353
-  n90 --> n353
-  n351 --> n353
-  n82 --> n353
-  n74 --> n353
-  n83 --> n353
-  n76 --> n353
-  n75 --> n353
-  n88 -.-> n353
+  n292 -.-> n350
+  n299 -.-> n350
+  n349 -.-> n350
+  n44 --> n351
+  n57 --> n351
+  n45 --> n351
+  n101 --> n351
+  n102 --> n351
+  n103 --> n351
+  n78 --> n351
+  n77 --> n351
+  n80 --> n351
+  n60 -.-> n351
+  n93 --> n354
   n55 --> n354
-  n353 --> n354
+  n94 --> n354
   n81 --> n354
   n91 --> n354
   n84 --> n354
   n58 --> n354
   n87 --> n354
+  n97 --> n354
+  n353 --> n354
+  n44 --> n354
   n73 --> n354
-  n45 --> n354
+  n56 --> n354
   n100 --> n354
-  n44 -.-> n355
-  n50 -.-> n355
-  n11 -.-> n356
-  n1 -.-> n357
-  n5 -.-> n357
-  n6 -.-> n357
-  n8 -.-> n357
-  n37 -.-> n357
-  n356 -.-> n357
-  n38 -.-> n357
-  n30 -.-> n358
-  n32 -.-> n359
-  n34 -.-> n359
-  n39 -.-> n359
-  n42 -.-> n359
+  n92 --> n354
+  n85 --> n354
+  n53 --> n354
+  n45 --> n354
+  n89 --> n354
+  n90 --> n354
+  n352 --> n354
+  n82 --> n354
+  n74 --> n354
+  n83 --> n354
+  n76 --> n354
+  n75 --> n354
+  n88 -.-> n354
+  n55 --> n355
+  n354 --> n355
+  n81 --> n355
+  n91 --> n355
+  n84 --> n355
+  n58 --> n355
+  n87 --> n355
+  n73 --> n355
+  n45 --> n355
+  n100 --> n355
+  n44 -.-> n356
+  n50 -.-> n356
+  n11 -.-> n357
+  n1 -.-> n358
+  n5 -.-> n358
+  n6 -.-> n358
+  n8 -.-> n358
+  n37 -.-> n358
+  n357 -.-> n358
+  n38 -.-> n358
+  n30 -.-> n359
+  n32 -.-> n360
+  n34 -.-> n360
+  n39 -.-> n360
+  n42 -.-> n360
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4645,6 +4653,14 @@ A non-resident is a specified shareholder or beneficiary of itself; its equity a
 After a loss restriction event, any taxpayer's cumulative unused excess capacity ignores the subject's excess, absorbed and transferred capacity of years ending before; a farm loss added to land's cost on its sale or used under section 101 is not a loss; a non-resident's losses are computed from its Canadian employment, non-treaty-protected Canadian businesses and taxable Canadian property, and 115(1)(a) income only (for the non-resident part of a section 114 year); and a partner shares a partnership's fuel tax rebate by income. Proven: the subject's own earlier capacity is wiped out, a farm loss never grows, and foreign losses never count.
 
 **Lean:** [`Canteen.ITA.LossRules.Capacity`](../../Canteen/ITA/S111/LossRules.lean#L34), [`Canteen.ITA.LossRules.cumulative`](../../Canteen/ITA/S111/LossRules.lean#L47), [`Canteen.ITA.LossRules.plain`](../../Canteen/ITA/S111/LossRules.lean#L52), [`Canteen.ITA.LossRules.wiped`](../../Canteen/ITA/S111/LossRules.lean#L55), [`Canteen.ITA.LossRules.farmLossRemaining`](../../Canteen/ITA/S111/LossRules.lean#L62), [`Canteen.ITA.LossRules.farm_le`](../../Canteen/ITA/S111/LossRules.lean#L65), [`Canteen.ITA.LossRules.Source`](../../Canteen/ITA/S111/LossRules.lean#L70), [`Canteen.ITA.LossRules.Item`](../../Canteen/ITA/S111/LossRules.lean#L87), [`Canteen.ITA.LossRules.nonResidentLoss`](../../Canteen/ITA/S111/LossRules.lean#L98), [`Canteen.ITA.LossRules.foreign_ignored`](../../Canteen/ITA/S111/LossRules.lean#L103), [`Canteen.ITA.LossRules.rebateShare`](../../Canteen/ITA/S111/LossRules.lean#L108), [`Canteen.ITA.LossRules.explain`](../../Canteen/ITA/S111/LossRules.lean#L112)
+
+### R321. Tax on repurchases of equity
+
+**Status:** proven · **Citation:** ITA 183.3, 183.4 · **Uses:** R263, R270, R320
+
+A covered entity (a listed resident corporation other than a mutual fund corporation, a REIT, or a SIFT or SIFT-like trust or partnership) pays 2% of the fair market value of equity, other than substantive debt, it (or a specified affiliate, other than a dealer acting as agent or an employee plan) redeems, acquires or cancels in the year outside reorganization transactions, plus the non-equity part of share-exchange and amalgamation reorganizations, less equity issued in qualifying issuances for cash, to employees or for active business property; nothing if the gross is under $1,000,000 (prorated for short years); transactions whose primary purpose is to reduce the base are counted anyway. Proven: below the threshold or not covered, no tax; never more than 2% of the gross; a buyback matched by qualifying issuances is untaxed.
+
+**Lean:** [`Canteen.ITA.RepurchaseTax.Kind`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L48), [`Canteen.ITA.RepurchaseTax.covered`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L58), [`Canteen.ITA.RepurchaseTax.substantiveDebt`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L61), [`Canteen.ITA.RepurchaseTax.specifiedAffiliate`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L65), [`Canteen.ITA.RepurchaseTax.Reorg`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L70), [`Canteen.ITA.RepurchaseTax.Acquirer`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L77), [`Canteen.ITA.RepurchaseTax.Buyback`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L91), [`Canteen.ITA.RepurchaseTax.Issue`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L115), [`Canteen.ITA.RepurchaseTax.Issuance`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L128), [`Canteen.ITA.RepurchaseTax.Year`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L140), [`Canteen.ITA.RepurchaseTax.below_threshold`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L161), [`Canteen.ITA.RepurchaseTax.not_covered`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L164), [`Canteen.ITA.RepurchaseTax.tax_le`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L170), [`Canteen.ITA.RepurchaseTax.matched`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L176), [`Canteen.ITA.RepurchaseTax.returnDays`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L187), [`Canteen.ITA.RepurchaseTax.explain`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L195)
 
 ### R70. A corporation's year, to taxable income and tax
 

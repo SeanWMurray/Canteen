@@ -334,8 +334,9 @@ flowchart BT
   v325["128.1(2) corporate immigration"]:::prov
   v326["18(5.3) thin cap attribution"]:::prov
   v327["111(9) non-resident losses"]:::prov
-  v328["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v329["50(2) bad personal-use debts"]:::prov
+  v328["183.3 equity repurchase tax"]:::prov
+  v329["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v330["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -465,13 +466,13 @@ flowchart BT
   v163 --> v289
   v209 --> v294
   v182 --> v310
-  v19 --> v328
-  v20 --> v328
-  v32 --> v328
-  v80 --> v328
-  v71 --> v328
-  v81 --> v328
-  v73 --> v328
-  v35 --> v328
+  v19 --> v329
+  v20 --> v329
+  v32 --> v329
+  v80 --> v329
+  v71 --> v329
+  v81 --> v329
+  v73 --> v329
+  v35 --> v329
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

@@ -319,6 +319,7 @@ import Canteen.ITA.S85_1.ForeignShareExchange
 import Canteen.ITA.S128_1.CorporateImmigration
 import Canteen.ITA.S18.ThinCapAttribution
 import Canteen.ITA.S111.LossRules
+import Canteen.ITA.S183_3.RepurchaseTax
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4513,6 +4514,22 @@ def blueprint : Blueprint where
             ``LossRules.nonResidentLoss, ``LossRules.foreign_ignored, ``LossRules.rebateShare,
             ``LossRules.explain],
           uses := ["R71", "R109", "R144", "R319"] },
+        { id := "R321", kind := .law, title := "Tax on repurchases of equity", citation := "ITA 183.3, 183.4"
+          statement := "A covered entity (a listed resident corporation other than a mutual fund corporation, a REIT, or a SIFT " ++
+            "or SIFT-like trust or partnership) pays 2% of the fair market value of equity, other than substantive " ++
+            "debt, it (or a specified affiliate, other than a dealer acting as agent or an employee plan) redeems, " ++
+            "acquires or cancels in the year outside reorganization transactions, plus the non-equity part of " ++
+            "share-exchange and amalgamation reorganizations, less equity issued in qualifying issuances for cash, to " ++
+            "employees or for active business property; nothing if the gross is under $1,000,000 (prorated for short " ++
+            "years); transactions whose primary purpose is to reduce the base are counted anyway. Proven: below the " ++
+            "threshold or not covered, no tax; never more than 2% of the gross; a buyback matched by qualifying " ++
+            "issuances is untaxed."
+          lean := [``RepurchaseTax.Kind, ``RepurchaseTax.covered, ``RepurchaseTax.substantiveDebt,
+            ``RepurchaseTax.specifiedAffiliate, ``RepurchaseTax.Reorg, ``RepurchaseTax.Acquirer,
+            ``RepurchaseTax.Buyback, ``RepurchaseTax.Issue, ``RepurchaseTax.Issuance, ``RepurchaseTax.Year,
+            ``RepurchaseTax.below_threshold, ``RepurchaseTax.not_covered, ``RepurchaseTax.tax_le,
+            ``RepurchaseTax.matched, ``RepurchaseTax.returnDays, ``RepurchaseTax.explain],
+          uses := ["R263", "R270", "R320"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
