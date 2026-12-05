@@ -322,6 +322,7 @@ import Canteen.ITA.S111.LossRules
 import Canteen.ITA.S183_3.RepurchaseTax
 import Canteen.ITA.S123_6.BankSurtax
 import Canteen.ITA.S127_48.HydrogenRules
+import Canteen.ITA.S127_491.ElectricityRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4565,6 +4566,21 @@ def blueprint : Blueprint where
             ``HydrogenRules.recapture_le, ``HydrogenRules.full_recapture, ``HydrogenRules.formerMemberLimit,
             ``HydrogenRules.explain],
           uses := ["R201", "R322"] },
+        { id := "R324", kind := .law, title := "Clean electricity credit: leaseholds, capital cost, compliance, related transfers and temporary failures", citation := "ITA 127.491(4)-(14), (19)-(36)"
+          statement := "A nuclear leasehold is the property for the clean electricity credit; a late form counts within a year " ++
+            "(or by 2026); property is acquired when available for use; capital cost excludes other clean credits, " ++
+            "section 21 interest, preliminary work, and property sharing a CCUS or hydrogen credit, and is net of " ++
+            "assistance and unpaid amounts; property in substantial environmental non-compliance does not qualify; " ++
+            "natural gas systems report for 20 years with a 4%-a-year penalty for late reports; and there is no " ++
+            "recapture on a transfer to a related qualifying entity or for unabated running caused by a system " ++
+            "failure beyond control. Proven: the net cost never exceeds cost, the penalty never exceeds the credits, " ++
+            "and a related transfer recaptures nothing."
+          lean := [``ElectricityRules.Leasehold, ``ElectricityRules.formTimely, ``ElectricityRules.acquiredAt,
+            ``ElectricityRules.Cost, ``ElectricityRules.net_le, ``ElectricityRules.laterCost,
+            ``ElectricityRules.memberShare, ``ElectricityRules.reportPenalty, ``ElectricityRules.penalty_le,
+            ``ElectricityRules.reportDue, ``ElectricityRules.Event, ``ElectricityRules.related_none,
+            ``ElectricityRules.formerMemberLimit, ``ElectricityRules.explain],
+          uses := ["R203", "R323"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

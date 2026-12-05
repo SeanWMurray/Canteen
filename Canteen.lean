@@ -351,6 +351,7 @@ import Canteen.ITA.S111.LossRules
 import Canteen.ITA.S183_3.RepurchaseTax
 import Canteen.ITA.S123_6.BankSurtax
 import Canteen.ITA.S127_48.HydrogenRules
+import Canteen.ITA.S127_491.ElectricityRules
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -747,3 +748,4 @@ import Canteen.Tests.LossRules
 import Canteen.Tests.RepurchaseTax
 import Canteen.Tests.BankSurtax
 import Canteen.Tests.HydrogenRules
+import Canteen.Tests.ElectricityRules
