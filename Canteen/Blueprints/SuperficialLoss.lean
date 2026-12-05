@@ -323,6 +323,7 @@ import Canteen.ITA.S183_3.RepurchaseTax
 import Canteen.ITA.S123_6.BankSurtax
 import Canteen.ITA.S127_48.HydrogenRules
 import Canteen.ITA.S127_491.ElectricityRules
+import Canteen.ITA.S127_45.TechnologyRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4581,6 +4582,20 @@ def blueprint : Blueprint where
             ``ElectricityRules.reportDue, ``ElectricityRules.Event, ``ElectricityRules.related_none,
             ``ElectricityRules.formerMemberLimit, ``ElectricityRules.explain],
           uses := ["R203", "R323"] },
+        { id := "R325", kind := .law, title := "Clean technology credit: leaseholds, filing, non-compliance, failures, timing and partnership recapture", citation := "ITA 127.45(1.1), (3), (5.1), (5.2), (7)-(9), (14)-(20)"
+          statement := "A small nuclear leasehold is the property for the clean technology credit; the form is due within a year " ++
+            "of the filing-due date (or by 2026); property in substantial environmental non-compliance does not " ++
+            "qualify; unabated running caused by a failure beyond the taxpayer's control is not a non-clean use; " ++
+            "repaid assistance and cost paid more than 180 days after year-end are new property; and on a " ++
+            "partnership's disposition, conversion or export within 10 years each member adds its share of the lesser " ++
+            "of the credit included and the credit percentage of proceeds or value, a former member's joint liability " ++
+            "limited to its credits. Proven: the partnership amount never exceeds the credit included."
+          lean := [``TechnologyRules.leaseholdCost, ``TechnologyRules.leaseholdProceeds,
+            ``TechnologyRules.formTimely, ``TechnologyRules.qualifies, ``TechnologyRules.nonCleanUse,
+            ``TechnologyRules.costNow, ``TechnologyRules.laterCost, ``TechnologyRules.memberShare,
+            ``TechnologyRules.PartnershipEvent, ``TechnologyRules.amount_le,
+            ``TechnologyRules.formerMemberLimit, ``TechnologyRules.explain],
+          uses := ["R200", "R324"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

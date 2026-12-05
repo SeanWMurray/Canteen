@@ -338,8 +338,9 @@ flowchart BT
   v329["123.6 bank surtax"]:::prov
   v330["127.48(22) hydrogen recapture"]:::prov
   v331["127.491 electricity rules"]:::prov
-  v332["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v333["50(2) bad personal-use debts"]:::prov
+  v332["127.45(17) partnership recapture"]:::prov
+  v333["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v334["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -471,13 +472,13 @@ flowchart BT
   v182 --> v310
   v208 --> v330
   v210 --> v331
-  v19 --> v332
-  v20 --> v332
-  v32 --> v332
-  v80 --> v332
-  v71 --> v332
-  v81 --> v332
-  v73 --> v332
-  v35 --> v332
+  v19 --> v333
+  v20 --> v333
+  v32 --> v333
+  v80 --> v333
+  v71 --> v333
+  v81 --> v333
+  v73 --> v333
+  v35 --> v333
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
