@@ -313,6 +313,7 @@ import Canteen.ITA.S127.CreditRules
 import Canteen.ITA.S53.ForgivenBaseCarryover
 import Canteen.ITA.S218_2.BranchInterestTax
 import Canteen.ITA.S212_3.DumpingRules
+import Canteen.ITA.S18.StraddleLosses
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4411,6 +4412,24 @@ def blueprint : Blueprint where
             ``DumpingRules.repayment_no18, ``DumpingRules.caught_le, ``DumpingRules.over_30,
             ``DumpingRules.explain],
           uses := ["R171", "R172", "R292", "R313"] },
+        { id := "R315", kind := .law, title := "Straddle losses deferred", citation := "ITA 18(17)-(23)"
+          statement := "A loss on disposing of a position (shares, interests, commodities, currency, derivatives, qualifying " ++
+            "debts and related obligations) held on income account, by a taxpayer other than a financial institution " ++
+            "or mutual fund, is deferred to the extent of the unrecognized profit at the year end on its offsetting " ++
+            "and successor positions (less their unrecognized losses and earlier chain losses), and released as that " ++
+            "profit is recognized, unless the position hedges the holder's own production, the offsetting position is " ++
+            "kept 30 days unhedged, or there is no tax purpose; correlated positions held for tax are offsetting; and " ++
+            "a connected person's later-year profit stays unrecognized for its days after the transferor's year. " ++
+            "Proven: the deferral never exceeds the loss; in the year of disposition the deduction and deferral add " ++
+            "up to the loss; with no unrecognized profit the whole loss is deducted; and positions without a tax " ++
+            "purpose, or on capital account, are outside."
+          lean := [``StraddleLosses.Kind, ``StraddleLosses.Kind.counts, ``StraddleLosses.isPosition,
+            ``StraddleLosses.Offset, ``StraddleLosses.Offset.holds, ``StraddleLosses.successor,
+            ``StraddleLosses.Disposition, ``StraddleLosses.Disposition.deferred, ``StraddleLosses.YearEnd,
+            ``StraddleLosses.deferredAt, ``StraddleLosses.schedule, ``StraddleLosses.stillUnrecognized,
+            ``StraddleLosses.deferred_le, ``StraddleLosses.first_year, ``StraddleLosses.no_profit,
+            ``StraddleLosses.no_purpose, ``StraddleLosses.capital_out, ``StraddleLosses.explain],
+          uses := ["R194", "R250", "R314"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
