@@ -320,6 +320,7 @@ import Canteen.ITA.S128_1.CorporateImmigration
 import Canteen.ITA.S18.ThinCapAttribution
 import Canteen.ITA.S111.LossRules
 import Canteen.ITA.S183_3.RepurchaseTax
+import Canteen.ITA.S123_6.BankSurtax
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4530,6 +4531,19 @@ def blueprint : Blueprint where
             ``RepurchaseTax.below_threshold, ``RepurchaseTax.not_covered, ``RepurchaseTax.tax_le,
             ``RepurchaseTax.matched, ``RepurchaseTax.returnDays, ``RepurchaseTax.explain],
           uses := ["R263", "R270", "R320"] },
+        { id := "R322", kind := .law, title := "Additional tax on banks and life insurers; the Canada Recovery Dividend", citation := "ITA 123.6, 191.5"
+          statement := "A bank, a life insurer carrying on business in Canada, or a financial institution related to one adds " ++
+            "1.5% of its taxable income above $100 million (prorated for a short year, or its least allocation within " ++
+            "a related group, nil without one) to its Part I tax, with deductions for payments to related non-members " ++
+            "made to reduce it added back; and, for 2022, pays 15% of its average 2020 and 2021 taxable income " ++
+            "(prorated where several years exceed 365 days) above $1 billion (or its allocation), in five equal " ++
+            "annual instalments. Proven: a stand-alone member at or under $100 million pays no additional tax, a " ++
+            "related member without an allocation pays on all its income, and the five instalments add up to the tax."
+          lean := [``BankSurtax.member, ``BankSurtax.deduction, ``BankSurtax.surtaxBase, ``BankSurtax.surtax,
+            ``BankSurtax.validAllocation, ``BankSurtax.unrelated_small, ``BankSurtax.related_unallocated,
+            ``BankSurtax.Year, ``BankSurtax.yearIncome, ``BankSurtax.recoveryDividend,
+            ``BankSurtax.instalment, ``BankSurtax.instalments_sum, ``BankSurtax.explain],
+          uses := ["R44", "R231", "R321"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

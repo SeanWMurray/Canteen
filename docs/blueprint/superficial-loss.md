@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 361 statements:** 342 proven, 16 encoded, 3 not formalized.
+**Status of the 362 statements:** 343 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -361,16 +361,17 @@ graph TD
   n348["R319 · Thin capitalization of non-residents and trusts; benefit plans abroad; borrowing for registered plans"]:::proven
   n349["R320 · Excess capacity after a loss restriction event, farm losses used elsewhere, non-residents' losses"]:::proven
   n350["R321 · Tax on repurchases of equity"]:::proven
-  n351["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n352["R87 · The student loan interest credit"]:::proven
-  n353["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n354["R35 · An individual's year, to taxable income and tax"]:::proven
-  n355["R48 · The minimum tax"]:::proven
-  n356["R11 · The principal residence exemption"]:::proven
-  n357["R2 · Cost of the substituted property"]:::proven
-  n358["N1 · Inputs decided by other provisions"]:::notFormalized
-  n359["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n360["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n351["R322 · Additional tax on banks and life insurers; the Canada Recovery Dividend"]:::proven
+  n352["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n353["R87 · The student loan interest credit"]:::proven
+  n354["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n355["R35 · An individual's year, to taxable income and tax"]:::proven
+  n356["R48 · The minimum tax"]:::proven
+  n357["R11 · The principal residence exemption"]:::proven
+  n358["R2 · Cost of the substituted property"]:::proven
+  n359["N1 · Inputs decided by other provisions"]:::notFormalized
+  n360["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n361["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -817,59 +818,62 @@ graph TD
   n292 --> n350
   n299 --> n350
   n349 --> n350
-  n44 --> n351
-  n45 --> n351
-  n57 --> n351
-  n60 --> n351
   n77 --> n351
-  n78 --> n351
-  n80 --> n351
-  n101 --> n351
-  n102 --> n351
-  n103 --> n351
-  n44 --> n354
-  n45 --> n354
-  n53 --> n354
-  n55 --> n354
-  n56 --> n354
-  n58 --> n354
-  n73 --> n354
-  n74 --> n354
-  n75 --> n354
-  n76 --> n354
-  n81 --> n354
-  n82 --> n354
-  n83 --> n354
-  n84 --> n354
-  n85 --> n354
-  n87 --> n354
-  n88 --> n354
-  n89 --> n354
-  n90 --> n354
-  n91 --> n354
-  n92 --> n354
-  n93 --> n354
-  n94 --> n354
-  n97 --> n354
-  n100 --> n354
-  n352 --> n354
-  n353 --> n354
+  n260 --> n351
+  n350 --> n351
+  n44 --> n352
+  n45 --> n352
+  n57 --> n352
+  n60 --> n352
+  n77 --> n352
+  n78 --> n352
+  n80 --> n352
+  n101 --> n352
+  n102 --> n352
+  n103 --> n352
+  n44 --> n355
+  n45 --> n355
+  n53 --> n355
+  n55 --> n355
+  n56 --> n355
+  n58 --> n355
+  n73 --> n355
+  n74 --> n355
+  n75 --> n355
+  n76 --> n355
+  n81 --> n355
+  n82 --> n355
+  n83 --> n355
+  n84 --> n355
+  n85 --> n355
+  n87 --> n355
+  n88 --> n355
+  n89 --> n355
+  n90 --> n355
+  n91 --> n355
+  n92 --> n355
+  n93 --> n355
+  n94 --> n355
+  n97 --> n355
+  n100 --> n355
+  n353 --> n355
   n354 --> n355
-  n44 --> n356
-  n50 --> n356
-  n11 --> n357
-  n1 --> n358
-  n5 --> n358
-  n6 --> n358
-  n8 --> n358
-  n37 --> n358
-  n357 --> n358
-  n38 --> n358
-  n30 --> n359
-  n32 --> n360
-  n34 --> n360
-  n39 --> n360
-  n42 --> n360
+  n355 --> n356
+  n44 --> n357
+  n50 --> n357
+  n11 --> n358
+  n1 --> n359
+  n5 --> n359
+  n6 --> n359
+  n8 --> n359
+  n37 --> n359
+  n358 --> n359
+  n38 --> n359
+  n30 --> n360
+  n32 --> n361
+  n34 --> n361
+  n39 --> n361
+  n42 --> n361
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1237,16 +1241,17 @@ graph TD
   n348["R319"]:::proven
   n349["R320"]:::proven
   n350["R321"]:::proven
-  n351["R70"]:::proven
-  n352["R87"]:::proven
-  n353["R94"]:::proven
-  n354["R35"]:::proven
-  n355["R48"]:::proven
-  n356["R11"]:::proven
-  n357["R2"]:::proven
-  n358["N1"]:::notFormalized
-  n359["N2"]:::notFormalized
-  n360["N4"]:::notFormalized
+  n351["R322"]:::proven
+  n352["R70"]:::proven
+  n353["R87"]:::proven
+  n354["R94"]:::proven
+  n355["R35"]:::proven
+  n356["R48"]:::proven
+  n357["R11"]:::proven
+  n358["R2"]:::proven
+  n359["N1"]:::notFormalized
+  n360["N2"]:::notFormalized
+  n361["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1773,68 +1778,71 @@ graph TD
   n292 -.-> n350
   n299 -.-> n350
   n349 -.-> n350
-  n44 --> n351
-  n57 --> n351
-  n45 --> n351
-  n101 --> n351
-  n102 --> n351
-  n103 --> n351
-  n78 --> n351
-  n77 --> n351
-  n80 --> n351
-  n60 -.-> n351
-  n93 --> n354
-  n55 --> n354
-  n94 --> n354
-  n81 --> n354
-  n91 --> n354
-  n84 --> n354
-  n58 --> n354
-  n87 --> n354
-  n97 --> n354
-  n353 --> n354
-  n44 --> n354
-  n73 --> n354
-  n56 --> n354
-  n100 --> n354
-  n92 --> n354
-  n85 --> n354
-  n53 --> n354
-  n45 --> n354
-  n89 --> n354
-  n90 --> n354
-  n352 --> n354
-  n82 --> n354
-  n74 --> n354
-  n83 --> n354
-  n76 --> n354
-  n75 --> n354
-  n88 -.-> n354
+  n77 -.-> n351
+  n260 -.-> n351
+  n350 -.-> n351
+  n44 --> n352
+  n57 --> n352
+  n45 --> n352
+  n101 --> n352
+  n102 --> n352
+  n103 --> n352
+  n78 --> n352
+  n77 --> n352
+  n80 --> n352
+  n60 -.-> n352
+  n93 --> n355
   n55 --> n355
-  n354 --> n355
+  n94 --> n355
   n81 --> n355
   n91 --> n355
   n84 --> n355
   n58 --> n355
   n87 --> n355
+  n97 --> n355
+  n354 --> n355
+  n44 --> n355
   n73 --> n355
-  n45 --> n355
+  n56 --> n355
   n100 --> n355
-  n44 -.-> n356
-  n50 -.-> n356
-  n11 -.-> n357
-  n1 -.-> n358
-  n5 -.-> n358
-  n6 -.-> n358
-  n8 -.-> n358
-  n37 -.-> n358
-  n357 -.-> n358
-  n38 -.-> n358
-  n30 -.-> n359
-  n32 -.-> n360
-  n34 -.-> n360
-  n39 -.-> n360
-  n42 -.-> n360
+  n92 --> n355
+  n85 --> n355
+  n53 --> n355
+  n45 --> n355
+  n89 --> n355
+  n90 --> n355
+  n353 --> n355
+  n82 --> n355
+  n74 --> n355
+  n83 --> n355
+  n76 --> n355
+  n75 --> n355
+  n88 -.-> n355
+  n55 --> n356
+  n355 --> n356
+  n81 --> n356
+  n91 --> n356
+  n84 --> n356
+  n58 --> n356
+  n87 --> n356
+  n73 --> n356
+  n45 --> n356
+  n100 --> n356
+  n44 -.-> n357
+  n50 -.-> n357
+  n11 -.-> n358
+  n1 -.-> n359
+  n5 -.-> n359
+  n6 -.-> n359
+  n8 -.-> n359
+  n37 -.-> n359
+  n358 -.-> n359
+  n38 -.-> n359
+  n30 -.-> n360
+  n32 -.-> n361
+  n34 -.-> n361
+  n39 -.-> n361
+  n42 -.-> n361
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4661,6 +4669,14 @@ After a loss restriction event, any taxpayer's cumulative unused excess capacity
 A covered entity (a listed resident corporation other than a mutual fund corporation, a REIT, or a SIFT or SIFT-like trust or partnership) pays 2% of the fair market value of equity, other than substantive debt, it (or a specified affiliate, other than a dealer acting as agent or an employee plan) redeems, acquires or cancels in the year outside reorganization transactions, plus the non-equity part of share-exchange and amalgamation reorganizations, less equity issued in qualifying issuances for cash, to employees or for active business property; nothing if the gross is under $1,000,000 (prorated for short years); transactions whose primary purpose is to reduce the base are counted anyway. Proven: below the threshold or not covered, no tax; never more than 2% of the gross; a buyback matched by qualifying issuances is untaxed.
 
 **Lean:** [`Canteen.ITA.RepurchaseTax.Kind`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L48), [`Canteen.ITA.RepurchaseTax.covered`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L58), [`Canteen.ITA.RepurchaseTax.substantiveDebt`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L61), [`Canteen.ITA.RepurchaseTax.specifiedAffiliate`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L65), [`Canteen.ITA.RepurchaseTax.Reorg`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L70), [`Canteen.ITA.RepurchaseTax.Acquirer`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L77), [`Canteen.ITA.RepurchaseTax.Buyback`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L91), [`Canteen.ITA.RepurchaseTax.Issue`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L115), [`Canteen.ITA.RepurchaseTax.Issuance`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L128), [`Canteen.ITA.RepurchaseTax.Year`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L140), [`Canteen.ITA.RepurchaseTax.below_threshold`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L161), [`Canteen.ITA.RepurchaseTax.not_covered`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L164), [`Canteen.ITA.RepurchaseTax.tax_le`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L170), [`Canteen.ITA.RepurchaseTax.matched`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L176), [`Canteen.ITA.RepurchaseTax.returnDays`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L187), [`Canteen.ITA.RepurchaseTax.explain`](../../Canteen/ITA/S183_3/RepurchaseTax.lean#L195)
+
+### R322. Additional tax on banks and life insurers; the Canada Recovery Dividend
+
+**Status:** proven · **Citation:** ITA 123.6, 191.5 · **Uses:** R44, R231, R321
+
+A bank, a life insurer carrying on business in Canada, or a financial institution related to one adds 1.5% of its taxable income above $100 million (prorated for a short year, or its least allocation within a related group, nil without one) to its Part I tax, with deductions for payments to related non-members made to reduce it added back; and, for 2022, pays 15% of its average 2020 and 2021 taxable income (prorated where several years exceed 365 days) above $1 billion (or its allocation), in five equal annual instalments. Proven: a stand-alone member at or under $100 million pays no additional tax, a related member without an allocation pays on all its income, and the five instalments add up to the tax.
+
+**Lean:** [`Canteen.ITA.BankSurtax.member`](../../Canteen/ITA/S123_6/BankSurtax.lean#L29), [`Canteen.ITA.BankSurtax.deduction`](../../Canteen/ITA/S123_6/BankSurtax.lean#L35), [`Canteen.ITA.BankSurtax.surtaxBase`](../../Canteen/ITA/S123_6/BankSurtax.lean#L41), [`Canteen.ITA.BankSurtax.surtax`](../../Canteen/ITA/S123_6/BankSurtax.lean#L44), [`Canteen.ITA.BankSurtax.validAllocation`](../../Canteen/ITA/S123_6/BankSurtax.lean#L48), [`Canteen.ITA.BankSurtax.unrelated_small`](../../Canteen/ITA/S123_6/BankSurtax.lean#L51), [`Canteen.ITA.BankSurtax.related_unallocated`](../../Canteen/ITA/S123_6/BankSurtax.lean#L55), [`Canteen.ITA.BankSurtax.Year`](../../Canteen/ITA/S123_6/BankSurtax.lean#L60), [`Canteen.ITA.BankSurtax.yearIncome`](../../Canteen/ITA/S123_6/BankSurtax.lean#L65), [`Canteen.ITA.BankSurtax.recoveryDividend`](../../Canteen/ITA/S123_6/BankSurtax.lean#L71), [`Canteen.ITA.BankSurtax.instalment`](../../Canteen/ITA/S123_6/BankSurtax.lean#L76), [`Canteen.ITA.BankSurtax.instalments_sum`](../../Canteen/ITA/S123_6/BankSurtax.lean#L81), [`Canteen.ITA.BankSurtax.explain`](../../Canteen/ITA/S123_6/BankSurtax.lean#L85)
 
 ### R70. A corporation's year, to taxable income and tax
 
