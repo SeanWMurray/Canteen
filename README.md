@@ -398,6 +398,7 @@ Canteen/
     S126/ForeignTaxRestrictions.lean126(1.1), (4)-(9): foreign tax credit restrictions
     S10_1/DerivativesMarkToMarket.lean10.1: mark-to-market election for derivatives
     S212/WithholdingRest.lean     212(2.1), (5)-(5.3), (19)-(23): Part XIII, the rest
+    S135/PatronageRules.lean      135(1.1), (4), (6), (8): patronage dividends, the rest
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

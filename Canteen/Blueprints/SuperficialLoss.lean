@@ -331,6 +331,7 @@ import Canteen.ITA.S90.AffiliateDistributions
 import Canteen.ITA.S126.ForeignTaxRestrictions
 import Canteen.ITA.S10_1.DerivativesMarkToMarket
 import Canteen.ITA.S212.WithholdingRest
+import Canteen.ITA.S135.PatronageRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4717,6 +4718,19 @@ def blueprint : Blueprint where
             ``WithholdingRest.publiclyOffered, ``WithholdingRest.strippedInterest, ``WithholdingRest.restores,
             ``WithholdingRest.explain],
           uses := ["R82", "R331"] },
+        { id := "R333", kind := .law, title := "Patronage dividends: non-arm's-length customers, allocations, member income, payments, marketing boards", citation := "ITA 135(1.1), (4), (6), (8)"
+          statement := "Payments to non-arm's-length customers are deductible only by cooperatives, credit unions or as " ++
+            "prescribed; an allocation in proportion to patronage is credited in time, at the same rate to all " ++
+            "members (or all customers) by quantity, quality or value, and held out; income from business with " ++
+            "members is income times their share of business by value; payments include shares or certificates " ++
+            "matched by redemptions, amounts applied to members' liabilities and 56(2) transfers, measured before " ++
+            "withholding; and sales through marketing boards count as the member's. Proven: member income never " ++
+            "exceeds income."
+          lean := [``PatronageRules.nonArmsCounts, ``PatronageRules.Credit, ``PatronageRules.sameRate,
+            ``PatronageRules.allocations, ``PatronageRules.memberIncome, ``PatronageRules.memberIncome_le,
+            ``PatronageRules.Form, ``PatronageRules.paid, ``PatronageRules.gross,
+            ``PatronageRules.throughBoard, ``PatronageRules.explain],
+          uses := ["R227", "R332"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

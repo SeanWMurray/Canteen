@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 372 statements:** 353 proven, 16 encoded, 3 not formalized.
+**Status of the 373 statements:** 354 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -372,16 +372,17 @@ graph TD
   n359["R330 · Foreign tax credit restrictions: soak-up taxes, no-profit and short holdings, hybrids, oil and gas"]:::proven
   n360["R331 · The mark-to-market election for derivatives"]:::proven
   n361["R332 · Part XIII: foreign share lending, films, actors' corporations, the dealers' tax and coupon stripping"]:::proven
-  n362["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n363["R87 · The student loan interest credit"]:::proven
-  n364["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n365["R35 · An individual's year, to taxable income and tax"]:::proven
-  n366["R48 · The minimum tax"]:::proven
-  n367["R11 · The principal residence exemption"]:::proven
-  n368["R2 · Cost of the substituted property"]:::proven
-  n369["N1 · Inputs decided by other provisions"]:::notFormalized
-  n370["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n371["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n362["R333 · Patronage dividends: non-arm's-length customers, allocations, member income, payments, marketing boards"]:::proven
+  n363["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n364["R87 · The student loan interest credit"]:::proven
+  n365["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n366["R35 · An individual's year, to taxable income and tax"]:::proven
+  n367["R48 · The minimum tax"]:::proven
+  n368["R11 · The principal residence exemption"]:::proven
+  n369["R2 · Cost of the substituted property"]:::proven
+  n370["N1 · Inputs decided by other provisions"]:::notFormalized
+  n371["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n372["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -853,59 +854,61 @@ graph TD
   n359 --> n360
   n113 --> n361
   n360 --> n361
-  n44 --> n362
-  n45 --> n362
-  n57 --> n362
-  n60 --> n362
-  n77 --> n362
-  n78 --> n362
-  n80 --> n362
-  n101 --> n362
-  n102 --> n362
-  n103 --> n362
-  n44 --> n365
-  n45 --> n365
-  n53 --> n365
-  n55 --> n365
-  n56 --> n365
-  n58 --> n365
-  n73 --> n365
-  n74 --> n365
-  n75 --> n365
-  n76 --> n365
-  n81 --> n365
-  n82 --> n365
-  n83 --> n365
-  n84 --> n365
-  n85 --> n365
-  n87 --> n365
-  n88 --> n365
-  n89 --> n365
-  n90 --> n365
-  n91 --> n365
-  n92 --> n365
-  n93 --> n365
-  n94 --> n365
-  n97 --> n365
-  n100 --> n365
-  n363 --> n365
-  n364 --> n365
+  n256 --> n362
+  n361 --> n362
+  n44 --> n363
+  n45 --> n363
+  n57 --> n363
+  n60 --> n363
+  n77 --> n363
+  n78 --> n363
+  n80 --> n363
+  n101 --> n363
+  n102 --> n363
+  n103 --> n363
+  n44 --> n366
+  n45 --> n366
+  n53 --> n366
+  n55 --> n366
+  n56 --> n366
+  n58 --> n366
+  n73 --> n366
+  n74 --> n366
+  n75 --> n366
+  n76 --> n366
+  n81 --> n366
+  n82 --> n366
+  n83 --> n366
+  n84 --> n366
+  n85 --> n366
+  n87 --> n366
+  n88 --> n366
+  n89 --> n366
+  n90 --> n366
+  n91 --> n366
+  n92 --> n366
+  n93 --> n366
+  n94 --> n366
+  n97 --> n366
+  n100 --> n366
+  n364 --> n366
   n365 --> n366
-  n44 --> n367
-  n50 --> n367
-  n11 --> n368
-  n1 --> n369
-  n5 --> n369
-  n6 --> n369
-  n8 --> n369
-  n37 --> n369
-  n368 --> n369
-  n38 --> n369
-  n30 --> n370
-  n32 --> n371
-  n34 --> n371
-  n39 --> n371
-  n42 --> n371
+  n366 --> n367
+  n44 --> n368
+  n50 --> n368
+  n11 --> n369
+  n1 --> n370
+  n5 --> n370
+  n6 --> n370
+  n8 --> n370
+  n37 --> n370
+  n369 --> n370
+  n38 --> n370
+  n30 --> n371
+  n32 --> n372
+  n34 --> n372
+  n39 --> n372
+  n42 --> n372
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1284,16 +1287,17 @@ graph TD
   n359["R330"]:::proven
   n360["R331"]:::proven
   n361["R332"]:::proven
-  n362["R70"]:::proven
-  n363["R87"]:::proven
-  n364["R94"]:::proven
-  n365["R35"]:::proven
-  n366["R48"]:::proven
-  n367["R11"]:::proven
-  n368["R2"]:::proven
-  n369["N1"]:::notFormalized
-  n370["N2"]:::notFormalized
-  n371["N4"]:::notFormalized
+  n362["R333"]:::proven
+  n363["R70"]:::proven
+  n364["R87"]:::proven
+  n365["R94"]:::proven
+  n366["R35"]:::proven
+  n367["R48"]:::proven
+  n368["R11"]:::proven
+  n369["R2"]:::proven
+  n370["N1"]:::notFormalized
+  n371["N2"]:::notFormalized
+  n372["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1845,68 +1849,70 @@ graph TD
   n359 -.-> n360
   n113 -.-> n361
   n360 -.-> n361
-  n44 --> n362
-  n57 --> n362
-  n45 --> n362
-  n101 --> n362
-  n102 --> n362
-  n103 --> n362
-  n78 --> n362
-  n77 --> n362
-  n80 --> n362
-  n60 -.-> n362
-  n93 --> n365
-  n55 --> n365
-  n94 --> n365
-  n81 --> n365
-  n91 --> n365
-  n84 --> n365
-  n58 --> n365
-  n87 --> n365
-  n97 --> n365
-  n364 --> n365
-  n44 --> n365
-  n73 --> n365
-  n56 --> n365
-  n100 --> n365
-  n92 --> n365
-  n85 --> n365
-  n53 --> n365
-  n45 --> n365
-  n89 --> n365
-  n90 --> n365
-  n363 --> n365
-  n82 --> n365
-  n74 --> n365
-  n83 --> n365
-  n76 --> n365
-  n75 --> n365
-  n88 -.-> n365
+  n256 -.-> n362
+  n361 -.-> n362
+  n44 --> n363
+  n57 --> n363
+  n45 --> n363
+  n101 --> n363
+  n102 --> n363
+  n103 --> n363
+  n78 --> n363
+  n77 --> n363
+  n80 --> n363
+  n60 -.-> n363
+  n93 --> n366
   n55 --> n366
-  n365 --> n366
+  n94 --> n366
   n81 --> n366
   n91 --> n366
   n84 --> n366
   n58 --> n366
   n87 --> n366
+  n97 --> n366
+  n365 --> n366
+  n44 --> n366
   n73 --> n366
-  n45 --> n366
+  n56 --> n366
   n100 --> n366
-  n44 -.-> n367
-  n50 -.-> n367
-  n11 -.-> n368
-  n1 -.-> n369
-  n5 -.-> n369
-  n6 -.-> n369
-  n8 -.-> n369
-  n37 -.-> n369
-  n368 -.-> n369
-  n38 -.-> n369
-  n30 -.-> n370
-  n32 -.-> n371
-  n34 -.-> n371
-  n39 -.-> n371
-  n42 -.-> n371
+  n92 --> n366
+  n85 --> n366
+  n53 --> n366
+  n45 --> n366
+  n89 --> n366
+  n90 --> n366
+  n364 --> n366
+  n82 --> n366
+  n74 --> n366
+  n83 --> n366
+  n76 --> n366
+  n75 --> n366
+  n88 -.-> n366
+  n55 --> n367
+  n366 --> n367
+  n81 --> n367
+  n91 --> n367
+  n84 --> n367
+  n58 --> n367
+  n87 --> n367
+  n73 --> n367
+  n45 --> n367
+  n100 --> n367
+  n44 -.-> n368
+  n50 -.-> n368
+  n11 -.-> n369
+  n1 -.-> n370
+  n5 -.-> n370
+  n6 -.-> n370
+  n8 -.-> n370
+  n37 -.-> n370
+  n369 -.-> n370
+  n38 -.-> n370
+  n30 -.-> n371
+  n32 -.-> n372
+  n34 -.-> n372
+  n39 -.-> n372
+  n42 -.-> n372
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4821,6 +4827,14 @@ A taxpayer may elect to mark its eligible derivatives (income-account swaps, for
 Compensation payments on loans of foreign shares that are fully collateralized or at arm's length bear no dividend withholding; film and television rights used in Canada bear 25%; an actor's corporation's payment to the actor is taxed only on its excess; the Minister may reduce withholding for hardship; a registered securities dealer pays a daily tax of 25% of the prescribed rate on non-residents' cash under designated government-securities lending arrangements beyond its offsets and capital cushion; and interest stripped to a lower-taxed coupon holder from a debt to a non-arm's-length non-resident is partly deemed paid to the creditor. Proven: a fully covered day bears no tax, and the deemed interest restores the creditor-level tax.
 
 **Lean:** [`Canteen.ITA.WithholdingRest.dividendExempt`](../../Canteen/ITA/S212/WithholdingRest.lean#L38), [`Canteen.ITA.WithholdingRest.filmTax`](../../Canteen/ITA/S212/WithholdingRest.lean#L43), [`Canteen.ITA.WithholdingRest.actorTaxable`](../../Canteen/ITA/S212/WithholdingRest.lean#L47), [`Canteen.ITA.WithholdingRest.withholding`](../../Canteen/ITA/S212/WithholdingRest.lean#L50), [`Canteen.ITA.WithholdingRest.designated`](../../Canteen/ITA/S212/WithholdingRest.lean#L58), [`Canteen.ITA.WithholdingRest.Day`](../../Canteen/ITA/S212/WithholdingRest.lean#L62), [`Canteen.ITA.WithholdingRest.monthTax`](../../Canteen/ITA/S212/WithholdingRest.lean#L78), [`Canteen.ITA.WithholdingRest.covered_no_tax`](../../Canteen/ITA/S212/WithholdingRest.lean#L81), [`Canteen.ITA.WithholdingRest.publiclyOffered`](../../Canteen/ITA/S212/WithholdingRest.lean#L86), [`Canteen.ITA.WithholdingRest.strippedInterest`](../../Canteen/ITA/S212/WithholdingRest.lean#L89), [`Canteen.ITA.WithholdingRest.restores`](../../Canteen/ITA/S212/WithholdingRest.lean#L94), [`Canteen.ITA.WithholdingRest.explain`](../../Canteen/ITA/S212/WithholdingRest.lean#L100)
+
+### R333. Patronage dividends: non-arm's-length customers, allocations, member income, payments, marketing boards
+
+**Status:** proven · **Citation:** ITA 135(1.1), (4), (6), (8) · **Uses:** R227, R332
+
+Payments to non-arm's-length customers are deductible only by cooperatives, credit unions or as prescribed; an allocation in proportion to patronage is credited in time, at the same rate to all members (or all customers) by quantity, quality or value, and held out; income from business with members is income times their share of business by value; payments include shares or certificates matched by redemptions, amounts applied to members' liabilities and 56(2) transfers, measured before withholding; and sales through marketing boards count as the member's. Proven: member income never exceeds income.
+
+**Lean:** [`Canteen.ITA.PatronageRules.nonArmsCounts`](../../Canteen/ITA/S135/PatronageRules.lean#L28), [`Canteen.ITA.PatronageRules.Credit`](../../Canteen/ITA/S135/PatronageRules.lean#L33), [`Canteen.ITA.PatronageRules.sameRate`](../../Canteen/ITA/S135/PatronageRules.lean#L42), [`Canteen.ITA.PatronageRules.allocations`](../../Canteen/ITA/S135/PatronageRules.lean#L47), [`Canteen.ITA.PatronageRules.memberIncome`](../../Canteen/ITA/S135/PatronageRules.lean#L50), [`Canteen.ITA.PatronageRules.memberIncome_le`](../../Canteen/ITA/S135/PatronageRules.lean#L54), [`Canteen.ITA.PatronageRules.Form`](../../Canteen/ITA/S135/PatronageRules.lean#L61), [`Canteen.ITA.PatronageRules.paid`](../../Canteen/ITA/S135/PatronageRules.lean#L71), [`Canteen.ITA.PatronageRules.gross`](../../Canteen/ITA/S135/PatronageRules.lean#L77), [`Canteen.ITA.PatronageRules.throughBoard`](../../Canteen/ITA/S135/PatronageRules.lean#L82), [`Canteen.ITA.PatronageRules.explain`](../../Canteen/ITA/S135/PatronageRules.lean#L85)
 
 ### R70. A corporation's year, to taxable income and tax
 

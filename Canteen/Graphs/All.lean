@@ -318,6 +318,7 @@ import Canteen.ITA.S90.AffiliateDistributions
 import Canteen.ITA.S126.ForeignTaxRestrictions
 import Canteen.ITA.S10_1.DerivativesMarkToMarket
 import Canteen.ITA.S212.WithholdingRest
+import Canteen.ITA.S135.PatronageRules
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -751,6 +752,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S126.ForeignTaxRestrictions, "126(4.2) short holdings"),
    (`Canteen.ITA.S10_1.DerivativesMarkToMarket, "10.1 derivatives election"),
    (`Canteen.ITA.S212.WithholdingRest, "212(19) dealers tax"),
+   (`Canteen.ITA.S135.PatronageRules, "135(4) patronage allocation"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
