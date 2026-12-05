@@ -315,6 +315,7 @@ import Canteen.ITA.S218_2.BranchInterestTax
 import Canteen.ITA.S212_3.DumpingRules
 import Canteen.ITA.S18.StraddleLosses
 import Canteen.ITA.S18.PrepaidInterest
+import Canteen.ITA.S85_1.ForeignShareExchange
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4444,6 +4445,23 @@ def blueprint : Blueprint where
             ``PrepaidInterest.presentValue, ``PrepaidInterest.overpayment, ``PrepaidInterest.total_le,
             ``PrepaidInterest.deemed_le, ``PrepaidInterest.fair_prepayment, ``PrepaidInterest.explain],
           uses := ["R49", "R137", "R315"] },
+        { id := "R317", kind := .law, title := "Foreign share-for-share exchanges and SIFT wind-up exchanges", citation := "ITA 85.1(2.2), (4.1), (4.2), (5)-(8)"
+          statement := "A resident's exchange of foreign-affiliate-eligible capital property shares of one foreign corporation " ++
+            "for shares of another foreign corporation is at the vendor's cost, unless the vendor and the acquirer do " ++
+            "not deal at arm's length, the vendor controls the acquirer afterwards, other consideration is received, " ++
+            "or the vendor elects out; taxable Canadian property status carries for 60 months; partnership members " ++
+            "and trusts in a plan of arrangement are looked through; and on a SIFT wind-up exchange of units for " ++
+            "shares of a taxable Canadian corporation the unitholder disposes at cost amount, the corporation's cost " ++
+            "is the contributions net of returns, and paid-up capital is ground by the excess of its increase over " ++
+            "that amount. Proven: an exchange with no particulars rolls, boot breaks the roll, and the grind never " ++
+            "exceeds the class's paid-up capital increase."
+          lean := [``ForeignShareExchange.throughTrust, ``ForeignShareExchange.armsLengthMembers,
+            ``ForeignShareExchange.nonArmsNonResident, ``ForeignShareExchange.Particular,
+            ``ForeignShareExchange.Exchange, ``ForeignShareExchange.SiftUnit,
+            ``ForeignShareExchange.siftGrind, ``ForeignShareExchange.siftApplies,
+            ``ForeignShareExchange.rolls_nil, ``ForeignShareExchange.boot_breaks,
+            ``ForeignShareExchange.grind_le, ``ForeignShareExchange.cost_le, ``ForeignShareExchange.explain],
+          uses := ["R184", "R316"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

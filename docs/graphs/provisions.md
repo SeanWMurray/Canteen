@@ -330,8 +330,9 @@ flowchart BT
   v321["212.3(10) investment"]:::prov
   v322["18(19) straddle loss"]:::prov
   v323["18(9.2) prepaid interest"]:::prov
-  v324["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v325["50(2) bad personal-use debts"]:::prov
+  v324["85.1(5) foreign share exchanges"]:::prov
+  v325["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v326["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -461,13 +462,13 @@ flowchart BT
   v163 --> v289
   v209 --> v294
   v182 --> v310
-  v19 --> v324
-  v20 --> v324
-  v32 --> v324
-  v80 --> v324
-  v71 --> v324
-  v81 --> v324
-  v73 --> v324
-  v35 --> v324
+  v19 --> v325
+  v20 --> v325
+  v32 --> v325
+  v80 --> v325
+  v71 --> v325
+  v81 --> v325
+  v73 --> v325
+  v35 --> v325
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

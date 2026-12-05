@@ -302,6 +302,7 @@ import Canteen.ITA.S218_2.BranchInterestTax
 import Canteen.ITA.S212_3.DumpingRules
 import Canteen.ITA.S18.StraddleLosses
 import Canteen.ITA.S18.PrepaidInterest
+import Canteen.ITA.S85_1.ForeignShareExchange
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -719,6 +720,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S212_3.DumpingRules, "212.3(10) investment"),
    (`Canteen.ITA.S18.StraddleLosses, "18(19) straddle loss"),
    (`Canteen.ITA.S18.PrepaidInterest, "18(9.2) prepaid interest"),
+   (`Canteen.ITA.S85_1.ForeignShareExchange, "85.1(5) foreign share exchanges"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

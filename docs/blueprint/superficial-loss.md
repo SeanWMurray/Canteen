@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 356 statements:** 337 proven, 16 encoded, 3 not formalized.
+**Status of the 357 statements:** 338 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -356,16 +356,17 @@ graph TD
   n343["R314 · Foreign affiliate dumping, the rest: investments, pertinent loans, cross-border classes, paid-up capital reinstatement and the exceptions' limits"]:::proven
   n344["R315 · Straddle losses deferred"]:::proven
   n345["R316 · Prepaid interest of corporations, partnerships and trusts"]:::proven
-  n346["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n347["R87 · The student loan interest credit"]:::proven
-  n348["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n349["R35 · An individual's year, to taxable income and tax"]:::proven
-  n350["R48 · The minimum tax"]:::proven
-  n351["R11 · The principal residence exemption"]:::proven
-  n352["R2 · Cost of the substituted property"]:::proven
-  n353["N1 · Inputs decided by other provisions"]:::notFormalized
-  n354["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n355["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n346["R317 · Foreign share-for-share exchanges and SIFT wind-up exchanges"]:::proven
+  n347["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n348["R87 · The student loan interest credit"]:::proven
+  n349["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n350["R35 · An individual's year, to taxable income and tax"]:::proven
+  n351["R48 · The minimum tax"]:::proven
+  n352["R11 · The principal residence exemption"]:::proven
+  n353["R2 · Cost of the substituted property"]:::proven
+  n354["N1 · Inputs decided by other provisions"]:::notFormalized
+  n355["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n356["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -798,59 +799,61 @@ graph TD
   n81 --> n345
   n166 --> n345
   n344 --> n345
-  n44 --> n346
-  n45 --> n346
-  n57 --> n346
-  n60 --> n346
-  n77 --> n346
-  n78 --> n346
-  n80 --> n346
-  n101 --> n346
-  n102 --> n346
-  n103 --> n346
-  n44 --> n349
-  n45 --> n349
-  n53 --> n349
-  n55 --> n349
-  n56 --> n349
-  n58 --> n349
-  n73 --> n349
-  n74 --> n349
-  n75 --> n349
-  n76 --> n349
-  n81 --> n349
-  n82 --> n349
-  n83 --> n349
-  n84 --> n349
-  n85 --> n349
-  n87 --> n349
-  n88 --> n349
-  n89 --> n349
-  n90 --> n349
-  n91 --> n349
-  n92 --> n349
-  n93 --> n349
-  n94 --> n349
-  n97 --> n349
-  n100 --> n349
-  n347 --> n349
-  n348 --> n349
+  n213 --> n346
+  n345 --> n346
+  n44 --> n347
+  n45 --> n347
+  n57 --> n347
+  n60 --> n347
+  n77 --> n347
+  n78 --> n347
+  n80 --> n347
+  n101 --> n347
+  n102 --> n347
+  n103 --> n347
+  n44 --> n350
+  n45 --> n350
+  n53 --> n350
+  n55 --> n350
+  n56 --> n350
+  n58 --> n350
+  n73 --> n350
+  n74 --> n350
+  n75 --> n350
+  n76 --> n350
+  n81 --> n350
+  n82 --> n350
+  n83 --> n350
+  n84 --> n350
+  n85 --> n350
+  n87 --> n350
+  n88 --> n350
+  n89 --> n350
+  n90 --> n350
+  n91 --> n350
+  n92 --> n350
+  n93 --> n350
+  n94 --> n350
+  n97 --> n350
+  n100 --> n350
+  n348 --> n350
   n349 --> n350
-  n44 --> n351
-  n50 --> n351
-  n11 --> n352
-  n1 --> n353
-  n5 --> n353
-  n6 --> n353
-  n8 --> n353
-  n37 --> n353
-  n352 --> n353
-  n38 --> n353
-  n30 --> n354
-  n32 --> n355
-  n34 --> n355
-  n39 --> n355
-  n42 --> n355
+  n350 --> n351
+  n44 --> n352
+  n50 --> n352
+  n11 --> n353
+  n1 --> n354
+  n5 --> n354
+  n6 --> n354
+  n8 --> n354
+  n37 --> n354
+  n353 --> n354
+  n38 --> n354
+  n30 --> n355
+  n32 --> n356
+  n34 --> n356
+  n39 --> n356
+  n42 --> n356
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1213,16 +1216,17 @@ graph TD
   n343["R314"]:::proven
   n344["R315"]:::proven
   n345["R316"]:::proven
-  n346["R70"]:::proven
-  n347["R87"]:::proven
-  n348["R94"]:::proven
-  n349["R35"]:::proven
-  n350["R48"]:::proven
-  n351["R11"]:::proven
-  n352["R2"]:::proven
-  n353["N1"]:::notFormalized
-  n354["N2"]:::notFormalized
-  n355["N4"]:::notFormalized
+  n346["R317"]:::proven
+  n347["R70"]:::proven
+  n348["R87"]:::proven
+  n349["R94"]:::proven
+  n350["R35"]:::proven
+  n351["R48"]:::proven
+  n352["R11"]:::proven
+  n353["R2"]:::proven
+  n354["N1"]:::notFormalized
+  n355["N2"]:::notFormalized
+  n356["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1735,68 +1739,70 @@ graph TD
   n81 -.-> n345
   n166 -.-> n345
   n344 -.-> n345
-  n44 --> n346
-  n57 --> n346
-  n45 --> n346
-  n101 --> n346
-  n102 --> n346
-  n103 --> n346
-  n78 --> n346
-  n77 --> n346
-  n80 --> n346
-  n60 -.-> n346
-  n93 --> n349
-  n55 --> n349
-  n94 --> n349
-  n81 --> n349
-  n91 --> n349
-  n84 --> n349
-  n58 --> n349
-  n87 --> n349
-  n97 --> n349
-  n348 --> n349
-  n44 --> n349
-  n73 --> n349
-  n56 --> n349
-  n100 --> n349
-  n92 --> n349
-  n85 --> n349
-  n53 --> n349
-  n45 --> n349
-  n89 --> n349
-  n90 --> n349
-  n347 --> n349
-  n82 --> n349
-  n74 --> n349
-  n83 --> n349
-  n76 --> n349
-  n75 --> n349
-  n88 -.-> n349
+  n213 -.-> n346
+  n345 -.-> n346
+  n44 --> n347
+  n57 --> n347
+  n45 --> n347
+  n101 --> n347
+  n102 --> n347
+  n103 --> n347
+  n78 --> n347
+  n77 --> n347
+  n80 --> n347
+  n60 -.-> n347
+  n93 --> n350
   n55 --> n350
-  n349 --> n350
+  n94 --> n350
   n81 --> n350
   n91 --> n350
   n84 --> n350
   n58 --> n350
   n87 --> n350
+  n97 --> n350
+  n349 --> n350
+  n44 --> n350
   n73 --> n350
-  n45 --> n350
+  n56 --> n350
   n100 --> n350
-  n44 -.-> n351
-  n50 -.-> n351
-  n11 -.-> n352
-  n1 -.-> n353
-  n5 -.-> n353
-  n6 -.-> n353
-  n8 -.-> n353
-  n37 -.-> n353
-  n352 -.-> n353
-  n38 -.-> n353
-  n30 -.-> n354
-  n32 -.-> n355
-  n34 -.-> n355
-  n39 -.-> n355
-  n42 -.-> n355
+  n92 --> n350
+  n85 --> n350
+  n53 --> n350
+  n45 --> n350
+  n89 --> n350
+  n90 --> n350
+  n348 --> n350
+  n82 --> n350
+  n74 --> n350
+  n83 --> n350
+  n76 --> n350
+  n75 --> n350
+  n88 -.-> n350
+  n55 --> n351
+  n350 --> n351
+  n81 --> n351
+  n91 --> n351
+  n84 --> n351
+  n58 --> n351
+  n87 --> n351
+  n73 --> n351
+  n45 --> n351
+  n100 --> n351
+  n44 -.-> n352
+  n50 -.-> n352
+  n11 -.-> n353
+  n1 -.-> n354
+  n5 -.-> n354
+  n6 -.-> n354
+  n8 -.-> n354
+  n37 -.-> n354
+  n353 -.-> n354
+  n38 -.-> n354
+  n30 -.-> n355
+  n32 -.-> n356
+  n34 -.-> n356
+  n39 -.-> n356
+  n42 -.-> n356
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4583,6 +4589,14 @@ A loss on disposing of a position (shares, interests, commodities, currency, der
 A corporation's, partnership's or trust's interest for a year is the lesser of reasonable interest on the principal reduced by interest prepaid for later periods and by earlier years' undeducted interest, and the cumulative interest payable not yet deemed; prepayments and rate-reduction payments are interest of the periods they cover; on a settlement the undeducted excess reduces the principal for section 79 and the forgiven amount; and a prepayment beyond the present value of the interest it covers is a prepayment penalty. Proven: total deemed interest never exceeds total interest payable, and a prepayment at no more than present value has no penalty part.
 
 **Lean:** [`Canteen.ITA.PrepaidInterest.Year`](../../Canteen/ITA/S18/PrepaidInterest.lean#L31), [`Canteen.ITA.PrepaidInterest.paraA`](../../Canteen/ITA/S18/PrepaidInterest.lean#L42), [`Canteen.ITA.PrepaidInterest.run`](../../Canteen/ITA/S18/PrepaidInterest.lean#L46), [`Canteen.ITA.PrepaidInterest.deemed`](../../Canteen/ITA/S18/PrepaidInterest.lean#L53), [`Canteen.ITA.PrepaidInterest.excessAmount`](../../Canteen/ITA/S18/PrepaidInterest.lean#L56), [`Canteen.ITA.PrepaidInterest.principalFor79`](../../Canteen/ITA/S18/PrepaidInterest.lean#L61), [`Canteen.ITA.PrepaidInterest.presentValue`](../../Canteen/ITA/S18/PrepaidInterest.lean#L64), [`Canteen.ITA.PrepaidInterest.overpayment`](../../Canteen/ITA/S18/PrepaidInterest.lean#L67), [`Canteen.ITA.PrepaidInterest.total_le`](../../Canteen/ITA/S18/PrepaidInterest.lean#L72), [`Canteen.ITA.PrepaidInterest.deemed_le`](../../Canteen/ITA/S18/PrepaidInterest.lean#L83), [`Canteen.ITA.PrepaidInterest.fair_prepayment`](../../Canteen/ITA/S18/PrepaidInterest.lean#L89), [`Canteen.ITA.PrepaidInterest.explain`](../../Canteen/ITA/S18/PrepaidInterest.lean#L93)
+
+### R317. Foreign share-for-share exchanges and SIFT wind-up exchanges
+
+**Status:** proven · **Citation:** ITA 85.1(2.2), (4.1), (4.2), (5)-(8) · **Uses:** R184, R316
+
+A resident's exchange of foreign-affiliate-eligible capital property shares of one foreign corporation for shares of another foreign corporation is at the vendor's cost, unless the vendor and the acquirer do not deal at arm's length, the vendor controls the acquirer afterwards, other consideration is received, or the vendor elects out; taxable Canadian property status carries for 60 months; partnership members and trusts in a plan of arrangement are looked through; and on a SIFT wind-up exchange of units for shares of a taxable Canadian corporation the unitholder disposes at cost amount, the corporation's cost is the contributions net of returns, and paid-up capital is ground by the excess of its increase over that amount. Proven: an exchange with no particulars rolls, boot breaks the roll, and the grind never exceeds the class's paid-up capital increase.
+
+**Lean:** [`Canteen.ITA.ForeignShareExchange.throughTrust`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L39), [`Canteen.ITA.ForeignShareExchange.armsLengthMembers`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L43), [`Canteen.ITA.ForeignShareExchange.nonArmsNonResident`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L46), [`Canteen.ITA.ForeignShareExchange.Particular`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L51), [`Canteen.ITA.ForeignShareExchange.Exchange`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L61), [`Canteen.ITA.ForeignShareExchange.SiftUnit`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L91), [`Canteen.ITA.ForeignShareExchange.siftGrind`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L114), [`Canteen.ITA.ForeignShareExchange.siftApplies`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L117), [`Canteen.ITA.ForeignShareExchange.rolls_nil`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L121), [`Canteen.ITA.ForeignShareExchange.boot_breaks`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L124), [`Canteen.ITA.ForeignShareExchange.grind_le`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L127), [`Canteen.ITA.ForeignShareExchange.cost_le`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L133), [`Canteen.ITA.ForeignShareExchange.explain`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L136)
 
 ### R70. A corporation's year, to taxable income and tax
 
