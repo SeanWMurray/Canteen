@@ -347,8 +347,9 @@ flowchart BT
   v338["10.1 derivatives election"]:::prov
   v339["212(19) dealers tax"]:::prov
   v340["135(4) patronage allocation"]:::prov
-  v341["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v342["50(2) bad personal-use debts"]:::prov
+  v341["130.1 MICs"]:::prov
+  v342["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v343["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -481,13 +482,13 @@ flowchart BT
   v208 --> v330
   v210 --> v331
   v209 --> v333
-  v19 --> v341
-  v20 --> v341
-  v32 --> v341
-  v80 --> v341
-  v71 --> v341
-  v81 --> v341
-  v73 --> v341
-  v35 --> v341
+  v19 --> v342
+  v20 --> v342
+  v32 --> v342
+  v80 --> v342
+  v71 --> v342
+  v81 --> v342
+  v73 --> v342
+  v35 --> v342
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

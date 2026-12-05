@@ -332,6 +332,7 @@ import Canteen.ITA.S126.ForeignTaxRestrictions
 import Canteen.ITA.S10_1.DerivativesMarkToMarket
 import Canteen.ITA.S212.WithholdingRest
 import Canteen.ITA.S135.PatronageRules
+import Canteen.ITA.S130_1.MortgageInvestment
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4731,6 +4732,19 @@ def blueprint : Blueprint where
             ``PatronageRules.Form, ``PatronageRules.paid, ``PatronageRules.gross,
             ``PatronageRules.throughBoard, ``PatronageRules.explain],
           uses := ["R227", "R332"] },
+        { id := "R334", kind := .law, title := "Mortgage investment corporations", citation := "ITA 130.1"
+          statement := "A mortgage investment corporation, a widely held Canadian corporation only investing its funds, without " ++
+            "foreign property, with at least half its property in residential mortgages, insured deposits and cash, " ++
+            "at most a quarter in real property, and leverage within three (or, with two thirds in such property, " ++
+            "five) times equity, deducts ordinary dividends paid in the year or 90 days after and half its capital " ++
+            "gains dividends; its shareholders receive interest, or capital gains on elected capital gains dividends " ++
+            "up to twice its taxed capital gains. Proven: paying out all income and gains as dividends deducts all " ++
+            "its taxable income."
+          lean := [``MortgageInvestment.Shareholder, ``MortgageInvestment.Corp,
+            ``MortgageInvestment.capitalGainsRoom, ``MortgageInvestment.deduction,
+            ``MortgageInvestment.Character, ``MortgageInvestment.character, ``MortgageInvestment.flow_through,
+            ``MortgageInvestment.explain],
+          uses := ["R254", "R333"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

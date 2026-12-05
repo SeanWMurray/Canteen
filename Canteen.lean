@@ -361,6 +361,7 @@ import Canteen.ITA.S126.ForeignTaxRestrictions
 import Canteen.ITA.S10_1.DerivativesMarkToMarket
 import Canteen.ITA.S212.WithholdingRest
 import Canteen.ITA.S135.PatronageRules
+import Canteen.ITA.S130_1.MortgageInvestment
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -767,3 +768,4 @@ import Canteen.Tests.ForeignTaxRestrictions
 import Canteen.Tests.DerivativesMarkToMarket
 import Canteen.Tests.WithholdingRest
 import Canteen.Tests.PatronageRules
+import Canteen.Tests.MortgageInvestment
