@@ -319,6 +319,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S111/LossRules.lean`: 111(5.01), (6), (7), (9) and (11): excess capacity after a loss restriction event, farm losses used elsewhere, non-residents' losses and fuel tax rebates
 - `S183_3/RepurchaseTax.lean`: 183.3 and 183.4 (Part II.2): the tax on repurchases of equity
 - `S123_6/BankSurtax.lean`: 123.6 and 191.5 (Part VI.2): the additional tax on banks and life insurers and the Canada Recovery Dividend
+- `S127_48/HydrogenRules.lean`: 127.48(4) to (15), (16.1) and (19) to (32): clean hydrogen credit filing, modelling, revised plans, capital cost, tolerance and recapture
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

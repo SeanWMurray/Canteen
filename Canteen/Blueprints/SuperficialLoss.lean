@@ -321,6 +321,7 @@ import Canteen.ITA.S18.ThinCapAttribution
 import Canteen.ITA.S111.LossRules
 import Canteen.ITA.S183_3.RepurchaseTax
 import Canteen.ITA.S123_6.BankSurtax
+import Canteen.ITA.S127_48.HydrogenRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4544,6 +4545,26 @@ def blueprint : Blueprint where
             ``BankSurtax.Year, ``BankSurtax.yearIncome, ``BankSurtax.recoveryDividend,
             ``BankSurtax.instalment, ``BankSurtax.instalments_sum, ``BankSurtax.explain],
           uses := ["R44", "R231", "R321"] },
+        { id := "R323", kind := .law, title := "Clean hydrogen credit: modelling, revised plans, capital cost, tolerance and recapture", citation := "ITA 127.48(4)-(15), (16.1), (19)-(32)"
+          statement := "The clean hydrogen credit needs its form within a year of the filing-due date (or by 2026); property is " ++
+            "acquired when available for use; carbon intensity is modelled with own generation and power purchase " ++
+            "agreements consumed first and deemed above 4.5 on other sources or sold attributes; a revised plan is " ++
+            "required on material changes, disqualifying the project if not filed or confirmed; capital cost is net " ++
+            "of other credits, assistance, preliminary work and unpaid amounts, shared by expected use and split " ++
+            "between hydrogen and ammonia; no recovery within 0.5 of expected intensity; and a property converted, " ++
+            "exported or disposed of within 20 years recaptures the unrecovered credit in proportion to proceeds or " ++
+            "value over cost, except on a joint project-sale election. Proven: the electricity mix adds up, the " ++
+            "shared cost never exceeds cost, the recapture never exceeds the unrecovered credit and is all of it on a " ++
+            "sale at cost or more."
+          lean := [``HydrogenRules.formTimely, ``HydrogenRules.acquiredAt, ``HydrogenRules.Triggers,
+            ``HydrogenRules.intensity, ``HydrogenRules.electricityMix, ``HydrogenRules.prorated20,
+            ``HydrogenRules.mix_total, ``HydrogenRules.Revision, ``HydrogenRules.revised,
+            ``HydrogenRules.Cost, ``HydrogenRules.shared_le, ``HydrogenRules.laterCost,
+            ``HydrogenRules.memberShare, ``HydrogenRules.creditAllowed, ``HydrogenRules.recovery,
+            ``HydrogenRules.within_tolerance, ``HydrogenRules.laterExpected, ``HydrogenRules.Disposal,
+            ``HydrogenRules.recapture_le, ``HydrogenRules.full_recapture, ``HydrogenRules.formerMemberLimit,
+            ``HydrogenRules.explain],
+          uses := ["R201", "R322"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

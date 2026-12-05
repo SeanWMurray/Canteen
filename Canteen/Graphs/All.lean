@@ -308,6 +308,7 @@ import Canteen.ITA.S18.ThinCapAttribution
 import Canteen.ITA.S111.LossRules
 import Canteen.ITA.S183_3.RepurchaseTax
 import Canteen.ITA.S123_6.BankSurtax
+import Canteen.ITA.S127_48.HydrogenRules
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -731,6 +732,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S111.LossRules, "111(9) non-resident losses"),
    (`Canteen.ITA.S183_3.RepurchaseTax, "183.3 equity repurchase tax"),
    (`Canteen.ITA.S123_6.BankSurtax, "123.6 bank surtax"),
+   (`Canteen.ITA.S127_48.HydrogenRules, "127.48(22) hydrogen recapture"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 362 statements:** 343 proven, 16 encoded, 3 not formalized.
+**Status of the 363 statements:** 344 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -362,16 +362,17 @@ graph TD
   n349["R320 · Excess capacity after a loss restriction event, farm losses used elsewhere, non-residents' losses"]:::proven
   n350["R321 · Tax on repurchases of equity"]:::proven
   n351["R322 · Additional tax on banks and life insurers; the Canada Recovery Dividend"]:::proven
-  n352["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n353["R87 · The student loan interest credit"]:::proven
-  n354["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n355["R35 · An individual's year, to taxable income and tax"]:::proven
-  n356["R48 · The minimum tax"]:::proven
-  n357["R11 · The principal residence exemption"]:::proven
-  n358["R2 · Cost of the substituted property"]:::proven
-  n359["N1 · Inputs decided by other provisions"]:::notFormalized
-  n360["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n361["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n352["R323 · Clean hydrogen credit: modelling, revised plans, capital cost, tolerance and recapture"]:::proven
+  n353["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n354["R87 · The student loan interest credit"]:::proven
+  n355["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n356["R35 · An individual's year, to taxable income and tax"]:::proven
+  n357["R48 · The minimum tax"]:::proven
+  n358["R11 · The principal residence exemption"]:::proven
+  n359["R2 · Cost of the substituted property"]:::proven
+  n360["N1 · Inputs decided by other provisions"]:::notFormalized
+  n361["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n362["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -821,59 +822,61 @@ graph TD
   n77 --> n351
   n260 --> n351
   n350 --> n351
-  n44 --> n352
-  n45 --> n352
-  n57 --> n352
-  n60 --> n352
-  n77 --> n352
-  n78 --> n352
-  n80 --> n352
-  n101 --> n352
-  n102 --> n352
-  n103 --> n352
-  n44 --> n355
-  n45 --> n355
-  n53 --> n355
-  n55 --> n355
-  n56 --> n355
-  n58 --> n355
-  n73 --> n355
-  n74 --> n355
-  n75 --> n355
-  n76 --> n355
-  n81 --> n355
-  n82 --> n355
-  n83 --> n355
-  n84 --> n355
-  n85 --> n355
-  n87 --> n355
-  n88 --> n355
-  n89 --> n355
-  n90 --> n355
-  n91 --> n355
-  n92 --> n355
-  n93 --> n355
-  n94 --> n355
-  n97 --> n355
-  n100 --> n355
-  n353 --> n355
-  n354 --> n355
+  n230 --> n352
+  n351 --> n352
+  n44 --> n353
+  n45 --> n353
+  n57 --> n353
+  n60 --> n353
+  n77 --> n353
+  n78 --> n353
+  n80 --> n353
+  n101 --> n353
+  n102 --> n353
+  n103 --> n353
+  n44 --> n356
+  n45 --> n356
+  n53 --> n356
+  n55 --> n356
+  n56 --> n356
+  n58 --> n356
+  n73 --> n356
+  n74 --> n356
+  n75 --> n356
+  n76 --> n356
+  n81 --> n356
+  n82 --> n356
+  n83 --> n356
+  n84 --> n356
+  n85 --> n356
+  n87 --> n356
+  n88 --> n356
+  n89 --> n356
+  n90 --> n356
+  n91 --> n356
+  n92 --> n356
+  n93 --> n356
+  n94 --> n356
+  n97 --> n356
+  n100 --> n356
+  n354 --> n356
   n355 --> n356
-  n44 --> n357
-  n50 --> n357
-  n11 --> n358
-  n1 --> n359
-  n5 --> n359
-  n6 --> n359
-  n8 --> n359
-  n37 --> n359
-  n358 --> n359
-  n38 --> n359
-  n30 --> n360
-  n32 --> n361
-  n34 --> n361
-  n39 --> n361
-  n42 --> n361
+  n356 --> n357
+  n44 --> n358
+  n50 --> n358
+  n11 --> n359
+  n1 --> n360
+  n5 --> n360
+  n6 --> n360
+  n8 --> n360
+  n37 --> n360
+  n359 --> n360
+  n38 --> n360
+  n30 --> n361
+  n32 --> n362
+  n34 --> n362
+  n39 --> n362
+  n42 --> n362
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1242,16 +1245,17 @@ graph TD
   n349["R320"]:::proven
   n350["R321"]:::proven
   n351["R322"]:::proven
-  n352["R70"]:::proven
-  n353["R87"]:::proven
-  n354["R94"]:::proven
-  n355["R35"]:::proven
-  n356["R48"]:::proven
-  n357["R11"]:::proven
-  n358["R2"]:::proven
-  n359["N1"]:::notFormalized
-  n360["N2"]:::notFormalized
-  n361["N4"]:::notFormalized
+  n352["R323"]:::proven
+  n353["R70"]:::proven
+  n354["R87"]:::proven
+  n355["R94"]:::proven
+  n356["R35"]:::proven
+  n357["R48"]:::proven
+  n358["R11"]:::proven
+  n359["R2"]:::proven
+  n360["N1"]:::notFormalized
+  n361["N2"]:::notFormalized
+  n362["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1781,68 +1785,70 @@ graph TD
   n77 -.-> n351
   n260 -.-> n351
   n350 -.-> n351
-  n44 --> n352
-  n57 --> n352
-  n45 --> n352
-  n101 --> n352
-  n102 --> n352
-  n103 --> n352
-  n78 --> n352
-  n77 --> n352
-  n80 --> n352
-  n60 -.-> n352
-  n93 --> n355
-  n55 --> n355
-  n94 --> n355
-  n81 --> n355
-  n91 --> n355
-  n84 --> n355
-  n58 --> n355
-  n87 --> n355
-  n97 --> n355
-  n354 --> n355
-  n44 --> n355
-  n73 --> n355
-  n56 --> n355
-  n100 --> n355
-  n92 --> n355
-  n85 --> n355
-  n53 --> n355
-  n45 --> n355
-  n89 --> n355
-  n90 --> n355
-  n353 --> n355
-  n82 --> n355
-  n74 --> n355
-  n83 --> n355
-  n76 --> n355
-  n75 --> n355
-  n88 -.-> n355
+  n230 --> n352
+  n351 -.-> n352
+  n44 --> n353
+  n57 --> n353
+  n45 --> n353
+  n101 --> n353
+  n102 --> n353
+  n103 --> n353
+  n78 --> n353
+  n77 --> n353
+  n80 --> n353
+  n60 -.-> n353
+  n93 --> n356
   n55 --> n356
-  n355 --> n356
+  n94 --> n356
   n81 --> n356
   n91 --> n356
   n84 --> n356
   n58 --> n356
   n87 --> n356
+  n97 --> n356
+  n355 --> n356
+  n44 --> n356
   n73 --> n356
-  n45 --> n356
+  n56 --> n356
   n100 --> n356
-  n44 -.-> n357
-  n50 -.-> n357
-  n11 -.-> n358
-  n1 -.-> n359
-  n5 -.-> n359
-  n6 -.-> n359
-  n8 -.-> n359
-  n37 -.-> n359
-  n358 -.-> n359
-  n38 -.-> n359
-  n30 -.-> n360
-  n32 -.-> n361
-  n34 -.-> n361
-  n39 -.-> n361
-  n42 -.-> n361
+  n92 --> n356
+  n85 --> n356
+  n53 --> n356
+  n45 --> n356
+  n89 --> n356
+  n90 --> n356
+  n354 --> n356
+  n82 --> n356
+  n74 --> n356
+  n83 --> n356
+  n76 --> n356
+  n75 --> n356
+  n88 -.-> n356
+  n55 --> n357
+  n356 --> n357
+  n81 --> n357
+  n91 --> n357
+  n84 --> n357
+  n58 --> n357
+  n87 --> n357
+  n73 --> n357
+  n45 --> n357
+  n100 --> n357
+  n44 -.-> n358
+  n50 -.-> n358
+  n11 -.-> n359
+  n1 -.-> n360
+  n5 -.-> n360
+  n6 -.-> n360
+  n8 -.-> n360
+  n37 -.-> n360
+  n359 -.-> n360
+  n38 -.-> n360
+  n30 -.-> n361
+  n32 -.-> n362
+  n34 -.-> n362
+  n39 -.-> n362
+  n42 -.-> n362
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4677,6 +4683,14 @@ A covered entity (a listed resident corporation other than a mutual fund corpora
 A bank, a life insurer carrying on business in Canada, or a financial institution related to one adds 1.5% of its taxable income above $100 million (prorated for a short year, or its least allocation within a related group, nil without one) to its Part I tax, with deductions for payments to related non-members made to reduce it added back; and, for 2022, pays 15% of its average 2020 and 2021 taxable income (prorated where several years exceed 365 days) above $1 billion (or its allocation), in five equal annual instalments. Proven: a stand-alone member at or under $100 million pays no additional tax, a related member without an allocation pays on all its income, and the five instalments add up to the tax.
 
 **Lean:** [`Canteen.ITA.BankSurtax.member`](../../Canteen/ITA/S123_6/BankSurtax.lean#L29), [`Canteen.ITA.BankSurtax.deduction`](../../Canteen/ITA/S123_6/BankSurtax.lean#L35), [`Canteen.ITA.BankSurtax.surtaxBase`](../../Canteen/ITA/S123_6/BankSurtax.lean#L41), [`Canteen.ITA.BankSurtax.surtax`](../../Canteen/ITA/S123_6/BankSurtax.lean#L44), [`Canteen.ITA.BankSurtax.validAllocation`](../../Canteen/ITA/S123_6/BankSurtax.lean#L48), [`Canteen.ITA.BankSurtax.unrelated_small`](../../Canteen/ITA/S123_6/BankSurtax.lean#L51), [`Canteen.ITA.BankSurtax.related_unallocated`](../../Canteen/ITA/S123_6/BankSurtax.lean#L55), [`Canteen.ITA.BankSurtax.Year`](../../Canteen/ITA/S123_6/BankSurtax.lean#L60), [`Canteen.ITA.BankSurtax.yearIncome`](../../Canteen/ITA/S123_6/BankSurtax.lean#L65), [`Canteen.ITA.BankSurtax.recoveryDividend`](../../Canteen/ITA/S123_6/BankSurtax.lean#L71), [`Canteen.ITA.BankSurtax.instalment`](../../Canteen/ITA/S123_6/BankSurtax.lean#L76), [`Canteen.ITA.BankSurtax.instalments_sum`](../../Canteen/ITA/S123_6/BankSurtax.lean#L81), [`Canteen.ITA.BankSurtax.explain`](../../Canteen/ITA/S123_6/BankSurtax.lean#L85)
+
+### R323. Clean hydrogen credit: modelling, revised plans, capital cost, tolerance and recapture
+
+**Status:** proven · **Citation:** ITA 127.48(4)-(15), (16.1), (19)-(32) · **Uses:** R201, R322
+
+The clean hydrogen credit needs its form within a year of the filing-due date (or by 2026); property is acquired when available for use; carbon intensity is modelled with own generation and power purchase agreements consumed first and deemed above 4.5 on other sources or sold attributes; a revised plan is required on material changes, disqualifying the project if not filed or confirmed; capital cost is net of other credits, assistance, preliminary work and unpaid amounts, shared by expected use and split between hydrogen and ammonia; no recovery within 0.5 of expected intensity; and a property converted, exported or disposed of within 20 years recaptures the unrecovered credit in proportion to proceeds or value over cost, except on a joint project-sale election. Proven: the electricity mix adds up, the shared cost never exceeds cost, the recapture never exceeds the unrecovered credit and is all of it on a sale at cost or more.
+
+**Lean:** [`Canteen.ITA.HydrogenRules.formTimely`](../../Canteen/ITA/S127_48/HydrogenRules.lean#L49), [`Canteen.ITA.HydrogenRules.acquiredAt`](../../Canteen/ITA/S127_48/HydrogenRules.lean#L52), [`Canteen.ITA.HydrogenRules.Triggers`](../../Canteen/ITA/S127_48/HydrogenRules.lean#L57), [`Canteen.ITA.HydrogenRules.intensity`](../../Canteen/ITA/S127_48/HydrogenRules.lean#L64), [`Canteen.ITA.HydrogenRules.electricityMix`](../../Canteen/ITA/S127_48/HydrogenRules.lean#L68), [`Canteen.ITA.HydrogenRules.prorated20`](../../Canteen/ITA/S127_48/HydrogenRules.lean#L74), [`Canteen.ITA.HydrogenRules.mix_total`](../../Canteen/ITA/S127_48/HydrogenRules.lean#L80), [`Canteen.ITA.HydrogenRules.Revision`](../../Canteen/ITA/S127_48/HydrogenRules.lean#L85), [`Canteen.ITA.HydrogenRules.revised`](../../Canteen/ITA/S127_48/HydrogenRules.lean#L93), [`Canteen.ITA.HydrogenRules.Cost`](../../Canteen/ITA/S127_48/HydrogenRules.lean#L101), [`Canteen.ITA.HydrogenRules.shared_le`](../../Canteen/ITA/S127_48/HydrogenRules.lean#L131), [`Canteen.ITA.HydrogenRules.laterCost`](../../Canteen/ITA/S127_48/HydrogenRules.lean#L136), [`Canteen.ITA.HydrogenRules.memberShare`](../../Canteen/ITA/S127_48/HydrogenRules.lean#L142), [`Canteen.ITA.HydrogenRules.creditAllowed`](../../Canteen/ITA/S127_48/HydrogenRules.lean#L145), [`Canteen.ITA.HydrogenRules.recovery`](../../Canteen/ITA/S127_48/HydrogenRules.lean#L149), [`Canteen.ITA.HydrogenRules.within_tolerance`](../../Canteen/ITA/S127_48/HydrogenRules.lean#L152), [`Canteen.ITA.HydrogenRules.laterExpected`](../../Canteen/ITA/S127_48/HydrogenRules.lean#L155), [`Canteen.ITA.HydrogenRules.Disposal`](../../Canteen/ITA/S127_48/HydrogenRules.lean#L160), [`Canteen.ITA.HydrogenRules.recapture_le`](../../Canteen/ITA/S127_48/HydrogenRules.lean#L187), [`Canteen.ITA.HydrogenRules.full_recapture`](../../Canteen/ITA/S127_48/HydrogenRules.lean#L192), [`Canteen.ITA.HydrogenRules.formerMemberLimit`](../../Canteen/ITA/S127_48/HydrogenRules.lean#L199), [`Canteen.ITA.HydrogenRules.explain`](../../Canteen/ITA/S127_48/HydrogenRules.lean#L202)
 
 ### R70. A corporation's year, to taxable income and tax
 

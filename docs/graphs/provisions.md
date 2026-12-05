@@ -336,8 +336,9 @@ flowchart BT
   v327["111(9) non-resident losses"]:::prov
   v328["183.3 equity repurchase tax"]:::prov
   v329["123.6 bank surtax"]:::prov
-  v330["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v331["50(2) bad personal-use debts"]:::prov
+  v330["127.48(22) hydrogen recapture"]:::prov
+  v331["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v332["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -467,13 +468,14 @@ flowchart BT
   v163 --> v289
   v209 --> v294
   v182 --> v310
-  v19 --> v330
-  v20 --> v330
-  v32 --> v330
-  v80 --> v330
-  v71 --> v330
-  v81 --> v330
-  v73 --> v330
-  v35 --> v330
+  v208 --> v330
+  v19 --> v331
+  v20 --> v331
+  v32 --> v331
+  v80 --> v331
+  v71 --> v331
+  v81 --> v331
+  v73 --> v331
+  v35 --> v331
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

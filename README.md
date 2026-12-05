@@ -388,6 +388,7 @@ Canteen/
     S111/LossRules.lean           111(5.01), (6), (7), (9), (11): capacity after an LRE, farm losses, non-residents
     S183_3/RepurchaseTax.lean     183.3, 183.4: tax on repurchases of equity
     S123_6/BankSurtax.lean        123.6, 191.5: bank and life insurer surtax, Canada Recovery Dividend
+    S127_48/HydrogenRules.lean    127.48(4)-(32): clean hydrogen credit, the rest
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not
