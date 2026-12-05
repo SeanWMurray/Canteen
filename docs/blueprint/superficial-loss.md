@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 369 statements:** 350 proven, 16 encoded, 3 not formalized.
+**Status of the 370 statements:** 351 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -369,16 +369,17 @@ graph TD
   n356["R327 · Clean technology manufacturing credit: critical mineral certification, cost, transfers and partnerships"]:::proven
   n357["R328 · FAPI stub periods, blocked currency, foreign tax credit generators and carried-over cost adjustments"]:::proven
   n358["R329 · Foreign affiliate dividends, returns of capital, upstream loan continuity, bank deposits and cost reductions"]:::proven
-  n359["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n360["R87 · The student loan interest credit"]:::proven
-  n361["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n362["R35 · An individual's year, to taxable income and tax"]:::proven
-  n363["R48 · The minimum tax"]:::proven
-  n364["R11 · The principal residence exemption"]:::proven
-  n365["R2 · Cost of the substituted property"]:::proven
-  n366["N1 · Inputs decided by other provisions"]:::notFormalized
-  n367["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n368["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n359["R330 · Foreign tax credit restrictions: soak-up taxes, no-profit and short holdings, hybrids, oil and gas"]:::proven
+  n360["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n361["R87 · The student loan interest credit"]:::proven
+  n362["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n363["R35 · An individual's year, to taxable income and tax"]:::proven
+  n364["R48 · The minimum tax"]:::proven
+  n365["R11 · The principal residence exemption"]:::proven
+  n366["R2 · Cost of the substituted property"]:::proven
+  n367["N1 · Inputs decided by other provisions"]:::notFormalized
+  n368["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n369["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -843,59 +844,61 @@ graph TD
   n202 --> n358
   n242 --> n358
   n357 --> n358
-  n44 --> n359
-  n45 --> n359
-  n57 --> n359
-  n60 --> n359
-  n77 --> n359
-  n78 --> n359
-  n80 --> n359
-  n101 --> n359
-  n102 --> n359
-  n103 --> n359
-  n44 --> n362
-  n45 --> n362
-  n53 --> n362
-  n55 --> n362
-  n56 --> n362
-  n58 --> n362
-  n73 --> n362
-  n74 --> n362
-  n75 --> n362
-  n76 --> n362
-  n81 --> n362
-  n82 --> n362
-  n83 --> n362
-  n84 --> n362
-  n85 --> n362
-  n87 --> n362
-  n88 --> n362
-  n89 --> n362
-  n90 --> n362
-  n91 --> n362
-  n92 --> n362
-  n93 --> n362
-  n94 --> n362
-  n97 --> n362
-  n100 --> n362
-  n360 --> n362
-  n361 --> n362
+  n203 --> n359
+  n358 --> n359
+  n44 --> n360
+  n45 --> n360
+  n57 --> n360
+  n60 --> n360
+  n77 --> n360
+  n78 --> n360
+  n80 --> n360
+  n101 --> n360
+  n102 --> n360
+  n103 --> n360
+  n44 --> n363
+  n45 --> n363
+  n53 --> n363
+  n55 --> n363
+  n56 --> n363
+  n58 --> n363
+  n73 --> n363
+  n74 --> n363
+  n75 --> n363
+  n76 --> n363
+  n81 --> n363
+  n82 --> n363
+  n83 --> n363
+  n84 --> n363
+  n85 --> n363
+  n87 --> n363
+  n88 --> n363
+  n89 --> n363
+  n90 --> n363
+  n91 --> n363
+  n92 --> n363
+  n93 --> n363
+  n94 --> n363
+  n97 --> n363
+  n100 --> n363
+  n361 --> n363
   n362 --> n363
-  n44 --> n364
-  n50 --> n364
-  n11 --> n365
-  n1 --> n366
-  n5 --> n366
-  n6 --> n366
-  n8 --> n366
-  n37 --> n366
-  n365 --> n366
-  n38 --> n366
-  n30 --> n367
-  n32 --> n368
-  n34 --> n368
-  n39 --> n368
-  n42 --> n368
+  n363 --> n364
+  n44 --> n365
+  n50 --> n365
+  n11 --> n366
+  n1 --> n367
+  n5 --> n367
+  n6 --> n367
+  n8 --> n367
+  n37 --> n367
+  n366 --> n367
+  n38 --> n367
+  n30 --> n368
+  n32 --> n369
+  n34 --> n369
+  n39 --> n369
+  n42 --> n369
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1271,16 +1274,17 @@ graph TD
   n356["R327"]:::proven
   n357["R328"]:::proven
   n358["R329"]:::proven
-  n359["R70"]:::proven
-  n360["R87"]:::proven
-  n361["R94"]:::proven
-  n362["R35"]:::proven
-  n363["R48"]:::proven
-  n364["R11"]:::proven
-  n365["R2"]:::proven
-  n366["N1"]:::notFormalized
-  n367["N2"]:::notFormalized
-  n368["N4"]:::notFormalized
+  n359["R330"]:::proven
+  n360["R70"]:::proven
+  n361["R87"]:::proven
+  n362["R94"]:::proven
+  n363["R35"]:::proven
+  n364["R48"]:::proven
+  n365["R11"]:::proven
+  n366["R2"]:::proven
+  n367["N1"]:::notFormalized
+  n368["N2"]:::notFormalized
+  n369["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1825,68 +1829,70 @@ graph TD
   n202 -.-> n358
   n242 -.-> n358
   n357 -.-> n358
-  n44 --> n359
-  n57 --> n359
-  n45 --> n359
-  n101 --> n359
-  n102 --> n359
-  n103 --> n359
-  n78 --> n359
-  n77 --> n359
-  n80 --> n359
-  n60 -.-> n359
-  n93 --> n362
-  n55 --> n362
-  n94 --> n362
-  n81 --> n362
-  n91 --> n362
-  n84 --> n362
-  n58 --> n362
-  n87 --> n362
-  n97 --> n362
-  n361 --> n362
-  n44 --> n362
-  n73 --> n362
-  n56 --> n362
-  n100 --> n362
-  n92 --> n362
-  n85 --> n362
-  n53 --> n362
-  n45 --> n362
-  n89 --> n362
-  n90 --> n362
-  n360 --> n362
-  n82 --> n362
-  n74 --> n362
-  n83 --> n362
-  n76 --> n362
-  n75 --> n362
-  n88 -.-> n362
+  n203 -.-> n359
+  n358 -.-> n359
+  n44 --> n360
+  n57 --> n360
+  n45 --> n360
+  n101 --> n360
+  n102 --> n360
+  n103 --> n360
+  n78 --> n360
+  n77 --> n360
+  n80 --> n360
+  n60 -.-> n360
+  n93 --> n363
   n55 --> n363
-  n362 --> n363
+  n94 --> n363
   n81 --> n363
   n91 --> n363
   n84 --> n363
   n58 --> n363
   n87 --> n363
+  n97 --> n363
+  n362 --> n363
+  n44 --> n363
   n73 --> n363
-  n45 --> n363
+  n56 --> n363
   n100 --> n363
-  n44 -.-> n364
-  n50 -.-> n364
-  n11 -.-> n365
-  n1 -.-> n366
-  n5 -.-> n366
-  n6 -.-> n366
-  n8 -.-> n366
-  n37 -.-> n366
-  n365 -.-> n366
-  n38 -.-> n366
-  n30 -.-> n367
-  n32 -.-> n368
-  n34 -.-> n368
-  n39 -.-> n368
-  n42 -.-> n368
+  n92 --> n363
+  n85 --> n363
+  n53 --> n363
+  n45 --> n363
+  n89 --> n363
+  n90 --> n363
+  n361 --> n363
+  n82 --> n363
+  n74 --> n363
+  n83 --> n363
+  n76 --> n363
+  n75 --> n363
+  n88 -.-> n363
+  n55 --> n364
+  n363 --> n364
+  n81 --> n364
+  n91 --> n364
+  n84 --> n364
+  n58 --> n364
+  n87 --> n364
+  n73 --> n364
+  n45 --> n364
+  n100 --> n364
+  n44 -.-> n365
+  n50 -.-> n365
+  n11 -.-> n366
+  n1 -.-> n367
+  n5 -.-> n367
+  n6 -.-> n367
+  n8 -.-> n367
+  n37 -.-> n367
+  n366 -.-> n367
+  n38 -.-> n367
+  n30 -.-> n368
+  n32 -.-> n369
+  n34 -.-> n369
+  n39 -.-> n369
+  n42 -.-> n369
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4777,6 +4783,14 @@ A foreign affiliate's year ends just before an acquisition of control (where 95(
 Dividends from non-resident corporations are income; a foreign affiliate's distribution is a dividend only if pro rata on a class and not on a liquidation, redemption or elected qualifying return of capital; upstream loans carry through amalgamations and wind-ups; arm's length with partnerships requires every member; a bank affiliate's upstream deposits are deemed loans of 90% of average peaks less excess liquidity and last year's cushion, negative amounts repaying earlier deemed loans oldest first; and affiliate shares' cost is reduced by pre-acquisition surplus dividends net of foreign tax and 113(2) deductions, with partnership members adding them to proceeds or gains. Proven: an elected return of capital is not a dividend, and the partnership proceeds addition never exceeds the net deductions.
 
 **Lean:** [`Canteen.ITA.AffiliateDistributions.Occasion`](../../Canteen/ITA/S90/AffiliateDistributions.lean#L40), [`Canteen.ITA.AffiliateDistributions.Distribution`](../../Canteen/ITA/S90/AffiliateDistributions.lean#L46), [`Canteen.ITA.AffiliateDistributions.inclusion`](../../Canteen/ITA/S90/AffiliateDistributions.lean#L58), [`Canteen.ITA.AffiliateDistributions.electionValid`](../../Canteen/ITA/S90/AffiliateDistributions.lean#L61), [`Canteen.ITA.AffiliateDistributions.return_of_capital`](../../Canteen/ITA/S90/AffiliateDistributions.lean#L64), [`Canteen.ITA.AffiliateDistributions.successorShare`](../../Canteen/ITA/S90/AffiliateDistributions.lean#L69), [`Canteen.ITA.AffiliateDistributions.armsLength`](../../Canteen/ITA/S90/AffiliateDistributions.lean#L72), [`Canteen.ITA.AffiliateDistributions.bankDeemedLoan`](../../Canteen/ITA/S90/AffiliateDistributions.lean#L75), [`Canteen.ITA.AffiliateDistributions.repay`](../../Canteen/ITA/S90/AffiliateDistributions.lean#L81), [`Canteen.ITA.AffiliateDistributions.Share`](../../Canteen/ITA/S90/AffiliateDistributions.lean#L88), [`Canteen.ITA.AffiliateDistributions.interestAddition`](../../Canteen/ITA/S90/AffiliateDistributions.lean#L105), [`Canteen.ITA.AffiliateDistributions.shareGain`](../../Canteen/ITA/S90/AffiliateDistributions.lean#L109), [`Canteen.ITA.AffiliateDistributions.addition_le`](../../Canteen/ITA/S90/AffiliateDistributions.lean#L112), [`Canteen.ITA.AffiliateDistributions.explain`](../../Canteen/ITA/S90/AffiliateDistributions.lean#L117)
+
+### R330. Foreign tax credit restrictions: soak-up taxes, no-profit and short holdings, hybrids, oil and gas
+
+**Status:** proven · **Citation:** ITA 126(1.1), (4)-(5), (6), (8), (9) · **Uses:** R174, R329
+
+Foreign tax imposed only because of the Canadian credit, on property bought with no expectation of economic profit, or on partnership income allocated less to the member abroad (other than through computation, allocation or classification differences) does not count; on shares and debts held a year or less, withholding-type tax counts only up to the Canadian rate on the economic gain, prorated, with synthetic dispositions restarting the holding period; a foreign oil and gas business is deemed to pay its production tax up to the Canadian rate on its income less income tax paid; each country and certain taxed portions are separate sources; and authorized foreign banks, partnership dividends and resource deductions are adjusted. Proven: counted tax never exceeds the tax, and the short-holding cap never exceeds the year's tax.
+
+**Lean:** [`Canteen.ITA.ForeignTaxRestrictions.ForeignTax`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L41), [`Canteen.ITA.ForeignTaxRestrictions.counted_le`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L57), [`Canteen.ITA.ForeignTaxRestrictions.Kind`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L64), [`Canteen.ITA.ForeignTaxRestrictions.rateA`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L67), [`Canteen.ITA.ForeignTaxRestrictions.Holding`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L74), [`Canteen.ITA.ForeignTaxRestrictions.allowed_le`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L98), [`Canteen.ITA.ForeignTaxRestrictions.periodStart`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L103), [`Canteen.ITA.ForeignTaxRestrictions.oilAndGas`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L111), [`Canteen.ITA.ForeignTaxRestrictions.separateSource`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L117), [`Canteen.ITA.ForeignTaxRestrictions.partnershipDividendSource`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L120), [`Canteen.ITA.ForeignTaxRestrictions.bankDenominator`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L126), [`Canteen.ITA.ForeignTaxRestrictions.resourceDeduction`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L131), [`Canteen.ITA.ForeignTaxRestrictions.explain`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L133)
 
 ### R70. A corporation's year, to taxable income and tax
 

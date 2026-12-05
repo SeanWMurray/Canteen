@@ -328,6 +328,7 @@ import Canteen.ITA.S127_44.CcusRules
 import Canteen.ITA.S127_49.ManufacturingRules
 import Canteen.ITA.S91.FapiTiming
 import Canteen.ITA.S90.AffiliateDistributions
+import Canteen.ITA.S126.ForeignTaxRestrictions
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4669,6 +4670,23 @@ def blueprint : Blueprint where
             ``AffiliateDistributions.interestAddition, ``AffiliateDistributions.shareGain,
             ``AffiliateDistributions.addition_le, ``AffiliateDistributions.explain],
           uses := ["R173", "R213", "R328"] },
+        { id := "R330", kind := .law, title := "Foreign tax credit restrictions: soak-up taxes, no-profit and short holdings, hybrids, oil and gas", citation := "ITA 126(1.1), (4)-(5), (6), (8), (9)"
+          statement := "Foreign tax imposed only because of the Canadian credit, on property bought with no expectation of " ++
+            "economic profit, or on partnership income allocated less to the member abroad (other than through " ++
+            "computation, allocation or classification differences) does not count; on shares and debts held a year " ++
+            "or less, withholding-type tax counts only up to the Canadian rate on the economic gain, prorated, with " ++
+            "synthetic dispositions restarting the holding period; a foreign oil and gas business is deemed to pay " ++
+            "its production tax up to the Canadian rate on its income less income tax paid; each country and certain " ++
+            "taxed portions are separate sources; and authorized foreign banks, partnership dividends and resource " ++
+            "deductions are adjusted. Proven: counted tax never exceeds the tax, and the short-holding cap never " ++
+            "exceeds the year's tax."
+          lean := [``ForeignTaxRestrictions.ForeignTax, ``ForeignTaxRestrictions.counted_le,
+            ``ForeignTaxRestrictions.Kind, ``ForeignTaxRestrictions.rateA, ``ForeignTaxRestrictions.Holding,
+            ``ForeignTaxRestrictions.allowed_le, ``ForeignTaxRestrictions.periodStart,
+            ``ForeignTaxRestrictions.oilAndGas, ``ForeignTaxRestrictions.separateSource,
+            ``ForeignTaxRestrictions.partnershipDividendSource, ``ForeignTaxRestrictions.bankDenominator,
+            ``ForeignTaxRestrictions.resourceDeduction, ``ForeignTaxRestrictions.explain],
+          uses := ["R174", "R329"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

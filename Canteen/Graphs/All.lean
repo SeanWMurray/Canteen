@@ -315,6 +315,7 @@ import Canteen.ITA.S127_44.CcusRules
 import Canteen.ITA.S127_49.ManufacturingRules
 import Canteen.ITA.S91.FapiTiming
 import Canteen.ITA.S90.AffiliateDistributions
+import Canteen.ITA.S126.ForeignTaxRestrictions
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -745,6 +746,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S127_49.ManufacturingRules, "127.49(2.1) critical mineral certification"),
    (`Canteen.ITA.S91.FapiTiming, "91(1.2) FAPI stub period"),
    (`Canteen.ITA.S90.AffiliateDistributions, "90(2) affiliate dividends"),
+   (`Canteen.ITA.S126.ForeignTaxRestrictions, "126(4.2) short holdings"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
