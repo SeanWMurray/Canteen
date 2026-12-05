@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 370 statements:** 351 proven, 16 encoded, 3 not formalized.
+**Status of the 371 statements:** 352 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -370,16 +370,17 @@ graph TD
   n357["R328 · FAPI stub periods, blocked currency, foreign tax credit generators and carried-over cost adjustments"]:::proven
   n358["R329 · Foreign affiliate dividends, returns of capital, upstream loan continuity, bank deposits and cost reductions"]:::proven
   n359["R330 · Foreign tax credit restrictions: soak-up taxes, no-profit and short holdings, hybrids, oil and gas"]:::proven
-  n360["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n361["R87 · The student loan interest credit"]:::proven
-  n362["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n363["R35 · An individual's year, to taxable income and tax"]:::proven
-  n364["R48 · The minimum tax"]:::proven
-  n365["R11 · The principal residence exemption"]:::proven
-  n366["R2 · Cost of the substituted property"]:::proven
-  n367["N1 · Inputs decided by other provisions"]:::notFormalized
-  n368["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n369["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n360["R331 · The mark-to-market election for derivatives"]:::proven
+  n361["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n362["R87 · The student loan interest credit"]:::proven
+  n363["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n364["R35 · An individual's year, to taxable income and tax"]:::proven
+  n365["R48 · The minimum tax"]:::proven
+  n366["R11 · The principal residence exemption"]:::proven
+  n367["R2 · Cost of the substituted property"]:::proven
+  n368["N1 · Inputs decided by other provisions"]:::notFormalized
+  n369["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n370["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -846,59 +847,62 @@ graph TD
   n357 --> n358
   n203 --> n359
   n358 --> n359
-  n44 --> n360
-  n45 --> n360
-  n57 --> n360
-  n60 --> n360
-  n77 --> n360
-  n78 --> n360
-  n80 --> n360
-  n101 --> n360
-  n102 --> n360
-  n103 --> n360
-  n44 --> n363
-  n45 --> n363
-  n53 --> n363
-  n55 --> n363
-  n56 --> n363
-  n58 --> n363
-  n73 --> n363
-  n74 --> n363
-  n75 --> n363
-  n76 --> n363
-  n81 --> n363
-  n82 --> n363
-  n83 --> n363
-  n84 --> n363
-  n85 --> n363
-  n87 --> n363
-  n88 --> n363
-  n89 --> n363
-  n90 --> n363
-  n91 --> n363
-  n92 --> n363
-  n93 --> n363
-  n94 --> n363
-  n97 --> n363
-  n100 --> n363
-  n361 --> n363
-  n362 --> n363
+  n177 --> n360
+  n270 --> n360
+  n359 --> n360
+  n44 --> n361
+  n45 --> n361
+  n57 --> n361
+  n60 --> n361
+  n77 --> n361
+  n78 --> n361
+  n80 --> n361
+  n101 --> n361
+  n102 --> n361
+  n103 --> n361
+  n44 --> n364
+  n45 --> n364
+  n53 --> n364
+  n55 --> n364
+  n56 --> n364
+  n58 --> n364
+  n73 --> n364
+  n74 --> n364
+  n75 --> n364
+  n76 --> n364
+  n81 --> n364
+  n82 --> n364
+  n83 --> n364
+  n84 --> n364
+  n85 --> n364
+  n87 --> n364
+  n88 --> n364
+  n89 --> n364
+  n90 --> n364
+  n91 --> n364
+  n92 --> n364
+  n93 --> n364
+  n94 --> n364
+  n97 --> n364
+  n100 --> n364
+  n362 --> n364
   n363 --> n364
-  n44 --> n365
-  n50 --> n365
-  n11 --> n366
-  n1 --> n367
-  n5 --> n367
-  n6 --> n367
-  n8 --> n367
-  n37 --> n367
-  n366 --> n367
-  n38 --> n367
-  n30 --> n368
-  n32 --> n369
-  n34 --> n369
-  n39 --> n369
-  n42 --> n369
+  n364 --> n365
+  n44 --> n366
+  n50 --> n366
+  n11 --> n367
+  n1 --> n368
+  n5 --> n368
+  n6 --> n368
+  n8 --> n368
+  n37 --> n368
+  n367 --> n368
+  n38 --> n368
+  n30 --> n369
+  n32 --> n370
+  n34 --> n370
+  n39 --> n370
+  n42 --> n370
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1275,16 +1279,17 @@ graph TD
   n357["R328"]:::proven
   n358["R329"]:::proven
   n359["R330"]:::proven
-  n360["R70"]:::proven
-  n361["R87"]:::proven
-  n362["R94"]:::proven
-  n363["R35"]:::proven
-  n364["R48"]:::proven
-  n365["R11"]:::proven
-  n366["R2"]:::proven
-  n367["N1"]:::notFormalized
-  n368["N2"]:::notFormalized
-  n369["N4"]:::notFormalized
+  n360["R331"]:::proven
+  n361["R70"]:::proven
+  n362["R87"]:::proven
+  n363["R94"]:::proven
+  n364["R35"]:::proven
+  n365["R48"]:::proven
+  n366["R11"]:::proven
+  n367["R2"]:::proven
+  n368["N1"]:::notFormalized
+  n369["N2"]:::notFormalized
+  n370["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1831,68 +1836,71 @@ graph TD
   n357 -.-> n358
   n203 -.-> n359
   n358 -.-> n359
-  n44 --> n360
-  n57 --> n360
-  n45 --> n360
-  n101 --> n360
-  n102 --> n360
-  n103 --> n360
-  n78 --> n360
-  n77 --> n360
-  n80 --> n360
-  n60 -.-> n360
-  n93 --> n363
-  n55 --> n363
-  n94 --> n363
-  n81 --> n363
-  n91 --> n363
-  n84 --> n363
-  n58 --> n363
-  n87 --> n363
-  n97 --> n363
-  n362 --> n363
-  n44 --> n363
-  n73 --> n363
-  n56 --> n363
-  n100 --> n363
-  n92 --> n363
-  n85 --> n363
-  n53 --> n363
-  n45 --> n363
-  n89 --> n363
-  n90 --> n363
-  n361 --> n363
-  n82 --> n363
-  n74 --> n363
-  n83 --> n363
-  n76 --> n363
-  n75 --> n363
-  n88 -.-> n363
+  n177 -.-> n360
+  n270 -.-> n360
+  n359 -.-> n360
+  n44 --> n361
+  n57 --> n361
+  n45 --> n361
+  n101 --> n361
+  n102 --> n361
+  n103 --> n361
+  n78 --> n361
+  n77 --> n361
+  n80 --> n361
+  n60 -.-> n361
+  n93 --> n364
   n55 --> n364
-  n363 --> n364
+  n94 --> n364
   n81 --> n364
   n91 --> n364
   n84 --> n364
   n58 --> n364
   n87 --> n364
+  n97 --> n364
+  n363 --> n364
+  n44 --> n364
   n73 --> n364
-  n45 --> n364
+  n56 --> n364
   n100 --> n364
-  n44 -.-> n365
-  n50 -.-> n365
-  n11 -.-> n366
-  n1 -.-> n367
-  n5 -.-> n367
-  n6 -.-> n367
-  n8 -.-> n367
-  n37 -.-> n367
-  n366 -.-> n367
-  n38 -.-> n367
-  n30 -.-> n368
-  n32 -.-> n369
-  n34 -.-> n369
-  n39 -.-> n369
-  n42 -.-> n369
+  n92 --> n364
+  n85 --> n364
+  n53 --> n364
+  n45 --> n364
+  n89 --> n364
+  n90 --> n364
+  n362 --> n364
+  n82 --> n364
+  n74 --> n364
+  n83 --> n364
+  n76 --> n364
+  n75 --> n364
+  n88 -.-> n364
+  n55 --> n365
+  n364 --> n365
+  n81 --> n365
+  n91 --> n365
+  n84 --> n365
+  n58 --> n365
+  n87 --> n365
+  n73 --> n365
+  n45 --> n365
+  n100 --> n365
+  n44 -.-> n366
+  n50 -.-> n366
+  n11 -.-> n367
+  n1 -.-> n368
+  n5 -.-> n368
+  n6 -.-> n368
+  n8 -.-> n368
+  n37 -.-> n368
+  n367 -.-> n368
+  n38 -.-> n368
+  n30 -.-> n369
+  n32 -.-> n370
+  n34 -.-> n370
+  n39 -.-> n370
+  n42 -.-> n370
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4791,6 +4799,14 @@ Dividends from non-resident corporations are income; a foreign affiliate's distr
 Foreign tax imposed only because of the Canadian credit, on property bought with no expectation of economic profit, or on partnership income allocated less to the member abroad (other than through computation, allocation or classification differences) does not count; on shares and debts held a year or less, withholding-type tax counts only up to the Canadian rate on the economic gain, prorated, with synthetic dispositions restarting the holding period; a foreign oil and gas business is deemed to pay its production tax up to the Canadian rate on its income less income tax paid; each country and certain taxed portions are separate sources; and authorized foreign banks, partnership dividends and resource deductions are adjusted. Proven: counted tax never exceeds the tax, and the short-holding cap never exceeds the year's tax.
 
 **Lean:** [`Canteen.ITA.ForeignTaxRestrictions.ForeignTax`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L41), [`Canteen.ITA.ForeignTaxRestrictions.counted_le`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L57), [`Canteen.ITA.ForeignTaxRestrictions.Kind`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L64), [`Canteen.ITA.ForeignTaxRestrictions.rateA`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L67), [`Canteen.ITA.ForeignTaxRestrictions.Holding`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L74), [`Canteen.ITA.ForeignTaxRestrictions.allowed_le`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L98), [`Canteen.ITA.ForeignTaxRestrictions.periodStart`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L103), [`Canteen.ITA.ForeignTaxRestrictions.oilAndGas`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L111), [`Canteen.ITA.ForeignTaxRestrictions.separateSource`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L117), [`Canteen.ITA.ForeignTaxRestrictions.partnershipDividendSource`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L120), [`Canteen.ITA.ForeignTaxRestrictions.bankDenominator`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L126), [`Canteen.ITA.ForeignTaxRestrictions.resourceDeduction`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L131), [`Canteen.ITA.ForeignTaxRestrictions.explain`](../../Canteen/ITA/S126/ForeignTaxRestrictions.lean#L133)
+
+### R331. The mark-to-market election for derivatives
+
+**Status:** proven · **Citation:** ITA 10.1 · **Uses:** R148, R241, R330
+
+A taxpayer may elect to mark its eligible derivatives (income-account swaps, forwards, futures, options and the like with audited GAAP statements or a readily ascertainable value) to market at each year-end, as mark-to-market property for a financial institution; revocation needs the Minister, and a later election applies from the next year; on the first election year, unmarked derivatives are marked but the transition profit or loss is deferred to actual disposition; without the election, no similar method may be used. Proven: successive marks add up to the total change in value, and the deferred transition plus the later gain equal the whole gain.
+
+**Lean:** [`Canteen.ITA.DerivativesMarkToMarket.Election`](../../Canteen/ITA/S10_1/DerivativesMarkToMarket.lean#L30), [`Canteen.ITA.DerivativesMarkToMarket.Agreement`](../../Canteen/ITA/S10_1/DerivativesMarkToMarket.lean#L45), [`Canteen.ITA.DerivativesMarkToMarket.Position`](../../Canteen/ITA/S10_1/DerivativesMarkToMarket.lean#L59), [`Canteen.ITA.DerivativesMarkToMarket.Transition`](../../Canteen/ITA/S10_1/DerivativesMarkToMarket.lean#L69), [`Canteen.ITA.DerivativesMarkToMarket.transition_total`](../../Canteen/ITA/S10_1/DerivativesMarkToMarket.lean#L85), [`Canteen.ITA.DerivativesMarkToMarket.marks_add`](../../Canteen/ITA/S10_1/DerivativesMarkToMarket.lean#L89), [`Canteen.ITA.DerivativesMarkToMarket.methodAllowed`](../../Canteen/ITA/S10_1/DerivativesMarkToMarket.lean#L95), [`Canteen.ITA.DerivativesMarkToMarket.explain`](../../Canteen/ITA/S10_1/DerivativesMarkToMarket.lean#L97)
 
 ### R70. A corporation's year, to taxable income and tax
 

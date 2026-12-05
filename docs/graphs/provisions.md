@@ -344,8 +344,9 @@ flowchart BT
   v335["91(1.2) FAPI stub period"]:::prov
   v336["90(2) affiliate dividends"]:::prov
   v337["126(4.2) short holdings"]:::prov
-  v338["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v339["50(2) bad personal-use debts"]:::prov
+  v338["10.1 derivatives election"]:::prov
+  v339["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v340["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -478,13 +479,13 @@ flowchart BT
   v208 --> v330
   v210 --> v331
   v209 --> v333
-  v19 --> v338
-  v20 --> v338
-  v32 --> v338
-  v80 --> v338
-  v71 --> v338
-  v81 --> v338
-  v73 --> v338
-  v35 --> v338
+  v19 --> v339
+  v20 --> v339
+  v32 --> v339
+  v80 --> v339
+  v71 --> v339
+  v81 --> v339
+  v73 --> v339
+  v35 --> v339
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

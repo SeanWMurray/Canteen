@@ -329,6 +329,7 @@ import Canteen.ITA.S127_49.ManufacturingRules
 import Canteen.ITA.S91.FapiTiming
 import Canteen.ITA.S90.AffiliateDistributions
 import Canteen.ITA.S126.ForeignTaxRestrictions
+import Canteen.ITA.S10_1.DerivativesMarkToMarket
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4687,6 +4688,19 @@ def blueprint : Blueprint where
             ``ForeignTaxRestrictions.partnershipDividendSource, ``ForeignTaxRestrictions.bankDenominator,
             ``ForeignTaxRestrictions.resourceDeduction, ``ForeignTaxRestrictions.explain],
           uses := ["R174", "R329"] },
+        { id := "R331", kind := .law, title := "The mark-to-market election for derivatives", citation := "ITA 10.1"
+          statement := "A taxpayer may elect to mark its eligible derivatives (income-account swaps, forwards, futures, options " ++
+            "and the like with audited GAAP statements or a readily ascertainable value) to market at each year-end, " ++
+            "as mark-to-market property for a financial institution; revocation needs the Minister, and a later " ++
+            "election applies from the next year; on the first election year, unmarked derivatives are marked but the " ++
+            "transition profit or loss is deferred to actual disposition; without the election, no similar method may " ++
+            "be used. Proven: successive marks add up to the total change in value, and the deferred transition plus " ++
+            "the later gain equal the whole gain."
+          lean := [``DerivativesMarkToMarket.Election, ``DerivativesMarkToMarket.Agreement,
+            ``DerivativesMarkToMarket.Position, ``DerivativesMarkToMarket.Transition,
+            ``DerivativesMarkToMarket.transition_total, ``DerivativesMarkToMarket.marks_add,
+            ``DerivativesMarkToMarket.methodAllowed, ``DerivativesMarkToMarket.explain],
+          uses := ["R148", "R241", "R330"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
