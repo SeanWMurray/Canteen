@@ -327,8 +327,9 @@ flowchart BT
   v318["127(1) logging credit"]:::prov
   v319["53(4) g.1 carry-over"]:::prov
   v320["218.2 branch interest tax"]:::prov
-  v321["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v322["50(2) bad personal-use debts"]:::prov
+  v321["212.3(10) investment"]:::prov
+  v322["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v323["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -458,13 +459,13 @@ flowchart BT
   v163 --> v289
   v209 --> v294
   v182 --> v310
-  v19 --> v321
-  v20 --> v321
-  v32 --> v321
-  v80 --> v321
-  v71 --> v321
-  v81 --> v321
-  v73 --> v321
-  v35 --> v321
+  v19 --> v322
+  v20 --> v322
+  v32 --> v322
+  v80 --> v322
+  v71 --> v322
+  v81 --> v322
+  v73 --> v322
+  v35 --> v322
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

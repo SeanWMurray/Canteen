@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 353 statements:** 334 proven, 16 encoded, 3 not formalized.
+**Status of the 354 statements:** 335 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -353,16 +353,17 @@ graph TD
   n340["R311 · The logging tax credit, the 20-year carry-forward, expenditure limit association, and qualified property rules"]:::proven
   n341["R312 · Carrying debt-forgiveness reductions of adjusted cost base over to a transferee"]:::proven
   n342["R313 · The branch interest tax on authorized foreign banks"]:::proven
-  n343["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n344["R87 · The student loan interest credit"]:::proven
-  n345["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n346["R35 · An individual's year, to taxable income and tax"]:::proven
-  n347["R48 · The minimum tax"]:::proven
-  n348["R11 · The principal residence exemption"]:::proven
-  n349["R2 · Cost of the substituted property"]:::proven
-  n350["N1 · Inputs decided by other provisions"]:::notFormalized
-  n351["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n352["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n343["R314 · Foreign affiliate dumping, the rest: investments, pertinent loans, cross-border classes, paid-up capital reinstatement and the exceptions' limits"]:::proven
+  n344["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n345["R87 · The student loan interest credit"]:::proven
+  n346["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n347["R35 · An individual's year, to taxable income and tax"]:::proven
+  n348["R48 · The minimum tax"]:::proven
+  n349["R11 · The principal residence exemption"]:::proven
+  n350["R2 · Cost of the substituted property"]:::proven
+  n351["N1 · Inputs decided by other provisions"]:::notFormalized
+  n352["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n353["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -785,59 +786,63 @@ graph TD
   n81 --> n342
   n113 --> n342
   n341 --> n342
-  n44 --> n343
-  n45 --> n343
-  n57 --> n343
-  n60 --> n343
-  n77 --> n343
-  n78 --> n343
-  n80 --> n343
-  n101 --> n343
-  n102 --> n343
-  n103 --> n343
-  n44 --> n346
-  n45 --> n346
-  n53 --> n346
-  n55 --> n346
-  n56 --> n346
-  n58 --> n346
-  n73 --> n346
-  n74 --> n346
-  n75 --> n346
-  n76 --> n346
-  n81 --> n346
-  n82 --> n346
-  n83 --> n346
-  n84 --> n346
-  n85 --> n346
-  n87 --> n346
-  n88 --> n346
-  n89 --> n346
-  n90 --> n346
-  n91 --> n346
-  n92 --> n346
-  n93 --> n346
-  n94 --> n346
-  n97 --> n346
-  n100 --> n346
-  n344 --> n346
-  n345 --> n346
+  n200 --> n343
+  n201 --> n343
+  n321 --> n343
+  n342 --> n343
+  n44 --> n344
+  n45 --> n344
+  n57 --> n344
+  n60 --> n344
+  n77 --> n344
+  n78 --> n344
+  n80 --> n344
+  n101 --> n344
+  n102 --> n344
+  n103 --> n344
+  n44 --> n347
+  n45 --> n347
+  n53 --> n347
+  n55 --> n347
+  n56 --> n347
+  n58 --> n347
+  n73 --> n347
+  n74 --> n347
+  n75 --> n347
+  n76 --> n347
+  n81 --> n347
+  n82 --> n347
+  n83 --> n347
+  n84 --> n347
+  n85 --> n347
+  n87 --> n347
+  n88 --> n347
+  n89 --> n347
+  n90 --> n347
+  n91 --> n347
+  n92 --> n347
+  n93 --> n347
+  n94 --> n347
+  n97 --> n347
+  n100 --> n347
+  n345 --> n347
   n346 --> n347
-  n44 --> n348
-  n50 --> n348
-  n11 --> n349
-  n1 --> n350
-  n5 --> n350
-  n6 --> n350
-  n8 --> n350
-  n37 --> n350
-  n349 --> n350
-  n38 --> n350
-  n30 --> n351
-  n32 --> n352
-  n34 --> n352
-  n39 --> n352
-  n42 --> n352
+  n347 --> n348
+  n44 --> n349
+  n50 --> n349
+  n11 --> n350
+  n1 --> n351
+  n5 --> n351
+  n6 --> n351
+  n8 --> n351
+  n37 --> n351
+  n350 --> n351
+  n38 --> n351
+  n30 --> n352
+  n32 --> n353
+  n34 --> n353
+  n39 --> n353
+  n42 --> n353
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1197,16 +1202,17 @@ graph TD
   n340["R311"]:::proven
   n341["R312"]:::proven
   n342["R313"]:::proven
-  n343["R70"]:::proven
-  n344["R87"]:::proven
-  n345["R94"]:::proven
-  n346["R35"]:::proven
-  n347["R48"]:::proven
-  n348["R11"]:::proven
-  n349["R2"]:::proven
-  n350["N1"]:::notFormalized
-  n351["N2"]:::notFormalized
-  n352["N4"]:::notFormalized
+  n343["R314"]:::proven
+  n344["R70"]:::proven
+  n345["R87"]:::proven
+  n346["R94"]:::proven
+  n347["R35"]:::proven
+  n348["R48"]:::proven
+  n349["R11"]:::proven
+  n350["R2"]:::proven
+  n351["N1"]:::notFormalized
+  n352["N2"]:::notFormalized
+  n353["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1709,68 +1715,72 @@ graph TD
   n81 -.-> n342
   n113 -.-> n342
   n341 -.-> n342
-  n44 --> n343
-  n57 --> n343
-  n45 --> n343
-  n101 --> n343
-  n102 --> n343
-  n103 --> n343
-  n78 --> n343
-  n77 --> n343
-  n80 --> n343
-  n60 -.-> n343
-  n93 --> n346
-  n55 --> n346
-  n94 --> n346
-  n81 --> n346
-  n91 --> n346
-  n84 --> n346
-  n58 --> n346
-  n87 --> n346
-  n97 --> n346
-  n345 --> n346
-  n44 --> n346
-  n73 --> n346
-  n56 --> n346
-  n100 --> n346
-  n92 --> n346
-  n85 --> n346
-  n53 --> n346
-  n45 --> n346
-  n89 --> n346
-  n90 --> n346
-  n344 --> n346
-  n82 --> n346
-  n74 --> n346
-  n83 --> n346
-  n76 --> n346
-  n75 --> n346
-  n88 -.-> n346
+  n200 -.-> n343
+  n201 -.-> n343
+  n321 -.-> n343
+  n342 -.-> n343
+  n44 --> n344
+  n57 --> n344
+  n45 --> n344
+  n101 --> n344
+  n102 --> n344
+  n103 --> n344
+  n78 --> n344
+  n77 --> n344
+  n80 --> n344
+  n60 -.-> n344
+  n93 --> n347
   n55 --> n347
-  n346 --> n347
+  n94 --> n347
   n81 --> n347
   n91 --> n347
   n84 --> n347
   n58 --> n347
   n87 --> n347
+  n97 --> n347
+  n346 --> n347
+  n44 --> n347
   n73 --> n347
-  n45 --> n347
+  n56 --> n347
   n100 --> n347
-  n44 -.-> n348
-  n50 -.-> n348
-  n11 -.-> n349
-  n1 -.-> n350
-  n5 -.-> n350
-  n6 -.-> n350
-  n8 -.-> n350
-  n37 -.-> n350
-  n349 -.-> n350
-  n38 -.-> n350
-  n30 -.-> n351
-  n32 -.-> n352
-  n34 -.-> n352
-  n39 -.-> n352
-  n42 -.-> n352
+  n92 --> n347
+  n85 --> n347
+  n53 --> n347
+  n45 --> n347
+  n89 --> n347
+  n90 --> n347
+  n345 --> n347
+  n82 --> n347
+  n74 --> n347
+  n83 --> n347
+  n76 --> n347
+  n75 --> n347
+  n88 -.-> n347
+  n55 --> n348
+  n347 --> n348
+  n81 --> n348
+  n91 --> n348
+  n84 --> n348
+  n58 --> n348
+  n87 --> n348
+  n73 --> n348
+  n45 --> n348
+  n100 --> n348
+  n44 -.-> n349
+  n50 -.-> n349
+  n11 -.-> n350
+  n1 -.-> n351
+  n5 -.-> n351
+  n6 -.-> n351
+  n8 -.-> n351
+  n37 -.-> n351
+  n350 -.-> n351
+  n38 -.-> n351
+  n30 -.-> n352
+  n32 -.-> n353
+  n34 -.-> n353
+  n39 -.-> n353
+  n42 -.-> n353
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4533,6 +4543,14 @@ A pre-1974 section 85 transfer for non-share consideration is a contribution of 
 An authorized foreign bank pays 25% (or the treaty's rate for this Part, or else its rate on related-party interest) on 15% of the interest it deducted under 20.2 beyond interest on its liabilities to others, unless its treaty country imposes nothing similar on Canadian banks. Proven: a branch funded only by outside borrowing has no taxable interest expense; reciprocity exempts; and without a treaty the rate is 25%.
 
 **Lean:** [`Canteen.ITA.BranchInterestTax.Treaty`](../../Canteen/ITA/S218_2/BranchInterestTax.lean#L24), [`Canteen.ITA.BranchInterestTax.Bank`](../../Canteen/ITA/S218_2/BranchInterestTax.lean#L34), [`Canteen.ITA.BranchInterestTax.Bank.taxableInterestExpense`](../../Canteen/ITA/S218_2/BranchInterestTax.lean#L42), [`Canteen.ITA.BranchInterestTax.Bank.rateBp`](../../Canteen/ITA/S218_2/BranchInterestTax.lean#L45), [`Canteen.ITA.BranchInterestTax.Bank.tax`](../../Canteen/ITA/S218_2/BranchInterestTax.lean#L54), [`Canteen.ITA.BranchInterestTax.external_nil`](../../Canteen/ITA/S218_2/BranchInterestTax.lean#L60), [`Canteen.ITA.BranchInterestTax.reciprocal_nil`](../../Canteen/ITA/S218_2/BranchInterestTax.lean#L65), [`Canteen.ITA.BranchInterestTax.no_treaty_25`](../../Canteen/ITA/S218_2/BranchInterestTax.lean#L69), [`Canteen.ITA.BranchInterestTax.explain`](../../Canteen/ITA/S218_2/BranchInterestTax.lean#L73)
+
+### R314. Foreign affiliate dumping, the rest: investments, pertinent loans, cross-border classes, paid-up capital reinstatement and the exceptions' limits
+
+**Status:** proven · **Citation:** ITA 212.3(4)-(6), (7.1)-(15), (18.1)-(26) · **Uses:** R171, R172, R292, R313
+
+An investment is a share acquisition, capital contribution, non-ordinary-course loan or debt purchase (not a pertinent loan), an extension, an indirect acquisition through a Canadian corporation more than 75% in foreign affiliate shares, or an option on any of these. A pertinent loan needs a timely joint election (late within three years with a $100-a-month penalty). Cross-border classes are those a parent-side non-resident holds with at most 30% held by non-arm's length Canadians, absent stuffing; the dividend time is when the parent controls, at most a year later. Paid-up capital ground under (2)(b) and (7) is reinstated for extra deemed dividends and for later returns. The (16) and (18) exceptions are lost for non-participating shares, pertinent loan repayments and engineered relationships; (16) and (24) do not protect property used in dumping; and partnerships and trusts are looked through. Proven: ordinary course amounts and indirect acquisitions at most 75% in affiliates are not investments; elections over three years late are never saved; both reinstatements are bounded by the grinds not yet reinstated; repaying a pertinent loan removes (18); the amount caught never exceeds the investment; and a class more than 30% Canadian-held is not cross-border.
+
+**Lean:** [`Canteen.ITA.DumpingRules.Transaction`](../../Canteen/ITA/S212_3/DumpingRules.lean#L71), [`Canteen.ITA.DumpingRules.Transaction.isInvestment`](../../Canteen/ITA/S212_3/DumpingRules.lean#L88), [`Canteen.ITA.DumpingRules.Pertinent`](../../Canteen/ITA/S212_3/DumpingRules.lean#L97), [`Canteen.ITA.DumpingRules.lateElectionOk`](../../Canteen/ITA/S212_3/DumpingRules.lean#L107), [`Canteen.ITA.DumpingRules.electionPenalty`](../../Canteen/ITA/S212_3/DumpingRules.lean#L111), [`Canteen.ITA.DumpingRules.Pertinent.holds`](../../Canteen/ITA/S212_3/DumpingRules.lean#L114), [`Canteen.ITA.DumpingRules.extensionAmount`](../../Canteen/ITA/S212_3/DumpingRules.lean#L120), [`Canteen.ITA.DumpingRules.secondInvestmentA`](../../Canteen/ITA/S212_3/DumpingRules.lean#L123), [`Canteen.ITA.DumpingRules.dividendTime`](../../Canteen/ITA/S212_3/DumpingRules.lean#L127), [`Canteen.ITA.DumpingRules.ShareClass`](../../Canteen/ITA/S212_3/DumpingRules.lean#L134), [`Canteen.ITA.DumpingRules.ShareClass.crossBorder`](../../Canteen/ITA/S212_3/DumpingRules.lean#L145), [`Canteen.ITA.DumpingRules.qualifyingSubstitute`](../../Canteen/ITA/S212_3/DumpingRules.lean#L147), [`Canteen.ITA.DumpingRules.sevenOff`](../../Canteen/ITA/S212_3/DumpingRules.lean#L151), [`Canteen.ITA.DumpingRules.reinstate8`](../../Canteen/ITA/S212_3/DumpingRules.lean#L155), [`Canteen.ITA.DumpingRules.reinstate9`](../../Canteen/ITA/S212_3/DumpingRules.lean#L158), [`Canteen.ITA.DumpingRules.distributionShare`](../../Canteen/ITA/S212_3/DumpingRules.lean#L162), [`Canteen.ITA.DumpingRules.shareOfReturn`](../../Canteen/ITA/S212_3/DumpingRules.lean#L165), [`Canteen.ITA.DumpingRules.Exceptions`](../../Canteen/ITA/S212_3/DumpingRules.lean#L168), [`Canteen.ITA.DumpingRules.Exceptions.sixteen`](../../Canteen/ITA/S212_3/DumpingRules.lean#L187), [`Canteen.ITA.DumpingRules.Exceptions.eighteen`](../../Canteen/ITA/S212_3/DumpingRules.lean#L190), [`Canteen.ITA.DumpingRules.dumpedAmount`](../../Canteen/ITA/S212_3/DumpingRules.lean#L194), [`Canteen.ITA.DumpingRules.assumedDebtAmount`](../../Canteen/ITA/S212_3/DumpingRules.lean#L200), [`Canteen.ITA.DumpingRules.memberShare`](../../Canteen/ITA/S212_3/DumpingRules.lean#L203), [`Canteen.ITA.DumpingRules.trustShares`](../../Canteen/ITA/S212_3/DumpingRules.lean#L206), [`Canteen.ITA.DumpingRules.ordinary_course_out`](../../Canteen/ITA/S212_3/DumpingRules.lean#L212), [`Canteen.ITA.DumpingRules.below_75`](../../Canteen/ITA/S212_3/DumpingRules.lean#L216), [`Canteen.ITA.DumpingRules.too_late`](../../Canteen/ITA/S212_3/DumpingRules.lean#L221), [`Canteen.ITA.DumpingRules.reinstate8_le`](../../Canteen/ITA/S212_3/DumpingRules.lean#L227), [`Canteen.ITA.DumpingRules.reinstate9_le`](../../Canteen/ITA/S212_3/DumpingRules.lean#L230), [`Canteen.ITA.DumpingRules.repayment_no18`](../../Canteen/ITA/S212_3/DumpingRules.lean#L233), [`Canteen.ITA.DumpingRules.caught_le`](../../Canteen/ITA/S212_3/DumpingRules.lean#L237), [`Canteen.ITA.DumpingRules.over_30`](../../Canteen/ITA/S212_3/DumpingRules.lean#L245), [`Canteen.ITA.DumpingRules.explain`](../../Canteen/ITA/S212_3/DumpingRules.lean#L250)
 
 ### R70. A corporation's year, to taxable income and tax
 

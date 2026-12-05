@@ -312,6 +312,7 @@ import Canteen.ITA.S66.ResourcePoolRules
 import Canteen.ITA.S127.CreditRules
 import Canteen.ITA.S53.ForgivenBaseCarryover
 import Canteen.ITA.S218_2.BranchInterestTax
+import Canteen.ITA.S212_3.DumpingRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4383,6 +4384,33 @@ def blueprint : Blueprint where
             ``BranchInterestTax.reciprocal_nil, ``BranchInterestTax.no_treaty_25,
             ``BranchInterestTax.explain],
           uses := ["R49", "R82", "R312"] },
+        { id := "R314", kind := .law, title := "Foreign affiliate dumping, the rest: investments, pertinent loans, cross-border classes, paid-up capital reinstatement and the exceptions' limits", citation := "ITA 212.3(4)-(6), (7.1)-(15), (18.1)-(26)"
+          statement := "An investment is a share acquisition, capital contribution, non-ordinary-course loan or debt purchase " ++
+            "(not a pertinent loan), an extension, an indirect acquisition through a Canadian corporation more than " ++
+            "75% in foreign affiliate shares, or an option on any of these. A pertinent loan needs a timely joint " ++
+            "election (late within three years with a $100-a-month penalty). Cross-border classes are those a " ++
+            "parent-side non-resident holds with at most 30% held by non-arm's length Canadians, absent stuffing; the " ++
+            "dividend time is when the parent controls, at most a year later. Paid-up capital ground under (2)(b) and " ++
+            "(7) is reinstated for extra deemed dividends and for later returns. The (16) and (18) exceptions are " ++
+            "lost for non-participating shares, pertinent loan repayments and engineered relationships; (16) and (24) " ++
+            "do not protect property used in dumping; and partnerships and trusts are looked through. Proven: " ++
+            "ordinary course amounts and indirect acquisitions at most 75% in affiliates are not investments; " ++
+            "elections over three years late are never saved; both reinstatements are bounded by the grinds not yet " ++
+            "reinstated; repaying a pertinent loan removes (18); the amount caught never exceeds the investment; and " ++
+            "a class more than 30% Canadian-held is not cross-border."
+          lean := [``DumpingRules.Transaction, ``DumpingRules.Transaction.isInvestment,
+            ``DumpingRules.Pertinent, ``DumpingRules.lateElectionOk, ``DumpingRules.electionPenalty,
+            ``DumpingRules.Pertinent.holds, ``DumpingRules.extensionAmount, ``DumpingRules.secondInvestmentA,
+            ``DumpingRules.dividendTime, ``DumpingRules.ShareClass, ``DumpingRules.ShareClass.crossBorder,
+            ``DumpingRules.qualifyingSubstitute, ``DumpingRules.sevenOff, ``DumpingRules.reinstate8,
+            ``DumpingRules.reinstate9, ``DumpingRules.distributionShare, ``DumpingRules.shareOfReturn,
+            ``DumpingRules.Exceptions, ``DumpingRules.Exceptions.sixteen, ``DumpingRules.Exceptions.eighteen,
+            ``DumpingRules.dumpedAmount, ``DumpingRules.assumedDebtAmount, ``DumpingRules.memberShare,
+            ``DumpingRules.trustShares, ``DumpingRules.ordinary_course_out, ``DumpingRules.below_75,
+            ``DumpingRules.too_late, ``DumpingRules.reinstate8_le, ``DumpingRules.reinstate9_le,
+            ``DumpingRules.repayment_no18, ``DumpingRules.caught_le, ``DumpingRules.over_30,
+            ``DumpingRules.explain],
+          uses := ["R171", "R172", "R292", "R313"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
