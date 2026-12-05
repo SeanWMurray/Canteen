@@ -335,6 +335,7 @@ import Canteen.ITA.S135.PatronageRules
 import Canteen.ITA.S130_1.MortgageInvestment
 import Canteen.ITA.S66.ExplorationRules
 import Canteen.ITA.S142_7.ForeignBankBranch
+import Canteen.ITA.S211_6.EnvironmentalTrust
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4786,6 +4787,26 @@ def blueprint : Blueprint where
             ``ForeignBankBranch.netCapital, ``ForeignBankBranch.lossYear, ``ForeignBankBranch.disregarded,
             ``ForeignBankBranch.debtLossContinuity, ``ForeignBankBranch.explain],
           uses := ["R17", "R109", "R178", "R335"] },
+        { id := "R337", kind := .law, title := "Qualifying environmental trusts", citation := "ITA 211.6, 107.3, 127.41, 12(1)(z.1), (z.2), 20(1)(ss), (tt)"
+          statement := "A reclamation trust for a mine, pit, waste site or (after 2011) pipeline, with Crown or licensed " ++
+            "trustees and required by a timely contract, law or order, qualifies unless excluded (wells, borrowing, " ++
+            "unsecured obligations, investments outside 204 as the rules for its vintage allow, prohibited " ++
+            "investments, opting out, or a past lapse); it pays Part XII.4 tax at the 123(1)(a) rate less the general " ++
+            "rate reduction and abatement (15%) on its income, which its beneficiaries include by reasonable share, " ++
+            "with distributions and cessation at value; contributions and interest purchases are deductible and " ++
+            "receipts and interest sales income; and each beneficiary gets the trust's tax in proportion as a credit " ++
+            "against Part I tax, the excess refunded. Proven: a beneficiary's credit never exceeds the trust's tax, " ++
+            "and the credit is deducted and refunded at most once."
+          lean := [``EnvironmentalTrust.Site.qualifying, ``EnvironmentalTrust.Holding.prohibited,
+            ``EnvironmentalTrust.Trust, ``EnvironmentalTrust.Trust.timelyRequirement,
+            ``EnvironmentalTrust.Trust.excluded, ``EnvironmentalTrust.Trust.qualifies,
+            ``EnvironmentalTrust.qetRateBp, ``EnvironmentalTrust.tax, ``EnvironmentalTrust.shares,
+            ``EnvironmentalTrust.distribute, ``EnvironmentalTrust.ceaseReceipt,
+            ``EnvironmentalTrust.Beneficiary.inclusions, ``EnvironmentalTrust.Beneficiary.deductions,
+            ``EnvironmentalTrust.creditFrom, ``EnvironmentalTrust.credit, ``EnvironmentalTrust.deduction,
+            ``EnvironmentalTrust.refund, ``EnvironmentalTrust.creditFrom_le, ``EnvironmentalTrust.used_once,
+            ``EnvironmentalTrust.explain],
+          uses := ["R44", "R336"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
