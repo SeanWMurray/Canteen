@@ -312,6 +312,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S218_2/BranchInterestTax.lean`: 218.2: the branch interest tax on authorized foreign banks
 - `S212_3/DumpingRules.lean`: 212.3(4) to (6), (7.1) to (15) and (18.1) to (26): foreign affiliate dumping, the rest
 - `S18/StraddleLosses.lean`: 18(17) to (23): straddle losses deferred
+- `S18/PrepaidInterest.lean`: 18(9.2) to (9.8): prepaid interest of corporations, partnerships and trusts
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

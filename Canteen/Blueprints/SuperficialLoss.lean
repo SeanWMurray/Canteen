@@ -314,6 +314,7 @@ import Canteen.ITA.S53.ForgivenBaseCarryover
 import Canteen.ITA.S218_2.BranchInterestTax
 import Canteen.ITA.S212_3.DumpingRules
 import Canteen.ITA.S18.StraddleLosses
+import Canteen.ITA.S18.PrepaidInterest
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4430,6 +4431,19 @@ def blueprint : Blueprint where
             ``StraddleLosses.deferred_le, ``StraddleLosses.first_year, ``StraddleLosses.no_profit,
             ``StraddleLosses.no_purpose, ``StraddleLosses.capital_out, ``StraddleLosses.explain],
           uses := ["R194", "R250", "R314"] },
+        { id := "R316", kind := .law, title := "Prepaid interest of corporations, partnerships and trusts", citation := "ITA 18(9.2)-(9.8)"
+          statement := "A corporation's, partnership's or trust's interest for a year is the lesser of reasonable interest on " ++
+            "the principal reduced by interest prepaid for later periods and by earlier years' undeducted interest, " ++
+            "and the cumulative interest payable not yet deemed; prepayments and rate-reduction payments are interest " ++
+            "of the periods they cover; on a settlement the undeducted excess reduces the principal for section 79 " ++
+            "and the forgiven amount; and a prepayment beyond the present value of the interest it covers is a " ++
+            "prepayment penalty. Proven: total deemed interest never exceeds total interest payable, and a prepayment " ++
+            "at no more than present value has no penalty part."
+          lean := [``PrepaidInterest.Year, ``PrepaidInterest.paraA, ``PrepaidInterest.run,
+            ``PrepaidInterest.deemed, ``PrepaidInterest.excessAmount, ``PrepaidInterest.principalFor79,
+            ``PrepaidInterest.presentValue, ``PrepaidInterest.overpayment, ``PrepaidInterest.total_le,
+            ``PrepaidInterest.deemed_le, ``PrepaidInterest.fair_prepayment, ``PrepaidInterest.explain],
+          uses := ["R49", "R137", "R315"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

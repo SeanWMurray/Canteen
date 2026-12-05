@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 355 statements:** 336 proven, 16 encoded, 3 not formalized.
+**Status of the 356 statements:** 337 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -355,16 +355,17 @@ graph TD
   n342["R313 · The branch interest tax on authorized foreign banks"]:::proven
   n343["R314 · Foreign affiliate dumping, the rest: investments, pertinent loans, cross-border classes, paid-up capital reinstatement and the exceptions' limits"]:::proven
   n344["R315 · Straddle losses deferred"]:::proven
-  n345["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n346["R87 · The student loan interest credit"]:::proven
-  n347["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n348["R35 · An individual's year, to taxable income and tax"]:::proven
-  n349["R48 · The minimum tax"]:::proven
-  n350["R11 · The principal residence exemption"]:::proven
-  n351["R2 · Cost of the substituted property"]:::proven
-  n352["N1 · Inputs decided by other provisions"]:::notFormalized
-  n353["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n354["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n345["R316 · Prepaid interest of corporations, partnerships and trusts"]:::proven
+  n346["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n347["R87 · The student loan interest credit"]:::proven
+  n348["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n349["R35 · An individual's year, to taxable income and tax"]:::proven
+  n350["R48 · The minimum tax"]:::proven
+  n351["R11 · The principal residence exemption"]:::proven
+  n352["R2 · Cost of the substituted property"]:::proven
+  n353["N1 · Inputs decided by other provisions"]:::notFormalized
+  n354["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n355["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -794,59 +795,62 @@ graph TD
   n223 --> n344
   n279 --> n344
   n343 --> n344
-  n44 --> n345
-  n45 --> n345
-  n57 --> n345
-  n60 --> n345
-  n77 --> n345
-  n78 --> n345
-  n80 --> n345
-  n101 --> n345
-  n102 --> n345
-  n103 --> n345
-  n44 --> n348
-  n45 --> n348
-  n53 --> n348
-  n55 --> n348
-  n56 --> n348
-  n58 --> n348
-  n73 --> n348
-  n74 --> n348
-  n75 --> n348
-  n76 --> n348
-  n81 --> n348
-  n82 --> n348
-  n83 --> n348
-  n84 --> n348
-  n85 --> n348
-  n87 --> n348
-  n88 --> n348
-  n89 --> n348
-  n90 --> n348
-  n91 --> n348
-  n92 --> n348
-  n93 --> n348
-  n94 --> n348
-  n97 --> n348
-  n100 --> n348
-  n346 --> n348
-  n347 --> n348
+  n81 --> n345
+  n166 --> n345
+  n344 --> n345
+  n44 --> n346
+  n45 --> n346
+  n57 --> n346
+  n60 --> n346
+  n77 --> n346
+  n78 --> n346
+  n80 --> n346
+  n101 --> n346
+  n102 --> n346
+  n103 --> n346
+  n44 --> n349
+  n45 --> n349
+  n53 --> n349
+  n55 --> n349
+  n56 --> n349
+  n58 --> n349
+  n73 --> n349
+  n74 --> n349
+  n75 --> n349
+  n76 --> n349
+  n81 --> n349
+  n82 --> n349
+  n83 --> n349
+  n84 --> n349
+  n85 --> n349
+  n87 --> n349
+  n88 --> n349
+  n89 --> n349
+  n90 --> n349
+  n91 --> n349
+  n92 --> n349
+  n93 --> n349
+  n94 --> n349
+  n97 --> n349
+  n100 --> n349
+  n347 --> n349
   n348 --> n349
-  n44 --> n350
-  n50 --> n350
-  n11 --> n351
-  n1 --> n352
-  n5 --> n352
-  n6 --> n352
-  n8 --> n352
-  n37 --> n352
-  n351 --> n352
-  n38 --> n352
-  n30 --> n353
-  n32 --> n354
-  n34 --> n354
-  n39 --> n354
-  n42 --> n354
+  n349 --> n350
+  n44 --> n351
+  n50 --> n351
+  n11 --> n352
+  n1 --> n353
+  n5 --> n353
+  n6 --> n353
+  n8 --> n353
+  n37 --> n353
+  n352 --> n353
+  n38 --> n353
+  n30 --> n354
+  n32 --> n355
+  n34 --> n355
+  n39 --> n355
+  n42 --> n355
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1208,16 +1212,17 @@ graph TD
   n342["R313"]:::proven
   n343["R314"]:::proven
   n344["R315"]:::proven
-  n345["R70"]:::proven
-  n346["R87"]:::proven
-  n347["R94"]:::proven
-  n348["R35"]:::proven
-  n349["R48"]:::proven
-  n350["R11"]:::proven
-  n351["R2"]:::proven
-  n352["N1"]:::notFormalized
-  n353["N2"]:::notFormalized
-  n354["N4"]:::notFormalized
+  n345["R316"]:::proven
+  n346["R70"]:::proven
+  n347["R87"]:::proven
+  n348["R94"]:::proven
+  n349["R35"]:::proven
+  n350["R48"]:::proven
+  n351["R11"]:::proven
+  n352["R2"]:::proven
+  n353["N1"]:::notFormalized
+  n354["N2"]:::notFormalized
+  n355["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1727,68 +1732,71 @@ graph TD
   n223 -.-> n344
   n279 -.-> n344
   n343 -.-> n344
-  n44 --> n345
-  n57 --> n345
-  n45 --> n345
-  n101 --> n345
-  n102 --> n345
-  n103 --> n345
-  n78 --> n345
-  n77 --> n345
-  n80 --> n345
-  n60 -.-> n345
-  n93 --> n348
-  n55 --> n348
-  n94 --> n348
-  n81 --> n348
-  n91 --> n348
-  n84 --> n348
-  n58 --> n348
-  n87 --> n348
-  n97 --> n348
-  n347 --> n348
-  n44 --> n348
-  n73 --> n348
-  n56 --> n348
-  n100 --> n348
-  n92 --> n348
-  n85 --> n348
-  n53 --> n348
-  n45 --> n348
-  n89 --> n348
-  n90 --> n348
-  n346 --> n348
-  n82 --> n348
-  n74 --> n348
-  n83 --> n348
-  n76 --> n348
-  n75 --> n348
-  n88 -.-> n348
+  n81 -.-> n345
+  n166 -.-> n345
+  n344 -.-> n345
+  n44 --> n346
+  n57 --> n346
+  n45 --> n346
+  n101 --> n346
+  n102 --> n346
+  n103 --> n346
+  n78 --> n346
+  n77 --> n346
+  n80 --> n346
+  n60 -.-> n346
+  n93 --> n349
   n55 --> n349
-  n348 --> n349
+  n94 --> n349
   n81 --> n349
   n91 --> n349
   n84 --> n349
   n58 --> n349
   n87 --> n349
+  n97 --> n349
+  n348 --> n349
+  n44 --> n349
   n73 --> n349
-  n45 --> n349
+  n56 --> n349
   n100 --> n349
-  n44 -.-> n350
-  n50 -.-> n350
-  n11 -.-> n351
-  n1 -.-> n352
-  n5 -.-> n352
-  n6 -.-> n352
-  n8 -.-> n352
-  n37 -.-> n352
-  n351 -.-> n352
-  n38 -.-> n352
-  n30 -.-> n353
-  n32 -.-> n354
-  n34 -.-> n354
-  n39 -.-> n354
-  n42 -.-> n354
+  n92 --> n349
+  n85 --> n349
+  n53 --> n349
+  n45 --> n349
+  n89 --> n349
+  n90 --> n349
+  n347 --> n349
+  n82 --> n349
+  n74 --> n349
+  n83 --> n349
+  n76 --> n349
+  n75 --> n349
+  n88 -.-> n349
+  n55 --> n350
+  n349 --> n350
+  n81 --> n350
+  n91 --> n350
+  n84 --> n350
+  n58 --> n350
+  n87 --> n350
+  n73 --> n350
+  n45 --> n350
+  n100 --> n350
+  n44 -.-> n351
+  n50 -.-> n351
+  n11 -.-> n352
+  n1 -.-> n353
+  n5 -.-> n353
+  n6 -.-> n353
+  n8 -.-> n353
+  n37 -.-> n353
+  n352 -.-> n353
+  n38 -.-> n353
+  n30 -.-> n354
+  n32 -.-> n355
+  n34 -.-> n355
+  n39 -.-> n355
+  n42 -.-> n355
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4567,6 +4575,14 @@ An investment is a share acquisition, capital contribution, non-ordinary-course 
 A loss on disposing of a position (shares, interests, commodities, currency, derivatives, qualifying debts and related obligations) held on income account, by a taxpayer other than a financial institution or mutual fund, is deferred to the extent of the unrecognized profit at the year end on its offsetting and successor positions (less their unrecognized losses and earlier chain losses), and released as that profit is recognized, unless the position hedges the holder's own production, the offsetting position is kept 30 days unhedged, or there is no tax purpose; correlated positions held for tax are offsetting; and a connected person's later-year profit stays unrecognized for its days after the transferor's year. Proven: the deferral never exceeds the loss; in the year of disposition the deduction and deferral add up to the loss; with no unrecognized profit the whole loss is deducted; and positions without a tax purpose, or on capital account, are outside.
 
 **Lean:** [`Canteen.ITA.StraddleLosses.Kind`](../../Canteen/ITA/S18/StraddleLosses.lean#L44), [`Canteen.ITA.StraddleLosses.Kind.counts`](../../Canteen/ITA/S18/StraddleLosses.lean#L59), [`Canteen.ITA.StraddleLosses.isPosition`](../../Canteen/ITA/S18/StraddleLosses.lean#L63), [`Canteen.ITA.StraddleLosses.Offset`](../../Canteen/ITA/S18/StraddleLosses.lean#L66), [`Canteen.ITA.StraddleLosses.Offset.holds`](../../Canteen/ITA/S18/StraddleLosses.lean#L78), [`Canteen.ITA.StraddleLosses.successor`](../../Canteen/ITA/S18/StraddleLosses.lean#L81), [`Canteen.ITA.StraddleLosses.Disposition`](../../Canteen/ITA/S18/StraddleLosses.lean#L85), [`Canteen.ITA.StraddleLosses.Disposition.deferred`](../../Canteen/ITA/S18/StraddleLosses.lean#L99), [`Canteen.ITA.StraddleLosses.YearEnd`](../../Canteen/ITA/S18/StraddleLosses.lean#L103), [`Canteen.ITA.StraddleLosses.deferredAt`](../../Canteen/ITA/S18/StraddleLosses.lean#L113), [`Canteen.ITA.StraddleLosses.schedule`](../../Canteen/ITA/S18/StraddleLosses.lean#L116), [`Canteen.ITA.StraddleLosses.stillUnrecognized`](../../Canteen/ITA/S18/StraddleLosses.lean#L127), [`Canteen.ITA.StraddleLosses.deferred_le`](../../Canteen/ITA/S18/StraddleLosses.lean#L131), [`Canteen.ITA.StraddleLosses.first_year`](../../Canteen/ITA/S18/StraddleLosses.lean#L136), [`Canteen.ITA.StraddleLosses.no_profit`](../../Canteen/ITA/S18/StraddleLosses.lean#L141), [`Canteen.ITA.StraddleLosses.no_purpose`](../../Canteen/ITA/S18/StraddleLosses.lean#L146), [`Canteen.ITA.StraddleLosses.capital_out`](../../Canteen/ITA/S18/StraddleLosses.lean#L150), [`Canteen.ITA.StraddleLosses.explain`](../../Canteen/ITA/S18/StraddleLosses.lean#L154)
+
+### R316. Prepaid interest of corporations, partnerships and trusts
+
+**Status:** proven · **Citation:** ITA 18(9.2)-(9.8) · **Uses:** R49, R137, R315
+
+A corporation's, partnership's or trust's interest for a year is the lesser of reasonable interest on the principal reduced by interest prepaid for later periods and by earlier years' undeducted interest, and the cumulative interest payable not yet deemed; prepayments and rate-reduction payments are interest of the periods they cover; on a settlement the undeducted excess reduces the principal for section 79 and the forgiven amount; and a prepayment beyond the present value of the interest it covers is a prepayment penalty. Proven: total deemed interest never exceeds total interest payable, and a prepayment at no more than present value has no penalty part.
+
+**Lean:** [`Canteen.ITA.PrepaidInterest.Year`](../../Canteen/ITA/S18/PrepaidInterest.lean#L31), [`Canteen.ITA.PrepaidInterest.paraA`](../../Canteen/ITA/S18/PrepaidInterest.lean#L42), [`Canteen.ITA.PrepaidInterest.run`](../../Canteen/ITA/S18/PrepaidInterest.lean#L46), [`Canteen.ITA.PrepaidInterest.deemed`](../../Canteen/ITA/S18/PrepaidInterest.lean#L53), [`Canteen.ITA.PrepaidInterest.excessAmount`](../../Canteen/ITA/S18/PrepaidInterest.lean#L56), [`Canteen.ITA.PrepaidInterest.principalFor79`](../../Canteen/ITA/S18/PrepaidInterest.lean#L61), [`Canteen.ITA.PrepaidInterest.presentValue`](../../Canteen/ITA/S18/PrepaidInterest.lean#L64), [`Canteen.ITA.PrepaidInterest.overpayment`](../../Canteen/ITA/S18/PrepaidInterest.lean#L67), [`Canteen.ITA.PrepaidInterest.total_le`](../../Canteen/ITA/S18/PrepaidInterest.lean#L72), [`Canteen.ITA.PrepaidInterest.deemed_le`](../../Canteen/ITA/S18/PrepaidInterest.lean#L83), [`Canteen.ITA.PrepaidInterest.fair_prepayment`](../../Canteen/ITA/S18/PrepaidInterest.lean#L89), [`Canteen.ITA.PrepaidInterest.explain`](../../Canteen/ITA/S18/PrepaidInterest.lean#L93)
 
 ### R70. A corporation's year, to taxable income and tax
 

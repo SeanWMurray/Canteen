@@ -343,6 +343,7 @@ import Canteen.ITA.S53.ForgivenBaseCarryover
 import Canteen.ITA.S218_2.BranchInterestTax
 import Canteen.ITA.S212_3.DumpingRules
 import Canteen.ITA.S18.StraddleLosses
+import Canteen.ITA.S18.PrepaidInterest
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -731,3 +732,4 @@ import Canteen.Tests.ForgivenBaseCarryover
 import Canteen.Tests.BranchInterestTax
 import Canteen.Tests.DumpingRules
 import Canteen.Tests.StraddleLosses
+import Canteen.Tests.PrepaidInterest
