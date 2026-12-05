@@ -334,6 +334,7 @@ import Canteen.ITA.S212.WithholdingRest
 import Canteen.ITA.S135.PatronageRules
 import Canteen.ITA.S130_1.MortgageInvestment
 import Canteen.ITA.S66.ExplorationRules
+import Canteen.ITA.S142_7.ForeignBankBranch
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4763,6 +4764,28 @@ def blueprint : Blueprint where
             ``ExplorationRules.productionIncome, ``ExplorationRules.laterSuccessor,
             ``ExplorationRules.counted, ``ExplorationRules.explain],
           uses := ["R169", "R290", "R334"] },
+        { id := "R336", kind := .law, title := "Foreign bank affiliates converting to branches", citation := "ITA 142.7"
+          statement := "A Canadian affiliate of an entrant bank may, by valid joint election within the window after the 534(1) " ++
+            "order, roll eligible property into the branch under section 85 (without 85(1)(e.2)), the agreed amount " ++
+            "being its value for the benefit rules; pass its reserves, specified debt obligations and mark-to-market " ++
+            "positions to the bank; have assumed debts valued at principal (foreign currency at historical rates, the " ++
+            "affiliate realizing no exchange result); pay dividends that are not taxable dividends but enter the " ++
+            "bank's branch-tax base, less the value over the agreed amount of property transferred; and on " ++
+            "dissolution hand over its undeducted Canadian business losses and net capital losses, streamed or lost " ++
+            "after an acquisition of control. Proven: no benefit is added to the rolled amount, which never exceeds " ++
+            "value, and the reserve add-back moves whole."
+          lean := [``ForeignBankBranch.Affiliate, ``ForeignBankBranch.Affiliate.canadianAffiliate,
+            ``ForeignBankBranch.Election.valid, ``ForeignBankBranch.entrantBank,
+            ``ForeignBankBranch.windowEnd, ``ForeignBankBranch.Election, ``ForeignBankBranch.compliedOn,
+            ``ForeignBankBranch.rolloverApplies, ``ForeignBankBranch.proceeds, ``ForeignBankBranch.shortfall,
+            ``ForeignBankBranch.no_benefit, ``ForeignBankBranch.rolled_le, ``ForeignBankBranch.debtContinuity,
+            ``ForeignBankBranch.mtmTransfer, ``ForeignBankBranch.toBank, ``ForeignBankBranch.reserves_whole,
+            ``ForeignBankBranch.assumptionValue, ``ForeignBankBranch.affiliateFx, ``ForeignBankBranch.bankFx,
+            ``ForeignBankBranch.dividendApplies, ``ForeignBankBranch.branchAddition,
+            ``ForeignBankBranch.unrestricted, ``ForeignBankBranch.restrictedDeductible,
+            ``ForeignBankBranch.netCapital, ``ForeignBankBranch.lossYear, ``ForeignBankBranch.disregarded,
+            ``ForeignBankBranch.debtLossContinuity, ``ForeignBankBranch.explain],
+          uses := ["R17", "R109", "R178", "R335"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

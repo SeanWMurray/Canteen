@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 375 statements:** 356 proven, 16 encoded, 3 not formalized.
+**Status of the 376 statements:** 357 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -375,16 +375,17 @@ graph TD
   n362["R333 · Patronage dividends: non-arm's-length customers, allocations, member income, payments, marketing boards"]:::proven
   n363["R334 · Mortgage investment corporations"]:::proven
   n364["R335 · Pre-1972 exploration expenses, foreign allocations, dealers, joint exploration corporations, trust LREs"]:::proven
-  n365["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n366["R87 · The student loan interest credit"]:::proven
-  n367["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n368["R35 · An individual's year, to taxable income and tax"]:::proven
-  n369["R48 · The minimum tax"]:::proven
-  n370["R11 · The principal residence exemption"]:::proven
-  n371["R2 · Cost of the substituted property"]:::proven
-  n372["N1 · Inputs decided by other provisions"]:::notFormalized
-  n373["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n374["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n365["R336 · Foreign bank affiliates converting to branches"]:::proven
+  n366["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n367["R87 · The student loan interest credit"]:::proven
+  n368["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n369["R35 · An individual's year, to taxable income and tax"]:::proven
+  n370["R48 · The minimum tax"]:::proven
+  n371["R11 · The principal residence exemption"]:::proven
+  n372["R2 · Cost of the substituted property"]:::proven
+  n373["N1 · Inputs decided by other provisions"]:::notFormalized
+  n374["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n375["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -863,59 +864,63 @@ graph TD
   n198 --> n364
   n319 --> n364
   n363 --> n364
-  n44 --> n365
-  n45 --> n365
-  n57 --> n365
-  n60 --> n365
-  n77 --> n365
-  n78 --> n365
-  n80 --> n365
-  n101 --> n365
-  n102 --> n365
-  n103 --> n365
-  n44 --> n368
-  n45 --> n368
-  n53 --> n368
-  n55 --> n368
-  n56 --> n368
-  n58 --> n368
-  n73 --> n368
-  n74 --> n368
-  n75 --> n368
-  n76 --> n368
-  n81 --> n368
-  n82 --> n368
-  n83 --> n368
-  n84 --> n368
-  n85 --> n368
-  n87 --> n368
-  n88 --> n368
-  n89 --> n368
-  n90 --> n368
-  n91 --> n368
-  n92 --> n368
-  n93 --> n368
-  n94 --> n368
-  n97 --> n368
-  n100 --> n368
-  n366 --> n368
-  n367 --> n368
+  n51 --> n365
+  n138 --> n365
+  n207 --> n365
+  n364 --> n365
+  n44 --> n366
+  n45 --> n366
+  n57 --> n366
+  n60 --> n366
+  n77 --> n366
+  n78 --> n366
+  n80 --> n366
+  n101 --> n366
+  n102 --> n366
+  n103 --> n366
+  n44 --> n369
+  n45 --> n369
+  n53 --> n369
+  n55 --> n369
+  n56 --> n369
+  n58 --> n369
+  n73 --> n369
+  n74 --> n369
+  n75 --> n369
+  n76 --> n369
+  n81 --> n369
+  n82 --> n369
+  n83 --> n369
+  n84 --> n369
+  n85 --> n369
+  n87 --> n369
+  n88 --> n369
+  n89 --> n369
+  n90 --> n369
+  n91 --> n369
+  n92 --> n369
+  n93 --> n369
+  n94 --> n369
+  n97 --> n369
+  n100 --> n369
+  n367 --> n369
   n368 --> n369
-  n44 --> n370
-  n50 --> n370
-  n11 --> n371
-  n1 --> n372
-  n5 --> n372
-  n6 --> n372
-  n8 --> n372
-  n37 --> n372
-  n371 --> n372
-  n38 --> n372
-  n30 --> n373
-  n32 --> n374
-  n34 --> n374
-  n39 --> n374
-  n42 --> n374
+  n369 --> n370
+  n44 --> n371
+  n50 --> n371
+  n11 --> n372
+  n1 --> n373
+  n5 --> n373
+  n6 --> n373
+  n8 --> n373
+  n37 --> n373
+  n372 --> n373
+  n38 --> n373
+  n30 --> n374
+  n32 --> n375
+  n34 --> n375
+  n39 --> n375
+  n42 --> n375
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1297,16 +1302,17 @@ graph TD
   n362["R333"]:::proven
   n363["R334"]:::proven
   n364["R335"]:::proven
-  n365["R70"]:::proven
-  n366["R87"]:::proven
-  n367["R94"]:::proven
-  n368["R35"]:::proven
-  n369["R48"]:::proven
-  n370["R11"]:::proven
-  n371["R2"]:::proven
-  n372["N1"]:::notFormalized
-  n373["N2"]:::notFormalized
-  n374["N4"]:::notFormalized
+  n365["R336"]:::proven
+  n366["R70"]:::proven
+  n367["R87"]:::proven
+  n368["R94"]:::proven
+  n369["R35"]:::proven
+  n370["R48"]:::proven
+  n371["R11"]:::proven
+  n372["R2"]:::proven
+  n373["N1"]:::notFormalized
+  n374["N2"]:::notFormalized
+  n375["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1865,68 +1871,72 @@ graph TD
   n198 -.-> n364
   n319 -.-> n364
   n363 -.-> n364
-  n44 --> n365
-  n57 --> n365
-  n45 --> n365
-  n101 --> n365
-  n102 --> n365
-  n103 --> n365
-  n78 --> n365
-  n77 --> n365
-  n80 --> n365
-  n60 -.-> n365
-  n93 --> n368
-  n55 --> n368
-  n94 --> n368
-  n81 --> n368
-  n91 --> n368
-  n84 --> n368
-  n58 --> n368
-  n87 --> n368
-  n97 --> n368
-  n367 --> n368
-  n44 --> n368
-  n73 --> n368
-  n56 --> n368
-  n100 --> n368
-  n92 --> n368
-  n85 --> n368
-  n53 --> n368
-  n45 --> n368
-  n89 --> n368
-  n90 --> n368
-  n366 --> n368
-  n82 --> n368
-  n74 --> n368
-  n83 --> n368
-  n76 --> n368
-  n75 --> n368
-  n88 -.-> n368
+  n51 --> n365
+  n138 --> n365
+  n207 -.-> n365
+  n364 -.-> n365
+  n44 --> n366
+  n57 --> n366
+  n45 --> n366
+  n101 --> n366
+  n102 --> n366
+  n103 --> n366
+  n78 --> n366
+  n77 --> n366
+  n80 --> n366
+  n60 -.-> n366
+  n93 --> n369
   n55 --> n369
-  n368 --> n369
+  n94 --> n369
   n81 --> n369
   n91 --> n369
   n84 --> n369
   n58 --> n369
   n87 --> n369
+  n97 --> n369
+  n368 --> n369
+  n44 --> n369
   n73 --> n369
-  n45 --> n369
+  n56 --> n369
   n100 --> n369
-  n44 -.-> n370
-  n50 -.-> n370
-  n11 -.-> n371
-  n1 -.-> n372
-  n5 -.-> n372
-  n6 -.-> n372
-  n8 -.-> n372
-  n37 -.-> n372
-  n371 -.-> n372
-  n38 -.-> n372
-  n30 -.-> n373
-  n32 -.-> n374
-  n34 -.-> n374
-  n39 -.-> n374
-  n42 -.-> n374
+  n92 --> n369
+  n85 --> n369
+  n53 --> n369
+  n45 --> n369
+  n89 --> n369
+  n90 --> n369
+  n367 --> n369
+  n82 --> n369
+  n74 --> n369
+  n83 --> n369
+  n76 --> n369
+  n75 --> n369
+  n88 -.-> n369
+  n55 --> n370
+  n369 --> n370
+  n81 --> n370
+  n91 --> n370
+  n84 --> n370
+  n58 --> n370
+  n87 --> n370
+  n73 --> n370
+  n45 --> n370
+  n100 --> n370
+  n44 -.-> n371
+  n50 -.-> n371
+  n11 -.-> n372
+  n1 -.-> n373
+  n5 -.-> n373
+  n6 -.-> n373
+  n8 -.-> n373
+  n37 -.-> n373
+  n372 -.-> n373
+  n38 -.-> n373
+  n30 -.-> n374
+  n32 -.-> n375
+  n34 -.-> n375
+  n39 -.-> n375
+  n42 -.-> n375
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4865,6 +4875,14 @@ A mortgage investment corporation, a widely held Canadian corporation only inves
 A principal-business corporation deducts pre-1972 Canadian exploration and development expenses up to its income net of intercorporate dividend deductions, others as they choose; foreign exploration deductions are allocated among countries reasonably; dealers in resource rights get no resource deductions; expenses renounced by a joint exploration corporation reduce the cost of what the payer received, any excess being a capital gain or entering 59(3.2); and a trust subject to a loss restriction event becomes a successor of its own resource pools, its partnership property and production income measured by its wind-up share. Proven: the deduction never exceeds the pool, and a renunciation is split exactly between cost reduction and gain.
 
 **Lean:** [`Canteen.ITA.ExplorationRules.principalBusiness`](../../Canteen/ITA/S66/ExplorationRules.lean#L36), [`Canteen.ITA.ExplorationRules.other`](../../Canteen/ITA/S66/ExplorationRules.lean#L40), [`Canteen.ITA.ExplorationRules.resourceDeductionsAllowed`](../../Canteen/ITA/S66/ExplorationRules.lean#L43), [`Canteen.ITA.ExplorationRules.pbc_le`](../../Canteen/ITA/S66/ExplorationRules.lean#L46), [`Canteen.ITA.ExplorationRules.allocate`](../../Canteen/ITA/S66/ExplorationRules.lean#L50), [`Canteen.ITA.ExplorationRules.Consideration`](../../Canteen/ITA/S66/ExplorationRules.lean#L61), [`Canteen.ITA.ExplorationRules.Renunciation`](../../Canteen/ITA/S66/ExplorationRules.lean#L67), [`Canteen.ITA.ExplorationRules.renounce`](../../Canteen/ITA/S66/ExplorationRules.lean#L74), [`Canteen.ITA.ExplorationRules.capital_split`](../../Canteen/ITA/S66/ExplorationRules.lean#L83), [`Canteen.ITA.ExplorationRules.affiliatedThroughout`](../../Canteen/ITA/S66/ExplorationRules.lean#L90), [`Canteen.ITA.ExplorationRules.deemedHolding`](../../Canteen/ITA/S66/ExplorationRules.lean#L93), [`Canteen.ITA.ExplorationRules.productionIncome`](../../Canteen/ITA/S66/ExplorationRules.lean#L97), [`Canteen.ITA.ExplorationRules.laterSuccessor`](../../Canteen/ITA/S66/ExplorationRules.lean#L101), [`Canteen.ITA.ExplorationRules.counted`](../../Canteen/ITA/S66/ExplorationRules.lean#L104), [`Canteen.ITA.ExplorationRules.explain`](../../Canteen/ITA/S66/ExplorationRules.lean#L107)
+
+### R336. Foreign bank affiliates converting to branches
+
+**Status:** proven · **Citation:** ITA 142.7 · **Uses:** R17, R109, R178, R335
+
+A Canadian affiliate of an entrant bank may, by valid joint election within the window after the 534(1) order, roll eligible property into the branch under section 85 (without 85(1)(e.2)), the agreed amount being its value for the benefit rules; pass its reserves, specified debt obligations and mark-to-market positions to the bank; have assumed debts valued at principal (foreign currency at historical rates, the affiliate realizing no exchange result); pay dividends that are not taxable dividends but enter the bank's branch-tax base, less the value over the agreed amount of property transferred; and on dissolution hand over its undeducted Canadian business losses and net capital losses, streamed or lost after an acquisition of control. Proven: no benefit is added to the rolled amount, which never exceeds value, and the reserve add-back moves whole.
+
+**Lean:** [`Canteen.ITA.ForeignBankBranch.Affiliate`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L76), [`Canteen.ITA.ForeignBankBranch.Affiliate.canadianAffiliate`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L88), [`Canteen.ITA.ForeignBankBranch.Election.valid`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L140), [`Canteen.ITA.ForeignBankBranch.entrantBank`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L93), [`Canteen.ITA.ForeignBankBranch.windowEnd`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L114), [`Canteen.ITA.ForeignBankBranch.Election`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L127), [`Canteen.ITA.ForeignBankBranch.compliedOn`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L150), [`Canteen.ITA.ForeignBankBranch.rolloverApplies`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L158), [`Canteen.ITA.ForeignBankBranch.proceeds`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L162), [`Canteen.ITA.ForeignBankBranch.shortfall`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L170), [`Canteen.ITA.ForeignBankBranch.no_benefit`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L174), [`Canteen.ITA.ForeignBankBranch.rolled_le`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L179), [`Canteen.ITA.ForeignBankBranch.debtContinuity`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L183), [`Canteen.ITA.ForeignBankBranch.mtmTransfer`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L198), [`Canteen.ITA.ForeignBankBranch.toBank`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L221), [`Canteen.ITA.ForeignBankBranch.reserves_whole`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L231), [`Canteen.ITA.ForeignBankBranch.assumptionValue`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L263), [`Canteen.ITA.ForeignBankBranch.affiliateFx`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L268), [`Canteen.ITA.ForeignBankBranch.bankFx`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L273), [`Canteen.ITA.ForeignBankBranch.dividendApplies`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L297), [`Canteen.ITA.ForeignBankBranch.branchAddition`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L303), [`Canteen.ITA.ForeignBankBranch.unrestricted`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L338), [`Canteen.ITA.ForeignBankBranch.restrictedDeductible`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L341), [`Canteen.ITA.ForeignBankBranch.netCapital`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L348), [`Canteen.ITA.ForeignBankBranch.lossYear`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L352), [`Canteen.ITA.ForeignBankBranch.disregarded`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L361), [`Canteen.ITA.ForeignBankBranch.debtLossContinuity`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L365), [`Canteen.ITA.ForeignBankBranch.explain`](../../Canteen/ITA/S142_7/ForeignBankBranch.lean#L369)
 
 ### R70. A corporation's year, to taxable income and tax
 

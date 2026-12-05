@@ -363,6 +363,7 @@ import Canteen.ITA.S212.WithholdingRest
 import Canteen.ITA.S135.PatronageRules
 import Canteen.ITA.S130_1.MortgageInvestment
 import Canteen.ITA.S66.ExplorationRules
+import Canteen.ITA.S142_7.ForeignBankBranch
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -771,3 +772,4 @@ import Canteen.Tests.WithholdingRest
 import Canteen.Tests.PatronageRules
 import Canteen.Tests.MortgageInvestment
 import Canteen.Tests.ExplorationRules
+import Canteen.Tests.ForeignBankBranch

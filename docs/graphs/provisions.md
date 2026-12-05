@@ -349,8 +349,9 @@ flowchart BT
   v340["135(4) patronage allocation"]:::prov
   v341["130.1 MICs"]:::prov
   v342["66(10.4) joint exploration"]:::prov
-  v343["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v344["50(2) bad personal-use debts"]:::prov
+  v343["142.7 branch conversion"]:::prov
+  v344["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v345["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -483,13 +484,15 @@ flowchart BT
   v208 --> v330
   v210 --> v331
   v209 --> v333
-  v19 --> v343
-  v20 --> v343
-  v32 --> v343
-  v80 --> v343
-  v71 --> v343
-  v81 --> v343
-  v73 --> v343
-  v35 --> v343
+  v26 --> v343
+  v116 --> v343
+  v19 --> v344
+  v20 --> v344
+  v32 --> v344
+  v80 --> v344
+  v71 --> v344
+  v81 --> v344
+  v73 --> v344
+  v35 --> v344
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

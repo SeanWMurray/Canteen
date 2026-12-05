@@ -332,6 +332,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S135/PatronageRules.lean`: 135(1.1), (4), (6) and (8): patronage dividend definitions, non-arm's-length customers, payments and marketing boards
 - `S130_1/MortgageInvestment.lean`: 130.1: mortgage investment corporations
 - `S66/ExplorationRules.lean`: 66(1), (3), (4.1) to (4.3), (5), (10.4), (11.5), (11.6) and (15.1): pre-1972 exploration expenses, foreign allocations, dealers, joint exploration corporations and trust loss restriction events
+- `S142_7/ForeignBankBranch.lean`: 142.7: conversion of a foreign bank's Canadian affiliate into a branch (rollovers, reserves, debt assumptions, dividends and losses)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
