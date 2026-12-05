@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 359 statements:** 340 proven, 16 encoded, 3 not formalized.
+**Status of the 360 statements:** 341 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -359,16 +359,17 @@ graph TD
   n346["R317 · Foreign share-for-share exchanges and SIFT wind-up exchanges"]:::proven
   n347["R318 · Corporations becoming resident: immigration dividends and paid-up capital"]:::proven
   n348["R319 · Thin capitalization of non-residents and trusts; benefit plans abroad; borrowing for registered plans"]:::proven
-  n349["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n350["R87 · The student loan interest credit"]:::proven
-  n351["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n352["R35 · An individual's year, to taxable income and tax"]:::proven
-  n353["R48 · The minimum tax"]:::proven
-  n354["R11 · The principal residence exemption"]:::proven
-  n355["R2 · Cost of the substituted property"]:::proven
-  n356["N1 · Inputs decided by other provisions"]:::notFormalized
-  n357["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n358["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n349["R320 · Excess capacity after a loss restriction event, farm losses used elsewhere, non-residents' losses"]:::proven
+  n350["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n351["R87 · The student loan interest credit"]:::proven
+  n352["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n353["R35 · An individual's year, to taxable income and tax"]:::proven
+  n354["R48 · The minimum tax"]:::proven
+  n355["R11 · The principal residence exemption"]:::proven
+  n356["R2 · Cost of the substituted property"]:::proven
+  n357["N1 · Inputs decided by other provisions"]:::notFormalized
+  n358["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n359["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -808,59 +809,63 @@ graph TD
   n346 --> n347
   n317 --> n348
   n347 --> n348
-  n44 --> n349
-  n45 --> n349
-  n57 --> n349
-  n60 --> n349
-  n77 --> n349
-  n78 --> n349
-  n80 --> n349
-  n101 --> n349
   n102 --> n349
-  n103 --> n349
-  n44 --> n352
-  n45 --> n352
-  n53 --> n352
-  n55 --> n352
-  n56 --> n352
-  n58 --> n352
-  n73 --> n352
-  n74 --> n352
-  n75 --> n352
-  n76 --> n352
-  n81 --> n352
-  n82 --> n352
-  n83 --> n352
-  n84 --> n352
-  n85 --> n352
-  n87 --> n352
-  n88 --> n352
-  n89 --> n352
-  n90 --> n352
-  n91 --> n352
-  n92 --> n352
-  n93 --> n352
-  n94 --> n352
-  n97 --> n352
-  n100 --> n352
-  n350 --> n352
-  n351 --> n352
+  n138 --> n349
+  n173 --> n349
+  n348 --> n349
+  n44 --> n350
+  n45 --> n350
+  n57 --> n350
+  n60 --> n350
+  n77 --> n350
+  n78 --> n350
+  n80 --> n350
+  n101 --> n350
+  n102 --> n350
+  n103 --> n350
+  n44 --> n353
+  n45 --> n353
+  n53 --> n353
+  n55 --> n353
+  n56 --> n353
+  n58 --> n353
+  n73 --> n353
+  n74 --> n353
+  n75 --> n353
+  n76 --> n353
+  n81 --> n353
+  n82 --> n353
+  n83 --> n353
+  n84 --> n353
+  n85 --> n353
+  n87 --> n353
+  n88 --> n353
+  n89 --> n353
+  n90 --> n353
+  n91 --> n353
+  n92 --> n353
+  n93 --> n353
+  n94 --> n353
+  n97 --> n353
+  n100 --> n353
+  n351 --> n353
   n352 --> n353
-  n44 --> n354
-  n50 --> n354
-  n11 --> n355
-  n1 --> n356
-  n5 --> n356
-  n6 --> n356
-  n8 --> n356
-  n37 --> n356
-  n355 --> n356
-  n38 --> n356
-  n30 --> n357
-  n32 --> n358
-  n34 --> n358
-  n39 --> n358
-  n42 --> n358
+  n353 --> n354
+  n44 --> n355
+  n50 --> n355
+  n11 --> n356
+  n1 --> n357
+  n5 --> n357
+  n6 --> n357
+  n8 --> n357
+  n37 --> n357
+  n356 --> n357
+  n38 --> n357
+  n30 --> n358
+  n32 --> n359
+  n34 --> n359
+  n39 --> n359
+  n42 --> n359
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1226,16 +1231,17 @@ graph TD
   n346["R317"]:::proven
   n347["R318"]:::proven
   n348["R319"]:::proven
-  n349["R70"]:::proven
-  n350["R87"]:::proven
-  n351["R94"]:::proven
-  n352["R35"]:::proven
-  n353["R48"]:::proven
-  n354["R11"]:::proven
-  n355["R2"]:::proven
-  n356["N1"]:::notFormalized
-  n357["N2"]:::notFormalized
-  n358["N4"]:::notFormalized
+  n349["R320"]:::proven
+  n350["R70"]:::proven
+  n351["R87"]:::proven
+  n352["R94"]:::proven
+  n353["R35"]:::proven
+  n354["R48"]:::proven
+  n355["R11"]:::proven
+  n356["R2"]:::proven
+  n357["N1"]:::notFormalized
+  n358["N2"]:::notFormalized
+  n359["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1755,68 +1761,72 @@ graph TD
   n346 -.-> n347
   n317 -.-> n348
   n347 -.-> n348
-  n44 --> n349
-  n57 --> n349
-  n45 --> n349
-  n101 --> n349
-  n102 --> n349
-  n103 --> n349
-  n78 --> n349
-  n77 --> n349
-  n80 --> n349
-  n60 -.-> n349
-  n93 --> n352
-  n55 --> n352
-  n94 --> n352
-  n81 --> n352
-  n91 --> n352
-  n84 --> n352
-  n58 --> n352
-  n87 --> n352
-  n97 --> n352
-  n351 --> n352
-  n44 --> n352
-  n73 --> n352
-  n56 --> n352
-  n100 --> n352
-  n92 --> n352
-  n85 --> n352
-  n53 --> n352
-  n45 --> n352
-  n89 --> n352
-  n90 --> n352
-  n350 --> n352
-  n82 --> n352
-  n74 --> n352
-  n83 --> n352
-  n76 --> n352
-  n75 --> n352
-  n88 -.-> n352
+  n102 -.-> n349
+  n138 -.-> n349
+  n173 -.-> n349
+  n348 -.-> n349
+  n44 --> n350
+  n57 --> n350
+  n45 --> n350
+  n101 --> n350
+  n102 --> n350
+  n103 --> n350
+  n78 --> n350
+  n77 --> n350
+  n80 --> n350
+  n60 -.-> n350
+  n93 --> n353
   n55 --> n353
-  n352 --> n353
+  n94 --> n353
   n81 --> n353
   n91 --> n353
   n84 --> n353
   n58 --> n353
   n87 --> n353
+  n97 --> n353
+  n352 --> n353
+  n44 --> n353
   n73 --> n353
-  n45 --> n353
+  n56 --> n353
   n100 --> n353
-  n44 -.-> n354
-  n50 -.-> n354
-  n11 -.-> n355
-  n1 -.-> n356
-  n5 -.-> n356
-  n6 -.-> n356
-  n8 -.-> n356
-  n37 -.-> n356
-  n355 -.-> n356
-  n38 -.-> n356
-  n30 -.-> n357
-  n32 -.-> n358
-  n34 -.-> n358
-  n39 -.-> n358
-  n42 -.-> n358
+  n92 --> n353
+  n85 --> n353
+  n53 --> n353
+  n45 --> n353
+  n89 --> n353
+  n90 --> n353
+  n351 --> n353
+  n82 --> n353
+  n74 --> n353
+  n83 --> n353
+  n76 --> n353
+  n75 --> n353
+  n88 -.-> n353
+  n55 --> n354
+  n353 --> n354
+  n81 --> n354
+  n91 --> n354
+  n84 --> n354
+  n58 --> n354
+  n87 --> n354
+  n73 --> n354
+  n45 --> n354
+  n100 --> n354
+  n44 -.-> n355
+  n50 -.-> n355
+  n11 -.-> n356
+  n1 -.-> n357
+  n5 -.-> n357
+  n6 -.-> n357
+  n8 -.-> n357
+  n37 -.-> n357
+  n356 -.-> n357
+  n38 -.-> n357
+  n30 -.-> n358
+  n32 -.-> n359
+  n34 -.-> n359
+  n39 -.-> n359
+  n42 -.-> n359
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4627,6 +4637,14 @@ A corporation becoming resident in Canada has a year-end, is deemed to receive a
 A non-resident is a specified shareholder or beneficiary of itself; its equity amount counts property partly used in its Canadian business in proportion to that use and a partner's share of partnership property by its share of the partnership's debts; a resident trust may designate interest to a non-resident, to the extent denied by 18(4) or included under 12(1)(l.1), as trust income paid to a beneficiary; contributions to employee benefit plans for non-resident employees working abroad or for recent arrivals with non-resident custodians escape 18(1)(o); and interest on money borrowed for registered plans and similar accounts is not deductible. Proven: the counted cost never exceeds the cost, and the designation never exceeds the denied and included interest.
 
 **Lean:** [`Canteen.ITA.ThinCapAttribution.specified`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L34), [`Canteen.ITA.ThinCapAttribution.Property`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L39), [`Canteen.ITA.ThinCapAttribution.partnershipShare`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L50), [`Canteen.ITA.ThinCapAttribution.equityAmount`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L54), [`Canteen.ITA.ThinCapAttribution.businessCost_le`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L61), [`Canteen.ITA.ThinCapAttribution.share_le`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L66), [`Canteen.ITA.ThinCapAttribution.designable`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L73), [`Canteen.ITA.ThinCapAttribution.designate`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L77), [`Canteen.ITA.ThinCapAttribution.designate_le`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L79), [`Canteen.ITA.ThinCapAttribution.Contribution`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L84), [`Canteen.ITA.ThinCapAttribution.Use`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L105), [`Canteen.ITA.ThinCapAttribution.interestAllowed`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L117), [`Canteen.ITA.ThinCapAttribution.tfsa_blocked`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L124), [`Canteen.ITA.ThinCapAttribution.explain`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L126)
+
+### R320. Excess capacity after a loss restriction event, farm losses used elsewhere, non-residents' losses
+
+**Status:** proven · **Citation:** ITA 111(5.01), (6), (7), (9), (11) · **Uses:** R71, R109, R144, R319
+
+After a loss restriction event, any taxpayer's cumulative unused excess capacity ignores the subject's excess, absorbed and transferred capacity of years ending before; a farm loss added to land's cost on its sale or used under section 101 is not a loss; a non-resident's losses are computed from its Canadian employment, non-treaty-protected Canadian businesses and taxable Canadian property, and 115(1)(a) income only (for the non-resident part of a section 114 year); and a partner shares a partnership's fuel tax rebate by income. Proven: the subject's own earlier capacity is wiped out, a farm loss never grows, and foreign losses never count.
+
+**Lean:** [`Canteen.ITA.LossRules.Capacity`](../../Canteen/ITA/S111/LossRules.lean#L34), [`Canteen.ITA.LossRules.cumulative`](../../Canteen/ITA/S111/LossRules.lean#L47), [`Canteen.ITA.LossRules.plain`](../../Canteen/ITA/S111/LossRules.lean#L52), [`Canteen.ITA.LossRules.wiped`](../../Canteen/ITA/S111/LossRules.lean#L55), [`Canteen.ITA.LossRules.farmLossRemaining`](../../Canteen/ITA/S111/LossRules.lean#L62), [`Canteen.ITA.LossRules.farm_le`](../../Canteen/ITA/S111/LossRules.lean#L65), [`Canteen.ITA.LossRules.Source`](../../Canteen/ITA/S111/LossRules.lean#L70), [`Canteen.ITA.LossRules.Item`](../../Canteen/ITA/S111/LossRules.lean#L87), [`Canteen.ITA.LossRules.nonResidentLoss`](../../Canteen/ITA/S111/LossRules.lean#L98), [`Canteen.ITA.LossRules.foreign_ignored`](../../Canteen/ITA/S111/LossRules.lean#L103), [`Canteen.ITA.LossRules.rebateShare`](../../Canteen/ITA/S111/LossRules.lean#L108), [`Canteen.ITA.LossRules.explain`](../../Canteen/ITA/S111/LossRules.lean#L112)
 
 ### R70. A corporation's year, to taxable income and tax
 

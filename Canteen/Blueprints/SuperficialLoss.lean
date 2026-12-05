@@ -318,6 +318,7 @@ import Canteen.ITA.S18.PrepaidInterest
 import Canteen.ITA.S85_1.ForeignShareExchange
 import Canteen.ITA.S128_1.CorporateImmigration
 import Canteen.ITA.S18.ThinCapAttribution
+import Canteen.ITA.S111.LossRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4499,6 +4500,19 @@ def blueprint : Blueprint where
             ``ThinCapAttribution.interestAllowed, ``ThinCapAttribution.tfsa_blocked,
             ``ThinCapAttribution.explain],
           uses := ["R288", "R318"] },
+        { id := "R320", kind := .law, title := "Excess capacity after a loss restriction event, farm losses used elsewhere, non-residents' losses", citation := "ITA 111(5.01), (6), (7), (9), (11)"
+          statement := "After a loss restriction event, any taxpayer's cumulative unused excess capacity ignores the subject's " ++
+            "excess, absorbed and transferred capacity of years ending before; a farm loss added to land's cost on " ++
+            "its sale or used under section 101 is not a loss; a non-resident's losses are computed from its Canadian " ++
+            "employment, non-treaty-protected Canadian businesses and taxable Canadian property, and 115(1)(a) income " ++
+            "only (for the non-resident part of a section 114 year); and a partner shares a partnership's fuel tax " ++
+            "rebate by income. Proven: the subject's own earlier capacity is wiped out, a farm loss never grows, and " ++
+            "foreign losses never count."
+          lean := [``LossRules.Capacity, ``LossRules.cumulative, ``LossRules.plain, ``LossRules.wiped,
+            ``LossRules.farmLossRemaining, ``LossRules.farm_le, ``LossRules.Source, ``LossRules.Item,
+            ``LossRules.nonResidentLoss, ``LossRules.foreign_ignored, ``LossRules.rebateShare,
+            ``LossRules.explain],
+          uses := ["R71", "R109", "R144", "R319"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
