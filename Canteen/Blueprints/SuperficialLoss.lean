@@ -336,6 +336,7 @@ import Canteen.ITA.S130_1.MortgageInvestment
 import Canteen.ITA.S66.ExplorationRules
 import Canteen.ITA.S142_7.ForeignBankBranch
 import Canteen.ITA.S211_6.EnvironmentalTrust
+import Canteen.ITA.S27_1.EmissionsAllowances
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4807,6 +4808,23 @@ def blueprint : Blueprint where
             ``EnvironmentalTrust.refund, ``EnvironmentalTrust.creditFrom_le, ``EnvironmentalTrust.used_once,
             ``EnvironmentalTrust.explain],
           uses := ["R44", "R336"] },
+        { id := "R338", kind := .law, title := "Emissions allowances and emissions obligations", citation := "ITA 27.1; 248(1) emissions allowance, emissions obligation"
+          statement := "Emissions allowances held in a business are valued at cost, identical allowances averaged on each " ++
+            "acquisition; an allowance surrendered to settle an obligation is disposed of at cost; the deduction for " ++
+            "an obligation is capped at the cost of the allowances used or held for it plus the shortfall at year-end " ++
+            "value, and comes back into income the next year if the obligation is unsettled; and before a loss " ++
+            "restriction event the allowances are written down to the lower of cost and value. Proven: averaging " ++
+            "never creates cost, surrender gives no gain, the write-down only lowers cost, the deduction never " ++
+            "exceeds the cap, and an unsettled deduction reverses whole."
+          lean := [``EmissionsAllowances.Pool, ``EmissionsAllowances.Pool.acquire,
+            ``EmissionsAllowances.surrenderProceeds, ``EmissionsAllowances.sale,
+            ``EmissionsAllowances.yearEndValue, ``EmissionsAllowances.lossRestriction,
+            ``EmissionsAllowances.acquire_le, ``EmissionsAllowances.surrender_no_gain,
+            ``EmissionsAllowances.lossRestriction_le, ``EmissionsAllowances.Obligation,
+            ``EmissionsAllowances.Obligation.cap, ``EmissionsAllowances.Obligation.deduction,
+            ``EmissionsAllowances.Obligation.reversal, ``EmissionsAllowances.deduction_le_cap,
+            ``EmissionsAllowances.unsettled_reverses, ``EmissionsAllowances.explain],
+          uses := ["R109", "R337"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

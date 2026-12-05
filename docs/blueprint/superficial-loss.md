@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 377 statements:** 358 proven, 16 encoded, 3 not formalized.
+**Status of the 378 statements:** 359 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -377,16 +377,17 @@ graph TD
   n364["R335 · Pre-1972 exploration expenses, foreign allocations, dealers, joint exploration corporations, trust LREs"]:::proven
   n365["R336 · Foreign bank affiliates converting to branches"]:::proven
   n366["R337 · Qualifying environmental trusts"]:::proven
-  n367["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n368["R87 · The student loan interest credit"]:::proven
-  n369["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n370["R35 · An individual's year, to taxable income and tax"]:::proven
-  n371["R48 · The minimum tax"]:::proven
-  n372["R11 · The principal residence exemption"]:::proven
-  n373["R2 · Cost of the substituted property"]:::proven
-  n374["N1 · Inputs decided by other provisions"]:::notFormalized
-  n375["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n376["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n367["R338 · Emissions allowances and emissions obligations"]:::proven
+  n368["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n369["R87 · The student loan interest credit"]:::proven
+  n370["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n371["R35 · An individual's year, to taxable income and tax"]:::proven
+  n372["R48 · The minimum tax"]:::proven
+  n373["R11 · The principal residence exemption"]:::proven
+  n374["R2 · Cost of the substituted property"]:::proven
+  n375["N1 · Inputs decided by other provisions"]:::notFormalized
+  n376["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n377["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -871,59 +872,61 @@ graph TD
   n364 --> n365
   n77 --> n366
   n365 --> n366
-  n44 --> n367
-  n45 --> n367
-  n57 --> n367
-  n60 --> n367
-  n77 --> n367
-  n78 --> n367
-  n80 --> n367
-  n101 --> n367
-  n102 --> n367
-  n103 --> n367
-  n44 --> n370
-  n45 --> n370
-  n53 --> n370
-  n55 --> n370
-  n56 --> n370
-  n58 --> n370
-  n73 --> n370
-  n74 --> n370
-  n75 --> n370
-  n76 --> n370
-  n81 --> n370
-  n82 --> n370
-  n83 --> n370
-  n84 --> n370
-  n85 --> n370
-  n87 --> n370
-  n88 --> n370
-  n89 --> n370
-  n90 --> n370
-  n91 --> n370
-  n92 --> n370
-  n93 --> n370
-  n94 --> n370
-  n97 --> n370
-  n100 --> n370
-  n368 --> n370
-  n369 --> n370
+  n138 --> n367
+  n366 --> n367
+  n44 --> n368
+  n45 --> n368
+  n57 --> n368
+  n60 --> n368
+  n77 --> n368
+  n78 --> n368
+  n80 --> n368
+  n101 --> n368
+  n102 --> n368
+  n103 --> n368
+  n44 --> n371
+  n45 --> n371
+  n53 --> n371
+  n55 --> n371
+  n56 --> n371
+  n58 --> n371
+  n73 --> n371
+  n74 --> n371
+  n75 --> n371
+  n76 --> n371
+  n81 --> n371
+  n82 --> n371
+  n83 --> n371
+  n84 --> n371
+  n85 --> n371
+  n87 --> n371
+  n88 --> n371
+  n89 --> n371
+  n90 --> n371
+  n91 --> n371
+  n92 --> n371
+  n93 --> n371
+  n94 --> n371
+  n97 --> n371
+  n100 --> n371
+  n369 --> n371
   n370 --> n371
-  n44 --> n372
-  n50 --> n372
-  n11 --> n373
-  n1 --> n374
-  n5 --> n374
-  n6 --> n374
-  n8 --> n374
-  n37 --> n374
-  n373 --> n374
-  n38 --> n374
-  n30 --> n375
-  n32 --> n376
-  n34 --> n376
-  n39 --> n376
-  n42 --> n376
+  n371 --> n372
+  n44 --> n373
+  n50 --> n373
+  n11 --> n374
+  n1 --> n375
+  n5 --> n375
+  n6 --> n375
+  n8 --> n375
+  n37 --> n375
+  n374 --> n375
+  n38 --> n375
+  n30 --> n376
+  n32 --> n377
+  n34 --> n377
+  n39 --> n377
+  n42 --> n377
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1307,16 +1310,17 @@ graph TD
   n364["R335"]:::proven
   n365["R336"]:::proven
   n366["R337"]:::proven
-  n367["R70"]:::proven
-  n368["R87"]:::proven
-  n369["R94"]:::proven
-  n370["R35"]:::proven
-  n371["R48"]:::proven
-  n372["R11"]:::proven
-  n373["R2"]:::proven
-  n374["N1"]:::notFormalized
-  n375["N2"]:::notFormalized
-  n376["N4"]:::notFormalized
+  n367["R338"]:::proven
+  n368["R70"]:::proven
+  n369["R87"]:::proven
+  n370["R94"]:::proven
+  n371["R35"]:::proven
+  n372["R48"]:::proven
+  n373["R11"]:::proven
+  n374["R2"]:::proven
+  n375["N1"]:::notFormalized
+  n376["N2"]:::notFormalized
+  n377["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1881,68 +1885,70 @@ graph TD
   n364 -.-> n365
   n77 -.-> n366
   n365 -.-> n366
-  n44 --> n367
-  n57 --> n367
-  n45 --> n367
-  n101 --> n367
-  n102 --> n367
-  n103 --> n367
-  n78 --> n367
-  n77 --> n367
-  n80 --> n367
-  n60 -.-> n367
-  n93 --> n370
-  n55 --> n370
-  n94 --> n370
-  n81 --> n370
-  n91 --> n370
-  n84 --> n370
-  n58 --> n370
-  n87 --> n370
-  n97 --> n370
-  n369 --> n370
-  n44 --> n370
-  n73 --> n370
-  n56 --> n370
-  n100 --> n370
-  n92 --> n370
-  n85 --> n370
-  n53 --> n370
-  n45 --> n370
-  n89 --> n370
-  n90 --> n370
-  n368 --> n370
-  n82 --> n370
-  n74 --> n370
-  n83 --> n370
-  n76 --> n370
-  n75 --> n370
-  n88 -.-> n370
+  n138 -.-> n367
+  n366 -.-> n367
+  n44 --> n368
+  n57 --> n368
+  n45 --> n368
+  n101 --> n368
+  n102 --> n368
+  n103 --> n368
+  n78 --> n368
+  n77 --> n368
+  n80 --> n368
+  n60 -.-> n368
+  n93 --> n371
   n55 --> n371
-  n370 --> n371
+  n94 --> n371
   n81 --> n371
   n91 --> n371
   n84 --> n371
   n58 --> n371
   n87 --> n371
+  n97 --> n371
+  n370 --> n371
+  n44 --> n371
   n73 --> n371
-  n45 --> n371
+  n56 --> n371
   n100 --> n371
-  n44 -.-> n372
-  n50 -.-> n372
-  n11 -.-> n373
-  n1 -.-> n374
-  n5 -.-> n374
-  n6 -.-> n374
-  n8 -.-> n374
-  n37 -.-> n374
-  n373 -.-> n374
-  n38 -.-> n374
-  n30 -.-> n375
-  n32 -.-> n376
-  n34 -.-> n376
-  n39 -.-> n376
-  n42 -.-> n376
+  n92 --> n371
+  n85 --> n371
+  n53 --> n371
+  n45 --> n371
+  n89 --> n371
+  n90 --> n371
+  n369 --> n371
+  n82 --> n371
+  n74 --> n371
+  n83 --> n371
+  n76 --> n371
+  n75 --> n371
+  n88 -.-> n371
+  n55 --> n372
+  n371 --> n372
+  n81 --> n372
+  n91 --> n372
+  n84 --> n372
+  n58 --> n372
+  n87 --> n372
+  n73 --> n372
+  n45 --> n372
+  n100 --> n372
+  n44 -.-> n373
+  n50 -.-> n373
+  n11 -.-> n374
+  n1 -.-> n375
+  n5 -.-> n375
+  n6 -.-> n375
+  n8 -.-> n375
+  n37 -.-> n375
+  n374 -.-> n375
+  n38 -.-> n375
+  n30 -.-> n376
+  n32 -.-> n377
+  n34 -.-> n377
+  n39 -.-> n377
+  n42 -.-> n377
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4897,6 +4903,14 @@ A Canadian affiliate of an entrant bank may, by valid joint election within the 
 A reclamation trust for a mine, pit, waste site or (after 2011) pipeline, with Crown or licensed trustees and required by a timely contract, law or order, qualifies unless excluded (wells, borrowing, unsecured obligations, investments outside 204 as the rules for its vintage allow, prohibited investments, opting out, or a past lapse); it pays Part XII.4 tax at the 123(1)(a) rate less the general rate reduction and abatement (15%) on its income, which its beneficiaries include by reasonable share, with distributions and cessation at value; contributions and interest purchases are deductible and receipts and interest sales income; and each beneficiary gets the trust's tax in proportion as a credit against Part I tax, the excess refunded. Proven: a beneficiary's credit never exceeds the trust's tax, and the credit is deducted and refunded at most once.
 
 **Lean:** [`Canteen.ITA.EnvironmentalTrust.Site.qualifying`](../../Canteen/ITA/S211_6/EnvironmentalTrust.lean#L49), [`Canteen.ITA.EnvironmentalTrust.Holding.prohibited`](../../Canteen/ITA/S211_6/EnvironmentalTrust.lean#L63), [`Canteen.ITA.EnvironmentalTrust.Trust`](../../Canteen/ITA/S211_6/EnvironmentalTrust.lean#L74), [`Canteen.ITA.EnvironmentalTrust.Trust.timelyRequirement`](../../Canteen/ITA/S211_6/EnvironmentalTrust.lean#L98), [`Canteen.ITA.EnvironmentalTrust.Trust.excluded`](../../Canteen/ITA/S211_6/EnvironmentalTrust.lean#L107), [`Canteen.ITA.EnvironmentalTrust.Trust.qualifies`](../../Canteen/ITA/S211_6/EnvironmentalTrust.lean#L113), [`Canteen.ITA.EnvironmentalTrust.qetRateBp`](../../Canteen/ITA/S211_6/EnvironmentalTrust.lean#L119), [`Canteen.ITA.EnvironmentalTrust.tax`](../../Canteen/ITA/S211_6/EnvironmentalTrust.lean#L125), [`Canteen.ITA.EnvironmentalTrust.shares`](../../Canteen/ITA/S211_6/EnvironmentalTrust.lean#L131), [`Canteen.ITA.EnvironmentalTrust.distribute`](../../Canteen/ITA/S211_6/EnvironmentalTrust.lean#L142), [`Canteen.ITA.EnvironmentalTrust.ceaseReceipt`](../../Canteen/ITA/S211_6/EnvironmentalTrust.lean#L145), [`Canteen.ITA.EnvironmentalTrust.Beneficiary.inclusions`](../../Canteen/ITA/S211_6/EnvironmentalTrust.lean#L170), [`Canteen.ITA.EnvironmentalTrust.Beneficiary.deductions`](../../Canteen/ITA/S211_6/EnvironmentalTrust.lean#L173), [`Canteen.ITA.EnvironmentalTrust.creditFrom`](../../Canteen/ITA/S211_6/EnvironmentalTrust.lean#L178), [`Canteen.ITA.EnvironmentalTrust.credit`](../../Canteen/ITA/S211_6/EnvironmentalTrust.lean#L182), [`Canteen.ITA.EnvironmentalTrust.deduction`](../../Canteen/ITA/S211_6/EnvironmentalTrust.lean#L186), [`Canteen.ITA.EnvironmentalTrust.refund`](../../Canteen/ITA/S211_6/EnvironmentalTrust.lean#L189), [`Canteen.ITA.EnvironmentalTrust.creditFrom_le`](../../Canteen/ITA/S211_6/EnvironmentalTrust.lean#L193), [`Canteen.ITA.EnvironmentalTrust.used_once`](../../Canteen/ITA/S211_6/EnvironmentalTrust.lean#L201), [`Canteen.ITA.EnvironmentalTrust.explain`](../../Canteen/ITA/S211_6/EnvironmentalTrust.lean#L210)
+
+### R338. Emissions allowances and emissions obligations
+
+**Status:** proven · **Citation:** ITA 27.1; 248(1) emissions allowance, emissions obligation · **Uses:** R109, R337
+
+Emissions allowances held in a business are valued at cost, identical allowances averaged on each acquisition; an allowance surrendered to settle an obligation is disposed of at cost; the deduction for an obligation is capped at the cost of the allowances used or held for it plus the shortfall at year-end value, and comes back into income the next year if the obligation is unsettled; and before a loss restriction event the allowances are written down to the lower of cost and value. Proven: averaging never creates cost, surrender gives no gain, the write-down only lowers cost, the deduction never exceeds the cap, and an unsettled deduction reverses whole.
+
+**Lean:** [`Canteen.ITA.EmissionsAllowances.Pool`](../../Canteen/ITA/S27_1/EmissionsAllowances.lean#L31), [`Canteen.ITA.EmissionsAllowances.Pool.acquire`](../../Canteen/ITA/S27_1/EmissionsAllowances.lean#L39), [`Canteen.ITA.EmissionsAllowances.surrenderProceeds`](../../Canteen/ITA/S27_1/EmissionsAllowances.lean#L48), [`Canteen.ITA.EmissionsAllowances.sale`](../../Canteen/ITA/S27_1/EmissionsAllowances.lean#L51), [`Canteen.ITA.EmissionsAllowances.yearEndValue`](../../Canteen/ITA/S27_1/EmissionsAllowances.lean#L56), [`Canteen.ITA.EmissionsAllowances.lossRestriction`](../../Canteen/ITA/S27_1/EmissionsAllowances.lean#L59), [`Canteen.ITA.EmissionsAllowances.acquire_le`](../../Canteen/ITA/S27_1/EmissionsAllowances.lean#L62), [`Canteen.ITA.EmissionsAllowances.surrender_no_gain`](../../Canteen/ITA/S27_1/EmissionsAllowances.lean#L70), [`Canteen.ITA.EmissionsAllowances.lossRestriction_le`](../../Canteen/ITA/S27_1/EmissionsAllowances.lean#L73), [`Canteen.ITA.EmissionsAllowances.Obligation`](../../Canteen/ITA/S27_1/EmissionsAllowances.lean#L78), [`Canteen.ITA.EmissionsAllowances.Obligation.cap`](../../Canteen/ITA/S27_1/EmissionsAllowances.lean#L98), [`Canteen.ITA.EmissionsAllowances.Obligation.deduction`](../../Canteen/ITA/S27_1/EmissionsAllowances.lean#L101), [`Canteen.ITA.EmissionsAllowances.Obligation.reversal`](../../Canteen/ITA/S27_1/EmissionsAllowances.lean#L104), [`Canteen.ITA.EmissionsAllowances.deduction_le_cap`](../../Canteen/ITA/S27_1/EmissionsAllowances.lean#L107), [`Canteen.ITA.EmissionsAllowances.unsettled_reverses`](../../Canteen/ITA/S27_1/EmissionsAllowances.lean#L109), [`Canteen.ITA.EmissionsAllowances.explain`](../../Canteen/ITA/S27_1/EmissionsAllowances.lean#L113)
 
 ### R70. A corporation's year, to taxable income and tax
 

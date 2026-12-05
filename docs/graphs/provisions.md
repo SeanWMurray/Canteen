@@ -351,8 +351,9 @@ flowchart BT
   v342["66(10.4) joint exploration"]:::prov
   v343["142.7 branch conversion"]:::prov
   v344["211.6 environmental trusts"]:::prov
-  v345["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v346["50(2) bad personal-use debts"]:::prov
+  v345["27.1 emissions allowances"]:::prov
+  v346["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v347["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -487,13 +488,13 @@ flowchart BT
   v209 --> v333
   v26 --> v343
   v116 --> v343
-  v19 --> v345
-  v20 --> v345
-  v32 --> v345
-  v80 --> v345
-  v71 --> v345
-  v81 --> v345
-  v73 --> v345
-  v35 --> v345
+  v19 --> v346
+  v20 --> v346
+  v32 --> v346
+  v80 --> v346
+  v71 --> v346
+  v81 --> v346
+  v73 --> v346
+  v35 --> v346
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
