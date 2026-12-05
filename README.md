@@ -394,6 +394,7 @@ Canteen/
     S127_44/CcusRules.lean        127.44(3)-(17): CCUS credit, the rest
     S127_49/ManufacturingRules.lean127.49(2.1)-(19): clean technology manufacturing credit, the rest
     S91/FapiTiming.lean           91(1.1)-(7): FAPI stub periods, blocked currency, FTC generators
+    S90/AffiliateDistributions.lean90(1)-(8.1), 92(1.1)-(6): affiliate distributions and cost
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

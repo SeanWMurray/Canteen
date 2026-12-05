@@ -342,8 +342,9 @@ flowchart BT
   v333["127.44(4) CCUS development credit"]:::prov
   v334["127.49(2.1) critical mineral certification"]:::prov
   v335["91(1.2) FAPI stub period"]:::prov
-  v336["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v337["50(2) bad personal-use debts"]:::prov
+  v336["90(2) affiliate dividends"]:::prov
+  v337["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v338["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -476,13 +477,13 @@ flowchart BT
   v208 --> v330
   v210 --> v331
   v209 --> v333
-  v19 --> v336
-  v20 --> v336
-  v32 --> v336
-  v80 --> v336
-  v71 --> v336
-  v81 --> v336
-  v73 --> v336
-  v35 --> v336
+  v19 --> v337
+  v20 --> v337
+  v32 --> v337
+  v80 --> v337
+  v71 --> v337
+  v81 --> v337
+  v73 --> v337
+  v35 --> v337
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

@@ -327,6 +327,7 @@ import Canteen.ITA.S127_45.TechnologyRules
 import Canteen.ITA.S127_44.CcusRules
 import Canteen.ITA.S127_49.ManufacturingRules
 import Canteen.ITA.S91.FapiTiming
+import Canteen.ITA.S90.AffiliateDistributions
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4651,6 +4652,23 @@ def blueprint : Blueprint where
             ``FapiTiming.foreignAccrualTax, ``FapiTiming.no_mismatch, ``FapiTiming.inherited,
             ``FapiTiming.fromPartnership, ``FapiTiming.explain],
           uses := ["R173", "R327"] },
+        { id := "R329", kind := .law, title := "Foreign affiliate dividends, returns of capital, upstream loan continuity, bank deposits and cost reductions", citation := "ITA 90(1)-(5), (6.1), (6.11), (8.01), (8.1), 92(1.1)-(6)"
+          statement := "Dividends from non-resident corporations are income; a foreign affiliate's distribution is a dividend " ++
+            "only if pro rata on a class and not on a liquidation, redemption or elected qualifying return of " ++
+            "capital; upstream loans carry through amalgamations and wind-ups; arm's length with partnerships " ++
+            "requires every member; a bank affiliate's upstream deposits are deemed loans of 90% of average peaks " ++
+            "less excess liquidity and last year's cushion, negative amounts repaying earlier deemed loans oldest " ++
+            "first; and affiliate shares' cost is reduced by pre-acquisition surplus dividends net of foreign tax and " ++
+            "113(2) deductions, with partnership members adding them to proceeds or gains. Proven: an elected return " ++
+            "of capital is not a dividend, and the partnership proceeds addition never exceeds the net deductions."
+          lean := [``AffiliateDistributions.Occasion, ``AffiliateDistributions.Distribution,
+            ``AffiliateDistributions.inclusion, ``AffiliateDistributions.electionValid,
+            ``AffiliateDistributions.return_of_capital, ``AffiliateDistributions.successorShare,
+            ``AffiliateDistributions.armsLength, ``AffiliateDistributions.bankDeemedLoan,
+            ``AffiliateDistributions.repay, ``AffiliateDistributions.Share,
+            ``AffiliateDistributions.interestAddition, ``AffiliateDistributions.shareGain,
+            ``AffiliateDistributions.addition_le, ``AffiliateDistributions.explain],
+          uses := ["R173", "R213", "R328"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
