@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 357 statements:** 338 proven, 16 encoded, 3 not formalized.
+**Status of the 358 statements:** 339 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -357,16 +357,17 @@ graph TD
   n344["R315 · Straddle losses deferred"]:::proven
   n345["R316 · Prepaid interest of corporations, partnerships and trusts"]:::proven
   n346["R317 · Foreign share-for-share exchanges and SIFT wind-up exchanges"]:::proven
-  n347["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n348["R87 · The student loan interest credit"]:::proven
-  n349["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n350["R35 · An individual's year, to taxable income and tax"]:::proven
-  n351["R48 · The minimum tax"]:::proven
-  n352["R11 · The principal residence exemption"]:::proven
-  n353["R2 · Cost of the substituted property"]:::proven
-  n354["N1 · Inputs decided by other provisions"]:::notFormalized
-  n355["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n356["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n347["R318 · Corporations becoming resident: immigration dividends and paid-up capital"]:::proven
+  n348["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n349["R87 · The student loan interest credit"]:::proven
+  n350["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n351["R35 · An individual's year, to taxable income and tax"]:::proven
+  n352["R48 · The minimum tax"]:::proven
+  n353["R11 · The principal residence exemption"]:::proven
+  n354["R2 · Cost of the substituted property"]:::proven
+  n355["N1 · Inputs decided by other provisions"]:::notFormalized
+  n356["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n357["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -801,59 +802,62 @@ graph TD
   n344 --> n345
   n213 --> n346
   n345 --> n346
-  n44 --> n347
-  n45 --> n347
-  n57 --> n347
-  n60 --> n347
-  n77 --> n347
-  n78 --> n347
-  n80 --> n347
-  n101 --> n347
-  n102 --> n347
-  n103 --> n347
-  n44 --> n350
-  n45 --> n350
-  n53 --> n350
-  n55 --> n350
-  n56 --> n350
-  n58 --> n350
-  n73 --> n350
-  n74 --> n350
-  n75 --> n350
-  n76 --> n350
-  n81 --> n350
-  n82 --> n350
-  n83 --> n350
-  n84 --> n350
-  n85 --> n350
-  n87 --> n350
-  n88 --> n350
-  n89 --> n350
-  n90 --> n350
-  n91 --> n350
-  n92 --> n350
-  n93 --> n350
-  n94 --> n350
-  n97 --> n350
-  n100 --> n350
-  n348 --> n350
-  n349 --> n350
+  n117 --> n347
+  n245 --> n347
+  n346 --> n347
+  n44 --> n348
+  n45 --> n348
+  n57 --> n348
+  n60 --> n348
+  n77 --> n348
+  n78 --> n348
+  n80 --> n348
+  n101 --> n348
+  n102 --> n348
+  n103 --> n348
+  n44 --> n351
+  n45 --> n351
+  n53 --> n351
+  n55 --> n351
+  n56 --> n351
+  n58 --> n351
+  n73 --> n351
+  n74 --> n351
+  n75 --> n351
+  n76 --> n351
+  n81 --> n351
+  n82 --> n351
+  n83 --> n351
+  n84 --> n351
+  n85 --> n351
+  n87 --> n351
+  n88 --> n351
+  n89 --> n351
+  n90 --> n351
+  n91 --> n351
+  n92 --> n351
+  n93 --> n351
+  n94 --> n351
+  n97 --> n351
+  n100 --> n351
+  n349 --> n351
   n350 --> n351
-  n44 --> n352
-  n50 --> n352
-  n11 --> n353
-  n1 --> n354
-  n5 --> n354
-  n6 --> n354
-  n8 --> n354
-  n37 --> n354
-  n353 --> n354
-  n38 --> n354
-  n30 --> n355
-  n32 --> n356
-  n34 --> n356
-  n39 --> n356
-  n42 --> n356
+  n351 --> n352
+  n44 --> n353
+  n50 --> n353
+  n11 --> n354
+  n1 --> n355
+  n5 --> n355
+  n6 --> n355
+  n8 --> n355
+  n37 --> n355
+  n354 --> n355
+  n38 --> n355
+  n30 --> n356
+  n32 --> n357
+  n34 --> n357
+  n39 --> n357
+  n42 --> n357
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1217,16 +1221,17 @@ graph TD
   n344["R315"]:::proven
   n345["R316"]:::proven
   n346["R317"]:::proven
-  n347["R70"]:::proven
-  n348["R87"]:::proven
-  n349["R94"]:::proven
-  n350["R35"]:::proven
-  n351["R48"]:::proven
-  n352["R11"]:::proven
-  n353["R2"]:::proven
-  n354["N1"]:::notFormalized
-  n355["N2"]:::notFormalized
-  n356["N4"]:::notFormalized
+  n347["R318"]:::proven
+  n348["R70"]:::proven
+  n349["R87"]:::proven
+  n350["R94"]:::proven
+  n351["R35"]:::proven
+  n352["R48"]:::proven
+  n353["R11"]:::proven
+  n354["R2"]:::proven
+  n355["N1"]:::notFormalized
+  n356["N2"]:::notFormalized
+  n357["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1741,68 +1746,71 @@ graph TD
   n344 -.-> n345
   n213 -.-> n346
   n345 -.-> n346
-  n44 --> n347
-  n57 --> n347
-  n45 --> n347
-  n101 --> n347
-  n102 --> n347
-  n103 --> n347
-  n78 --> n347
-  n77 --> n347
-  n80 --> n347
-  n60 -.-> n347
-  n93 --> n350
-  n55 --> n350
-  n94 --> n350
-  n81 --> n350
-  n91 --> n350
-  n84 --> n350
-  n58 --> n350
-  n87 --> n350
-  n97 --> n350
-  n349 --> n350
-  n44 --> n350
-  n73 --> n350
-  n56 --> n350
-  n100 --> n350
-  n92 --> n350
-  n85 --> n350
-  n53 --> n350
-  n45 --> n350
-  n89 --> n350
-  n90 --> n350
-  n348 --> n350
-  n82 --> n350
-  n74 --> n350
-  n83 --> n350
-  n76 --> n350
-  n75 --> n350
-  n88 -.-> n350
+  n117 -.-> n347
+  n245 -.-> n347
+  n346 -.-> n347
+  n44 --> n348
+  n57 --> n348
+  n45 --> n348
+  n101 --> n348
+  n102 --> n348
+  n103 --> n348
+  n78 --> n348
+  n77 --> n348
+  n80 --> n348
+  n60 -.-> n348
+  n93 --> n351
   n55 --> n351
-  n350 --> n351
+  n94 --> n351
   n81 --> n351
   n91 --> n351
   n84 --> n351
   n58 --> n351
   n87 --> n351
+  n97 --> n351
+  n350 --> n351
+  n44 --> n351
   n73 --> n351
-  n45 --> n351
+  n56 --> n351
   n100 --> n351
-  n44 -.-> n352
-  n50 -.-> n352
-  n11 -.-> n353
-  n1 -.-> n354
-  n5 -.-> n354
-  n6 -.-> n354
-  n8 -.-> n354
-  n37 -.-> n354
-  n353 -.-> n354
-  n38 -.-> n354
-  n30 -.-> n355
-  n32 -.-> n356
-  n34 -.-> n356
-  n39 -.-> n356
-  n42 -.-> n356
+  n92 --> n351
+  n85 --> n351
+  n53 --> n351
+  n45 --> n351
+  n89 --> n351
+  n90 --> n351
+  n349 --> n351
+  n82 --> n351
+  n74 --> n351
+  n83 --> n351
+  n76 --> n351
+  n75 --> n351
+  n88 -.-> n351
+  n55 --> n352
+  n351 --> n352
+  n81 --> n352
+  n91 --> n352
+  n84 --> n352
+  n58 --> n352
+  n87 --> n352
+  n73 --> n352
+  n45 --> n352
+  n100 --> n352
+  n44 -.-> n353
+  n50 -.-> n353
+  n11 -.-> n354
+  n1 -.-> n355
+  n5 -.-> n355
+  n6 -.-> n355
+  n8 -.-> n355
+  n37 -.-> n355
+  n354 -.-> n355
+  n38 -.-> n355
+  n30 -.-> n356
+  n32 -.-> n357
+  n34 -.-> n357
+  n39 -.-> n357
+  n42 -.-> n357
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4597,6 +4605,14 @@ A corporation's, partnership's or trust's interest for a year is the lesser of r
 A resident's exchange of foreign-affiliate-eligible capital property shares of one foreign corporation for shares of another foreign corporation is at the vendor's cost, unless the vendor and the acquirer do not deal at arm's length, the vendor controls the acquirer afterwards, other consideration is received, or the vendor elects out; taxable Canadian property status carries for 60 months; partnership members and trusts in a plan of arrangement are looked through; and on a SIFT wind-up exchange of units for shares of a taxable Canadian corporation the unitholder disposes at cost amount, the corporation's cost is the contributions net of returns, and paid-up capital is ground by the excess of its increase over that amount. Proven: an exchange with no particulars rolls, boot breaks the roll, and the grind never exceeds the class's paid-up capital increase.
 
 **Lean:** [`Canteen.ITA.ForeignShareExchange.throughTrust`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L39), [`Canteen.ITA.ForeignShareExchange.armsLengthMembers`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L43), [`Canteen.ITA.ForeignShareExchange.nonArmsNonResident`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L46), [`Canteen.ITA.ForeignShareExchange.Particular`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L51), [`Canteen.ITA.ForeignShareExchange.Exchange`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L61), [`Canteen.ITA.ForeignShareExchange.SiftUnit`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L91), [`Canteen.ITA.ForeignShareExchange.siftGrind`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L114), [`Canteen.ITA.ForeignShareExchange.siftApplies`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L117), [`Canteen.ITA.ForeignShareExchange.rolls_nil`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L121), [`Canteen.ITA.ForeignShareExchange.boot_breaks`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L124), [`Canteen.ITA.ForeignShareExchange.grind_le`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L127), [`Canteen.ITA.ForeignShareExchange.cost_le`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L133), [`Canteen.ITA.ForeignShareExchange.explain`](../../Canteen/ITA/S85_1/ForeignShareExchange.lean#L136)
+
+### R318. Corporations becoming resident: immigration dividends and paid-up capital
+
+**Status:** proven · **Citation:** ITA 128.1(1)(a), (c.1)-(c.3), (1.1)-(3) · **Uses:** R86, R216, R317
+
+A corporation becoming resident in Canada has a year-end, is deemed to receive a dividend on shares of Canadian corporations equal to their value over paid-up capital (and the accrued gain on unprotected taxable Canadian property), looking through trusts and partnerships; each class's paid-up capital is brought down to, or on election up to, its share by value of the net cost of the corporation's property, an increase being a dividend to its holders, and later corrected for 84(3) dividends; and, when controlled by a non-resident parent, its paid-up capital is ground by the value of foreign affiliates it brings in, any excess being a Part XIII dividend to the parents. Proven: a negative adjustment, or any adjustment with the election, leaves the class at its share of net cost; and the affiliates' value is exactly split between the grind and the dividend.
+
+**Lean:** [`Canteen.ITA.CorporateImmigration.yearEnds`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L42), [`Canteen.ITA.CorporateImmigration.trustDisposes`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L45), [`Canteen.ITA.CorporateImmigration.CanadianShare`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L51), [`Canteen.ITA.CorporateImmigration.throughConduit`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L66), [`Canteen.ITA.CorporateImmigration.ShareClass`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L72), [`Canteen.ITA.CorporateImmigration.Immigrant`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L78), [`Canteen.ITA.CorporateImmigration.Correction`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L130), [`Canteen.ITA.CorporateImmigration.Pushdown`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L160), [`Canteen.ITA.CorporateImmigration.down_to_target`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L118), [`Canteen.ITA.CorporateImmigration.elected_target`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L124), [`Canteen.ITA.CorporateImmigration.grind_plus_dividend`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L185), [`Canteen.ITA.CorporateImmigration.grind_le_puc`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L191), [`Canteen.ITA.CorporateImmigration.explain`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L196)
 
 ### R70. A corporation's year, to taxable income and tax
 

@@ -316,6 +316,7 @@ import Canteen.ITA.S212_3.DumpingRules
 import Canteen.ITA.S18.StraddleLosses
 import Canteen.ITA.S18.PrepaidInterest
 import Canteen.ITA.S85_1.ForeignShareExchange
+import Canteen.ITA.S128_1.CorporateImmigration
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4462,6 +4463,24 @@ def blueprint : Blueprint where
             ``ForeignShareExchange.rolls_nil, ``ForeignShareExchange.boot_breaks,
             ``ForeignShareExchange.grind_le, ``ForeignShareExchange.cost_le, ``ForeignShareExchange.explain],
           uses := ["R184", "R316"] },
+        { id := "R318", kind := .law, title := "Corporations becoming resident: immigration dividends and paid-up capital", citation := "ITA 128.1(1)(a), (c.1)-(c.3), (1.1)-(3)"
+          statement := "A corporation becoming resident in Canada has a year-end, is deemed to receive a dividend on shares of " ++
+            "Canadian corporations equal to their value over paid-up capital (and the accrued gain on unprotected " ++
+            "taxable Canadian property), looking through trusts and partnerships; each class's paid-up capital is " ++
+            "brought down to, or on election up to, its share by value of the net cost of the corporation's property, " ++
+            "an increase being a dividend to its holders, and later corrected for 84(3) dividends; and, when " ++
+            "controlled by a non-resident parent, its paid-up capital is ground by the value of foreign affiliates it " ++
+            "brings in, any excess being a Part XIII dividend to the parents. Proven: a negative adjustment, or any " ++
+            "adjustment with the election, leaves the class at its share of net cost; and the affiliates' value is " ++
+            "exactly split between the grind and the dividend."
+          lean := [``CorporateImmigration.yearEnds, ``CorporateImmigration.trustDisposes,
+            ``CorporateImmigration.CanadianShare, ``CorporateImmigration.throughConduit,
+            ``CorporateImmigration.ShareClass, ``CorporateImmigration.Immigrant,
+            ``CorporateImmigration.Correction, ``CorporateImmigration.Pushdown,
+            ``CorporateImmigration.down_to_target, ``CorporateImmigration.elected_target,
+            ``CorporateImmigration.grind_plus_dividend, ``CorporateImmigration.grind_le_puc,
+            ``CorporateImmigration.explain],
+          uses := ["R86", "R216", "R317"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
