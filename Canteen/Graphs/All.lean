@@ -324,6 +324,7 @@ import Canteen.ITA.S66.ExplorationRules
 import Canteen.ITA.S142_7.ForeignBankBranch
 import Canteen.ITA.S211_6.EnvironmentalTrust
 import Canteen.ITA.S27_1.EmissionsAllowances
+import Canteen.ITA.S138.InsuranceTransfers
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -763,6 +764,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S142_7.ForeignBankBranch, "142.7 branch conversion"),
    (`Canteen.ITA.S211_6.EnvironmentalTrust, "211.6 environmental trusts"),
    (`Canteen.ITA.S27_1.EmissionsAllowances, "27.1 emissions allowances"),
+   (`Canteen.ITA.S138.InsuranceTransfers, "138(11.5) insurance transfers"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

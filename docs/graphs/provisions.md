@@ -352,8 +352,9 @@ flowchart BT
   v343["142.7 branch conversion"]:::prov
   v344["211.6 environmental trusts"]:::prov
   v345["27.1 emissions allowances"]:::prov
-  v346["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v347["50(2) bad personal-use debts"]:::prov
+  v346["138(11.5) insurance transfers"]:::prov
+  v347["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v348["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -488,13 +489,14 @@ flowchart BT
   v209 --> v333
   v26 --> v343
   v116 --> v343
-  v19 --> v346
-  v20 --> v346
-  v32 --> v346
-  v80 --> v346
-  v71 --> v346
-  v81 --> v346
-  v73 --> v346
-  v35 --> v346
+  v26 --> v346
+  v19 --> v347
+  v20 --> v347
+  v32 --> v347
+  v80 --> v347
+  v71 --> v347
+  v81 --> v347
+  v73 --> v347
+  v35 --> v347
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

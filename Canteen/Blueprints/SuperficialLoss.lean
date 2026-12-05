@@ -337,6 +337,7 @@ import Canteen.ITA.S66.ExplorationRules
 import Canteen.ITA.S142_7.ForeignBankBranch
 import Canteen.ITA.S211_6.EnvironmentalTrust
 import Canteen.ITA.S27_1.EmissionsAllowances
+import Canteen.ITA.S138.InsuranceTransfers
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4825,6 +4826,29 @@ def blueprint : Blueprint where
             ``EmissionsAllowances.Obligation.reversal, ``EmissionsAllowances.deduction_le_cap,
             ``EmissionsAllowances.unsettled_reverses, ``EmissionsAllowances.explain],
           uses := ["R109", "R337"] },
+        { id := "R339", kind := .law, title := "Insurers' property and business transfers", citation := "ITA 138(11.1), (11.3) to (11.94)"
+          statement := "Insurers' properties are identical only within the same kind of designated insurance property; property " ++
+            "moving into or out of designated insurance property is disposed of at value at the start of the year, " ++
+            "losses on non-debt property waiting for an actual disposition; an insurer transferring a Canadian " ++
+            "insurance business to a qualified related corporation by timely joint election rolls it over at cost " ++
+            "amount (or under 85(1) where the non-share consideration, counting assumed obligations at their " ++
+            "reserves, exceeds that), its share costs allocated, the transferee's paid-up capital ground and " ++
+            "contributed surplus restricted, depreciable property keeping its capital cost, and reserves passing to " ++
+            "the transferee; a non-resident starting a Canadian business takes its maximum reserves into income and " ++
+            "steps up its property; a business sale has a deemed year-end; and a foreclosing insurer takes the " ++
+            "property at value, realizes on the claim and claims no reserve. Proven: the rollover is at cost and a " ++
+            "preferred class never costs more than its value."
+          lean := [``InsuranceTransfers.identical, ``InsuranceTransfers.Change, ``InsuranceTransfers.change,
+            ``InsuranceTransfers.Transfer, ``InsuranceTransfers.Transfer.timely,
+            ``InsuranceTransfers.Transfer.applies, ``InsuranceTransfers.Transfer.boot,
+            ``InsuranceTransfers.Transfer.uses85, ``InsuranceTransfers.Transfer.proceeds,
+            ``InsuranceTransfers.preferredCost, ``InsuranceTransfers.commonCost,
+            ``InsuranceTransfers.pucGrind, ``InsuranceTransfers.pucAddBack, ``InsuranceTransfers.depreciable,
+            ``InsuranceTransfers.contributedSurplus, ``InsuranceTransfers.atCost,
+            ``InsuranceTransfers.preferredCost_le, ``InsuranceTransfers.transfereeInclusion,
+            ``InsuranceTransfers.start, ``InsuranceTransfers.sale, ``InsuranceTransfers.foreclose,
+            ``InsuranceTransfers.reserveAllowed, ``InsuranceTransfers.explain],
+          uses := ["R17", "R252", "R253", "R338"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
