@@ -326,6 +326,7 @@ import Canteen.ITA.S127_491.ElectricityRules
 import Canteen.ITA.S127_45.TechnologyRules
 import Canteen.ITA.S127_44.CcusRules
 import Canteen.ITA.S127_49.ManufacturingRules
+import Canteen.ITA.S91.FapiTiming
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4633,6 +4634,23 @@ def blueprint : Blueprint where
             ``ManufacturingRules.partnershipAmount, ``ManufacturingRules.partnership_le,
             ``ManufacturingRules.formerMemberLimit, ``ManufacturingRules.explain],
           uses := ["R204", "R326"] },
+        { id := "R328", kind := .law, title := "FAPI stub periods, blocked currency, foreign tax credit generators and carried-over cost adjustments", citation := "ITA 91(1.1)-(1.4), (2), (3), (4.1)-(4.7), (6), (7)"
+          statement := "A foreign affiliate's year ends just before an acquisition of control (where 95(2)(f.1) excludes its " ++
+            "accrued FAPI from the acquirer) or a change in the taxpayer's aggregate participating percentage not " ++
+            "matched by related Canadian taxpayers, or on an elected disposition by the taxpayer or a controlled " ++
+            "affiliate, if a FAPI inclusion would arise; a reserve may be allowed for blocked currency and is added " ++
+            "back the next year; foreign accrual tax is denied where any specified owner is treated abroad as owning " ++
+            "less of a pertinent entity or a lesser partnership share, or its shares pay deductible dividends, except " ++
+            "for differences only of entity classification or partnership income computation; and section 92 " ++
+            "adjustments carry over to non-arm's-length and partnership transferees for 91(5). Proven: no inclusion " ++
+            "means no stub period, the reserve never exceeds the inclusion, and without a mismatch the foreign " ++
+            "accrual tax stands."
+          lean := [``FapiTiming.Event, ``FapiTiming.stubPeriod, ``FapiTiming.needs_inclusion,
+            ``FapiTiming.Years, ``FapiTiming.years, ``FapiTiming.aggregatePercentage, ``FapiTiming.connected,
+            ``FapiTiming.reserve, ``FapiTiming.netInclusion, ``FapiTiming.reserve_le, ``FapiTiming.Holding,
+            ``FapiTiming.foreignAccrualTax, ``FapiTiming.no_mismatch, ``FapiTiming.inherited,
+            ``FapiTiming.fromPartnership, ``FapiTiming.explain],
+          uses := ["R173", "R327"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

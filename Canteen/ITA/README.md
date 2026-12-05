@@ -324,6 +324,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S127_45/TechnologyRules.lean`: 127.45(1.1), (3), (5.1), (5.2), (7) to (9) and (14) to (20): clean technology credit leaseholds, filing, non-compliance, failures, timing and partnership recapture
 - `S127_44/CcusRules.lean`: 127.44(3) to (11) and (13) to (17): CCUS development and refurbishment credits, qualified expenditures, revised plans and storage jurisdictions
 - `S127_49/ManufacturingRules.lean`: 127.49(2.1) to (8) and (13) to (19): clean technology manufacturing credit certification, output valuation, cost, transfers and partnerships
+- `S91/FapiTiming.lean`: 91(1.1) to (1.4), (2), (3), (4.1) to (4.7), (6) and (7): FAPI stub periods, blocked currency reserves, foreign tax credit generators and carried-over adjustments
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

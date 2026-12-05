@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 367 statements:** 348 proven, 16 encoded, 3 not formalized.
+**Status of the 368 statements:** 349 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -367,16 +367,17 @@ graph TD
   n354["R325 · Clean technology credit: leaseholds, filing, non-compliance, failures, timing and partnership recapture"]:::proven
   n355["R326 · CCUS credit: development and refurbishment credits, qualified expenditures, storage jurisdictions"]:::proven
   n356["R327 · Clean technology manufacturing credit: critical mineral certification, cost, transfers and partnerships"]:::proven
-  n357["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n358["R87 · The student loan interest credit"]:::proven
-  n359["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n360["R35 · An individual's year, to taxable income and tax"]:::proven
-  n361["R48 · The minimum tax"]:::proven
-  n362["R11 · The principal residence exemption"]:::proven
-  n363["R2 · Cost of the substituted property"]:::proven
-  n364["N1 · Inputs decided by other provisions"]:::notFormalized
-  n365["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n366["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n357["R328 · FAPI stub periods, blocked currency, foreign tax credit generators and carried-over cost adjustments"]:::proven
+  n358["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n359["R87 · The student loan interest credit"]:::proven
+  n360["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n361["R35 · An individual's year, to taxable income and tax"]:::proven
+  n362["R48 · The minimum tax"]:::proven
+  n363["R11 · The principal residence exemption"]:::proven
+  n364["R2 · Cost of the substituted property"]:::proven
+  n365["N1 · Inputs decided by other provisions"]:::notFormalized
+  n366["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n367["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -836,59 +837,61 @@ graph TD
   n354 --> n355
   n233 --> n356
   n355 --> n356
-  n44 --> n357
-  n45 --> n357
-  n57 --> n357
-  n60 --> n357
-  n77 --> n357
-  n78 --> n357
-  n80 --> n357
-  n101 --> n357
-  n102 --> n357
-  n103 --> n357
-  n44 --> n360
-  n45 --> n360
-  n53 --> n360
-  n55 --> n360
-  n56 --> n360
-  n58 --> n360
-  n73 --> n360
-  n74 --> n360
-  n75 --> n360
-  n76 --> n360
-  n81 --> n360
-  n82 --> n360
-  n83 --> n360
-  n84 --> n360
-  n85 --> n360
-  n87 --> n360
-  n88 --> n360
-  n89 --> n360
-  n90 --> n360
-  n91 --> n360
-  n92 --> n360
-  n93 --> n360
-  n94 --> n360
-  n97 --> n360
-  n100 --> n360
-  n358 --> n360
-  n359 --> n360
+  n202 --> n357
+  n356 --> n357
+  n44 --> n358
+  n45 --> n358
+  n57 --> n358
+  n60 --> n358
+  n77 --> n358
+  n78 --> n358
+  n80 --> n358
+  n101 --> n358
+  n102 --> n358
+  n103 --> n358
+  n44 --> n361
+  n45 --> n361
+  n53 --> n361
+  n55 --> n361
+  n56 --> n361
+  n58 --> n361
+  n73 --> n361
+  n74 --> n361
+  n75 --> n361
+  n76 --> n361
+  n81 --> n361
+  n82 --> n361
+  n83 --> n361
+  n84 --> n361
+  n85 --> n361
+  n87 --> n361
+  n88 --> n361
+  n89 --> n361
+  n90 --> n361
+  n91 --> n361
+  n92 --> n361
+  n93 --> n361
+  n94 --> n361
+  n97 --> n361
+  n100 --> n361
+  n359 --> n361
   n360 --> n361
-  n44 --> n362
-  n50 --> n362
-  n11 --> n363
-  n1 --> n364
-  n5 --> n364
-  n6 --> n364
-  n8 --> n364
-  n37 --> n364
-  n363 --> n364
-  n38 --> n364
-  n30 --> n365
-  n32 --> n366
-  n34 --> n366
-  n39 --> n366
-  n42 --> n366
+  n361 --> n362
+  n44 --> n363
+  n50 --> n363
+  n11 --> n364
+  n1 --> n365
+  n5 --> n365
+  n6 --> n365
+  n8 --> n365
+  n37 --> n365
+  n364 --> n365
+  n38 --> n365
+  n30 --> n366
+  n32 --> n367
+  n34 --> n367
+  n39 --> n367
+  n42 --> n367
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1262,16 +1265,17 @@ graph TD
   n354["R325"]:::proven
   n355["R326"]:::proven
   n356["R327"]:::proven
-  n357["R70"]:::proven
-  n358["R87"]:::proven
-  n359["R94"]:::proven
-  n360["R35"]:::proven
-  n361["R48"]:::proven
-  n362["R11"]:::proven
-  n363["R2"]:::proven
-  n364["N1"]:::notFormalized
-  n365["N2"]:::notFormalized
-  n366["N4"]:::notFormalized
+  n357["R328"]:::proven
+  n358["R70"]:::proven
+  n359["R87"]:::proven
+  n360["R94"]:::proven
+  n361["R35"]:::proven
+  n362["R48"]:::proven
+  n363["R11"]:::proven
+  n364["R2"]:::proven
+  n365["N1"]:::notFormalized
+  n366["N2"]:::notFormalized
+  n367["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1811,68 +1815,70 @@ graph TD
   n354 -.-> n355
   n233 -.-> n356
   n355 -.-> n356
-  n44 --> n357
-  n57 --> n357
-  n45 --> n357
-  n101 --> n357
-  n102 --> n357
-  n103 --> n357
-  n78 --> n357
-  n77 --> n357
-  n80 --> n357
-  n60 -.-> n357
-  n93 --> n360
-  n55 --> n360
-  n94 --> n360
-  n81 --> n360
-  n91 --> n360
-  n84 --> n360
-  n58 --> n360
-  n87 --> n360
-  n97 --> n360
-  n359 --> n360
-  n44 --> n360
-  n73 --> n360
-  n56 --> n360
-  n100 --> n360
-  n92 --> n360
-  n85 --> n360
-  n53 --> n360
-  n45 --> n360
-  n89 --> n360
-  n90 --> n360
-  n358 --> n360
-  n82 --> n360
-  n74 --> n360
-  n83 --> n360
-  n76 --> n360
-  n75 --> n360
-  n88 -.-> n360
+  n202 -.-> n357
+  n356 -.-> n357
+  n44 --> n358
+  n57 --> n358
+  n45 --> n358
+  n101 --> n358
+  n102 --> n358
+  n103 --> n358
+  n78 --> n358
+  n77 --> n358
+  n80 --> n358
+  n60 -.-> n358
+  n93 --> n361
   n55 --> n361
-  n360 --> n361
+  n94 --> n361
   n81 --> n361
   n91 --> n361
   n84 --> n361
   n58 --> n361
   n87 --> n361
+  n97 --> n361
+  n360 --> n361
+  n44 --> n361
   n73 --> n361
-  n45 --> n361
+  n56 --> n361
   n100 --> n361
-  n44 -.-> n362
-  n50 -.-> n362
-  n11 -.-> n363
-  n1 -.-> n364
-  n5 -.-> n364
-  n6 -.-> n364
-  n8 -.-> n364
-  n37 -.-> n364
-  n363 -.-> n364
-  n38 -.-> n364
-  n30 -.-> n365
-  n32 -.-> n366
-  n34 -.-> n366
-  n39 -.-> n366
-  n42 -.-> n366
+  n92 --> n361
+  n85 --> n361
+  n53 --> n361
+  n45 --> n361
+  n89 --> n361
+  n90 --> n361
+  n359 --> n361
+  n82 --> n361
+  n74 --> n361
+  n83 --> n361
+  n76 --> n361
+  n75 --> n361
+  n88 -.-> n361
+  n55 --> n362
+  n361 --> n362
+  n81 --> n362
+  n91 --> n362
+  n84 --> n362
+  n58 --> n362
+  n87 --> n362
+  n73 --> n362
+  n45 --> n362
+  n100 --> n362
+  n44 -.-> n363
+  n50 -.-> n363
+  n11 -.-> n364
+  n1 -.-> n365
+  n5 -.-> n365
+  n6 -.-> n365
+  n8 -.-> n365
+  n37 -.-> n365
+  n364 -.-> n365
+  n38 -.-> n365
+  n30 -.-> n366
+  n32 -.-> n367
+  n34 -.-> n367
+  n39 -.-> n367
+  n42 -.-> n367
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4747,6 +4753,14 @@ The cumulative CCUS development credit is the specified percentage of qualified 
 The clean technology manufacturing credit on critical mineral extraction property is nil without an independent certification that it serves a particular site under a plan primarily targeting qualifying materials by the value of expected outputs, valued by the elected fair market value or safe harbour price method; the form is due within a year of the filing-due date (or by 2026); capital cost excludes other credited amounts and section 21 interest and is net of assistance; there is no recapture on a related transfer for a CTM use; and a partnership's members add their shares of the lesser of the credit included and the credit percentage of proceeds or value. Proven: the capital cost never exceeds cost and the partnership amount never exceeds the credit included.
 
 **Lean:** [`Canteen.ITA.ManufacturingRules.Method`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L35), [`Canteen.ITA.ManufacturingRules.Output`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L38), [`Canteen.ITA.ManufacturingRules.qualifyingValue`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L51), [`Canteen.ITA.ManufacturingRules.totalValue`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L52), [`Canteen.ITA.ManufacturingRules.primarilyTargets`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L54), [`Canteen.ITA.ManufacturingRules.miningCredit`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L57), [`Canteen.ITA.ManufacturingRules.formTimely`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L63), [`Canteen.ITA.ManufacturingRules.acquiredAt`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L65), [`Canteen.ITA.ManufacturingRules.capitalCost`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L67), [`Canteen.ITA.ManufacturingRules.cost_le`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L73), [`Canteen.ITA.ManufacturingRules.laterCost`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L78), [`Canteen.ITA.ManufacturingRules.memberShare`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L82), [`Canteen.ITA.ManufacturingRules.recaptureApplies`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L85), [`Canteen.ITA.ManufacturingRules.partnershipAmount`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L88), [`Canteen.ITA.ManufacturingRules.partnership_le`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L93), [`Canteen.ITA.ManufacturingRules.formerMemberLimit`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L99), [`Canteen.ITA.ManufacturingRules.explain`](../../Canteen/ITA/S127_49/ManufacturingRules.lean#L101)
+
+### R328. FAPI stub periods, blocked currency, foreign tax credit generators and carried-over cost adjustments
+
+**Status:** proven · **Citation:** ITA 91(1.1)-(1.4), (2), (3), (4.1)-(4.7), (6), (7) · **Uses:** R173, R327
+
+A foreign affiliate's year ends just before an acquisition of control (where 95(2)(f.1) excludes its accrued FAPI from the acquirer) or a change in the taxpayer's aggregate participating percentage not matched by related Canadian taxpayers, or on an elected disposition by the taxpayer or a controlled affiliate, if a FAPI inclusion would arise; a reserve may be allowed for blocked currency and is added back the next year; foreign accrual tax is denied where any specified owner is treated abroad as owning less of a pertinent entity or a lesser partnership share, or its shares pay deductible dividends, except for differences only of entity classification or partnership income computation; and section 92 adjustments carry over to non-arm's-length and partnership transferees for 91(5). Proven: no inclusion means no stub period, the reserve never exceeds the inclusion, and without a mismatch the foreign accrual tax stands.
+
+**Lean:** [`Canteen.ITA.FapiTiming.Event`](../../Canteen/ITA/S91/FapiTiming.lean#L45), [`Canteen.ITA.FapiTiming.stubPeriod`](../../Canteen/ITA/S91/FapiTiming.lean#L56), [`Canteen.ITA.FapiTiming.needs_inclusion`](../../Canteen/ITA/S91/FapiTiming.lean#L64), [`Canteen.ITA.FapiTiming.Years`](../../Canteen/ITA/S91/FapiTiming.lean#L66), [`Canteen.ITA.FapiTiming.years`](../../Canteen/ITA/S91/FapiTiming.lean#L71), [`Canteen.ITA.FapiTiming.aggregatePercentage`](../../Canteen/ITA/S91/FapiTiming.lean#L74), [`Canteen.ITA.FapiTiming.connected`](../../Canteen/ITA/S91/FapiTiming.lean#L78), [`Canteen.ITA.FapiTiming.reserve`](../../Canteen/ITA/S91/FapiTiming.lean#L84), [`Canteen.ITA.FapiTiming.netInclusion`](../../Canteen/ITA/S91/FapiTiming.lean#L87), [`Canteen.ITA.FapiTiming.reserve_le`](../../Canteen/ITA/S91/FapiTiming.lean#L90), [`Canteen.ITA.FapiTiming.Holding`](../../Canteen/ITA/S91/FapiTiming.lean#L94), [`Canteen.ITA.FapiTiming.foreignAccrualTax`](../../Canteen/ITA/S91/FapiTiming.lean#L112), [`Canteen.ITA.FapiTiming.no_mismatch`](../../Canteen/ITA/S91/FapiTiming.lean#L115), [`Canteen.ITA.FapiTiming.inherited`](../../Canteen/ITA/S91/FapiTiming.lean#L120), [`Canteen.ITA.FapiTiming.fromPartnership`](../../Canteen/ITA/S91/FapiTiming.lean#L124), [`Canteen.ITA.FapiTiming.explain`](../../Canteen/ITA/S91/FapiTiming.lean#L127)
 
 ### R70. A corporation's year, to taxable income and tax
 
