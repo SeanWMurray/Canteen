@@ -345,8 +345,9 @@ flowchart BT
   v336["90(2) affiliate dividends"]:::prov
   v337["126(4.2) short holdings"]:::prov
   v338["10.1 derivatives election"]:::prov
-  v339["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v340["50(2) bad personal-use debts"]:::prov
+  v339["212(19) dealers tax"]:::prov
+  v340["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v341["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -479,13 +480,13 @@ flowchart BT
   v208 --> v330
   v210 --> v331
   v209 --> v333
-  v19 --> v339
-  v20 --> v339
-  v32 --> v339
-  v80 --> v339
-  v71 --> v339
-  v81 --> v339
-  v73 --> v339
-  v35 --> v339
+  v19 --> v340
+  v20 --> v340
+  v32 --> v340
+  v80 --> v340
+  v71 --> v340
+  v81 --> v340
+  v73 --> v340
+  v35 --> v340
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

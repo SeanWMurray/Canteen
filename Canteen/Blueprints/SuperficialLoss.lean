@@ -330,6 +330,7 @@ import Canteen.ITA.S91.FapiTiming
 import Canteen.ITA.S90.AffiliateDistributions
 import Canteen.ITA.S126.ForeignTaxRestrictions
 import Canteen.ITA.S10_1.DerivativesMarkToMarket
+import Canteen.ITA.S212.WithholdingRest
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4701,6 +4702,21 @@ def blueprint : Blueprint where
             ``DerivativesMarkToMarket.transition_total, ``DerivativesMarkToMarket.marks_add,
             ``DerivativesMarkToMarket.methodAllowed, ``DerivativesMarkToMarket.explain],
           uses := ["R148", "R241", "R330"] },
+        { id := "R332", kind := .law, title := "Part XIII: foreign share lending, films, actors' corporations, the dealers' tax and coupon stripping", citation := "ITA 212(2.1), (5), (5.2), (5.3), (19)-(23)"
+          statement := "Compensation payments on loans of foreign shares that are fully collateralized or at arm's length bear " ++
+            "no dividend withholding; film and television rights used in Canada bear 25%; an actor's corporation's " ++
+            "payment to the actor is taxed only on its excess; the Minister may reduce withholding for hardship; a " ++
+            "registered securities dealer pays a daily tax of 25% of the prescribed rate on non-residents' cash under " ++
+            "designated government-securities lending arrangements beyond its offsets and capital cushion; and " ++
+            "interest stripped to a lower-taxed coupon holder from a debt to a non-arm's-length non-resident is " ++
+            "partly deemed paid to the creditor. Proven: a fully covered day bears no tax, and the deemed interest " ++
+            "restores the creditor-level tax."
+          lean := [``WithholdingRest.dividendExempt, ``WithholdingRest.filmTax,
+            ``WithholdingRest.actorTaxable, ``WithholdingRest.withholding, ``WithholdingRest.designated,
+            ``WithholdingRest.Day, ``WithholdingRest.monthTax, ``WithholdingRest.covered_no_tax,
+            ``WithholdingRest.publiclyOffered, ``WithholdingRest.strippedInterest, ``WithholdingRest.restores,
+            ``WithholdingRest.explain],
+          uses := ["R82", "R331"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
