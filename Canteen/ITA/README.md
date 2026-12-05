@@ -336,6 +336,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S211_6/EnvironmentalTrust.lean`: 211.6 (Part XII.4), 107.3, 127.41, 12(1)(z.1), (z.2) and 20(1)(ss), (tt): qualifying environmental trusts, their tax, their beneficiaries and the refundable credit
 - `S27_1/EmissionsAllowances.lean`: 27.1: emissions allowances (cost valuation, averaging, the obligation deduction cap and reversal, loss restriction events)
 - `S138/InsuranceTransfers.lean`: 138(11.1) and (11.3) to (11.94): insurers' identical property, changes of designation, business transfers to qualified related corporations, start-ups, sales and foreclosures
+- `S138/MultinationalInsurers.lean`: 138(1), (2) to (2.6), (4.01), (4.4) to (5.1), (8), (10) and (15): insurance business, the Canadian computation of multinational and non-resident insurers, designated foreign insurance businesses, capitalized carrying costs and interest
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

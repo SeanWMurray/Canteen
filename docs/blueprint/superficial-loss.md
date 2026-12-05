@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 379 statements:** 360 proven, 16 encoded, 3 not formalized.
+**Status of the 380 statements:** 361 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -379,16 +379,17 @@ graph TD
   n366["R337 · Qualifying environmental trusts"]:::proven
   n367["R338 · Emissions allowances and emissions obligations"]:::proven
   n368["R339 · Insurers' property and business transfers"]:::proven
-  n369["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n370["R87 · The student loan interest credit"]:::proven
-  n371["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n372["R35 · An individual's year, to taxable income and tax"]:::proven
-  n373["R48 · The minimum tax"]:::proven
-  n374["R11 · The principal residence exemption"]:::proven
-  n375["R2 · Cost of the substituted property"]:::proven
-  n376["N1 · Inputs decided by other provisions"]:::notFormalized
-  n377["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n378["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n369["R340 · Insurers carrying on business in and outside Canada"]:::proven
+  n370["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n371["R87 · The student loan interest credit"]:::proven
+  n372["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n373["R35 · An individual's year, to taxable income and tax"]:::proven
+  n374["R48 · The minimum tax"]:::proven
+  n375["R11 · The principal residence exemption"]:::proven
+  n376["R2 · Cost of the substituted property"]:::proven
+  n377["N1 · Inputs decided by other provisions"]:::notFormalized
+  n378["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n379["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -879,59 +880,61 @@ graph TD
   n281 --> n368
   n282 --> n368
   n367 --> n368
-  n44 --> n369
-  n45 --> n369
-  n57 --> n369
-  n60 --> n369
-  n77 --> n369
-  n78 --> n369
-  n80 --> n369
-  n101 --> n369
-  n102 --> n369
-  n103 --> n369
-  n44 --> n372
-  n45 --> n372
-  n53 --> n372
-  n55 --> n372
-  n56 --> n372
-  n58 --> n372
-  n73 --> n372
-  n74 --> n372
-  n75 --> n372
-  n76 --> n372
-  n81 --> n372
-  n82 --> n372
-  n83 --> n372
-  n84 --> n372
-  n85 --> n372
-  n87 --> n372
-  n88 --> n372
-  n89 --> n372
-  n90 --> n372
-  n91 --> n372
-  n92 --> n372
-  n93 --> n372
-  n94 --> n372
-  n97 --> n372
-  n100 --> n372
-  n370 --> n372
-  n371 --> n372
+  n281 --> n369
+  n368 --> n369
+  n44 --> n370
+  n45 --> n370
+  n57 --> n370
+  n60 --> n370
+  n77 --> n370
+  n78 --> n370
+  n80 --> n370
+  n101 --> n370
+  n102 --> n370
+  n103 --> n370
+  n44 --> n373
+  n45 --> n373
+  n53 --> n373
+  n55 --> n373
+  n56 --> n373
+  n58 --> n373
+  n73 --> n373
+  n74 --> n373
+  n75 --> n373
+  n76 --> n373
+  n81 --> n373
+  n82 --> n373
+  n83 --> n373
+  n84 --> n373
+  n85 --> n373
+  n87 --> n373
+  n88 --> n373
+  n89 --> n373
+  n90 --> n373
+  n91 --> n373
+  n92 --> n373
+  n93 --> n373
+  n94 --> n373
+  n97 --> n373
+  n100 --> n373
+  n371 --> n373
   n372 --> n373
-  n44 --> n374
-  n50 --> n374
-  n11 --> n375
-  n1 --> n376
-  n5 --> n376
-  n6 --> n376
-  n8 --> n376
-  n37 --> n376
-  n375 --> n376
-  n38 --> n376
-  n30 --> n377
-  n32 --> n378
-  n34 --> n378
-  n39 --> n378
-  n42 --> n378
+  n373 --> n374
+  n44 --> n375
+  n50 --> n375
+  n11 --> n376
+  n1 --> n377
+  n5 --> n377
+  n6 --> n377
+  n8 --> n377
+  n37 --> n377
+  n376 --> n377
+  n38 --> n377
+  n30 --> n378
+  n32 --> n379
+  n34 --> n379
+  n39 --> n379
+  n42 --> n379
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1317,16 +1320,17 @@ graph TD
   n366["R337"]:::proven
   n367["R338"]:::proven
   n368["R339"]:::proven
-  n369["R70"]:::proven
-  n370["R87"]:::proven
-  n371["R94"]:::proven
-  n372["R35"]:::proven
-  n373["R48"]:::proven
-  n374["R11"]:::proven
-  n375["R2"]:::proven
-  n376["N1"]:::notFormalized
-  n377["N2"]:::notFormalized
-  n378["N4"]:::notFormalized
+  n369["R340"]:::proven
+  n370["R70"]:::proven
+  n371["R87"]:::proven
+  n372["R94"]:::proven
+  n373["R35"]:::proven
+  n374["R48"]:::proven
+  n375["R11"]:::proven
+  n376["R2"]:::proven
+  n377["N1"]:::notFormalized
+  n378["N2"]:::notFormalized
+  n379["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1897,68 +1901,70 @@ graph TD
   n281 -.-> n368
   n282 -.-> n368
   n367 -.-> n368
-  n44 --> n369
-  n57 --> n369
-  n45 --> n369
-  n101 --> n369
-  n102 --> n369
-  n103 --> n369
-  n78 --> n369
-  n77 --> n369
-  n80 --> n369
-  n60 -.-> n369
-  n93 --> n372
-  n55 --> n372
-  n94 --> n372
-  n81 --> n372
-  n91 --> n372
-  n84 --> n372
-  n58 --> n372
-  n87 --> n372
-  n97 --> n372
-  n371 --> n372
-  n44 --> n372
-  n73 --> n372
-  n56 --> n372
-  n100 --> n372
-  n92 --> n372
-  n85 --> n372
-  n53 --> n372
-  n45 --> n372
-  n89 --> n372
-  n90 --> n372
-  n370 --> n372
-  n82 --> n372
-  n74 --> n372
-  n83 --> n372
-  n76 --> n372
-  n75 --> n372
-  n88 -.-> n372
+  n281 -.-> n369
+  n368 -.-> n369
+  n44 --> n370
+  n57 --> n370
+  n45 --> n370
+  n101 --> n370
+  n102 --> n370
+  n103 --> n370
+  n78 --> n370
+  n77 --> n370
+  n80 --> n370
+  n60 -.-> n370
+  n93 --> n373
   n55 --> n373
-  n372 --> n373
+  n94 --> n373
   n81 --> n373
   n91 --> n373
   n84 --> n373
   n58 --> n373
   n87 --> n373
+  n97 --> n373
+  n372 --> n373
+  n44 --> n373
   n73 --> n373
-  n45 --> n373
+  n56 --> n373
   n100 --> n373
-  n44 -.-> n374
-  n50 -.-> n374
-  n11 -.-> n375
-  n1 -.-> n376
-  n5 -.-> n376
-  n6 -.-> n376
-  n8 -.-> n376
-  n37 -.-> n376
-  n375 -.-> n376
-  n38 -.-> n376
-  n30 -.-> n377
-  n32 -.-> n378
-  n34 -.-> n378
-  n39 -.-> n378
-  n42 -.-> n378
+  n92 --> n373
+  n85 --> n373
+  n53 --> n373
+  n45 --> n373
+  n89 --> n373
+  n90 --> n373
+  n371 --> n373
+  n82 --> n373
+  n74 --> n373
+  n83 --> n373
+  n76 --> n373
+  n75 --> n373
+  n88 -.-> n373
+  n55 --> n374
+  n373 --> n374
+  n81 --> n374
+  n91 --> n374
+  n84 --> n374
+  n58 --> n374
+  n87 --> n374
+  n73 --> n374
+  n45 --> n374
+  n100 --> n374
+  n44 -.-> n375
+  n50 -.-> n375
+  n11 -.-> n376
+  n1 -.-> n377
+  n5 -.-> n377
+  n6 -.-> n377
+  n8 -.-> n377
+  n37 -.-> n377
+  n376 -.-> n377
+  n38 -.-> n377
+  n30 -.-> n378
+  n32 -.-> n379
+  n34 -.-> n379
+  n39 -.-> n379
+  n42 -.-> n379
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4929,6 +4935,14 @@ Emissions allowances held in a business are valued at cost, identical allowances
 Insurers' properties are identical only within the same kind of designated insurance property; property moving into or out of designated insurance property is disposed of at value at the start of the year, losses on non-debt property waiting for an actual disposition; an insurer transferring a Canadian insurance business to a qualified related corporation by timely joint election rolls it over at cost amount (or under 85(1) where the non-share consideration, counting assumed obligations at their reserves, exceeds that), its share costs allocated, the transferee's paid-up capital ground and contributed surplus restricted, depreciable property keeping its capital cost, and reserves passing to the transferee; a non-resident starting a Canadian business takes its maximum reserves into income and steps up its property; a business sale has a deemed year-end; and a foreclosing insurer takes the property at value, realizes on the claim and claims no reserve. Proven: the rollover is at cost and a preferred class never costs more than its value.
 
 **Lean:** [`Canteen.ITA.InsuranceTransfers.identical`](../../Canteen/ITA/S138/InsuranceTransfers.lean#L61), [`Canteen.ITA.InsuranceTransfers.Change`](../../Canteen/ITA/S138/InsuranceTransfers.lean#L66), [`Canteen.ITA.InsuranceTransfers.change`](../../Canteen/ITA/S138/InsuranceTransfers.lean#L87), [`Canteen.ITA.InsuranceTransfers.Transfer`](../../Canteen/ITA/S138/InsuranceTransfers.lean#L103), [`Canteen.ITA.InsuranceTransfers.Transfer.timely`](../../Canteen/ITA/S138/InsuranceTransfers.lean#L135), [`Canteen.ITA.InsuranceTransfers.Transfer.applies`](../../Canteen/ITA/S138/InsuranceTransfers.lean#L141), [`Canteen.ITA.InsuranceTransfers.Transfer.boot`](../../Canteen/ITA/S138/InsuranceTransfers.lean#L146), [`Canteen.ITA.InsuranceTransfers.Transfer.uses85`](../../Canteen/ITA/S138/InsuranceTransfers.lean#L149), [`Canteen.ITA.InsuranceTransfers.Transfer.proceeds`](../../Canteen/ITA/S138/InsuranceTransfers.lean#L159), [`Canteen.ITA.InsuranceTransfers.preferredCost`](../../Canteen/ITA/S138/InsuranceTransfers.lean#L166), [`Canteen.ITA.InsuranceTransfers.commonCost`](../../Canteen/ITA/S138/InsuranceTransfers.lean#L170), [`Canteen.ITA.InsuranceTransfers.pucGrind`](../../Canteen/ITA/S138/InsuranceTransfers.lean#L175), [`Canteen.ITA.InsuranceTransfers.pucAddBack`](../../Canteen/ITA/S138/InsuranceTransfers.lean#L183), [`Canteen.ITA.InsuranceTransfers.depreciable`](../../Canteen/ITA/S138/InsuranceTransfers.lean#L186), [`Canteen.ITA.InsuranceTransfers.contributedSurplus`](../../Canteen/ITA/S138/InsuranceTransfers.lean#L191), [`Canteen.ITA.InsuranceTransfers.atCost`](../../Canteen/ITA/S138/InsuranceTransfers.lean#L197), [`Canteen.ITA.InsuranceTransfers.preferredCost_le`](../../Canteen/ITA/S138/InsuranceTransfers.lean#L201), [`Canteen.ITA.InsuranceTransfers.transfereeInclusion`](../../Canteen/ITA/S138/InsuranceTransfers.lean#L209), [`Canteen.ITA.InsuranceTransfers.start`](../../Canteen/ITA/S138/InsuranceTransfers.lean#L225), [`Canteen.ITA.InsuranceTransfers.sale`](../../Canteen/ITA/S138/InsuranceTransfers.lean#L231), [`Canteen.ITA.InsuranceTransfers.foreclose`](../../Canteen/ITA/S138/InsuranceTransfers.lean#L244), [`Canteen.ITA.InsuranceTransfers.reserveAllowed`](../../Canteen/ITA/S138/InsuranceTransfers.lean#L249), [`Canteen.ITA.InsuranceTransfers.explain`](../../Canteen/ITA/S138/InsuranceTransfers.lean#L251)
+
+### R340. Insurers carrying on business in and outside Canada
+
+**Status:** proven · **Citation:** ITA 138(1), (2)-(2.6), (4.01), (4.4)-(4.6), (5), (5.1), (8), (10), (15); 138(12) designated foreign insurance business · **Uses:** R252, R339
+
+Anyone undertaking insurance risks carries on an insurance business; a multinational Canadian life insurer or a non-resident insurer counts only its Canadian business and the revenue and gains of designated insurance property; a foreign business not more than 90% arm's length foreign risk is designated, bringing its specified Canadian risks (including those deemed by 95(2)(a.21) or an avoidance purpose, and ceding income) into the Canadian business and its affiliates' arrangements into non-active income; carrying costs of idle land and construction are capitalized, also through affiliates; interest is deductible only for designated property and policy deposits; and foreign tax on a life insurer's insurance business gets no relief. Proven: undesignated property changes nothing in the Canadian computation, and the interest allowed never exceeds the interest paid.
+
+**Lean:** [`Canteen.ITA.MultinationalInsurers.insuranceBusiness`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L53), [`Canteen.ITA.MultinationalInsurers.Insurer.split`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L66), [`Canteen.ITA.MultinationalInsurers.investmentRevenue`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L79), [`Canteen.ITA.MultinationalInsurers.gains`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L82), [`Canteen.ITA.MultinationalInsurers.markToMarketRules`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L86), [`Canteen.ITA.MultinationalInsurers.undesignated_ignored`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L89), [`Canteen.ITA.MultinationalInsurers.designatedForeign`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L96), [`Canteen.ITA.MultinationalInsurers.InsuredRisk.specifiedCanadian`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L110), [`Canteen.ITA.MultinationalInsurers.treatment`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L122), [`Canteen.ITA.MultinationalInsurers.addedToCanada`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L140), [`Canteen.ITA.MultinationalInsurers.Period.included`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L170), [`Canteen.ITA.MultinationalInsurers.Period.addedTo`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L172), [`Canteen.ITA.MultinationalInsurers.completed`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L179), [`Canteen.ITA.MultinationalInsurers.interestDeductible`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L193), [`Canteen.ITA.MultinationalInsurers.premiumReserveAllowed`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L197), [`Canteen.ITA.MultinationalInsurers.foreignTaxRelief`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L200), [`Canteen.ITA.MultinationalInsurers.interest_le`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L203), [`Canteen.ITA.MultinationalInsurers.explain`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L214)
 
 ### R70. A corporation's year, to taxable income and tax
 

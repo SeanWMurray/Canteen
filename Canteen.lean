@@ -367,6 +367,7 @@ import Canteen.ITA.S142_7.ForeignBankBranch
 import Canteen.ITA.S211_6.EnvironmentalTrust
 import Canteen.ITA.S27_1.EmissionsAllowances
 import Canteen.ITA.S138.InsuranceTransfers
+import Canteen.ITA.S138.MultinationalInsurers
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -779,3 +780,4 @@ import Canteen.Tests.ForeignBankBranch
 import Canteen.Tests.EnvironmentalTrust
 import Canteen.Tests.EmissionsAllowances
 import Canteen.Tests.InsuranceTransfers
+import Canteen.Tests.MultinationalInsurers

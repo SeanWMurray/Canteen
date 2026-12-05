@@ -338,6 +338,7 @@ import Canteen.ITA.S142_7.ForeignBankBranch
 import Canteen.ITA.S211_6.EnvironmentalTrust
 import Canteen.ITA.S27_1.EmissionsAllowances
 import Canteen.ITA.S138.InsuranceTransfers
+import Canteen.ITA.S138.MultinationalInsurers
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4849,6 +4850,26 @@ def blueprint : Blueprint where
             ``InsuranceTransfers.start, ``InsuranceTransfers.sale, ``InsuranceTransfers.foreclose,
             ``InsuranceTransfers.reserveAllowed, ``InsuranceTransfers.explain],
           uses := ["R17", "R252", "R253", "R338"] },
+        { id := "R340", kind := .law, title := "Insurers carrying on business in and outside Canada", citation := "ITA 138(1), (2)-(2.6), (4.01), (4.4)-(4.6), (5), (5.1), (8), (10), (15); 138(12) designated foreign insurance business"
+          statement := "Anyone undertaking insurance risks carries on an insurance business; a multinational Canadian life " ++
+            "insurer or a non-resident insurer counts only its Canadian business and the revenue and gains of " ++
+            "designated insurance property; a foreign business not more than 90% arm's length foreign risk is " ++
+            "designated, bringing its specified Canadian risks (including those deemed by 95(2)(a.21) or an avoidance " ++
+            "purpose, and ceding income) into the Canadian business and its affiliates' arrangements into non-active " ++
+            "income; carrying costs of idle land and construction are capitalized, also through affiliates; interest " ++
+            "is deductible only for designated property and policy deposits; and foreign tax on a life insurer's " ++
+            "insurance business gets no relief. Proven: undesignated property changes nothing in the Canadian " ++
+            "computation, and the interest allowed never exceeds the interest paid."
+          lean := [``MultinationalInsurers.insuranceBusiness, ``MultinationalInsurers.Insurer.split,
+            ``MultinationalInsurers.investmentRevenue, ``MultinationalInsurers.gains,
+            ``MultinationalInsurers.markToMarketRules, ``MultinationalInsurers.undesignated_ignored,
+            ``MultinationalInsurers.designatedForeign, ``MultinationalInsurers.InsuredRisk.specifiedCanadian,
+            ``MultinationalInsurers.treatment, ``MultinationalInsurers.addedToCanada,
+            ``MultinationalInsurers.Period.included, ``MultinationalInsurers.Period.addedTo,
+            ``MultinationalInsurers.completed, ``MultinationalInsurers.interestDeductible,
+            ``MultinationalInsurers.premiumReserveAllowed, ``MultinationalInsurers.foreignTaxRelief,
+            ``MultinationalInsurers.interest_le, ``MultinationalInsurers.explain],
+          uses := ["R252", "R339"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
