@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 365 statements:** 346 proven, 16 encoded, 3 not formalized.
+**Status of the 366 statements:** 347 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -365,16 +365,17 @@ graph TD
   n352["R323 · Clean hydrogen credit: modelling, revised plans, capital cost, tolerance and recapture"]:::proven
   n353["R324 · Clean electricity credit: leaseholds, capital cost, compliance, related transfers and temporary failures"]:::proven
   n354["R325 · Clean technology credit: leaseholds, filing, non-compliance, failures, timing and partnership recapture"]:::proven
-  n355["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n356["R87 · The student loan interest credit"]:::proven
-  n357["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n358["R35 · An individual's year, to taxable income and tax"]:::proven
-  n359["R48 · The minimum tax"]:::proven
-  n360["R11 · The principal residence exemption"]:::proven
-  n361["R2 · Cost of the substituted property"]:::proven
-  n362["N1 · Inputs decided by other provisions"]:::notFormalized
-  n363["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n364["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n355["R326 · CCUS credit: development and refurbishment credits, qualified expenditures, storage jurisdictions"]:::proven
+  n356["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n357["R87 · The student loan interest credit"]:::proven
+  n358["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n359["R35 · An individual's year, to taxable income and tax"]:::proven
+  n360["R48 · The minimum tax"]:::proven
+  n361["R11 · The principal residence exemption"]:::proven
+  n362["R2 · Cost of the substituted property"]:::proven
+  n363["N1 · Inputs decided by other provisions"]:::notFormalized
+  n364["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n365["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -830,59 +831,61 @@ graph TD
   n352 --> n353
   n229 --> n354
   n353 --> n354
-  n44 --> n355
-  n45 --> n355
-  n57 --> n355
-  n60 --> n355
-  n77 --> n355
-  n78 --> n355
-  n80 --> n355
-  n101 --> n355
-  n102 --> n355
-  n103 --> n355
-  n44 --> n358
-  n45 --> n358
-  n53 --> n358
-  n55 --> n358
-  n56 --> n358
-  n58 --> n358
-  n73 --> n358
-  n74 --> n358
-  n75 --> n358
-  n76 --> n358
-  n81 --> n358
-  n82 --> n358
-  n83 --> n358
-  n84 --> n358
-  n85 --> n358
-  n87 --> n358
-  n88 --> n358
-  n89 --> n358
-  n90 --> n358
-  n91 --> n358
-  n92 --> n358
-  n93 --> n358
-  n94 --> n358
-  n97 --> n358
-  n100 --> n358
-  n356 --> n358
-  n357 --> n358
+  n231 --> n355
+  n354 --> n355
+  n44 --> n356
+  n45 --> n356
+  n57 --> n356
+  n60 --> n356
+  n77 --> n356
+  n78 --> n356
+  n80 --> n356
+  n101 --> n356
+  n102 --> n356
+  n103 --> n356
+  n44 --> n359
+  n45 --> n359
+  n53 --> n359
+  n55 --> n359
+  n56 --> n359
+  n58 --> n359
+  n73 --> n359
+  n74 --> n359
+  n75 --> n359
+  n76 --> n359
+  n81 --> n359
+  n82 --> n359
+  n83 --> n359
+  n84 --> n359
+  n85 --> n359
+  n87 --> n359
+  n88 --> n359
+  n89 --> n359
+  n90 --> n359
+  n91 --> n359
+  n92 --> n359
+  n93 --> n359
+  n94 --> n359
+  n97 --> n359
+  n100 --> n359
+  n357 --> n359
   n358 --> n359
-  n44 --> n360
-  n50 --> n360
-  n11 --> n361
-  n1 --> n362
-  n5 --> n362
-  n6 --> n362
-  n8 --> n362
-  n37 --> n362
-  n361 --> n362
-  n38 --> n362
-  n30 --> n363
-  n32 --> n364
-  n34 --> n364
-  n39 --> n364
-  n42 --> n364
+  n359 --> n360
+  n44 --> n361
+  n50 --> n361
+  n11 --> n362
+  n1 --> n363
+  n5 --> n363
+  n6 --> n363
+  n8 --> n363
+  n37 --> n363
+  n362 --> n363
+  n38 --> n363
+  n30 --> n364
+  n32 --> n365
+  n34 --> n365
+  n39 --> n365
+  n42 --> n365
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1254,16 +1257,17 @@ graph TD
   n352["R323"]:::proven
   n353["R324"]:::proven
   n354["R325"]:::proven
-  n355["R70"]:::proven
-  n356["R87"]:::proven
-  n357["R94"]:::proven
-  n358["R35"]:::proven
-  n359["R48"]:::proven
-  n360["R11"]:::proven
-  n361["R2"]:::proven
-  n362["N1"]:::notFormalized
-  n363["N2"]:::notFormalized
-  n364["N4"]:::notFormalized
+  n355["R326"]:::proven
+  n356["R70"]:::proven
+  n357["R87"]:::proven
+  n358["R94"]:::proven
+  n359["R35"]:::proven
+  n360["R48"]:::proven
+  n361["R11"]:::proven
+  n362["R2"]:::proven
+  n363["N1"]:::notFormalized
+  n364["N2"]:::notFormalized
+  n365["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1799,68 +1803,70 @@ graph TD
   n352 -.-> n353
   n229 -.-> n354
   n353 -.-> n354
-  n44 --> n355
-  n57 --> n355
-  n45 --> n355
-  n101 --> n355
-  n102 --> n355
-  n103 --> n355
-  n78 --> n355
-  n77 --> n355
-  n80 --> n355
-  n60 -.-> n355
-  n93 --> n358
-  n55 --> n358
-  n94 --> n358
-  n81 --> n358
-  n91 --> n358
-  n84 --> n358
-  n58 --> n358
-  n87 --> n358
-  n97 --> n358
-  n357 --> n358
-  n44 --> n358
-  n73 --> n358
-  n56 --> n358
-  n100 --> n358
-  n92 --> n358
-  n85 --> n358
-  n53 --> n358
-  n45 --> n358
-  n89 --> n358
-  n90 --> n358
-  n356 --> n358
-  n82 --> n358
-  n74 --> n358
-  n83 --> n358
-  n76 --> n358
-  n75 --> n358
-  n88 -.-> n358
+  n231 --> n355
+  n354 -.-> n355
+  n44 --> n356
+  n57 --> n356
+  n45 --> n356
+  n101 --> n356
+  n102 --> n356
+  n103 --> n356
+  n78 --> n356
+  n77 --> n356
+  n80 --> n356
+  n60 -.-> n356
+  n93 --> n359
   n55 --> n359
-  n358 --> n359
+  n94 --> n359
   n81 --> n359
   n91 --> n359
   n84 --> n359
   n58 --> n359
   n87 --> n359
+  n97 --> n359
+  n358 --> n359
+  n44 --> n359
   n73 --> n359
-  n45 --> n359
+  n56 --> n359
   n100 --> n359
-  n44 -.-> n360
-  n50 -.-> n360
-  n11 -.-> n361
-  n1 -.-> n362
-  n5 -.-> n362
-  n6 -.-> n362
-  n8 -.-> n362
-  n37 -.-> n362
-  n361 -.-> n362
-  n38 -.-> n362
-  n30 -.-> n363
-  n32 -.-> n364
-  n34 -.-> n364
-  n39 -.-> n364
-  n42 -.-> n364
+  n92 --> n359
+  n85 --> n359
+  n53 --> n359
+  n45 --> n359
+  n89 --> n359
+  n90 --> n359
+  n357 --> n359
+  n82 --> n359
+  n74 --> n359
+  n83 --> n359
+  n76 --> n359
+  n75 --> n359
+  n88 -.-> n359
+  n55 --> n360
+  n359 --> n360
+  n81 --> n360
+  n91 --> n360
+  n84 --> n360
+  n58 --> n360
+  n87 --> n360
+  n73 --> n360
+  n45 --> n360
+  n100 --> n360
+  n44 -.-> n361
+  n50 -.-> n361
+  n11 -.-> n362
+  n1 -.-> n363
+  n5 -.-> n363
+  n6 -.-> n363
+  n8 -.-> n363
+  n37 -.-> n363
+  n362 -.-> n363
+  n38 -.-> n363
+  n30 -.-> n364
+  n32 -.-> n365
+  n34 -.-> n365
+  n39 -.-> n365
+  n42 -.-> n365
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4719,6 +4725,14 @@ A nuclear leasehold is the property for the clean electricity credit; a late for
 A small nuclear leasehold is the property for the clean technology credit; the form is due within a year of the filing-due date (or by 2026); property in substantial environmental non-compliance does not qualify; unabated running caused by a failure beyond the taxpayer's control is not a non-clean use; repaid assistance and cost paid more than 180 days after year-end are new property; and on a partnership's disposition, conversion or export within 10 years each member adds its share of the lesser of the credit included and the credit percentage of proceeds or value, a former member's joint liability limited to its credits. Proven: the partnership amount never exceeds the credit included.
 
 **Lean:** [`Canteen.ITA.TechnologyRules.leaseholdCost`](../../Canteen/ITA/S127_45/TechnologyRules.lean#L34), [`Canteen.ITA.TechnologyRules.leaseholdProceeds`](../../Canteen/ITA/S127_45/TechnologyRules.lean#L36), [`Canteen.ITA.TechnologyRules.formTimely`](../../Canteen/ITA/S127_45/TechnologyRules.lean#L38), [`Canteen.ITA.TechnologyRules.qualifies`](../../Canteen/ITA/S127_45/TechnologyRules.lean#L43), [`Canteen.ITA.TechnologyRules.nonCleanUse`](../../Canteen/ITA/S127_45/TechnologyRules.lean#L46), [`Canteen.ITA.TechnologyRules.costNow`](../../Canteen/ITA/S127_45/TechnologyRules.lean#L52), [`Canteen.ITA.TechnologyRules.laterCost`](../../Canteen/ITA/S127_45/TechnologyRules.lean#L55), [`Canteen.ITA.TechnologyRules.memberShare`](../../Canteen/ITA/S127_45/TechnologyRules.lean#L60), [`Canteen.ITA.TechnologyRules.PartnershipEvent`](../../Canteen/ITA/S127_45/TechnologyRules.lean#L63), [`Canteen.ITA.TechnologyRules.amount_le`](../../Canteen/ITA/S127_45/TechnologyRules.lean#L79), [`Canteen.ITA.TechnologyRules.formerMemberLimit`](../../Canteen/ITA/S127_45/TechnologyRules.lean#L84), [`Canteen.ITA.TechnologyRules.explain`](../../Canteen/ITA/S127_45/TechnologyRules.lean#L87)
+
+### R326. CCUS credit: development and refurbishment credits, qualified expenditures, storage jurisdictions
+
+**Status:** proven · **Citation:** ITA 127.44(3)-(11), (13)-(17) · **Uses:** R202, R325
+
+The cumulative CCUS development credit is the specified percentage of qualified expenditures before commercial operations, and the refurbishment credit that of later ones, capped at 10% of the earlier; qualified expenditures exclude amounts before 2022 or after 2040, used, already-credited or otherwise-credited property, preliminary work, section 21 interest and property flipped in the year, are net of non-government assistance, and are incurred in the later of the expense and acquisition (or import) years; a revised plan is required on a fall of more than five points or a ministerial request, the projected percentage nil while overdue; British Columbia, Saskatchewan and Alberta are designated storage jurisdictions, others from designation until a revocation at least 30 days out, with storage grandfathered from earlier expenditures. Proven: post-commercial expenditures never exceed 10% of pre-commercial ones, and an overdue plan yields no credit.
+
+**Lean:** [`Canteen.ITA.CcusRules.Spend`](../../Canteen/ITA/S127_44/CcusRules.lean#L45), [`Canteen.ITA.CcusRules.postCommercialAllowed`](../../Canteen/ITA/S127_44/CcusRules.lean#L71), [`Canteen.ITA.CcusRules.post_capped`](../../Canteen/ITA/S127_44/CcusRules.lean#L77), [`Canteen.ITA.CcusRules.development`](../../Canteen/ITA/S127_44/CcusRules.lean#L85), [`Canteen.ITA.CcusRules.refurbishment`](../../Canteen/ITA/S127_44/CcusRules.lean#L90), [`Canteen.ITA.CcusRules.revisionRequired`](../../Canteen/ITA/S127_44/CcusRules.lean#L97), [`Canteen.ITA.CcusRules.projected`](../../Canteen/ITA/S127_44/CcusRules.lean#L101), [`Canteen.ITA.CcusRules.overdue_no_credit`](../../Canteen/ITA/S127_44/CcusRules.lean#L104), [`Canteen.ITA.CcusRules.Jurisdiction`](../../Canteen/ITA/S127_44/CcusRules.lean#L109), [`Canteen.ITA.CcusRules.revocationEffective`](../../Canteen/ITA/S127_44/CcusRules.lean#L121), [`Canteen.ITA.CcusRules.storageCounts`](../../Canteen/ITA/S127_44/CcusRules.lean#L124), [`Canteen.ITA.CcusRules.memberShare`](../../Canteen/ITA/S127_44/CcusRules.lean#L131), [`Canteen.ITA.CcusRules.creditAllowed`](../../Canteen/ITA/S127_44/CcusRules.lean#L135), [`Canteen.ITA.CcusRules.formAccepted`](../../Canteen/ITA/S127_44/CcusRules.lean#L137), [`Canteen.ITA.CcusRules.explain`](../../Canteen/ITA/S127_44/CcusRules.lean#L139)
 
 ### R70. A corporation's year, to taxable income and tax
 

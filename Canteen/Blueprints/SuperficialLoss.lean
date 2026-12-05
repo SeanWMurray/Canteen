@@ -324,6 +324,7 @@ import Canteen.ITA.S123_6.BankSurtax
 import Canteen.ITA.S127_48.HydrogenRules
 import Canteen.ITA.S127_491.ElectricityRules
 import Canteen.ITA.S127_45.TechnologyRules
+import Canteen.ITA.S127_44.CcusRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4596,6 +4597,23 @@ def blueprint : Blueprint where
             ``TechnologyRules.PartnershipEvent, ``TechnologyRules.amount_le,
             ``TechnologyRules.formerMemberLimit, ``TechnologyRules.explain],
           uses := ["R200", "R324"] },
+        { id := "R326", kind := .law, title := "CCUS credit: development and refurbishment credits, qualified expenditures, storage jurisdictions", citation := "ITA 127.44(3)-(11), (13)-(17)"
+          statement := "The cumulative CCUS development credit is the specified percentage of qualified expenditures before " ++
+            "commercial operations, and the refurbishment credit that of later ones, capped at 10% of the earlier; " ++
+            "qualified expenditures exclude amounts before 2022 or after 2040, used, already-credited or " ++
+            "otherwise-credited property, preliminary work, section 21 interest and property flipped in the year, are " ++
+            "net of non-government assistance, and are incurred in the later of the expense and acquisition (or " ++
+            "import) years; a revised plan is required on a fall of more than five points or a ministerial request, " ++
+            "the projected percentage nil while overdue; British Columbia, Saskatchewan and Alberta are designated " ++
+            "storage jurisdictions, others from designation until a revocation at least 30 days out, with storage " ++
+            "grandfathered from earlier expenditures. Proven: post-commercial expenditures never exceed 10% of " ++
+            "pre-commercial ones, and an overdue plan yields no credit."
+          lean := [``CcusRules.Spend, ``CcusRules.postCommercialAllowed, ``CcusRules.post_capped,
+            ``CcusRules.development, ``CcusRules.refurbishment, ``CcusRules.revisionRequired,
+            ``CcusRules.projected, ``CcusRules.overdue_no_credit, ``CcusRules.Jurisdiction,
+            ``CcusRules.revocationEffective, ``CcusRules.storageCounts, ``CcusRules.memberShare,
+            ``CcusRules.creditAllowed, ``CcusRules.formAccepted, ``CcusRules.explain],
+          uses := ["R202", "R325"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

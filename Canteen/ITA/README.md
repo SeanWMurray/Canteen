@@ -322,6 +322,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S127_48/HydrogenRules.lean`: 127.48(4) to (15), (16.1) and (19) to (32): clean hydrogen credit filing, modelling, revised plans, capital cost, tolerance and recapture
 - `S127_491/ElectricityRules.lean`: 127.491(4) to (14) and (19) to (36): clean electricity credit leaseholds, capital cost, compliance reports, related transfers and temporary failures
 - `S127_45/TechnologyRules.lean`: 127.45(1.1), (3), (5.1), (5.2), (7) to (9) and (14) to (20): clean technology credit leaseholds, filing, non-compliance, failures, timing and partnership recapture
+- `S127_44/CcusRules.lean`: 127.44(3) to (11) and (13) to (17): CCUS development and refurbishment credits, qualified expenditures, revised plans and storage jurisdictions
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
