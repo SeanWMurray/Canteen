@@ -346,6 +346,7 @@ import Canteen.ITA.S18.StraddleLosses
 import Canteen.ITA.S18.PrepaidInterest
 import Canteen.ITA.S85_1.ForeignShareExchange
 import Canteen.ITA.S128_1.CorporateImmigration
+import Canteen.ITA.S18.ThinCapAttribution
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -737,3 +738,4 @@ import Canteen.Tests.StraddleLosses
 import Canteen.Tests.PrepaidInterest
 import Canteen.Tests.ForeignShareExchange
 import Canteen.Tests.CorporateImmigration
+import Canteen.Tests.ThinCapAttribution

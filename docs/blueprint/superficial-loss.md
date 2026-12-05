@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 358 statements:** 339 proven, 16 encoded, 3 not formalized.
+**Status of the 359 statements:** 340 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -358,16 +358,17 @@ graph TD
   n345["R316 · Prepaid interest of corporations, partnerships and trusts"]:::proven
   n346["R317 · Foreign share-for-share exchanges and SIFT wind-up exchanges"]:::proven
   n347["R318 · Corporations becoming resident: immigration dividends and paid-up capital"]:::proven
-  n348["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n349["R87 · The student loan interest credit"]:::proven
-  n350["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n351["R35 · An individual's year, to taxable income and tax"]:::proven
-  n352["R48 · The minimum tax"]:::proven
-  n353["R11 · The principal residence exemption"]:::proven
-  n354["R2 · Cost of the substituted property"]:::proven
-  n355["N1 · Inputs decided by other provisions"]:::notFormalized
-  n356["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n357["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n348["R319 · Thin capitalization of non-residents and trusts; benefit plans abroad; borrowing for registered plans"]:::proven
+  n349["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n350["R87 · The student loan interest credit"]:::proven
+  n351["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n352["R35 · An individual's year, to taxable income and tax"]:::proven
+  n353["R48 · The minimum tax"]:::proven
+  n354["R11 · The principal residence exemption"]:::proven
+  n355["R2 · Cost of the substituted property"]:::proven
+  n356["N1 · Inputs decided by other provisions"]:::notFormalized
+  n357["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n358["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -805,59 +806,61 @@ graph TD
   n117 --> n347
   n245 --> n347
   n346 --> n347
-  n44 --> n348
-  n45 --> n348
-  n57 --> n348
-  n60 --> n348
-  n77 --> n348
-  n78 --> n348
-  n80 --> n348
-  n101 --> n348
-  n102 --> n348
-  n103 --> n348
-  n44 --> n351
-  n45 --> n351
-  n53 --> n351
-  n55 --> n351
-  n56 --> n351
-  n58 --> n351
-  n73 --> n351
-  n74 --> n351
-  n75 --> n351
-  n76 --> n351
-  n81 --> n351
-  n82 --> n351
-  n83 --> n351
-  n84 --> n351
-  n85 --> n351
-  n87 --> n351
-  n88 --> n351
-  n89 --> n351
-  n90 --> n351
-  n91 --> n351
-  n92 --> n351
-  n93 --> n351
-  n94 --> n351
-  n97 --> n351
-  n100 --> n351
-  n349 --> n351
-  n350 --> n351
+  n317 --> n348
+  n347 --> n348
+  n44 --> n349
+  n45 --> n349
+  n57 --> n349
+  n60 --> n349
+  n77 --> n349
+  n78 --> n349
+  n80 --> n349
+  n101 --> n349
+  n102 --> n349
+  n103 --> n349
+  n44 --> n352
+  n45 --> n352
+  n53 --> n352
+  n55 --> n352
+  n56 --> n352
+  n58 --> n352
+  n73 --> n352
+  n74 --> n352
+  n75 --> n352
+  n76 --> n352
+  n81 --> n352
+  n82 --> n352
+  n83 --> n352
+  n84 --> n352
+  n85 --> n352
+  n87 --> n352
+  n88 --> n352
+  n89 --> n352
+  n90 --> n352
+  n91 --> n352
+  n92 --> n352
+  n93 --> n352
+  n94 --> n352
+  n97 --> n352
+  n100 --> n352
+  n350 --> n352
   n351 --> n352
-  n44 --> n353
-  n50 --> n353
-  n11 --> n354
-  n1 --> n355
-  n5 --> n355
-  n6 --> n355
-  n8 --> n355
-  n37 --> n355
-  n354 --> n355
-  n38 --> n355
-  n30 --> n356
-  n32 --> n357
-  n34 --> n357
-  n39 --> n357
-  n42 --> n357
+  n352 --> n353
+  n44 --> n354
+  n50 --> n354
+  n11 --> n355
+  n1 --> n356
+  n5 --> n356
+  n6 --> n356
+  n8 --> n356
+  n37 --> n356
+  n355 --> n356
+  n38 --> n356
+  n30 --> n357
+  n32 --> n358
+  n34 --> n358
+  n39 --> n358
+  n42 --> n358
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1222,16 +1225,17 @@ graph TD
   n345["R316"]:::proven
   n346["R317"]:::proven
   n347["R318"]:::proven
-  n348["R70"]:::proven
-  n349["R87"]:::proven
-  n350["R94"]:::proven
-  n351["R35"]:::proven
-  n352["R48"]:::proven
-  n353["R11"]:::proven
-  n354["R2"]:::proven
-  n355["N1"]:::notFormalized
-  n356["N2"]:::notFormalized
-  n357["N4"]:::notFormalized
+  n348["R319"]:::proven
+  n349["R70"]:::proven
+  n350["R87"]:::proven
+  n351["R94"]:::proven
+  n352["R35"]:::proven
+  n353["R48"]:::proven
+  n354["R11"]:::proven
+  n355["R2"]:::proven
+  n356["N1"]:::notFormalized
+  n357["N2"]:::notFormalized
+  n358["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1749,68 +1753,70 @@ graph TD
   n117 -.-> n347
   n245 -.-> n347
   n346 -.-> n347
-  n44 --> n348
-  n57 --> n348
-  n45 --> n348
-  n101 --> n348
-  n102 --> n348
-  n103 --> n348
-  n78 --> n348
-  n77 --> n348
-  n80 --> n348
-  n60 -.-> n348
-  n93 --> n351
-  n55 --> n351
-  n94 --> n351
-  n81 --> n351
-  n91 --> n351
-  n84 --> n351
-  n58 --> n351
-  n87 --> n351
-  n97 --> n351
-  n350 --> n351
-  n44 --> n351
-  n73 --> n351
-  n56 --> n351
-  n100 --> n351
-  n92 --> n351
-  n85 --> n351
-  n53 --> n351
-  n45 --> n351
-  n89 --> n351
-  n90 --> n351
-  n349 --> n351
-  n82 --> n351
-  n74 --> n351
-  n83 --> n351
-  n76 --> n351
-  n75 --> n351
-  n88 -.-> n351
+  n317 -.-> n348
+  n347 -.-> n348
+  n44 --> n349
+  n57 --> n349
+  n45 --> n349
+  n101 --> n349
+  n102 --> n349
+  n103 --> n349
+  n78 --> n349
+  n77 --> n349
+  n80 --> n349
+  n60 -.-> n349
+  n93 --> n352
   n55 --> n352
-  n351 --> n352
+  n94 --> n352
   n81 --> n352
   n91 --> n352
   n84 --> n352
   n58 --> n352
   n87 --> n352
+  n97 --> n352
+  n351 --> n352
+  n44 --> n352
   n73 --> n352
-  n45 --> n352
+  n56 --> n352
   n100 --> n352
-  n44 -.-> n353
-  n50 -.-> n353
-  n11 -.-> n354
-  n1 -.-> n355
-  n5 -.-> n355
-  n6 -.-> n355
-  n8 -.-> n355
-  n37 -.-> n355
-  n354 -.-> n355
-  n38 -.-> n355
-  n30 -.-> n356
-  n32 -.-> n357
-  n34 -.-> n357
-  n39 -.-> n357
-  n42 -.-> n357
+  n92 --> n352
+  n85 --> n352
+  n53 --> n352
+  n45 --> n352
+  n89 --> n352
+  n90 --> n352
+  n350 --> n352
+  n82 --> n352
+  n74 --> n352
+  n83 --> n352
+  n76 --> n352
+  n75 --> n352
+  n88 -.-> n352
+  n55 --> n353
+  n352 --> n353
+  n81 --> n353
+  n91 --> n353
+  n84 --> n353
+  n58 --> n353
+  n87 --> n353
+  n73 --> n353
+  n45 --> n353
+  n100 --> n353
+  n44 -.-> n354
+  n50 -.-> n354
+  n11 -.-> n355
+  n1 -.-> n356
+  n5 -.-> n356
+  n6 -.-> n356
+  n8 -.-> n356
+  n37 -.-> n356
+  n355 -.-> n356
+  n38 -.-> n356
+  n30 -.-> n357
+  n32 -.-> n358
+  n34 -.-> n358
+  n39 -.-> n358
+  n42 -.-> n358
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4613,6 +4619,14 @@ A resident's exchange of foreign-affiliate-eligible capital property shares of o
 A corporation becoming resident in Canada has a year-end, is deemed to receive a dividend on shares of Canadian corporations equal to their value over paid-up capital (and the accrued gain on unprotected taxable Canadian property), looking through trusts and partnerships; each class's paid-up capital is brought down to, or on election up to, its share by value of the net cost of the corporation's property, an increase being a dividend to its holders, and later corrected for 84(3) dividends; and, when controlled by a non-resident parent, its paid-up capital is ground by the value of foreign affiliates it brings in, any excess being a Part XIII dividend to the parents. Proven: a negative adjustment, or any adjustment with the election, leaves the class at its share of net cost; and the affiliates' value is exactly split between the grind and the dividend.
 
 **Lean:** [`Canteen.ITA.CorporateImmigration.yearEnds`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L42), [`Canteen.ITA.CorporateImmigration.trustDisposes`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L45), [`Canteen.ITA.CorporateImmigration.CanadianShare`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L51), [`Canteen.ITA.CorporateImmigration.throughConduit`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L66), [`Canteen.ITA.CorporateImmigration.ShareClass`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L72), [`Canteen.ITA.CorporateImmigration.Immigrant`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L78), [`Canteen.ITA.CorporateImmigration.Correction`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L130), [`Canteen.ITA.CorporateImmigration.Pushdown`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L160), [`Canteen.ITA.CorporateImmigration.down_to_target`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L118), [`Canteen.ITA.CorporateImmigration.elected_target`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L124), [`Canteen.ITA.CorporateImmigration.grind_plus_dividend`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L185), [`Canteen.ITA.CorporateImmigration.grind_le_puc`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L191), [`Canteen.ITA.CorporateImmigration.explain`](../../Canteen/ITA/S128_1/CorporateImmigration.lean#L196)
+
+### R319. Thin capitalization of non-residents and trusts; benefit plans abroad; borrowing for registered plans
+
+**Status:** proven · **Citation:** ITA 18(5.2)-(5.4), (10), (11) · **Uses:** R288, R318
+
+A non-resident is a specified shareholder or beneficiary of itself; its equity amount counts property partly used in its Canadian business in proportion to that use and a partner's share of partnership property by its share of the partnership's debts; a resident trust may designate interest to a non-resident, to the extent denied by 18(4) or included under 12(1)(l.1), as trust income paid to a beneficiary; contributions to employee benefit plans for non-resident employees working abroad or for recent arrivals with non-resident custodians escape 18(1)(o); and interest on money borrowed for registered plans and similar accounts is not deductible. Proven: the counted cost never exceeds the cost, and the designation never exceeds the denied and included interest.
+
+**Lean:** [`Canteen.ITA.ThinCapAttribution.specified`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L34), [`Canteen.ITA.ThinCapAttribution.Property`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L39), [`Canteen.ITA.ThinCapAttribution.partnershipShare`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L50), [`Canteen.ITA.ThinCapAttribution.equityAmount`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L54), [`Canteen.ITA.ThinCapAttribution.businessCost_le`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L61), [`Canteen.ITA.ThinCapAttribution.share_le`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L66), [`Canteen.ITA.ThinCapAttribution.designable`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L73), [`Canteen.ITA.ThinCapAttribution.designate`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L77), [`Canteen.ITA.ThinCapAttribution.designate_le`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L79), [`Canteen.ITA.ThinCapAttribution.Contribution`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L84), [`Canteen.ITA.ThinCapAttribution.Use`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L105), [`Canteen.ITA.ThinCapAttribution.interestAllowed`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L117), [`Canteen.ITA.ThinCapAttribution.tfsa_blocked`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L124), [`Canteen.ITA.ThinCapAttribution.explain`](../../Canteen/ITA/S18/ThinCapAttribution.lean#L126)
 
 ### R70. A corporation's year, to taxable income and tax
 

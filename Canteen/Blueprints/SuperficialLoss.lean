@@ -317,6 +317,7 @@ import Canteen.ITA.S18.StraddleLosses
 import Canteen.ITA.S18.PrepaidInterest
 import Canteen.ITA.S85_1.ForeignShareExchange
 import Canteen.ITA.S128_1.CorporateImmigration
+import Canteen.ITA.S18.ThinCapAttribution
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4481,6 +4482,23 @@ def blueprint : Blueprint where
             ``CorporateImmigration.grind_plus_dividend, ``CorporateImmigration.grind_le_puc,
             ``CorporateImmigration.explain],
           uses := ["R86", "R216", "R317"] },
+        { id := "R319", kind := .law, title := "Thin capitalization of non-residents and trusts; benefit plans abroad; borrowing for registered plans", citation := "ITA 18(5.2)-(5.4), (10), (11)"
+          statement := "A non-resident is a specified shareholder or beneficiary of itself; its equity amount counts property " ++
+            "partly used in its Canadian business in proportion to that use and a partner's share of partnership " ++
+            "property by its share of the partnership's debts; a resident trust may designate interest to a " ++
+            "non-resident, to the extent denied by 18(4) or included under 12(1)(l.1), as trust income paid to a " ++
+            "beneficiary; contributions to employee benefit plans for non-resident employees working abroad or for " ++
+            "recent arrivals with non-resident custodians escape 18(1)(o); and interest on money borrowed for " ++
+            "registered plans and similar accounts is not deductible. Proven: the counted cost never exceeds the " ++
+            "cost, and the designation never exceeds the denied and included interest."
+          lean := [``ThinCapAttribution.specified, ``ThinCapAttribution.Property,
+            ``ThinCapAttribution.partnershipShare, ``ThinCapAttribution.equityAmount,
+            ``ThinCapAttribution.businessCost_le, ``ThinCapAttribution.share_le,
+            ``ThinCapAttribution.designable, ``ThinCapAttribution.designate,
+            ``ThinCapAttribution.designate_le, ``ThinCapAttribution.Contribution, ``ThinCapAttribution.Use,
+            ``ThinCapAttribution.interestAllowed, ``ThinCapAttribution.tfsa_blocked,
+            ``ThinCapAttribution.explain],
+          uses := ["R288", "R318"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
