@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 389 statements:** 370 proven, 16 encoded, 3 not formalized.
+**Status of the 390 statements:** 371 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -389,16 +389,17 @@ graph TD
   n376["R347 · Surrenders and seizures: definitions, foreign-currency debts and reserves"]:::proven
   n377["R348 · Non-resident businesses: investment services, resource cessation, actors and agreements"]:::proven
   n378["R349 · Advertising in foreign newspapers, periodicals and broadcasters"]:::proven
-  n379["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n380["R87 · The student loan interest credit"]:::proven
-  n381["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n382["R35 · An individual's year, to taxable income and tax"]:::proven
-  n383["R48 · The minimum tax"]:::proven
-  n384["R11 · The principal residence exemption"]:::proven
-  n385["R2 · Cost of the substituted property"]:::proven
-  n386["N1 · Inputs decided by other provisions"]:::notFormalized
-  n387["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n388["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n379["R350 · Expropriation assets received for a business or affiliate taken abroad"]:::proven
+  n380["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n381["R87 · The student loan interest credit"]:::proven
+  n382["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n383["R35 · An individual's year, to taxable income and tax"]:::proven
+  n384["R48 · The minimum tax"]:::proven
+  n385["R11 · The principal residence exemption"]:::proven
+  n386["R2 · Cost of the substituted property"]:::proven
+  n387["N1 · Inputs decided by other provisions"]:::notFormalized
+  n388["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n389["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -909,59 +910,62 @@ graph TD
   n198 --> n377
   n376 --> n377
   n377 --> n378
-  n44 --> n379
-  n45 --> n379
-  n57 --> n379
-  n60 --> n379
-  n77 --> n379
-  n78 --> n379
-  n80 --> n379
-  n101 --> n379
-  n102 --> n379
-  n103 --> n379
-  n44 --> n382
-  n45 --> n382
-  n53 --> n382
-  n55 --> n382
-  n56 --> n382
-  n58 --> n382
-  n73 --> n382
-  n74 --> n382
-  n75 --> n382
-  n76 --> n382
-  n81 --> n382
-  n82 --> n382
-  n83 --> n382
-  n84 --> n382
-  n85 --> n382
-  n87 --> n382
-  n88 --> n382
-  n89 --> n382
-  n90 --> n382
-  n91 --> n382
-  n92 --> n382
-  n93 --> n382
-  n94 --> n382
-  n97 --> n382
-  n100 --> n382
-  n380 --> n382
-  n381 --> n382
+  n202 --> n379
+  n250 --> n379
+  n378 --> n379
+  n44 --> n380
+  n45 --> n380
+  n57 --> n380
+  n60 --> n380
+  n77 --> n380
+  n78 --> n380
+  n80 --> n380
+  n101 --> n380
+  n102 --> n380
+  n103 --> n380
+  n44 --> n383
+  n45 --> n383
+  n53 --> n383
+  n55 --> n383
+  n56 --> n383
+  n58 --> n383
+  n73 --> n383
+  n74 --> n383
+  n75 --> n383
+  n76 --> n383
+  n81 --> n383
+  n82 --> n383
+  n83 --> n383
+  n84 --> n383
+  n85 --> n383
+  n87 --> n383
+  n88 --> n383
+  n89 --> n383
+  n90 --> n383
+  n91 --> n383
+  n92 --> n383
+  n93 --> n383
+  n94 --> n383
+  n97 --> n383
+  n100 --> n383
+  n381 --> n383
   n382 --> n383
-  n44 --> n384
-  n50 --> n384
-  n11 --> n385
-  n1 --> n386
-  n5 --> n386
-  n6 --> n386
-  n8 --> n386
-  n37 --> n386
-  n385 --> n386
-  n38 --> n386
-  n30 --> n387
-  n32 --> n388
-  n34 --> n388
-  n39 --> n388
-  n42 --> n388
+  n383 --> n384
+  n44 --> n385
+  n50 --> n385
+  n11 --> n386
+  n1 --> n387
+  n5 --> n387
+  n6 --> n387
+  n8 --> n387
+  n37 --> n387
+  n386 --> n387
+  n38 --> n387
+  n30 --> n388
+  n32 --> n389
+  n34 --> n389
+  n39 --> n389
+  n42 --> n389
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1357,16 +1361,17 @@ graph TD
   n376["R347"]:::proven
   n377["R348"]:::proven
   n378["R349"]:::proven
-  n379["R70"]:::proven
-  n380["R87"]:::proven
-  n381["R94"]:::proven
-  n382["R35"]:::proven
-  n383["R48"]:::proven
-  n384["R11"]:::proven
-  n385["R2"]:::proven
-  n386["N1"]:::notFormalized
-  n387["N2"]:::notFormalized
-  n388["N4"]:::notFormalized
+  n379["R350"]:::proven
+  n380["R70"]:::proven
+  n381["R87"]:::proven
+  n382["R94"]:::proven
+  n383["R35"]:::proven
+  n384["R48"]:::proven
+  n385["R11"]:::proven
+  n386["R2"]:::proven
+  n387["N1"]:::notFormalized
+  n388["N2"]:::notFormalized
+  n389["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1957,68 +1962,71 @@ graph TD
   n198 -.-> n377
   n376 -.-> n377
   n377 -.-> n378
-  n44 --> n379
-  n57 --> n379
-  n45 --> n379
-  n101 --> n379
-  n102 --> n379
-  n103 --> n379
-  n78 --> n379
-  n77 --> n379
-  n80 --> n379
-  n60 -.-> n379
-  n93 --> n382
-  n55 --> n382
-  n94 --> n382
-  n81 --> n382
-  n91 --> n382
-  n84 --> n382
-  n58 --> n382
-  n87 --> n382
-  n97 --> n382
-  n381 --> n382
-  n44 --> n382
-  n73 --> n382
-  n56 --> n382
-  n100 --> n382
-  n92 --> n382
-  n85 --> n382
-  n53 --> n382
-  n45 --> n382
-  n89 --> n382
-  n90 --> n382
-  n380 --> n382
-  n82 --> n382
-  n74 --> n382
-  n83 --> n382
-  n76 --> n382
-  n75 --> n382
-  n88 -.-> n382
+  n202 -.-> n379
+  n250 -.-> n379
+  n378 -.-> n379
+  n44 --> n380
+  n57 --> n380
+  n45 --> n380
+  n101 --> n380
+  n102 --> n380
+  n103 --> n380
+  n78 --> n380
+  n77 --> n380
+  n80 --> n380
+  n60 -.-> n380
+  n93 --> n383
   n55 --> n383
-  n382 --> n383
+  n94 --> n383
   n81 --> n383
   n91 --> n383
   n84 --> n383
   n58 --> n383
   n87 --> n383
+  n97 --> n383
+  n382 --> n383
+  n44 --> n383
   n73 --> n383
-  n45 --> n383
+  n56 --> n383
   n100 --> n383
-  n44 -.-> n384
-  n50 -.-> n384
-  n11 -.-> n385
-  n1 -.-> n386
-  n5 -.-> n386
-  n6 -.-> n386
-  n8 -.-> n386
-  n37 -.-> n386
-  n385 -.-> n386
-  n38 -.-> n386
-  n30 -.-> n387
-  n32 -.-> n388
-  n34 -.-> n388
-  n39 -.-> n388
-  n42 -.-> n388
+  n92 --> n383
+  n85 --> n383
+  n53 --> n383
+  n45 --> n383
+  n89 --> n383
+  n90 --> n383
+  n381 --> n383
+  n82 --> n383
+  n74 --> n383
+  n83 --> n383
+  n76 --> n383
+  n75 --> n383
+  n88 -.-> n383
+  n55 --> n384
+  n383 --> n384
+  n81 --> n384
+  n91 --> n384
+  n84 --> n384
+  n58 --> n384
+  n87 --> n384
+  n73 --> n384
+  n45 --> n384
+  n100 --> n384
+  n44 -.-> n385
+  n50 -.-> n385
+  n11 -.-> n386
+  n1 -.-> n387
+  n5 -.-> n387
+  n6 -.-> n387
+  n8 -.-> n387
+  n37 -.-> n387
+  n386 -.-> n387
+  n38 -.-> n387
+  n30 -.-> n388
+  n32 -.-> n389
+  n34 -.-> n389
+  n39 -.-> n389
+  n42 -.-> n389
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5069,6 +5077,14 @@ A non-resident fund or investor does not carry on business in Canada merely beca
 An outlay for newspaper advertising directed primarily to a market in Canada is deductible only in a Canadian issue (set, printed, edited and published in Canada, or set or printed partly in the United States) of a Canadian newspaper, one whose publishing right is held by citizens, 3/4-Canadian partnerships, associations or corporations (looking through holding corporations by value and partnerships by their least share of income), not held in trust for others nor controlled in fact by others, with a 12-month grace on ceasing, or in a twice-yearly special Canada edition; periodical advertising directed at Canada is fully deductible at 80% original editorial content and half deductible below; and advertising directed to Canada on a foreign broadcaster is not deductible.
 
 **Lean:** [`Canteen.ITA.Advertising.throughHolding`](../../Canteen/ITA/S19/Advertising.lean#L40), [`Canteen.ITA.Advertising.throughPartnership`](../../Canteen/ITA/S19/Advertising.lean#L45), [`Canteen.ITA.Advertising.Capital.qualifies`](../../Canteen/ITA/S19/Advertising.lean#L78), [`Canteen.ITA.Advertising.Holder.qualifies`](../../Canteen/ITA/S19/Advertising.lean#L83), [`Canteen.ITA.Advertising.Newspaper.qualifiesNow`](../../Canteen/ITA/S19/Advertising.lean#L102), [`Canteen.ITA.Advertising.Newspaper.canadian`](../../Canteen/ITA/S19/Advertising.lean#L106), [`Canteen.ITA.Advertising.Issue.canadian`](../../Canteen/ITA/S19/Advertising.lean#L126), [`Canteen.ITA.Advertising.Issue.usExcepted`](../../Canteen/ITA/S19/Advertising.lean#L134), [`Canteen.ITA.Advertising.newspaperDeductible`](../../Canteen/ITA/S19/Advertising.lean#L138), [`Canteen.ITA.Advertising.periodicalDeductible`](../../Canteen/ITA/S19/Advertising.lean#L147), [`Canteen.ITA.Advertising.Station.foreign`](../../Canteen/ITA/S19/Advertising.lean#L161), [`Canteen.ITA.Advertising.broadcastDeductible`](../../Canteen/ITA/S19/Advertising.lean#L167), [`Canteen.ITA.Advertising.newspaper_le`](../../Canteen/ITA/S19/Advertising.lean#L175), [`Canteen.ITA.Advertising.periodical_half`](../../Canteen/ITA/S19/Advertising.lean#L185), [`Canteen.ITA.Advertising.canadian_issue_excepted`](../../Canteen/ITA/S19/Advertising.lean#L194), [`Canteen.ITA.Advertising.explain`](../../Canteen/ITA/S19/Advertising.lean#L199)
+
+### R350. Expropriation assets received for a business or affiliate taken abroad
+
+**Status:** proven · **Citation:** ITA 80.1 · **Uses:** R173, R221, R349
+
+Foreign government bonds received for a foreign business or affiliate expropriated may, on election, cost their principal or a lower designated amount, which is also the proceeds for the property but not below its cost amount; on a further election, the foreign tax on each interest receipt is added to the ACB (up to the tax times the ACB over the net interest), interest is deductible up to that addition plus the greater of the ACB and the adjusted principal amount, interest comes before a simultaneous capital receipt, capital received above that greater amount is income, and the added tax is not creditable; bonds received from an affiliate as a dividend or in settlement of its debt cost their principal, the dividend net of 91 and 113 is deductible against the class's ACB, and later losses on the shares or debt are nil.
+
+**Lean:** [`Canteen.ITA.ExpropriationAssets.Asset.cost`](../../Canteen/ITA/S80_1/ExpropriationAssets.lean#L44), [`Canteen.ITA.ExpropriationAssets.proceeds`](../../Canteen/ITA/S80_1/ExpropriationAssets.lean#L50), [`Canteen.ITA.ExpropriationAssets.validDesignations`](../../Canteen/ITA/S80_1/ExpropriationAssets.lean#L53), [`Canteen.ITA.ExpropriationAssets.consolidate`](../../Canteen/ITA/S80_1/ExpropriationAssets.lean#L56), [`Canteen.ITA.ExpropriationAssets.taxAddition`](../../Canteen/ITA/S80_1/ExpropriationAssets.lean#L75), [`Canteen.ITA.ExpropriationAssets.interestDeduction`](../../Canteen/ITA/S80_1/ExpropriationAssets.lean#L80), [`Canteen.ITA.ExpropriationAssets.Position.afterInterest`](../../Canteen/ITA/S80_1/ExpropriationAssets.lean#L84), [`Canteen.ITA.ExpropriationAssets.capitalIncome`](../../Canteen/ITA/S80_1/ExpropriationAssets.lean#L89), [`Canteen.ITA.ExpropriationAssets.Position.afterCapital`](../../Canteen/ITA/S80_1/ExpropriationAssets.lean#L93), [`Canteen.ITA.ExpropriationAssets.Position.receive`](../../Canteen/ITA/S80_1/ExpropriationAssets.lean#L97), [`Canteen.ITA.ExpropriationAssets.Position.run`](../../Canteen/ITA/S80_1/ExpropriationAssets.lean#L103), [`Canteen.ITA.ExpropriationAssets.creditableTax`](../../Canteen/ITA/S80_1/ExpropriationAssets.lean#L111), [`Canteen.ITA.ExpropriationAssets.affiliateDeduction`](../../Canteen/ITA/S80_1/ExpropriationAssets.lean#L116), [`Canteen.ITA.ExpropriationAssets.perShareReduction`](../../Canteen/ITA/S80_1/ExpropriationAssets.lean#L119), [`Canteen.ITA.ExpropriationAssets.nilAfterElection`](../../Canteen/ITA/S80_1/ExpropriationAssets.lean#L122), [`Canteen.ITA.ExpropriationAssets.settlementDividend`](../../Canteen/ITA/S80_1/ExpropriationAssets.lean#L126), [`Canteen.ITA.ExpropriationAssets.addition_le_tax`](../../Canteen/ITA/S80_1/ExpropriationAssets.lean#L130), [`Canteen.ITA.ExpropriationAssets.deduction_le`](../../Canteen/ITA/S80_1/ExpropriationAssets.lean#L135), [`Canteen.ITA.ExpropriationAssets.cost_le`](../../Canteen/ITA/S80_1/ExpropriationAssets.lean#L137), [`Canteen.ITA.ExpropriationAssets.explain`](../../Canteen/ITA/S80_1/ExpropriationAssets.lean#L142)
 
 ### R70. A corporation's year, to taxable income and tax
 

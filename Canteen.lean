@@ -377,6 +377,7 @@ import Canteen.ITA.S249.TaxationYear
 import Canteen.ITA.S79.SurrenderDefinitions
 import Canteen.ITA.S115_2.InvestmentServices
 import Canteen.ITA.S19.Advertising
+import Canteen.ITA.S80_1.ExpropriationAssets
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -799,3 +800,4 @@ import Canteen.Tests.TaxationYear
 import Canteen.Tests.SurrenderDefinitions
 import Canteen.Tests.InvestmentServices
 import Canteen.Tests.Advertising
+import Canteen.Tests.ExpropriationAssets

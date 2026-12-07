@@ -348,6 +348,7 @@ import Canteen.ITA.S249.TaxationYear
 import Canteen.ITA.S79.SurrenderDefinitions
 import Canteen.ITA.S115_2.InvestmentServices
 import Canteen.ITA.S19.Advertising
+import Canteen.ITA.S80_1.ExpropriationAssets
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5019,6 +5020,27 @@ def blueprint : Blueprint where
             ``Advertising.broadcastDeductible, ``Advertising.newspaper_le, ``Advertising.periodical_half,
             ``Advertising.canadian_issue_excepted, ``Advertising.explain],
           uses := ["R348"] },
+        { id := "R350", kind := .law, title := "Expropriation assets received for a business or affiliate taken abroad", citation := "ITA 80.1"
+          statement := "Foreign government bonds received for a foreign business or affiliate expropriated may, on election, " ++
+            "cost their principal or a lower designated amount, which is also the proceeds for the property but not " ++
+            "below its cost amount; on a further election, the foreign tax on each interest receipt is added to the " ++
+            "ACB (up to the tax times the ACB over the net interest), interest is deductible up to that addition plus " ++
+            "the greater of the ACB and the adjusted principal amount, interest comes before a simultaneous capital " ++
+            "receipt, capital received above that greater amount is income, and the added tax is not creditable; " ++
+            "bonds received from an affiliate as a dividend or in settlement of its debt cost their principal, the " ++
+            "dividend net of 91 and 113 is deductible against the class's ACB, and later losses on the shares or debt " ++
+            "are nil."
+          lean := [``ExpropriationAssets.Asset.cost, ``ExpropriationAssets.proceeds,
+            ``ExpropriationAssets.validDesignations, ``ExpropriationAssets.consolidate,
+            ``ExpropriationAssets.taxAddition, ``ExpropriationAssets.interestDeduction,
+            ``ExpropriationAssets.Position.afterInterest, ``ExpropriationAssets.capitalIncome,
+            ``ExpropriationAssets.Position.afterCapital, ``ExpropriationAssets.Position.receive,
+            ``ExpropriationAssets.Position.run, ``ExpropriationAssets.creditableTax,
+            ``ExpropriationAssets.affiliateDeduction, ``ExpropriationAssets.perShareReduction,
+            ``ExpropriationAssets.nilAfterElection, ``ExpropriationAssets.settlementDividend,
+            ``ExpropriationAssets.addition_le_tax, ``ExpropriationAssets.deduction_le,
+            ``ExpropriationAssets.cost_le, ``ExpropriationAssets.explain],
+          uses := ["R173", "R221", "R349"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
