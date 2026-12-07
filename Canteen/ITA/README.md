@@ -415,6 +415,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S88/AffiliateLiquidation.lean`: 88(3) to (3.5): liquidating a foreign affiliate
 - `S88/WindingUpRules.lean`: 88(1.3), (1.5) to (1.9): winding-up rules
 - `S87/ForeignMergerRules.lean`: 87(1.4), (2.2), (8.3) to (8.5): foreign merger rules
+- `S112/FinancialInstitutionShares.lean`: 112(2.01) to (2.03), (3.12), (5) to (5.4), (7) to (13): financial institution shares
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

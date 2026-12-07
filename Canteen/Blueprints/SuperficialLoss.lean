@@ -417,6 +417,7 @@ import Canteen.ITA.S256.ControlExceptions
 import Canteen.ITA.S88.AffiliateLiquidation
 import Canteen.ITA.S88.WindingUpRules
 import Canteen.ITA.S87.ForeignMergerRules
+import Canteen.ITA.S112.FinancialInstitutionShares
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6135,6 +6136,26 @@ def blueprint : Blueprint where
             ``ForeignMergerRules.applies_nil, ``ForeignMergerRules.needs_election,
             ``ForeignMergerRules.explain],
           uses := ["R191", "R317", "R417"] },
+        { id := "R419", kind := .law, title := "Financial institutions' mark-to-market shares, the 112(5.2) proceeds adjustment, share exchanges, synthetic dispositions and partnership share losses", citation := "ITA 112(2.01) to (2.03), (3.12), (5) to (5.4), (7) to (13)"
+          statement := "A financial institution deducts no dividend on its mark-to-market shares (tracking property included, " ++
+            "taxable preferred shares excluded, insurers' policy-backing shares excepted); on disposing of such a " ++
+            "share with substantial or redemption dividends, or of one held under 365 days, its proceeds become A + B " ++
+            "− (C − D); synthetic disposition periods of 30 days or more break the holding period; exchanged shares " ++
+            "carry dividends and cap the loss reduction by cost base; and a non-capital partnership interest's cost " ++
+            "falls by the partner's share of the partnership's share losses."
+          lean := [``FinancialInstitutionShares.Share.markToMarket,
+            ``FinancialInstitutionShares.insurerException, ``FinancialInstitutionShares.deductionDenied,
+            ``FinancialInstitutionShares.held365, ``FinancialInstitutionShares.Disposition,
+            ``FinancialInstitutionShares.Disposition.applies, ``FinancialInstitutionShares.Disposition.counts,
+            ``FinancialInstitutionShares.Disposition.b,
+            ``FinancialInstitutionShares.Disposition.adjustedProceeds,
+            ``FinancialInstitutionShares.designationCounted, ``FinancialInstitutionShares.dividendFollowing,
+            ``FinancialInstitutionShares.exchangedReduction, ``FinancialInstitutionShares.coveredLots,
+            ``FinancialInstitutionShares.deemedLossShare, ``FinancialInstitutionShares.interestCost,
+            ``FinancialInstitutionShares.transfereeCost, ``FinancialInstitutionShares.preferred_not_mtm,
+            ``FinancialInstitutionShares.not_applies, ``FinancialInstitutionShares.exchanged_le,
+            ``FinancialInstitutionShares.interest_le, ``FinancialInstitutionShares.explain],
+          uses := ["R63", "R142", "R241", "R418"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

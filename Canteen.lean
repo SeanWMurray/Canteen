@@ -446,6 +446,7 @@ import Canteen.ITA.S256.ControlExceptions
 import Canteen.ITA.S88.AffiliateLiquidation
 import Canteen.ITA.S88.WindingUpRules
 import Canteen.ITA.S87.ForeignMergerRules
+import Canteen.ITA.S112.FinancialInstitutionShares
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -937,3 +938,4 @@ import Canteen.Tests.ControlExceptions
 import Canteen.Tests.AffiliateLiquidation
 import Canteen.Tests.WindingUpRules
 import Canteen.Tests.ForeignMergerRules
+import Canteen.Tests.FinancialInstitutionShares
