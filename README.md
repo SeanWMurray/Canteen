@@ -423,6 +423,7 @@ Canteen/
     S237_1/TaxShelters.lean       237.1: tax shelters
     S97/PartnershipTransfers.lean 97(1), (3)-(5), 100(1.3)-(1.5), 102: partnership transfers
     S116/ClearanceCertificates.lean116(1)-(4), (6): clearance certificates
+    S215/PartXIIIRemittance.lean  215, 216(2)-(8): withholding and the NR6 undertaking
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

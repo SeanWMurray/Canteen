@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 397 statements:** 378 proven, 16 encoded, 3 not formalized.
+**Status of the 398 statements:** 379 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -397,16 +397,17 @@ graph TD
   n384["R355 · Tax shelters: the definition, identification numbers, promoters, investors' claims and penalties"]:::proven
   n385["R356 · Partnerships: transfers without election, the bump denial, preserved capital cost, dilutions and Canadian partnerships"]:::proven
   n386["R357 · Non-residents disposing of taxable Canadian property: notices, payments, certificates and excluded property"]:::proven
-  n387["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n388["R87 · The student loan interest credit"]:::proven
-  n389["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n390["R35 · An individual's year, to taxable income and tax"]:::proven
-  n391["R48 · The minimum tax"]:::proven
-  n392["R11 · The principal residence exemption"]:::proven
-  n393["R2 · Cost of the substituted property"]:::proven
-  n394["N1 · Inputs decided by other provisions"]:::notFormalized
-  n395["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n396["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n387["R358 · Part XIII withholding: who withholds, exceptions and liability; the rental election's mechanics"]:::proven
+  n388["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n389["R87 · The student loan interest credit"]:::proven
+  n390["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n391["R35 · An individual's year, to taxable income and tax"]:::proven
+  n392["R48 · The minimum tax"]:::proven
+  n393["R11 · The principal residence exemption"]:::proven
+  n394["R2 · Cost of the substituted property"]:::proven
+  n395["N1 · Inputs decided by other provisions"]:::notFormalized
+  n396["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n397["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -938,59 +939,61 @@ graph TD
   n384 --> n385
   n116 --> n386
   n385 --> n386
-  n44 --> n387
-  n45 --> n387
-  n57 --> n387
-  n60 --> n387
-  n77 --> n387
-  n78 --> n387
-  n80 --> n387
-  n101 --> n387
-  n102 --> n387
-  n103 --> n387
-  n44 --> n390
-  n45 --> n390
-  n53 --> n390
-  n55 --> n390
-  n56 --> n390
-  n58 --> n390
-  n73 --> n390
-  n74 --> n390
-  n75 --> n390
-  n76 --> n390
-  n81 --> n390
-  n82 --> n390
-  n83 --> n390
-  n84 --> n390
-  n85 --> n390
-  n87 --> n390
-  n88 --> n390
-  n89 --> n390
-  n90 --> n390
-  n91 --> n390
-  n92 --> n390
-  n93 --> n390
-  n94 --> n390
-  n97 --> n390
-  n100 --> n390
-  n388 --> n390
-  n389 --> n390
+  n114 --> n387
+  n386 --> n387
+  n44 --> n388
+  n45 --> n388
+  n57 --> n388
+  n60 --> n388
+  n77 --> n388
+  n78 --> n388
+  n80 --> n388
+  n101 --> n388
+  n102 --> n388
+  n103 --> n388
+  n44 --> n391
+  n45 --> n391
+  n53 --> n391
+  n55 --> n391
+  n56 --> n391
+  n58 --> n391
+  n73 --> n391
+  n74 --> n391
+  n75 --> n391
+  n76 --> n391
+  n81 --> n391
+  n82 --> n391
+  n83 --> n391
+  n84 --> n391
+  n85 --> n391
+  n87 --> n391
+  n88 --> n391
+  n89 --> n391
+  n90 --> n391
+  n91 --> n391
+  n92 --> n391
+  n93 --> n391
+  n94 --> n391
+  n97 --> n391
+  n100 --> n391
+  n389 --> n391
   n390 --> n391
-  n44 --> n392
-  n50 --> n392
-  n11 --> n393
-  n1 --> n394
-  n5 --> n394
-  n6 --> n394
-  n8 --> n394
-  n37 --> n394
-  n393 --> n394
-  n38 --> n394
-  n30 --> n395
-  n32 --> n396
-  n34 --> n396
-  n39 --> n396
-  n42 --> n396
+  n391 --> n392
+  n44 --> n393
+  n50 --> n393
+  n11 --> n394
+  n1 --> n395
+  n5 --> n395
+  n6 --> n395
+  n8 --> n395
+  n37 --> n395
+  n394 --> n395
+  n38 --> n395
+  n30 --> n396
+  n32 --> n397
+  n34 --> n397
+  n39 --> n397
+  n42 --> n397
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1394,16 +1397,17 @@ graph TD
   n384["R355"]:::proven
   n385["R356"]:::proven
   n386["R357"]:::proven
-  n387["R70"]:::proven
-  n388["R87"]:::proven
-  n389["R94"]:::proven
-  n390["R35"]:::proven
-  n391["R48"]:::proven
-  n392["R11"]:::proven
-  n393["R2"]:::proven
-  n394["N1"]:::notFormalized
-  n395["N2"]:::notFormalized
-  n396["N4"]:::notFormalized
+  n387["R358"]:::proven
+  n388["R70"]:::proven
+  n389["R87"]:::proven
+  n390["R94"]:::proven
+  n391["R35"]:::proven
+  n392["R48"]:::proven
+  n393["R11"]:::proven
+  n394["R2"]:::proven
+  n395["N1"]:::notFormalized
+  n396["N2"]:::notFormalized
+  n397["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2015,68 +2019,70 @@ graph TD
   n384 -.-> n385
   n116 -.-> n386
   n385 -.-> n386
-  n44 --> n387
-  n57 --> n387
-  n45 --> n387
-  n101 --> n387
-  n102 --> n387
-  n103 --> n387
-  n78 --> n387
-  n77 --> n387
-  n80 --> n387
-  n60 -.-> n387
-  n93 --> n390
-  n55 --> n390
-  n94 --> n390
-  n81 --> n390
-  n91 --> n390
-  n84 --> n390
-  n58 --> n390
-  n87 --> n390
-  n97 --> n390
-  n389 --> n390
-  n44 --> n390
-  n73 --> n390
-  n56 --> n390
-  n100 --> n390
-  n92 --> n390
-  n85 --> n390
-  n53 --> n390
-  n45 --> n390
-  n89 --> n390
-  n90 --> n390
-  n388 --> n390
-  n82 --> n390
-  n74 --> n390
-  n83 --> n390
-  n76 --> n390
-  n75 --> n390
-  n88 -.-> n390
+  n114 -.-> n387
+  n386 -.-> n387
+  n44 --> n388
+  n57 --> n388
+  n45 --> n388
+  n101 --> n388
+  n102 --> n388
+  n103 --> n388
+  n78 --> n388
+  n77 --> n388
+  n80 --> n388
+  n60 -.-> n388
+  n93 --> n391
   n55 --> n391
-  n390 --> n391
+  n94 --> n391
   n81 --> n391
   n91 --> n391
   n84 --> n391
   n58 --> n391
   n87 --> n391
+  n97 --> n391
+  n390 --> n391
+  n44 --> n391
   n73 --> n391
-  n45 --> n391
+  n56 --> n391
   n100 --> n391
-  n44 -.-> n392
-  n50 -.-> n392
-  n11 -.-> n393
-  n1 -.-> n394
-  n5 -.-> n394
-  n6 -.-> n394
-  n8 -.-> n394
-  n37 -.-> n394
-  n393 -.-> n394
-  n38 -.-> n394
-  n30 -.-> n395
-  n32 -.-> n396
-  n34 -.-> n396
-  n39 -.-> n396
-  n42 -.-> n396
+  n92 --> n391
+  n85 --> n391
+  n53 --> n391
+  n45 --> n391
+  n89 --> n391
+  n90 --> n391
+  n389 --> n391
+  n82 --> n391
+  n74 --> n391
+  n83 --> n391
+  n76 --> n391
+  n75 --> n391
+  n88 -.-> n391
+  n55 --> n392
+  n391 --> n392
+  n81 --> n392
+  n91 --> n392
+  n84 --> n392
+  n58 --> n392
+  n87 --> n392
+  n73 --> n392
+  n45 --> n392
+  n100 --> n392
+  n44 -.-> n393
+  n50 -.-> n393
+  n11 -.-> n394
+  n1 -.-> n395
+  n5 -.-> n395
+  n6 -.-> n395
+  n8 -.-> n395
+  n37 -.-> n395
+  n394 -.-> n395
+  n38 -.-> n395
+  n30 -.-> n396
+  n32 -.-> n397
+  n34 -.-> n397
+  n39 -.-> n397
+  n42 -.-> n397
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5191,6 +5197,14 @@ A member's transfer to a partnership without election is at fair market value; t
 A non-resident disposing of taxable Canadian property that is not excluded (listed shares, debt, fund units, ordinary inventory, regulated insurers' and banks' property, property taxable only by deeming, options and interests in them, and treaty-exempt property unless sold to a related buyer who gave no notice) may notify in advance and, paying 25% of the estimated gain, obtain a certificate limited to the estimate, and must otherwise notify within 10 days of disposing unless the advance notice covered the buyer, proceeds and ACB; gifts and non-arm's length sales use value; (5.2) property follows its own certificate; and certificates for residential property may be refused while Underused Housing Tax obligations are outstanding.
 
 **Lean:** [`Canteen.ITA.ClearanceCertificates.Property.treatyExempt`](../../Canteen/ITA/S116/ClearanceCertificates.lean#L57), [`Canteen.ITA.ClearanceCertificates.Property.excluded`](../../Canteen/ITA/S116/ClearanceCertificates.lean#L60), [`Canteen.ITA.ClearanceCertificates.Property.inRegime`](../../Canteen/ITA/S116/ClearanceCertificates.lean#L68), [`Canteen.ITA.ClearanceCertificates.measure`](../../Canteen/ITA/S116/ClearanceCertificates.lean#L73), [`Canteen.ITA.ClearanceCertificates.payment`](../../Canteen/ITA/S116/ClearanceCertificates.lean#L77), [`Canteen.ITA.ClearanceCertificates.afterNoticeRequired`](../../Canteen/ITA/S116/ClearanceCertificates.lean#L87), [`Canteen.ITA.ClearanceCertificates.afterNoticeDue`](../../Canteen/ITA/S116/ClearanceCertificates.lean#L93), [`Canteen.ITA.ClearanceCertificates.purchaserNoticeTimely`](../../Canteen/ITA/S116/ClearanceCertificates.lean#L96), [`Canteen.ITA.ClearanceCertificates.certificateIssued`](../../Canteen/ITA/S116/ClearanceCertificates.lean#L101), [`Canteen.ITA.ClearanceCertificates.certificateLimit`](../../Canteen/ITA/S116/ClearanceCertificates.lean#L106), [`Canteen.ITA.ClearanceCertificates.payment_le`](../../Canteen/ITA/S116/ClearanceCertificates.lean#L109), [`Canteen.ITA.ClearanceCertificates.excluded_listed`](../../Canteen/ITA/S116/ClearanceCertificates.lean#L112), [`Canteen.ITA.ClearanceCertificates.explain`](../../Canteen/ITA/S116/ClearanceCertificates.lean#L115)
+
+### R358. Part XIII withholding: who withholds, exceptions and liability; the rental election's mechanics
+
+**Status:** proven · **Citation:** ITA 215, 216(1)-(8) · **Uses:** R83, R357
+
+The payer of an amount subject to Part XIII tax withholds and remits it (a paying agent or a receiving agent instead where one is involved), except an emigrating corporation's deemed dividend to an arm's length non-resident corporation and an individual's residential rent (which the non-resident remits itself), and a payer that fails is liable for the shortfall and may recover it; a 216 return is due within 24 months, or 6 with an undertaking under which the agent remits 25% of the net rent available and tops up to 25% of the gross if the non-resident defaults; the tax withheld over the 216 tax is refunded; and a later disposition producing recapture of CCA claimed under 216 requires a return including it.
+
+**Lean:** [`Canteen.ITA.PartXIIIRemittance.remitter`](../../Canteen/ITA/S215/PartXIIIRemittance.lean#L60), [`Canteen.ITA.PartXIIIRemittance.tax`](../../Canteen/ITA/S215/PartXIIIRemittance.lean#L68), [`Canteen.ITA.PartXIIIRemittance.failureLiability`](../../Canteen/ITA/S215/PartXIIIRemittance.lean#L71), [`Canteen.ITA.PartXIIIRemittance.electionDeadlineMonths`](../../Canteen/ITA/S215/PartXIIIRemittance.lean#L76), [`Canteen.ITA.PartXIIIRemittance.refund`](../../Canteen/ITA/S215/PartXIIIRemittance.lean#L79), [`Canteen.ITA.PartXIIIRemittance.nr6Remittance`](../../Canteen/ITA/S215/PartXIIIRemittance.lean#L82), [`Canteen.ITA.PartXIIIRemittance.nr6Shortfall`](../../Canteen/ITA/S215/PartXIIIRemittance.lean#L85), [`Canteen.ITA.PartXIIIRemittance.laterReturnRequired`](../../Canteen/ITA/S215/PartXIIIRemittance.lean#L90), [`Canteen.ITA.PartXIIIRemittance.laterInclusion`](../../Canteen/ITA/S215/PartXIIIRemittance.lean#L94), [`Canteen.ITA.PartXIIIRemittance.shortfall_tops_up`](../../Canteen/ITA/S215/PartXIIIRemittance.lean#L99), [`Canteen.ITA.PartXIIIRemittance.nr6_le_gross`](../../Canteen/ITA/S215/PartXIIIRemittance.lean#L102), [`Canteen.ITA.PartXIIIRemittance.explain`](../../Canteen/ITA/S215/PartXIIIRemittance.lean#L104)
 
 ### R70. A corporation's year, to taxable income and tax
 

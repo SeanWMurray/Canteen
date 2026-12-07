@@ -356,6 +356,7 @@ import Canteen.ITA.S237_4.DisclosureFiling
 import Canteen.ITA.S237_1.TaxShelters
 import Canteen.ITA.S97.PartnershipTransfers
 import Canteen.ITA.S116.ClearanceCertificates
+import Canteen.ITA.S215.PartXIIIRemittance
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5151,6 +5152,22 @@ def blueprint : Blueprint where
             ``ClearanceCertificates.payment_le, ``ClearanceCertificates.excluded_listed,
             ``ClearanceCertificates.explain],
           uses := ["R84", "R356"] },
+        { id := "R358", kind := .law, title := "Part XIII withholding: who withholds, exceptions and liability; the rental election's mechanics", citation := "ITA 215, 216(1)-(8)"
+          statement := "The payer of an amount subject to Part XIII tax withholds and remits it (a paying agent or a receiving " ++
+            "agent instead where one is involved), except an emigrating corporation's deemed dividend to an arm's " ++
+            "length non-resident corporation and an individual's residential rent (which the non-resident remits " ++
+            "itself), and a payer that fails is liable for the shortfall and may recover it; a 216 return is due " ++
+            "within 24 months, or 6 with an undertaking under which the agent remits 25% of the net rent available " ++
+            "and tops up to 25% of the gross if the non-resident defaults; the tax withheld over the 216 tax is " ++
+            "refunded; and a later disposition producing recapture of CCA claimed under 216 requires a return " ++
+            "including it."
+          lean := [``PartXIIIRemittance.remitter, ``PartXIIIRemittance.tax,
+            ``PartXIIIRemittance.failureLiability, ``PartXIIIRemittance.electionDeadlineMonths,
+            ``PartXIIIRemittance.refund, ``PartXIIIRemittance.nr6Remittance,
+            ``PartXIIIRemittance.nr6Shortfall, ``PartXIIIRemittance.laterReturnRequired,
+            ``PartXIIIRemittance.laterInclusion, ``PartXIIIRemittance.shortfall_tops_up,
+            ``PartXIIIRemittance.nr6_le_gross, ``PartXIIIRemittance.explain],
+          uses := ["R83", "R357"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
