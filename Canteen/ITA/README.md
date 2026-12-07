@@ -423,6 +423,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S15/LoanBenefitRules.lean`: 15(2.1) to (4), 80.4(1) to (8): loan and benefit rules
 - `S39/CapitalLossRules.lean`: 39(3), (4.1), (9), (11) to (13): capital loss rules
 - `S40/NegativeCostRules.lean`: 40(3.111) to (3.2), (12): negative cost rules
+- `S52/CostRules.lean`: 52(1), (2), (7), (8), 69(14): cost rules
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

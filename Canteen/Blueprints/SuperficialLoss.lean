@@ -425,6 +425,7 @@ import Canteen.ITA.S125.PassiveGrindAssociation
 import Canteen.ITA.S15.LoanBenefitRules
 import Canteen.ITA.S39.CapitalLossRules
 import Canteen.ITA.S40.NegativeCostRules
+import Canteen.ITA.S52.CostRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6257,6 +6258,16 @@ def blueprint : Blueprint where
             ``NegativeCostRules.returned_ignored, ``NegativeCostRules.gain_needs_rule,
             ``NegativeCostRules.flowThrough_le, ``NegativeCostRules.explain],
           uses := ["R8", "R101", "R299", "R425"] },
+        { id := "R427", kind := .law, title := "Cost of property included in income, dividends in kind, shares for a branch's property, shares of a corporation becoming resident, and corporations formed in a series", citation := "ITA 52(1), (2), (7), (8), 69(14)"
+          statement := "An amount in respect of a property's value included in income is added to its cost; a dividend in kind " ++
+            "is acquired and disposed of at value; shares received in a 219(1)(l) transfer cost at most the paid-up " ++
+            "capital increase; a non-resident's shares of a corporation becoming resident cost their value; and a " ++
+            "corporation formed in a series is affiliated from before it began."
+          lean := [``CostRules.costWithInclusion, ``CostRules.inKind, ``CostRules.corporationGain,
+            ``CostRules.branchShareCost, ``CostRules.immigrationCost, ``CostRules.affiliatedBeforeSeries,
+            ``CostRules.stock_dividend, ``CostRules.branch_le, ``CostRules.section7_excluded,
+            ``CostRules.explain],
+          uses := ["R86", "R154", "R178", "R426"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

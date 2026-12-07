@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 466 statements:** 447 proven, 16 encoded, 3 not formalized.
+**Status of the 467 statements:** 448 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -466,16 +466,17 @@ graph TD
   n453["R424 · Connected persons, pertinent loans, partnership lending, the employee share trust and employee ownership trust exceptions, income bonds, and the deemed interest benefit"]:::proven
   n454["R425 · Bonds bought back, partnerships' Canadian securities, the business investment loss reduction, recovered debts, guarantees and repaid assistance"]:::proven
   n455["R426 · A partner's negative cost: professional partnerships, contributions returned in a series, specified members by design, excluded interests and priority; flow-through share gifts"]:::proven
-  n456["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n457["R87 · The student loan interest credit"]:::proven
-  n458["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n459["R35 · An individual's year, to taxable income and tax"]:::proven
-  n460["R48 · The minimum tax"]:::proven
-  n461["R11 · The principal residence exemption"]:::proven
-  n462["R2 · Cost of the substituted property"]:::proven
-  n463["N1 · Inputs decided by other provisions"]:::notFormalized
-  n464["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n465["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n456["R427 · Cost of property included in income, dividends in kind, shares for a branch's property, shares of a corporation becoming resident, and corporations formed in a series"]:::proven
+  n457["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n458["R87 · The student loan interest credit"]:::proven
+  n459["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n460["R35 · An individual's year, to taxable income and tax"]:::proven
+  n461["R48 · The minimum tax"]:::proven
+  n462["R11 · The principal residence exemption"]:::proven
+  n463["R2 · Cost of the substituted property"]:::proven
+  n464["N1 · Inputs decided by other provisions"]:::notFormalized
+  n465["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n466["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1195,59 +1196,63 @@ graph TD
   n130 --> n455
   n328 --> n455
   n454 --> n455
-  n44 --> n456
-  n45 --> n456
-  n57 --> n456
-  n60 --> n456
-  n77 --> n456
-  n78 --> n456
-  n80 --> n456
-  n101 --> n456
-  n102 --> n456
-  n103 --> n456
-  n44 --> n459
-  n45 --> n459
-  n53 --> n459
-  n55 --> n459
-  n56 --> n459
-  n58 --> n459
-  n73 --> n459
-  n74 --> n459
-  n75 --> n459
-  n76 --> n459
-  n81 --> n459
-  n82 --> n459
-  n83 --> n459
-  n84 --> n459
-  n85 --> n459
-  n87 --> n459
-  n88 --> n459
-  n89 --> n459
-  n90 --> n459
-  n91 --> n459
-  n92 --> n459
-  n93 --> n459
-  n94 --> n459
-  n97 --> n459
-  n100 --> n459
-  n457 --> n459
-  n458 --> n459
+  n117 --> n456
+  n183 --> n456
+  n207 --> n456
+  n455 --> n456
+  n44 --> n457
+  n45 --> n457
+  n57 --> n457
+  n60 --> n457
+  n77 --> n457
+  n78 --> n457
+  n80 --> n457
+  n101 --> n457
+  n102 --> n457
+  n103 --> n457
+  n44 --> n460
+  n45 --> n460
+  n53 --> n460
+  n55 --> n460
+  n56 --> n460
+  n58 --> n460
+  n73 --> n460
+  n74 --> n460
+  n75 --> n460
+  n76 --> n460
+  n81 --> n460
+  n82 --> n460
+  n83 --> n460
+  n84 --> n460
+  n85 --> n460
+  n87 --> n460
+  n88 --> n460
+  n89 --> n460
+  n90 --> n460
+  n91 --> n460
+  n92 --> n460
+  n93 --> n460
+  n94 --> n460
+  n97 --> n460
+  n100 --> n460
+  n458 --> n460
   n459 --> n460
-  n44 --> n461
-  n50 --> n461
-  n11 --> n462
-  n1 --> n463
-  n5 --> n463
-  n6 --> n463
-  n8 --> n463
-  n37 --> n463
-  n462 --> n463
-  n38 --> n463
-  n30 --> n464
-  n32 --> n465
-  n34 --> n465
-  n39 --> n465
-  n42 --> n465
+  n460 --> n461
+  n44 --> n462
+  n50 --> n462
+  n11 --> n463
+  n1 --> n464
+  n5 --> n464
+  n6 --> n464
+  n8 --> n464
+  n37 --> n464
+  n463 --> n464
+  n38 --> n464
+  n30 --> n465
+  n32 --> n466
+  n34 --> n466
+  n39 --> n466
+  n42 --> n466
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1720,16 +1725,17 @@ graph TD
   n453["R424"]:::proven
   n454["R425"]:::proven
   n455["R426"]:::proven
-  n456["R70"]:::proven
-  n457["R87"]:::proven
-  n458["R94"]:::proven
-  n459["R35"]:::proven
-  n460["R48"]:::proven
-  n461["R11"]:::proven
-  n462["R2"]:::proven
-  n463["N1"]:::notFormalized
-  n464["N2"]:::notFormalized
-  n465["N4"]:::notFormalized
+  n456["R427"]:::proven
+  n457["R70"]:::proven
+  n458["R87"]:::proven
+  n459["R94"]:::proven
+  n460["R35"]:::proven
+  n461["R48"]:::proven
+  n462["R11"]:::proven
+  n463["R2"]:::proven
+  n464["N1"]:::notFormalized
+  n465["N2"]:::notFormalized
+  n466["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2536,68 +2542,72 @@ graph TD
   n130 -.-> n455
   n328 -.-> n455
   n454 -.-> n455
-  n44 --> n456
-  n57 --> n456
-  n45 --> n456
-  n101 --> n456
-  n102 --> n456
-  n103 --> n456
-  n78 --> n456
-  n77 --> n456
-  n80 --> n456
-  n60 -.-> n456
-  n93 --> n459
-  n55 --> n459
-  n94 --> n459
-  n81 --> n459
-  n91 --> n459
-  n84 --> n459
-  n58 --> n459
-  n87 --> n459
-  n97 --> n459
-  n458 --> n459
-  n44 --> n459
-  n73 --> n459
-  n56 --> n459
-  n100 --> n459
-  n92 --> n459
-  n85 --> n459
-  n53 --> n459
-  n45 --> n459
-  n89 --> n459
-  n90 --> n459
-  n457 --> n459
-  n82 --> n459
-  n74 --> n459
-  n83 --> n459
-  n76 --> n459
-  n75 --> n459
-  n88 -.-> n459
+  n117 -.-> n456
+  n183 -.-> n456
+  n207 -.-> n456
+  n455 -.-> n456
+  n44 --> n457
+  n57 --> n457
+  n45 --> n457
+  n101 --> n457
+  n102 --> n457
+  n103 --> n457
+  n78 --> n457
+  n77 --> n457
+  n80 --> n457
+  n60 -.-> n457
+  n93 --> n460
   n55 --> n460
-  n459 --> n460
+  n94 --> n460
   n81 --> n460
   n91 --> n460
   n84 --> n460
   n58 --> n460
   n87 --> n460
+  n97 --> n460
+  n459 --> n460
+  n44 --> n460
   n73 --> n460
-  n45 --> n460
+  n56 --> n460
   n100 --> n460
-  n44 -.-> n461
-  n50 -.-> n461
-  n11 -.-> n462
-  n1 -.-> n463
-  n5 -.-> n463
-  n6 -.-> n463
-  n8 -.-> n463
-  n37 -.-> n463
-  n462 -.-> n463
-  n38 -.-> n463
-  n30 -.-> n464
-  n32 -.-> n465
-  n34 -.-> n465
-  n39 -.-> n465
-  n42 -.-> n465
+  n92 --> n460
+  n85 --> n460
+  n53 --> n460
+  n45 --> n460
+  n89 --> n460
+  n90 --> n460
+  n458 --> n460
+  n82 --> n460
+  n74 --> n460
+  n83 --> n460
+  n76 --> n460
+  n75 --> n460
+  n88 -.-> n460
+  n55 --> n461
+  n460 --> n461
+  n81 --> n461
+  n91 --> n461
+  n84 --> n461
+  n58 --> n461
+  n87 --> n461
+  n73 --> n461
+  n45 --> n461
+  n100 --> n461
+  n44 -.-> n462
+  n50 -.-> n462
+  n11 -.-> n463
+  n1 -.-> n464
+  n5 -.-> n464
+  n6 -.-> n464
+  n8 -.-> n464
+  n37 -.-> n464
+  n463 -.-> n464
+  n38 -.-> n464
+  n30 -.-> n465
+  n32 -.-> n466
+  n34 -.-> n466
+  n39 -.-> n466
+  n42 -.-> n466
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6264,6 +6274,14 @@ Buying back one's own bond below its issue price gives a capital gain, above the
 A capital contribution returned to the member in a series by a loan, distribution or debt is ignored in its adjusted cost base; a member avoiding specified member status is deemed one; an interest in a partnership running the same business since February 22, 1994 without substantial new capital or debt is excluded; 40(3.1) displaces 40(3) and gives way to 98(1)(c); and a gift of flow-through shares gives a further capital gain up to the exemption threshold.
 
 **Lean:** [`Canteen.ITA.NegativeCostRules.professionalPartnership`](../../Canteen/ITA/S40/NegativeCostRules.lean#L34), [`Canteen.ITA.NegativeCostRules.specifiedMember`](../../Canteen/ITA/S40/NegativeCostRules.lean#L37), [`Canteen.ITA.NegativeCostRules.excludedInterest`](../../Canteen/ITA/S40/NegativeCostRules.lean#L40), [`Canteen.ITA.NegativeCostRules.countedContributions`](../../Canteen/ITA/S40/NegativeCostRules.lean#L50), [`Canteen.ITA.NegativeCostRules.gainApplies`](../../Canteen/ITA/S40/NegativeCostRules.lean#L53), [`Canteen.ITA.NegativeCostRules.gain`](../../Canteen/ITA/S40/NegativeCostRules.lean#L58), [`Canteen.ITA.NegativeCostRules.ordinaryRuleApplies`](../../Canteen/ITA/S40/NegativeCostRules.lean#L63), [`Canteen.ITA.NegativeCostRules.flowThroughGain`](../../Canteen/ITA/S40/NegativeCostRules.lean#L66), [`Canteen.ITA.NegativeCostRules.returned_ignored`](../../Canteen/ITA/S40/NegativeCostRules.lean#L69), [`Canteen.ITA.NegativeCostRules.gain_needs_rule`](../../Canteen/ITA/S40/NegativeCostRules.lean#L76), [`Canteen.ITA.NegativeCostRules.flowThrough_le`](../../Canteen/ITA/S40/NegativeCostRules.lean#L78), [`Canteen.ITA.NegativeCostRules.explain`](../../Canteen/ITA/S40/NegativeCostRules.lean#L80)
+
+### R427. Cost of property included in income, dividends in kind, shares for a branch's property, shares of a corporation becoming resident, and corporations formed in a series
+
+**Status:** proven · **Citation:** ITA 52(1), (2), (7), (8), 69(14) · **Uses:** R86, R154, R178, R426
+
+An amount in respect of a property's value included in income is added to its cost; a dividend in kind is acquired and disposed of at value; shares received in a 219(1)(l) transfer cost at most the paid-up capital increase; a non-resident's shares of a corporation becoming resident cost their value; and a corporation formed in a series is affiliated from before it began.
+
+**Lean:** [`Canteen.ITA.CostRules.costWithInclusion`](../../Canteen/ITA/S52/CostRules.lean#L35), [`Canteen.ITA.CostRules.inKind`](../../Canteen/ITA/S52/CostRules.lean#L41), [`Canteen.ITA.CostRules.corporationGain`](../../Canteen/ITA/S52/CostRules.lean#L45), [`Canteen.ITA.CostRules.branchShareCost`](../../Canteen/ITA/S52/CostRules.lean#L50), [`Canteen.ITA.CostRules.immigrationCost`](../../Canteen/ITA/S52/CostRules.lean#L55), [`Canteen.ITA.CostRules.affiliatedBeforeSeries`](../../Canteen/ITA/S52/CostRules.lean#L61), [`Canteen.ITA.CostRules.stock_dividend`](../../Canteen/ITA/S52/CostRules.lean#L66), [`Canteen.ITA.CostRules.branch_le`](../../Canteen/ITA/S52/CostRules.lean#L68), [`Canteen.ITA.CostRules.section7_excluded`](../../Canteen/ITA/S52/CostRules.lean#L70), [`Canteen.ITA.CostRules.explain`](../../Canteen/ITA/S52/CostRules.lean#L73)
 
 ### R70. A corporation's year, to taxable income and tax
 
