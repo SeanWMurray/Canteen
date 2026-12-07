@@ -436,8 +436,9 @@ flowchart BT
   v427["84, 84.1 surplus stripping rules"]:::prov
   v428["186 Part IV rules"]:::prov
   v429["111(12) foreign currency debts"]:::prov
-  v430["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v431["50(2) bad personal-use debts"]:::prov
+  v430["125 deemed association for the grind"]:::prov
+  v431["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v432["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -593,13 +594,13 @@ flowchart BT
   v385 --> v416
   v385 --> v417
   v385 --> v424
-  v19 --> v430
-  v20 --> v430
-  v32 --> v430
-  v80 --> v430
-  v71 --> v430
-  v81 --> v430
-  v73 --> v430
-  v35 --> v430
+  v19 --> v431
+  v20 --> v431
+  v32 --> v431
+  v80 --> v431
+  v71 --> v431
+  v81 --> v431
+  v73 --> v431
+  v35 --> v431
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

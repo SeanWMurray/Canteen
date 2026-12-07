@@ -421,6 +421,7 @@ import Canteen.ITA.S112.FinancialInstitutionShares
 import Canteen.ITA.S84_1.SurplusStrippingRules
 import Canteen.ITA.S186.PartIVRules
 import Canteen.ITA.S111.ForeignCurrencyDebtLoss
+import Canteen.ITA.S125.PassiveGrindAssociation
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6198,6 +6199,16 @@ def blueprint : Blueprint where
             ``ForeignCurrencyDebtLoss.loss_or_gain, ``ForeignCurrencyDebtLoss.same_rate,
             ``ForeignCurrencyDebtLoss.explain],
           uses := ["R109", "R225", "R421"] },
+        { id := "R423", kind := .law, title := "Business limit assigned away, and corporations deemed associated for the passive income grind", citation := "ITA 125(3.1), (5.2)"
+          statement := "A corporation's business limit is reduced by what it assigns under 125(3.2); and a corporation that " ++
+            "lends or transfers property to a related but unassociated corporation, one reason being to reduce the " ++
+            "group's adjusted aggregate investment income, is deemed associated with it for the passive income grind."
+          lean := [``PassiveGrindAssociation.limitAfterAssignments, ``PassiveGrindAssociation.Related,
+            ``PassiveGrindAssociation.Related.deemedAssociated, ``PassiveGrindAssociation.e,
+            ``PassiveGrindAssociation.grind, ``PassiveGrindAssociation.limit_le,
+            ``PassiveGrindAssociation.own_le, ``PassiveGrindAssociation.no_purpose,
+            ``PassiveGrindAssociation.explain],
+          uses := ["R72", "R136", "R198", "R415", "R422"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
