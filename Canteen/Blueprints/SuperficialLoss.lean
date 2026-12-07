@@ -429,6 +429,7 @@ import Canteen.ITA.S52.CostRules
 import Canteen.ITA.S127.CreditOrdering
 import Canteen.ITA.S258.ForeignPreferredDividends
 import Canteen.ITA.S20.ReserveRecoveryRules
+import Canteen.ITA.S88.WindUpInterestCapacity
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6305,6 +6306,17 @@ def blueprint : Blueprint where
             ``ReserveRecoveryRules.soft_le, ``ReserveRecoveryRules.no_revival,
             ``ReserveRecoveryRules.explain],
           uses := ["R28", "R37", "R78", "R257", "R307", "R429"] },
+        { id := "R431", kind := .law, title := "Interest capacity and adjusted taxable income carried up on a winding-up", citation := "ITA 88(1.11), (1.12)"
+          statement := "On an 88(1.1) winding-up, the subsidiary's excess, absorbed and transferred capacity counts toward the " ++
+            "parent's cumulative unused excess capacity in the parent year in which each subsidiary year ended; and " ++
+            "when the parent deducts an inherited non-capital loss, the 18.2(1) adjusted taxable income addition uses " ++
+            "the subsidiary's interest and add-back amounts for its loss year."
+          lean := [``WindUpInterestCapacity.Capacity, ``WindUpInterestCapacity.Capacity.unused,
+            ``WindUpInterestCapacity.combined, ``WindUpInterestCapacity.cumulative,
+            ``WindUpInterestCapacity.additionH, ``WindUpInterestCapacity.parentAdditionH,
+            ``WindUpInterestCapacity.cumulative_mono, ``WindUpInterestCapacity.additionH_le,
+            ``WindUpInterestCapacity.explain],
+          uses := ["R32", "R144", "R190", "R320", "R430"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -427,6 +427,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S127/CreditOrdering.lean`: 126(2.3), 127(6), (23): credit ordering
 - `S258/ForeignPreferredDividends.lean`: 258(2) to (6): foreign preferred dividends as interest
 - `S20/ReserveRecoveryRules.lean`: 20(4.2), (6), (29), 44(1.01), 50(1.1): reserves and recoveries
+- `S88/WindUpInterestCapacity.lean`: 88(1.11), (1.12): interest capacity on a winding-up
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
