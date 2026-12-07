@@ -364,6 +364,7 @@ import Canteen.ITA.S210_2.DesignatedBeneficiaries
 import Canteen.ITA.S227.WithholdingTrust
 import Canteen.ITA.S153.SourceWithholding
 import Canteen.ITA.S161.InstalmentInterest
+import Canteen.ITA.S163.FalseStatements
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5291,6 +5292,23 @@ def blueprint : Blueprint where
             ``InstalmentInterest.least_le_head, ``InstalmentInterest.carryback_after,
             ``InstalmentInterest.explain],
           uses := ["R220", "R364"] },
+        { id := "R366", kind := .law, title := "Penalties: repeated failure to report, gross negligence, flow-through renunciations, foreign reporting and trust returns", citation := "ITA 163"
+          statement := "A second failure within four years to report $500 or more costs the lesser of 10% of it and half the " ++
+            "gross-negligence base net of withholding; a knowing or grossly negligent false statement costs the " ++
+            "greater of $100 and half the tax on the understatement (unreported income net of its deductions, and " ++
+            "deductions claimed beyond those allowed, carrybacks ignored) plus refundable credits overclaimed; false " ++
+            "flow-through renunciations cost 25% of the excess known; false foreign reporting costs $24,000 or 5% of " ++
+            "contributions, foreign property cost, or the affiliate's shares and debt (20% of what controlled " ++
+            "affiliates hold, trusts as 100-share corporations), or $2,500 or 5% of trust distributions and loans; " ++
+            "and a false or missing trust return costs the greater of $2,500 and 5% of its property; the Minister " ++
+            "bears the burden of proof."
+          lean := [``FalseStatements.Understatement.total, ``FalseStatements.taxAttributable,
+            ``FalseStatements.creditsOverclaimed, ``FalseStatements.grossNegligencePenalty,
+            ``FalseStatements.repeatedLiable, ``FalseStatements.repeatedPenalty,
+            ``FalseStatements.flowThroughPenalty, ``FalseStatements.foreignPenalty,
+            ``FalseStatements.trustShares, ``FalseStatements.trustReturnPenalty, ``FalseStatements.gn_floor,
+            ``FalseStatements.repeated_le_tenth, ``FalseStatements.foreign_floor, ``FalseStatements.explain],
+          uses := ["R246", "R365"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
