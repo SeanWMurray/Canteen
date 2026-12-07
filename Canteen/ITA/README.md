@@ -430,6 +430,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S88/WindUpInterestCapacity.lean`: 88(1.11), (1.12): interest capacity on a winding-up
 - `S13/VesselClasses.lean`: 13(4.01), (14), (16), (17): vessel classes
 - `S253_1/LimitedPartnerRules.lean`: 253.1, 100(1.2), 85(1.3): limited partner rules
+- `S70/FarmTrustRollovers.lean`: 70(9.1) to (9.31), (9.6), (12), (14): farm trust rollovers
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

@@ -432,6 +432,7 @@ import Canteen.ITA.S20.ReserveRecoveryRules
 import Canteen.ITA.S88.WindUpInterestCapacity
 import Canteen.ITA.S13.VesselClasses
 import Canteen.ITA.S253_1.LimitedPartnerRules
+import Canteen.ITA.S70.FarmTrustRollovers
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6339,6 +6340,20 @@ def blueprint : Blueprint where
             ``LimitedPartnerRules.whollyOwned, ``LimitedPartnerRules.charity_cap,
             ``LimitedPartnerRules.small_taint, ``LimitedPartnerRules.explain],
           uses := ["R17", "R103", "R432"] },
+        { id := "R434", kind := .law, title := "Farm and fishing property passing from a spousal trust to the settlor's child or back to a parent, NISA accounts, and designated order of depreciable dispositions on death", citation := "ITA 70(9.1), (9.11), (9.3), (9.31), (9.6), (12), (14)"
+          statement := "Farm or fishing land, depreciable property, family farm or fishing corporation shares and partnership " ++
+            "interests passing from a spousal trust to the settlor's resident child roll over at adjusted cost base " ++
+            "or the depreciable amount, or an elected amount up to fair market value, a non-residual partnership " ++
+            "interest not being disposed of; the same applies to rollover property passing back to a parent on " ++
+            "election; a NISA account counts as nil in the family farm corporation test; and depreciable properties " ++
+            "of a class disposed of on death are taken one at a time in the designated order."
+          lean := [``FarmTrustRollovers.Kind, ``FarmTrustRollovers.Recipient, ``FarmTrustRollovers.Transfer,
+            ``FarmTrustRollovers.Transfer.proceeds, ``FarmTrustRollovers.Transfer.recipientCost,
+            ``FarmTrustRollovers.familyFarmCorporation, ``FarmTrustRollovers.sequentialAmounts,
+            ``FarmTrustRollovers.no_election_floor, ``FarmTrustRollovers.clamp_le,
+            ``FarmTrustRollovers.other_no_rollover, ``FarmTrustRollovers.nisa_ignored,
+            ``FarmTrustRollovers.sequential_length, ``FarmTrustRollovers.explain],
+          uses := ["R283", "R433"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
