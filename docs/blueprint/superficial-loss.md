@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 472 statements:** 453 proven, 16 encoded, 3 not formalized.
+**Status of the 473 statements:** 454 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -472,16 +472,17 @@ graph TD
   n459["R430 · Bad debts on class 14.1 property, food and transportation reserves, soft costs against rent, the pandemic pause in replacement periods, and worthless shares revived"]:::proven
   n460["R431 · Interest capacity and adjusted taxable income carried up on a winding-up"]:::proven
   n461["R432 · Vessel conversion classes, the vessel proceeds election, and the pandemic pause in depreciable replacement periods"]:::proven
-  n462["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n463["R87 · The student loan interest credit"]:::proven
-  n464["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n465["R35 · An individual's year, to taxable income and tax"]:::proven
-  n466["R48 · The minimum tax"]:::proven
-  n467["R11 · The principal residence exemption"]:::proven
-  n468["R2 · Cost of the substituted property"]:::proven
-  n469["N1 · Inputs decided by other provisions"]:::notFormalized
-  n470["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n471["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n462["R433 · Limited partners not carrying on the partnership's business, small taints on partnership interest sales, and wholly owned corporations for 85(1)"]:::proven
+  n463["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n464["R87 · The student loan interest credit"]:::proven
+  n465["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n466["R35 · An individual's year, to taxable income and tax"]:::proven
+  n467["R48 · The minimum tax"]:::proven
+  n468["R11 · The principal residence exemption"]:::proven
+  n469["R2 · Cost of the substituted property"]:::proven
+  n470["N1 · Inputs decided by other provisions"]:::notFormalized
+  n471["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n472["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1229,59 +1230,62 @@ graph TD
   n151 --> n461
   n459 --> n461
   n460 --> n461
-  n44 --> n462
-  n45 --> n462
-  n57 --> n462
-  n60 --> n462
-  n77 --> n462
-  n78 --> n462
-  n80 --> n462
-  n101 --> n462
-  n102 --> n462
-  n103 --> n462
-  n44 --> n465
-  n45 --> n465
-  n53 --> n465
-  n55 --> n465
-  n56 --> n465
-  n58 --> n465
-  n73 --> n465
-  n74 --> n465
-  n75 --> n465
-  n76 --> n465
-  n81 --> n465
-  n82 --> n465
-  n83 --> n465
-  n84 --> n465
-  n85 --> n465
-  n87 --> n465
-  n88 --> n465
-  n89 --> n465
-  n90 --> n465
-  n91 --> n465
-  n92 --> n465
-  n93 --> n465
-  n94 --> n465
-  n97 --> n465
-  n100 --> n465
-  n463 --> n465
-  n464 --> n465
+  n51 --> n462
+  n132 --> n462
+  n461 --> n462
+  n44 --> n463
+  n45 --> n463
+  n57 --> n463
+  n60 --> n463
+  n77 --> n463
+  n78 --> n463
+  n80 --> n463
+  n101 --> n463
+  n102 --> n463
+  n103 --> n463
+  n44 --> n466
+  n45 --> n466
+  n53 --> n466
+  n55 --> n466
+  n56 --> n466
+  n58 --> n466
+  n73 --> n466
+  n74 --> n466
+  n75 --> n466
+  n76 --> n466
+  n81 --> n466
+  n82 --> n466
+  n83 --> n466
+  n84 --> n466
+  n85 --> n466
+  n87 --> n466
+  n88 --> n466
+  n89 --> n466
+  n90 --> n466
+  n91 --> n466
+  n92 --> n466
+  n93 --> n466
+  n94 --> n466
+  n97 --> n466
+  n100 --> n466
+  n464 --> n466
   n465 --> n466
-  n44 --> n467
-  n50 --> n467
-  n11 --> n468
-  n1 --> n469
-  n5 --> n469
-  n6 --> n469
-  n8 --> n469
-  n37 --> n469
-  n468 --> n469
-  n38 --> n469
-  n30 --> n470
-  n32 --> n471
-  n34 --> n471
-  n39 --> n471
-  n42 --> n471
+  n466 --> n467
+  n44 --> n468
+  n50 --> n468
+  n11 --> n469
+  n1 --> n470
+  n5 --> n470
+  n6 --> n470
+  n8 --> n470
+  n37 --> n470
+  n469 --> n470
+  n38 --> n470
+  n30 --> n471
+  n32 --> n472
+  n34 --> n472
+  n39 --> n472
+  n42 --> n472
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1760,16 +1764,17 @@ graph TD
   n459["R430"]:::proven
   n460["R431"]:::proven
   n461["R432"]:::proven
-  n462["R70"]:::proven
-  n463["R87"]:::proven
-  n464["R94"]:::proven
-  n465["R35"]:::proven
-  n466["R48"]:::proven
-  n467["R11"]:::proven
-  n468["R2"]:::proven
-  n469["N1"]:::notFormalized
-  n470["N2"]:::notFormalized
-  n471["N4"]:::notFormalized
+  n462["R433"]:::proven
+  n463["R70"]:::proven
+  n464["R87"]:::proven
+  n465["R94"]:::proven
+  n466["R35"]:::proven
+  n467["R48"]:::proven
+  n468["R11"]:::proven
+  n469["R2"]:::proven
+  n470["N1"]:::notFormalized
+  n471["N2"]:::notFormalized
+  n472["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2604,68 +2609,71 @@ graph TD
   n151 -.-> n461
   n459 -.-> n461
   n460 -.-> n461
-  n44 --> n462
-  n57 --> n462
-  n45 --> n462
-  n101 --> n462
-  n102 --> n462
-  n103 --> n462
-  n78 --> n462
-  n77 --> n462
-  n80 --> n462
-  n60 -.-> n462
-  n93 --> n465
-  n55 --> n465
-  n94 --> n465
-  n81 --> n465
-  n91 --> n465
-  n84 --> n465
-  n58 --> n465
-  n87 --> n465
-  n97 --> n465
-  n464 --> n465
-  n44 --> n465
-  n73 --> n465
-  n56 --> n465
-  n100 --> n465
-  n92 --> n465
-  n85 --> n465
-  n53 --> n465
-  n45 --> n465
-  n89 --> n465
-  n90 --> n465
-  n463 --> n465
-  n82 --> n465
-  n74 --> n465
-  n83 --> n465
-  n76 --> n465
-  n75 --> n465
-  n88 -.-> n465
+  n51 -.-> n462
+  n132 -.-> n462
+  n461 -.-> n462
+  n44 --> n463
+  n57 --> n463
+  n45 --> n463
+  n101 --> n463
+  n102 --> n463
+  n103 --> n463
+  n78 --> n463
+  n77 --> n463
+  n80 --> n463
+  n60 -.-> n463
+  n93 --> n466
   n55 --> n466
-  n465 --> n466
+  n94 --> n466
   n81 --> n466
   n91 --> n466
   n84 --> n466
   n58 --> n466
   n87 --> n466
+  n97 --> n466
+  n465 --> n466
+  n44 --> n466
   n73 --> n466
-  n45 --> n466
+  n56 --> n466
   n100 --> n466
-  n44 -.-> n467
-  n50 -.-> n467
-  n11 -.-> n468
-  n1 -.-> n469
-  n5 -.-> n469
-  n6 -.-> n469
-  n8 -.-> n469
-  n37 -.-> n469
-  n468 -.-> n469
-  n38 -.-> n469
-  n30 -.-> n470
-  n32 -.-> n471
-  n34 -.-> n471
-  n39 -.-> n471
-  n42 -.-> n471
+  n92 --> n466
+  n85 --> n466
+  n53 --> n466
+  n45 --> n466
+  n89 --> n466
+  n90 --> n466
+  n464 --> n466
+  n82 --> n466
+  n74 --> n466
+  n83 --> n466
+  n76 --> n466
+  n75 --> n466
+  n88 -.-> n466
+  n55 --> n467
+  n466 --> n467
+  n81 --> n467
+  n91 --> n467
+  n84 --> n467
+  n58 --> n467
+  n87 --> n467
+  n73 --> n467
+  n45 --> n467
+  n100 --> n467
+  n44 -.-> n468
+  n50 -.-> n468
+  n11 -.-> n469
+  n1 -.-> n470
+  n5 -.-> n470
+  n6 -.-> n470
+  n8 -.-> n470
+  n37 -.-> n470
+  n469 -.-> n470
+  n38 -.-> n470
+  n30 -.-> n471
+  n32 -.-> n472
+  n34 -.-> n472
+  n39 -.-> n472
+  n42 -.-> n472
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6380,6 +6388,14 @@ On an 88(1.1) winding-up, the subsidiary's excess, absorbed and transferred capa
 A vessel's conversion costs form a separate class that rejoins the vessel's class on its disposition; the owner may elect to credit a vessel's proceeds to another vessel class it owns, deferring recapture; and the 13(4) replacement period does not run from March 15, 2020 to March 12, 2022.
 
 **Lean:** [`Canteen.ITA.VesselClasses.pausedDays`](../../Canteen/ITA/S13/VesselClasses.lean#L28), [`Canteen.ITA.VesselClasses.extendedDeadline`](../../Canteen/ITA/S13/VesselClasses.lean#L33), [`Canteen.ITA.VesselClasses.Vessel`](../../Canteen/ITA/S13/VesselClasses.lean#L38), [`Canteen.ITA.VesselClasses.Vessel.mergedUcc`](../../Canteen/ITA/S13/VesselClasses.lean#L48), [`Canteen.ITA.VesselClasses.Vessel.recapture`](../../Canteen/ITA/S13/VesselClasses.lean#L51), [`Canteen.ITA.VesselClasses.Vessel.otherClassUcc`](../../Canteen/ITA/S13/VesselClasses.lean#L57), [`Canteen.ITA.VesselClasses.election_helps`](../../Canteen/ITA/S13/VesselClasses.lean#L60), [`Canteen.ITA.VesselClasses.conversion_shelters`](../../Canteen/ITA/S13/VesselClasses.lean#L64), [`Canteen.ITA.VesselClasses.explain`](../../Canteen/ITA/S13/VesselClasses.lean#L67)
+
+### R433. Limited partners not carrying on the partnership's business, small taints on partnership interest sales, and wholly owned corporations for 85(1)
+
+**Status:** proven · **Citation:** ITA 253.1(1), (2), 100(1.2), 85(1.3) · **Uses:** R17, R103, R432
+
+A trust or corporation with limited liability does not carry on a partnership's business merely by holding its interest, nor does a charity at arm's length with the general partners holding at most 20%; 100(1) does not apply to a sale to a partnership or non-discretionary trust whose exempt or non-resident taint is at most 10%; and a wholly owned corporation for 85(1) is owned by the taxpayer and its wholly owned corporations, directors' qualifying shares aside.
+
+**Lean:** [`Canteen.ITA.LimitedPartnerRules.notCarryingOn`](../../Canteen/ITA/S253_1/LimitedPartnerRules.lean#L33), [`Canteen.ITA.LimitedPartnerRules.charityNotCarryingOn`](../../Canteen/ITA/S253_1/LimitedPartnerRules.lean#L36), [`Canteen.ITA.LimitedPartnerRules.section100Applies`](../../Canteen/ITA/S253_1/LimitedPartnerRules.lean#L42), [`Canteen.ITA.LimitedPartnerRules.Holder`](../../Canteen/ITA/S253_1/LimitedPartnerRules.lean#L49), [`Canteen.ITA.LimitedPartnerRules.whollyOwned`](../../Canteen/ITA/S253_1/LimitedPartnerRules.lean#L53), [`Canteen.ITA.LimitedPartnerRules.charity_cap`](../../Canteen/ITA/S253_1/LimitedPartnerRules.lean#L56), [`Canteen.ITA.LimitedPartnerRules.small_taint`](../../Canteen/ITA/S253_1/LimitedPartnerRules.lean#L59), [`Canteen.ITA.LimitedPartnerRules.explain`](../../Canteen/ITA/S253_1/LimitedPartnerRules.lean#L62)
 
 ### R70. A corporation's year, to taxable income and tax
 

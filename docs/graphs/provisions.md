@@ -446,8 +446,9 @@ flowchart BT
   v437["20, 44, 50 reserves and recoveries"]:::prov
   v438["88 interest capacity on a winding-up"]:::prov
   v439["13 vessel classes"]:::prov
-  v440["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v441["50(2) bad personal-use debts"]:::prov
+  v440["253.1 limited partner rules"]:::prov
+  v441["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v442["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -603,13 +604,13 @@ flowchart BT
   v385 --> v416
   v385 --> v417
   v385 --> v424
-  v19 --> v440
-  v20 --> v440
-  v32 --> v440
-  v80 --> v440
-  v71 --> v440
-  v81 --> v440
-  v73 --> v440
-  v35 --> v440
+  v19 --> v441
+  v20 --> v441
+  v32 --> v441
+  v80 --> v441
+  v71 --> v441
+  v81 --> v441
+  v73 --> v441
+  v35 --> v441
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
