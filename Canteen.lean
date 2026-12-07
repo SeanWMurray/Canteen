@@ -427,6 +427,7 @@ import Canteen.ITA.S138_1.SegregatedFundMergers
 import Canteen.ITA.S128_2.CorporateMigration
 import Canteen.ITA.S110_6.ExemptionLimits
 import Canteen.ITA.S248.SalesTaxCredits
+import Canteen.ITA.S248.GeneralRules
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -899,3 +900,4 @@ import Canteen.Tests.SegregatedFundMergers
 import Canteen.Tests.CorporateMigration
 import Canteen.Tests.ExemptionLimits
 import Canteen.Tests.SalesTaxCredits
+import Canteen.Tests.GeneralRules

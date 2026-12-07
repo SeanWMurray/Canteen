@@ -398,6 +398,7 @@ import Canteen.ITA.S138_1.SegregatedFundMergers
 import Canteen.ITA.S128_2.CorporateMigration
 import Canteen.ITA.S110_6.ExemptionLimits
 import Canteen.ITA.S248.SalesTaxCredits
+import Canteen.ITA.S248.GeneralRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5859,6 +5860,20 @@ def blueprint : Blueprint where
             ``SalesTaxCredits.costAfterChangeOfUse, ``SalesTaxCredits.rebate_same,
             ``SalesTaxCredits.netCost_le, ``SalesTaxCredits.explain],
           uses := ["R378", "R398"] },
+        { id := "R400", kind := .law, title := "General rules: available for use, partitions, accounting methods, debts, no double counting, limited-recourse gift repayments, synthetic equity and the substantive CCPC anti-avoidance rule", citation := "ITA 248(19) to (21), (24), (26) to (28), (34), (42), (43)"
+          statement := "A partition of co-owned property is a disposition and acquisition only to the extent a co-owner's value " ++
+            "changes, and a continuation if every share is unchanged; equity and consolidation accounting are not " ++
+            "used; liabilities for borrowing, property, services or deductible amounts are obligations at their " ++
+            "amount; nothing counts twice; repaying limited-recourse gift debt is a further gift; and a non-CCPC " ++
+            "structured to avoid the 123.3 tax is a substantive CCPC until it becomes a CCPC, has a loss restriction " ++
+            "event or emigrates."
+          lean := [``GeneralRules.CoOwner.keptBp, ``GeneralRules.CoOwner.costDisposed,
+            ``GeneralRules.CoOwner.proceedsDisposed, ``GeneralRules.CoOwner.acquired,
+            ``GeneralRules.continuation, ``GeneralRules.obligationPrincipal, ``GeneralRules.partOf,
+            ``GeneralRules.notTwice, ``GeneralRules.deemedGift, ``GeneralRules.arrangements,
+            ``GeneralRules.deemedSubstantive, ``GeneralRules.methodAllowed, ``GeneralRules.kept_le,
+            ``GeneralRules.notTwice_le, ``GeneralRules.explain],
+          uses := ["R195", "R399"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
