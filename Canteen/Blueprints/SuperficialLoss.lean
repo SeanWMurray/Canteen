@@ -424,6 +424,7 @@ import Canteen.ITA.S111.ForeignCurrencyDebtLoss
 import Canteen.ITA.S125.PassiveGrindAssociation
 import Canteen.ITA.S15.LoanBenefitRules
 import Canteen.ITA.S39.CapitalLossRules
+import Canteen.ITA.S40.NegativeCostRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6243,6 +6244,19 @@ def blueprint : Blueprint where
             ``CapitalLossRules.reduction_le, ``CapitalLossRules.no_deductions, ``CapitalLossRules.not_sbc,
             ``CapitalLossRules.explain],
           uses := ["R8", "R19", "R36", "R37", "R424"] },
+        { id := "R426", kind := .law, title := "A partner's negative cost: professional partnerships, contributions returned in a series, specified members by design, excluded interests and priority; flow-through share gifts", citation := "ITA 40(3.111), (3.13), (3.131), (3.15), (3.19), (3.2), (12)"
+          statement := "A capital contribution returned to the member in a series by a loan, distribution or debt is ignored in " ++
+            "its adjusted cost base; a member avoiding specified member status is deemed one; an interest in a " ++
+            "partnership running the same business since February 22, 1994 without substantial new capital or debt is " ++
+            "excluded; 40(3.1) displaces 40(3) and gives way to 98(1)(c); and a gift of flow-through shares gives a " ++
+            "further capital gain up to the exemption threshold."
+          lean := [``NegativeCostRules.professionalPartnership, ``NegativeCostRules.specifiedMember,
+            ``NegativeCostRules.excludedInterest, ``NegativeCostRules.countedContributions,
+            ``NegativeCostRules.gainApplies, ``NegativeCostRules.gain,
+            ``NegativeCostRules.ordinaryRuleApplies, ``NegativeCostRules.flowThroughGain,
+            ``NegativeCostRules.returned_ignored, ``NegativeCostRules.gain_needs_rule,
+            ``NegativeCostRules.flowThrough_le, ``NegativeCostRules.explain],
+          uses := ["R8", "R101", "R299", "R425"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

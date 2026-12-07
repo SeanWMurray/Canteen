@@ -1,0 +1,19 @@
+Income Tax Act, subsections 40(3.111), (3.13), (3.131), (3.15), (3.19), (3.2) and (12)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+40(3.111) In this section, professional partnership means a partnership through which one or more persons carry on the practice of a profession that is governed or regulated under a law of Canada or a province.
+
+40(3.13) For the purpose of applying section 53 at any time to a member of a partnership who would be a member described in subsection (3.1) of the partnership if the fiscal period of the partnership that includes that time ended at that time, where at any time after February 21, 1994 the member of the partnership makes a contribution of capital to the partnership and(a)the partnership or a person or partnership with whom the partnership does not deal at arm’s length(i)makes a loan to the member or to a person with whom the member does not deal at arm’s length, or(ii)pays an amount as, on account of, in lieu of payment of or in satisfaction of, a distribution of the member’s share of the partnership profits or partnership capital, or(b)the member or a person with whom the member does not deal at arm’s length becomes indebted to the partnership or a person or partnership with whom the partnership does not deal at arm’s length,and it is established, by subsequent events or otherwise, that the loan, payment or indebtedness, as the case may be, was made or arose as part of a series of contributions and such loans, payments or other transactions, the contribution of capital shall be deemed not to have been made.
+
+40(3.131) Where it can reasonably be considered that one of the main reasons that a member of a partnership was not a specified member of the partnership at all times since becoming a member of the partnership is to avoid the application of subsection 40(3.1) to the member’s interest in the partnership, the member is deemed for the purpose of that subsection to have been a specified member of the partnership at all times since becoming a member of the partnership.
+
+40(3.15) For the purpose of subsection 40(3.1), an excluded interest in a partnership at any time means an interest in a partnership that actively carries on a business that was carried on by it throughout the period beginning February 22, 1994 and ending at that time, or that earns income from a property that was owned by it throughout that period, unless in that period there was a substantial contribution of capital to the partnership or a substantial increase in the indebtedness of the partnership.
+
+40(3.19) Subsection 40(3) does not apply in any case where subsection 40(3.1) applies.
+
+40(3.2) Subsection 40(3.1) does not apply in any case where paragraph 98(1)(c) or 98.1(1)(c) applies.
+
+40(12) If at any time a taxpayer disposes of one or more capital properties that are included in a flow-through share class of property and subparagraph 38(a.1)(i) or (iii) applies to the disposition (in this subsection referred to as the “actual disposition”), then the taxpayer is deemed to have a capital gain from a disposition at that time of another capital property equal to the lesser of(a)the taxpayer’s exemption threshold at that time in respect of the flow-through share class of property, and(b)the total of all amounts each of which is a capital gain from the actual disposition (for greater certainty, calculated without reference to this subsection).
