@@ -402,6 +402,7 @@ import Canteen.ITA.S248.GeneralRules
 import Canteen.ITA.S248.SubstitutionAndSeries
 import Canteen.ITA.S239.Offences
 import Canteen.ITA.S244.Procedure
+import Canteen.ITA.S127.FarmFuelCharge
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5912,6 +5913,21 @@ def blueprint : Blueprint where
             ``Procedure.givenToAllMembers, ``Procedure.mail_presumed, ``Procedure.limited_partner_not,
             ``Procedure.explain],
           uses := ["R390", "R402"] },
+        { id := "R404", kind := .law, title := "Return of fuel charge proceeds to farmers, and the small business carbon rebate's remaining rules", citation := "ITA 127.42, 127.421(6) to (11)"
+          statement := "A farmer with $25,000 or more of farming deductions is deemed to have paid, for each designated province " ++
+            "and calendar year, the payment rate times its eligible farming expenses allocated to the province, " ++
+            "prorated by the days of its year in the calendar year; partners get their (tiered) specified proportion " ++
+            "of the partnership's amount; and the small business carbon rebate is not income, ignores employees of a " ++
+            "corporation amalgamated that year, places each employee in one province and uses the first year ending " ++
+            "in a calendar year."
+          lean := [``FarmFuelCharge.relevantProportion, ``FarmFuelCharge.eligibleExpenses,
+            ``FarmFuelCharge.Province.rate, ``FarmFuelCharge.daysIn, ``FarmFuelCharge.days,
+            ``FarmFuelCharge.Province.amount, ``FarmFuelCharge.deemedPaid, ``FarmFuelCharge.tieredProportion,
+            ``FarmFuelCharge.memberPaid, ``FarmFuelCharge.assistance, ``FarmFuelCharge.rebateIncluded,
+            ``FarmFuelCharge.continuesPredecessor, ``FarmFuelCharge.employeesCounted,
+            ``FarmFuelCharge.provinceOf, ``FarmFuelCharge.particularYear, ``FarmFuelCharge.small_farm,
+            ``FarmFuelCharge.not_filed, ``FarmFuelCharge.amalgamated_nil, ``FarmFuelCharge.explain],
+          uses := ["R145", "R239", "R403"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

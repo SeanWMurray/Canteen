@@ -431,6 +431,7 @@ import Canteen.ITA.S248.GeneralRules
 import Canteen.ITA.S248.SubstitutionAndSeries
 import Canteen.ITA.S239.Offences
 import Canteen.ITA.S244.Procedure
+import Canteen.ITA.S127.FarmFuelCharge
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -907,3 +908,4 @@ import Canteen.Tests.GeneralRules
 import Canteen.Tests.SubstitutionAndSeries
 import Canteen.Tests.Offences
 import Canteen.Tests.Procedure
+import Canteen.Tests.FarmFuelCharge

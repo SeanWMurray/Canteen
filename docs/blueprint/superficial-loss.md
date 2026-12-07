@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 443 statements:** 424 proven, 16 encoded, 3 not formalized.
+**Status of the 444 statements:** 425 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -443,16 +443,17 @@ graph TD
   n430["R401 · Substituted property, series of transactions, identical debt obligations and beneficial interests in trusts"]:::proven
   n431["R402 · Offences: evasion, false refund claims, failure to file or comply, shelter numbers, confidentiality and designated numbers"]:::proven
   n432["R403 · Procedure and evidence: prosecutions, the limitation period, when notices are sent and received, and partnerships"]:::proven
-  n433["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n434["R87 · The student loan interest credit"]:::proven
-  n435["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n436["R35 · An individual's year, to taxable income and tax"]:::proven
-  n437["R48 · The minimum tax"]:::proven
-  n438["R11 · The principal residence exemption"]:::proven
-  n439["R2 · Cost of the substituted property"]:::proven
-  n440["N1 · Inputs decided by other provisions"]:::notFormalized
-  n441["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n442["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n433["R404 · Return of fuel charge proceeds to farmers, and the small business carbon rebate's remaining rules"]:::proven
+  n434["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n435["R87 · The student loan interest credit"]:::proven
+  n436["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n437["R35 · An individual's year, to taxable income and tax"]:::proven
+  n438["R48 · The minimum tax"]:::proven
+  n439["R11 · The principal residence exemption"]:::proven
+  n440["R2 · Cost of the substituted property"]:::proven
+  n441["N1 · Inputs decided by other provisions"]:::notFormalized
+  n442["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n443["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1093,59 +1094,62 @@ graph TD
   n430 --> n431
   n419 --> n432
   n431 --> n432
-  n44 --> n433
-  n45 --> n433
-  n57 --> n433
-  n60 --> n433
-  n77 --> n433
-  n78 --> n433
-  n80 --> n433
-  n101 --> n433
-  n102 --> n433
-  n103 --> n433
-  n44 --> n436
-  n45 --> n436
-  n53 --> n436
-  n55 --> n436
-  n56 --> n436
-  n58 --> n436
-  n73 --> n436
-  n74 --> n436
-  n75 --> n436
-  n76 --> n436
-  n81 --> n436
-  n82 --> n436
-  n83 --> n436
-  n84 --> n436
-  n85 --> n436
-  n87 --> n436
-  n88 --> n436
-  n89 --> n436
-  n90 --> n436
-  n91 --> n436
-  n92 --> n436
-  n93 --> n436
-  n94 --> n436
-  n97 --> n436
-  n100 --> n436
-  n434 --> n436
-  n435 --> n436
+  n174 --> n433
+  n268 --> n433
+  n432 --> n433
+  n44 --> n434
+  n45 --> n434
+  n57 --> n434
+  n60 --> n434
+  n77 --> n434
+  n78 --> n434
+  n80 --> n434
+  n101 --> n434
+  n102 --> n434
+  n103 --> n434
+  n44 --> n437
+  n45 --> n437
+  n53 --> n437
+  n55 --> n437
+  n56 --> n437
+  n58 --> n437
+  n73 --> n437
+  n74 --> n437
+  n75 --> n437
+  n76 --> n437
+  n81 --> n437
+  n82 --> n437
+  n83 --> n437
+  n84 --> n437
+  n85 --> n437
+  n87 --> n437
+  n88 --> n437
+  n89 --> n437
+  n90 --> n437
+  n91 --> n437
+  n92 --> n437
+  n93 --> n437
+  n94 --> n437
+  n97 --> n437
+  n100 --> n437
+  n435 --> n437
   n436 --> n437
-  n44 --> n438
-  n50 --> n438
-  n11 --> n439
-  n1 --> n440
-  n5 --> n440
-  n6 --> n440
-  n8 --> n440
-  n37 --> n440
-  n439 --> n440
-  n38 --> n440
-  n30 --> n441
-  n32 --> n442
-  n34 --> n442
-  n39 --> n442
-  n42 --> n442
+  n437 --> n438
+  n44 --> n439
+  n50 --> n439
+  n11 --> n440
+  n1 --> n441
+  n5 --> n441
+  n6 --> n441
+  n8 --> n441
+  n37 --> n441
+  n440 --> n441
+  n38 --> n441
+  n30 --> n442
+  n32 --> n443
+  n34 --> n443
+  n39 --> n443
+  n42 --> n443
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1595,16 +1599,17 @@ graph TD
   n430["R401"]:::proven
   n431["R402"]:::proven
   n432["R403"]:::proven
-  n433["R70"]:::proven
-  n434["R87"]:::proven
-  n435["R94"]:::proven
-  n436["R35"]:::proven
-  n437["R48"]:::proven
-  n438["R11"]:::proven
-  n439["R2"]:::proven
-  n440["N1"]:::notFormalized
-  n441["N2"]:::notFormalized
-  n442["N4"]:::notFormalized
+  n433["R404"]:::proven
+  n434["R70"]:::proven
+  n435["R87"]:::proven
+  n436["R94"]:::proven
+  n437["R35"]:::proven
+  n438["R48"]:::proven
+  n439["R11"]:::proven
+  n440["R2"]:::proven
+  n441["N1"]:::notFormalized
+  n442["N2"]:::notFormalized
+  n443["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2329,68 +2334,71 @@ graph TD
   n407 --> n432
   n419 -.-> n432
   n431 -.-> n432
-  n44 --> n433
-  n57 --> n433
-  n45 --> n433
-  n101 --> n433
-  n102 --> n433
-  n103 --> n433
-  n78 --> n433
-  n77 --> n433
-  n80 --> n433
-  n60 -.-> n433
-  n93 --> n436
-  n55 --> n436
-  n94 --> n436
-  n81 --> n436
-  n91 --> n436
-  n84 --> n436
-  n58 --> n436
-  n87 --> n436
-  n97 --> n436
-  n435 --> n436
-  n44 --> n436
-  n73 --> n436
-  n56 --> n436
-  n100 --> n436
-  n92 --> n436
-  n85 --> n436
-  n53 --> n436
-  n45 --> n436
-  n89 --> n436
-  n90 --> n436
-  n434 --> n436
-  n82 --> n436
-  n74 --> n436
-  n83 --> n436
-  n76 --> n436
-  n75 --> n436
-  n88 -.-> n436
+  n174 -.-> n433
+  n268 -.-> n433
+  n432 -.-> n433
+  n44 --> n434
+  n57 --> n434
+  n45 --> n434
+  n101 --> n434
+  n102 --> n434
+  n103 --> n434
+  n78 --> n434
+  n77 --> n434
+  n80 --> n434
+  n60 -.-> n434
+  n93 --> n437
   n55 --> n437
-  n436 --> n437
+  n94 --> n437
   n81 --> n437
   n91 --> n437
   n84 --> n437
   n58 --> n437
   n87 --> n437
+  n97 --> n437
+  n436 --> n437
+  n44 --> n437
   n73 --> n437
-  n45 --> n437
+  n56 --> n437
   n100 --> n437
-  n44 -.-> n438
-  n50 -.-> n438
-  n11 -.-> n439
-  n1 -.-> n440
-  n5 -.-> n440
-  n6 -.-> n440
-  n8 -.-> n440
-  n37 -.-> n440
-  n439 -.-> n440
-  n38 -.-> n440
-  n30 -.-> n441
-  n32 -.-> n442
-  n34 -.-> n442
-  n39 -.-> n442
-  n42 -.-> n442
+  n92 --> n437
+  n85 --> n437
+  n53 --> n437
+  n45 --> n437
+  n89 --> n437
+  n90 --> n437
+  n435 --> n437
+  n82 --> n437
+  n74 --> n437
+  n83 --> n437
+  n76 --> n437
+  n75 --> n437
+  n88 -.-> n437
+  n55 --> n438
+  n437 --> n438
+  n81 --> n438
+  n91 --> n438
+  n84 --> n438
+  n58 --> n438
+  n87 --> n438
+  n73 --> n438
+  n45 --> n438
+  n100 --> n438
+  n44 -.-> n439
+  n50 -.-> n439
+  n11 -.-> n440
+  n1 -.-> n441
+  n5 -.-> n441
+  n6 -.-> n441
+  n8 -.-> n441
+  n37 -.-> n441
+  n440 -.-> n441
+  n38 -.-> n441
+  n30 -.-> n442
+  n32 -.-> n443
+  n34 -.-> n443
+  n39 -.-> n443
+  n42 -.-> n443
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5873,6 +5881,14 @@ Evasion and false refund claims carry fines of 50% to 200% of the tax or excess 
 An information may be laid by an authorized person within 8 years after the matter arose, where the accused resides or carries on business; a notice of assessment is presumed sent on its date and the assessment made then; a business-number notice posted online is sent and received when posted unless mail was requested 30 days before; and a notice to a partnership's address, or a general partner, reaches every member.
 
 **Lean:** [`Canteen.ITA.Procedure.mayLay`](../../Canteen/ITA/S244/Procedure.lean#L37), [`Canteen.ITA.Procedure.jurisdiction`](../../Canteen/ITA/S244/Procedure.lean#L42), [`Canteen.ITA.Procedure.limitationEnds`](../../Canteen/ITA/S244/Procedure.lean#L46), [`Canteen.ITA.Procedure.timely`](../../Canteen/ITA/S244/Procedure.lean#L49), [`Canteen.ITA.Procedure.presumedSent`](../../Canteen/ITA/S244/Procedure.lean#L64), [`Canteen.ITA.Procedure.assessedOn`](../../Canteen/ITA/S244/Procedure.lean#L72), [`Canteen.ITA.Procedure.givenToAllMembers`](../../Canteen/ITA/S244/Procedure.lean#L85), [`Canteen.ITA.Procedure.mail_presumed`](../../Canteen/ITA/S244/Procedure.lean#L91), [`Canteen.ITA.Procedure.limited_partner_not`](../../Canteen/ITA/S244/Procedure.lean#L93), [`Canteen.ITA.Procedure.explain`](../../Canteen/ITA/S244/Procedure.lean#L96)
+
+### R404. Return of fuel charge proceeds to farmers, and the small business carbon rebate's remaining rules
+
+**Status:** proven · **Citation:** ITA 127.42, 127.421(6) to (11) · **Uses:** R145, R239, R403
+
+A farmer with $25,000 or more of farming deductions is deemed to have paid, for each designated province and calendar year, the payment rate times its eligible farming expenses allocated to the province, prorated by the days of its year in the calendar year; partners get their (tiered) specified proportion of the partnership's amount; and the small business carbon rebate is not income, ignores employees of a corporation amalgamated that year, places each employee in one province and uses the first year ending in a calendar year.
+
+**Lean:** [`Canteen.ITA.FarmFuelCharge.relevantProportion`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L38), [`Canteen.ITA.FarmFuelCharge.eligibleExpenses`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L42), [`Canteen.ITA.FarmFuelCharge.Province.rate`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L55), [`Canteen.ITA.FarmFuelCharge.daysIn`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L57), [`Canteen.ITA.FarmFuelCharge.days`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L63), [`Canteen.ITA.FarmFuelCharge.Province.amount`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L66), [`Canteen.ITA.FarmFuelCharge.deemedPaid`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L71), [`Canteen.ITA.FarmFuelCharge.tieredProportion`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L75), [`Canteen.ITA.FarmFuelCharge.memberPaid`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L78), [`Canteen.ITA.FarmFuelCharge.assistance`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L82), [`Canteen.ITA.FarmFuelCharge.rebateIncluded`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L87), [`Canteen.ITA.FarmFuelCharge.continuesPredecessor`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L90), [`Canteen.ITA.FarmFuelCharge.employeesCounted`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L94), [`Canteen.ITA.FarmFuelCharge.provinceOf`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L98), [`Canteen.ITA.FarmFuelCharge.particularYear`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L105), [`Canteen.ITA.FarmFuelCharge.small_farm`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L114), [`Canteen.ITA.FarmFuelCharge.not_filed`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L117), [`Canteen.ITA.FarmFuelCharge.amalgamated_nil`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L119), [`Canteen.ITA.FarmFuelCharge.explain`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L122)
 
 ### R70. A corporation's year, to taxable income and tax
 
