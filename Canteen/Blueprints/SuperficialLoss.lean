@@ -380,6 +380,7 @@ import Canteen.ITA.S152.Reassessment
 import Canteen.ITA.S165.Objections
 import Canteen.ITA.S16.BlendedPayments
 import Canteen.ITA.S59.ResourceDisposals
+import Canteen.ITA.S132.MutualFundTrusts
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5573,6 +5574,24 @@ def blueprint : Blueprint where
             ``ResourceDisposals.designation_reduces, ``ResourceDisposals.inclusion_le,
             ``ResourceDisposals.explain],
           uses := ["R207", "R169", "R380"] },
+        { id := "R382", kind := .law, title := "Mutual fund trusts: status, the capital gains refund, allocations to redeeming unitholders and TCP gains distributions", citation := "ITA 132"
+          statement := "A Canadian unit trust investing in property or holding capital real property and meeting the prescribed " ++
+            "conditions is a mutual fund trust (not if maintained for non-residents, with exceptions); it accumulates " ++
+            "refundable capital gains tax at the highest individual rate on the lesser of its taxable income and " ++
+            "taxed capital gains, and is refunded 16.5% of its capital gains redemptions (its redemptions' share of " ++
+            "that account grossed up and its unrealized gains, less gains already allocated to redeemers), with " ++
+            "interest; it cannot deduct allocations to redeeming unitholders beyond half their gains (for ETFs, " ++
+            "beyond its gains pro rated to redemptions); and gains on taxable Canadian property distributed to " ++
+            "non-residents are partly taxed under Part XIII."
+          lean := [``MutualFundTrusts.Trust.mutualFund, ``MutualFundTrusts.fromStart,
+            ``MutualFundTrusts.wholeYear, ``MutualFundTrusts.Year.addition,
+            ``MutualFundTrusts.Year.capitalGainsRedemptions, ``MutualFundTrusts.Year.refund,
+            ``MutualFundTrusts.run, ``MutualFundTrusts.interestFrom, ``MutualFundTrusts.nonDeductible,
+            ``MutualFundTrusts.etfNonDeductible, ``MutualFundTrusts.tcpApplies,
+            ``MutualFundTrusts.tcpDistribution, ``MutualFundTrusts.nonResidentSplit,
+            ``MutualFundTrusts.refund_le, ``MutualFundTrusts.addition_le, ``MutualFundTrusts.resident_fund,
+            ``MutualFundTrusts.nonDeductible_le, ``MutualFundTrusts.explain],
+          uses := ["R254", "R91", "R381"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

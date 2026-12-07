@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 421 statements:** 402 proven, 16 encoded, 3 not formalized.
+**Status of the 422 statements:** 403 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -421,16 +421,17 @@ graph TD
   n408["R379 · Objections and the restrictions on collection while disputed, with the large-corporation rules"]:::proven
   n409["R380 · Blended payments, deep-discount obligations of exempt, non-resident and government issuers, and indexed debt"]:::proven
   n410["R381 · Dispositions of foreign resource property, through partnerships, and negative resource pool inclusions"]:::proven
-  n411["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n412["R87 · The student loan interest credit"]:::proven
-  n413["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n414["R35 · An individual's year, to taxable income and tax"]:::proven
-  n415["R48 · The minimum tax"]:::proven
-  n416["R11 · The principal residence exemption"]:::proven
-  n417["R2 · Cost of the substituted property"]:::proven
-  n418["N1 · Inputs decided by other provisions"]:::notFormalized
-  n419["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n420["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n411["R382 · Mutual fund trusts: status, the capital gains refund, allocations to redeeming unitholders and TCP gains distributions"]:::proven
+  n412["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n413["R87 · The student loan interest credit"]:::proven
+  n414["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n415["R35 · An individual's year, to taxable income and tax"]:::proven
+  n416["R48 · The minimum tax"]:::proven
+  n417["R11 · The principal residence exemption"]:::proven
+  n418["R2 · Cost of the substituted property"]:::proven
+  n419["N1 · Inputs decided by other provisions"]:::notFormalized
+  n420["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n421["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1019,59 +1020,62 @@ graph TD
   n236 --> n410
   n198 --> n410
   n409 --> n410
-  n44 --> n411
-  n45 --> n411
-  n57 --> n411
-  n60 --> n411
-  n77 --> n411
-  n78 --> n411
-  n80 --> n411
-  n101 --> n411
-  n102 --> n411
-  n103 --> n411
-  n44 --> n414
-  n45 --> n414
-  n53 --> n414
-  n55 --> n414
-  n56 --> n414
-  n58 --> n414
-  n73 --> n414
-  n74 --> n414
-  n75 --> n414
-  n76 --> n414
-  n81 --> n414
-  n82 --> n414
-  n83 --> n414
-  n84 --> n414
-  n85 --> n414
-  n87 --> n414
-  n88 --> n414
-  n89 --> n414
-  n90 --> n414
-  n91 --> n414
-  n92 --> n414
-  n93 --> n414
-  n94 --> n414
-  n97 --> n414
-  n100 --> n414
-  n412 --> n414
-  n413 --> n414
+  n283 --> n411
+  n121 --> n411
+  n410 --> n411
+  n44 --> n412
+  n45 --> n412
+  n57 --> n412
+  n60 --> n412
+  n77 --> n412
+  n78 --> n412
+  n80 --> n412
+  n101 --> n412
+  n102 --> n412
+  n103 --> n412
+  n44 --> n415
+  n45 --> n415
+  n53 --> n415
+  n55 --> n415
+  n56 --> n415
+  n58 --> n415
+  n73 --> n415
+  n74 --> n415
+  n75 --> n415
+  n76 --> n415
+  n81 --> n415
+  n82 --> n415
+  n83 --> n415
+  n84 --> n415
+  n85 --> n415
+  n87 --> n415
+  n88 --> n415
+  n89 --> n415
+  n90 --> n415
+  n91 --> n415
+  n92 --> n415
+  n93 --> n415
+  n94 --> n415
+  n97 --> n415
+  n100 --> n415
+  n413 --> n415
   n414 --> n415
-  n44 --> n416
-  n50 --> n416
-  n11 --> n417
-  n1 --> n418
-  n5 --> n418
-  n6 --> n418
-  n8 --> n418
-  n37 --> n418
-  n417 --> n418
-  n38 --> n418
-  n30 --> n419
-  n32 --> n420
-  n34 --> n420
-  n39 --> n420
-  n42 --> n420
+  n415 --> n416
+  n44 --> n417
+  n50 --> n417
+  n11 --> n418
+  n1 --> n419
+  n5 --> n419
+  n6 --> n419
+  n8 --> n419
+  n37 --> n419
+  n418 --> n419
+  n38 --> n419
+  n30 --> n420
+  n32 --> n421
+  n34 --> n421
+  n39 --> n421
+  n42 --> n421
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1499,16 +1503,17 @@ graph TD
   n408["R379"]:::proven
   n409["R380"]:::proven
   n410["R381"]:::proven
-  n411["R70"]:::proven
-  n412["R87"]:::proven
-  n413["R94"]:::proven
-  n414["R35"]:::proven
-  n415["R48"]:::proven
-  n416["R11"]:::proven
-  n417["R2"]:::proven
-  n418["N1"]:::notFormalized
-  n419["N2"]:::notFormalized
-  n420["N4"]:::notFormalized
+  n411["R382"]:::proven
+  n412["R70"]:::proven
+  n413["R87"]:::proven
+  n414["R94"]:::proven
+  n415["R35"]:::proven
+  n416["R48"]:::proven
+  n417["R11"]:::proven
+  n418["R2"]:::proven
+  n419["N1"]:::notFormalized
+  n420["N2"]:::notFormalized
+  n421["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2177,68 +2182,71 @@ graph TD
   n236 -.-> n410
   n198 -.-> n410
   n409 -.-> n410
-  n44 --> n411
-  n57 --> n411
-  n45 --> n411
-  n101 --> n411
-  n102 --> n411
-  n103 --> n411
-  n78 --> n411
-  n77 --> n411
-  n80 --> n411
-  n60 -.-> n411
-  n93 --> n414
-  n55 --> n414
-  n94 --> n414
-  n81 --> n414
-  n91 --> n414
-  n84 --> n414
-  n58 --> n414
-  n87 --> n414
-  n97 --> n414
-  n413 --> n414
-  n44 --> n414
-  n73 --> n414
-  n56 --> n414
-  n100 --> n414
-  n92 --> n414
-  n85 --> n414
-  n53 --> n414
-  n45 --> n414
-  n89 --> n414
-  n90 --> n414
-  n412 --> n414
-  n82 --> n414
-  n74 --> n414
-  n83 --> n414
-  n76 --> n414
-  n75 --> n414
-  n88 -.-> n414
+  n283 -.-> n411
+  n121 -.-> n411
+  n410 -.-> n411
+  n44 --> n412
+  n57 --> n412
+  n45 --> n412
+  n101 --> n412
+  n102 --> n412
+  n103 --> n412
+  n78 --> n412
+  n77 --> n412
+  n80 --> n412
+  n60 -.-> n412
+  n93 --> n415
   n55 --> n415
-  n414 --> n415
+  n94 --> n415
   n81 --> n415
   n91 --> n415
   n84 --> n415
   n58 --> n415
   n87 --> n415
+  n97 --> n415
+  n414 --> n415
+  n44 --> n415
   n73 --> n415
-  n45 --> n415
+  n56 --> n415
   n100 --> n415
-  n44 -.-> n416
-  n50 -.-> n416
-  n11 -.-> n417
-  n1 -.-> n418
-  n5 -.-> n418
-  n6 -.-> n418
-  n8 -.-> n418
-  n37 -.-> n418
-  n417 -.-> n418
-  n38 -.-> n418
-  n30 -.-> n419
-  n32 -.-> n420
-  n34 -.-> n420
-  n39 -.-> n420
-  n42 -.-> n420
+  n92 --> n415
+  n85 --> n415
+  n53 --> n415
+  n45 --> n415
+  n89 --> n415
+  n90 --> n415
+  n413 --> n415
+  n82 --> n415
+  n74 --> n415
+  n83 --> n415
+  n76 --> n415
+  n75 --> n415
+  n88 -.-> n415
+  n55 --> n416
+  n415 --> n416
+  n81 --> n416
+  n91 --> n416
+  n84 --> n416
+  n58 --> n416
+  n87 --> n416
+  n73 --> n416
+  n45 --> n416
+  n100 --> n416
+  n44 -.-> n417
+  n50 -.-> n417
+  n11 -.-> n418
+  n1 -.-> n419
+  n5 -.-> n419
+  n6 -.-> n419
+  n8 -.-> n419
+  n37 -.-> n419
+  n418 -.-> n419
+  n38 -.-> n419
+  n30 -.-> n420
+  n32 -.-> n421
+  n34 -.-> n421
+  n39 -.-> n421
+  n42 -.-> n421
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5545,6 +5553,14 @@ A payment that is partly interest or other income and partly capital is split, t
 On disposing of a foreign resource property, the proceeds receivable in the year, less non-deductible disposal costs and the amount designated against the country's pool, are income; a partner's share of a partnership's such proceeds (without designation) are its own proceeds at the fiscal period's end, against which it may designate; and negative exploration, development and foreign resource pools and the 66(10.4) and (12.4) amounts are income.
 
 **Lean:** [`Canteen.ITA.ResourceDisposals.inclusion`](../../Canteen/ITA/S59/ResourceDisposals.lean#L27), [`Canteen.ITA.ResourceDisposals.partnerProceeds`](../../Canteen/ITA/S59/ResourceDisposals.lean#L31), [`Canteen.ITA.ResourceDisposals.partnerInclusion`](../../Canteen/ITA/S59/ResourceDisposals.lean#L35), [`Canteen.ITA.ResourceDisposals.Negative.total`](../../Canteen/ITA/S59/ResourceDisposals.lean#L49), [`Canteen.ITA.ResourceDisposals.designation_reduces`](../../Canteen/ITA/S59/ResourceDisposals.lean#L51), [`Canteen.ITA.ResourceDisposals.inclusion_le`](../../Canteen/ITA/S59/ResourceDisposals.lean#L54), [`Canteen.ITA.ResourceDisposals.explain`](../../Canteen/ITA/S59/ResourceDisposals.lean#L56)
+
+### R382. Mutual fund trusts: status, the capital gains refund, allocations to redeeming unitholders and TCP gains distributions
+
+**Status:** proven · **Citation:** ITA 132 · **Uses:** R254, R91, R381
+
+A Canadian unit trust investing in property or holding capital real property and meeting the prescribed conditions is a mutual fund trust (not if maintained for non-residents, with exceptions); it accumulates refundable capital gains tax at the highest individual rate on the lesser of its taxable income and taxed capital gains, and is refunded 16.5% of its capital gains redemptions (its redemptions' share of that account grossed up and its unrealized gains, less gains already allocated to redeemers), with interest; it cannot deduct allocations to redeeming unitholders beyond half their gains (for ETFs, beyond its gains pro rated to redemptions); and gains on taxable Canadian property distributed to non-residents are partly taxed under Part XIII.
+
+**Lean:** [`Canteen.ITA.MutualFundTrusts.Trust.mutualFund`](../../Canteen/ITA/S132/MutualFundTrusts.lean#L54), [`Canteen.ITA.MutualFundTrusts.fromStart`](../../Canteen/ITA/S132/MutualFundTrusts.lean#L59), [`Canteen.ITA.MutualFundTrusts.wholeYear`](../../Canteen/ITA/S132/MutualFundTrusts.lean#L62), [`Canteen.ITA.MutualFundTrusts.Year.addition`](../../Canteen/ITA/S132/MutualFundTrusts.lean#L84), [`Canteen.ITA.MutualFundTrusts.Year.capitalGainsRedemptions`](../../Canteen/ITA/S132/MutualFundTrusts.lean#L88), [`Canteen.ITA.MutualFundTrusts.Year.refund`](../../Canteen/ITA/S132/MutualFundTrusts.lean#L95), [`Canteen.ITA.MutualFundTrusts.run`](../../Canteen/ITA/S132/MutualFundTrusts.lean#L99), [`Canteen.ITA.MutualFundTrusts.interestFrom`](../../Canteen/ITA/S132/MutualFundTrusts.lean#L108), [`Canteen.ITA.MutualFundTrusts.nonDeductible`](../../Canteen/ITA/S132/MutualFundTrusts.lean#L113), [`Canteen.ITA.MutualFundTrusts.etfNonDeductible`](../../Canteen/ITA/S132/MutualFundTrusts.lean#L116), [`Canteen.ITA.MutualFundTrusts.tcpApplies`](../../Canteen/ITA/S132/MutualFundTrusts.lean#L123), [`Canteen.ITA.MutualFundTrusts.tcpDistribution`](../../Canteen/ITA/S132/MutualFundTrusts.lean#L126), [`Canteen.ITA.MutualFundTrusts.nonResidentSplit`](../../Canteen/ITA/S132/MutualFundTrusts.lean#L130), [`Canteen.ITA.MutualFundTrusts.refund_le`](../../Canteen/ITA/S132/MutualFundTrusts.lean#L133), [`Canteen.ITA.MutualFundTrusts.addition_le`](../../Canteen/ITA/S132/MutualFundTrusts.lean#L135), [`Canteen.ITA.MutualFundTrusts.resident_fund`](../../Canteen/ITA/S132/MutualFundTrusts.lean#L137), [`Canteen.ITA.MutualFundTrusts.nonDeductible_le`](../../Canteen/ITA/S132/MutualFundTrusts.lean#L141), [`Canteen.ITA.MutualFundTrusts.explain`](../../Canteen/ITA/S132/MutualFundTrusts.lean#L143)
 
 ### R70. A corporation's year, to taxable income and tax
 
