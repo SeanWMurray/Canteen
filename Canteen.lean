@@ -403,6 +403,7 @@ import Canteen.ITA.S20_01.PlanDeductions
 import Canteen.ITA.S138_1.SegregatedFunds
 import Canteen.ITA.S20_2.ForeignBankInterest
 import Canteen.ITA.S181_3.FinancialInstitutionCapital
+import Canteen.ITA.S143.Congregations
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -851,3 +852,4 @@ import Canteen.Tests.PlanDeductions
 import Canteen.Tests.SegregatedFunds
 import Canteen.Tests.ForeignBankInterest
 import Canteen.Tests.FinancialInstitutionCapital
+import Canteen.Tests.Congregations

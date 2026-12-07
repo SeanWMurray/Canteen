@@ -374,6 +374,7 @@ import Canteen.ITA.S20_01.PlanDeductions
 import Canteen.ITA.S138_1.SegregatedFunds
 import Canteen.ITA.S20_2.ForeignBankInterest
 import Canteen.ITA.S181_3.FinancialInstitutionCapital
+import Canteen.ITA.S143.Congregations
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5481,6 +5482,20 @@ def blueprint : Blueprint where
             ``FinancialInstitutionCapital.unrelated_ineligible, ``FinancialInstitutionCapital.nonResident_all,
             ``FinancialInstitutionCapital.throughTrust_le, ``FinancialInstitutionCapital.explain],
           uses := ["R197", "R373", "R374"] },
+        { id := "R376", kind := .law, title := "Communal organizations: the congregation's deemed trust, the allocation election and gifts", citation := "ITA 143"
+          statement := "A congregation whose members live and work together, own nothing and devote their lives to it, and which " ++
+            "carries on businesses partly to support them, is taxed as a trust owning its and its wholly owned " ++
+            "agencies' property, with no deduction for members' wages; on its election specifying one designated " ++
+            "adult per family, its taxable income is allocated 80% by family units (designated members a full share, " ++
+            "others half) and 20% equally, less additional allocations, the business part remaining business income; " ++
+            "the election binds only if earlier resulting taxes are paid; and its gifts may be passed to the members " ++
+            "in proportion."
+          lean := [``Congregations.congregation, ``Congregations.businessAgency, ``Congregations.trustDeemed,
+            ``Congregations.trustDeductions, ``Congregations.allocation, ``Congregations.allocations,
+            ``Congregations.Family.valid, ``Congregations.electionBinds, ``Congregations.businessPart,
+            ``Congregations.memberGift, ``Congregations.no_congregation, ``Congregations.salaries_ignored,
+            ``Congregations.two_designated, ``Congregations.gift_le, ``Congregations.explain],
+          uses := ["R91", "R372", "R375"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
