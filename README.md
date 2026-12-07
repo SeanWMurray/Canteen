@@ -464,6 +464,7 @@ Canteen/
     S138_1/SegregatedFundMergers.lean138.2: segregated fund mergers
     S128_2/CorporateMigration.lean128.2, 219.1(3) to (5): corporate migration
     S110_6/ExemptionLimits.lean   110.6: exemption limits
+    S248/SalesTaxCredits.lean     248(15) to (18.1): input tax credits
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

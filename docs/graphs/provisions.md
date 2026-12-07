@@ -412,8 +412,9 @@ flowchart BT
   v403["138.2 fund mergers"]:::prov
   v404["128.2 migration"]:::prov
   v405["110.6 limits"]:::prov
-  v406["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v407["50(2) bad personal-use debts"]:::prov
+  v406["248 ITCs"]:::prov
+  v407["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v408["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -564,13 +565,13 @@ flowchart BT
   v206 --> v401
   v385 --> v403
   v223 --> v404
-  v19 --> v406
-  v20 --> v406
-  v32 --> v406
-  v80 --> v406
-  v71 --> v406
-  v81 --> v406
-  v73 --> v406
-  v35 --> v406
+  v19 --> v407
+  v20 --> v407
+  v32 --> v407
+  v80 --> v407
+  v71 --> v407
+  v81 --> v407
+  v73 --> v407
+  v35 --> v407
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

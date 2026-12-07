@@ -384,6 +384,7 @@ import Canteen.ITA.S222.CollectionMeasures
 import Canteen.ITA.S138_1.SegregatedFundMergers
 import Canteen.ITA.S128_2.CorporateMigration
 import Canteen.ITA.S110_6.ExemptionLimits
+import Canteen.ITA.S248.SalesTaxCredits
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -883,6 +884,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S138_1.SegregatedFundMergers, "138.2 fund mergers"),
    (`Canteen.ITA.S128_2.CorporateMigration, "128.2 migration"),
    (`Canteen.ITA.S110_6.ExemptionLimits, "110.6 limits"),
+   (`Canteen.ITA.S248.SalesTaxCredits, "248 ITCs"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

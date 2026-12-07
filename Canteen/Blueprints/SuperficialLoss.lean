@@ -397,6 +397,7 @@ import Canteen.ITA.S222.CollectionMeasures
 import Canteen.ITA.S138_1.SegregatedFundMergers
 import Canteen.ITA.S128_2.CorporateMigration
 import Canteen.ITA.S110_6.ExemptionLimits
+import Canteen.ITA.S248.SalesTaxCredits
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5846,6 +5847,18 @@ def blueprint : Blueprint where
             ``ExemptionLimits.afterReserveRule, ``ExemptionLimits.total_le, ``ExemptionLimits.reserve_le,
             ``ExemptionLimits.explain],
           uses := ["R19", "R397"] },
+        { id := "R399", kind := .law, title := "GST/HST and QST input tax credits as government assistance", citation := "ITA 248(15) to (18.1)"
+          statement := "An input tax credit is government assistance received when the tax was paid or payable if claimed in " ++
+            "that period or (for registrants over $500,000) at least 120 days before the normal reassessment period " ++
+            "ends, else at the end of the claim's period (small registrants) or of the first later year whose " ++
+            "reassessment period ends at least 120 days after the claim; vehicle and aircraft credits at the next " ++
+            "year's start; recaptured credits are assistance repaid; and GST on a change of use is acquisition cost."
+          lean := [``SalesTaxCredits.Claim.particular, ``SalesTaxCredits.Claim.receivedOn,
+            ``SalesTaxCredits.rebateReceivedOn, ``SalesTaxCredits.vehicleReceivedOn,
+            ``SalesTaxCredits.deemedClaimPeriod, ``SalesTaxCredits.netCost,
+            ``SalesTaxCredits.costAfterChangeOfUse, ``SalesTaxCredits.rebate_same,
+            ``SalesTaxCredits.netCost_le, ``SalesTaxCredits.explain],
+          uses := ["R378", "R398"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
