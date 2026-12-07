@@ -381,6 +381,7 @@ import Canteen.ITA.S80_1.ExpropriationAssets
 import Canteen.ITA.S76.PaymentInKind
 import Canteen.ITA.S67_7.DeniedOutlays
 import Canteen.ITA.S9.BusinessIncome
+import Canteen.ITA.S237_4.DisclosureFiling
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -807,3 +808,4 @@ import Canteen.Tests.ExpropriationAssets
 import Canteen.Tests.PaymentInKind
 import Canteen.Tests.DeniedOutlays
 import Canteen.Tests.BusinessIncome
+import Canteen.Tests.DisclosureFiling

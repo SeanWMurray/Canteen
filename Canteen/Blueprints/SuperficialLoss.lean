@@ -352,6 +352,7 @@ import Canteen.ITA.S80_1.ExpropriationAssets
 import Canteen.ITA.S76.PaymentInKind
 import Canteen.ITA.S67_7.DeniedOutlays
 import Canteen.ITA.S9.BusinessIncome
+import Canteen.ITA.S237_4.DisclosureFiling
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5083,6 +5084,24 @@ def blueprint : Blueprint where
             ``BusinessIncome.servicesYear, ``BusinessIncome.profit_one_sided, ``BusinessIncome.single_period,
             ``BusinessIncome.deemed_after_acquired, ``BusinessIncome.explain],
           uses := ["R96", "R143", "R352"] },
+        { id := "R354", kind := .law, title := "Mandatory disclosure: who files, when, exclusions and voluntary filing; GAAR assessments of others", citation := "ITA 237.3(3)-(17), 237.4(2)-(18), 237.5(2)-(9), 245(5.3)-(8)"
+          statement := "A notifiable transaction (or one substantially similar, read broadly) is reported by each person " ++
+            "expecting a benefit and one entering into it for them, unless they took prudent care, within 90 days of " ++
+            "the earliest of becoming obliged and entering into it, and by each advisor, promoter and related fee " ++
+            "earner who knew or should have known, by the earliest of those days, an employer's or partnership's " ++
+            "return covering its people and clerical help never obliged; one return covers a series; a reported tax " ++
+            "shelter or flow-through share takes a series out of 237.3 unless used to avoid it; voluntary returns " ++
+            "filed on time, or up to a year late with a 1-year extension, are deemed filed for 245(5.1); reporting " ++
+            "corporations file each uncertain tax treatment by the filing-due date; and anyone may ask within 180 " ++
+            "days of another's GAAR reassessment to be assessed on the same transaction."
+          lean := [``DisclosureFiling.Person.mustFile, ``DisclosureFiling.earliest,
+            ``DisclosureFiling.Dates.first, ``DisclosureFiling.deadlineAB, ``DisclosureFiling.deadlineCD,
+            ``DisclosureFiling.substantiallySimilar, ``DisclosureFiling.stillReportable,
+            ``DisclosureFiling.covered, ``DisclosureFiling.voluntary, ``DisclosureFiling.uncertainReturns,
+            ``DisclosureFiling.requestValid, ``DisclosureFiling.permittedAdjustments,
+            ``DisclosureFiling.clerical_never, ``DisclosureFiling.earliest_le,
+            ``DisclosureFiling.deadlineCD_none, ``DisclosureFiling.explain],
+          uses := ["R177", "R182", "R353"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -1,0 +1,75 @@
+Income Tax Act, subsections 237.3(3), (4), (7), (8.2), (12) to (14), (16) and (17), 237.4(2) to (11) and (15) to (18), 237.5(2) to (4) and (7) to (9), and 245(5.3) to (8)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+237.3(3) For greater certainty, and subject to subsection (11), if subsection (2) applies to a person in respect of each reportable transaction that is part of a series of transactions that includes an avoidance transaction, the filing of a prescribed form by the person that reports each transaction in the series is deemed to satisfy the obligation of the person under subsection (2) in respect of each transaction so reported.
+
+237.3(4) For greater certainty, subsection (2) does not apply to a person solely because the person provided clerical services or secretarial services with respect to a reportable transaction.
+
+237.3(7) Notwithstanding subsections 152(4) to (5), the Minister may make any assessments, determinations and redeterminations that are necessary to give effect to subsection (8).
+
+237.3(8.2) For the purpose of subparagraph (8)(a)(i), the carrying value of the assets of a corporation is to be determined in accordance with paragraphs 181(3)(a) and (b).
+
+237.3(12) The filing of an information return under this section by a person in respect of a reportable transaction is not an admission by the person that(a)section 245 applies in respect of any transaction; or(b)any transaction is part of a series of transactions.
+
+237.3(12.1) If subsection (2) does not apply to a taxpayer in respect of a transaction or series of transactions of which the transaction is a part, the taxpayer may file an information return in prescribed form and containing prescribed information in respect of the transaction or series on or before the taxpayer’s filing-due date for the taxation year in which the transaction occurs.
+
+237.3(12.2) Despite subsection (12.1), a taxpayer may file the information return referred to in subsection (12.1) up to one year after the deadline referred to in that subsection, in which case(a)for the purpose of applying subparagraphs 152(4)(b)(viii) and (4.01)(b)(xi) to the transaction referred to in subsection (12.1), the reference to “3 years” in paragraph 152(4)(b) is to be read as “1 year”; and(b)for the purpose of applying subsection 245(5.1) to the transaction, the information return is deemed to have been filed within the time required by this section.
+
+237.3(13) Without restricting the generality of sections 231 to 231.3, even if a return of income has not been filed by a taxpayer under section 150 for a taxation year of the taxpayer in which a transaction occurs that is relevant to the tax benefit referred to in paragraph (2)(a) that results (or is expected to result) from the reportable transaction, sections 231 to 231.3 apply, with such modifications as the circumstances require, for the purpose of permitting the Minister to verify or ascertain any information in respect of the reportable transaction.
+
+237.3(14) For the purpose of this section, a reportable transaction does not include a transaction that is, or is part of a series of transactions that includes,(a)the acquisition of a tax shelter for which an information return has been filed with the Minister under subsection 237.1(7); or(b)the issuance of a flow-through share for which an information return has been filed with the Minister under subsection 66(12.68).
+
+237.3(16) Subsection (14) does not apply to a reportable transaction if it is reasonable, having regard to all of the circumstances, to conclude that one of the main reasons for the acquisition of a tax shelter, or the issuance of a flow-through share, is to avoid the application of this section.
+
+237.3(17) For greater certainty, this section does not require the disclosure of information if it is reasonable to believe that the information is subject to solicitor-client privilege.
+
+237.4(2) For the purposes of the definition notifiable transaction in subsection (1), the term “substantially similar”(a)includes any transaction, or series of transactions, in respect of which a person is expected to obtain the same or similar types of tax consequences (as defined in subsection 245(1)) and that is either factually similar or based on the same or similar tax strategy; and(b)is to be interpreted broadly in favour of disclosure.
+
+237.4(3) The Minister may designate for the purposes of this section, with the concurrence of the Minister of Finance, in such manner as the Minister considers appropriate, transactions or series of transactions.
+
+237.4(4) An information return in prescribed form and containing prescribed information in respect of a notifiable transaction must be filed with the Minister by(a)every person for whom a tax benefit results, or for whom a tax benefit is expected to result based on the person’s tax treatment of the notifiable transaction, from(i)the notifiable transaction,(ii)any other notifiable transaction that is part of a series of transactions that includes the notifiable transaction, or(iii)a series of transactions that includes the notifiable transaction;(b)every person who has entered into, for the benefit of a person described in paragraph (a), the notifiable transaction;(c)every advisor or promoter in respect of the notifiable transaction; and(d)every person who is not dealing at arm’s length with an advisor or promoter described in paragraph (c) and who is or was entitled, either immediately or in the future and either absolutely or contingently, to a fee in respect of the notifiable transaction.
+
+237.4(5) For the purpose of subsection (4), if any particular person that is an employer or a partnership is required to file an information return in respect of a notifiable transaction under paragraph (4)(c) or (d), the filing of an information return required under those paragraphs by the particular person in respect of the notifiable transaction in prescribed form and manner is deemed to have been made by each employee or partner of the particular person in respect of the particular transaction.
+
+237.4(6) Paragraphs (4)(a) and (b) do not apply to a person in respect of a notifiable transaction if the person has exercised the degree of care, diligence and skill in determining whether the transaction is a notifiable transaction that a reasonably prudent person would have exercised in comparable circumstances.
+
+237.4(7) Paragraphs (4)(c) and (d) do not apply to a person in respect of a notifiable transaction unless the person knows or should reasonably be expected to know that the transaction was a notifiable transaction.
+
+237.4(8) For greater certainty, subsection (4) does not apply to a person solely because the person provided clerical services or secretarial services with respect to the notifiable transaction.
+
+237.4(9) An information return required under subsection (4) to be filed with the Minister for a notifiable transaction must be filed by(a)a person described in paragraph (4)(a) or (b) on or before the particular day that is 90 days after the earliest of(i)the day on which the person becomes contractually obligated to enter into the notifiable transaction,(ii)the day on which the person enters into the notifiable transaction, and(iii)if the person is described in paragraph (4)(a) and a person described in paragraph (4)(b) enters into the notifiable transaction for the benefit of the person described in paragraph (4)(a), the day on which the notifiable transaction is entered into; and(b)a person described in paragraph (4)(c) or (d) no later than the earliest particular day described in paragraph (a) for a person described in paragraph (4)(a) or (b) in respect of the notifiable transaction.
+
+237.4(10) For greater certainty, if subsection (4) applies to a person in respect of each transaction that is part of a series of transactions that includes a notifiable transaction, the filing of the information return by the person that reports each transaction in the series is deemed to satisfy the obligation of the person under subsection (4) in respect of each transaction so reported.
+
+237.4(11) Notwithstanding subsections 152(4) to (5), the Minister may make any assessments, determinations and redeterminations that are necessary to give effect to subsection (12).
+
+237.4(15) For the purpose of subparagraph (12)(a)(i), the carrying value of the assets of a corporation is to be determined in accordance with paragraphs 181(3)(a) and (b).
+
+237.4(16) The filing of an information return under this section by a person in respect of a notifiable transaction is not an admission by the person that any transaction is part of a series of transactions.
+
+237.4(17) Without restricting the generality of sections 231 to 231.3, even if a return of income has not been filed by a taxpayer under section 150 for a taxation year of the taxpayer in which a transaction occurs that is relevant to the tax benefit referred to in paragraph (4)(a) that results (or is expected to result) from a notifiable transaction, sections 231 to 231.3 apply, with such modifications as the circumstances require, for the purpose of permitting the Minister to verify or ascertain any information in respect of the notifiable transaction.
+
+237.4(18) For greater certainty, this section does not require the disclosure of information if it is reasonable to believe that the information is subject to solicitor-client privilege.
+
+237.5(2) Every reporting corporation for a taxation year that has one or more reportable uncertain tax treatments for the year must file with the Minister an information return in prescribed form and containing prescribed information in respect of each reportable uncertain tax treatment of the corporation for the year.
+
+237.5(3) An information return required under subsection (2) to be filed by a corporation for a taxation year must be filed with the Minister on or before the corporation’s filing-due date for the year.
+
+237.5(4) Notwithstanding subsections 152(4) to (5), the Minister may make any assessments, determinations and redeterminations that are necessary to give effect to subsection (5).
+
+237.5(7) The filing of an information return in respect of a reportable uncertain tax treatment as required under subsection (2) by a corporation is not an admission by the corporation that(a)the tax treatment is not in accordance with this Act or the regulations; or(b)any transaction is part of a series of transactions.
+
+237.5(8) Without restricting the generality of sections 231 to 231.3, if a corporation is required to file an information return under subsection (2) in respect of a reportable uncertain tax treatment of the corporation for a taxation year, even if a return of income has not been filed by the corporation under section 150 for the year, sections 231 to 231.3 apply, with such modifications as the circumstances require, for the purpose of permitting the Minister to verify or ascertain any information in respect of the reportable uncertain tax treatment including, for greater certainty, any information relating to any transaction, or series of transactions, to which the reportable uncertain tax treatment relates.
+
+237.5(9) For the purposes of the definition reporting corporation in subsection (1), the carrying value of the assets of a corporation is to be determined in accordance with paragraphs 181(3)(a) and (b).
+
+245(5.3) Sections 152, 158, 159, 160.1, 164 to 167 and Division J of Part I apply to subsection (5.1) with such modifications as the circumstances require.
+
+245(6) Where with respect to a transaction(a)a notice of assessment, reassessment or additional assessment involving the application of subsection 245(2) with respect to the transaction has been sent to a person, or(b)a notice of determination pursuant to subsection 152(1.11) has been sent to a person with respect to the transaction,any person (other than a person referred to in paragraph (a) or (b)) shall be entitled, within 180 days after the day of sending of the notice, to request in writing that the Minister make an assessment, reassessment or additional assessment applying subsection (2) or make a determination applying subsection 152(1.11) with respect to that transaction.
+
+245(7) Notwithstanding any other provision of this Act, the tax consequences to any person, following the application of this section, shall only be determined through a notice of assessment, reassessment, additional assessment or determination pursuant to subsection 152(1.11) involving the application of this section.
+
+245(8) On receipt of a request by a person under subsection 245(6), the Minister shall, with all due dispatch, consider the request and, notwithstanding subsection 152(4), assess, reassess or make an additional assessment or determination pursuant to subsection 152(1.11) with respect to that person, except that an assessment, reassessment, additional assessment or determination may be made under this subsection only to the extent that it may reasonably be regarded as relating to the transaction referred to in subsection 245(6).
