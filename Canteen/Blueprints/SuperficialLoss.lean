@@ -407,6 +407,7 @@ import Canteen.ITA.S127.AirQualityCredit
 import Canteen.ITA.S185.ShareholderLiability
 import Canteen.ITA.S149.ExemptEntities
 import Canteen.ITA.S149.ExemptStatus
+import Canteen.ITA.S169.Appeals
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5988,6 +5989,19 @@ def blueprint : Blueprint where
             ``ExemptStatus.infoReturnRequired, ``ExemptStatus.infoReturnDue, ``ExemptStatus.penalty_cap,
             ``ExemptStatus.nothing_carried, ``ExemptStatus.newCosts_length, ``ExemptStatus.explain],
           uses := ["R407"] },
+        { id := "R409", kind := .law, title := "Extensions of time to object and appeal, and appeals to the Tax Court", citation := "ITA 166.1, 166.2, 167, 169(1), (2) to (4)"
+          statement := "A late objection may be allowed by the Minister (or, after a refusal or 90 days' silence, the Tax Court) " ++
+            "if applied for within a year, the taxpayer was unable to act or intended to object, it is just and " ++
+            "equitable and it applied as soon as it could; an appeal lies 90 days after objecting without a decision " ++
+            "or within 90 days after one, extendable within a year with reasonable grounds; and limited " ++
+            "reassessments, a large corporation's undescribed issues and waived issues cannot be appealed beyond " ++
+            "those limits."
+          lean := [``Appeals.lastApplicationDay, ``Appeals.withinYear, ``Appeals.objectionExtension,
+            ``Appeals.servedOn, ``Appeals.mayApplyToCourt, ``Appeals.appealExtension, ``Appeals.appealDue,
+            ``Appeals.mayAppeal, ``Appeals.issueAppealable, ``Appeals.largeRelief,
+            ``Appeals.consentReassessment, ``Appeals.relief_le, ``Appeals.waived_never, ``Appeals.no_grounds,
+            ``Appeals.explain],
+          uses := ["R379", "R403", "R408"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
