@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 455 statements:** 436 proven, 16 encoded, 3 not formalized.
+**Status of the 456 statements:** 437 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -455,16 +455,17 @@ graph TD
   n442["R413 · Interpretation rules: tax payable, real property interests, share series, mailing and remittance dates, indirect interests, related financial institutions, and farming and fishing"]:::proven
   n443["R414 · A trust's loss restriction event"]:::proven
   n444["R415 · Control and association: specified shares, safeguarding arrangements, executors and trustees, control in fact, simultaneous control, and corporations without share capital"]:::proven
-  n445["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n446["R87 · The student loan interest credit"]:::proven
-  n447["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n448["R35 · An individual's year, to taxable income and tax"]:::proven
-  n449["R48 · The minimum tax"]:::proven
-  n450["R11 · The principal residence exemption"]:::proven
-  n451["R2 · Cost of the substituted property"]:::proven
-  n452["N1 · Inputs decided by other provisions"]:::notFormalized
-  n453["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n454["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n445["R416 · Liquidating a foreign affiliate"]:::proven
+  n446["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n447["R87 · The student loan interest credit"]:::proven
+  n448["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n449["R35 · An individual's year, to taxable income and tax"]:::proven
+  n450["R48 · The minimum tax"]:::proven
+  n451["R11 · The principal residence exemption"]:::proven
+  n452["R2 · Cost of the substituted property"]:::proven
+  n453["N1 · Inputs decided by other provisions"]:::notFormalized
+  n454["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n455["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1139,59 +1140,63 @@ graph TD
   n104 --> n444
   n54 --> n444
   n443 --> n444
-  n44 --> n445
-  n45 --> n445
-  n57 --> n445
-  n60 --> n445
-  n77 --> n445
-  n78 --> n445
-  n80 --> n445
-  n101 --> n445
-  n102 --> n445
-  n103 --> n445
-  n44 --> n448
-  n45 --> n448
-  n53 --> n448
-  n55 --> n448
-  n56 --> n448
-  n58 --> n448
-  n73 --> n448
-  n74 --> n448
-  n75 --> n448
-  n76 --> n448
-  n81 --> n448
-  n82 --> n448
-  n83 --> n448
-  n84 --> n448
-  n85 --> n448
-  n87 --> n448
-  n88 --> n448
-  n89 --> n448
-  n90 --> n448
-  n91 --> n448
-  n92 --> n448
-  n93 --> n448
-  n94 --> n448
-  n97 --> n448
-  n100 --> n448
-  n446 --> n448
-  n447 --> n448
+  n66 --> n445
+  n201 --> n445
+  n212 --> n445
+  n444 --> n445
+  n44 --> n446
+  n45 --> n446
+  n57 --> n446
+  n60 --> n446
+  n77 --> n446
+  n78 --> n446
+  n80 --> n446
+  n101 --> n446
+  n102 --> n446
+  n103 --> n446
+  n44 --> n449
+  n45 --> n449
+  n53 --> n449
+  n55 --> n449
+  n56 --> n449
+  n58 --> n449
+  n73 --> n449
+  n74 --> n449
+  n75 --> n449
+  n76 --> n449
+  n81 --> n449
+  n82 --> n449
+  n83 --> n449
+  n84 --> n449
+  n85 --> n449
+  n87 --> n449
+  n88 --> n449
+  n89 --> n449
+  n90 --> n449
+  n91 --> n449
+  n92 --> n449
+  n93 --> n449
+  n94 --> n449
+  n97 --> n449
+  n100 --> n449
+  n447 --> n449
   n448 --> n449
-  n44 --> n450
-  n50 --> n450
-  n11 --> n451
-  n1 --> n452
-  n5 --> n452
-  n6 --> n452
-  n8 --> n452
-  n37 --> n452
-  n451 --> n452
-  n38 --> n452
-  n30 --> n453
-  n32 --> n454
-  n34 --> n454
-  n39 --> n454
-  n42 --> n454
+  n449 --> n450
+  n44 --> n451
+  n50 --> n451
+  n11 --> n452
+  n1 --> n453
+  n5 --> n453
+  n6 --> n453
+  n8 --> n453
+  n37 --> n453
+  n452 --> n453
+  n38 --> n453
+  n30 --> n454
+  n32 --> n455
+  n34 --> n455
+  n39 --> n455
+  n42 --> n455
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1653,16 +1658,17 @@ graph TD
   n442["R413"]:::proven
   n443["R414"]:::proven
   n444["R415"]:::proven
-  n445["R70"]:::proven
-  n446["R87"]:::proven
-  n447["R94"]:::proven
-  n448["R35"]:::proven
-  n449["R48"]:::proven
-  n450["R11"]:::proven
-  n451["R2"]:::proven
-  n452["N1"]:::notFormalized
-  n453["N2"]:::notFormalized
-  n454["N4"]:::notFormalized
+  n445["R416"]:::proven
+  n446["R70"]:::proven
+  n447["R87"]:::proven
+  n448["R94"]:::proven
+  n449["R35"]:::proven
+  n450["R48"]:::proven
+  n451["R11"]:::proven
+  n452["R2"]:::proven
+  n453["N1"]:::notFormalized
+  n454["N2"]:::notFormalized
+  n455["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2423,68 +2429,72 @@ graph TD
   n104 -.-> n444
   n54 -.-> n444
   n443 -.-> n444
-  n44 --> n445
-  n57 --> n445
-  n45 --> n445
-  n101 --> n445
-  n102 --> n445
-  n103 --> n445
-  n78 --> n445
-  n77 --> n445
-  n80 --> n445
-  n60 -.-> n445
-  n93 --> n448
-  n55 --> n448
-  n94 --> n448
-  n81 --> n448
-  n91 --> n448
-  n84 --> n448
-  n58 --> n448
-  n87 --> n448
-  n97 --> n448
-  n447 --> n448
-  n44 --> n448
-  n73 --> n448
-  n56 --> n448
-  n100 --> n448
-  n92 --> n448
-  n85 --> n448
-  n53 --> n448
-  n45 --> n448
-  n89 --> n448
-  n90 --> n448
-  n446 --> n448
-  n82 --> n448
-  n74 --> n448
-  n83 --> n448
-  n76 --> n448
-  n75 --> n448
-  n88 -.-> n448
+  n66 -.-> n445
+  n201 -.-> n445
+  n212 -.-> n445
+  n444 -.-> n445
+  n44 --> n446
+  n57 --> n446
+  n45 --> n446
+  n101 --> n446
+  n102 --> n446
+  n103 --> n446
+  n78 --> n446
+  n77 --> n446
+  n80 --> n446
+  n60 -.-> n446
+  n93 --> n449
   n55 --> n449
-  n448 --> n449
+  n94 --> n449
   n81 --> n449
   n91 --> n449
   n84 --> n449
   n58 --> n449
   n87 --> n449
+  n97 --> n449
+  n448 --> n449
+  n44 --> n449
   n73 --> n449
-  n45 --> n449
+  n56 --> n449
   n100 --> n449
-  n44 -.-> n450
-  n50 -.-> n450
-  n11 -.-> n451
-  n1 -.-> n452
-  n5 -.-> n452
-  n6 -.-> n452
-  n8 -.-> n452
-  n37 -.-> n452
-  n451 -.-> n452
-  n38 -.-> n452
-  n30 -.-> n453
-  n32 -.-> n454
-  n34 -.-> n454
-  n39 -.-> n454
-  n42 -.-> n454
+  n92 --> n449
+  n85 --> n449
+  n53 --> n449
+  n45 --> n449
+  n89 --> n449
+  n90 --> n449
+  n447 --> n449
+  n82 --> n449
+  n74 --> n449
+  n83 --> n449
+  n76 --> n449
+  n75 --> n449
+  n88 -.-> n449
+  n55 --> n450
+  n449 --> n450
+  n81 --> n450
+  n91 --> n450
+  n84 --> n450
+  n58 --> n450
+  n87 --> n450
+  n73 --> n450
+  n45 --> n450
+  n100 --> n450
+  n44 -.-> n451
+  n50 -.-> n451
+  n11 -.-> n452
+  n1 -.-> n453
+  n5 -.-> n453
+  n6 -.-> n453
+  n8 -.-> n453
+  n37 -.-> n453
+  n452 -.-> n453
+  n38 -.-> n453
+  n30 -.-> n454
+  n32 -.-> n455
+  n34 -.-> n455
+  n39 -.-> n455
+  n42 -.-> n455
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6063,6 +6073,14 @@ A trust has a loss restriction event when a person or group becomes a majority-i
 Specified-class and term preferred shares are ignored (and are liabilities) for the 256(1.2) tests; control held only to safeguard a debt or shares under an enforceable agreement returning it to arm's length persons is not control or association; common executors of unrelated estates and corporate trustees do not associate; control in fact weighs every factor; whoever controls a parent (or each group member) also controls the subsidiary; and members of a non-share corporation are shareholders.
 
 **Lean:** [`Canteen.ITA.ControlExceptions.counted`](../../Canteen/ITA/S256/ControlExceptions.lean#L43), [`Canteen.ITA.ControlExceptions.deemedLiability`](../../Canteen/ITA/S256/ControlExceptions.lean#L46), [`Canteen.ITA.ControlExceptions.Safeguard.applies`](../../Canteen/ITA/S256/ControlExceptions.lean#L60), [`Canteen.ITA.ControlExceptions.controls`](../../Canteen/ITA/S256/ControlExceptions.lean#L62), [`Canteen.ITA.ControlExceptions.associatedThroughControl`](../../Canteen/ITA/S256/ControlExceptions.lean#L65), [`Canteen.ITA.ControlExceptions.executorAssociated`](../../Canteen/ITA/S256/ControlExceptions.lean#L71), [`Canteen.ITA.ControlExceptions.trusteeAssociated`](../../Canteen/ITA/S256/ControlExceptions.lean#L75), [`Canteen.ITA.ControlExceptions.influence`](../../Canteen/ITA/S256/ControlExceptions.lean#L80), [`Canteen.ITA.ControlExceptions.controllers`](../../Canteen/ITA/S256/ControlExceptions.lean#L85), [`Canteen.ITA.ControlExceptions.groups`](../../Canteen/ITA/S256/ControlExceptions.lean#L92), [`Canteen.ITA.ControlExceptions.participantShares`](../../Canteen/ITA/S256/ControlExceptions.lean#L102), [`Canteen.ITA.ControlExceptions.safeguard_not_control`](../../Canteen/ITA/S256/ControlExceptions.lean#L106), [`Canteen.ITA.ControlExceptions.counted_le`](../../Canteen/ITA/S256/ControlExceptions.lean#L109), [`Canteen.ITA.ControlExceptions.trustee_rule`](../../Canteen/ITA/S256/ControlExceptions.lean#L111), [`Canteen.ITA.ControlExceptions.explain`](../../Canteen/ITA/S256/ControlExceptions.lean#L113)
+
+### R416. Liquidating a foreign affiliate
+
+**Status:** proven · **Citation:** ITA 88(3) to (3.5) · **Uses:** R32, R172, R183, R415
+
+Property a taxpayer receives on a foreign affiliate's liquidation passes at its relevant cost base on a qualifying liquidation (an elected one where the taxpayer owns 90% of each class, or gets 90% of the net distributions with 90% of the votes) or for excluded-property affiliate shares, otherwise at fair market value; the taxpayer's shares are disposed of for the net distributions per share, with any loss nil on a qualifying liquidation; and lower amounts may be elected for affiliate shares up to the capital gain, or ACB for Canadian TCP shares.
+
+**Lean:** [`Canteen.ITA.AffiliateLiquidation.Liquidation.qualifying`](../../Canteen/ITA/S88/AffiliateLiquidation.lean#L46), [`Canteen.ITA.AffiliateLiquidation.Property.proceeds`](../../Canteen/ITA/S88/AffiliateLiquidation.lean#L68), [`Canteen.ITA.AffiliateLiquidation.electionValid`](../../Canteen/ITA/S88/AffiliateLiquidation.lean#L74), [`Canteen.ITA.AffiliateLiquidation.netDistribution`](../../Canteen/ITA/S88/AffiliateLiquidation.lean#L81), [`Canteen.ITA.AffiliateLiquidation.shareProceeds`](../../Canteen/ITA/S88/AffiliateLiquidation.lean#L84), [`Canteen.ITA.AffiliateLiquidation.shareLoss`](../../Canteen/ITA/S88/AffiliateLiquidation.lean#L88), [`Canteen.ITA.AffiliateLiquidation.qualifying_loss_nil`](../../Canteen/ITA/S88/AffiliateLiquidation.lean#L91), [`Canteen.ITA.AffiliateLiquidation.unelected`](../../Canteen/ITA/S88/AffiliateLiquidation.lean#L93), [`Canteen.ITA.AffiliateLiquidation.fmv_otherwise`](../../Canteen/ITA/S88/AffiliateLiquidation.lean#L96), [`Canteen.ITA.AffiliateLiquidation.explain`](../../Canteen/ITA/S88/AffiliateLiquidation.lean#L99)
 
 ### R70. A corporation's year, to taxable income and tax
 

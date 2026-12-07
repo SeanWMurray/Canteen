@@ -401,6 +401,7 @@ import Canteen.ITA.S150_1.ElectronicFiling
 import Canteen.ITA.S248.InterpretationRules
 import Canteen.ITA.S251_2.TrustLossRestriction
 import Canteen.ITA.S256.ControlExceptions
+import Canteen.ITA.S88.AffiliateLiquidation
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -917,6 +918,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S248.InterpretationRules, "248 interpretation"),
    (`Canteen.ITA.S251_2.TrustLossRestriction, "251.2 trust LRE"),
    (`Canteen.ITA.S256.ControlExceptions, "256 control exceptions"),
+   (`Canteen.ITA.S88.AffiliateLiquidation, "88 affiliate liquidation"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
