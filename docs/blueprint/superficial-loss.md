@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 452 statements:** 433 proven, 16 encoded, 3 not formalized.
+**Status of the 453 statements:** 434 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -452,16 +452,17 @@ graph TD
   n439["R410 · Returns of income: who files, the filing-due dates, and bare trusts"]:::proven
   n440["R411 · Transfers by a corporation denied the 61.3 deduction, and excess refunds"]:::proven
   n441["R412 · Electronic filing and payment"]:::proven
-  n442["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n443["R87 · The student loan interest credit"]:::proven
-  n444["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n445["R35 · An individual's year, to taxable income and tax"]:::proven
-  n446["R48 · The minimum tax"]:::proven
-  n447["R11 · The principal residence exemption"]:::proven
-  n448["R2 · Cost of the substituted property"]:::proven
-  n449["N1 · Inputs decided by other provisions"]:::notFormalized
-  n450["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n451["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n442["R413 · Interpretation rules: tax payable, real property interests, share series, mailing and remittance dates, indirect interests, related financial institutions, and farming and fishing"]:::proven
+  n443["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n444["R87 · The student loan interest credit"]:::proven
+  n445["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n446["R35 · An individual's year, to taxable income and tax"]:::proven
+  n447["R48 · The minimum tax"]:::proven
+  n448["R11 · The principal residence exemption"]:::proven
+  n449["R2 · Cost of the substituted property"]:::proven
+  n450["N1 · Inputs decided by other provisions"]:::notFormalized
+  n451["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n452["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1128,59 +1129,61 @@ graph TD
   n396 --> n441
   n439 --> n441
   n440 --> n441
-  n44 --> n442
-  n45 --> n442
-  n57 --> n442
-  n60 --> n442
-  n77 --> n442
-  n78 --> n442
-  n80 --> n442
-  n101 --> n442
-  n102 --> n442
-  n103 --> n442
-  n44 --> n445
-  n45 --> n445
-  n53 --> n445
-  n55 --> n445
-  n56 --> n445
-  n58 --> n445
-  n73 --> n445
-  n74 --> n445
-  n75 --> n445
-  n76 --> n445
-  n81 --> n445
-  n82 --> n445
-  n83 --> n445
-  n84 --> n445
-  n85 --> n445
-  n87 --> n445
-  n88 --> n445
-  n89 --> n445
-  n90 --> n445
-  n91 --> n445
-  n92 --> n445
-  n93 --> n445
-  n94 --> n445
-  n97 --> n445
-  n100 --> n445
-  n443 --> n445
-  n444 --> n445
+  n430 --> n442
+  n441 --> n442
+  n44 --> n443
+  n45 --> n443
+  n57 --> n443
+  n60 --> n443
+  n77 --> n443
+  n78 --> n443
+  n80 --> n443
+  n101 --> n443
+  n102 --> n443
+  n103 --> n443
+  n44 --> n446
+  n45 --> n446
+  n53 --> n446
+  n55 --> n446
+  n56 --> n446
+  n58 --> n446
+  n73 --> n446
+  n74 --> n446
+  n75 --> n446
+  n76 --> n446
+  n81 --> n446
+  n82 --> n446
+  n83 --> n446
+  n84 --> n446
+  n85 --> n446
+  n87 --> n446
+  n88 --> n446
+  n89 --> n446
+  n90 --> n446
+  n91 --> n446
+  n92 --> n446
+  n93 --> n446
+  n94 --> n446
+  n97 --> n446
+  n100 --> n446
+  n444 --> n446
   n445 --> n446
-  n44 --> n447
-  n50 --> n447
-  n11 --> n448
-  n1 --> n449
-  n5 --> n449
-  n6 --> n449
-  n8 --> n449
-  n37 --> n449
-  n448 --> n449
-  n38 --> n449
-  n30 --> n450
-  n32 --> n451
-  n34 --> n451
-  n39 --> n451
-  n42 --> n451
+  n446 --> n447
+  n44 --> n448
+  n50 --> n448
+  n11 --> n449
+  n1 --> n450
+  n5 --> n450
+  n6 --> n450
+  n8 --> n450
+  n37 --> n450
+  n449 --> n450
+  n38 --> n450
+  n30 --> n451
+  n32 --> n452
+  n34 --> n452
+  n39 --> n452
+  n42 --> n452
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1639,16 +1642,17 @@ graph TD
   n439["R410"]:::proven
   n440["R411"]:::proven
   n441["R412"]:::proven
-  n442["R70"]:::proven
-  n443["R87"]:::proven
-  n444["R94"]:::proven
-  n445["R35"]:::proven
-  n446["R48"]:::proven
-  n447["R11"]:::proven
-  n448["R2"]:::proven
-  n449["N1"]:::notFormalized
-  n450["N2"]:::notFormalized
-  n451["N4"]:::notFormalized
+  n442["R413"]:::proven
+  n443["R70"]:::proven
+  n444["R87"]:::proven
+  n445["R94"]:::proven
+  n446["R35"]:::proven
+  n447["R48"]:::proven
+  n448["R11"]:::proven
+  n449["R2"]:::proven
+  n450["N1"]:::notFormalized
+  n451["N2"]:::notFormalized
+  n452["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2401,68 +2405,70 @@ graph TD
   n396 -.-> n441
   n439 -.-> n441
   n440 -.-> n441
-  n44 --> n442
-  n57 --> n442
-  n45 --> n442
-  n101 --> n442
-  n102 --> n442
-  n103 --> n442
-  n78 --> n442
-  n77 --> n442
-  n80 --> n442
-  n60 -.-> n442
-  n93 --> n445
-  n55 --> n445
-  n94 --> n445
-  n81 --> n445
-  n91 --> n445
-  n84 --> n445
-  n58 --> n445
-  n87 --> n445
-  n97 --> n445
-  n444 --> n445
-  n44 --> n445
-  n73 --> n445
-  n56 --> n445
-  n100 --> n445
-  n92 --> n445
-  n85 --> n445
-  n53 --> n445
-  n45 --> n445
-  n89 --> n445
-  n90 --> n445
-  n443 --> n445
-  n82 --> n445
-  n74 --> n445
-  n83 --> n445
-  n76 --> n445
-  n75 --> n445
-  n88 -.-> n445
+  n430 -.-> n442
+  n441 -.-> n442
+  n44 --> n443
+  n57 --> n443
+  n45 --> n443
+  n101 --> n443
+  n102 --> n443
+  n103 --> n443
+  n78 --> n443
+  n77 --> n443
+  n80 --> n443
+  n60 -.-> n443
+  n93 --> n446
   n55 --> n446
-  n445 --> n446
+  n94 --> n446
   n81 --> n446
   n91 --> n446
   n84 --> n446
   n58 --> n446
   n87 --> n446
+  n97 --> n446
+  n445 --> n446
+  n44 --> n446
   n73 --> n446
-  n45 --> n446
+  n56 --> n446
   n100 --> n446
-  n44 -.-> n447
-  n50 -.-> n447
-  n11 -.-> n448
-  n1 -.-> n449
-  n5 -.-> n449
-  n6 -.-> n449
-  n8 -.-> n449
-  n37 -.-> n449
-  n448 -.-> n449
-  n38 -.-> n449
-  n30 -.-> n450
-  n32 -.-> n451
-  n34 -.-> n451
-  n39 -.-> n451
-  n42 -.-> n451
+  n92 --> n446
+  n85 --> n446
+  n53 --> n446
+  n45 --> n446
+  n89 --> n446
+  n90 --> n446
+  n444 --> n446
+  n82 --> n446
+  n74 --> n446
+  n83 --> n446
+  n76 --> n446
+  n75 --> n446
+  n88 -.-> n446
+  n55 --> n447
+  n446 --> n447
+  n81 --> n447
+  n91 --> n447
+  n84 --> n447
+  n58 --> n447
+  n87 --> n447
+  n73 --> n447
+  n45 --> n447
+  n100 --> n447
+  n44 -.-> n448
+  n50 -.-> n448
+  n11 -.-> n449
+  n1 -.-> n450
+  n5 -.-> n450
+  n6 -.-> n450
+  n8 -.-> n450
+  n37 -.-> n450
+  n449 -.-> n450
+  n38 -.-> n450
+  n30 -.-> n451
+  n32 -.-> n452
+  n34 -.-> n452
+  n39 -.-> n452
+  n42 -.-> n452
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6017,6 +6023,14 @@ A non-arm's length transferee of property from a corporation that thereby loses 
 A prescribed corporation must file electronically ($1,000 otherwise); a tax preparer (paid for more than five returns of a kind) must file all but five of each kind electronically ($25 per individual and $100 per corporate paper return otherwise); an electronic return is filed when acceptance is acknowledged; and payments over $10,000 must be made electronically unless that cannot reasonably be done.
 
 **Lean:** [`Canteen.ITA.ElectronicFiling.taxPreparer`](../../Canteen/ITA/S150_1/ElectronicFiling.lean#L42), [`Canteen.ITA.ElectronicFiling.paperFailures`](../../Canteen/ITA/S150_1/ElectronicFiling.lean#L50), [`Canteen.ITA.ElectronicFiling.preparerPenalty`](../../Canteen/ITA/S150_1/ElectronicFiling.lean#L54), [`Canteen.ITA.ElectronicFiling.corporationPenalty`](../../Canteen/ITA/S150_1/ElectronicFiling.lean#L58), [`Canteen.ITA.ElectronicFiling.filedOn`](../../Canteen/ITA/S150_1/ElectronicFiling.lean#L63), [`Canteen.ITA.ElectronicFiling.noticeReceived`](../../Canteen/ITA/S150_1/ElectronicFiling.lean#L66), [`Canteen.ITA.ElectronicFiling.mustPayElectronically`](../../Canteen/ITA/S150_1/ElectronicFiling.lean#L73), [`Canteen.ITA.ElectronicFiling.five_free`](../../Canteen/ITA/S150_1/ElectronicFiling.lean#L76), [`Canteen.ITA.ElectronicFiling.employee_not_preparer`](../../Canteen/ITA/S150_1/ElectronicFiling.lean#L81), [`Canteen.ITA.ElectronicFiling.small_payment`](../../Canteen/ITA/S150_1/ElectronicFiling.lean#L83), [`Canteen.ITA.ElectronicFiling.explain`](../../Canteen/ITA/S150_1/ElectronicFiling.lean#L86)
+
+### R413. Interpretation rules: tax payable, real property interests, share series, mailing and remittance dates, indirect interests, related financial institutions, and farming and fishing
+
+**Status:** proven · **Citation:** ITA 248(2), (4), (4.1), (6), (7), (13), (14), (29) · **Uses:** R401, R412
+
+Tax payable is the tax assessed as varied on objection or appeal; leaseholds are interests in real property but mortgages are not; a series of shares is a class; mail is received when mailed but withholdings and corporate payments are made when the Receiver General receives them; indirect holders are beneficiaries or members for the preferred share rules; corporations kept apart to avoid 112(2.1), (2.2) or 138(6) are related; and combined farming and fishing use counts as either.
+
+**Lean:** [`Canteen.ITA.InterpretationRules.taxPayable`](../../Canteen/ITA/S248/InterpretationRules.lean#L30), [`Canteen.ITA.InterpretationRules.RealInterest.counts`](../../Canteen/ITA/S248/InterpretationRules.lean#L37), [`Canteen.ITA.InterpretationRules.classOf`](../../Canteen/ITA/S248/InterpretationRules.lean#L42), [`Canteen.ITA.InterpretationRules.receivedOn`](../../Canteen/ITA/S248/InterpretationRules.lean#L51), [`Canteen.ITA.InterpretationRules.deemedMember`](../../Canteen/ITA/S248/InterpretationRules.lean#L57), [`Canteen.ITA.InterpretationRules.deemedRelated`](../../Canteen/ITA/S248/InterpretationRules.lean#L60), [`Canteen.ITA.InterpretationRules.farmingOrFishing`](../../Canteen/ITA/S248/InterpretationRules.lean#L63), [`Canteen.ITA.InterpretationRules.unvaried`](../../Canteen/ITA/S248/InterpretationRules.lean#L67), [`Canteen.ITA.InterpretationRules.mortgage_not_interest`](../../Canteen/ITA/S248/InterpretationRules.lean#L69), [`Canteen.ITA.InterpretationRules.mail_when_mailed`](../../Canteen/ITA/S248/InterpretationRules.lean#L71), [`Canteen.ITA.InterpretationRules.explain`](../../Canteen/ITA/S248/InterpretationRules.lean#L73)
 
 ### R70. A corporation's year, to taxable income and tax
 

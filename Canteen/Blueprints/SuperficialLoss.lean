@@ -411,6 +411,7 @@ import Canteen.ITA.S169.Appeals
 import Canteen.ITA.S150.ReturnFiling
 import Canteen.ITA.S160_4.RefundsAndTransfers
 import Canteen.ITA.S150_1.ElectronicFiling
+import Canteen.ITA.S248.InterpretationRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6042,6 +6043,19 @@ def blueprint : Blueprint where
             ``ElectronicFiling.employee_not_preparer, ``ElectronicFiling.small_payment,
             ``ElectronicFiling.explain],
           uses := ["R367", "R410", "R411"] },
+        { id := "R413", kind := .law, title := "Interpretation rules: tax payable, real property interests, share series, mailing and remittance dates, indirect interests, related financial institutions, and farming and fishing", citation := "ITA 248(2), (4), (4.1), (6), (7), (13), (14), (29)"
+          statement := "Tax payable is the tax assessed as varied on objection or appeal; leaseholds are interests in real " ++
+            "property but mortgages are not; a series of shares is a class; mail is received when mailed but " ++
+            "withholdings and corporate payments are made when the Receiver General receives them; indirect holders " ++
+            "are beneficiaries or members for the preferred share rules; corporations kept apart to avoid 112(2.1), " ++
+            "(2.2) or 138(6) are related; and combined farming and fishing use counts as either."
+          lean := [``InterpretationRules.taxPayable, ``InterpretationRules.RealInterest.counts,
+            ``InterpretationRules.classOf, ``InterpretationRules.receivedOn,
+            ``InterpretationRules.deemedMember, ``InterpretationRules.deemedRelated,
+            ``InterpretationRules.farmingOrFishing, ``InterpretationRules.unvaried,
+            ``InterpretationRules.mortgage_not_interest, ``InterpretationRules.mail_when_mailed,
+            ``InterpretationRules.explain],
+          uses := ["R401", "R412"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

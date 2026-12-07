@@ -1,0 +1,21 @@
+Income Tax Act, subsections 248(2), (4), (4.1), (6), (7), (13), (14) and (29)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+248(2) In this Act, the tax payable by a taxpayer under any Part of this Act by or under which provision is made for the assessment of tax means the tax payable by the taxpayer as fixed by assessment or reassessment subject to variation on objection or on appeal, if any, in accordance with the provisions of that Part.
+
+248(4) In this Act, an interest in real property includes a leasehold interest in real property but does not include an interest as security only derived by virtue of a mortgage, agreement for sale or similar obligation.
+
+248(4.1) In this Act, a real right in an immovable includes a lease but does not include a security right derived by virtue of a hypothec, agreement for sale or similar obligation.
+
+248(6) In its application in relation to a corporation that has issued shares of a class of its capital stock in one or more series, a reference in this Act to the “class” shall be read, with such modifications as the circumstances require, as a reference to a “series of the class.”
+
+248(7) For the purposes of this Act,(a)anything (other than a remittance or payment described in paragraph 248(7)(b)) sent by first class mail or its equivalent shall be deemed to have been received by the person to whom it was sent on the day it was mailed; and(b)the remittance or payment of an amount(i)deducted or withheld, or(ii)payable by a corporation,as required by this Act or a regulation shall be deemed to have been made on the day on which it is received by the Receiver General.
+
+248(13) Where after November 12, 1981 a person has an interest in a trust or partnership, whether directly or indirectly through an interest in any other trust or partnership or in any manner whatever, the person shall, for the purposes of the definitions income bond, income debenture and term preferred share in subsection 248(1), paragraph (h) of the definition taxable preferred share in that subsection, subsections 84(4.2) and 84(4.3) and 112(2.6) and section 258, be deemed to be a beneficiary of the trust or a member of the partnership, as the case may be.
+
+248(14) For the purpose of paragraph (g) of the definition specified financial institution in subsection 248(1), where in the case of 2 or more corporations it can reasonably be considered, having regard to all the circumstances, that one of the main reasons for the separate existence of those corporations in a taxation year is to limit or avoid the application of subsection 112(2.1) or 112(2.2) or 138(6), the 2 or more corporations shall be deemed to be related to each other and to each other corporation to which any such corporation is related.
+
+248(29) For the purposes of subsection 40(1.1) and sections 70, 73 and 110.6, if at any time a person or partnership carries on a farming business and a fishing business, a property used at that time principally in a combination of the activities of the farming business and the fishing business is deemed to be used at that time principally in the course of carrying on a farming or fishing business.
