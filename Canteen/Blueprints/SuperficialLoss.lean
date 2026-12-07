@@ -406,6 +406,7 @@ import Canteen.ITA.S127.FarmFuelCharge
 import Canteen.ITA.S127.AirQualityCredit
 import Canteen.ITA.S185.ShareholderLiability
 import Canteen.ITA.S149.ExemptEntities
+import Canteen.ITA.S149.ExemptStatus
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5974,6 +5975,19 @@ def blueprint : Blueprint where
             ``ExemptEntities.private_votes_block, ``ExemptEntities.profit_club, ``ExemptEntities.gross_le,
             ``ExemptEntities.explain],
           uses := ["R4", "R233", "R406"] },
+        { id := "R408", kind := .law, title := "Becoming or ceasing to be exempt, recreational clubs, part-year income, and exempt organizations' returns", citation := "ITA 149(5) to (7.1), (10), (12)"
+          statement := "A dining, recreational or sporting club is a deemed trust taxed on its property income and gains on " ++
+            "non-facility property less $2,000; a corporation becoming or ceasing to be exempt has a year-end, claims " ++
+            "its maximum reserves, disposes of and reacquires everything at fair market value, and starts afresh for " ++
+            "losses and credits; a research corporation's late form costs the greater of $500 and 2% of taxable " ++
+            "income per month (up to 12); and non-profits with over $10,000 of investment income or $200,000 of " ++
+            "assets file an information return within 6 months."
+          lean := [``ExemptStatus.Club.taxable, ``ExemptStatus.periodTaxable, ``ExemptStatus.monthsLate,
+            ``ExemptStatus.formPenalty, ``ExemptStatus.Change.gains, ``ExemptStatus.Change.losses,
+            ``ExemptStatus.Change.newCosts, ``ExemptStatus.Change.carried, ``ExemptStatus.yearEnd,
+            ``ExemptStatus.infoReturnRequired, ``ExemptStatus.infoReturnDue, ``ExemptStatus.penalty_cap,
+            ``ExemptStatus.nothing_carried, ``ExemptStatus.newCosts_length, ``ExemptStatus.explain],
+          uses := ["R407"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

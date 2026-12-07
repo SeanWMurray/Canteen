@@ -421,8 +421,9 @@ flowchart BT
   v412["127.43 air quality credit"]:::prov
   v413["185 shareholder liability"]:::prov
   v414["149 exempt entities"]:::prov
-  v415["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v416["50(2) bad personal-use debts"]:::prov
+  v415["149 exempt status"]:::prov
+  v416["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v417["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -574,13 +575,14 @@ flowchart BT
   v385 --> v403
   v223 --> v404
   v385 --> v410
-  v19 --> v415
-  v20 --> v415
-  v32 --> v415
-  v80 --> v415
-  v71 --> v415
-  v81 --> v415
-  v73 --> v415
-  v35 --> v415
+  v385 --> v415
+  v19 --> v416
+  v20 --> v416
+  v32 --> v416
+  v80 --> v416
+  v71 --> v416
+  v81 --> v416
+  v73 --> v416
+  v35 --> v416
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
