@@ -1,0 +1,43 @@
+Income Tax Act, sections 183.2, 185, 185.2, 187 and 191.4
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+183.2(1) Every corporation liable to pay tax under this Part for a taxation year shall, on or before the day on or before which it is required to file its return of income under Part I for the year, file with the Minister a return for the year under this Part in prescribed form.
+
+183.2(2) Subsections 150(2) and 150(3), sections 152, 158 and 159, subsections 160.1(1) and 161(1) and 161(11), sections 162 to 167 and Division J of Part I are applicable to this Part with such modifications as the circumstances require.
+
+185(1) The Minister shall, with all due dispatch, examine each election made by a corporation in accordance with subsection 83(2), 130.1(4) or 131(1), assess the tax, if any, payable under this Part in respect of the election and send a notice of assessment to the corporation.
+
+185(2) Where an election has been made by a corporation in accordance with subsection 83(2), 130.1(4) or 131(1) and the Minister mails a notice of assessment under this Part in respect of the election, that part of the amount assessed then remaining unpaid and interest thereon at the prescribed rate computed from the day of the election to the day of payment is payable forthwith by the corporation to the Receiver General.
+
+185(3) Subsections 152(3), 152(4), 152(5), 152(7) and 152(8) and 161(11), sections 163 to 167 and Division J of Part I are applicable to this Part with such modifications as the circumstances require.
+
+185(4) Each person who has received a dividend from a corporation in respect of which the corporation elected under subsection 83(2), 130.1(4) or 131(1) is jointly and severally, or solidarily, liable with the corporation to pay that proportion of the corporation’s tax payable under this Part because of the election that(a)the amount of the dividend received by the personis of(b)the full amount of the dividend in respect of which the election was made,but nothing in this subsection limits the liability of any person under any other provision of this Act.
+
+185(5) The Minister may, at any time after the last day on which a corporation may make an election under subsection 184(3) in respect of a dividend, assess a person in respect of any amount payable under subsection 185(4) in respect of the dividend, and the provisions of Division I of Part I apply, with such modifications as the circumstances require, to an assessment made under this subsection as though it were made under section 152.
+
+185(6) If under subsection (4) a corporation and another person have become jointly and severally, or solidarily, liable to pay part or all of the corporation’s tax payable under this Part in respect of a dividend described in that subsection,(a)a payment at any time by the other person on account of the liability shall, to the extent of the payment, discharge their liability after that time; and(b)a payment at any time by the corporation on account of its liability shall discharge the other person’s liability only to the extent of the amount determined by the formula(A - B) × C/DwhereAis the total of(i)the amount of the corporation’s liability, immediately before that time, under this Part in respect of the full amount of the dividend, and(ii)the amount of the payment,Bis the amount of the corporation’s liability, immediately before that time, under this Act,Cis the amount of the dividend received by the other person, andDis the full amount of the dividend.
+
+185.2(1) Every corporation resident in Canada that pays a taxable dividend (other than a capital gains dividend within the meaning assigned by subsection 130.1(4) or 131(1)) in a taxation year shall file with the Minister, not later than the corporation’s filing-due date for the taxation year, a return for the year under this Part in prescribed form containing an estimate of the taxes payable by it under this Part for the taxation year.
+
+185.2(2) Subsections 150(2) and (3), sections 151, 152, 158 and 159, subsections 161(1) and (11), sections 162 to 167 and Division J of Part I are applicable to this Part with such modifications as the circumstances require.
+
+185.2(3) Without limiting the liability of any person under any other provision of this Act, if a Canadian-controlled private corporation or a deposit insurance corporation pays an eligible dividend in respect of which it has made an excessive eligible dividend designation to a shareholder with whom it does not deal at arm’s length, the shareholder is jointly and severally, or solidarily, liable with the corporation to pay that proportion of the corporation’s tax payable under this Part because of the designation that the amount of the eligible dividend received by the shareholder is of the total of all amounts each of which is a dividend in respect of which the designation was made.
+
+185.2(4) The Minister may, at any time after the last day on which a corporation may make an election under subsection 185.1(2) in respect of an excessive eligible dividend designation, assess a person in respect of any amount payable under subsection (3) in respect of the designation, and the provisions of Division I of Part I (including, for greater certainty, the provisions in respect of interest payable) apply, with any modifications that the circumstances require, to an assessment made under this subsection as though it were made under section 152.
+
+185.2(5) If under subsection (3) a corporation and a shareholder have become jointly and severally, or solidarily, liable to pay part or all of the corporation’s tax payable under this Part in respect of an excessive eligible dividend designation described in subsection (3),(a)a payment at any time by the shareholder on account of the liability shall, to the extent of the payment, discharge their liability after that time; and(b)a payment at any time by the corporation on account of its liability shall discharge the shareholder’s liability only to the extent of the amount determined by the formula(A - B) × C/DwhereAis the total of(i)the amount of the corporation’s liability, immediately before that time, under this Part in respect of the designation, and(ii)the amount of the payment,Bis the amount of the corporation’s liability, immediately before that time, under this Act,Cis the amount of the eligible dividend received by the shareholder, andDthe total of all amounts each of which is a dividend in respect of which the designation was made.
+
+187(1) Every corporation that is liable to pay tax under this Part for a taxation year in respect of a dividend received by it in the year shall, on or before the day on or before which it is required to file its return of income under Part I for the year, file a return for the year under this Part in prescribed form.
+
+187(2) Where a corporation is liable to pay tax under this Part and has failed to pay all or any part thereof on or before the day on or before which the tax was required to be paid, it shall pay to the Receiver General interest at the prescribed rate on the amount that it failed to pay computed from the day on or before which the tax was required to be paid to the day of payment.
+
+187(3) Sections 151, 152, 158 and 159, subsections 161(7) and 161(11), sections 162 to 167 and Division J of Part I are applicable to this Part with such modifications as the circumstances require.
+
+191.4(1) Every corporation that is or would, but for section 191.3, be liable to pay tax under this Part for a taxation year shall, not later than the day on or before which it is required by section 150 to file its return of income for the year under Part I, file with the Minister a return for the year under this Part in prescribed form containing an estimate of the tax payable by it under this Part for the year.
+
+191.4(2) Sections 152, 158 and 159, subsection 161(11), sections 162 to 167 and Division J of Part I apply to this Part with such modifications as the circumstances require.
+
+191.4(3) Section 27 applies to this Part with any modifications that the circumstances require.

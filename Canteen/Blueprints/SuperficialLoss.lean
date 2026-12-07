@@ -404,6 +404,7 @@ import Canteen.ITA.S239.Offences
 import Canteen.ITA.S244.Procedure
 import Canteen.ITA.S127.FarmFuelCharge
 import Canteen.ITA.S127.AirQualityCredit
+import Canteen.ITA.S185.ShareholderLiability
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5943,6 +5944,20 @@ def blueprint : Blueprint where
             ``AirQualityCredit.location_le, ``AirQualityCredit.total_le, ``AirQualityCredit.credit_le,
             ``AirQualityCredit.explain],
           uses := ["R136", "R404"] },
+        { id := "R406", kind := .law, title := "Shareholders' liability for Part III and III.1 tax, and returns under Parts III to VI.1", citation := "ITA 183.2, 185, 185.2, 187, 191.4"
+          statement := "A shareholder receiving an excessive capital dividend, or (from a CCPC, not at arm's length) an " ++
+            "excessive eligible dividend, is jointly liable for the corporation's Part III or III.1 tax in proportion " ++
+            "to its dividend; the corporation's payments discharge it only by (A − B) × C ÷ D once its other " ++
+            "liabilities are covered; and Part III.1, IV, IV.1 and VI.1 returns are due with the Part I return, with " ++
+            "interest on late Part III and IV tax."
+          lean := [``ShareholderLiability.shareOfTax, ``ShareholderLiability.Kind.liable,
+            ``ShareholderLiability.liability, ``ShareholderLiability.dischargedByCorporation,
+            ``ShareholderLiability.remaining, ``ShareholderLiability.Part.returnRequired,
+            ``ShareholderLiability.returnDue, ``ShareholderLiability.interestDays,
+            ``ShareholderLiability.mayAssessShareholder, ``ShareholderLiability.share_le,
+            ``ShareholderLiability.arms_length_not_liable, ``ShareholderLiability.remaining_le,
+            ``ShareholderLiability.explain],
+          uses := ["R112", "R47", "R156", "R157", "R405"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
