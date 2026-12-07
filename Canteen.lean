@@ -411,6 +411,7 @@ import Canteen.ITA.S16.BlendedPayments
 import Canteen.ITA.S59.ResourceDisposals
 import Canteen.ITA.S132.MutualFundTrusts
 import Canteen.ITA.S220.TaxpayerRelief
+import Canteen.ITA.S148.LifeInsurancePolicies
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -867,3 +868,4 @@ import Canteen.Tests.BlendedPayments
 import Canteen.Tests.ResourceDisposals
 import Canteen.Tests.MutualFundTrusts
 import Canteen.Tests.TaxpayerRelief
+import Canteen.Tests.LifeInsurancePolicies

@@ -397,8 +397,9 @@ flowchart BT
   v388["59 resource disposals"]:::prov
   v389["132 MFTs"]:::prov
   v390["220 relief"]:::prov
-  v391["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v392["50(2) bad personal-use debts"]:::prov
+  v391["148 life insurance"]:::prov
+  v392["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v393["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -539,13 +540,13 @@ flowchart BT
   v230 --> v384
   v385 --> v386
   v386 --> v390
-  v19 --> v391
-  v20 --> v391
-  v32 --> v391
-  v80 --> v391
-  v71 --> v391
-  v81 --> v391
-  v73 --> v391
-  v35 --> v391
+  v19 --> v392
+  v20 --> v392
+  v32 --> v392
+  v80 --> v392
+  v71 --> v392
+  v81 --> v392
+  v73 --> v392
+  v35 --> v392
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

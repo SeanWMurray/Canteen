@@ -449,6 +449,7 @@ Canteen/
     S59/ResourceDisposals.lean    59: foreign resource property dispositions
     S132/MutualFundTrusts.lean    132: mutual fund trusts
     S220/TaxpayerRelief.lean      220: relief, late elections and security
+    S148/LifeInsurancePolicies.lean148: life insurance policies
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

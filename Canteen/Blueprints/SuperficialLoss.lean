@@ -382,6 +382,7 @@ import Canteen.ITA.S16.BlendedPayments
 import Canteen.ITA.S59.ResourceDisposals
 import Canteen.ITA.S132.MutualFundTrusts
 import Canteen.ITA.S220.TaxpayerRelief
+import Canteen.ITA.S148.LifeInsurancePolicies
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5607,6 +5608,28 @@ def blueprint : Blueprint where
             ``TaxpayerRelief.crownBound, ``TaxpayerRelief.penalty_le, ``TaxpayerRelief.relief_le,
             ``TaxpayerRelief.security_le, ``TaxpayerRelief.explain],
           uses := ["R379", "R382"] },
+        { id := "R384", kind := .law, title := "Life insurance policies: dispositions, proceeds, adjusted cost basis, non-arm's length transfers and rollovers", citation := "ITA 148"
+          statement := "A policyholder includes proceeds over adjusted cost basis on disposing of an interest in a life " ++
+            "insurance policy (other than under registered plans); policy dividends, policy loans and deaths under " ++
+            "non-exempt policies are dispositions; a partial disposition takes A x B/C of the basis; the basis adds " ++
+            "premiums, costs, inclusions and limited loan repayments and subtracts proceeds and the net cost of pure " ++
+            "insurance; non-arm's length transfers are at the greatest of value, consideration and basis, grinding " ++
+            "paid-up capital; and transfers to children and spouses roll over at basis."
+          lean := [``LifeInsurancePolicies.Plan.excluded, ``LifeInsurancePolicies.income,
+            ``LifeInsurancePolicies.Event.disposition, ``LifeInsurancePolicies.deathDisposition,
+            ``LifeInsurancePolicies.dividendProceeds, ``LifeInsurancePolicies.atAccumulatingFund,
+            ``LifeInsurancePolicies.Surrender.loanCounted, ``LifeInsurancePolicies.Surrender.proceeds,
+            ``LifeInsurancePolicies.Surrender.deemedRepayment, ``LifeInsurancePolicies.loanProceeds,
+            ``LifeInsurancePolicies.partBase, ``LifeInsurancePolicies.partCostBasis,
+            ``LifeInsurancePolicies.repaymentCounted, ``LifeInsurancePolicies.Basis.amount,
+            ``LifeInsurancePolicies.terminatedCoverage, ``LifeInsurancePolicies.transferProceeds,
+            ``LifeInsurancePolicies.pucGrind, ``LifeInsurancePolicies.countedContribution,
+            ``LifeInsurancePolicies.Transfer.rollover, ``LifeInsurancePolicies.transferAmount,
+            ``LifeInsurancePolicies.acquiredOn, ``LifeInsurancePolicies.treatedPost2016,
+            ``LifeInsurancePolicies.excluded_no_income, ``LifeInsurancePolicies.part_le,
+            ``LifeInsurancePolicies.transfer_ge_value, ``LifeInsurancePolicies.counted_le,
+            ``LifeInsurancePolicies.explain],
+          uses := ["R373", "R383"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

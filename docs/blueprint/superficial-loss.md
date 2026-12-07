@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 423 statements:** 404 proven, 16 encoded, 3 not formalized.
+**Status of the 424 statements:** 405 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -423,16 +423,17 @@ graph TD
   n410["R381 · Dispositions of foreign resource property, through partnerships, and negative resource pool inclusions"]:::proven
   n411["R382 · Mutual fund trusts: status, the capital gains refund, allocations to redeeming unitholders and TCP gains distributions"]:::proven
   n412["R383 · The Minister's discretions: waiving forms, cancelling penalties and interest, late elections, security and assigned refunds"]:::proven
-  n413["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n414["R87 · The student loan interest credit"]:::proven
-  n415["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n416["R35 · An individual's year, to taxable income and tax"]:::proven
-  n417["R48 · The minimum tax"]:::proven
-  n418["R11 · The principal residence exemption"]:::proven
-  n419["R2 · Cost of the substituted property"]:::proven
-  n420["N1 · Inputs decided by other provisions"]:::notFormalized
-  n421["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n422["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n413["R384 · Life insurance policies: dispositions, proceeds, adjusted cost basis, non-arm's length transfers and rollovers"]:::proven
+  n414["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n415["R87 · The student loan interest credit"]:::proven
+  n416["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n417["R35 · An individual's year, to taxable income and tax"]:::proven
+  n418["R48 · The minimum tax"]:::proven
+  n419["R11 · The principal residence exemption"]:::proven
+  n420["R2 · Cost of the substituted property"]:::proven
+  n421["N1 · Inputs decided by other provisions"]:::notFormalized
+  n422["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n423["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1026,59 +1027,61 @@ graph TD
   n410 --> n411
   n408 --> n412
   n411 --> n412
-  n44 --> n413
-  n45 --> n413
-  n57 --> n413
-  n60 --> n413
-  n77 --> n413
-  n78 --> n413
-  n80 --> n413
-  n101 --> n413
-  n102 --> n413
-  n103 --> n413
-  n44 --> n416
-  n45 --> n416
-  n53 --> n416
-  n55 --> n416
-  n56 --> n416
-  n58 --> n416
-  n73 --> n416
-  n74 --> n416
-  n75 --> n416
-  n76 --> n416
-  n81 --> n416
-  n82 --> n416
-  n83 --> n416
-  n84 --> n416
-  n85 --> n416
-  n87 --> n416
-  n88 --> n416
-  n89 --> n416
-  n90 --> n416
-  n91 --> n416
-  n92 --> n416
-  n93 --> n416
-  n94 --> n416
-  n97 --> n416
-  n100 --> n416
-  n414 --> n416
-  n415 --> n416
+  n402 --> n413
+  n412 --> n413
+  n44 --> n414
+  n45 --> n414
+  n57 --> n414
+  n60 --> n414
+  n77 --> n414
+  n78 --> n414
+  n80 --> n414
+  n101 --> n414
+  n102 --> n414
+  n103 --> n414
+  n44 --> n417
+  n45 --> n417
+  n53 --> n417
+  n55 --> n417
+  n56 --> n417
+  n58 --> n417
+  n73 --> n417
+  n74 --> n417
+  n75 --> n417
+  n76 --> n417
+  n81 --> n417
+  n82 --> n417
+  n83 --> n417
+  n84 --> n417
+  n85 --> n417
+  n87 --> n417
+  n88 --> n417
+  n89 --> n417
+  n90 --> n417
+  n91 --> n417
+  n92 --> n417
+  n93 --> n417
+  n94 --> n417
+  n97 --> n417
+  n100 --> n417
+  n415 --> n417
   n416 --> n417
-  n44 --> n418
-  n50 --> n418
-  n11 --> n419
-  n1 --> n420
-  n5 --> n420
-  n6 --> n420
-  n8 --> n420
-  n37 --> n420
-  n419 --> n420
-  n38 --> n420
-  n30 --> n421
-  n32 --> n422
-  n34 --> n422
-  n39 --> n422
-  n42 --> n422
+  n417 --> n418
+  n44 --> n419
+  n50 --> n419
+  n11 --> n420
+  n1 --> n421
+  n5 --> n421
+  n6 --> n421
+  n8 --> n421
+  n37 --> n421
+  n420 --> n421
+  n38 --> n421
+  n30 --> n422
+  n32 --> n423
+  n34 --> n423
+  n39 --> n423
+  n42 --> n423
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1508,16 +1511,17 @@ graph TD
   n410["R381"]:::proven
   n411["R382"]:::proven
   n412["R383"]:::proven
-  n413["R70"]:::proven
-  n414["R87"]:::proven
-  n415["R94"]:::proven
-  n416["R35"]:::proven
-  n417["R48"]:::proven
-  n418["R11"]:::proven
-  n419["R2"]:::proven
-  n420["N1"]:::notFormalized
-  n421["N2"]:::notFormalized
-  n422["N4"]:::notFormalized
+  n413["R384"]:::proven
+  n414["R70"]:::proven
+  n415["R87"]:::proven
+  n416["R94"]:::proven
+  n417["R35"]:::proven
+  n418["R48"]:::proven
+  n419["R11"]:::proven
+  n420["R2"]:::proven
+  n421["N1"]:::notFormalized
+  n422["N2"]:::notFormalized
+  n423["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2191,68 +2195,70 @@ graph TD
   n410 -.-> n411
   n408 --> n412
   n411 -.-> n412
-  n44 --> n413
-  n57 --> n413
-  n45 --> n413
-  n101 --> n413
-  n102 --> n413
-  n103 --> n413
-  n78 --> n413
-  n77 --> n413
-  n80 --> n413
-  n60 -.-> n413
-  n93 --> n416
-  n55 --> n416
-  n94 --> n416
-  n81 --> n416
-  n91 --> n416
-  n84 --> n416
-  n58 --> n416
-  n87 --> n416
-  n97 --> n416
-  n415 --> n416
-  n44 --> n416
-  n73 --> n416
-  n56 --> n416
-  n100 --> n416
-  n92 --> n416
-  n85 --> n416
-  n53 --> n416
-  n45 --> n416
-  n89 --> n416
-  n90 --> n416
-  n414 --> n416
-  n82 --> n416
-  n74 --> n416
-  n83 --> n416
-  n76 --> n416
-  n75 --> n416
-  n88 -.-> n416
+  n402 -.-> n413
+  n412 -.-> n413
+  n44 --> n414
+  n57 --> n414
+  n45 --> n414
+  n101 --> n414
+  n102 --> n414
+  n103 --> n414
+  n78 --> n414
+  n77 --> n414
+  n80 --> n414
+  n60 -.-> n414
+  n93 --> n417
   n55 --> n417
-  n416 --> n417
+  n94 --> n417
   n81 --> n417
   n91 --> n417
   n84 --> n417
   n58 --> n417
   n87 --> n417
+  n97 --> n417
+  n416 --> n417
+  n44 --> n417
   n73 --> n417
-  n45 --> n417
+  n56 --> n417
   n100 --> n417
-  n44 -.-> n418
-  n50 -.-> n418
-  n11 -.-> n419
-  n1 -.-> n420
-  n5 -.-> n420
-  n6 -.-> n420
-  n8 -.-> n420
-  n37 -.-> n420
-  n419 -.-> n420
-  n38 -.-> n420
-  n30 -.-> n421
-  n32 -.-> n422
-  n34 -.-> n422
-  n39 -.-> n422
-  n42 -.-> n422
+  n92 --> n417
+  n85 --> n417
+  n53 --> n417
+  n45 --> n417
+  n89 --> n417
+  n90 --> n417
+  n415 --> n417
+  n82 --> n417
+  n74 --> n417
+  n83 --> n417
+  n76 --> n417
+  n75 --> n417
+  n88 -.-> n417
+  n55 --> n418
+  n417 --> n418
+  n81 --> n418
+  n91 --> n418
+  n84 --> n418
+  n58 --> n418
+  n87 --> n418
+  n73 --> n418
+  n45 --> n418
+  n100 --> n418
+  n44 -.-> n419
+  n50 -.-> n419
+  n11 -.-> n420
+  n1 -.-> n421
+  n5 -.-> n421
+  n6 -.-> n421
+  n8 -.-> n421
+  n37 -.-> n421
+  n420 -.-> n421
+  n38 -.-> n421
+  n30 -.-> n422
+  n32 -.-> n423
+  n34 -.-> n423
+  n39 -.-> n423
+  n42 -.-> n423
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5575,6 +5581,14 @@ A Canadian unit trust investing in property or holding capital real property and
 The Minister may waive prescribed forms (but not late SR&ED or credit forms); within ten calendar years after a year, cancel its penalties and interest, and extend, amend or revoke elections under prescribed provisions, deemed made on time, with every earlier-beginning year reassessed and a penalty of $100 a complete month late up to $8,000; must accept adequate security for amounts in controversy (beyond what a large corporation may have collected) and surrender any excess; and corporations may assign refunds without binding the Crown.
 
 **Lean:** [`Canteen.ITA.TaxpayerRelief.mayWaiveForm`](../../Canteen/ITA/S220/TaxpayerRelief.lean#L32), [`Canteen.ITA.TaxpayerRelief.reliefDeadline`](../../Canteen/ITA/S220/TaxpayerRelief.lean#L37), [`Canteen.ITA.TaxpayerRelief.afterRelief`](../../Canteen/ITA/S220/TaxpayerRelief.lean#L40), [`Canteen.ITA.TaxpayerRelief.lateElectionAvailable`](../../Canteen/ITA/S220/TaxpayerRelief.lean#L44), [`Canteen.ITA.TaxpayerRelief.completeMonths`](../../Canteen/ITA/S220/TaxpayerRelief.lean#L48), [`Canteen.ITA.TaxpayerRelief.lateElectionPenalty`](../../Canteen/ITA/S220/TaxpayerRelief.lean#L53), [`Canteen.ITA.TaxpayerRelief.yearsReassessed`](../../Canteen/ITA/S220/TaxpayerRelief.lean#L56), [`Canteen.ITA.TaxpayerRelief.securityRequired`](../../Canteen/ITA/S220/TaxpayerRelief.lean#L62), [`Canteen.ITA.TaxpayerRelief.surrendered`](../../Canteen/ITA/S220/TaxpayerRelief.lean#L67), [`Canteen.ITA.TaxpayerRelief.crownBound`](../../Canteen/ITA/S220/TaxpayerRelief.lean#L70), [`Canteen.ITA.TaxpayerRelief.penalty_le`](../../Canteen/ITA/S220/TaxpayerRelief.lean#L73), [`Canteen.ITA.TaxpayerRelief.relief_le`](../../Canteen/ITA/S220/TaxpayerRelief.lean#L75), [`Canteen.ITA.TaxpayerRelief.security_le`](../../Canteen/ITA/S220/TaxpayerRelief.lean#L80), [`Canteen.ITA.TaxpayerRelief.explain`](../../Canteen/ITA/S220/TaxpayerRelief.lean#L85)
+
+### R384. Life insurance policies: dispositions, proceeds, adjusted cost basis, non-arm's length transfers and rollovers
+
+**Status:** proven · **Citation:** ITA 148 · **Uses:** R373, R383
+
+A policyholder includes proceeds over adjusted cost basis on disposing of an interest in a life insurance policy (other than under registered plans); policy dividends, policy loans and deaths under non-exempt policies are dispositions; a partial disposition takes A x B/C of the basis; the basis adds premiums, costs, inclusions and limited loan repayments and subtracts proceeds and the net cost of pure insurance; non-arm's length transfers are at the greatest of value, consideration and basis, grinding paid-up capital; and transfers to children and spouses roll over at basis.
+
+**Lean:** [`Canteen.ITA.LifeInsurancePolicies.Plan.excluded`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L57), [`Canteen.ITA.LifeInsurancePolicies.income`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L61), [`Canteen.ITA.LifeInsurancePolicies.Event.disposition`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L84), [`Canteen.ITA.LifeInsurancePolicies.deathDisposition`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L93), [`Canteen.ITA.LifeInsurancePolicies.dividendProceeds`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L97), [`Canteen.ITA.LifeInsurancePolicies.atAccumulatingFund`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L100), [`Canteen.ITA.LifeInsurancePolicies.Surrender.loanCounted`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L119), [`Canteen.ITA.LifeInsurancePolicies.Surrender.proceeds`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L123), [`Canteen.ITA.LifeInsurancePolicies.Surrender.deemedRepayment`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L127), [`Canteen.ITA.LifeInsurancePolicies.loanProceeds`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L131), [`Canteen.ITA.LifeInsurancePolicies.partBase`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L138), [`Canteen.ITA.LifeInsurancePolicies.partCostBasis`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L142), [`Canteen.ITA.LifeInsurancePolicies.repaymentCounted`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L175), [`Canteen.ITA.LifeInsurancePolicies.Basis.amount`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L186), [`Canteen.ITA.LifeInsurancePolicies.terminatedCoverage`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L188), [`Canteen.ITA.LifeInsurancePolicies.transferProceeds`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L193), [`Canteen.ITA.LifeInsurancePolicies.pucGrind`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L198), [`Canteen.ITA.LifeInsurancePolicies.countedContribution`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L204), [`Canteen.ITA.LifeInsurancePolicies.Transfer.rollover`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L218), [`Canteen.ITA.LifeInsurancePolicies.transferAmount`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L223), [`Canteen.ITA.LifeInsurancePolicies.acquiredOn`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L229), [`Canteen.ITA.LifeInsurancePolicies.treatedPost2016`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L232), [`Canteen.ITA.LifeInsurancePolicies.excluded_no_income`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L237), [`Canteen.ITA.LifeInsurancePolicies.part_le`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L240), [`Canteen.ITA.LifeInsurancePolicies.transfer_ge_value`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L245), [`Canteen.ITA.LifeInsurancePolicies.counted_le`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L250), [`Canteen.ITA.LifeInsurancePolicies.explain`](../../Canteen/ITA/S148/LifeInsurancePolicies.lean#L252)
 
 ### R70. A corporation's year, to taxable income and tax
 
