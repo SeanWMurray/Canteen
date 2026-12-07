@@ -415,6 +415,7 @@ import Canteen.ITA.S248.InterpretationRules
 import Canteen.ITA.S251_2.TrustLossRestriction
 import Canteen.ITA.S256.ControlExceptions
 import Canteen.ITA.S88.AffiliateLiquidation
+import Canteen.ITA.S88.WindingUpRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6104,6 +6105,18 @@ def blueprint : Blueprint where
             ``AffiliateLiquidation.qualifying_loss_nil, ``AffiliateLiquidation.unelected,
             ``AffiliateLiquidation.fmv_otherwise, ``AffiliateLiquidation.explain],
           uses := ["R32", "R172", "R183", "R415"] },
+        { id := "R417", kind := .law, title := "Winding-up: a later-formed parent, resource pools, cash-method farm inventory, non-arm's length history and amended foreign affiliate designations", citation := "ITA 88(1.3), (1.5) to (1.9)"
+          statement := "A parent formed after a subsidiary's loss year is deemed to have existed from then, with the same " ++
+            "year-end day and controllers; it continues the subsidiary's resource pools; a cash-method farm's " ++
+            "inventory passes at the prorated 28(1)(c) amount plus a designation capped at value; a parent once not " ++
+            "at arm's length with someone never was for the bump; and a foreign affiliate designation may be amended " ++
+            "within 10 years with reasonable efforts."
+          lean := [``WindingUpRules.deemedStart, ``WindingUpRules.deemedYearEnds,
+            ``WindingUpRules.inheritedPools, ``WindingUpRules.inventoryCost,
+            ``WindingUpRules.armsLengthForBump, ``WindingUpRules.amendmentAllowed,
+            ``WindingUpRules.designation, ``WindingUpRules.cost_le_value, ``WindingUpRules.no_history,
+            ``WindingUpRules.explain],
+          uses := ["R32", "R256", "R416"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

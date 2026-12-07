@@ -444,6 +444,7 @@ import Canteen.ITA.S248.InterpretationRules
 import Canteen.ITA.S251_2.TrustLossRestriction
 import Canteen.ITA.S256.ControlExceptions
 import Canteen.ITA.S88.AffiliateLiquidation
+import Canteen.ITA.S88.WindingUpRules
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -933,3 +934,4 @@ import Canteen.Tests.InterpretationRules
 import Canteen.Tests.TrustLossRestriction
 import Canteen.Tests.ControlExceptions
 import Canteen.Tests.AffiliateLiquidation
+import Canteen.Tests.WindingUpRules
