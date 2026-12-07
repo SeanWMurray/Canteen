@@ -420,6 +420,7 @@ import Canteen.ITA.S88.WindUpInterestCapacity
 import Canteen.ITA.S13.VesselClasses
 import Canteen.ITA.S253_1.LimitedPartnerRules
 import Canteen.ITA.S70.FarmTrustRollovers
+import Canteen.ITA.S107.TrustInterestLosses
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -955,6 +956,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S13.VesselClasses, "13 vessel classes"),
    (`Canteen.ITA.S253_1.LimitedPartnerRules, "253.1 limited partner rules"),
    (`Canteen.ITA.S70.FarmTrustRollovers, "70(9.1)-(14) farm trust rollovers"),
+   (`Canteen.ITA.S107.TrustInterestLosses, "107(1), (1.1), (6) trust interest losses"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

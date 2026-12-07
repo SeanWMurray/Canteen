@@ -448,8 +448,9 @@ flowchart BT
   v439["13 vessel classes"]:::prov
   v440["253.1 limited partner rules"]:::prov
   v441["70(9.1)-(14) farm trust rollovers"]:::prov
-  v442["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v443["50(2) bad personal-use debts"]:::prov
+  v442["107(1), (1.1), (6) trust interest losses"]:::prov
+  v443["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v444["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -605,13 +606,13 @@ flowchart BT
   v385 --> v416
   v385 --> v417
   v385 --> v424
-  v19 --> v442
-  v20 --> v442
-  v32 --> v442
-  v80 --> v442
-  v71 --> v442
-  v81 --> v442
-  v73 --> v442
-  v35 --> v442
+  v19 --> v443
+  v20 --> v443
+  v32 --> v443
+  v80 --> v443
+  v71 --> v443
+  v81 --> v443
+  v73 --> v443
+  v35 --> v443
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

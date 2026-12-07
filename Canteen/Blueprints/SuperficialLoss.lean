@@ -433,6 +433,7 @@ import Canteen.ITA.S88.WindUpInterestCapacity
 import Canteen.ITA.S13.VesselClasses
 import Canteen.ITA.S253_1.LimitedPartnerRules
 import Canteen.ITA.S70.FarmTrustRollovers
+import Canteen.ITA.S107.TrustInterestLosses
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6354,6 +6355,20 @@ def blueprint : Blueprint where
             ``FarmTrustRollovers.other_no_rollover, ``FarmTrustRollovers.nisa_ignored,
             ``FarmTrustRollovers.sequential_length, ``FarmTrustRollovers.explain],
           uses := ["R283", "R433"] },
+        { id := "R435", kind := .law, title := "Capital interests in trusts: adjusted cost base and cost, losses reduced by designated dividends, and losses that accrued in a trust", citation := "ITA 107(1), (1.1), (6)"
+          statement := "A capital interest in a personal trust has an adjusted cost base for a gain of at least its cost amount " ++
+            "less 53(2)(g.1) amounts, and a nil cost unless elected or bought; a loss on it is reduced by the " ++
+            "dividends the trust designated to the holder (for a corporation, the 112-deductible 104(19) dividends " ++
+            "and 104(20) amounts), net of those already used, and the same for a partner's share; and a loss on any " ++
+            "property is reduced by the part that accrued while a non-resident trust held it outside taxable Canadian " ++
+            "property, or a trust in which the vendor's affiliated group had no interest."
+          lean := [``TrustInterestLosses.acbForGain, ``TrustInterestLosses.Holder,
+            ``TrustInterestLosses.Designations.counted, ``TrustInterestLosses.reducedLoss,
+            ``TrustInterestLosses.inventoryCostAmount, ``TrustInterestLosses.interestCost,
+            ``TrustInterestLosses.TrustPeriod.taints, ``TrustInterestLosses.vendorLoss,
+            ``TrustInterestLosses.reduced_le, ``TrustInterestLosses.mft_untouched,
+            ``TrustInterestLosses.vendor_le, ``TrustInterestLosses.acb_ge, ``TrustInterestLosses.explain],
+          uses := ["R63", "R89", "R91", "R434"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
