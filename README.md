@@ -479,6 +479,7 @@ Canteen/
     S160_4/RefundsAndTransfers.lean160.4: insolvent transfers and excess refunds
     S150_1/ElectronicFiling.lean  150.1: electronic filing and payment
     S248/InterpretationRules.lean 248: interpretation rules
+    S251_2/TrustLossRestriction.lean251.2: trust loss restriction events
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

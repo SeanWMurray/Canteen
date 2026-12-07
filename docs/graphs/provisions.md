@@ -427,8 +427,9 @@ flowchart BT
   v418["160.4 insolvent transfers"]:::prov
   v419["150.1 electronic filing"]:::prov
   v420["248 interpretation"]:::prov
-  v421["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v422["50(2) bad personal-use debts"]:::prov
+  v421["251.2 trust LRE"]:::prov
+  v422["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v423["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -583,13 +584,13 @@ flowchart BT
   v385 --> v415
   v385 --> v416
   v385 --> v417
-  v19 --> v421
-  v20 --> v421
-  v32 --> v421
-  v80 --> v421
-  v71 --> v421
-  v81 --> v421
-  v73 --> v421
-  v35 --> v421
+  v19 --> v422
+  v20 --> v422
+  v32 --> v422
+  v80 --> v422
+  v71 --> v422
+  v81 --> v422
+  v73 --> v422
+  v35 --> v422
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

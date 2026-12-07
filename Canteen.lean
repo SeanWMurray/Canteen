@@ -441,6 +441,7 @@ import Canteen.ITA.S150.ReturnFiling
 import Canteen.ITA.S160_4.RefundsAndTransfers
 import Canteen.ITA.S150_1.ElectronicFiling
 import Canteen.ITA.S248.InterpretationRules
+import Canteen.ITA.S251_2.TrustLossRestriction
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -927,3 +928,4 @@ import Canteen.Tests.ReturnFiling
 import Canteen.Tests.RefundsAndTransfers
 import Canteen.Tests.ElectronicFiling
 import Canteen.Tests.InterpretationRules
+import Canteen.Tests.TrustLossRestriction

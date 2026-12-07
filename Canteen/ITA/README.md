@@ -410,6 +410,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S160_4/RefundsAndTransfers.lean`: 160.4, 160.1(1), (3), (4): transfers by insolvent corporations and excess refunds
 - `S150_1/ElectronicFiling.lean`: 150.1, 160.5: electronic filing and payment
 - `S248/InterpretationRules.lean`: 248(2), (4), (4.1), (6), (7), (13), (14), (29): interpretation rules
+- `S251_2/TrustLossRestriction.lean`: 251.2(1), (2)(b), (3) to (7): a trust's loss restriction event
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

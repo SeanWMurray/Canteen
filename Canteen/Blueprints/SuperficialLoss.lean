@@ -412,6 +412,7 @@ import Canteen.ITA.S150.ReturnFiling
 import Canteen.ITA.S160_4.RefundsAndTransfers
 import Canteen.ITA.S150_1.ElectronicFiling
 import Canteen.ITA.S248.InterpretationRules
+import Canteen.ITA.S251_2.TrustLossRestriction
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6056,6 +6057,24 @@ def blueprint : Blueprint where
             ``InterpretationRules.mortgage_not_interest, ``InterpretationRules.mail_when_mailed,
             ``InterpretationRules.explain],
           uses := ["R401", "R412"] },
+        { id := "R414", kind := .law, title := "A trust's loss restriction event", citation := "ITA 251.2(1), (2)(b), (3) to (7)"
+          statement := "A trust has a loss restriction event when a person or group becomes a majority-interest beneficiary, " ++
+            "except through affiliated acquisitions, deaths, variations leaving affiliated majorities, transfers to " ++
+            "fresh or commonly controlled entities, grandfathered agreements or investment fund trading; one is " ++
+            "deemed when a majority beneficiary becomes an unaffiliated acquirer's subsidiary or several persons get " ++
+            "a majority on a distribution; avoidance value is ignored and avoidance rights treated as exercised; and " ++
+            "the event is at the start of its day."
+          lean := [``TrustLossRestriction.majority, ``TrustLossRestriction.becomes,
+            ``TrustLossRestriction.afterStart, ``TrustLossRestriction.Cause.excepted,
+            ``TrustLossRestriction.affiliationCounts, ``TrustLossRestriction.subsidiaryEvent,
+            ``TrustLossRestriction.distributionEvent, ``TrustLossRestriction.fixedInterest,
+            ``TrustLossRestriction.securitiesOk, ``TrustLossRestriction.Fund.investmentFund,
+            ``TrustLossRestriction.subsidiary, ``TrustLossRestriction.specifiedRight,
+            ``TrustLossRestriction.testedBp, ``TrustLossRestriction.eventAtStartOfDay,
+            ``TrustLossRestriction.returnDue, ``TrustLossRestriction.event,
+            ``TrustLossRestriction.grandfathered_none, ``TrustLossRestriction.no_change,
+            ``TrustLossRestriction.fixed_without_discretion, ``TrustLossRestriction.explain],
+          uses := ["R3", "R20", "R413"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
