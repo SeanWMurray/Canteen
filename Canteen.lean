@@ -437,6 +437,7 @@ import Canteen.ITA.S185.ShareholderLiability
 import Canteen.ITA.S149.ExemptEntities
 import Canteen.ITA.S149.ExemptStatus
 import Canteen.ITA.S169.Appeals
+import Canteen.ITA.S150.ReturnFiling
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -919,3 +920,4 @@ import Canteen.Tests.ShareholderLiability
 import Canteen.Tests.ExemptEntities
 import Canteen.Tests.ExemptStatus
 import Canteen.Tests.Appeals
+import Canteen.Tests.ReturnFiling

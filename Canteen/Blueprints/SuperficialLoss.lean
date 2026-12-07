@@ -408,6 +408,7 @@ import Canteen.ITA.S185.ShareholderLiability
 import Canteen.ITA.S149.ExemptEntities
 import Canteen.ITA.S149.ExemptStatus
 import Canteen.ITA.S169.Appeals
+import Canteen.ITA.S150.ReturnFiling
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6002,6 +6003,18 @@ def blueprint : Blueprint where
             ``Appeals.consentReassessment, ``Appeals.relief_le, ``Appeals.waived_never, ``Appeals.no_grounds,
             ``Appeals.explain],
           uses := ["R379", "R403", "R408"] },
+        { id := "R410", kind := .law, title := "Returns of income: who files, the filing-due dates, and bare trusts", citation := "ITA 150(1) to (3), (5)"
+          statement := "A corporation resident, carrying on business, with a taxable gain or taxable Canadian property " ++
+            "disposition, or owing tax files within six months after its year-end; a trust within 90 days; an " ++
+            "individual by April 30, or June 15 if it or its spouse carried on business, later if it or its spouse " ++
+            "died after October; resident express trusts file unless an exception applies; and a bare trust is a " ++
+            "trust for filing unless one of the (1.31) exceptions applies."
+          lean := [``ReturnFiling.excludedDisposition, ``ReturnFiling.Corporation.mustFile,
+            ``ReturnFiling.individualMustFile, ``ReturnFiling.livingDue, ``ReturnFiling.afterDeath,
+            ``ReturnFiling.dueDate, ``ReturnFiling.valueExceptions, ``ReturnFiling.trustMustFile,
+            ``ReturnFiling.bareTrustFiles, ``ReturnFiling.representativeFiles, ``ReturnFiling.charity_not,
+            ``ReturnFiling.exception_no_bare, ``ReturnFiling.corporation_six_months, ``ReturnFiling.explain],
+          uses := ["R84", "R378", "R409"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

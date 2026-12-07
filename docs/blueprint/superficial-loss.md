@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 449 statements:** 430 proven, 16 encoded, 3 not formalized.
+**Status of the 450 statements:** 431 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -449,16 +449,17 @@ graph TD
   n436["R407 · Exempt entities: public-sector corporations, business and non-profit organizations, and research corporations"]:::proven
   n437["R408 · Becoming or ceasing to be exempt, recreational clubs, part-year income, and exempt organizations' returns"]:::proven
   n438["R409 · Extensions of time to object and appeal, and appeals to the Tax Court"]:::proven
-  n439["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n440["R87 · The student loan interest credit"]:::proven
-  n441["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n442["R35 · An individual's year, to taxable income and tax"]:::proven
-  n443["R48 · The minimum tax"]:::proven
-  n444["R11 · The principal residence exemption"]:::proven
-  n445["R2 · Cost of the substituted property"]:::proven
-  n446["N1 · Inputs decided by other provisions"]:::notFormalized
-  n447["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n448["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n439["R410 · Returns of income: who files, the filing-due dates, and bare trusts"]:::proven
+  n440["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n441["R87 · The student loan interest credit"]:::proven
+  n442["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n443["R35 · An individual's year, to taxable income and tax"]:::proven
+  n444["R48 · The minimum tax"]:::proven
+  n445["R11 · The principal residence exemption"]:::proven
+  n446["R2 · Cost of the substituted property"]:::proven
+  n447["N1 · Inputs decided by other provisions"]:::notFormalized
+  n448["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n449["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1116,59 +1117,62 @@ graph TD
   n408 --> n438
   n432 --> n438
   n437 --> n438
-  n44 --> n439
-  n45 --> n439
-  n57 --> n439
-  n60 --> n439
-  n77 --> n439
-  n78 --> n439
-  n80 --> n439
-  n101 --> n439
-  n102 --> n439
-  n103 --> n439
-  n44 --> n442
-  n45 --> n442
-  n53 --> n442
-  n55 --> n442
-  n56 --> n442
-  n58 --> n442
-  n73 --> n442
-  n74 --> n442
-  n75 --> n442
-  n76 --> n442
-  n81 --> n442
-  n82 --> n442
-  n83 --> n442
-  n84 --> n442
-  n85 --> n442
-  n87 --> n442
-  n88 --> n442
-  n89 --> n442
-  n90 --> n442
-  n91 --> n442
-  n92 --> n442
-  n93 --> n442
-  n94 --> n442
-  n97 --> n442
-  n100 --> n442
-  n440 --> n442
-  n441 --> n442
+  n116 --> n439
+  n407 --> n439
+  n438 --> n439
+  n44 --> n440
+  n45 --> n440
+  n57 --> n440
+  n60 --> n440
+  n77 --> n440
+  n78 --> n440
+  n80 --> n440
+  n101 --> n440
+  n102 --> n440
+  n103 --> n440
+  n44 --> n443
+  n45 --> n443
+  n53 --> n443
+  n55 --> n443
+  n56 --> n443
+  n58 --> n443
+  n73 --> n443
+  n74 --> n443
+  n75 --> n443
+  n76 --> n443
+  n81 --> n443
+  n82 --> n443
+  n83 --> n443
+  n84 --> n443
+  n85 --> n443
+  n87 --> n443
+  n88 --> n443
+  n89 --> n443
+  n90 --> n443
+  n91 --> n443
+  n92 --> n443
+  n93 --> n443
+  n94 --> n443
+  n97 --> n443
+  n100 --> n443
+  n441 --> n443
   n442 --> n443
-  n44 --> n444
-  n50 --> n444
-  n11 --> n445
-  n1 --> n446
-  n5 --> n446
-  n6 --> n446
-  n8 --> n446
-  n37 --> n446
-  n445 --> n446
-  n38 --> n446
-  n30 --> n447
-  n32 --> n448
-  n34 --> n448
-  n39 --> n448
-  n42 --> n448
+  n443 --> n444
+  n44 --> n445
+  n50 --> n445
+  n11 --> n446
+  n1 --> n447
+  n5 --> n447
+  n6 --> n447
+  n8 --> n447
+  n37 --> n447
+  n446 --> n447
+  n38 --> n447
+  n30 --> n448
+  n32 --> n449
+  n34 --> n449
+  n39 --> n449
+  n42 --> n449
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1624,16 +1628,17 @@ graph TD
   n436["R407"]:::proven
   n437["R408"]:::proven
   n438["R409"]:::proven
-  n439["R70"]:::proven
-  n440["R87"]:::proven
-  n441["R94"]:::proven
-  n442["R35"]:::proven
-  n443["R48"]:::proven
-  n444["R11"]:::proven
-  n445["R2"]:::proven
-  n446["N1"]:::notFormalized
-  n447["N2"]:::notFormalized
-  n448["N4"]:::notFormalized
+  n439["R410"]:::proven
+  n440["R70"]:::proven
+  n441["R87"]:::proven
+  n442["R94"]:::proven
+  n443["R35"]:::proven
+  n444["R48"]:::proven
+  n445["R11"]:::proven
+  n446["R2"]:::proven
+  n447["N1"]:::notFormalized
+  n448["N2"]:::notFormalized
+  n449["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2377,68 +2382,71 @@ graph TD
   n408 -.-> n438
   n432 -.-> n438
   n437 -.-> n438
-  n44 --> n439
-  n57 --> n439
-  n45 --> n439
-  n101 --> n439
-  n102 --> n439
-  n103 --> n439
-  n78 --> n439
-  n77 --> n439
-  n80 --> n439
-  n60 -.-> n439
-  n93 --> n442
-  n55 --> n442
-  n94 --> n442
-  n81 --> n442
-  n91 --> n442
-  n84 --> n442
-  n58 --> n442
-  n87 --> n442
-  n97 --> n442
-  n441 --> n442
-  n44 --> n442
-  n73 --> n442
-  n56 --> n442
-  n100 --> n442
-  n92 --> n442
-  n85 --> n442
-  n53 --> n442
-  n45 --> n442
-  n89 --> n442
-  n90 --> n442
-  n440 --> n442
-  n82 --> n442
-  n74 --> n442
-  n83 --> n442
-  n76 --> n442
-  n75 --> n442
-  n88 -.-> n442
+  n407 --> n439
+  n116 -.-> n439
+  n438 -.-> n439
+  n44 --> n440
+  n57 --> n440
+  n45 --> n440
+  n101 --> n440
+  n102 --> n440
+  n103 --> n440
+  n78 --> n440
+  n77 --> n440
+  n80 --> n440
+  n60 -.-> n440
+  n93 --> n443
   n55 --> n443
-  n442 --> n443
+  n94 --> n443
   n81 --> n443
   n91 --> n443
   n84 --> n443
   n58 --> n443
   n87 --> n443
+  n97 --> n443
+  n442 --> n443
+  n44 --> n443
   n73 --> n443
-  n45 --> n443
+  n56 --> n443
   n100 --> n443
-  n44 -.-> n444
-  n50 -.-> n444
-  n11 -.-> n445
-  n1 -.-> n446
-  n5 -.-> n446
-  n6 -.-> n446
-  n8 -.-> n446
-  n37 -.-> n446
-  n445 -.-> n446
-  n38 -.-> n446
-  n30 -.-> n447
-  n32 -.-> n448
-  n34 -.-> n448
-  n39 -.-> n448
-  n42 -.-> n448
+  n92 --> n443
+  n85 --> n443
+  n53 --> n443
+  n45 --> n443
+  n89 --> n443
+  n90 --> n443
+  n441 --> n443
+  n82 --> n443
+  n74 --> n443
+  n83 --> n443
+  n76 --> n443
+  n75 --> n443
+  n88 -.-> n443
+  n55 --> n444
+  n443 --> n444
+  n81 --> n444
+  n91 --> n444
+  n84 --> n444
+  n58 --> n444
+  n87 --> n444
+  n73 --> n444
+  n45 --> n444
+  n100 --> n444
+  n44 -.-> n445
+  n50 -.-> n445
+  n11 -.-> n446
+  n1 -.-> n447
+  n5 -.-> n447
+  n6 -.-> n447
+  n8 -.-> n447
+  n37 -.-> n447
+  n446 -.-> n447
+  n38 -.-> n447
+  n30 -.-> n448
+  n32 -.-> n449
+  n34 -.-> n449
+  n39 -.-> n449
+  n42 -.-> n449
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5969,6 +5977,14 @@ A dining, recreational or sporting club is a deemed trust taxed on its property 
 A late objection may be allowed by the Minister (or, after a refusal or 90 days' silence, the Tax Court) if applied for within a year, the taxpayer was unable to act or intended to object, it is just and equitable and it applied as soon as it could; an appeal lies 90 days after objecting without a decision or within 90 days after one, extendable within a year with reasonable grounds; and limited reassessments, a large corporation's undescribed issues and waived issues cannot be appealed beyond those limits.
 
 **Lean:** [`Canteen.ITA.Appeals.lastApplicationDay`](../../Canteen/ITA/S169/Appeals.lean#L46), [`Canteen.ITA.Appeals.withinYear`](../../Canteen/ITA/S169/Appeals.lean#L49), [`Canteen.ITA.Appeals.objectionExtension`](../../Canteen/ITA/S169/Appeals.lean#L51), [`Canteen.ITA.Appeals.servedOn`](../../Canteen/ITA/S169/Appeals.lean#L55), [`Canteen.ITA.Appeals.mayApplyToCourt`](../../Canteen/ITA/S169/Appeals.lean#L58), [`Canteen.ITA.Appeals.appealExtension`](../../Canteen/ITA/S169/Appeals.lean#L65), [`Canteen.ITA.Appeals.appealDue`](../../Canteen/ITA/S169/Appeals.lean#L72), [`Canteen.ITA.Appeals.mayAppeal`](../../Canteen/ITA/S169/Appeals.lean#L75), [`Canteen.ITA.Appeals.issueAppealable`](../../Canteen/ITA/S169/Appeals.lean#L81), [`Canteen.ITA.Appeals.largeRelief`](../../Canteen/ITA/S169/Appeals.lean#L85), [`Canteen.ITA.Appeals.consentReassessment`](../../Canteen/ITA/S169/Appeals.lean#L90), [`Canteen.ITA.Appeals.relief_le`](../../Canteen/ITA/S169/Appeals.lean#L93), [`Canteen.ITA.Appeals.waived_never`](../../Canteen/ITA/S169/Appeals.lean#L100), [`Canteen.ITA.Appeals.no_grounds`](../../Canteen/ITA/S169/Appeals.lean#L102), [`Canteen.ITA.Appeals.explain`](../../Canteen/ITA/S169/Appeals.lean#L105)
+
+### R410. Returns of income: who files, the filing-due dates, and bare trusts
+
+**Status:** proven · **Citation:** ITA 150(1) to (3), (5) · **Uses:** R84, R378, R409
+
+A corporation resident, carrying on business, with a taxable gain or taxable Canadian property disposition, or owing tax files within six months after its year-end; a trust within 90 days; an individual by April 30, or June 15 if it or its spouse carried on business, later if it or its spouse died after October; resident express trusts file unless an exception applies; and a bare trust is a trust for filing unless one of the (1.31) exceptions applies.
+
+**Lean:** [`Canteen.ITA.ReturnFiling.excludedDisposition`](../../Canteen/ITA/S150/ReturnFiling.lean#L41), [`Canteen.ITA.ReturnFiling.Corporation.mustFile`](../../Canteen/ITA/S150/ReturnFiling.lean#L57), [`Canteen.ITA.ReturnFiling.individualMustFile`](../../Canteen/ITA/S150/ReturnFiling.lean#L60), [`Canteen.ITA.ReturnFiling.livingDue`](../../Canteen/ITA/S150/ReturnFiling.lean#L74), [`Canteen.ITA.ReturnFiling.afterDeath`](../../Canteen/ITA/S150/ReturnFiling.lean#L77), [`Canteen.ITA.ReturnFiling.dueDate`](../../Canteen/ITA/S150/ReturnFiling.lean#L85), [`Canteen.ITA.ReturnFiling.valueExceptions`](../../Canteen/ITA/S150/ReturnFiling.lean#L100), [`Canteen.ITA.ReturnFiling.trustMustFile`](../../Canteen/ITA/S150/ReturnFiling.lean#L107), [`Canteen.ITA.ReturnFiling.bareTrustFiles`](../../Canteen/ITA/S150/ReturnFiling.lean#L116), [`Canteen.ITA.ReturnFiling.representativeFiles`](../../Canteen/ITA/S150/ReturnFiling.lean#L120), [`Canteen.ITA.ReturnFiling.charity_not`](../../Canteen/ITA/S150/ReturnFiling.lean#L123), [`Canteen.ITA.ReturnFiling.exception_no_bare`](../../Canteen/ITA/S150/ReturnFiling.lean#L126), [`Canteen.ITA.ReturnFiling.corporation_six_months`](../../Canteen/ITA/S150/ReturnFiling.lean#L130), [`Canteen.ITA.ReturnFiling.explain`](../../Canteen/ITA/S150/ReturnFiling.lean#L132)
 
 ### R70. A corporation's year, to taxable income and tax
 
