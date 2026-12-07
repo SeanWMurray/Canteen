@@ -449,6 +449,7 @@ import Canteen.ITA.S87.ForeignMergerRules
 import Canteen.ITA.S112.FinancialInstitutionShares
 import Canteen.ITA.S84_1.SurplusStrippingRules
 import Canteen.ITA.S186.PartIVRules
+import Canteen.ITA.S111.ForeignCurrencyDebtLoss
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -943,3 +944,4 @@ import Canteen.Tests.ForeignMergerRules
 import Canteen.Tests.FinancialInstitutionShares
 import Canteen.Tests.SurplusStrippingRules
 import Canteen.Tests.PartIVRules
+import Canteen.Tests.ForeignCurrencyDebtLoss

@@ -407,6 +407,7 @@ import Canteen.ITA.S87.ForeignMergerRules
 import Canteen.ITA.S112.FinancialInstitutionShares
 import Canteen.ITA.S84_1.SurplusStrippingRules
 import Canteen.ITA.S186.PartIVRules
+import Canteen.ITA.S111.ForeignCurrencyDebtLoss
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -929,6 +930,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S112.FinancialInstitutionShares, "112 financial institution shares"),
    (`Canteen.ITA.S84_1.SurplusStrippingRules, "84, 84.1 surplus stripping rules"),
    (`Canteen.ITA.S186.PartIVRules, "186 Part IV rules"),
+   (`Canteen.ITA.S111.ForeignCurrencyDebtLoss, "111(12) foreign currency debts"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

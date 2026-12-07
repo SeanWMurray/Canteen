@@ -420,6 +420,7 @@ import Canteen.ITA.S87.ForeignMergerRules
 import Canteen.ITA.S112.FinancialInstitutionShares
 import Canteen.ITA.S84_1.SurplusStrippingRules
 import Canteen.ITA.S186.PartIVRules
+import Canteen.ITA.S111.ForeignCurrencyDebtLoss
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6186,6 +6187,17 @@ def blueprint : Blueprint where
             ``PartIVRules.payable_le, ``PartIVRules.no_partIV1, ``PartIVRules.shares_le,
             ``PartIVRules.explain],
           uses := ["R30", "R157", "R420"] },
+        { id := "R422", kind := .law, title := "Foreign currency debts on a loss restriction event", citation := "ITA 111(12)"
+          statement := "On a loss restriction event a foreign currency debt is a deemed property with an adjusted cost base of " ++
+            "the principal at the current rate (plus earlier 111(12) gains, less earlier losses) and a value of the " ++
+            "principal at the rate when borrowed, so an accrued currency loss is realized and an accrued gain may be " ++
+            "designated."
+          lean := [``ForeignCurrencyDebtLoss.Debt, ``ForeignCurrencyDebtLoss.Debt.a,
+            ``ForeignCurrencyDebtLoss.Debt.acb, ``ForeignCurrencyDebtLoss.Debt.value,
+            ``ForeignCurrencyDebtLoss.Debt.lossRealized, ``ForeignCurrencyDebtLoss.Debt.designableGain,
+            ``ForeignCurrencyDebtLoss.loss_or_gain, ``ForeignCurrencyDebtLoss.same_rate,
+            ``ForeignCurrencyDebtLoss.explain],
+          uses := ["R109", "R225", "R421"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

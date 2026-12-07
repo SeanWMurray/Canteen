@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 461 statements:** 442 proven, 16 encoded, 3 not formalized.
+**Status of the 462 statements:** 443 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -461,16 +461,17 @@ graph TD
   n448["R419 · Financial institutions' mark-to-market shares, the 112(5.2) proceeds adjustment, share exchanges, synthetic dispositions and partnership share losses"]:::proven
   n449["R420 · Paid-up capital reductions on term preferred and guaranteed shares, contributed surplus limits, and the 84.1 arm's length, exemption and control rules"]:::proven
   n450["R421 · Part IV: assessable dividends, subject corporations, the Part IV.1 reduction and partnership dividends"]:::proven
-  n451["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n452["R87 · The student loan interest credit"]:::proven
-  n453["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n454["R35 · An individual's year, to taxable income and tax"]:::proven
-  n455["R48 · The minimum tax"]:::proven
-  n456["R11 · The principal residence exemption"]:::proven
-  n457["R2 · Cost of the substituted property"]:::proven
-  n458["N1 · Inputs decided by other provisions"]:::notFormalized
-  n459["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n460["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n451["R422 · Foreign currency debts on a loss restriction event"]:::proven
+  n452["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n453["R87 · The student loan interest credit"]:::proven
+  n454["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n455["R35 · An individual's year, to taxable income and tax"]:::proven
+  n456["R48 · The minimum tax"]:::proven
+  n457["R11 · The principal residence exemption"]:::proven
+  n458["R2 · Cost of the substituted property"]:::proven
+  n459["N1 · Inputs decided by other provisions"]:::notFormalized
+  n460["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n461["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1168,59 +1169,62 @@ graph TD
   n64 --> n450
   n186 --> n450
   n449 --> n450
-  n44 --> n451
-  n45 --> n451
-  n57 --> n451
-  n60 --> n451
-  n77 --> n451
-  n78 --> n451
-  n80 --> n451
-  n101 --> n451
-  n102 --> n451
-  n103 --> n451
-  n44 --> n454
-  n45 --> n454
-  n53 --> n454
-  n55 --> n454
-  n56 --> n454
-  n58 --> n454
-  n73 --> n454
-  n74 --> n454
-  n75 --> n454
-  n76 --> n454
-  n81 --> n454
-  n82 --> n454
-  n83 --> n454
-  n84 --> n454
-  n85 --> n454
-  n87 --> n454
-  n88 --> n454
-  n89 --> n454
-  n90 --> n454
-  n91 --> n454
-  n92 --> n454
-  n93 --> n454
-  n94 --> n454
-  n97 --> n454
-  n100 --> n454
-  n452 --> n454
-  n453 --> n454
+  n138 --> n451
+  n254 --> n451
+  n450 --> n451
+  n44 --> n452
+  n45 --> n452
+  n57 --> n452
+  n60 --> n452
+  n77 --> n452
+  n78 --> n452
+  n80 --> n452
+  n101 --> n452
+  n102 --> n452
+  n103 --> n452
+  n44 --> n455
+  n45 --> n455
+  n53 --> n455
+  n55 --> n455
+  n56 --> n455
+  n58 --> n455
+  n73 --> n455
+  n74 --> n455
+  n75 --> n455
+  n76 --> n455
+  n81 --> n455
+  n82 --> n455
+  n83 --> n455
+  n84 --> n455
+  n85 --> n455
+  n87 --> n455
+  n88 --> n455
+  n89 --> n455
+  n90 --> n455
+  n91 --> n455
+  n92 --> n455
+  n93 --> n455
+  n94 --> n455
+  n97 --> n455
+  n100 --> n455
+  n453 --> n455
   n454 --> n455
-  n44 --> n456
-  n50 --> n456
-  n11 --> n457
-  n1 --> n458
-  n5 --> n458
-  n6 --> n458
-  n8 --> n458
-  n37 --> n458
-  n457 --> n458
-  n38 --> n458
-  n30 --> n459
-  n32 --> n460
-  n34 --> n460
-  n39 --> n460
-  n42 --> n460
+  n455 --> n456
+  n44 --> n457
+  n50 --> n457
+  n11 --> n458
+  n1 --> n459
+  n5 --> n459
+  n6 --> n459
+  n8 --> n459
+  n37 --> n459
+  n458 --> n459
+  n38 --> n459
+  n30 --> n460
+  n32 --> n461
+  n34 --> n461
+  n39 --> n461
+  n42 --> n461
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1688,16 +1692,17 @@ graph TD
   n448["R419"]:::proven
   n449["R420"]:::proven
   n450["R421"]:::proven
-  n451["R70"]:::proven
-  n452["R87"]:::proven
-  n453["R94"]:::proven
-  n454["R35"]:::proven
-  n455["R48"]:::proven
-  n456["R11"]:::proven
-  n457["R2"]:::proven
-  n458["N1"]:::notFormalized
-  n459["N2"]:::notFormalized
-  n460["N4"]:::notFormalized
+  n451["R422"]:::proven
+  n452["R70"]:::proven
+  n453["R87"]:::proven
+  n454["R94"]:::proven
+  n455["R35"]:::proven
+  n456["R48"]:::proven
+  n457["R11"]:::proven
+  n458["R2"]:::proven
+  n459["N1"]:::notFormalized
+  n460["N2"]:::notFormalized
+  n461["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2482,68 +2487,71 @@ graph TD
   n64 -.-> n450
   n186 -.-> n450
   n449 -.-> n450
-  n44 --> n451
-  n57 --> n451
-  n45 --> n451
-  n101 --> n451
-  n102 --> n451
-  n103 --> n451
-  n78 --> n451
-  n77 --> n451
-  n80 --> n451
-  n60 -.-> n451
-  n93 --> n454
-  n55 --> n454
-  n94 --> n454
-  n81 --> n454
-  n91 --> n454
-  n84 --> n454
-  n58 --> n454
-  n87 --> n454
-  n97 --> n454
-  n453 --> n454
-  n44 --> n454
-  n73 --> n454
-  n56 --> n454
-  n100 --> n454
-  n92 --> n454
-  n85 --> n454
-  n53 --> n454
-  n45 --> n454
-  n89 --> n454
-  n90 --> n454
-  n452 --> n454
-  n82 --> n454
-  n74 --> n454
-  n83 --> n454
-  n76 --> n454
-  n75 --> n454
-  n88 -.-> n454
+  n138 -.-> n451
+  n254 -.-> n451
+  n450 -.-> n451
+  n44 --> n452
+  n57 --> n452
+  n45 --> n452
+  n101 --> n452
+  n102 --> n452
+  n103 --> n452
+  n78 --> n452
+  n77 --> n452
+  n80 --> n452
+  n60 -.-> n452
+  n93 --> n455
   n55 --> n455
-  n454 --> n455
+  n94 --> n455
   n81 --> n455
   n91 --> n455
   n84 --> n455
   n58 --> n455
   n87 --> n455
+  n97 --> n455
+  n454 --> n455
+  n44 --> n455
   n73 --> n455
-  n45 --> n455
+  n56 --> n455
   n100 --> n455
-  n44 -.-> n456
-  n50 -.-> n456
-  n11 -.-> n457
-  n1 -.-> n458
-  n5 -.-> n458
-  n6 -.-> n458
-  n8 -.-> n458
-  n37 -.-> n458
-  n457 -.-> n458
-  n38 -.-> n458
-  n30 -.-> n459
-  n32 -.-> n460
-  n34 -.-> n460
-  n39 -.-> n460
-  n42 -.-> n460
+  n92 --> n455
+  n85 --> n455
+  n53 --> n455
+  n45 --> n455
+  n89 --> n455
+  n90 --> n455
+  n453 --> n455
+  n82 --> n455
+  n74 --> n455
+  n83 --> n455
+  n76 --> n455
+  n75 --> n455
+  n88 -.-> n455
+  n55 --> n456
+  n455 --> n456
+  n81 --> n456
+  n91 --> n456
+  n84 --> n456
+  n58 --> n456
+  n87 --> n456
+  n73 --> n456
+  n45 --> n456
+  n100 --> n456
+  n44 -.-> n457
+  n50 -.-> n457
+  n11 -.-> n458
+  n1 -.-> n459
+  n5 -.-> n459
+  n6 -.-> n459
+  n8 -.-> n459
+  n37 -.-> n459
+  n458 -.-> n459
+  n38 -.-> n459
+  n30 -.-> n460
+  n32 -.-> n461
+  n34 -.-> n461
+  n39 -.-> n461
+  n42 -.-> n461
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6170,6 +6178,14 @@ A paid-up capital reduction on a financial institution's term preferred share or
 An assessable dividend is the deductible part of a taxable dividend received while private or a subject corporation (a public corporation controlled by individuals); Part IV tax is reduced by 10% of a non-connected dividend, or 30% of a connected payer's refund share, also taxed under Part IV.1; and partnership dividends and shares are allocated to members by their share of the dividends.
 
 **Lean:** [`Canteen.ITA.PartIVRules.subjectCorporation`](../../Canteen/ITA/S186/PartIVRules.lean#L30), [`Canteen.ITA.PartIVRules.assessable`](../../Canteen/ITA/S186/PartIVRules.lean#L34), [`Canteen.ITA.PartIVRules.Dividend.tax`](../../Canteen/ITA/S186/PartIVRules.lean#L49), [`Canteen.ITA.PartIVRules.Dividend.reduction`](../../Canteen/ITA/S186/PartIVRules.lean#L52), [`Canteen.ITA.PartIVRules.Dividend.taxPayable`](../../Canteen/ITA/S186/PartIVRules.lean#L56), [`Canteen.ITA.PartIVRules.partIVTax`](../../Canteen/ITA/S186/PartIVRules.lean#L58), [`Canteen.ITA.PartIVRules.memberDividends`](../../Canteen/ITA/S186/PartIVRules.lean#L62), [`Canteen.ITA.PartIVRules.memberShares`](../../Canteen/ITA/S186/PartIVRules.lean#L65), [`Canteen.ITA.PartIVRules.public_not_subject`](../../Canteen/ITA/S186/PartIVRules.lean#L71), [`Canteen.ITA.PartIVRules.payable_le`](../../Canteen/ITA/S186/PartIVRules.lean#L73), [`Canteen.ITA.PartIVRules.no_partIV1`](../../Canteen/ITA/S186/PartIVRules.lean#L75), [`Canteen.ITA.PartIVRules.shares_le`](../../Canteen/ITA/S186/PartIVRules.lean#L78), [`Canteen.ITA.PartIVRules.explain`](../../Canteen/ITA/S186/PartIVRules.lean#L83)
+
+### R422. Foreign currency debts on a loss restriction event
+
+**Status:** proven · **Citation:** ITA 111(12) · **Uses:** R109, R225, R421
+
+On a loss restriction event a foreign currency debt is a deemed property with an adjusted cost base of the principal at the current rate (plus earlier 111(12) gains, less earlier losses) and a value of the principal at the rate when borrowed, so an accrued currency loss is realized and an accrued gain may be designated.
+
+**Lean:** [`Canteen.ITA.ForeignCurrencyDebtLoss.Debt`](../../Canteen/ITA/S111/ForeignCurrencyDebtLoss.lean#L24), [`Canteen.ITA.ForeignCurrencyDebtLoss.Debt.a`](../../Canteen/ITA/S111/ForeignCurrencyDebtLoss.lean#L35), [`Canteen.ITA.ForeignCurrencyDebtLoss.Debt.acb`](../../Canteen/ITA/S111/ForeignCurrencyDebtLoss.lean#L38), [`Canteen.ITA.ForeignCurrencyDebtLoss.Debt.value`](../../Canteen/ITA/S111/ForeignCurrencyDebtLoss.lean#L41), [`Canteen.ITA.ForeignCurrencyDebtLoss.Debt.lossRealized`](../../Canteen/ITA/S111/ForeignCurrencyDebtLoss.lean#L44), [`Canteen.ITA.ForeignCurrencyDebtLoss.Debt.designableGain`](../../Canteen/ITA/S111/ForeignCurrencyDebtLoss.lean#L47), [`Canteen.ITA.ForeignCurrencyDebtLoss.loss_or_gain`](../../Canteen/ITA/S111/ForeignCurrencyDebtLoss.lean#L50), [`Canteen.ITA.ForeignCurrencyDebtLoss.same_rate`](../../Canteen/ITA/S111/ForeignCurrencyDebtLoss.lean#L56), [`Canteen.ITA.ForeignCurrencyDebtLoss.explain`](../../Canteen/ITA/S111/ForeignCurrencyDebtLoss.lean#L60)
 
 ### R70. A corporation's year, to taxable income and tax
 
