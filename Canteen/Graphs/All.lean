@@ -345,6 +345,7 @@ import Canteen.ITA.S97.PartnershipTransfers
 import Canteen.ITA.S116.ClearanceCertificates
 import Canteen.ITA.S215.PartXIIIRemittance
 import Canteen.ITA.S132_2.MutualFundMergers
+import Canteen.ITA.S132_11.FundYearEnd
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -805,6 +806,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S116.ClearanceCertificates, "116 clearance certificates"),
    (`Canteen.ITA.S215.PartXIIIRemittance, "215 withholding"),
    (`Canteen.ITA.S132_2.MutualFundMergers, "132.2 fund mergers"),
+   (`Canteen.ITA.S132_11.FundYearEnd, "132.11 Dec 15 year-end"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

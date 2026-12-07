@@ -358,6 +358,7 @@ import Canteen.ITA.S97.PartnershipTransfers
 import Canteen.ITA.S116.ClearanceCertificates
 import Canteen.ITA.S215.PartXIIIRemittance
 import Canteen.ITA.S132_2.MutualFundMergers
+import Canteen.ITA.S132_11.FundYearEnd
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5188,6 +5189,18 @@ def blueprint : Blueprint where
             ``MutualFundMergers.rcgtoh_le, ``MutualFundMergers.transfer_le_value,
             ``MutualFundMergers.affiliated_no_loss, ``MutualFundMergers.explain],
           uses := ["R254", "R342", "R358"] },
+        { id := "R360", kind := .law, title := "Mutual fund trusts' December 15 year-end", citation := "ITA 132.11"
+          statement := "A mutual fund trust (on the 74th day after the year, not prescribed) may elect a December 15 year-end, " ++
+            "reversible with the Minister's concurrence; its share of partnership and trust income for periods ending " ++
+            "December 16 to 31 is pulled into the year ending December 15; distributions paid December 16 to 31 are " ++
+            "deemed paid on December 15; and an amount it designates and allocates is added to that year's income and " ++
+            "deducted the next year up to the allocations, unless part of a series changing its beneficiaries."
+          lean := [``FundYearEnd.validElection, ``FundYearEnd.yearEnd, ``FundYearEnd.inWindow,
+            ``FundYearEnd.ordinaryYear, ``FundYearEnd.includedYear, ``FundYearEnd.deemedPaidOn,
+            ``FundYearEnd.incomeWithDesignation, ``FundYearEnd.followingDeduction, ``FundYearEnd.deduction_le,
+            ``FundYearEnd.window_paid_dec15, ``FundYearEnd.included_same_year,
+            ``FundYearEnd.reverted_calendar, ``FundYearEnd.explain],
+          uses := ["R254", "R359"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

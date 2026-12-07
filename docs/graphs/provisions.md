@@ -373,8 +373,9 @@ flowchart BT
   v364["116 clearance certificates"]:::prov
   v365["215 withholding"]:::prov
   v366["132.2 fund mergers"]:::prov
-  v367["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v368["50(2) bad personal-use debts"]:::prov
+  v367["132.11 Dec 15 year-end"]:::prov
+  v368["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v369["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -512,13 +513,13 @@ flowchart BT
   v26 --> v346
   v256 --> v348
   v180 --> v350
-  v19 --> v367
-  v20 --> v367
-  v32 --> v367
-  v80 --> v367
-  v71 --> v367
-  v81 --> v367
-  v73 --> v367
-  v35 --> v367
+  v19 --> v368
+  v20 --> v368
+  v32 --> v368
+  v80 --> v368
+  v71 --> v368
+  v81 --> v368
+  v73 --> v368
+  v35 --> v368
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
