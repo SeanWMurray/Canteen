@@ -357,6 +357,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S215/PartXIIIRemittance.lean`: 215 and 216(2) to (8): who withholds Part XIII tax, exceptions and liability, and the rental election's NR6 undertaking, refunds and later recapture
 - `S132_2/MutualFundMergers.lean`: 132.2: mutual fund mergers (qualifying exchanges)
 - `S132_11/FundYearEnd.lean`: 132.11: mutual fund trusts' December 15 year-end
+- `S137_1/DepositInsurers.lean`: 137.1 and 141: deposit insurance corporations and their member institutions, and demutualized life insurers as public corporations
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

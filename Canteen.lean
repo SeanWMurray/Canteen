@@ -388,6 +388,7 @@ import Canteen.ITA.S116.ClearanceCertificates
 import Canteen.ITA.S215.PartXIIIRemittance
 import Canteen.ITA.S132_2.MutualFundMergers
 import Canteen.ITA.S132_11.FundYearEnd
+import Canteen.ITA.S137_1.DepositInsurers
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -821,3 +822,4 @@ import Canteen.Tests.ClearanceCertificates
 import Canteen.Tests.PartXIIIRemittance
 import Canteen.Tests.MutualFundMergers
 import Canteen.Tests.FundYearEnd
+import Canteen.Tests.DepositInsurers

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 400 statements:** 381 proven, 16 encoded, 3 not formalized.
+**Status of the 401 statements:** 382 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -400,16 +400,17 @@ graph TD
   n387["R358 · Part XIII withholding: who withholds, exceptions and liability; the rental election's mechanics"]:::proven
   n388["R359 · Mutual fund mergers: qualifying exchanges"]:::proven
   n389["R360 · Mutual fund trusts' December 15 year-end"]:::proven
-  n390["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n391["R87 · The student loan interest credit"]:::proven
-  n392["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n393["R35 · An individual's year, to taxable income and tax"]:::proven
-  n394["R48 · The minimum tax"]:::proven
-  n395["R11 · The principal residence exemption"]:::proven
-  n396["R2 · Cost of the substituted property"]:::proven
-  n397["N1 · Inputs decided by other provisions"]:::notFormalized
-  n398["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n399["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n390["R361 · Deposit insurance corporations and their members; demutualized life insurers"]:::proven
+  n391["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n392["R87 · The student loan interest credit"]:::proven
+  n393["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n394["R35 · An individual's year, to taxable income and tax"]:::proven
+  n395["R48 · The minimum tax"]:::proven
+  n396["R11 · The principal residence exemption"]:::proven
+  n397["R2 · Cost of the substituted property"]:::proven
+  n398["N1 · Inputs decided by other provisions"]:::notFormalized
+  n399["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n400["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -948,59 +949,62 @@ graph TD
   n387 --> n388
   n283 --> n389
   n388 --> n389
-  n44 --> n390
-  n45 --> n390
-  n57 --> n390
-  n60 --> n390
-  n77 --> n390
-  n78 --> n390
-  n80 --> n390
-  n101 --> n390
-  n102 --> n390
-  n103 --> n390
-  n44 --> n393
-  n45 --> n393
-  n53 --> n393
-  n55 --> n393
-  n56 --> n393
-  n58 --> n393
-  n73 --> n393
-  n74 --> n393
-  n75 --> n393
-  n76 --> n393
-  n81 --> n393
-  n82 --> n393
-  n83 --> n393
-  n84 --> n393
-  n85 --> n393
-  n87 --> n393
-  n88 --> n393
-  n89 --> n393
-  n90 --> n393
-  n91 --> n393
-  n92 --> n393
-  n93 --> n393
-  n94 --> n393
-  n97 --> n393
-  n100 --> n393
-  n391 --> n393
-  n392 --> n393
+  n165 --> n390
+  n264 --> n390
+  n389 --> n390
+  n44 --> n391
+  n45 --> n391
+  n57 --> n391
+  n60 --> n391
+  n77 --> n391
+  n78 --> n391
+  n80 --> n391
+  n101 --> n391
+  n102 --> n391
+  n103 --> n391
+  n44 --> n394
+  n45 --> n394
+  n53 --> n394
+  n55 --> n394
+  n56 --> n394
+  n58 --> n394
+  n73 --> n394
+  n74 --> n394
+  n75 --> n394
+  n76 --> n394
+  n81 --> n394
+  n82 --> n394
+  n83 --> n394
+  n84 --> n394
+  n85 --> n394
+  n87 --> n394
+  n88 --> n394
+  n89 --> n394
+  n90 --> n394
+  n91 --> n394
+  n92 --> n394
+  n93 --> n394
+  n94 --> n394
+  n97 --> n394
+  n100 --> n394
+  n392 --> n394
   n393 --> n394
-  n44 --> n395
-  n50 --> n395
-  n11 --> n396
-  n1 --> n397
-  n5 --> n397
-  n6 --> n397
-  n8 --> n397
-  n37 --> n397
-  n396 --> n397
-  n38 --> n397
-  n30 --> n398
-  n32 --> n399
-  n34 --> n399
-  n39 --> n399
-  n42 --> n399
+  n394 --> n395
+  n44 --> n396
+  n50 --> n396
+  n11 --> n397
+  n1 --> n398
+  n5 --> n398
+  n6 --> n398
+  n8 --> n398
+  n37 --> n398
+  n397 --> n398
+  n38 --> n398
+  n30 --> n399
+  n32 --> n400
+  n34 --> n400
+  n39 --> n400
+  n42 --> n400
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1407,16 +1411,17 @@ graph TD
   n387["R358"]:::proven
   n388["R359"]:::proven
   n389["R360"]:::proven
-  n390["R70"]:::proven
-  n391["R87"]:::proven
-  n392["R94"]:::proven
-  n393["R35"]:::proven
-  n394["R48"]:::proven
-  n395["R11"]:::proven
-  n396["R2"]:::proven
-  n397["N1"]:::notFormalized
-  n398["N2"]:::notFormalized
-  n399["N4"]:::notFormalized
+  n390["R361"]:::proven
+  n391["R70"]:::proven
+  n392["R87"]:::proven
+  n393["R94"]:::proven
+  n394["R35"]:::proven
+  n395["R48"]:::proven
+  n396["R11"]:::proven
+  n397["R2"]:::proven
+  n398["N1"]:::notFormalized
+  n399["N2"]:::notFormalized
+  n400["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2035,68 +2040,71 @@ graph TD
   n387 -.-> n388
   n283 -.-> n389
   n388 -.-> n389
-  n44 --> n390
-  n57 --> n390
-  n45 --> n390
-  n101 --> n390
-  n102 --> n390
-  n103 --> n390
-  n78 --> n390
-  n77 --> n390
-  n80 --> n390
-  n60 -.-> n390
-  n93 --> n393
-  n55 --> n393
-  n94 --> n393
-  n81 --> n393
-  n91 --> n393
-  n84 --> n393
-  n58 --> n393
-  n87 --> n393
-  n97 --> n393
-  n392 --> n393
-  n44 --> n393
-  n73 --> n393
-  n56 --> n393
-  n100 --> n393
-  n92 --> n393
-  n85 --> n393
-  n53 --> n393
-  n45 --> n393
-  n89 --> n393
-  n90 --> n393
-  n391 --> n393
-  n82 --> n393
-  n74 --> n393
-  n83 --> n393
-  n76 --> n393
-  n75 --> n393
-  n88 -.-> n393
+  n165 -.-> n390
+  n264 -.-> n390
+  n389 -.-> n390
+  n44 --> n391
+  n57 --> n391
+  n45 --> n391
+  n101 --> n391
+  n102 --> n391
+  n103 --> n391
+  n78 --> n391
+  n77 --> n391
+  n80 --> n391
+  n60 -.-> n391
+  n93 --> n394
   n55 --> n394
-  n393 --> n394
+  n94 --> n394
   n81 --> n394
   n91 --> n394
   n84 --> n394
   n58 --> n394
   n87 --> n394
+  n97 --> n394
+  n393 --> n394
+  n44 --> n394
   n73 --> n394
-  n45 --> n394
+  n56 --> n394
   n100 --> n394
-  n44 -.-> n395
-  n50 -.-> n395
-  n11 -.-> n396
-  n1 -.-> n397
-  n5 -.-> n397
-  n6 -.-> n397
-  n8 -.-> n397
-  n37 -.-> n397
-  n396 -.-> n397
-  n38 -.-> n397
-  n30 -.-> n398
-  n32 -.-> n399
-  n34 -.-> n399
-  n39 -.-> n399
-  n42 -.-> n399
+  n92 --> n394
+  n85 --> n394
+  n53 --> n394
+  n45 --> n394
+  n89 --> n394
+  n90 --> n394
+  n392 --> n394
+  n82 --> n394
+  n74 --> n394
+  n83 --> n394
+  n76 --> n394
+  n75 --> n394
+  n88 -.-> n394
+  n55 --> n395
+  n394 --> n395
+  n81 --> n395
+  n91 --> n395
+  n84 --> n395
+  n58 --> n395
+  n87 --> n395
+  n73 --> n395
+  n45 --> n395
+  n100 --> n395
+  n44 -.-> n396
+  n50 -.-> n396
+  n11 -.-> n397
+  n1 -.-> n398
+  n5 -.-> n398
+  n6 -.-> n398
+  n8 -.-> n398
+  n37 -.-> n398
+  n397 -.-> n398
+  n38 -.-> n398
+  n30 -.-> n399
+  n32 -.-> n400
+  n34 -.-> n400
+  n39 -.-> n400
+  n42 -.-> n400
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5235,6 +5243,14 @@ A mutual fund corporation (not a SIFT wind-up corporation) or trust transferring
 A mutual fund trust (on the 74th day after the year, not prescribed) may elect a December 15 year-end, reversible with the Minister's concurrence; its share of partnership and trust income for periods ending December 16 to 31 is pulled into the year ending December 15; distributions paid December 16 to 31 are deemed paid on December 15; and an amount it designates and allocates is added to that year's income and deducted the next year up to the allocations, unless part of a series changing its beneficiaries.
 
 **Lean:** [`Canteen.ITA.FundYearEnd.validElection`](../../Canteen/ITA/S132_11/FundYearEnd.lean#L30), [`Canteen.ITA.FundYearEnd.yearEnd`](../../Canteen/ITA/S132_11/FundYearEnd.lean#L34), [`Canteen.ITA.FundYearEnd.inWindow`](../../Canteen/ITA/S132_11/FundYearEnd.lean#L38), [`Canteen.ITA.FundYearEnd.ordinaryYear`](../../Canteen/ITA/S132_11/FundYearEnd.lean#L43), [`Canteen.ITA.FundYearEnd.includedYear`](../../Canteen/ITA/S132_11/FundYearEnd.lean#L49), [`Canteen.ITA.FundYearEnd.deemedPaidOn`](../../Canteen/ITA/S132_11/FundYearEnd.lean#L53), [`Canteen.ITA.FundYearEnd.incomeWithDesignation`](../../Canteen/ITA/S132_11/FundYearEnd.lean#L58), [`Canteen.ITA.FundYearEnd.followingDeduction`](../../Canteen/ITA/S132_11/FundYearEnd.lean#L61), [`Canteen.ITA.FundYearEnd.deduction_le`](../../Canteen/ITA/S132_11/FundYearEnd.lean#L65), [`Canteen.ITA.FundYearEnd.window_paid_dec15`](../../Canteen/ITA/S132_11/FundYearEnd.lean#L70), [`Canteen.ITA.FundYearEnd.included_same_year`](../../Canteen/ITA/S132_11/FundYearEnd.lean#L73), [`Canteen.ITA.FundYearEnd.reverted_calendar`](../../Canteen/ITA/S132_11/FundYearEnd.lean#L76), [`Canteen.ITA.FundYearEnd.explain`](../../Canteen/ITA/S132_11/FundYearEnd.lean#L78)
+
+### R361. Deposit insurance corporations and their members; demutualized life insurers
+
+**Status:** proven · **Citation:** ITA 137.1, 141 · **Uses:** R136, R235, R360
+
+A credit union stabilization fund holding at least half its property (by cost) in investment property, its qualifying wholly-owned subsidiaries and the CDIC are deposit insurance corporations: they exclude members' premiums, include debt gains and discount, deduct non-member debt losses, premium, collection, curator and supervision costs and interest on assistance borrowings but not grants or overpayments, are never private corporations or credit unions, and (the CDIC aside) pay (38% less the small business deduction rate) of taxable income; members include assistance kept, payments to their depositors and obligations forgiven, and deduct premiums and repayments not excluded by amendment; resident life insurers and their demutualization holding companies are public corporations, their unlisted shares listed for six months for taxable Canadian property.
+
+**Lean:** [`Canteen.ITA.DepositInsurers.Corporation.qualifies`](../../Canteen/ITA/S137_1/DepositInsurers.lean#L53), [`Canteen.ITA.DepositInsurers.subsidiaryDeemed`](../../Canteen/ITA/S137_1/DepositInsurers.lean#L57), [`Canteen.ITA.DepositInsurers.Year.income`](../../Canteen/ITA/S137_1/DepositInsurers.lean#L82), [`Canteen.ITA.DepositInsurers.tax`](../../Canteen/ITA/S137_1/DepositInsurers.lean#L87), [`Canteen.ITA.DepositInsurers.privateCorporation`](../../Canteen/ITA/S137_1/DepositInsurers.lean#L91), [`Canteen.ITA.DepositInsurers.Member.inclusion`](../../Canteen/ITA/S137_1/DepositInsurers.lean#L112), [`Canteen.ITA.DepositInsurers.Member.deduction`](../../Canteen/ITA/S137_1/DepositInsurers.lean#L115), [`Canteen.ITA.DepositInsurers.publicCorporation`](../../Canteen/ITA/S137_1/DepositInsurers.lean#L119), [`Canteen.ITA.DepositInsurers.deemedListed`](../../Canteen/ITA/S137_1/DepositInsurers.lean#L124), [`Canteen.ITA.DepositInsurers.tax_sbd_19`](../../Canteen/ITA/S137_1/DepositInsurers.lean#L129), [`Canteen.ITA.DepositInsurers.cdic_qualifies`](../../Canteen/ITA/S137_1/DepositInsurers.lean#L131), [`Canteen.ITA.DepositInsurers.member_amended`](../../Canteen/ITA/S137_1/DepositInsurers.lean#L134), [`Canteen.ITA.DepositInsurers.explain`](../../Canteen/ITA/S137_1/DepositInsurers.lean#L137)
 
 ### R70. A corporation's year, to taxable income and tax
 

@@ -359,6 +359,7 @@ import Canteen.ITA.S116.ClearanceCertificates
 import Canteen.ITA.S215.PartXIIIRemittance
 import Canteen.ITA.S132_2.MutualFundMergers
 import Canteen.ITA.S132_11.FundYearEnd
+import Canteen.ITA.S137_1.DepositInsurers
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5201,6 +5202,22 @@ def blueprint : Blueprint where
             ``FundYearEnd.window_paid_dec15, ``FundYearEnd.included_same_year,
             ``FundYearEnd.reverted_calendar, ``FundYearEnd.explain],
           uses := ["R254", "R359"] },
+        { id := "R361", kind := .law, title := "Deposit insurance corporations and their members; demutualized life insurers", citation := "ITA 137.1, 141"
+          statement := "A credit union stabilization fund holding at least half its property (by cost) in investment property, " ++
+            "its qualifying wholly-owned subsidiaries and the CDIC are deposit insurance corporations: they exclude " ++
+            "members' premiums, include debt gains and discount, deduct non-member debt losses, premium, collection, " ++
+            "curator and supervision costs and interest on assistance borrowings but not grants or overpayments, are " ++
+            "never private corporations or credit unions, and (the CDIC aside) pay (38% less the small business " ++
+            "deduction rate) of taxable income; members include assistance kept, payments to their depositors and " ++
+            "obligations forgiven, and deduct premiums and repayments not excluded by amendment; resident life " ++
+            "insurers and their demutualization holding companies are public corporations, their unlisted shares " ++
+            "listed for six months for taxable Canadian property."
+          lean := [``DepositInsurers.Corporation.qualifies, ``DepositInsurers.subsidiaryDeemed,
+            ``DepositInsurers.Year.income, ``DepositInsurers.tax, ``DepositInsurers.privateCorporation,
+            ``DepositInsurers.Member.inclusion, ``DepositInsurers.Member.deduction,
+            ``DepositInsurers.publicCorporation, ``DepositInsurers.deemedListed, ``DepositInsurers.tax_sbd_19,
+            ``DepositInsurers.cdic_qualifies, ``DepositInsurers.member_amended, ``DepositInsurers.explain],
+          uses := ["R136", "R235", "R360"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
