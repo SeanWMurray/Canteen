@@ -400,6 +400,7 @@ import Canteen.ITA.S110_6.ExemptionLimits
 import Canteen.ITA.S248.SalesTaxCredits
 import Canteen.ITA.S248.GeneralRules
 import Canteen.ITA.S248.SubstitutionAndSeries
+import Canteen.ITA.S239.Offences
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5889,6 +5890,16 @@ def blueprint : Blueprint where
             ``SubstitutionAndSeries.identical_principal, ``SubstitutionAndSeries.right_interested,
             ``SubstitutionAndSeries.explain],
           uses := ["R23", "R88", "R177", "R400"] },
+        { id := "R402", kind := .law, title := "Offences: evasion, false refund claims, failure to file or comply, shelter numbers, confidentiality and designated numbers", citation := "ITA 237(1.1) to (3), 238, 239"
+          statement := "Evasion and false refund claims carry fines of 50% to 200% of the tax or excess refund and up to 2 years " ++
+            "on summary conviction, or 100% to 200% and up to 5 years on indictment; failure to file or comply, " ++
+            "$1,000 to $25,000 and up to 12 months; a wrong shelter number, 100% to 200% of the investor's cost; " ++
+            "misusing numbers or information, up to $5,000; a conviction displaces a civil penalty not assessed " ++
+            "before the information was laid; and every filer gives its designated number."
+          lean := [``Offences.designatedNumber, ``Offences.mayCommunicate, ``Offences.Offence.base,
+            ``Offences.sentence, ``Offences.civilPenaltyStands, ``Offences.appealStayed,
+            ``Offences.fine_range, ``Offences.penalty_without_conviction, ``Offences.explain],
+          uses := ["R366", "R367", "R401"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

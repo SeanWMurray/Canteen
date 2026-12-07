@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 441 statements:** 422 proven, 16 encoded, 3 not formalized.
+**Status of the 442 statements:** 423 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -441,16 +441,17 @@ graph TD
   n428["R399 · GST/HST and QST input tax credits as government assistance"]:::proven
   n429["R400 · General rules: available for use, partitions, accounting methods, debts, no double counting, limited-recourse gift repayments, synthetic equity and the substantive CCPC anti-avoidance rule"]:::proven
   n430["R401 · Substituted property, series of transactions, identical debt obligations and beneficial interests in trusts"]:::proven
-  n431["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n432["R87 · The student loan interest credit"]:::proven
-  n433["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n434["R35 · An individual's year, to taxable income and tax"]:::proven
-  n435["R48 · The minimum tax"]:::proven
-  n436["R11 · The principal residence exemption"]:::proven
-  n437["R2 · Cost of the substituted property"]:::proven
-  n438["N1 · Inputs decided by other provisions"]:::notFormalized
-  n439["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n440["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n431["R402 · Offences: evasion, false refund claims, failure to file or comply, shelter numbers, confidentiality and designated numbers"]:::proven
+  n432["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n433["R87 · The student loan interest credit"]:::proven
+  n434["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n435["R35 · An individual's year, to taxable income and tax"]:::proven
+  n436["R48 · The minimum tax"]:::proven
+  n437["R11 · The principal residence exemption"]:::proven
+  n438["R2 · Cost of the substituted property"]:::proven
+  n439["N1 · Inputs decided by other provisions"]:::notFormalized
+  n440["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n441["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1086,59 +1087,62 @@ graph TD
   n118 --> n430
   n206 --> n430
   n429 --> n430
-  n44 --> n431
-  n45 --> n431
-  n57 --> n431
-  n60 --> n431
-  n77 --> n431
-  n78 --> n431
-  n80 --> n431
-  n101 --> n431
-  n102 --> n431
-  n103 --> n431
-  n44 --> n434
-  n45 --> n434
-  n53 --> n434
-  n55 --> n434
-  n56 --> n434
-  n58 --> n434
-  n73 --> n434
-  n74 --> n434
-  n75 --> n434
-  n76 --> n434
-  n81 --> n434
-  n82 --> n434
-  n83 --> n434
-  n84 --> n434
-  n85 --> n434
-  n87 --> n434
-  n88 --> n434
-  n89 --> n434
-  n90 --> n434
-  n91 --> n434
-  n92 --> n434
-  n93 --> n434
-  n94 --> n434
-  n97 --> n434
-  n100 --> n434
-  n432 --> n434
-  n433 --> n434
+  n395 --> n431
+  n396 --> n431
+  n430 --> n431
+  n44 --> n432
+  n45 --> n432
+  n57 --> n432
+  n60 --> n432
+  n77 --> n432
+  n78 --> n432
+  n80 --> n432
+  n101 --> n432
+  n102 --> n432
+  n103 --> n432
+  n44 --> n435
+  n45 --> n435
+  n53 --> n435
+  n55 --> n435
+  n56 --> n435
+  n58 --> n435
+  n73 --> n435
+  n74 --> n435
+  n75 --> n435
+  n76 --> n435
+  n81 --> n435
+  n82 --> n435
+  n83 --> n435
+  n84 --> n435
+  n85 --> n435
+  n87 --> n435
+  n88 --> n435
+  n89 --> n435
+  n90 --> n435
+  n91 --> n435
+  n92 --> n435
+  n93 --> n435
+  n94 --> n435
+  n97 --> n435
+  n100 --> n435
+  n433 --> n435
   n434 --> n435
-  n44 --> n436
-  n50 --> n436
-  n11 --> n437
-  n1 --> n438
-  n5 --> n438
-  n6 --> n438
-  n8 --> n438
-  n37 --> n438
-  n437 --> n438
-  n38 --> n438
-  n30 --> n439
-  n32 --> n440
-  n34 --> n440
-  n39 --> n440
-  n42 --> n440
+  n435 --> n436
+  n44 --> n437
+  n50 --> n437
+  n11 --> n438
+  n1 --> n439
+  n5 --> n439
+  n6 --> n439
+  n8 --> n439
+  n37 --> n439
+  n438 --> n439
+  n38 --> n439
+  n30 --> n440
+  n32 --> n441
+  n34 --> n441
+  n39 --> n441
+  n42 --> n441
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1586,16 +1590,17 @@ graph TD
   n428["R399"]:::proven
   n429["R400"]:::proven
   n430["R401"]:::proven
-  n431["R70"]:::proven
-  n432["R87"]:::proven
-  n433["R94"]:::proven
-  n434["R35"]:::proven
-  n435["R48"]:::proven
-  n436["R11"]:::proven
-  n437["R2"]:::proven
-  n438["N1"]:::notFormalized
-  n439["N2"]:::notFormalized
-  n440["N4"]:::notFormalized
+  n431["R402"]:::proven
+  n432["R70"]:::proven
+  n433["R87"]:::proven
+  n434["R94"]:::proven
+  n435["R35"]:::proven
+  n436["R48"]:::proven
+  n437["R11"]:::proven
+  n438["R2"]:::proven
+  n439["N1"]:::notFormalized
+  n440["N2"]:::notFormalized
+  n441["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2314,68 +2319,71 @@ graph TD
   n118 -.-> n430
   n206 -.-> n430
   n429 -.-> n430
-  n44 --> n431
-  n57 --> n431
-  n45 --> n431
-  n101 --> n431
-  n102 --> n431
-  n103 --> n431
-  n78 --> n431
-  n77 --> n431
-  n80 --> n431
-  n60 -.-> n431
-  n93 --> n434
-  n55 --> n434
-  n94 --> n434
-  n81 --> n434
-  n91 --> n434
-  n84 --> n434
-  n58 --> n434
-  n87 --> n434
-  n97 --> n434
-  n433 --> n434
-  n44 --> n434
-  n73 --> n434
-  n56 --> n434
-  n100 --> n434
-  n92 --> n434
-  n85 --> n434
-  n53 --> n434
-  n45 --> n434
-  n89 --> n434
-  n90 --> n434
-  n432 --> n434
-  n82 --> n434
-  n74 --> n434
-  n83 --> n434
-  n76 --> n434
-  n75 --> n434
-  n88 -.-> n434
+  n395 -.-> n431
+  n396 -.-> n431
+  n430 -.-> n431
+  n44 --> n432
+  n57 --> n432
+  n45 --> n432
+  n101 --> n432
+  n102 --> n432
+  n103 --> n432
+  n78 --> n432
+  n77 --> n432
+  n80 --> n432
+  n60 -.-> n432
+  n93 --> n435
   n55 --> n435
-  n434 --> n435
+  n94 --> n435
   n81 --> n435
   n91 --> n435
   n84 --> n435
   n58 --> n435
   n87 --> n435
+  n97 --> n435
+  n434 --> n435
+  n44 --> n435
   n73 --> n435
-  n45 --> n435
+  n56 --> n435
   n100 --> n435
-  n44 -.-> n436
-  n50 -.-> n436
-  n11 -.-> n437
-  n1 -.-> n438
-  n5 -.-> n438
-  n6 -.-> n438
-  n8 -.-> n438
-  n37 -.-> n438
-  n437 -.-> n438
-  n38 -.-> n438
-  n30 -.-> n439
-  n32 -.-> n440
-  n34 -.-> n440
-  n39 -.-> n440
-  n42 -.-> n440
+  n92 --> n435
+  n85 --> n435
+  n53 --> n435
+  n45 --> n435
+  n89 --> n435
+  n90 --> n435
+  n433 --> n435
+  n82 --> n435
+  n74 --> n435
+  n83 --> n435
+  n76 --> n435
+  n75 --> n435
+  n88 -.-> n435
+  n55 --> n436
+  n435 --> n436
+  n81 --> n436
+  n91 --> n436
+  n84 --> n436
+  n58 --> n436
+  n87 --> n436
+  n73 --> n436
+  n45 --> n436
+  n100 --> n436
+  n44 -.-> n437
+  n50 -.-> n437
+  n11 -.-> n438
+  n1 -.-> n439
+  n5 -.-> n439
+  n6 -.-> n439
+  n8 -.-> n439
+  n37 -.-> n439
+  n438 -.-> n439
+  n38 -.-> n439
+  n30 -.-> n440
+  n32 -.-> n441
+  n34 -.-> n441
+  n39 -.-> n441
+  n42 -.-> n441
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5842,6 +5850,14 @@ A partition of co-owned property is a disposition and acquisition only to the ex
 Property acquired through any chain of substitutions, and a stock dividend share, is substituted for the original; a series includes related transactions completed in contemplation of it; two obligations of a debtor are identical if all rights but principal match; and a person is beneficially interested in a trust if it has any right as a beneficiary, is a member of an interested partnership, or might become one through a discretion where the trust got property or assistance from it or a related person.
 
 **Lean:** [`Canteen.ITA.SubstitutionAndSeries.Substitution`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L31), [`Canteen.ITA.SubstitutionAndSeries.reach`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L43), [`Canteen.ITA.SubstitutionAndSeries.substituted`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L47), [`Canteen.ITA.SubstitutionAndSeries.series`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L62), [`Canteen.ITA.SubstitutionAndSeries.identical`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L77), [`Canteen.ITA.SubstitutionAndSeries.Link.tainted`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L98), [`Canteen.ITA.SubstitutionAndSeries.Interest.deemed`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L115), [`Canteen.ITA.SubstitutionAndSeries.Interest.interested`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L119), [`Canteen.ITA.SubstitutionAndSeries.substituted_self`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L121), [`Canteen.ITA.SubstitutionAndSeries.series_length_le`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L124), [`Canteen.ITA.SubstitutionAndSeries.identical_principal`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L127), [`Canteen.ITA.SubstitutionAndSeries.right_interested`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L130), [`Canteen.ITA.SubstitutionAndSeries.explain`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L133)
+
+### R402. Offences: evasion, false refund claims, failure to file or comply, shelter numbers, confidentiality and designated numbers
+
+**Status:** proven · **Citation:** ITA 237(1.1) to (3), 238, 239 · **Uses:** R366, R367, R401
+
+Evasion and false refund claims carry fines of 50% to 200% of the tax or excess refund and up to 2 years on summary conviction, or 100% to 200% and up to 5 years on indictment; failure to file or comply, $1,000 to $25,000 and up to 12 months; a wrong shelter number, 100% to 200% of the investor's cost; misusing numbers or information, up to $5,000; a conviction displaces a civil penalty not assessed before the information was laid; and every filer gives its designated number.
+
+**Lean:** [`Canteen.ITA.Offences.designatedNumber`](../../Canteen/ITA/S239/Offences.lean#L47), [`Canteen.ITA.Offences.mayCommunicate`](../../Canteen/ITA/S239/Offences.lean#L53), [`Canteen.ITA.Offences.Offence.base`](../../Canteen/ITA/S239/Offences.lean#L84), [`Canteen.ITA.Offences.sentence`](../../Canteen/ITA/S239/Offences.lean#L91), [`Canteen.ITA.Offences.civilPenaltyStands`](../../Canteen/ITA/S239/Offences.lean#L102), [`Canteen.ITA.Offences.appealStayed`](../../Canteen/ITA/S239/Offences.lean#L106), [`Canteen.ITA.Offences.fine_range`](../../Canteen/ITA/S239/Offences.lean#L112), [`Canteen.ITA.Offences.penalty_without_conviction`](../../Canteen/ITA/S239/Offences.lean#L117), [`Canteen.ITA.Offences.explain`](../../Canteen/ITA/S239/Offences.lean#L119)
 
 ### R70. A corporation's year, to taxable income and tax
 

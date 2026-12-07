@@ -429,6 +429,7 @@ import Canteen.ITA.S110_6.ExemptionLimits
 import Canteen.ITA.S248.SalesTaxCredits
 import Canteen.ITA.S248.GeneralRules
 import Canteen.ITA.S248.SubstitutionAndSeries
+import Canteen.ITA.S239.Offences
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -903,3 +904,4 @@ import Canteen.Tests.ExemptionLimits
 import Canteen.Tests.SalesTaxCredits
 import Canteen.Tests.GeneralRules
 import Canteen.Tests.SubstitutionAndSeries
+import Canteen.Tests.Offences

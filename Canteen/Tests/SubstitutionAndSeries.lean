@@ -31,8 +31,8 @@ example : series events = [1, 2, 3] := by decide
 def bondA : Obligation := { debtor := 7, couponBp := 500, maturityDay := 20000, principal := 1000_00 }
 def bondB : Obligation := { debtor := 7, couponBp := 500, maturityDay := 20000, principal := 50000_00 }
 example : identical bondA bondB = true := by decide
-example : identical bondA { bondB with rights := [1] } = false ∧ identical bondA { bondB with debtor := 8 } = false := by
-  decide
+example : identical bondA { bondB with rights := [1] } = false := by decide
+example : identical bondA { bondB with debtor := 8 } = false := by decide
 
 -- 248(25): a discretionary beneficiary: interested; a person who might be added by the trustee's discretion and whose
 -- father settled the trust: deemed interested; without the father's property: not.
