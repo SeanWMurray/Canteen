@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 435 statements:** 416 proven, 16 encoded, 3 not formalized.
+**Status of the 436 statements:** 417 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -435,16 +435,17 @@ graph TD
   n422["R393 · Instalments by individuals: sole proprietors, farmers and fishers"]:::proven
   n423["R394 · Film credits: what labour counts, co-producers, tax shelters, revoked certificates and no doubling"]:::proven
   n424["R395 · Collection measures: certificates and memorials, seizure and sale, jeopardy orders and departing taxpayers"]:::proven
-  n425["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n426["R87 · The student loan interest credit"]:::proven
-  n427["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n428["R35 · An individual's year, to taxable income and tax"]:::proven
-  n429["R48 · The minimum tax"]:::proven
-  n430["R11 · The principal residence exemption"]:::proven
-  n431["R2 · Cost of the substituted property"]:::proven
-  n432["N1 · Inputs decided by other provisions"]:::notFormalized
-  n433["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n434["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n425["R396 · Segregated fund mergers"]:::proven
+  n426["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n427["R87 · The student loan interest credit"]:::proven
+  n428["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n429["R35 · An individual's year, to taxable income and tax"]:::proven
+  n430["R48 · The minimum tax"]:::proven
+  n431["R11 · The principal residence exemption"]:::proven
+  n432["R2 · Cost of the substituted property"]:::proven
+  n433["N1 · Inputs decided by other provisions"]:::notFormalized
+  n434["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n435["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1066,59 +1067,61 @@ graph TD
   n408 --> n424
   n417 --> n424
   n423 --> n424
-  n44 --> n425
-  n45 --> n425
-  n57 --> n425
-  n60 --> n425
-  n77 --> n425
-  n78 --> n425
-  n80 --> n425
-  n101 --> n425
-  n102 --> n425
-  n103 --> n425
-  n44 --> n428
-  n45 --> n428
-  n53 --> n428
-  n55 --> n428
-  n56 --> n428
-  n58 --> n428
-  n73 --> n428
-  n74 --> n428
-  n75 --> n428
-  n76 --> n428
-  n81 --> n428
-  n82 --> n428
-  n83 --> n428
-  n84 --> n428
-  n85 --> n428
-  n87 --> n428
-  n88 --> n428
-  n89 --> n428
-  n90 --> n428
-  n91 --> n428
-  n92 --> n428
-  n93 --> n428
-  n94 --> n428
-  n97 --> n428
-  n100 --> n428
-  n426 --> n428
-  n427 --> n428
+  n402 --> n425
+  n424 --> n425
+  n44 --> n426
+  n45 --> n426
+  n57 --> n426
+  n60 --> n426
+  n77 --> n426
+  n78 --> n426
+  n80 --> n426
+  n101 --> n426
+  n102 --> n426
+  n103 --> n426
+  n44 --> n429
+  n45 --> n429
+  n53 --> n429
+  n55 --> n429
+  n56 --> n429
+  n58 --> n429
+  n73 --> n429
+  n74 --> n429
+  n75 --> n429
+  n76 --> n429
+  n81 --> n429
+  n82 --> n429
+  n83 --> n429
+  n84 --> n429
+  n85 --> n429
+  n87 --> n429
+  n88 --> n429
+  n89 --> n429
+  n90 --> n429
+  n91 --> n429
+  n92 --> n429
+  n93 --> n429
+  n94 --> n429
+  n97 --> n429
+  n100 --> n429
+  n427 --> n429
   n428 --> n429
-  n44 --> n430
-  n50 --> n430
-  n11 --> n431
-  n1 --> n432
-  n5 --> n432
-  n6 --> n432
-  n8 --> n432
-  n37 --> n432
-  n431 --> n432
-  n38 --> n432
-  n30 --> n433
-  n32 --> n434
-  n34 --> n434
-  n39 --> n434
-  n42 --> n434
+  n429 --> n430
+  n44 --> n431
+  n50 --> n431
+  n11 --> n432
+  n1 --> n433
+  n5 --> n433
+  n6 --> n433
+  n8 --> n433
+  n37 --> n433
+  n432 --> n433
+  n38 --> n433
+  n30 --> n434
+  n32 --> n435
+  n34 --> n435
+  n39 --> n435
+  n42 --> n435
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1560,16 +1563,17 @@ graph TD
   n422["R393"]:::proven
   n423["R394"]:::proven
   n424["R395"]:::proven
-  n425["R70"]:::proven
-  n426["R87"]:::proven
-  n427["R94"]:::proven
-  n428["R35"]:::proven
-  n429["R48"]:::proven
-  n430["R11"]:::proven
-  n431["R2"]:::proven
-  n432["N1"]:::notFormalized
-  n433["N2"]:::notFormalized
-  n434["N4"]:::notFormalized
+  n425["R396"]:::proven
+  n426["R70"]:::proven
+  n427["R87"]:::proven
+  n428["R94"]:::proven
+  n429["R35"]:::proven
+  n430["R48"]:::proven
+  n431["R11"]:::proven
+  n432["R2"]:::proven
+  n433["N1"]:::notFormalized
+  n434["N2"]:::notFormalized
+  n435["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2273,68 +2277,71 @@ graph TD
   n408 -.-> n424
   n417 -.-> n424
   n423 -.-> n424
-  n44 --> n425
-  n57 --> n425
-  n45 --> n425
-  n101 --> n425
-  n102 --> n425
-  n103 --> n425
-  n78 --> n425
-  n77 --> n425
-  n80 --> n425
-  n60 -.-> n425
-  n93 --> n428
-  n55 --> n428
-  n94 --> n428
-  n81 --> n428
-  n91 --> n428
-  n84 --> n428
-  n58 --> n428
-  n87 --> n428
-  n97 --> n428
-  n427 --> n428
-  n44 --> n428
-  n73 --> n428
-  n56 --> n428
-  n100 --> n428
-  n92 --> n428
-  n85 --> n428
-  n53 --> n428
-  n45 --> n428
-  n89 --> n428
-  n90 --> n428
-  n426 --> n428
-  n82 --> n428
-  n74 --> n428
-  n83 --> n428
-  n76 --> n428
-  n75 --> n428
-  n88 -.-> n428
+  n407 --> n425
+  n402 -.-> n425
+  n424 -.-> n425
+  n44 --> n426
+  n57 --> n426
+  n45 --> n426
+  n101 --> n426
+  n102 --> n426
+  n103 --> n426
+  n78 --> n426
+  n77 --> n426
+  n80 --> n426
+  n60 -.-> n426
+  n93 --> n429
   n55 --> n429
-  n428 --> n429
+  n94 --> n429
   n81 --> n429
   n91 --> n429
   n84 --> n429
   n58 --> n429
   n87 --> n429
+  n97 --> n429
+  n428 --> n429
+  n44 --> n429
   n73 --> n429
-  n45 --> n429
+  n56 --> n429
   n100 --> n429
-  n44 -.-> n430
-  n50 -.-> n430
-  n11 -.-> n431
-  n1 -.-> n432
-  n5 -.-> n432
-  n6 -.-> n432
-  n8 -.-> n432
-  n37 -.-> n432
-  n431 -.-> n432
-  n38 -.-> n432
-  n30 -.-> n433
-  n32 -.-> n434
-  n34 -.-> n434
-  n39 -.-> n434
-  n42 -.-> n434
+  n92 --> n429
+  n85 --> n429
+  n53 --> n429
+  n45 --> n429
+  n89 --> n429
+  n90 --> n429
+  n427 --> n429
+  n82 --> n429
+  n74 --> n429
+  n83 --> n429
+  n76 --> n429
+  n75 --> n429
+  n88 -.-> n429
+  n55 --> n430
+  n429 --> n430
+  n81 --> n430
+  n91 --> n430
+  n84 --> n430
+  n58 --> n430
+  n87 --> n430
+  n73 --> n430
+  n45 --> n430
+  n100 --> n430
+  n44 -.-> n431
+  n50 -.-> n431
+  n11 -.-> n432
+  n1 -.-> n433
+  n5 -.-> n433
+  n6 -.-> n433
+  n8 -.-> n433
+  n37 -.-> n433
+  n432 -.-> n433
+  n38 -.-> n433
+  n30 -.-> n434
+  n32 -.-> n435
+  n34 -.-> n435
+  n39 -.-> n435
+  n42 -.-> n435
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5752,7 +5759,15 @@ Labour expenditure for the film credits excludes profit- or revenue-based pay, (
 
 Unpaid tax, CPP, EI and agreeing-province amounts may be certified as Federal Court judgments with interest and costs, and memorials charge the debtor's property behind earlier perfected interests (secured in bankruptcy); goods may be seized after 30 days' notice and auctioned after 10 days, the surplus returned; a judge must authorize immediate collection on reasonable grounds of jeopardy, served within 72 hours and reviewable within 30 days without appeal; and a departing taxpayer's taxes are payable at once.
 
-**Lean:** [`Canteen.ITA.CollectionMeasures.Source.certifiable`](../../Canteen/ITA/S222/CollectionMeasures.lean#L44), [`Canteen.ITA.CollectionMeasures.judgmentAmount`](../../Canteen/ITA/S222/CollectionMeasures.lean#L48), [`Canteen.ITA.CollectionMeasures.ranksBehind`](../../Canteen/ITA/S222/CollectionMeasures.lean#L51), [`Canteen.ITA.CollectionMeasures.memorialRecovery`](../../Canteen/ITA/S222/CollectionMeasures.lean#L54), [`Canteen.ITA.CollectionMeasures.saleAllowed`](../../Canteen/ITA/S222/CollectionMeasures.lean#L58), [`Canteen.ITA.CollectionMeasures.seizureAllowed`](../../Canteen/ITA/S222/CollectionMeasures.lean#L63), [`Canteen.ITA.CollectionMeasures.auctionAllowed`](../../Canteen/ITA/S222/CollectionMeasures.lean#L66), [`Canteen.ITA.CollectionMeasures.surplus`](../../Canteen/ITA/S222/CollectionMeasures.lean#L69), [`Canteen.ITA.CollectionMeasures.seizable`](../../Canteen/ITA/S222/CollectionMeasures.lean#L72), [`Canteen.ITA.CollectionMeasures.authorized`](../../Canteen/ITA/S222/CollectionMeasures.lean#L77), [`Canteen.ITA.CollectionMeasures.servedInTime`](../../Canteen/ITA/S222/CollectionMeasures.lean#L80), [`Canteen.ITA.CollectionMeasures.reviewTimely`](../../Canteen/ITA/S222/CollectionMeasures.lean#L84), [`Canteen.ITA.CollectionMeasures.appealable`](../../Canteen/ITA/S222/CollectionMeasures.lean#L93), [`Canteen.ITA.CollectionMeasures.demandable`](../../Canteen/ITA/S222/CollectionMeasures.lean#L98), [`Canteen.ITA.CollectionMeasures.surplus_le`](../../Canteen/ITA/S222/CollectionMeasures.lean#L101), [`Canteen.ITA.CollectionMeasures.recovery_le`](../../Canteen/ITA/S222/CollectionMeasures.lean#L103), [`Canteen.ITA.CollectionMeasures.no_appeal`](../../Canteen/ITA/S222/CollectionMeasures.lean#L105), [`Canteen.ITA.CollectionMeasures.explain`](../../Canteen/ITA/S222/CollectionMeasures.lean#L107)
+**Lean:** [`Canteen.ITA.CollectionMeasures.Source.certifiable`](../../Canteen/ITA/S222/CollectionMeasures.lean#L44), [`Canteen.ITA.CollectionMeasures.judgmentAmount`](../../Canteen/ITA/S222/CollectionMeasures.lean#L48), [`Canteen.ITA.CollectionMeasures.ranksBehind`](../../Canteen/ITA/S222/CollectionMeasures.lean#L51), [`Canteen.ITA.CollectionMeasures.memorialRecovery`](../../Canteen/ITA/S222/CollectionMeasures.lean#L54), [`Canteen.ITA.CollectionMeasures.saleAllowed`](../../Canteen/ITA/S222/CollectionMeasures.lean#L59), [`Canteen.ITA.CollectionMeasures.seizureAllowed`](../../Canteen/ITA/S222/CollectionMeasures.lean#L64), [`Canteen.ITA.CollectionMeasures.auctionAllowed`](../../Canteen/ITA/S222/CollectionMeasures.lean#L67), [`Canteen.ITA.CollectionMeasures.surplus`](../../Canteen/ITA/S222/CollectionMeasures.lean#L70), [`Canteen.ITA.CollectionMeasures.seizable`](../../Canteen/ITA/S222/CollectionMeasures.lean#L73), [`Canteen.ITA.CollectionMeasures.authorized`](../../Canteen/ITA/S222/CollectionMeasures.lean#L78), [`Canteen.ITA.CollectionMeasures.servedInTime`](../../Canteen/ITA/S222/CollectionMeasures.lean#L81), [`Canteen.ITA.CollectionMeasures.reviewTimely`](../../Canteen/ITA/S222/CollectionMeasures.lean#L85), [`Canteen.ITA.CollectionMeasures.appealable`](../../Canteen/ITA/S222/CollectionMeasures.lean#L94), [`Canteen.ITA.CollectionMeasures.demandable`](../../Canteen/ITA/S222/CollectionMeasures.lean#L99), [`Canteen.ITA.CollectionMeasures.surplus_le`](../../Canteen/ITA/S222/CollectionMeasures.lean#L103), [`Canteen.ITA.CollectionMeasures.recovery_le`](../../Canteen/ITA/S222/CollectionMeasures.lean#L105), [`Canteen.ITA.CollectionMeasures.no_appeal`](../../Canteen/ITA/S222/CollectionMeasures.lean#L107), [`Canteen.ITA.CollectionMeasures.explain`](../../Canteen/ITA/S222/CollectionMeasures.lean#L109)
+
+### R396. Segregated fund mergers
+
+**Status:** proven · **Citation:** ITA 138.2 · **Uses:** R373, R395
+
+When all of one related segregated fund's property moves to another, its beneficiaries receive only interests in the other, the trustee is resident and elects within six months, the funds' years end, earlier losses lapse, beneficiaries roll over at cost amount, each fund property is disposed of at the lesser of value and the greater of cost amount and the amount designated, and net losses on the transfer do not flow out to policyholders.
+
+**Lean:** [`Canteen.ITA.SegregatedFundMergers.Transfer.due`](../../Canteen/ITA/S138_1/SegregatedFundMergers.lean#L39), [`Canteen.ITA.SegregatedFundMergers.Transfer.qualifying`](../../Canteen/ITA/S138_1/SegregatedFundMergers.lean#L46), [`Canteen.ITA.SegregatedFundMergers.transferAmount`](../../Canteen/ITA/S138_1/SegregatedFundMergers.lean#L51), [`Canteen.ITA.SegregatedFundMergers.result`](../../Canteen/ITA/S138_1/SegregatedFundMergers.lean#L55), [`Canteen.ITA.SegregatedFundMergers.lossesFlowingOut`](../../Canteen/ITA/S138_1/SegregatedFundMergers.lean#L60), [`Canteen.ITA.SegregatedFundMergers.beneficiaryRollover`](../../Canteen/ITA/S138_1/SegregatedFundMergers.lean#L65), [`Canteen.ITA.SegregatedFundMergers.lossesCarriedOver`](../../Canteen/ITA/S138_1/SegregatedFundMergers.lean#L68), [`Canteen.ITA.SegregatedFundMergers.transfer_le_value`](../../Canteen/ITA/S138_1/SegregatedFundMergers.lean#L71), [`Canteen.ITA.SegregatedFundMergers.flow_le_gains`](../../Canteen/ITA/S138_1/SegregatedFundMergers.lean#L73), [`Canteen.ITA.SegregatedFundMergers.explain`](../../Canteen/ITA/S138_1/SegregatedFundMergers.lean#L75)
 
 ### R70. A corporation's year, to taxable income and tax
 

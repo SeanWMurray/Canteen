@@ -53,7 +53,8 @@ def ranksBehind (memorialFiled interestPerfected : Date) : Bool := interestPerfe
 
 /-- Proceeds of a property under charges in priority order (perfected-before interests first, then the memorial, then
 later interests): the memorial's share. -/
-def memorialRecovery (proceeds priorCharges memorialAmount : Cents) : Cents := min (proceeds - priorCharges) memorialAmount
+def memorialRecovery (proceeds priorCharges memorialAmount : Cents) : Cents :=
+  min (proceeds - priorCharges) memorialAmount
 
 /-- (9): no sale without the Minister's written consent. -/
 def saleAllowed (ministerConsent : Bool) : Bool := ministerConsent
@@ -96,7 +97,8 @@ def appealable (_o : Outcome) : Bool := false
 /-! ## Departing taxpayers, 226 -/
 
 /-- (1): on suspicion of departure, everything (due or not yet due) is payable at once. -/
-def demandable (suspectsDeparture : Bool) (due notYetDue : Cents) : Cents := if suspectsDeparture then due + notYetDue else due
+def demandable (suspectsDeparture : Bool) (due notYetDue : Cents) : Cents :=
+  if suspectsDeparture then due + notYetDue else due
 
 theorem surplus_le (p o c : Cents) : surplus p o c ≤ p := Nat.le_trans (Nat.sub_le _ _) (Nat.sub_le _ _)
 

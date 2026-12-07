@@ -394,6 +394,7 @@ import Canteen.ITA.S250.InternationalShipping
 import Canteen.ITA.S156.IndividualInstalments
 import Canteen.ITA.S125_4.FilmCreditRules
 import Canteen.ITA.S222.CollectionMeasures
+import Canteen.ITA.S138_1.SegregatedFundMergers
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5811,6 +5812,18 @@ def blueprint : Blueprint where
             ``CollectionMeasures.demandable, ``CollectionMeasures.surplus_le,
             ``CollectionMeasures.recovery_le, ``CollectionMeasures.no_appeal, ``CollectionMeasures.explain],
           uses := ["R379", "R388", "R394"] },
+        { id := "R396", kind := .law, title := "Segregated fund mergers", citation := "ITA 138.2"
+          statement := "When all of one related segregated fund's property moves to another, its beneficiaries receive only " ++
+            "interests in the other, the trustee is resident and elects within six months, the funds' years end, " ++
+            "earlier losses lapse, beneficiaries roll over at cost amount, each fund property is disposed of at the " ++
+            "lesser of value and the greater of cost amount and the amount designated, and net losses on the transfer " ++
+            "do not flow out to policyholders."
+          lean := [``SegregatedFundMergers.Transfer.due, ``SegregatedFundMergers.Transfer.qualifying,
+            ``SegregatedFundMergers.transferAmount, ``SegregatedFundMergers.result,
+            ``SegregatedFundMergers.lossesFlowingOut, ``SegregatedFundMergers.beneficiaryRollover,
+            ``SegregatedFundMergers.lossesCarriedOver, ``SegregatedFundMergers.transfer_le_value,
+            ``SegregatedFundMergers.flow_le_gains, ``SegregatedFundMergers.explain],
+          uses := ["R373", "R395"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
