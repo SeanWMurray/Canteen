@@ -403,6 +403,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S127/FarmFuelCharge.lean`: 127.42, 127.421(6) to (11): return of fuel charge proceeds to farmers and the carbon rebate's rules
 - `S127/AirQualityCredit.lean`: 127.43: the air quality improvement tax credit
 - `S185/ShareholderLiability.lean`: 183.2, 185, 185.2, 187, 191.4: shareholders' liability for Part III and III.1 tax, and Part returns
+- `S149/ExemptEntities.lean`: 149(1)(c) to (e), (i) to (n), (1.1) to (4), (8), (9), (11): public-sector corporations and exempt organizations
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

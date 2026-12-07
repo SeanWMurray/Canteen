@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 446 statements:** 427 proven, 16 encoded, 3 not formalized.
+**Status of the 447 statements:** 428 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -446,16 +446,17 @@ graph TD
   n433["R404 · Return of fuel charge proceeds to farmers, and the small business carbon rebate's remaining rules"]:::proven
   n434["R405 · The air quality improvement tax credit"]:::proven
   n435["R406 · Shareholders' liability for Part III and III.1 tax, and returns under Parts III to VI.1"]:::proven
-  n436["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n437["R87 · The student loan interest credit"]:::proven
-  n438["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n439["R35 · An individual's year, to taxable income and tax"]:::proven
-  n440["R48 · The minimum tax"]:::proven
-  n441["R11 · The principal residence exemption"]:::proven
-  n442["R2 · Cost of the substituted property"]:::proven
-  n443["N1 · Inputs decided by other provisions"]:::notFormalized
-  n444["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n445["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n436["R407 · Exempt entities: public-sector corporations, business and non-profit organizations, and research corporations"]:::proven
+  n437["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n438["R87 · The student loan interest credit"]:::proven
+  n439["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n440["R35 · An individual's year, to taxable income and tax"]:::proven
+  n441["R48 · The minimum tax"]:::proven
+  n442["R11 · The principal residence exemption"]:::proven
+  n443["R2 · Cost of the substituted property"]:::proven
+  n444["N1 · Inputs decided by other provisions"]:::notFormalized
+  n445["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n446["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1106,59 +1107,62 @@ graph TD
   n185 --> n435
   n186 --> n435
   n434 --> n435
-  n44 --> n436
-  n45 --> n436
-  n57 --> n436
-  n60 --> n436
-  n77 --> n436
-  n78 --> n436
-  n80 --> n436
-  n101 --> n436
-  n102 --> n436
-  n103 --> n436
-  n44 --> n439
-  n45 --> n439
-  n53 --> n439
-  n55 --> n439
-  n56 --> n439
-  n58 --> n439
-  n73 --> n439
-  n74 --> n439
-  n75 --> n439
-  n76 --> n439
-  n81 --> n439
-  n82 --> n439
-  n83 --> n439
-  n84 --> n439
-  n85 --> n439
-  n87 --> n439
-  n88 --> n439
-  n89 --> n439
-  n90 --> n439
-  n91 --> n439
-  n92 --> n439
-  n93 --> n439
-  n94 --> n439
-  n97 --> n439
-  n100 --> n439
-  n437 --> n439
-  n438 --> n439
+  n39 --> n436
+  n262 --> n436
+  n435 --> n436
+  n44 --> n437
+  n45 --> n437
+  n57 --> n437
+  n60 --> n437
+  n77 --> n437
+  n78 --> n437
+  n80 --> n437
+  n101 --> n437
+  n102 --> n437
+  n103 --> n437
+  n44 --> n440
+  n45 --> n440
+  n53 --> n440
+  n55 --> n440
+  n56 --> n440
+  n58 --> n440
+  n73 --> n440
+  n74 --> n440
+  n75 --> n440
+  n76 --> n440
+  n81 --> n440
+  n82 --> n440
+  n83 --> n440
+  n84 --> n440
+  n85 --> n440
+  n87 --> n440
+  n88 --> n440
+  n89 --> n440
+  n90 --> n440
+  n91 --> n440
+  n92 --> n440
+  n93 --> n440
+  n94 --> n440
+  n97 --> n440
+  n100 --> n440
+  n438 --> n440
   n439 --> n440
-  n44 --> n441
-  n50 --> n441
-  n11 --> n442
-  n1 --> n443
-  n5 --> n443
-  n6 --> n443
-  n8 --> n443
-  n37 --> n443
-  n442 --> n443
-  n38 --> n443
-  n30 --> n444
-  n32 --> n445
-  n34 --> n445
-  n39 --> n445
-  n42 --> n445
+  n440 --> n441
+  n44 --> n442
+  n50 --> n442
+  n11 --> n443
+  n1 --> n444
+  n5 --> n444
+  n6 --> n444
+  n8 --> n444
+  n37 --> n444
+  n443 --> n444
+  n38 --> n444
+  n30 --> n445
+  n32 --> n446
+  n34 --> n446
+  n39 --> n446
+  n42 --> n446
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1611,16 +1615,17 @@ graph TD
   n433["R404"]:::proven
   n434["R405"]:::proven
   n435["R406"]:::proven
-  n436["R70"]:::proven
-  n437["R87"]:::proven
-  n438["R94"]:::proven
-  n439["R35"]:::proven
-  n440["R48"]:::proven
-  n441["R11"]:::proven
-  n442["R2"]:::proven
-  n443["N1"]:::notFormalized
-  n444["N2"]:::notFormalized
-  n445["N4"]:::notFormalized
+  n436["R407"]:::proven
+  n437["R70"]:::proven
+  n438["R87"]:::proven
+  n439["R94"]:::proven
+  n440["R35"]:::proven
+  n441["R48"]:::proven
+  n442["R11"]:::proven
+  n443["R2"]:::proven
+  n444["N1"]:::notFormalized
+  n445["N2"]:::notFormalized
+  n446["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2355,68 +2360,71 @@ graph TD
   n185 -.-> n435
   n186 -.-> n435
   n434 -.-> n435
-  n44 --> n436
-  n57 --> n436
-  n45 --> n436
-  n101 --> n436
-  n102 --> n436
-  n103 --> n436
-  n78 --> n436
-  n77 --> n436
-  n80 --> n436
-  n60 -.-> n436
-  n93 --> n439
-  n55 --> n439
-  n94 --> n439
-  n81 --> n439
-  n91 --> n439
-  n84 --> n439
-  n58 --> n439
-  n87 --> n439
-  n97 --> n439
-  n438 --> n439
-  n44 --> n439
-  n73 --> n439
-  n56 --> n439
-  n100 --> n439
-  n92 --> n439
-  n85 --> n439
-  n53 --> n439
-  n45 --> n439
-  n89 --> n439
-  n90 --> n439
-  n437 --> n439
-  n82 --> n439
-  n74 --> n439
-  n83 --> n439
-  n76 --> n439
-  n75 --> n439
-  n88 -.-> n439
+  n39 -.-> n436
+  n262 -.-> n436
+  n435 -.-> n436
+  n44 --> n437
+  n57 --> n437
+  n45 --> n437
+  n101 --> n437
+  n102 --> n437
+  n103 --> n437
+  n78 --> n437
+  n77 --> n437
+  n80 --> n437
+  n60 -.-> n437
+  n93 --> n440
   n55 --> n440
-  n439 --> n440
+  n94 --> n440
   n81 --> n440
   n91 --> n440
   n84 --> n440
   n58 --> n440
   n87 --> n440
+  n97 --> n440
+  n439 --> n440
+  n44 --> n440
   n73 --> n440
-  n45 --> n440
+  n56 --> n440
   n100 --> n440
-  n44 -.-> n441
-  n50 -.-> n441
-  n11 -.-> n442
-  n1 -.-> n443
-  n5 -.-> n443
-  n6 -.-> n443
-  n8 -.-> n443
-  n37 -.-> n443
-  n442 -.-> n443
-  n38 -.-> n443
-  n30 -.-> n444
-  n32 -.-> n445
-  n34 -.-> n445
-  n39 -.-> n445
-  n42 -.-> n445
+  n92 --> n440
+  n85 --> n440
+  n53 --> n440
+  n45 --> n440
+  n89 --> n440
+  n90 --> n440
+  n438 --> n440
+  n82 --> n440
+  n74 --> n440
+  n83 --> n440
+  n76 --> n440
+  n75 --> n440
+  n88 -.-> n440
+  n55 --> n441
+  n440 --> n441
+  n81 --> n441
+  n91 --> n441
+  n84 --> n441
+  n58 --> n441
+  n87 --> n441
+  n73 --> n441
+  n45 --> n441
+  n100 --> n441
+  n44 -.-> n442
+  n50 -.-> n442
+  n11 -.-> n443
+  n1 -.-> n444
+  n5 -.-> n444
+  n6 -.-> n444
+  n8 -.-> n444
+  n37 -.-> n444
+  n443 -.-> n444
+  n38 -.-> n444
+  n30 -.-> n445
+  n32 -.-> n446
+  n34 -.-> n446
+  n39 -.-> n446
+  n42 -.-> n446
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5923,6 +5931,14 @@ A qualifying corporation (a CCPC with under $15,000,000 of group taxable capital
 A shareholder receiving an excessive capital dividend, or (from a CCPC, not at arm's length) an excessive eligible dividend, is jointly liable for the corporation's Part III or III.1 tax in proportion to its dividend; the corporation's payments discharge it only by (A − B) × C ÷ D once its other liabilities are covered; and Part III.1, IV, IV.1 and VI.1 returns are due with the Part I return, with interest on late Part III and IV tax.
 
 **Lean:** [`Canteen.ITA.ShareholderLiability.shareOfTax`](../../Canteen/ITA/S185/ShareholderLiability.lean#L39), [`Canteen.ITA.ShareholderLiability.Kind.liable`](../../Canteen/ITA/S185/ShareholderLiability.lean#L50), [`Canteen.ITA.ShareholderLiability.liability`](../../Canteen/ITA/S185/ShareholderLiability.lean#L55), [`Canteen.ITA.ShareholderLiability.dischargedByCorporation`](../../Canteen/ITA/S185/ShareholderLiability.lean#L60), [`Canteen.ITA.ShareholderLiability.remaining`](../../Canteen/ITA/S185/ShareholderLiability.lean#L64), [`Canteen.ITA.ShareholderLiability.Part.returnRequired`](../../Canteen/ITA/S185/ShareholderLiability.lean#L80), [`Canteen.ITA.ShareholderLiability.returnDue`](../../Canteen/ITA/S185/ShareholderLiability.lean#L85), [`Canteen.ITA.ShareholderLiability.interestDays`](../../Canteen/ITA/S185/ShareholderLiability.lean#L88), [`Canteen.ITA.ShareholderLiability.mayAssessShareholder`](../../Canteen/ITA/S185/ShareholderLiability.lean#L91), [`Canteen.ITA.ShareholderLiability.share_le`](../../Canteen/ITA/S185/ShareholderLiability.lean#L99), [`Canteen.ITA.ShareholderLiability.arms_length_not_liable`](../../Canteen/ITA/S185/ShareholderLiability.lean#L104), [`Canteen.ITA.ShareholderLiability.remaining_le`](../../Canteen/ITA/S185/ShareholderLiability.lean#L107), [`Canteen.ITA.ShareholderLiability.explain`](../../Canteen/ITA/S185/ShareholderLiability.lean#L110)
+
+### R407. Exempt entities: public-sector corporations, business and non-profit organizations, and research corporations
+
+**Status:** proven · **Citation:** ITA 149(1)(c) to (e), (i) to (n), (1.1) to (4), (8), (9), (11) · **Uses:** R4, R233, R406
+
+A corporation wholly or 90% owned by the Crown, by Crown corporations, or (with no more than 10% of its income from outside their boundaries, ignoring government agreements and regulated utilities) by municipalities is exempt, unless others hold more than 10% of the votes, control it, or have rights that would take it out; so are boards of trade, non-profit clubs and associations operated exclusively other than for profit, labour and fraternal societies (but not their life insurance income), and research corporations that carry on no business and spend 90% of their gross revenue on SR&ED.
+
+**Lean:** [`Canteen.ITA.ExemptEntities.held`](../../Canteen/ITA/S149/ExemptEntities.lean#L75), [`Canteen.ITA.ExemptEntities.PublicCorp.outsideIncome`](../../Canteen/ITA/S149/ExemptEntities.lean#L89), [`Canteen.ITA.ExemptEntities.PublicCorp.local`](../../Canteen/ITA/S149/ExemptEntities.lean#L93), [`Canteen.ITA.ExemptEntities.paragraphs`](../../Canteen/ITA/S149/ExemptEntities.lean#L95), [`Canteen.ITA.ExemptEntities.PublicCorp.exemptUnder`](../../Canteen/ITA/S149/ExemptEntities.lean#L108), [`Canteen.ITA.ExemptEntities.incomeForTests`](../../Canteen/ITA/S149/ExemptEntities.lean#L118), [`Canteen.ITA.ExemptEntities.researchGross`](../../Canteen/ITA/S149/ExemptEntities.lean#L121), [`Canteen.ITA.ExemptEntities.acquiredControl`](../../Canteen/ITA/S149/ExemptEntities.lean#L126), [`Canteen.ITA.ExemptEntities.Organization.exempt`](../../Canteen/ITA/S149/ExemptEntities.lean#L144), [`Canteen.ITA.ExemptEntities.fraternalTaxable`](../../Canteen/ITA/S149/ExemptEntities.lean#L153), [`Canteen.ITA.ExemptEntities.private_votes_block`](../../Canteen/ITA/S149/ExemptEntities.lean#L156), [`Canteen.ITA.ExemptEntities.profit_club`](../../Canteen/ITA/S149/ExemptEntities.lean#L159), [`Canteen.ITA.ExemptEntities.gross_le`](../../Canteen/ITA/S149/ExemptEntities.lean#L162), [`Canteen.ITA.ExemptEntities.explain`](../../Canteen/ITA/S149/ExemptEntities.lean#L165)
 
 ### R70. A corporation's year, to taxable income and tax
 

@@ -405,6 +405,7 @@ import Canteen.ITA.S244.Procedure
 import Canteen.ITA.S127.FarmFuelCharge
 import Canteen.ITA.S127.AirQualityCredit
 import Canteen.ITA.S185.ShareholderLiability
+import Canteen.ITA.S149.ExemptEntities
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5958,6 +5959,21 @@ def blueprint : Blueprint where
             ``ShareholderLiability.arms_length_not_liable, ``ShareholderLiability.remaining_le,
             ``ShareholderLiability.explain],
           uses := ["R112", "R47", "R156", "R157", "R405"] },
+        { id := "R407", kind := .law, title := "Exempt entities: public-sector corporations, business and non-profit organizations, and research corporations", citation := "ITA 149(1)(c) to (e), (i) to (n), (1.1) to (4), (8), (9), (11)"
+          statement := "A corporation wholly or 90% owned by the Crown, by Crown corporations, or (with no more than 10% of its " ++
+            "income from outside their boundaries, ignoring government agreements and regulated utilities) by " ++
+            "municipalities is exempt, unless others hold more than 10% of the votes, control it, or have rights that " ++
+            "would take it out; so are boards of trade, non-profit clubs and associations operated exclusively other " ++
+            "than for profit, labour and fraternal societies (but not their life insurance income), and research " ++
+            "corporations that carry on no business and spend 90% of their gross revenue on SR&ED."
+          lean := [``ExemptEntities.held, ``ExemptEntities.PublicCorp.outsideIncome,
+            ``ExemptEntities.PublicCorp.local, ``ExemptEntities.paragraphs,
+            ``ExemptEntities.PublicCorp.exemptUnder, ``ExemptEntities.incomeForTests,
+            ``ExemptEntities.researchGross, ``ExemptEntities.acquiredControl,
+            ``ExemptEntities.Organization.exempt, ``ExemptEntities.fraternalTaxable,
+            ``ExemptEntities.private_votes_block, ``ExemptEntities.profit_club, ``ExemptEntities.gross_le,
+            ``ExemptEntities.explain],
+          uses := ["R4", "R233", "R406"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

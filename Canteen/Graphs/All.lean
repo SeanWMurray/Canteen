@@ -392,6 +392,7 @@ import Canteen.ITA.S244.Procedure
 import Canteen.ITA.S127.FarmFuelCharge
 import Canteen.ITA.S127.AirQualityCredit
 import Canteen.ITA.S185.ShareholderLiability
+import Canteen.ITA.S149.ExemptEntities
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -899,6 +900,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S127.FarmFuelCharge, "127.42 farm fuel charge"),
    (`Canteen.ITA.S127.AirQualityCredit, "127.43 air quality credit"),
    (`Canteen.ITA.S185.ShareholderLiability, "185 shareholder liability"),
+   (`Canteen.ITA.S149.ExemptEntities, "149 exempt entities"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
