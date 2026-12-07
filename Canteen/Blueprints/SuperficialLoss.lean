@@ -342,6 +342,7 @@ import Canteen.ITA.S138.MultinationalInsurers
 import Canteen.ITA.S138.TransitionContinuity
 import Canteen.ITA.S131.FundSwitches
 import Canteen.ITA.S93_4.ForeignAccrualBusinessIncome
+import Canteen.ITA.S93_2.ForeignEntityShares
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4922,6 +4923,21 @@ def blueprint : Blueprint where
             ``ForeignAccrualBusinessIncome.dividendDeduction, ``ForeignAccrualBusinessIncome.timely,
             ``ForeignAccrualBusinessIncome.taxFreeSurplus, ``ForeignAccrualBusinessIncome.explain],
           uses := ["R173", "R342"] },
+        { id := "R344", kind := .law, title := "Non-share foreign corporations and specified unit trusts", citation := "ITA 93.2, 93.3"
+          statement := "Equity interests in a non-resident corporation without share capital are classes of 100 shares each, " ++
+            "held by value, and a contribution of affiliate shares or debt that increases a class's value is an " ++
+            "exchange for new shares unless elected out; and an Australian or Indian unit trust in which a Canadian " ++
+            "taxpayer's foreign affiliate and its non-arm's length persons hold at least 10% of a class is, for the " ++
+            "taxpayer's affiliate results, 233.4 and 212.3, a non-resident corporation with classes of 100 shares, " ++
+            "controlled by the Canadian taxpayer with the greatest equity percentage, with 94.2 switched off. Proven: " ++
+            "no holder is deemed to own more than the 100 shares of a class."
+          lean := [``ForeignEntityShares.deemedShares, ``ForeignEntityShares.classes,
+            ``ForeignEntityShares.deemed_le_100, ``ForeignEntityShares.equityInterest,
+            ``ForeignEntityShares.newSharesIssued, ``ForeignEntityShares.Trust.specified,
+            ``ForeignEntityShares.Situation.applies, ``ForeignEntityShares.controller,
+            ``ForeignEntityShares.deemedControlled, ``ForeignEntityShares.section94_2Applies,
+            ``ForeignEntityShares.purposes, ``ForeignEntityShares.explain],
+          uses := ["R173", "R343"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
