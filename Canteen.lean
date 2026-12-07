@@ -383,6 +383,7 @@ import Canteen.ITA.S67_7.DeniedOutlays
 import Canteen.ITA.S9.BusinessIncome
 import Canteen.ITA.S237_4.DisclosureFiling
 import Canteen.ITA.S237_1.TaxShelters
+import Canteen.ITA.S97.PartnershipTransfers
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -811,3 +812,4 @@ import Canteen.Tests.DeniedOutlays
 import Canteen.Tests.BusinessIncome
 import Canteen.Tests.DisclosureFiling
 import Canteen.Tests.TaxShelters
+import Canteen.Tests.PartnershipTransfers

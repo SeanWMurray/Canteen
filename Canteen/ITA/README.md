@@ -352,6 +352,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S9/BusinessIncome.lean`: 9 and 11: income and loss from a business or property, and a proprietor's fiscal periods, with 13(5.5), (12), (18.1) and 18(9.02)
 - `S237_4/DisclosureFiling.lean`: 237.3 to 237.5 (filing rules) and 245(5.3) to (8): who reports notifiable and reportable transactions and when, voluntary returns, and GAAR assessments of others
 - `S237_1/TaxShelters.lean`: 237.1: tax shelters: the definition, identification numbers, promoters' duties, investors' claims and penalties
+- `S97/PartnershipTransfers.lean`: 97(1), (3) to (5), 100(1.3) to (1.5) and 102: transfers without election, the bump denial, preserved capital cost, dilutions and Canadian partnerships
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

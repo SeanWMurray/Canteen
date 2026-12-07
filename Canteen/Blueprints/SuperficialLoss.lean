@@ -354,6 +354,7 @@ import Canteen.ITA.S67_7.DeniedOutlays
 import Canteen.ITA.S9.BusinessIncome
 import Canteen.ITA.S237_4.DisclosureFiling
 import Canteen.ITA.S237_1.TaxShelters
+import Canteen.ITA.S97.PartnershipTransfers
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5118,6 +5119,20 @@ def blueprint : Blueprint where
             ``TaxShelters.limitedRecourse_always, ``TaxShelters.flowThrough_never,
             ``TaxShelters.penalty_floor, ``TaxShelters.due_le, ``TaxShelters.explain],
           uses := ["R260", "R354"] },
+        { id := "R356", kind := .law, title := "Partnerships: transfers without election, the bump denial, preserved capital cost, dilutions and Canadian partnerships", citation := "ITA 97(1), (3)-(5), 100(1.3)-(1.5), 102"
+          statement := "A member's transfer to a partnership without election is at fair market value; the 97(2) election is " ++
+            "denied for bump-ineligible property dropped in after an acquisition of control ahead of an 88(1)(d) " ++
+            "partnership bump; depreciable property rolled in below its capital cost keeps that capital cost with the " ++
+            "difference deemed claimed; a sale of an interest to a non-resident is excepted from 100(1) where 90% of " ++
+            "the property is used in Canadian permanent establishments; a dilution to avoid 100(1) is a deemed gain " ++
+            "of the value lost; and a Canadian partnership has only resident members, member partnerships included."
+          lean := [``PartnershipTransfers.withoutElection, ``PartnershipTransfers.BumpSeries.blocks,
+            ``PartnershipTransfers.Depreciable.ucc, ``PartnershipTransfers.preserved,
+            ``PartnershipTransfers.peException, ``PartnershipTransfers.dilutionGain,
+            ``PartnershipTransfers.Member.resident, ``PartnershipTransfers.canadianPartnership,
+            ``PartnershipTransfers.preserved_ucc, ``PartnershipTransfers.no_dilution_gain,
+            ``PartnershipTransfers.explain],
+          uses := ["R102", "R103", "R355"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

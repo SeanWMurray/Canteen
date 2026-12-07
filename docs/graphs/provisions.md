@@ -369,8 +369,9 @@ flowchart BT
   v360["9 business income"]:::prov
   v361["237.4 disclosure filing"]:::prov
   v362["237.1 tax shelters"]:::prov
-  v363["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v364["50(2) bad personal-use debts"]:::prov
+  v363["97 partnership transfers"]:::prov
+  v364["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v365["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -508,13 +509,13 @@ flowchart BT
   v26 --> v346
   v256 --> v348
   v180 --> v350
-  v19 --> v363
-  v20 --> v363
-  v32 --> v363
-  v80 --> v363
-  v71 --> v363
-  v81 --> v363
-  v73 --> v363
-  v35 --> v363
+  v19 --> v364
+  v20 --> v364
+  v32 --> v364
+  v80 --> v364
+  v71 --> v364
+  v81 --> v364
+  v73 --> v364
+  v35 --> v364
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
