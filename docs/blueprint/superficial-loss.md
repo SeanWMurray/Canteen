@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 403 statements:** 384 proven, 16 encoded, 3 not formalized.
+**Status of the 404 statements:** 385 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -403,16 +403,17 @@ graph TD
   n390["R361 · Deposit insurance corporations and their members; demutualized life insurers"]:::proven
   n391["R362 · Part XII.2: a trust's designated income where it has designated beneficiaries"]:::proven
   n392["R363 · Amounts withheld: the deemed trust, receivers, refunds, interest and the $500 threshold"]:::proven
-  n393["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n394["R87 · The student loan interest credit"]:::proven
-  n395["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n396["R35 · An individual's year, to taxable income and tax"]:::proven
-  n397["R48 · The minimum tax"]:::proven
-  n398["R11 · The principal residence exemption"]:::proven
-  n399["R2 · Cost of the substituted property"]:::proven
-  n400["N1 · Inputs decided by other provisions"]:::notFormalized
-  n401["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n402["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n393["R364 · Withholding at source: payments covered, option bonuses, adjustments, overpayments, unknown owners and non-resident employers"]:::proven
+  n394["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n395["R87 · The student loan interest credit"]:::proven
+  n396["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n397["R35 · An individual's year, to taxable income and tax"]:::proven
+  n398["R48 · The minimum tax"]:::proven
+  n399["R11 · The principal residence exemption"]:::proven
+  n400["R2 · Cost of the substituted property"]:::proven
+  n401["N1 · Inputs decided by other provisions"]:::notFormalized
+  n402["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n403["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -959,59 +960,61 @@ graph TD
   n251 --> n392
   n387 --> n392
   n391 --> n392
-  n44 --> n393
-  n45 --> n393
-  n57 --> n393
-  n60 --> n393
-  n77 --> n393
-  n78 --> n393
-  n80 --> n393
-  n101 --> n393
-  n102 --> n393
-  n103 --> n393
-  n44 --> n396
-  n45 --> n396
-  n53 --> n396
-  n55 --> n396
-  n56 --> n396
-  n58 --> n396
-  n73 --> n396
-  n74 --> n396
-  n75 --> n396
-  n76 --> n396
-  n81 --> n396
-  n82 --> n396
-  n83 --> n396
-  n84 --> n396
-  n85 --> n396
-  n87 --> n396
-  n88 --> n396
-  n89 --> n396
-  n90 --> n396
-  n91 --> n396
-  n92 --> n396
-  n93 --> n396
-  n94 --> n396
-  n97 --> n396
-  n100 --> n396
-  n394 --> n396
-  n395 --> n396
+  n251 --> n393
+  n392 --> n393
+  n44 --> n394
+  n45 --> n394
+  n57 --> n394
+  n60 --> n394
+  n77 --> n394
+  n78 --> n394
+  n80 --> n394
+  n101 --> n394
+  n102 --> n394
+  n103 --> n394
+  n44 --> n397
+  n45 --> n397
+  n53 --> n397
+  n55 --> n397
+  n56 --> n397
+  n58 --> n397
+  n73 --> n397
+  n74 --> n397
+  n75 --> n397
+  n76 --> n397
+  n81 --> n397
+  n82 --> n397
+  n83 --> n397
+  n84 --> n397
+  n85 --> n397
+  n87 --> n397
+  n88 --> n397
+  n89 --> n397
+  n90 --> n397
+  n91 --> n397
+  n92 --> n397
+  n93 --> n397
+  n94 --> n397
+  n97 --> n397
+  n100 --> n397
+  n395 --> n397
   n396 --> n397
-  n44 --> n398
-  n50 --> n398
-  n11 --> n399
-  n1 --> n400
-  n5 --> n400
-  n6 --> n400
-  n8 --> n400
-  n37 --> n400
-  n399 --> n400
-  n38 --> n400
-  n30 --> n401
-  n32 --> n402
-  n34 --> n402
-  n39 --> n402
-  n42 --> n402
+  n397 --> n398
+  n44 --> n399
+  n50 --> n399
+  n11 --> n400
+  n1 --> n401
+  n5 --> n401
+  n6 --> n401
+  n8 --> n401
+  n37 --> n401
+  n400 --> n401
+  n38 --> n401
+  n30 --> n402
+  n32 --> n403
+  n34 --> n403
+  n39 --> n403
+  n42 --> n403
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1421,16 +1424,17 @@ graph TD
   n390["R361"]:::proven
   n391["R362"]:::proven
   n392["R363"]:::proven
-  n393["R70"]:::proven
-  n394["R87"]:::proven
-  n395["R94"]:::proven
-  n396["R35"]:::proven
-  n397["R48"]:::proven
-  n398["R11"]:::proven
-  n399["R2"]:::proven
-  n400["N1"]:::notFormalized
-  n401["N2"]:::notFormalized
-  n402["N4"]:::notFormalized
+  n393["R364"]:::proven
+  n394["R70"]:::proven
+  n395["R87"]:::proven
+  n396["R94"]:::proven
+  n397["R35"]:::proven
+  n398["R48"]:::proven
+  n399["R11"]:::proven
+  n400["R2"]:::proven
+  n401["N1"]:::notFormalized
+  n402["N2"]:::notFormalized
+  n403["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2057,68 +2061,70 @@ graph TD
   n251 -.-> n392
   n387 -.-> n392
   n391 -.-> n392
-  n44 --> n393
-  n57 --> n393
-  n45 --> n393
-  n101 --> n393
-  n102 --> n393
-  n103 --> n393
-  n78 --> n393
-  n77 --> n393
-  n80 --> n393
-  n60 -.-> n393
-  n93 --> n396
-  n55 --> n396
-  n94 --> n396
-  n81 --> n396
-  n91 --> n396
-  n84 --> n396
-  n58 --> n396
-  n87 --> n396
-  n97 --> n396
-  n395 --> n396
-  n44 --> n396
-  n73 --> n396
-  n56 --> n396
-  n100 --> n396
-  n92 --> n396
-  n85 --> n396
-  n53 --> n396
-  n45 --> n396
-  n89 --> n396
-  n90 --> n396
-  n394 --> n396
-  n82 --> n396
-  n74 --> n396
-  n83 --> n396
-  n76 --> n396
-  n75 --> n396
-  n88 -.-> n396
+  n251 -.-> n393
+  n392 -.-> n393
+  n44 --> n394
+  n57 --> n394
+  n45 --> n394
+  n101 --> n394
+  n102 --> n394
+  n103 --> n394
+  n78 --> n394
+  n77 --> n394
+  n80 --> n394
+  n60 -.-> n394
+  n93 --> n397
   n55 --> n397
-  n396 --> n397
+  n94 --> n397
   n81 --> n397
   n91 --> n397
   n84 --> n397
   n58 --> n397
   n87 --> n397
+  n97 --> n397
+  n396 --> n397
+  n44 --> n397
   n73 --> n397
-  n45 --> n397
+  n56 --> n397
   n100 --> n397
-  n44 -.-> n398
-  n50 -.-> n398
-  n11 -.-> n399
-  n1 -.-> n400
-  n5 -.-> n400
-  n6 -.-> n400
-  n8 -.-> n400
-  n37 -.-> n400
-  n399 -.-> n400
-  n38 -.-> n400
-  n30 -.-> n401
-  n32 -.-> n402
-  n34 -.-> n402
-  n39 -.-> n402
-  n42 -.-> n402
+  n92 --> n397
+  n85 --> n397
+  n53 --> n397
+  n45 --> n397
+  n89 --> n397
+  n90 --> n397
+  n395 --> n397
+  n82 --> n397
+  n74 --> n397
+  n83 --> n397
+  n76 --> n397
+  n75 --> n397
+  n88 -.-> n397
+  n55 --> n398
+  n397 --> n398
+  n81 --> n398
+  n91 --> n398
+  n84 --> n398
+  n58 --> n398
+  n87 --> n398
+  n73 --> n398
+  n45 --> n398
+  n100 --> n398
+  n44 -.-> n399
+  n50 -.-> n399
+  n11 -.-> n400
+  n1 -.-> n401
+  n5 -.-> n401
+  n6 -.-> n401
+  n8 -.-> n401
+  n37 -.-> n401
+  n400 -.-> n401
+  n38 -.-> n401
+  n30 -.-> n402
+  n32 -.-> n403
+  n34 -.-> n403
+  n39 -.-> n403
+  n42 -.-> n403
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5281,6 +5287,14 @@ A trust (other than a graduated rate estate, mutual fund trust, exempt, 108(1) e
 Amounts withheld are held in trust for the Crown and, if unremitted, an equal value of the payer's property is the Crown's with its proceeds paid ahead of secured creditors; receivers, trustees, secured creditors and similar persons causing payments are jointly liable; excess Part XIII tax is refunded on application within two years (less other Crown debts), and tax on a repaid shareholder loan up to the tax on an equal dividend; interest on unwithheld employee amounts runs from the 15th of the next month (to April 30 for residents); payers owe the whole unwithheld tax of non-residents; qualifying non-resident employers escape the penalty after reasonable inquiry; the late-remittance penalty applies only above $500 unless knowing; and each establishment is a separate person for repeated failures.
 
 **Lean:** [`Canteen.ITA.WithholdingTrust.distribute`](../../Canteen/ITA/S227/WithholdingTrust.lean#L42), [`Canteen.ITA.WithholdingTrust.Role.specified`](../../Canteen/ITA/S227/WithholdingTrust.lean#L57), [`Canteen.ITA.WithholdingTrust.jointlyLiable`](../../Canteen/ITA/S227/WithholdingTrust.lean#L61), [`Canteen.ITA.WithholdingTrust.excessRefund`](../../Canteen/ITA/S227/WithholdingTrust.lean#L66), [`Canteen.ITA.WithholdingTrust.loanRefund`](../../Canteen/ITA/S227/WithholdingTrust.lean#L71), [`Canteen.ITA.WithholdingTrust.claimAmount`](../../Canteen/ITA/S227/WithholdingTrust.lean#L78), [`Canteen.ITA.WithholdingTrust.interestDays`](../../Canteen/ITA/S227/WithholdingTrust.lean#L81), [`Canteen.ITA.WithholdingTrust.interest`](../../Canteen/ITA/S227/WithholdingTrust.lean#L86), [`Canteen.ITA.WithholdingTrust.taxLiability`](../../Canteen/ITA/S227/WithholdingTrust.lean#L89), [`Canteen.ITA.WithholdingTrust.penaltyApplies`](../../Canteen/ITA/S227/WithholdingTrust.lean#L93), [`Canteen.ITA.WithholdingTrust.penaltyBase`](../../Canteen/ITA/S227/WithholdingTrust.lean#L100), [`Canteen.ITA.WithholdingTrust.repeatFailure`](../../Canteen/ITA/S227/WithholdingTrust.lean#L104), [`Canteen.ITA.WithholdingTrust.dueDespiteAgreement`](../../Canteen/ITA/S227/WithholdingTrust.lean#L107), [`Canteen.ITA.WithholdingTrust.crown_first`](../../Canteen/ITA/S227/WithholdingTrust.lean#L110), [`Canteen.ITA.WithholdingTrust.distribute_sums`](../../Canteen/ITA/S227/WithholdingTrust.lean#L116), [`Canteen.ITA.WithholdingTrust.small_remittance`](../../Canteen/ITA/S227/WithholdingTrust.lean#L121), [`Canteen.ITA.WithholdingTrust.explain`](../../Canteen/ITA/S227/WithholdingTrust.lean#L124)
+
+### R364. Withholding at source: payments covered, option bonuses, adjustments, overpayments, unknown owners and non-resident employers
+
+**Status:** proven · **Citation:** ITA 153 · **Uses:** R222, R363
+
+Payers of remuneration, pensions, retiring allowances, fees for services and the other listed amounts withhold and remit the prescribed amount, except actor amounts, certified treaty-resident employers' pay to short-stay treaty-exempt employees and waived fees; stock option benefits are bonuses net of the 110(1)(d) deduction and deferred amounts; the Minister may reduce withholding for hardship and payees may elect more; withholding on an error overpayment is undone if elected within three years with the net repaid; and holders of income for unknown owners remit a third of dividends and half of interest and net proceeds within 60 days.
+
+**Lean:** [`Canteen.ITA.SourceWithholding.Facts.withholds`](../../Canteen/ITA/S153/SourceWithholding.lean#L54), [`Canteen.ITA.SourceWithholding.optionBonus`](../../Canteen/ITA/S153/SourceWithholding.lean#L63), [`Canteen.ITA.SourceWithholding.withheld`](../../Canteen/ITA/S153/SourceWithholding.lean#L69), [`Canteen.ITA.SourceWithholding.throughInstitution`](../../Canteen/ITA/S153/SourceWithholding.lean#L76), [`Canteen.ITA.SourceWithholding.overpaymentRepayable`](../../Canteen/ITA/S153/SourceWithholding.lean#L81), [`Canteen.ITA.SourceWithholding.unknownOwner`](../../Canteen/ITA/S153/SourceWithholding.lean#L88), [`Canteen.ITA.SourceWithholding.qualifyingEmployee`](../../Canteen/ITA/S153/SourceWithholding.lean#L95), [`Canteen.ITA.SourceWithholding.qualifyingEmployer`](../../Canteen/ITA/S153/SourceWithholding.lean#L99), [`Canteen.ITA.SourceWithholding.withheld_hardship_le`](../../Canteen/ITA/S153/SourceWithholding.lean#L106), [`Canteen.ITA.SourceWithholding.actor_not_withheld`](../../Canteen/ITA/S153/SourceWithholding.lean#L109), [`Canteen.ITA.SourceWithholding.qualifying_needs_cert`](../../Canteen/ITA/S153/SourceWithholding.lean#L111), [`Canteen.ITA.SourceWithholding.explain`](../../Canteen/ITA/S153/SourceWithholding.lean#L114)
 
 ### R70. A corporation's year, to taxable income and tax
 

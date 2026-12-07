@@ -360,6 +360,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S137_1/DepositInsurers.lean`: 137.1 and 141: deposit insurance corporations and their member institutions, and demutualized life insurers as public corporations
 - `S210_2/DesignatedBeneficiaries.lean`: 210, 210.2 and 210.3: Part XII.2 tax on a trust's designated income where it has designated beneficiaries
 - `S227/WithholdingTrust.lean`: 227(1) to (7.1), (8.1) to (8.6) and (9.1) to (16): the deemed trust for amounts withheld, receivers' liability, refunds, interest and the $500 threshold
+- `S153/SourceWithholding.lean`: 153: withholding at source, stock option bonuses, overpayments, unknown owners and qualifying non-resident employers
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

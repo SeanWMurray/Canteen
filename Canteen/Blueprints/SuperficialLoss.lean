@@ -362,6 +362,7 @@ import Canteen.ITA.S132_11.FundYearEnd
 import Canteen.ITA.S137_1.DepositInsurers
 import Canteen.ITA.S210_2.DesignatedBeneficiaries
 import Canteen.ITA.S227.WithholdingTrust
+import Canteen.ITA.S153.SourceWithholding
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5256,6 +5257,21 @@ def blueprint : Blueprint where
             ``WithholdingTrust.distribute_sums, ``WithholdingTrust.small_remittance,
             ``WithholdingTrust.explain],
           uses := ["R222", "R358", "R362"] },
+        { id := "R364", kind := .law, title := "Withholding at source: payments covered, option bonuses, adjustments, overpayments, unknown owners and non-resident employers", citation := "ITA 153"
+          statement := "Payers of remuneration, pensions, retiring allowances, fees for services and the other listed amounts " ++
+            "withhold and remit the prescribed amount, except actor amounts, certified treaty-resident employers' pay " ++
+            "to short-stay treaty-exempt employees and waived fees; stock option benefits are bonuses net of the " ++
+            "110(1)(d) deduction and deferred amounts; the Minister may reduce withholding for hardship and payees " ++
+            "may elect more; withholding on an error overpayment is undone if elected within three years with the net " ++
+            "repaid; and holders of income for unknown owners remit a third of dividends and half of interest and net " ++
+            "proceeds within 60 days."
+          lean := [``SourceWithholding.Facts.withholds, ``SourceWithholding.optionBonus,
+            ``SourceWithholding.withheld, ``SourceWithholding.throughInstitution,
+            ``SourceWithholding.overpaymentRepayable, ``SourceWithholding.unknownOwner,
+            ``SourceWithholding.qualifyingEmployee, ``SourceWithholding.qualifyingEmployer,
+            ``SourceWithholding.withheld_hardship_le, ``SourceWithholding.actor_not_withheld,
+            ``SourceWithholding.qualifying_needs_cert, ``SourceWithholding.explain],
+          uses := ["R222", "R363"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

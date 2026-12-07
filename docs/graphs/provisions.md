@@ -377,8 +377,9 @@ flowchart BT
   v368["137.1 deposit insurers"]:::prov
   v369["210.2 Part XII.2"]:::prov
   v370["227 withholding trust"]:::prov
-  v371["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v372["50(2) bad personal-use debts"]:::prov
+  v371["153 withholding"]:::prov
+  v372["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v373["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -516,13 +517,13 @@ flowchart BT
   v26 --> v346
   v256 --> v348
   v180 --> v350
-  v19 --> v371
-  v20 --> v371
-  v32 --> v371
-  v80 --> v371
-  v71 --> v371
-  v81 --> v371
-  v73 --> v371
-  v35 --> v371
+  v19 --> v372
+  v20 --> v372
+  v32 --> v372
+  v80 --> v372
+  v71 --> v372
+  v81 --> v372
+  v73 --> v372
+  v35 --> v372
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

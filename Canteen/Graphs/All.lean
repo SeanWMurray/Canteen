@@ -349,6 +349,7 @@ import Canteen.ITA.S132_11.FundYearEnd
 import Canteen.ITA.S137_1.DepositInsurers
 import Canteen.ITA.S210_2.DesignatedBeneficiaries
 import Canteen.ITA.S227.WithholdingTrust
+import Canteen.ITA.S153.SourceWithholding
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -813,6 +814,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S137_1.DepositInsurers, "137.1 deposit insurers"),
    (`Canteen.ITA.S210_2.DesignatedBeneficiaries, "210.2 Part XII.2"),
    (`Canteen.ITA.S227.WithholdingTrust, "227 withholding trust"),
+   (`Canteen.ITA.S153.SourceWithholding, "153 withholding"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
