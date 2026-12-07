@@ -374,6 +374,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S181_3/FinancialInstitutionCapital.lean`: 181.3, 181.2(5), (6): financial institutions' taxable capital and investment allowance rules
 - `S143/Congregations.lean`: 143: communal organizations
 - `S261/CurrencyTransitions.lean`: 261(10) to (22): functional currency debts, instalments, carrybacks, reorganizations and anti-avoidance
+- `S152/Reassessment.lean`: 152(3.1) to (6.3): normal and extended reassessment periods
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

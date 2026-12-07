@@ -376,6 +376,7 @@ import Canteen.ITA.S20_2.ForeignBankInterest
 import Canteen.ITA.S181_3.FinancialInstitutionCapital
 import Canteen.ITA.S143.Congregations
 import Canteen.ITA.S261.CurrencyTransitions
+import Canteen.ITA.S152.Reassessment
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5517,6 +5518,21 @@ def blueprint : Blueprint where
             ``CurrencyTransitions.same_regime, ``CurrencyTransitions.fluctuation_never_hurts,
             ``CurrencyTransitions.windup_adopts, ``CurrencyTransitions.explain],
           uses := ["R223", "R376"] },
+        { id := "R378", kind := .law, title := "Reassessment periods: the normal period, extended periods, waivers, carrybacks and consequential reassessments", citation := "ITA 152(3.1) to (6.3)"
+          statement := "A year may be reassessed within three years of the original assessment (four for mutual fund trusts and " ++
+            "corporations other than CCPCs), and after that only on a listed ground and only as to the matter it " ++
+            "concerns: at any time for misrepresentation or under a waiver (until six months after its revocation); " ++
+            "three more years for carrybacks, transactions with non-arm's length non-residents and foreign affiliates " ++
+            "and other listed matters; six for reduced carried-back losses, ten for 84.1(2.32) transfers; three or " ++
+            "four years after late tax shelter, disclosure or EIFEL returns; unreported real property dispositions " ++
+            "until three years after they are reported; a year after provincial reallocations; consequential years " ++
+            "until a year after appeals end; and carrybacks claimed in time must be reassessed."
+          lean := [``Reassessment.addYears, ``Reassessment.addMonths, ``Reassessment.fourYear,
+            ``Reassessment.normalEnd, ``Reassessment.Ground.deadline, ``Reassessment.allowed,
+            ``Reassessment.consequentialDeadline, ``Reassessment.partIVDeadline,
+            ``Reassessment.carrybackRequired, ``Reassessment.within_normal, ``Reassessment.unrelated_barred,
+            ``Reassessment.fraud_unlimited, ``Reassessment.explain],
+          uses := ["R354", "R377"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
