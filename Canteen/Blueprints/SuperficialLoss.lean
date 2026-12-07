@@ -347,6 +347,7 @@ import Canteen.ITA.S209.CarvedOutIncome
 import Canteen.ITA.S249.TaxationYear
 import Canteen.ITA.S79.SurrenderDefinitions
 import Canteen.ITA.S115_2.InvestmentServices
+import Canteen.ITA.S19.Advertising
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5001,6 +5002,23 @@ def blueprint : Blueprint where
             ``InvestmentServices.binding, ``InvestmentServices.no_provider,
             ``InvestmentServices.newCosts_length, ``InvestmentServices.explain],
           uses := ["R169", "R347"] },
+        { id := "R349", kind := .law, title := "Advertising in foreign newspapers, periodicals and broadcasters", citation := "ITA 19, 19.01, 19.1"
+          statement := "An outlay for newspaper advertising directed primarily to a market in Canada is deductible only in a " ++
+            "Canadian issue (set, printed, edited and published in Canada, or set or printed partly in the United " ++
+            "States) of a Canadian newspaper, one whose publishing right is held by citizens, 3/4-Canadian " ++
+            "partnerships, associations or corporations (looking through holding corporations by value and " ++
+            "partnerships by their least share of income), not held in trust for others nor controlled in fact by " ++
+            "others, with a 12-month grace on ceasing, or in a twice-yearly special Canada edition; periodical " ++
+            "advertising directed at Canada is fully deductible at 80% original editorial content and half deductible " ++
+            "below; and advertising directed to Canada on a foreign broadcaster is not deductible."
+          lean := [``Advertising.throughHolding, ``Advertising.throughPartnership,
+            ``Advertising.Capital.qualifies, ``Advertising.Holder.qualifies,
+            ``Advertising.Newspaper.qualifiesNow, ``Advertising.Newspaper.canadian,
+            ``Advertising.Issue.canadian, ``Advertising.Issue.usExcepted, ``Advertising.newspaperDeductible,
+            ``Advertising.periodicalDeductible, ``Advertising.Station.foreign,
+            ``Advertising.broadcastDeductible, ``Advertising.newspaper_le, ``Advertising.periodical_half,
+            ``Advertising.canadian_issue_excepted, ``Advertising.explain],
+          uses := ["R348"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

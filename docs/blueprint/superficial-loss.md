@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 388 statements:** 369 proven, 16 encoded, 3 not formalized.
+**Status of the 389 statements:** 370 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -388,16 +388,17 @@ graph TD
   n375["R346 · Taxation years and a ceasing partnership's fiscal period"]:::proven
   n376["R347 · Surrenders and seizures: definitions, foreign-currency debts and reserves"]:::proven
   n377["R348 · Non-resident businesses: investment services, resource cessation, actors and agreements"]:::proven
-  n378["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n379["R87 · The student loan interest credit"]:::proven
-  n380["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n381["R35 · An individual's year, to taxable income and tax"]:::proven
-  n382["R48 · The minimum tax"]:::proven
-  n383["R11 · The principal residence exemption"]:::proven
-  n384["R2 · Cost of the substituted property"]:::proven
-  n385["N1 · Inputs decided by other provisions"]:::notFormalized
-  n386["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n387["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n378["R349 · Advertising in foreign newspapers, periodicals and broadcasters"]:::proven
+  n379["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n380["R87 · The student loan interest credit"]:::proven
+  n381["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n382["R35 · An individual's year, to taxable income and tax"]:::proven
+  n383["R48 · The minimum tax"]:::proven
+  n384["R11 · The principal residence exemption"]:::proven
+  n385["R2 · Cost of the substituted property"]:::proven
+  n386["N1 · Inputs decided by other provisions"]:::notFormalized
+  n387["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n388["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -907,59 +908,60 @@ graph TD
   n375 --> n376
   n198 --> n377
   n376 --> n377
-  n44 --> n378
-  n45 --> n378
-  n57 --> n378
-  n60 --> n378
-  n77 --> n378
-  n78 --> n378
-  n80 --> n378
-  n101 --> n378
-  n102 --> n378
-  n103 --> n378
-  n44 --> n381
-  n45 --> n381
-  n53 --> n381
-  n55 --> n381
-  n56 --> n381
-  n58 --> n381
-  n73 --> n381
-  n74 --> n381
-  n75 --> n381
-  n76 --> n381
-  n81 --> n381
-  n82 --> n381
-  n83 --> n381
-  n84 --> n381
-  n85 --> n381
-  n87 --> n381
-  n88 --> n381
-  n89 --> n381
-  n90 --> n381
-  n91 --> n381
-  n92 --> n381
-  n93 --> n381
-  n94 --> n381
-  n97 --> n381
-  n100 --> n381
-  n379 --> n381
-  n380 --> n381
+  n377 --> n378
+  n44 --> n379
+  n45 --> n379
+  n57 --> n379
+  n60 --> n379
+  n77 --> n379
+  n78 --> n379
+  n80 --> n379
+  n101 --> n379
+  n102 --> n379
+  n103 --> n379
+  n44 --> n382
+  n45 --> n382
+  n53 --> n382
+  n55 --> n382
+  n56 --> n382
+  n58 --> n382
+  n73 --> n382
+  n74 --> n382
+  n75 --> n382
+  n76 --> n382
+  n81 --> n382
+  n82 --> n382
+  n83 --> n382
+  n84 --> n382
+  n85 --> n382
+  n87 --> n382
+  n88 --> n382
+  n89 --> n382
+  n90 --> n382
+  n91 --> n382
+  n92 --> n382
+  n93 --> n382
+  n94 --> n382
+  n97 --> n382
+  n100 --> n382
+  n380 --> n382
   n381 --> n382
-  n44 --> n383
-  n50 --> n383
-  n11 --> n384
-  n1 --> n385
-  n5 --> n385
-  n6 --> n385
-  n8 --> n385
-  n37 --> n385
-  n384 --> n385
-  n38 --> n385
-  n30 --> n386
-  n32 --> n387
-  n34 --> n387
-  n39 --> n387
-  n42 --> n387
+  n382 --> n383
+  n44 --> n384
+  n50 --> n384
+  n11 --> n385
+  n1 --> n386
+  n5 --> n386
+  n6 --> n386
+  n8 --> n386
+  n37 --> n386
+  n385 --> n386
+  n38 --> n386
+  n30 --> n387
+  n32 --> n388
+  n34 --> n388
+  n39 --> n388
+  n42 --> n388
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1354,16 +1356,17 @@ graph TD
   n375["R346"]:::proven
   n376["R347"]:::proven
   n377["R348"]:::proven
-  n378["R70"]:::proven
-  n379["R87"]:::proven
-  n380["R94"]:::proven
-  n381["R35"]:::proven
-  n382["R48"]:::proven
-  n383["R11"]:::proven
-  n384["R2"]:::proven
-  n385["N1"]:::notFormalized
-  n386["N2"]:::notFormalized
-  n387["N4"]:::notFormalized
+  n378["R349"]:::proven
+  n379["R70"]:::proven
+  n380["R87"]:::proven
+  n381["R94"]:::proven
+  n382["R35"]:::proven
+  n383["R48"]:::proven
+  n384["R11"]:::proven
+  n385["R2"]:::proven
+  n386["N1"]:::notFormalized
+  n387["N2"]:::notFormalized
+  n388["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1953,68 +1956,69 @@ graph TD
   n375 -.-> n376
   n198 -.-> n377
   n376 -.-> n377
-  n44 --> n378
-  n57 --> n378
-  n45 --> n378
-  n101 --> n378
-  n102 --> n378
-  n103 --> n378
-  n78 --> n378
-  n77 --> n378
-  n80 --> n378
-  n60 -.-> n378
-  n93 --> n381
-  n55 --> n381
-  n94 --> n381
-  n81 --> n381
-  n91 --> n381
-  n84 --> n381
-  n58 --> n381
-  n87 --> n381
-  n97 --> n381
-  n380 --> n381
-  n44 --> n381
-  n73 --> n381
-  n56 --> n381
-  n100 --> n381
-  n92 --> n381
-  n85 --> n381
-  n53 --> n381
-  n45 --> n381
-  n89 --> n381
-  n90 --> n381
-  n379 --> n381
-  n82 --> n381
-  n74 --> n381
-  n83 --> n381
-  n76 --> n381
-  n75 --> n381
-  n88 -.-> n381
+  n377 -.-> n378
+  n44 --> n379
+  n57 --> n379
+  n45 --> n379
+  n101 --> n379
+  n102 --> n379
+  n103 --> n379
+  n78 --> n379
+  n77 --> n379
+  n80 --> n379
+  n60 -.-> n379
+  n93 --> n382
   n55 --> n382
-  n381 --> n382
+  n94 --> n382
   n81 --> n382
   n91 --> n382
   n84 --> n382
   n58 --> n382
   n87 --> n382
+  n97 --> n382
+  n381 --> n382
+  n44 --> n382
   n73 --> n382
-  n45 --> n382
+  n56 --> n382
   n100 --> n382
-  n44 -.-> n383
-  n50 -.-> n383
-  n11 -.-> n384
-  n1 -.-> n385
-  n5 -.-> n385
-  n6 -.-> n385
-  n8 -.-> n385
-  n37 -.-> n385
-  n384 -.-> n385
-  n38 -.-> n385
-  n30 -.-> n386
-  n32 -.-> n387
-  n34 -.-> n387
-  n39 -.-> n387
-  n42 -.-> n387
+  n92 --> n382
+  n85 --> n382
+  n53 --> n382
+  n45 --> n382
+  n89 --> n382
+  n90 --> n382
+  n380 --> n382
+  n82 --> n382
+  n74 --> n382
+  n83 --> n382
+  n76 --> n382
+  n75 --> n382
+  n88 -.-> n382
+  n55 --> n383
+  n382 --> n383
+  n81 --> n383
+  n91 --> n383
+  n84 --> n383
+  n58 --> n383
+  n87 --> n383
+  n73 --> n383
+  n45 --> n383
+  n100 --> n383
+  n44 -.-> n384
+  n50 -.-> n384
+  n11 -.-> n385
+  n1 -.-> n386
+  n5 -.-> n386
+  n6 -.-> n386
+  n8 -.-> n386
+  n37 -.-> n386
+  n385 -.-> n386
+  n38 -.-> n386
+  n30 -.-> n387
+  n32 -.-> n388
+  n34 -.-> n388
+  n39 -.-> n388
+  n42 -.-> n388
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5057,6 +5061,14 @@ Creditors include mortgagees and conditional sellers, property excludes money an
 A non-resident fund or investor does not carry on business in Canada merely because a Canadian service provider manages, trades, administers or markets qualified investments for it, if an individual is unaffiliated, a fund has not courted Canadian investors or filed a prospectus and (after a year) is no more than 25% owned by the provider's affiliates, or a partnership is new, mostly unaffiliated or its member unaffiliated; a non-resident actor's Part XIII amounts stay out of taxable income earned in Canada without a 216.1 election, the loan-out corporation's later payment being neither deductible nor taxable; a non-resident leaving its Canadian resource businesses has a year-end and a deemed disposition of its resource property at value; and competent-authority agreements bind.
 
 **Lean:** [`Canteen.ITA.InvestmentServices.Investment.qualified`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L50), [`Canteen.ITA.InvestmentServices.Service.designated`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L59), [`Canteen.ITA.InvestmentServices.designatedEntity`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L77), [`Canteen.ITA.InvestmentServices.safeHarbour`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L80), [`Canteen.ITA.InvestmentServices.armsLengthFor247`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L89), [`Canteen.ITA.InvestmentServices.actorIncluded`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L94), [`Canteen.ITA.InvestmentServices.actorPayment`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L97), [`Canteen.ITA.InvestmentServices.Cessation.applies`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L114), [`Canteen.ITA.InvestmentServices.Cessation.gains`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L116), [`Canteen.ITA.InvestmentServices.Cessation.newCosts`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L118), [`Canteen.ITA.InvestmentServices.binding`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L123), [`Canteen.ITA.InvestmentServices.no_provider`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L126), [`Canteen.ITA.InvestmentServices.newCosts_length`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L129), [`Canteen.ITA.InvestmentServices.explain`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L132)
+
+### R349. Advertising in foreign newspapers, periodicals and broadcasters
+
+**Status:** proven · **Citation:** ITA 19, 19.01, 19.1 · **Uses:** R348
+
+An outlay for newspaper advertising directed primarily to a market in Canada is deductible only in a Canadian issue (set, printed, edited and published in Canada, or set or printed partly in the United States) of a Canadian newspaper, one whose publishing right is held by citizens, 3/4-Canadian partnerships, associations or corporations (looking through holding corporations by value and partnerships by their least share of income), not held in trust for others nor controlled in fact by others, with a 12-month grace on ceasing, or in a twice-yearly special Canada edition; periodical advertising directed at Canada is fully deductible at 80% original editorial content and half deductible below; and advertising directed to Canada on a foreign broadcaster is not deductible.
+
+**Lean:** [`Canteen.ITA.Advertising.throughHolding`](../../Canteen/ITA/S19/Advertising.lean#L40), [`Canteen.ITA.Advertising.throughPartnership`](../../Canteen/ITA/S19/Advertising.lean#L45), [`Canteen.ITA.Advertising.Capital.qualifies`](../../Canteen/ITA/S19/Advertising.lean#L78), [`Canteen.ITA.Advertising.Holder.qualifies`](../../Canteen/ITA/S19/Advertising.lean#L83), [`Canteen.ITA.Advertising.Newspaper.qualifiesNow`](../../Canteen/ITA/S19/Advertising.lean#L102), [`Canteen.ITA.Advertising.Newspaper.canadian`](../../Canteen/ITA/S19/Advertising.lean#L106), [`Canteen.ITA.Advertising.Issue.canadian`](../../Canteen/ITA/S19/Advertising.lean#L126), [`Canteen.ITA.Advertising.Issue.usExcepted`](../../Canteen/ITA/S19/Advertising.lean#L134), [`Canteen.ITA.Advertising.newspaperDeductible`](../../Canteen/ITA/S19/Advertising.lean#L138), [`Canteen.ITA.Advertising.periodicalDeductible`](../../Canteen/ITA/S19/Advertising.lean#L147), [`Canteen.ITA.Advertising.Station.foreign`](../../Canteen/ITA/S19/Advertising.lean#L161), [`Canteen.ITA.Advertising.broadcastDeductible`](../../Canteen/ITA/S19/Advertising.lean#L167), [`Canteen.ITA.Advertising.newspaper_le`](../../Canteen/ITA/S19/Advertising.lean#L175), [`Canteen.ITA.Advertising.periodical_half`](../../Canteen/ITA/S19/Advertising.lean#L185), [`Canteen.ITA.Advertising.canadian_issue_excepted`](../../Canteen/ITA/S19/Advertising.lean#L194), [`Canteen.ITA.Advertising.explain`](../../Canteen/ITA/S19/Advertising.lean#L199)
 
 ### R70. A corporation's year, to taxable income and tax
 

@@ -362,8 +362,9 @@ flowchart BT
   v353["249(1) taxation years"]:::prov
   v354["79(1) surrender definitions"]:::prov
   v355["115.2 investment services"]:::prov
-  v356["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v357["50(2) bad personal-use debts"]:::prov
+  v356["19 foreign advertising"]:::prov
+  v357["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v358["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -501,13 +502,13 @@ flowchart BT
   v26 --> v346
   v256 --> v348
   v180 --> v350
-  v19 --> v356
-  v20 --> v356
-  v32 --> v356
-  v80 --> v356
-  v71 --> v356
-  v81 --> v356
-  v73 --> v356
-  v35 --> v356
+  v19 --> v357
+  v20 --> v357
+  v32 --> v357
+  v80 --> v357
+  v71 --> v357
+  v81 --> v357
+  v73 --> v357
+  v35 --> v357
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
