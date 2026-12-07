@@ -350,6 +350,7 @@ import Canteen.ITA.S115_2.InvestmentServices
 import Canteen.ITA.S19.Advertising
 import Canteen.ITA.S80_1.ExpropriationAssets
 import Canteen.ITA.S76.PaymentInKind
+import Canteen.ITA.S67_7.DeniedOutlays
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5055,6 +5056,19 @@ def blueprint : Blueprint where
             ``PaymentInKind.fx_one_sided, ``PaymentInKind.enter_measured, ``PaymentInKind.ticket_next,
             ``PaymentInKind.explain],
           uses := ["R167", "R225", "R350"] },
+        { id := "R352", kind := .law, title := "Outlays denied: bribes and non-compliant short-term rentals", citation := "ITA 67.5, 67.7"
+          statement := "No deduction is allowed for an outlay made to commit (or conspire to commit) foreign bribery or a listed " ++
+            "Criminal Code corruption offence, and any year may be reassessed for it; and the expenses of a " ++
+            "residential property rented or offered for under 90 consecutive days are denied in the proportion of its " ++
+            "short-term rental days on which the province or municipality prohibited it or it lacked a required " ++
+            "registration, licence or permit."
+          lean := [``DeniedOutlays.Offence.listed, ``DeniedOutlays.bribeDeductible,
+            ``DeniedOutlays.reassessable, ``DeniedOutlays.LocalRule.compliant,
+            ``DeniedOutlays.Day.nonCompliant, ``DeniedOutlays.shortTerm, ``DeniedOutlays.shortTermDays,
+            ``DeniedOutlays.nonCompliantDays, ``DeniedOutlays.nonCompliantAmount,
+            ``DeniedOutlays.rentalDeductible, ``DeniedOutlays.nonCompliant_days_le,
+            ``DeniedOutlays.nonCompliant_le, ``DeniedOutlays.compliant_all, ``DeniedOutlays.explain],
+          uses := ["R210", "R351"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

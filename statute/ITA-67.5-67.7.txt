@@ -1,0 +1,13 @@
+Income Tax Act, sections 67.5 and 67.7
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+67.5(1) In computing income, no deduction shall be made in respect of an outlay made or expense incurred for the purpose of doing anything that is an offence under section 3 of the Corruption of Foreign Public Officials Act or under any of sections 119 to 121, 123 to 125, 393 and 426 of the Criminal Code, or an offence under section 465 of the Criminal Code as it relates to an offence described in any of those sections.
+
+67.5(2) Notwithstanding subsections 152(4) to (5), the Minister may make such assessments, reassessments and additional assessments of tax, interest and penalties and such determinations and redeterminations as are necessary to give effect to subsection (1) for any taxation year.
+
+67.7(1) The following definitions apply in this section.non-compliant amount, for a taxation year, means the amount determined by the formulaA × B ÷ CwhereAis the total of all amounts that would, if subsection (2) did not apply, be deductible in computing income in the taxation year in respect of the use of a residential property as a short-term rental in the taxation year;Bis the number of days in the taxation year that the residential property was a non-compliant short-term rental; andCis the number of days in the taxation year that the residential property was a short-term rental. (montant non conforme)non-compliant short-term rental means, at any time, a short-term rental that is located in a province or municipality that, at that time,(a)does not permit the operation of the short-term rental at the location of the short-term rental; or(b)requires registration, a licence or a permit to operate the short-term rental, and the short-term rental does not comply with all applicable registration, licensing and permit requirements. (location à court terme non conforme)residential property means all or any part of a house, apartment, condominium unit, cottage, mobile home, trailer, houseboat or other property, located in Canada, the use of which is permitted for residential purposes under applicable law. (bien résidentiel)short-term rental means a residential property that is rented or offered for rent for a period of less than 90 consecutive days. (location à court terme)
+
+67.7(2) Notwithstanding any other provision of this Act, no amount is deductible in computing income in respect of a short-term rental for a taxation year, to the extent the amount is a non-compliant amount for the taxation year.

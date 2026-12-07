@@ -417,6 +417,7 @@ Canteen/
     S19/Advertising.lean          19, 19.01, 19.1: advertising in foreign media
     S80_1/ExpropriationAssets.lean80.1: expropriation assets
     S76/PaymentInKind.lean        76, 76.1: payment in kind and debts moved
+    S67_7/DeniedOutlays.lean      67.5, 67.7: bribes and non-compliant short-term rentals
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

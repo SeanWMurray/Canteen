@@ -379,6 +379,7 @@ import Canteen.ITA.S115_2.InvestmentServices
 import Canteen.ITA.S19.Advertising
 import Canteen.ITA.S80_1.ExpropriationAssets
 import Canteen.ITA.S76.PaymentInKind
+import Canteen.ITA.S67_7.DeniedOutlays
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -803,3 +804,4 @@ import Canteen.Tests.InvestmentServices
 import Canteen.Tests.Advertising
 import Canteen.Tests.ExpropriationAssets
 import Canteen.Tests.PaymentInKind
+import Canteen.Tests.DeniedOutlays

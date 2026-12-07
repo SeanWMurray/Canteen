@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 391 statements:** 372 proven, 16 encoded, 3 not formalized.
+**Status of the 392 statements:** 373 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -391,16 +391,17 @@ graph TD
   n378["R349 · Advertising in foreign newspapers, periodicals and broadcasters"]:::proven
   n379["R350 · Expropriation assets received for a business or affiliate taken abroad"]:::proven
   n380["R351 · Securities taken for an income debt, grain tickets, and debts moved into or out of a Canadian business"]:::proven
-  n381["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n382["R87 · The student loan interest credit"]:::proven
-  n383["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n384["R35 · An individual's year, to taxable income and tax"]:::proven
-  n385["R48 · The minimum tax"]:::proven
-  n386["R11 · The principal residence exemption"]:::proven
-  n387["R2 · Cost of the substituted property"]:::proven
-  n388["N1 · Inputs decided by other provisions"]:::notFormalized
-  n389["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n390["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n381["R352 · Outlays denied: bribes and non-compliant short-term rentals"]:::proven
+  n382["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n383["R87 · The student loan interest credit"]:::proven
+  n384["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n385["R35 · An individual's year, to taxable income and tax"]:::proven
+  n386["R48 · The minimum tax"]:::proven
+  n387["R11 · The principal residence exemption"]:::proven
+  n388["R2 · Cost of the substituted property"]:::proven
+  n389["N1 · Inputs decided by other provisions"]:::notFormalized
+  n390["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n391["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -917,59 +918,61 @@ graph TD
   n196 --> n380
   n254 --> n380
   n379 --> n380
-  n44 --> n381
-  n45 --> n381
-  n57 --> n381
-  n60 --> n381
-  n77 --> n381
-  n78 --> n381
-  n80 --> n381
-  n101 --> n381
-  n102 --> n381
-  n103 --> n381
-  n44 --> n384
-  n45 --> n384
-  n53 --> n384
-  n55 --> n384
-  n56 --> n384
-  n58 --> n384
-  n73 --> n384
-  n74 --> n384
-  n75 --> n384
-  n76 --> n384
-  n81 --> n384
-  n82 --> n384
-  n83 --> n384
-  n84 --> n384
-  n85 --> n384
-  n87 --> n384
-  n88 --> n384
-  n89 --> n384
-  n90 --> n384
-  n91 --> n384
-  n92 --> n384
-  n93 --> n384
-  n94 --> n384
-  n97 --> n384
-  n100 --> n384
-  n382 --> n384
-  n383 --> n384
+  n239 --> n381
+  n380 --> n381
+  n44 --> n382
+  n45 --> n382
+  n57 --> n382
+  n60 --> n382
+  n77 --> n382
+  n78 --> n382
+  n80 --> n382
+  n101 --> n382
+  n102 --> n382
+  n103 --> n382
+  n44 --> n385
+  n45 --> n385
+  n53 --> n385
+  n55 --> n385
+  n56 --> n385
+  n58 --> n385
+  n73 --> n385
+  n74 --> n385
+  n75 --> n385
+  n76 --> n385
+  n81 --> n385
+  n82 --> n385
+  n83 --> n385
+  n84 --> n385
+  n85 --> n385
+  n87 --> n385
+  n88 --> n385
+  n89 --> n385
+  n90 --> n385
+  n91 --> n385
+  n92 --> n385
+  n93 --> n385
+  n94 --> n385
+  n97 --> n385
+  n100 --> n385
+  n383 --> n385
   n384 --> n385
-  n44 --> n386
-  n50 --> n386
-  n11 --> n387
-  n1 --> n388
-  n5 --> n388
-  n6 --> n388
-  n8 --> n388
-  n37 --> n388
-  n387 --> n388
-  n38 --> n388
-  n30 --> n389
-  n32 --> n390
-  n34 --> n390
-  n39 --> n390
-  n42 --> n390
+  n385 --> n386
+  n44 --> n387
+  n50 --> n387
+  n11 --> n388
+  n1 --> n389
+  n5 --> n389
+  n6 --> n389
+  n8 --> n389
+  n37 --> n389
+  n388 --> n389
+  n38 --> n389
+  n30 --> n390
+  n32 --> n391
+  n34 --> n391
+  n39 --> n391
+  n42 --> n391
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1367,16 +1370,17 @@ graph TD
   n378["R349"]:::proven
   n379["R350"]:::proven
   n380["R351"]:::proven
-  n381["R70"]:::proven
-  n382["R87"]:::proven
-  n383["R94"]:::proven
-  n384["R35"]:::proven
-  n385["R48"]:::proven
-  n386["R11"]:::proven
-  n387["R2"]:::proven
-  n388["N1"]:::notFormalized
-  n389["N2"]:::notFormalized
-  n390["N4"]:::notFormalized
+  n381["R352"]:::proven
+  n382["R70"]:::proven
+  n383["R87"]:::proven
+  n384["R94"]:::proven
+  n385["R35"]:::proven
+  n386["R48"]:::proven
+  n387["R11"]:::proven
+  n388["R2"]:::proven
+  n389["N1"]:::notFormalized
+  n390["N2"]:::notFormalized
+  n391["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1973,68 +1977,70 @@ graph TD
   n196 -.-> n380
   n254 -.-> n380
   n379 -.-> n380
-  n44 --> n381
-  n57 --> n381
-  n45 --> n381
-  n101 --> n381
-  n102 --> n381
-  n103 --> n381
-  n78 --> n381
-  n77 --> n381
-  n80 --> n381
-  n60 -.-> n381
-  n93 --> n384
-  n55 --> n384
-  n94 --> n384
-  n81 --> n384
-  n91 --> n384
-  n84 --> n384
-  n58 --> n384
-  n87 --> n384
-  n97 --> n384
-  n383 --> n384
-  n44 --> n384
-  n73 --> n384
-  n56 --> n384
-  n100 --> n384
-  n92 --> n384
-  n85 --> n384
-  n53 --> n384
-  n45 --> n384
-  n89 --> n384
-  n90 --> n384
-  n382 --> n384
-  n82 --> n384
-  n74 --> n384
-  n83 --> n384
-  n76 --> n384
-  n75 --> n384
-  n88 -.-> n384
+  n239 -.-> n381
+  n380 -.-> n381
+  n44 --> n382
+  n57 --> n382
+  n45 --> n382
+  n101 --> n382
+  n102 --> n382
+  n103 --> n382
+  n78 --> n382
+  n77 --> n382
+  n80 --> n382
+  n60 -.-> n382
+  n93 --> n385
   n55 --> n385
-  n384 --> n385
+  n94 --> n385
   n81 --> n385
   n91 --> n385
   n84 --> n385
   n58 --> n385
   n87 --> n385
+  n97 --> n385
+  n384 --> n385
+  n44 --> n385
   n73 --> n385
-  n45 --> n385
+  n56 --> n385
   n100 --> n385
-  n44 -.-> n386
-  n50 -.-> n386
-  n11 -.-> n387
-  n1 -.-> n388
-  n5 -.-> n388
-  n6 -.-> n388
-  n8 -.-> n388
-  n37 -.-> n388
-  n387 -.-> n388
-  n38 -.-> n388
-  n30 -.-> n389
-  n32 -.-> n390
-  n34 -.-> n390
-  n39 -.-> n390
-  n42 -.-> n390
+  n92 --> n385
+  n85 --> n385
+  n53 --> n385
+  n45 --> n385
+  n89 --> n385
+  n90 --> n385
+  n383 --> n385
+  n82 --> n385
+  n74 --> n385
+  n83 --> n385
+  n76 --> n385
+  n75 --> n385
+  n88 -.-> n385
+  n55 --> n386
+  n385 --> n386
+  n81 --> n386
+  n91 --> n386
+  n84 --> n386
+  n58 --> n386
+  n87 --> n386
+  n73 --> n386
+  n45 --> n386
+  n100 --> n386
+  n44 -.-> n387
+  n50 -.-> n387
+  n11 -.-> n388
+  n1 -.-> n389
+  n5 -.-> n389
+  n6 -.-> n389
+  n8 -.-> n389
+  n37 -.-> n389
+  n388 -.-> n389
+  n38 -.-> n389
+  n30 -.-> n390
+  n32 -.-> n391
+  n34 -.-> n391
+  n39 -.-> n391
+  n42 -.-> n391
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5101,6 +5107,14 @@ Foreign government bonds received for a foreign business or affiliate expropriat
 A security or evidence of indebtedness taken in satisfaction of a payable debt that would be income is income at its value when received (or when the debt becomes payable, if received earlier and not payable before then); a cash purchase ticket for Canadian grain delivered to an elevator and payable without interest after the year-end is income in the next year; and a non-resident's foreign-currency debt leaving its Canadian business is deemed settled at its principal then, one entering it being measured from its Canadian dollar amount then.
 
 **Lean:** [`Canteen.ITA.PaymentInKind.included`](../../Canteen/ITA/S76/PaymentInKind.lean#L30), [`Canteen.ITA.PaymentInKind.receivedOn`](../../Canteen/ITA/S76/PaymentInKind.lean#L34), [`Canteen.ITA.PaymentInKind.Grain.listed`](../../Canteen/ITA/S76/PaymentInKind.lean#L44), [`Canteen.ITA.PaymentInKind.Ticket.deferred`](../../Canteen/ITA/S76/PaymentInKind.lean#L57), [`Canteen.ITA.PaymentInKind.Ticket.yearIncluded`](../../Canteen/ITA/S76/PaymentInKind.lean#L60), [`Canteen.ITA.PaymentInKind.fx`](../../Canteen/ITA/S76/PaymentInKind.lean#L65), [`Canteen.ITA.PaymentInKind.Debt.leave`](../../Canteen/ITA/S76/PaymentInKind.lean#L77), [`Canteen.ITA.PaymentInKind.Debt.enter`](../../Canteen/ITA/S76/PaymentInKind.lean#L82), [`Canteen.ITA.PaymentInKind.Debt.repay`](../../Canteen/ITA/S76/PaymentInKind.lean#L86), [`Canteen.ITA.PaymentInKind.fx_one_sided`](../../Canteen/ITA/S76/PaymentInKind.lean#L92), [`Canteen.ITA.PaymentInKind.enter_measured`](../../Canteen/ITA/S76/PaymentInKind.lean#L95), [`Canteen.ITA.PaymentInKind.ticket_next`](../../Canteen/ITA/S76/PaymentInKind.lean#L98), [`Canteen.ITA.PaymentInKind.explain`](../../Canteen/ITA/S76/PaymentInKind.lean#L101)
+
+### R352. Outlays denied: bribes and non-compliant short-term rentals
+
+**Status:** proven · **Citation:** ITA 67.5, 67.7 · **Uses:** R210, R351
+
+No deduction is allowed for an outlay made to commit (or conspire to commit) foreign bribery or a listed Criminal Code corruption offence, and any year may be reassessed for it; and the expenses of a residential property rented or offered for under 90 consecutive days are denied in the proportion of its short-term rental days on which the province or municipality prohibited it or it lacked a required registration, licence or permit.
+
+**Lean:** [`Canteen.ITA.DeniedOutlays.Offence.listed`](../../Canteen/ITA/S67_7/DeniedOutlays.lean#L39), [`Canteen.ITA.DeniedOutlays.bribeDeductible`](../../Canteen/ITA/S67_7/DeniedOutlays.lean#L43), [`Canteen.ITA.DeniedOutlays.reassessable`](../../Canteen/ITA/S67_7/DeniedOutlays.lean#L49), [`Canteen.ITA.DeniedOutlays.LocalRule.compliant`](../../Canteen/ITA/S67_7/DeniedOutlays.lean#L70), [`Canteen.ITA.DeniedOutlays.Day.nonCompliant`](../../Canteen/ITA/S67_7/DeniedOutlays.lean#L75), [`Canteen.ITA.DeniedOutlays.shortTerm`](../../Canteen/ITA/S67_7/DeniedOutlays.lean#L78), [`Canteen.ITA.DeniedOutlays.shortTermDays`](../../Canteen/ITA/S67_7/DeniedOutlays.lean#L84), [`Canteen.ITA.DeniedOutlays.nonCompliantDays`](../../Canteen/ITA/S67_7/DeniedOutlays.lean#L87), [`Canteen.ITA.DeniedOutlays.nonCompliantAmount`](../../Canteen/ITA/S67_7/DeniedOutlays.lean#L90), [`Canteen.ITA.DeniedOutlays.rentalDeductible`](../../Canteen/ITA/S67_7/DeniedOutlays.lean#L95), [`Canteen.ITA.DeniedOutlays.nonCompliant_days_le`](../../Canteen/ITA/S67_7/DeniedOutlays.lean#L101), [`Canteen.ITA.DeniedOutlays.nonCompliant_le`](../../Canteen/ITA/S67_7/DeniedOutlays.lean#L109), [`Canteen.ITA.DeniedOutlays.compliant_all`](../../Canteen/ITA/S67_7/DeniedOutlays.lean#L116), [`Canteen.ITA.DeniedOutlays.explain`](../../Canteen/ITA/S67_7/DeniedOutlays.lean#L119)
 
 ### R70. A corporation's year, to taxable income and tax
 
