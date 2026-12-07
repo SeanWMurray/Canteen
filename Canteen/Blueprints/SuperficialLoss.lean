@@ -339,6 +339,7 @@ import Canteen.ITA.S211_6.EnvironmentalTrust
 import Canteen.ITA.S27_1.EmissionsAllowances
 import Canteen.ITA.S138.InsuranceTransfers
 import Canteen.ITA.S138.MultinationalInsurers
+import Canteen.ITA.S138.TransitionContinuity
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4870,6 +4871,22 @@ def blueprint : Blueprint where
             ``MultinationalInsurers.premiumReserveAllowed, ``MultinationalInsurers.foreignTaxRelief,
             ``MultinationalInsurers.interest_le, ``MultinationalInsurers.explain],
           uses := ["R252", "R339"] },
+        { id := "R341", kind := .law, title := "The IFRS 17 transition: signs, reporting, excluded policies and continuity", citation := "ITA 138(12.1)-(12.3), (17.1), (20)-(25)"
+          statement := "Insurance contract balances are signed by how they are reported (reversed for reinsurance held); " ++
+            "reported amounts come from IFRS statements, the accepted or a consistent non-consolidated balance sheet, " ++
+            "or are nil; the IFRS reserve transition amount is computed without excluded policies, net of acquisition " ++
+            "costs 18(9.02) denied; a parent on a wind-up, a new corporation on an amalgamation and a related " ++
+            "transferee of an insurance business continue the five-year reversal; and otherwise a discontinued " ++
+            "business takes the unreversed balance into its last year, an insurer ceasing to exist being treated as " ++
+            "ceasing the business at the latest just before its last year-end. Proven: the insurer's and successor's " ++
+            "reversals together are exactly the original schedule, and discontinuance completes the reversal."
+          lean := [``TransitionContinuity.signed, ``TransitionContinuity.source,
+            ``TransitionContinuity.ifrsTransition, ``TransitionContinuity.continued,
+            ``TransitionContinuity.continued_whole, ``TransitionContinuity.transferApplies,
+            ``TransitionContinuity.transferred, ``TransitionContinuity.discontinue,
+            ``TransitionContinuity.discontinue_completes, ``TransitionContinuity.ceasedAt,
+            ``TransitionContinuity.explain],
+          uses := ["R249", "R339", "R340"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

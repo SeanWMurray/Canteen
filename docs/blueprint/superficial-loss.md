@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 380 statements:** 361 proven, 16 encoded, 3 not formalized.
+**Status of the 381 statements:** 362 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -380,16 +380,17 @@ graph TD
   n367["R338 · Emissions allowances and emissions obligations"]:::proven
   n368["R339 · Insurers' property and business transfers"]:::proven
   n369["R340 · Insurers carrying on business in and outside Canada"]:::proven
-  n370["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n371["R87 · The student loan interest credit"]:::proven
-  n372["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n373["R35 · An individual's year, to taxable income and tax"]:::proven
-  n374["R48 · The minimum tax"]:::proven
-  n375["R11 · The principal residence exemption"]:::proven
-  n376["R2 · Cost of the substituted property"]:::proven
-  n377["N1 · Inputs decided by other provisions"]:::notFormalized
-  n378["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n379["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n370["R341 · The IFRS 17 transition: signs, reporting, excluded policies and continuity"]:::proven
+  n371["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n372["R87 · The student loan interest credit"]:::proven
+  n373["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n374["R35 · An individual's year, to taxable income and tax"]:::proven
+  n375["R48 · The minimum tax"]:::proven
+  n376["R11 · The principal residence exemption"]:::proven
+  n377["R2 · Cost of the substituted property"]:::proven
+  n378["N1 · Inputs decided by other provisions"]:::notFormalized
+  n379["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n380["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -882,59 +883,62 @@ graph TD
   n367 --> n368
   n281 --> n369
   n368 --> n369
-  n44 --> n370
-  n45 --> n370
-  n57 --> n370
-  n60 --> n370
-  n77 --> n370
-  n78 --> n370
-  n80 --> n370
-  n101 --> n370
-  n102 --> n370
-  n103 --> n370
-  n44 --> n373
-  n45 --> n373
-  n53 --> n373
-  n55 --> n373
-  n56 --> n373
-  n58 --> n373
-  n73 --> n373
-  n74 --> n373
-  n75 --> n373
-  n76 --> n373
-  n81 --> n373
-  n82 --> n373
-  n83 --> n373
-  n84 --> n373
-  n85 --> n373
-  n87 --> n373
-  n88 --> n373
-  n89 --> n373
-  n90 --> n373
-  n91 --> n373
-  n92 --> n373
-  n93 --> n373
-  n94 --> n373
-  n97 --> n373
-  n100 --> n373
-  n371 --> n373
-  n372 --> n373
+  n278 --> n370
+  n368 --> n370
+  n369 --> n370
+  n44 --> n371
+  n45 --> n371
+  n57 --> n371
+  n60 --> n371
+  n77 --> n371
+  n78 --> n371
+  n80 --> n371
+  n101 --> n371
+  n102 --> n371
+  n103 --> n371
+  n44 --> n374
+  n45 --> n374
+  n53 --> n374
+  n55 --> n374
+  n56 --> n374
+  n58 --> n374
+  n73 --> n374
+  n74 --> n374
+  n75 --> n374
+  n76 --> n374
+  n81 --> n374
+  n82 --> n374
+  n83 --> n374
+  n84 --> n374
+  n85 --> n374
+  n87 --> n374
+  n88 --> n374
+  n89 --> n374
+  n90 --> n374
+  n91 --> n374
+  n92 --> n374
+  n93 --> n374
+  n94 --> n374
+  n97 --> n374
+  n100 --> n374
+  n372 --> n374
   n373 --> n374
-  n44 --> n375
-  n50 --> n375
-  n11 --> n376
-  n1 --> n377
-  n5 --> n377
-  n6 --> n377
-  n8 --> n377
-  n37 --> n377
-  n376 --> n377
-  n38 --> n377
-  n30 --> n378
-  n32 --> n379
-  n34 --> n379
-  n39 --> n379
-  n42 --> n379
+  n374 --> n375
+  n44 --> n376
+  n50 --> n376
+  n11 --> n377
+  n1 --> n378
+  n5 --> n378
+  n6 --> n378
+  n8 --> n378
+  n37 --> n378
+  n377 --> n378
+  n38 --> n378
+  n30 --> n379
+  n32 --> n380
+  n34 --> n380
+  n39 --> n380
+  n42 --> n380
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1321,16 +1325,17 @@ graph TD
   n367["R338"]:::proven
   n368["R339"]:::proven
   n369["R340"]:::proven
-  n370["R70"]:::proven
-  n371["R87"]:::proven
-  n372["R94"]:::proven
-  n373["R35"]:::proven
-  n374["R48"]:::proven
-  n375["R11"]:::proven
-  n376["R2"]:::proven
-  n377["N1"]:::notFormalized
-  n378["N2"]:::notFormalized
-  n379["N4"]:::notFormalized
+  n370["R341"]:::proven
+  n371["R70"]:::proven
+  n372["R87"]:::proven
+  n373["R94"]:::proven
+  n374["R35"]:::proven
+  n375["R48"]:::proven
+  n376["R11"]:::proven
+  n377["R2"]:::proven
+  n378["N1"]:::notFormalized
+  n379["N2"]:::notFormalized
+  n380["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1903,68 +1908,71 @@ graph TD
   n367 -.-> n368
   n281 -.-> n369
   n368 -.-> n369
-  n44 --> n370
-  n57 --> n370
-  n45 --> n370
-  n101 --> n370
-  n102 --> n370
-  n103 --> n370
-  n78 --> n370
-  n77 --> n370
-  n80 --> n370
-  n60 -.-> n370
-  n93 --> n373
-  n55 --> n373
-  n94 --> n373
-  n81 --> n373
-  n91 --> n373
-  n84 --> n373
-  n58 --> n373
-  n87 --> n373
-  n97 --> n373
-  n372 --> n373
-  n44 --> n373
-  n73 --> n373
-  n56 --> n373
-  n100 --> n373
-  n92 --> n373
-  n85 --> n373
-  n53 --> n373
-  n45 --> n373
-  n89 --> n373
-  n90 --> n373
-  n371 --> n373
-  n82 --> n373
-  n74 --> n373
-  n83 --> n373
-  n76 --> n373
-  n75 --> n373
-  n88 -.-> n373
+  n278 --> n370
+  n368 -.-> n370
+  n369 -.-> n370
+  n44 --> n371
+  n57 --> n371
+  n45 --> n371
+  n101 --> n371
+  n102 --> n371
+  n103 --> n371
+  n78 --> n371
+  n77 --> n371
+  n80 --> n371
+  n60 -.-> n371
+  n93 --> n374
   n55 --> n374
-  n373 --> n374
+  n94 --> n374
   n81 --> n374
   n91 --> n374
   n84 --> n374
   n58 --> n374
   n87 --> n374
+  n97 --> n374
+  n373 --> n374
+  n44 --> n374
   n73 --> n374
-  n45 --> n374
+  n56 --> n374
   n100 --> n374
-  n44 -.-> n375
-  n50 -.-> n375
-  n11 -.-> n376
-  n1 -.-> n377
-  n5 -.-> n377
-  n6 -.-> n377
-  n8 -.-> n377
-  n37 -.-> n377
-  n376 -.-> n377
-  n38 -.-> n377
-  n30 -.-> n378
-  n32 -.-> n379
-  n34 -.-> n379
-  n39 -.-> n379
-  n42 -.-> n379
+  n92 --> n374
+  n85 --> n374
+  n53 --> n374
+  n45 --> n374
+  n89 --> n374
+  n90 --> n374
+  n372 --> n374
+  n82 --> n374
+  n74 --> n374
+  n83 --> n374
+  n76 --> n374
+  n75 --> n374
+  n88 -.-> n374
+  n55 --> n375
+  n374 --> n375
+  n81 --> n375
+  n91 --> n375
+  n84 --> n375
+  n58 --> n375
+  n87 --> n375
+  n73 --> n375
+  n45 --> n375
+  n100 --> n375
+  n44 -.-> n376
+  n50 -.-> n376
+  n11 -.-> n377
+  n1 -.-> n378
+  n5 -.-> n378
+  n6 -.-> n378
+  n8 -.-> n378
+  n37 -.-> n378
+  n377 -.-> n378
+  n38 -.-> n378
+  n30 -.-> n379
+  n32 -.-> n380
+  n34 -.-> n380
+  n39 -.-> n380
+  n42 -.-> n380
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4943,6 +4951,14 @@ Insurers' properties are identical only within the same kind of designated insur
 Anyone undertaking insurance risks carries on an insurance business; a multinational Canadian life insurer or a non-resident insurer counts only its Canadian business and the revenue and gains of designated insurance property; a foreign business not more than 90% arm's length foreign risk is designated, bringing its specified Canadian risks (including those deemed by 95(2)(a.21) or an avoidance purpose, and ceding income) into the Canadian business and its affiliates' arrangements into non-active income; carrying costs of idle land and construction are capitalized, also through affiliates; interest is deductible only for designated property and policy deposits; and foreign tax on a life insurer's insurance business gets no relief. Proven: undesignated property changes nothing in the Canadian computation, and the interest allowed never exceeds the interest paid.
 
 **Lean:** [`Canteen.ITA.MultinationalInsurers.insuranceBusiness`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L53), [`Canteen.ITA.MultinationalInsurers.Insurer.split`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L66), [`Canteen.ITA.MultinationalInsurers.investmentRevenue`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L79), [`Canteen.ITA.MultinationalInsurers.gains`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L82), [`Canteen.ITA.MultinationalInsurers.markToMarketRules`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L86), [`Canteen.ITA.MultinationalInsurers.undesignated_ignored`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L89), [`Canteen.ITA.MultinationalInsurers.designatedForeign`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L96), [`Canteen.ITA.MultinationalInsurers.InsuredRisk.specifiedCanadian`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L110), [`Canteen.ITA.MultinationalInsurers.treatment`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L122), [`Canteen.ITA.MultinationalInsurers.addedToCanada`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L140), [`Canteen.ITA.MultinationalInsurers.Period.included`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L170), [`Canteen.ITA.MultinationalInsurers.Period.addedTo`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L172), [`Canteen.ITA.MultinationalInsurers.completed`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L179), [`Canteen.ITA.MultinationalInsurers.interestDeductible`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L193), [`Canteen.ITA.MultinationalInsurers.premiumReserveAllowed`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L197), [`Canteen.ITA.MultinationalInsurers.foreignTaxRelief`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L200), [`Canteen.ITA.MultinationalInsurers.interest_le`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L203), [`Canteen.ITA.MultinationalInsurers.explain`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L214)
+
+### R341. The IFRS 17 transition: signs, reporting, excluded policies and continuity
+
+**Status:** proven · **Citation:** ITA 138(12.1)-(12.3), (17.1), (20)-(25) · **Uses:** R249, R339, R340
+
+Insurance contract balances are signed by how they are reported (reversed for reinsurance held); reported amounts come from IFRS statements, the accepted or a consistent non-consolidated balance sheet, or are nil; the IFRS reserve transition amount is computed without excluded policies, net of acquisition costs 18(9.02) denied; a parent on a wind-up, a new corporation on an amalgamation and a related transferee of an insurance business continue the five-year reversal; and otherwise a discontinued business takes the unreversed balance into its last year, an insurer ceasing to exist being treated as ceasing the business at the latest just before its last year-end. Proven: the insurer's and successor's reversals together are exactly the original schedule, and discontinuance completes the reversal.
+
+**Lean:** [`Canteen.ITA.TransitionContinuity.signed`](../../Canteen/ITA/S138/TransitionContinuity.lean#L38), [`Canteen.ITA.TransitionContinuity.source`](../../Canteen/ITA/S138/TransitionContinuity.lean#L46), [`Canteen.ITA.TransitionContinuity.ifrsTransition`](../../Canteen/ITA/S138/TransitionContinuity.lean#L55), [`Canteen.ITA.TransitionContinuity.continued`](../../Canteen/ITA/S138/TransitionContinuity.lean#L65), [`Canteen.ITA.TransitionContinuity.continued_whole`](../../Canteen/ITA/S138/TransitionContinuity.lean#L71), [`Canteen.ITA.TransitionContinuity.transferApplies`](../../Canteen/ITA/S138/TransitionContinuity.lean#L75), [`Canteen.ITA.TransitionContinuity.transferred`](../../Canteen/ITA/S138/TransitionContinuity.lean#L79), [`Canteen.ITA.TransitionContinuity.discontinue`](../../Canteen/ITA/S138/TransitionContinuity.lean#L87), [`Canteen.ITA.TransitionContinuity.discontinue_completes`](../../Canteen/ITA/S138/TransitionContinuity.lean#L94), [`Canteen.ITA.TransitionContinuity.ceasedAt`](../../Canteen/ITA/S138/TransitionContinuity.lean#L98), [`Canteen.ITA.TransitionContinuity.explain`](../../Canteen/ITA/S138/TransitionContinuity.lean#L102)
 
 ### R70. A corporation's year, to taxable income and tax
 

@@ -354,8 +354,9 @@ flowchart BT
   v345["27.1 emissions allowances"]:::prov
   v346["138(11.5) insurance transfers"]:::prov
   v347["138(2) multinational insurers"]:::prov
-  v348["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v349["50(2) bad personal-use debts"]:::prov
+  v348["138(20) transition continuity"]:::prov
+  v349["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v350["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -491,13 +492,14 @@ flowchart BT
   v26 --> v343
   v116 --> v343
   v26 --> v346
-  v19 --> v348
-  v20 --> v348
-  v32 --> v348
-  v80 --> v348
-  v71 --> v348
-  v81 --> v348
-  v73 --> v348
-  v35 --> v348
+  v256 --> v348
+  v19 --> v349
+  v20 --> v349
+  v32 --> v349
+  v80 --> v349
+  v71 --> v349
+  v81 --> v349
+  v73 --> v349
+  v35 --> v349
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
