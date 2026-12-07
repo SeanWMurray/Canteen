@@ -328,6 +328,7 @@ import Canteen.ITA.S138.InsuranceTransfers
 import Canteen.ITA.S138.MultinationalInsurers
 import Canteen.ITA.S138.TransitionContinuity
 import Canteen.ITA.S131.FundSwitches
+import Canteen.ITA.S93_4.ForeignAccrualBusinessIncome
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -771,6 +772,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S138.MultinationalInsurers, "138(2) multinational insurers"),
    (`Canteen.ITA.S138.TransitionContinuity, "138(20) transition continuity"),
    (`Canteen.ITA.S131.FundSwitches, "131(4.1) fund switches"),
+   (`Canteen.ITA.S93_4.ForeignAccrualBusinessIncome, "93.4 FABI"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

@@ -341,6 +341,7 @@ import Canteen.ITA.S138.InsuranceTransfers
 import Canteen.ITA.S138.MultinationalInsurers
 import Canteen.ITA.S138.TransitionContinuity
 import Canteen.ITA.S131.FundSwitches
+import Canteen.ITA.S93_4.ForeignAccrualBusinessIncome
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4902,6 +4903,25 @@ def blueprint : Blueprint where
             ``FundSwitches.Exchange, ``FundSwitches.Exchange.rolloverAvailable, ``FundSwitches.switch,
             ``FundSwitches.deemedMutualFund, ``FundSwitches.lsvcc, ``FundSwitches.explain],
           uses := ["R254", "R341"] },
+        { id := "R343", kind := .law, title := "Foreign accrual business income of CCPCs", citation := "ITA 93.4"
+          statement := "A CCPC or substantive CCPC may elect to treat the part of its controlled foreign affiliates' FAPI that " ++
+            "would not be aggregate investment income of a CCPC (and is not derived from deductible related " ++
+            "payments), its foreign accrual business income, separately: its 91(4) deduction for that part uses the " ++
+            "general relevant tax factor of 4, and the rest its own factor of 1.9; taxable surplus dividends are " ++
+            "treated as paid first from FABI surplus pro rata, with 113(1)(b) and (c) at 4 against the underlying " ++
+            "FABI surplus tax; elections for years before 2026 may be made by the due date for the first year after " ++
+            "2025; and the tax-free surplus balance is computed on the same split. Proven: FABI never exceeds the " ++
+            "qualifying income, and the split deduction never exceeds the inclusion."
+          lean := [``ForeignAccrualBusinessIncome.Component,
+            ``ForeignAccrualBusinessIncome.Component.qualifies, ``ForeignAccrualBusinessIncome.fabi,
+            ``ForeignAccrualBusinessIncome.fabi_le, ``ForeignAccrualBusinessIncome.Inclusion,
+            ``ForeignAccrualBusinessIncome.fabiDeduction, ``ForeignAccrualBusinessIncome.excessDeduction,
+            ``ForeignAccrualBusinessIncome.deduction, ``ForeignAccrualBusinessIncome.deduction_le,
+            ``ForeignAccrualBusinessIncome.SurplusDividend,
+            ``ForeignAccrualBusinessIncome.fabiSurplusDividend,
+            ``ForeignAccrualBusinessIncome.dividendDeduction, ``ForeignAccrualBusinessIncome.timely,
+            ``ForeignAccrualBusinessIncome.taxFreeSurplus, ``ForeignAccrualBusinessIncome.explain],
+          uses := ["R173", "R342"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

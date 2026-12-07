@@ -356,8 +356,9 @@ flowchart BT
   v347["138(2) multinational insurers"]:::prov
   v348["138(20) transition continuity"]:::prov
   v349["131(4.1) fund switches"]:::prov
-  v350["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v351["50(2) bad personal-use debts"]:::prov
+  v350["93.4 FABI"]:::prov
+  v351["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v352["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -494,13 +495,14 @@ flowchart BT
   v116 --> v343
   v26 --> v346
   v256 --> v348
-  v19 --> v350
-  v20 --> v350
-  v32 --> v350
-  v80 --> v350
-  v71 --> v350
-  v81 --> v350
-  v73 --> v350
-  v35 --> v350
+  v180 --> v350
+  v19 --> v351
+  v20 --> v351
+  v32 --> v351
+  v80 --> v351
+  v71 --> v351
+  v81 --> v351
+  v73 --> v351
+  v35 --> v351
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

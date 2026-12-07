@@ -408,6 +408,7 @@ Canteen/
     S138/MultinationalInsurers.lean138(1)-(10): insurers in and outside Canada
     S138/TransitionContinuity.lean138(12.1)-(25): IFRS 17 transition continuity
     S131/FundSwitches.lean        131(3)-(11): fund switches, refund interest
+    S93_4/ForeignAccrualBusinessIncome.lean93.4: foreign accrual business income
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

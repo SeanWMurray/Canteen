@@ -339,6 +339,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S138/MultinationalInsurers.lean`: 138(1), (2) to (2.6), (4.01), (4.4) to (5.1), (8), (10) and (15): insurance business, the Canadian computation of multinational and non-resident insurers, designated foreign insurance businesses, capitalized carrying costs and interest
 - `S138/TransitionContinuity.lean`: 138(12.1) to (12.3), (17.1) and (20) to (25): signs and sources of reported insurance amounts, excluded policies, and continuity of the IFRS 17 transition on wind-ups, amalgamations, transfers and discontinuance
 - `S131/FundSwitches.lean`: 131(3) to (4.1), (8.01) and (11): capital gains refund interest and set-off, section 84, fund switches, 2015-16 start-ups and labour-sponsored corporations
+- `S93_4/ForeignAccrualBusinessIncome.lean`: 93.4: foreign accrual business income of CCPCs and substantive CCPCs (the split 91(4) and 113(1) deductions, transitional elections and tax-free surplus)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
