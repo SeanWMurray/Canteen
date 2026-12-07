@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 410 statements:** 391 proven, 16 encoded, 3 not formalized.
+**Status of the 411 statements:** 392 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -410,16 +410,17 @@ graph TD
   n397["R368 · Options: granting, expiry of treasury options, exercise of calls and puts, amended returns and extensions"]:::proven
   n398["R369 · Country-by-country reporting: multinational groups, who files in Canada, surrogate parents and the due date"]:::proven
   n399["R370 · Employees profit sharing plans: the plan, the employer's deduction, allocations, receipts, distributions and leaving"]:::proven
-  n400["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n401["R87 · The student loan interest credit"]:::proven
-  n402["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n403["R35 · An individual's year, to taxable income and tax"]:::proven
-  n404["R48 · The minimum tax"]:::proven
-  n405["R11 · The principal residence exemption"]:::proven
-  n406["R2 · Cost of the substituted property"]:::proven
-  n407["N1 · Inputs decided by other provisions"]:::notFormalized
-  n408["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n409["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n400["R371 · Information returns for transactions with non-arm's length non-residents and transfers to foreign trusts"]:::proven
+  n401["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n402["R87 · The student loan interest credit"]:::proven
+  n403["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n404["R35 · An individual's year, to taxable income and tax"]:::proven
+  n405["R48 · The minimum tax"]:::proven
+  n406["R11 · The principal residence exemption"]:::proven
+  n407["R2 · Cost of the substituted property"]:::proven
+  n408["N1 · Inputs decided by other provisions"]:::notFormalized
+  n409["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n410["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -983,59 +984,61 @@ graph TD
   n121 --> n399
   n301 --> n399
   n398 --> n399
-  n44 --> n400
-  n45 --> n400
-  n57 --> n400
-  n60 --> n400
-  n77 --> n400
-  n78 --> n400
-  n80 --> n400
-  n101 --> n400
-  n102 --> n400
-  n103 --> n400
-  n44 --> n403
-  n45 --> n403
-  n53 --> n403
-  n55 --> n403
-  n56 --> n403
-  n58 --> n403
-  n73 --> n403
-  n74 --> n403
-  n75 --> n403
-  n76 --> n403
-  n81 --> n403
-  n82 --> n403
-  n83 --> n403
-  n84 --> n403
-  n85 --> n403
-  n87 --> n403
-  n88 --> n403
-  n89 --> n403
-  n90 --> n403
-  n91 --> n403
-  n92 --> n403
-  n93 --> n403
-  n94 --> n403
-  n97 --> n403
-  n100 --> n403
-  n401 --> n403
-  n402 --> n403
+  n276 --> n400
+  n399 --> n400
+  n44 --> n401
+  n45 --> n401
+  n57 --> n401
+  n60 --> n401
+  n77 --> n401
+  n78 --> n401
+  n80 --> n401
+  n101 --> n401
+  n102 --> n401
+  n103 --> n401
+  n44 --> n404
+  n45 --> n404
+  n53 --> n404
+  n55 --> n404
+  n56 --> n404
+  n58 --> n404
+  n73 --> n404
+  n74 --> n404
+  n75 --> n404
+  n76 --> n404
+  n81 --> n404
+  n82 --> n404
+  n83 --> n404
+  n84 --> n404
+  n85 --> n404
+  n87 --> n404
+  n88 --> n404
+  n89 --> n404
+  n90 --> n404
+  n91 --> n404
+  n92 --> n404
+  n93 --> n404
+  n94 --> n404
+  n97 --> n404
+  n100 --> n404
+  n402 --> n404
   n403 --> n404
-  n44 --> n405
-  n50 --> n405
-  n11 --> n406
-  n1 --> n407
-  n5 --> n407
-  n6 --> n407
-  n8 --> n407
-  n37 --> n407
-  n406 --> n407
-  n38 --> n407
-  n30 --> n408
-  n32 --> n409
-  n34 --> n409
-  n39 --> n409
-  n42 --> n409
+  n404 --> n405
+  n44 --> n406
+  n50 --> n406
+  n11 --> n407
+  n1 --> n408
+  n5 --> n408
+  n6 --> n408
+  n8 --> n408
+  n37 --> n408
+  n407 --> n408
+  n38 --> n408
+  n30 --> n409
+  n32 --> n410
+  n34 --> n410
+  n39 --> n410
+  n42 --> n410
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1452,16 +1455,17 @@ graph TD
   n397["R368"]:::proven
   n398["R369"]:::proven
   n399["R370"]:::proven
-  n400["R70"]:::proven
-  n401["R87"]:::proven
-  n402["R94"]:::proven
-  n403["R35"]:::proven
-  n404["R48"]:::proven
-  n405["R11"]:::proven
-  n406["R2"]:::proven
-  n407["N1"]:::notFormalized
-  n408["N2"]:::notFormalized
-  n409["N4"]:::notFormalized
+  n400["R371"]:::proven
+  n401["R70"]:::proven
+  n402["R87"]:::proven
+  n403["R94"]:::proven
+  n404["R35"]:::proven
+  n405["R48"]:::proven
+  n406["R11"]:::proven
+  n407["R2"]:::proven
+  n408["N1"]:::notFormalized
+  n409["N2"]:::notFormalized
+  n410["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2105,68 +2109,70 @@ graph TD
   n121 -.-> n399
   n301 -.-> n399
   n398 -.-> n399
-  n44 --> n400
-  n57 --> n400
-  n45 --> n400
-  n101 --> n400
-  n102 --> n400
-  n103 --> n400
-  n78 --> n400
-  n77 --> n400
-  n80 --> n400
-  n60 -.-> n400
-  n93 --> n403
-  n55 --> n403
-  n94 --> n403
-  n81 --> n403
-  n91 --> n403
-  n84 --> n403
-  n58 --> n403
-  n87 --> n403
-  n97 --> n403
-  n402 --> n403
-  n44 --> n403
-  n73 --> n403
-  n56 --> n403
-  n100 --> n403
-  n92 --> n403
-  n85 --> n403
-  n53 --> n403
-  n45 --> n403
-  n89 --> n403
-  n90 --> n403
-  n401 --> n403
-  n82 --> n403
-  n74 --> n403
-  n83 --> n403
-  n76 --> n403
-  n75 --> n403
-  n88 -.-> n403
+  n276 -.-> n400
+  n399 -.-> n400
+  n44 --> n401
+  n57 --> n401
+  n45 --> n401
+  n101 --> n401
+  n102 --> n401
+  n103 --> n401
+  n78 --> n401
+  n77 --> n401
+  n80 --> n401
+  n60 -.-> n401
+  n93 --> n404
   n55 --> n404
-  n403 --> n404
+  n94 --> n404
   n81 --> n404
   n91 --> n404
   n84 --> n404
   n58 --> n404
   n87 --> n404
+  n97 --> n404
+  n403 --> n404
+  n44 --> n404
   n73 --> n404
-  n45 --> n404
+  n56 --> n404
   n100 --> n404
-  n44 -.-> n405
-  n50 -.-> n405
-  n11 -.-> n406
-  n1 -.-> n407
-  n5 -.-> n407
-  n6 -.-> n407
-  n8 -.-> n407
-  n37 -.-> n407
-  n406 -.-> n407
-  n38 -.-> n407
-  n30 -.-> n408
-  n32 -.-> n409
-  n34 -.-> n409
-  n39 -.-> n409
-  n42 -.-> n409
+  n92 --> n404
+  n85 --> n404
+  n53 --> n404
+  n45 --> n404
+  n89 --> n404
+  n90 --> n404
+  n402 --> n404
+  n82 --> n404
+  n74 --> n404
+  n83 --> n404
+  n76 --> n404
+  n75 --> n404
+  n88 -.-> n404
+  n55 --> n405
+  n404 --> n405
+  n81 --> n405
+  n91 --> n405
+  n84 --> n405
+  n58 --> n405
+  n87 --> n405
+  n73 --> n405
+  n45 --> n405
+  n100 --> n405
+  n44 -.-> n406
+  n50 -.-> n406
+  n11 -.-> n407
+  n1 -.-> n408
+  n5 -.-> n408
+  n6 -.-> n408
+  n8 -.-> n408
+  n37 -.-> n408
+  n407 -.-> n408
+  n38 -.-> n408
+  n30 -.-> n409
+  n32 -.-> n410
+  n34 -.-> n410
+  n39 -.-> n410
+  n42 -.-> n410
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5385,6 +5391,14 @@ A group that consolidates, spans two or more jurisdictions and had at least 750 
 An arrangement requiring profit-based payments to a trustee who allocates all contributions, income, gains and losses each year is an employees profit sharing plan, whose trust pays no tax; the employer deducts payments made in the year or within 120 days after; employees include allocations other than their own payments, capital gains (which are theirs) and Canadian dividends (which may be allocated as deemed taxable dividends), with designated foreign income and tax; receipts are taxed only beyond what is shown to come from amounts already taxed or exempt; property distributed passes at the trust's cost amount, apportioned; and an employee who leaves deducts the contingent allocations taxed but never received.
 
 **Lean:** [`Canteen.ITA.ProfitSharing.Plan.qualifies`](../../Canteen/ITA/S144/ProfitSharing.lean#L49), [`Canteen.ITA.ProfitSharing.trustTax`](../../Canteen/ITA/S144/ProfitSharing.lean#L52), [`Canteen.ITA.ProfitSharing.yearEndsOnRegistration`](../../Canteen/ITA/S144/ProfitSharing.lean#L55), [`Canteen.ITA.ProfitSharing.employerDeduction`](../../Canteen/ITA/S144/ProfitSharing.lean#L67), [`Canteen.ITA.ProfitSharing.Allocation.included`](../../Canteen/ITA/S144/ProfitSharing.lean#L86), [`Canteen.ITA.ProfitSharing.Allocation.gainsAndLosses`](../../Canteen/ITA/S144/ProfitSharing.lean#L89), [`Canteen.ITA.ProfitSharing.Allocation.deemedDividend`](../../Canteen/ITA/S144/ProfitSharing.lean#L92), [`Canteen.ITA.ProfitSharing.validFor8`](../../Canteen/ITA/S144/ProfitSharing.lean#L95), [`Canteen.ITA.ProfitSharing.foreignTaxShare`](../../Canteen/ITA/S144/ProfitSharing.lean#L99), [`Canteen.ITA.ProfitSharing.electedProceeds`](../../Canteen/ITA/S144/ProfitSharing.lean#L103), [`Canteen.ITA.ProfitSharing.Shown.total`](../../Canteen/ITA/S144/ProfitSharing.lean#L117), [`Canteen.ITA.ProfitSharing.receiptIncluded`](../../Canteen/ITA/S144/ProfitSharing.lean#L121), [`Canteen.ITA.ProfitSharing.distributedCosts`](../../Canteen/ITA/S144/ProfitSharing.lean#L124), [`Canteen.ITA.ProfitSharing.trustProceeds`](../../Canteen/ITA/S144/ProfitSharing.lean#L129), [`Canteen.ITA.ProfitSharing.ceasingDeduction`](../../Canteen/ITA/S144/ProfitSharing.lean#L134), [`Canteen.ITA.ProfitSharing.nonQualifying_taxed`](../../Canteen/ITA/S144/ProfitSharing.lean#L138), [`Canteen.ITA.ProfitSharing.deemed_le`](../../Canteen/ITA/S144/ProfitSharing.lean#L140), [`Canteen.ITA.ProfitSharing.receipt_le`](../../Canteen/ITA/S144/ProfitSharing.lean#L142), [`Canteen.ITA.ProfitSharing.ceasing_le`](../../Canteen/ITA/S144/ProfitSharing.lean#L144), [`Canteen.ITA.ProfitSharing.distributed_length`](../../Canteen/ITA/S144/ProfitSharing.lean#L148), [`Canteen.ITA.ProfitSharing.late_payment`](../../Canteen/ITA/S144/ProfitSharing.lean#L151), [`Canteen.ITA.ProfitSharing.explain`](../../Canteen/ITA/S144/ProfitSharing.lean#L154)
+
+### R371. Information returns for transactions with non-arm's length non-residents and transfers to foreign trusts
+
+**Status:** proven · **Citation:** ITA 233.1, 233.2 · **Uses:** R247, R370
+
+A Canadian resident, a non-resident carrying on business in Canada, or a partnership with a resident member or a Canadian business files a return for each non-arm's length non-resident (or its partnership) with which it had reportable transactions relating to its business (for non-residents, its Canadian business), if those transactions total more than $1,000,000; and a Canadian resident contributor to a non-resident trust (other than an exempt or excluded trust, and unless itself an excluded kind) files a return for the trust's year, non-arm's length transfers to foreign arrangements and entities being treated alike, with an election to rely on another contributor's return.
+
+**Lean:** [`Canteen.ITA.RelatedNonResidents.Reporter.reporting`](../../Canteen/ITA/S233_1/RelatedNonResidents.lean#L48), [`Canteen.ITA.RelatedNonResidents.Reporter.canadianBusinessOnly`](../../Canteen/ITA/S233_1/RelatedNonResidents.lean#L54), [`Canteen.ITA.RelatedNonResidents.Transaction.reportable`](../../Canteen/ITA/S233_1/RelatedNonResidents.lean#L71), [`Canteen.ITA.RelatedNonResidents.reportableValue`](../../Canteen/ITA/S233_1/RelatedNonResidents.lean#L74), [`Canteen.ITA.RelatedNonResidents.returnsFor`](../../Canteen/ITA/S233_1/RelatedNonResidents.lean#L78), [`Canteen.ITA.RelatedNonResidents.memberOf`](../../Canteen/ITA/S233_1/RelatedNonResidents.lean#L83), [`Canteen.ITA.RelatedNonResidents.ForeignTrust.excluded`](../../Canteen/ITA/S233_1/RelatedNonResidents.lean#L99), [`Canteen.ITA.RelatedNonResidents.mustFile`](../../Canteen/ITA/S233_1/RelatedNonResidents.lean#L118), [`Canteen.ITA.RelatedNonResidents.Transfer.reportable`](../../Canteen/ITA/S233_1/RelatedNonResidents.lean#L133), [`Canteen.ITA.RelatedNonResidents.electedDue`](../../Canteen/ITA/S233_1/RelatedNonResidents.lean#L136), [`Canteen.ITA.RelatedNonResidents.threshold`](../../Canteen/ITA/S233_1/RelatedNonResidents.lean#L139), [`Canteen.ITA.RelatedNonResidents.nonResident_not_reporting`](../../Canteen/ITA/S233_1/RelatedNonResidents.lean#L143), [`Canteen.ITA.RelatedNonResidents.exempt_no_return`](../../Canteen/ITA/S233_1/RelatedNonResidents.lean#L146), [`Canteen.ITA.RelatedNonResidents.elected_ge`](../../Canteen/ITA/S233_1/RelatedNonResidents.lean#L149), [`Canteen.ITA.RelatedNonResidents.explain`](../../Canteen/ITA/S233_1/RelatedNonResidents.lean#L151)
 
 ### R70. A corporation's year, to taxable income and tax
 

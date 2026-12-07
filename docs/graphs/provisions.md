@@ -384,8 +384,9 @@ flowchart BT
   v375["49 options"]:::prov
   v376["233.8 country-by-country"]:::prov
   v377["144 EPSPs"]:::prov
-  v378["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v379["50(2) bad personal-use debts"]:::prov
+  v378["233.1 233.2 returns"]:::prov
+  v379["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v380["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -523,13 +524,13 @@ flowchart BT
   v26 --> v346
   v256 --> v348
   v180 --> v350
-  v19 --> v378
-  v20 --> v378
-  v32 --> v378
-  v80 --> v378
-  v71 --> v378
-  v81 --> v378
-  v73 --> v378
-  v35 --> v378
+  v19 --> v379
+  v20 --> v379
+  v32 --> v379
+  v80 --> v379
+  v71 --> v379
+  v81 --> v379
+  v73 --> v379
+  v35 --> v379
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

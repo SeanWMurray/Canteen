@@ -369,6 +369,7 @@ import Canteen.ITA.S162.InformationReturnPenalties
 import Canteen.ITA.S49.Options
 import Canteen.ITA.S233_8.CountryByCountry
 import Canteen.ITA.S144.ProfitSharing
+import Canteen.ITA.S233_1.RelatedNonResidents
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5388,6 +5389,23 @@ def blueprint : Blueprint where
             ``ProfitSharing.receipt_le, ``ProfitSharing.ceasing_le, ``ProfitSharing.distributed_length,
             ``ProfitSharing.late_payment, ``ProfitSharing.explain],
           uses := ["R91", "R272", "R369"] },
+        { id := "R371", kind := .law, title := "Information returns for transactions with non-arm's length non-residents and transfers to foreign trusts", citation := "ITA 233.1, 233.2"
+          statement := "A Canadian resident, a non-resident carrying on business in Canada, or a partnership with a resident " ++
+            "member or a Canadian business files a return for each non-arm's length non-resident (or its partnership) " ++
+            "with which it had reportable transactions relating to its business (for non-residents, its Canadian " ++
+            "business), if those transactions total more than $1,000,000; and a Canadian resident contributor to a " ++
+            "non-resident trust (other than an exempt or excluded trust, and unless itself an excluded kind) files a " ++
+            "return for the trust's year, non-arm's length transfers to foreign arrangements and entities being " ++
+            "treated alike, with an election to rely on another contributor's return."
+          lean := [``RelatedNonResidents.Reporter.reporting,
+            ``RelatedNonResidents.Reporter.canadianBusinessOnly, ``RelatedNonResidents.Transaction.reportable,
+            ``RelatedNonResidents.reportableValue, ``RelatedNonResidents.returnsFor,
+            ``RelatedNonResidents.memberOf, ``RelatedNonResidents.ForeignTrust.excluded,
+            ``RelatedNonResidents.mustFile, ``RelatedNonResidents.Transfer.reportable,
+            ``RelatedNonResidents.electedDue, ``RelatedNonResidents.threshold,
+            ``RelatedNonResidents.nonResident_not_reporting, ``RelatedNonResidents.exempt_no_return,
+            ``RelatedNonResidents.elected_ge, ``RelatedNonResidents.explain],
+          uses := ["R247", "R370"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
