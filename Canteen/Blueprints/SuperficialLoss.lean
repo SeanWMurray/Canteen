@@ -345,6 +345,7 @@ import Canteen.ITA.S93_4.ForeignAccrualBusinessIncome
 import Canteen.ITA.S93_2.ForeignEntityShares
 import Canteen.ITA.S209.CarvedOutIncome
 import Canteen.ITA.S249.TaxationYear
+import Canteen.ITA.S79.SurrenderDefinitions
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4966,6 +4967,22 @@ def blueprint : Blueprint where
             ``TaxationYear.kept, ``TaxationYear.endsOn, ``TaxationYear.Member.validElection,
             ``TaxationYear.memberPeriodEnd, ``TaxationYear.explain],
           uses := ["R215", "R345"] },
+        { id := "R347", kind := .law, title := "Surrenders and seizures: definitions, foreign-currency debts and reserves", citation := "ITA 79(1), (5)-(7), 79.1(1), (2.1), (3), (4)"
+          statement := "Creditors include mortgagees and conditional sellers, property excludes money and government debt, and a " ++
+            "debt's specified amount is its principal and accrued interest; a shareholder or employee benefit for " ++
+            "paying a debt counted on a surrender is a repayment of assistance; the creditor's acquisition is no " ++
+            "payment by the debtor; foreign-currency debts count at the rate when issued; a debt's specified cost is " ++
+            "its adjusted cost base or its cost amount net of the bad-debt part; foreign resource property is not " ++
+            "seized from non-residents; and the creditor's reserves for the earlier sale are reduced by the cost " ++
+            "adjustments on seizure. Proven: the reduced reserve never exceeds the reserve claimed, and a non-capital " ++
+            "debt's specified cost never exceeds its cost amount."
+          lean := [``SurrenderDefinitions.isProperty, ``SurrenderDefinitions.specifiedAmount,
+            ``SurrenderDefinitions.creditor, ``SurrenderDefinitions.specifiedCost,
+            ``SurrenderDefinitions.atIssueRate, ``SurrenderDefinitions.repaymentOfAssistance,
+            ``SurrenderDefinitions.paidByAcquisition, ``SurrenderDefinitions.seized,
+            ``SurrenderDefinitions.reserveAfterSeizure, ``SurrenderDefinitions.reserve_le,
+            ``SurrenderDefinitions.specified_le, ``SurrenderDefinitions.explain],
+          uses := ["R187", "R346"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
