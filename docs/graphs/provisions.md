@@ -388,8 +388,9 @@ flowchart BT
   v379["20.01 32.1 plans"]:::prov
   v380["138.1 segregated funds"]:::prov
   v381["20.2 foreign banks"]:::prov
-  v382["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v383["50(2) bad personal-use debts"]:::prov
+  v382["181.3 FI capital"]:::prov
+  v383["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v384["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -527,13 +528,13 @@ flowchart BT
   v26 --> v346
   v256 --> v348
   v180 --> v350
-  v19 --> v382
-  v20 --> v382
-  v32 --> v382
-  v80 --> v382
-  v71 --> v382
-  v81 --> v382
-  v73 --> v382
-  v35 --> v382
+  v19 --> v383
+  v20 --> v383
+  v32 --> v383
+  v80 --> v383
+  v71 --> v383
+  v81 --> v383
+  v73 --> v383
+  v35 --> v383
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

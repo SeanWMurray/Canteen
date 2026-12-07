@@ -373,6 +373,7 @@ import Canteen.ITA.S233_1.RelatedNonResidents
 import Canteen.ITA.S20_01.PlanDeductions
 import Canteen.ITA.S138_1.SegregatedFunds
 import Canteen.ITA.S20_2.ForeignBankInterest
+import Canteen.ITA.S181_3.FinancialInstitutionCapital
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5457,6 +5458,29 @@ def blueprint : Blueprint where
             ``ForeignBankInterest.caseAii_le, ``ForeignBankInterest.caseAi_le, ``ForeignBankInterest.caseB_ge,
             ``ForeignBankInterest.explain],
           uses := ["R313", "R373"] },
+        { id := "R375", kind := .law, title := "Taxable capital of financial institutions and insurers, and partnership interests and loans through trusts in the investment allowance", citation := "ITA 181.3, 181.2(5), (6)"
+          statement := "A financial institution's capital is its long-term debt, equity and undeducted reserves less deferred " ++
+            "tax debits and deficits; a resident insurer's adds 90% of its contractual service margins net of " ++
+            "reinsurance (with undeducted reserves for non-life insurers); a non-resident insurer's is its surplus " ++
+            "(or attributed surplus), Canadian debt and undeducted reserves; a foreign bank's is 10% of its " ++
+            "risk-weighted assets and its capital deductions; less related taxable Canadian financial institutions' " ++
+            "shares and debt; and the amount employed in Canada is its tangible Canadian property and partnership " ++
+            "share plus its taxable capital apportioned by assets, reserve liabilities or premiums (all of it for a " ++
+            "non-resident insurer). For other corporations, partnership interests are carried at a share of the " ++
+            "partnership's allowance, and loans through related trusts are looked through."
+          lean := [``FinancialInstitutionCapital.General.capital,
+            ``FinancialInstitutionCapital.Insurer.lifeCapital,
+            ``FinancialInstitutionCapital.Insurer.nonLifeCapital,
+            ``FinancialInstitutionCapital.Branch.capital, ``FinancialInstitutionCapital.foreignBankCapital,
+            ``FinancialInstitutionCapital.Kind.capital, ``FinancialInstitutionCapital.Investment.eligible,
+            ``FinancialInstitutionCapital.investmentAllowance, ``FinancialInstitutionCapital.taxableCapital,
+            ``FinancialInstitutionCapital.Proportion.apply, ``FinancialInstitutionCapital.partnershipShare,
+            ``FinancialInstitutionCapital.employedInCanada,
+            ``FinancialInstitutionCapital.partnershipCarryingValue,
+            ``FinancialInstitutionCapital.throughTrust, ``FinancialInstitutionCapital.taxable_le,
+            ``FinancialInstitutionCapital.unrelated_ineligible, ``FinancialInstitutionCapital.nonResident_all,
+            ``FinancialInstitutionCapital.throughTrust_le, ``FinancialInstitutionCapital.explain],
+          uses := ["R197", "R373", "R374"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

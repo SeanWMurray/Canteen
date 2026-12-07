@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 414 statements:** 395 proven, 16 encoded, 3 not formalized.
+**Status of the 415 statements:** 396 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -414,16 +414,17 @@ graph TD
   n401["R372 · A business owner's private health services plan premiums, and an employer's employee benefit plan contributions"]:::proven
   n402["R373 · Segregated funds: the deemed trust, policyholders' interests, transfers, acquisition fees, gains and losses, and cost bases"]:::proven
   n403["R374 · Authorized foreign banks: interest on the Canadian branch's liabilities and branch advances"]:::proven
-  n404["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n405["R87 · The student loan interest credit"]:::proven
-  n406["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n407["R35 · An individual's year, to taxable income and tax"]:::proven
-  n408["R48 · The minimum tax"]:::proven
-  n409["R11 · The principal residence exemption"]:::proven
-  n410["R2 · Cost of the substituted property"]:::proven
-  n411["N1 · Inputs decided by other provisions"]:::notFormalized
-  n412["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n413["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n404["R375 · Taxable capital of financial institutions and insurers, and partnership interests and loans through trusts in the investment allowance"]:::proven
+  n405["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n406["R87 · The student loan interest credit"]:::proven
+  n407["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n408["R35 · An individual's year, to taxable income and tax"]:::proven
+  n409["R48 · The minimum tax"]:::proven
+  n410["R11 · The principal residence exemption"]:::proven
+  n411["R2 · Cost of the substituted property"]:::proven
+  n412["N1 · Inputs decided by other provisions"]:::notFormalized
+  n413["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n414["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -995,59 +996,62 @@ graph TD
   n401 --> n402
   n342 --> n403
   n402 --> n403
-  n44 --> n404
-  n45 --> n404
-  n57 --> n404
-  n60 --> n404
-  n77 --> n404
-  n78 --> n404
-  n80 --> n404
-  n101 --> n404
-  n102 --> n404
-  n103 --> n404
-  n44 --> n407
-  n45 --> n407
-  n53 --> n407
-  n55 --> n407
-  n56 --> n407
-  n58 --> n407
-  n73 --> n407
-  n74 --> n407
-  n75 --> n407
-  n76 --> n407
-  n81 --> n407
-  n82 --> n407
-  n83 --> n407
-  n84 --> n407
-  n85 --> n407
-  n87 --> n407
-  n88 --> n407
-  n89 --> n407
-  n90 --> n407
-  n91 --> n407
-  n92 --> n407
-  n93 --> n407
-  n94 --> n407
-  n97 --> n407
-  n100 --> n407
-  n405 --> n407
-  n406 --> n407
+  n226 --> n404
+  n402 --> n404
+  n403 --> n404
+  n44 --> n405
+  n45 --> n405
+  n57 --> n405
+  n60 --> n405
+  n77 --> n405
+  n78 --> n405
+  n80 --> n405
+  n101 --> n405
+  n102 --> n405
+  n103 --> n405
+  n44 --> n408
+  n45 --> n408
+  n53 --> n408
+  n55 --> n408
+  n56 --> n408
+  n58 --> n408
+  n73 --> n408
+  n74 --> n408
+  n75 --> n408
+  n76 --> n408
+  n81 --> n408
+  n82 --> n408
+  n83 --> n408
+  n84 --> n408
+  n85 --> n408
+  n87 --> n408
+  n88 --> n408
+  n89 --> n408
+  n90 --> n408
+  n91 --> n408
+  n92 --> n408
+  n93 --> n408
+  n94 --> n408
+  n97 --> n408
+  n100 --> n408
+  n406 --> n408
   n407 --> n408
-  n44 --> n409
-  n50 --> n409
-  n11 --> n410
-  n1 --> n411
-  n5 --> n411
-  n6 --> n411
-  n8 --> n411
-  n37 --> n411
-  n410 --> n411
-  n38 --> n411
-  n30 --> n412
-  n32 --> n413
-  n34 --> n413
-  n39 --> n413
-  n42 --> n413
+  n408 --> n409
+  n44 --> n410
+  n50 --> n410
+  n11 --> n411
+  n1 --> n412
+  n5 --> n412
+  n6 --> n412
+  n8 --> n412
+  n37 --> n412
+  n411 --> n412
+  n38 --> n412
+  n30 --> n413
+  n32 --> n414
+  n34 --> n414
+  n39 --> n414
+  n42 --> n414
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1468,16 +1472,17 @@ graph TD
   n401["R372"]:::proven
   n402["R373"]:::proven
   n403["R374"]:::proven
-  n404["R70"]:::proven
-  n405["R87"]:::proven
-  n406["R94"]:::proven
-  n407["R35"]:::proven
-  n408["R48"]:::proven
-  n409["R11"]:::proven
-  n410["R2"]:::proven
-  n411["N1"]:::notFormalized
-  n412["N2"]:::notFormalized
-  n413["N4"]:::notFormalized
+  n404["R375"]:::proven
+  n405["R70"]:::proven
+  n406["R87"]:::proven
+  n407["R94"]:::proven
+  n408["R35"]:::proven
+  n409["R48"]:::proven
+  n410["R11"]:::proven
+  n411["R2"]:::proven
+  n412["N1"]:::notFormalized
+  n413["N2"]:::notFormalized
+  n414["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2129,68 +2134,71 @@ graph TD
   n401 -.-> n402
   n342 -.-> n403
   n402 -.-> n403
-  n44 --> n404
-  n57 --> n404
-  n45 --> n404
-  n101 --> n404
-  n102 --> n404
-  n103 --> n404
-  n78 --> n404
-  n77 --> n404
-  n80 --> n404
-  n60 -.-> n404
-  n93 --> n407
-  n55 --> n407
-  n94 --> n407
-  n81 --> n407
-  n91 --> n407
-  n84 --> n407
-  n58 --> n407
-  n87 --> n407
-  n97 --> n407
-  n406 --> n407
-  n44 --> n407
-  n73 --> n407
-  n56 --> n407
-  n100 --> n407
-  n92 --> n407
-  n85 --> n407
-  n53 --> n407
-  n45 --> n407
-  n89 --> n407
-  n90 --> n407
-  n405 --> n407
-  n82 --> n407
-  n74 --> n407
-  n83 --> n407
-  n76 --> n407
-  n75 --> n407
-  n88 -.-> n407
+  n226 -.-> n404
+  n402 -.-> n404
+  n403 -.-> n404
+  n44 --> n405
+  n57 --> n405
+  n45 --> n405
+  n101 --> n405
+  n102 --> n405
+  n103 --> n405
+  n78 --> n405
+  n77 --> n405
+  n80 --> n405
+  n60 -.-> n405
+  n93 --> n408
   n55 --> n408
-  n407 --> n408
+  n94 --> n408
   n81 --> n408
   n91 --> n408
   n84 --> n408
   n58 --> n408
   n87 --> n408
+  n97 --> n408
+  n407 --> n408
+  n44 --> n408
   n73 --> n408
-  n45 --> n408
+  n56 --> n408
   n100 --> n408
-  n44 -.-> n409
-  n50 -.-> n409
-  n11 -.-> n410
-  n1 -.-> n411
-  n5 -.-> n411
-  n6 -.-> n411
-  n8 -.-> n411
-  n37 -.-> n411
-  n410 -.-> n411
-  n38 -.-> n411
-  n30 -.-> n412
-  n32 -.-> n413
-  n34 -.-> n413
-  n39 -.-> n413
-  n42 -.-> n413
+  n92 --> n408
+  n85 --> n408
+  n53 --> n408
+  n45 --> n408
+  n89 --> n408
+  n90 --> n408
+  n406 --> n408
+  n82 --> n408
+  n74 --> n408
+  n83 --> n408
+  n76 --> n408
+  n75 --> n408
+  n88 -.-> n408
+  n55 --> n409
+  n408 --> n409
+  n81 --> n409
+  n91 --> n409
+  n84 --> n409
+  n58 --> n409
+  n87 --> n409
+  n73 --> n409
+  n45 --> n409
+  n100 --> n409
+  n44 -.-> n410
+  n50 -.-> n410
+  n11 -.-> n411
+  n1 -.-> n412
+  n5 -.-> n412
+  n6 -.-> n412
+  n8 -.-> n412
+  n37 -.-> n412
+  n411 -.-> n412
+  n38 -.-> n412
+  n30 -.-> n413
+  n32 -.-> n414
+  n34 -.-> n414
+  n39 -.-> n414
+  n42 -.-> n414
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5441,6 +5449,14 @@ A life insurer's segregated fund is a trust it administers, whose property and i
 For each calculation period of at most 31 days, an authorized foreign bank deducts, if its liabilities to others and branch advances are at least 95% of its Canadian assets, its interest on those liabilities plus a proportion of the notional interest on its advances (or, if the liabilities alone reach 95%, a proportion of their interest), and otherwise that interest and the notional interest, plus the bank rate on any shortfall it claims up to 95% of its assets; only amounts recorded consistently with the branch financial statements count.
 
 **Lean:** [`Canteen.ITA.ForeignBankInterest.branchAdvance`](../../Canteen/ITA/S20_2/ForeignBankInterest.lean#L29), [`Canteen.ITA.ForeignBankInterest.validPeriods`](../../Canteen/ITA/S20_2/ForeignBankInterest.lean#L32), [`Canteen.ITA.ForeignBankInterest.Period.fullyFunded`](../../Canteen/ITA/S20_2/ForeignBankInterest.lean#L50), [`Canteen.ITA.ForeignBankInterest.Period.liabilitiesSuffice`](../../Canteen/ITA/S20_2/ForeignBankInterest.lean#L53), [`Canteen.ITA.ForeignBankInterest.Period.caseAi`](../../Canteen/ITA/S20_2/ForeignBankInterest.lean#L56), [`Canteen.ITA.ForeignBankInterest.Period.caseAii`](../../Canteen/ITA/S20_2/ForeignBankInterest.lean#L61), [`Canteen.ITA.ForeignBankInterest.Period.caseB`](../../Canteen/ITA/S20_2/ForeignBankInterest.lean#L65), [`Canteen.ITA.ForeignBankInterest.Period.deduction`](../../Canteen/ITA/S20_2/ForeignBankInterest.lean#L70), [`Canteen.ITA.ForeignBankInterest.yearDeduction`](../../Canteen/ITA/S20_2/ForeignBankInterest.lean#L74), [`Canteen.ITA.ForeignBankInterest.counts`](../../Canteen/ITA/S20_2/ForeignBankInterest.lean#L77), [`Canteen.ITA.ForeignBankInterest.caseAii_le`](../../Canteen/ITA/S20_2/ForeignBankInterest.lean#L83), [`Canteen.ITA.ForeignBankInterest.caseAi_le`](../../Canteen/ITA/S20_2/ForeignBankInterest.lean#L88), [`Canteen.ITA.ForeignBankInterest.caseB_ge`](../../Canteen/ITA/S20_2/ForeignBankInterest.lean#L99), [`Canteen.ITA.ForeignBankInterest.explain`](../../Canteen/ITA/S20_2/ForeignBankInterest.lean#L101)
+
+### R375. Taxable capital of financial institutions and insurers, and partnership interests and loans through trusts in the investment allowance
+
+**Status:** proven · **Citation:** ITA 181.3, 181.2(5), (6) · **Uses:** R197, R373, R374
+
+A financial institution's capital is its long-term debt, equity and undeducted reserves less deferred tax debits and deficits; a resident insurer's adds 90% of its contractual service margins net of reinsurance (with undeducted reserves for non-life insurers); a non-resident insurer's is its surplus (or attributed surplus), Canadian debt and undeducted reserves; a foreign bank's is 10% of its risk-weighted assets and its capital deductions; less related taxable Canadian financial institutions' shares and debt; and the amount employed in Canada is its tangible Canadian property and partnership share plus its taxable capital apportioned by assets, reserve liabilities or premiums (all of it for a non-resident insurer). For other corporations, partnership interests are carried at a share of the partnership's allowance, and loans through related trusts are looked through.
+
+**Lean:** [`Canteen.ITA.FinancialInstitutionCapital.General.capital`](../../Canteen/ITA/S181_3/FinancialInstitutionCapital.lean#L56), [`Canteen.ITA.FinancialInstitutionCapital.Insurer.lifeCapital`](../../Canteen/ITA/S181_3/FinancialInstitutionCapital.lean#L75), [`Canteen.ITA.FinancialInstitutionCapital.Insurer.nonLifeCapital`](../../Canteen/ITA/S181_3/FinancialInstitutionCapital.lean#L79), [`Canteen.ITA.FinancialInstitutionCapital.Branch.capital`](../../Canteen/ITA/S181_3/FinancialInstitutionCapital.lean#L99), [`Canteen.ITA.FinancialInstitutionCapital.foreignBankCapital`](../../Canteen/ITA/S181_3/FinancialInstitutionCapital.lean#L104), [`Canteen.ITA.FinancialInstitutionCapital.Kind.capital`](../../Canteen/ITA/S181_3/FinancialInstitutionCapital.lean#L115), [`Canteen.ITA.FinancialInstitutionCapital.Investment.eligible`](../../Canteen/ITA/S181_3/FinancialInstitutionCapital.lean#L136), [`Canteen.ITA.FinancialInstitutionCapital.investmentAllowance`](../../Canteen/ITA/S181_3/FinancialInstitutionCapital.lean#L138), [`Canteen.ITA.FinancialInstitutionCapital.taxableCapital`](../../Canteen/ITA/S181_3/FinancialInstitutionCapital.lean#L145), [`Canteen.ITA.FinancialInstitutionCapital.Proportion.apply`](../../Canteen/ITA/S181_3/FinancialInstitutionCapital.lean#L164), [`Canteen.ITA.FinancialInstitutionCapital.partnershipShare`](../../Canteen/ITA/S181_3/FinancialInstitutionCapital.lean#L170), [`Canteen.ITA.FinancialInstitutionCapital.employedInCanada`](../../Canteen/ITA/S181_3/FinancialInstitutionCapital.lean#L174), [`Canteen.ITA.FinancialInstitutionCapital.partnershipCarryingValue`](../../Canteen/ITA/S181_3/FinancialInstitutionCapital.lean#L180), [`Canteen.ITA.FinancialInstitutionCapital.throughTrust`](../../Canteen/ITA/S181_3/FinancialInstitutionCapital.lean#L185), [`Canteen.ITA.FinancialInstitutionCapital.taxable_le`](../../Canteen/ITA/S181_3/FinancialInstitutionCapital.lean#L189), [`Canteen.ITA.FinancialInstitutionCapital.unrelated_ineligible`](../../Canteen/ITA/S181_3/FinancialInstitutionCapital.lean#L191), [`Canteen.ITA.FinancialInstitutionCapital.nonResident_all`](../../Canteen/ITA/S181_3/FinancialInstitutionCapital.lean#L194), [`Canteen.ITA.FinancialInstitutionCapital.throughTrust_le`](../../Canteen/ITA/S181_3/FinancialInstitutionCapital.lean#L197), [`Canteen.ITA.FinancialInstitutionCapital.explain`](../../Canteen/ITA/S181_3/FinancialInstitutionCapital.lean#L199)
 
 ### R70. A corporation's year, to taxable income and tax
 
