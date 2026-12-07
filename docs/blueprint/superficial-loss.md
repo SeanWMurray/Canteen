@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 387 statements:** 368 proven, 16 encoded, 3 not formalized.
+**Status of the 388 statements:** 369 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -387,16 +387,17 @@ graph TD
   n374["R345 · Tax on carved-out income"]:::proven
   n375["R346 · Taxation years and a ceasing partnership's fiscal period"]:::proven
   n376["R347 · Surrenders and seizures: definitions, foreign-currency debts and reserves"]:::proven
-  n377["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n378["R87 · The student loan interest credit"]:::proven
-  n379["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n380["R35 · An individual's year, to taxable income and tax"]:::proven
-  n381["R48 · The minimum tax"]:::proven
-  n382["R11 · The principal residence exemption"]:::proven
-  n383["R2 · Cost of the substituted property"]:::proven
-  n384["N1 · Inputs decided by other provisions"]:::notFormalized
-  n385["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n386["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n377["R348 · Non-resident businesses: investment services, resource cessation, actors and agreements"]:::proven
+  n378["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n379["R87 · The student loan interest credit"]:::proven
+  n380["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n381["R35 · An individual's year, to taxable income and tax"]:::proven
+  n382["R48 · The minimum tax"]:::proven
+  n383["R11 · The principal residence exemption"]:::proven
+  n384["R2 · Cost of the substituted property"]:::proven
+  n385["N1 · Inputs decided by other provisions"]:::notFormalized
+  n386["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n387["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -904,59 +905,61 @@ graph TD
   n374 --> n375
   n216 --> n376
   n375 --> n376
-  n44 --> n377
-  n45 --> n377
-  n57 --> n377
-  n60 --> n377
-  n77 --> n377
-  n78 --> n377
-  n80 --> n377
-  n101 --> n377
-  n102 --> n377
-  n103 --> n377
-  n44 --> n380
-  n45 --> n380
-  n53 --> n380
-  n55 --> n380
-  n56 --> n380
-  n58 --> n380
-  n73 --> n380
-  n74 --> n380
-  n75 --> n380
-  n76 --> n380
-  n81 --> n380
-  n82 --> n380
-  n83 --> n380
-  n84 --> n380
-  n85 --> n380
-  n87 --> n380
-  n88 --> n380
-  n89 --> n380
-  n90 --> n380
-  n91 --> n380
-  n92 --> n380
-  n93 --> n380
-  n94 --> n380
-  n97 --> n380
-  n100 --> n380
-  n378 --> n380
-  n379 --> n380
+  n198 --> n377
+  n376 --> n377
+  n44 --> n378
+  n45 --> n378
+  n57 --> n378
+  n60 --> n378
+  n77 --> n378
+  n78 --> n378
+  n80 --> n378
+  n101 --> n378
+  n102 --> n378
+  n103 --> n378
+  n44 --> n381
+  n45 --> n381
+  n53 --> n381
+  n55 --> n381
+  n56 --> n381
+  n58 --> n381
+  n73 --> n381
+  n74 --> n381
+  n75 --> n381
+  n76 --> n381
+  n81 --> n381
+  n82 --> n381
+  n83 --> n381
+  n84 --> n381
+  n85 --> n381
+  n87 --> n381
+  n88 --> n381
+  n89 --> n381
+  n90 --> n381
+  n91 --> n381
+  n92 --> n381
+  n93 --> n381
+  n94 --> n381
+  n97 --> n381
+  n100 --> n381
+  n379 --> n381
   n380 --> n381
-  n44 --> n382
-  n50 --> n382
-  n11 --> n383
-  n1 --> n384
-  n5 --> n384
-  n6 --> n384
-  n8 --> n384
-  n37 --> n384
-  n383 --> n384
-  n38 --> n384
-  n30 --> n385
-  n32 --> n386
-  n34 --> n386
-  n39 --> n386
-  n42 --> n386
+  n381 --> n382
+  n44 --> n383
+  n50 --> n383
+  n11 --> n384
+  n1 --> n385
+  n5 --> n385
+  n6 --> n385
+  n8 --> n385
+  n37 --> n385
+  n384 --> n385
+  n38 --> n385
+  n30 --> n386
+  n32 --> n387
+  n34 --> n387
+  n39 --> n387
+  n42 --> n387
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1350,16 +1353,17 @@ graph TD
   n374["R345"]:::proven
   n375["R346"]:::proven
   n376["R347"]:::proven
-  n377["R70"]:::proven
-  n378["R87"]:::proven
-  n379["R94"]:::proven
-  n380["R35"]:::proven
-  n381["R48"]:::proven
-  n382["R11"]:::proven
-  n383["R2"]:::proven
-  n384["N1"]:::notFormalized
-  n385["N2"]:::notFormalized
-  n386["N4"]:::notFormalized
+  n377["R348"]:::proven
+  n378["R70"]:::proven
+  n379["R87"]:::proven
+  n380["R94"]:::proven
+  n381["R35"]:::proven
+  n382["R48"]:::proven
+  n383["R11"]:::proven
+  n384["R2"]:::proven
+  n385["N1"]:::notFormalized
+  n386["N2"]:::notFormalized
+  n387["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1947,68 +1951,70 @@ graph TD
   n374 -.-> n375
   n216 -.-> n376
   n375 -.-> n376
-  n44 --> n377
-  n57 --> n377
-  n45 --> n377
-  n101 --> n377
-  n102 --> n377
-  n103 --> n377
-  n78 --> n377
-  n77 --> n377
-  n80 --> n377
-  n60 -.-> n377
-  n93 --> n380
-  n55 --> n380
-  n94 --> n380
-  n81 --> n380
-  n91 --> n380
-  n84 --> n380
-  n58 --> n380
-  n87 --> n380
-  n97 --> n380
-  n379 --> n380
-  n44 --> n380
-  n73 --> n380
-  n56 --> n380
-  n100 --> n380
-  n92 --> n380
-  n85 --> n380
-  n53 --> n380
-  n45 --> n380
-  n89 --> n380
-  n90 --> n380
-  n378 --> n380
-  n82 --> n380
-  n74 --> n380
-  n83 --> n380
-  n76 --> n380
-  n75 --> n380
-  n88 -.-> n380
+  n198 -.-> n377
+  n376 -.-> n377
+  n44 --> n378
+  n57 --> n378
+  n45 --> n378
+  n101 --> n378
+  n102 --> n378
+  n103 --> n378
+  n78 --> n378
+  n77 --> n378
+  n80 --> n378
+  n60 -.-> n378
+  n93 --> n381
   n55 --> n381
-  n380 --> n381
+  n94 --> n381
   n81 --> n381
   n91 --> n381
   n84 --> n381
   n58 --> n381
   n87 --> n381
+  n97 --> n381
+  n380 --> n381
+  n44 --> n381
   n73 --> n381
-  n45 --> n381
+  n56 --> n381
   n100 --> n381
-  n44 -.-> n382
-  n50 -.-> n382
-  n11 -.-> n383
-  n1 -.-> n384
-  n5 -.-> n384
-  n6 -.-> n384
-  n8 -.-> n384
-  n37 -.-> n384
-  n383 -.-> n384
-  n38 -.-> n384
-  n30 -.-> n385
-  n32 -.-> n386
-  n34 -.-> n386
-  n39 -.-> n386
-  n42 -.-> n386
+  n92 --> n381
+  n85 --> n381
+  n53 --> n381
+  n45 --> n381
+  n89 --> n381
+  n90 --> n381
+  n379 --> n381
+  n82 --> n381
+  n74 --> n381
+  n83 --> n381
+  n76 --> n381
+  n75 --> n381
+  n88 -.-> n381
+  n55 --> n382
+  n381 --> n382
+  n81 --> n382
+  n91 --> n382
+  n84 --> n382
+  n58 --> n382
+  n87 --> n382
+  n73 --> n382
+  n45 --> n382
+  n100 --> n382
+  n44 -.-> n383
+  n50 -.-> n383
+  n11 -.-> n384
+  n1 -.-> n385
+  n5 -.-> n385
+  n6 -.-> n385
+  n8 -.-> n385
+  n37 -.-> n385
+  n384 -.-> n385
+  n38 -.-> n385
+  n30 -.-> n386
+  n32 -.-> n387
+  n34 -.-> n387
+  n39 -.-> n387
+  n42 -.-> n387
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5043,6 +5049,14 @@ A corporation's or resident partnership's taxation year is its fiscal period, a 
 Creditors include mortgagees and conditional sellers, property excludes money and government debt, and a debt's specified amount is its principal and accrued interest; a shareholder or employee benefit for paying a debt counted on a surrender is a repayment of assistance; the creditor's acquisition is no payment by the debtor; foreign-currency debts count at the rate when issued; a debt's specified cost is its adjusted cost base or its cost amount net of the bad-debt part; foreign resource property is not seized from non-residents; and the creditor's reserves for the earlier sale are reduced by the cost adjustments on seizure. Proven: the reduced reserve never exceeds the reserve claimed, and a non-capital debt's specified cost never exceeds its cost amount.
 
 **Lean:** [`Canteen.ITA.SurrenderDefinitions.isProperty`](../../Canteen/ITA/S79/SurrenderDefinitions.lean#L37), [`Canteen.ITA.SurrenderDefinitions.specifiedAmount`](../../Canteen/ITA/S79/SurrenderDefinitions.lean#L42), [`Canteen.ITA.SurrenderDefinitions.creditor`](../../Canteen/ITA/S79/SurrenderDefinitions.lean#L45), [`Canteen.ITA.SurrenderDefinitions.specifiedCost`](../../Canteen/ITA/S79/SurrenderDefinitions.lean#L48), [`Canteen.ITA.SurrenderDefinitions.atIssueRate`](../../Canteen/ITA/S79/SurrenderDefinitions.lean#L54), [`Canteen.ITA.SurrenderDefinitions.repaymentOfAssistance`](../../Canteen/ITA/S79/SurrenderDefinitions.lean#L57), [`Canteen.ITA.SurrenderDefinitions.paidByAcquisition`](../../Canteen/ITA/S79/SurrenderDefinitions.lean#L62), [`Canteen.ITA.SurrenderDefinitions.seized`](../../Canteen/ITA/S79/SurrenderDefinitions.lean#L67), [`Canteen.ITA.SurrenderDefinitions.reserveAfterSeizure`](../../Canteen/ITA/S79/SurrenderDefinitions.lean#L71), [`Canteen.ITA.SurrenderDefinitions.reserve_le`](../../Canteen/ITA/S79/SurrenderDefinitions.lean#L74), [`Canteen.ITA.SurrenderDefinitions.specified_le`](../../Canteen/ITA/S79/SurrenderDefinitions.lean#L76), [`Canteen.ITA.SurrenderDefinitions.explain`](../../Canteen/ITA/S79/SurrenderDefinitions.lean#L79)
+
+### R348. Non-resident businesses: investment services, resource cessation, actors and agreements
+
+**Status:** proven · **Citation:** ITA 115.2, 115(2.1), (2.2), (4)-(6), 115.1 · **Uses:** R169, R347
+
+A non-resident fund or investor does not carry on business in Canada merely because a Canadian service provider manages, trades, administers or markets qualified investments for it, if an individual is unaffiliated, a fund has not courted Canadian investors or filed a prospectus and (after a year) is no more than 25% owned by the provider's affiliates, or a partnership is new, mostly unaffiliated or its member unaffiliated; a non-resident actor's Part XIII amounts stay out of taxable income earned in Canada without a 216.1 election, the loan-out corporation's later payment being neither deductible nor taxable; a non-resident leaving its Canadian resource businesses has a year-end and a deemed disposition of its resource property at value; and competent-authority agreements bind.
+
+**Lean:** [`Canteen.ITA.InvestmentServices.Investment.qualified`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L50), [`Canteen.ITA.InvestmentServices.Service.designated`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L59), [`Canteen.ITA.InvestmentServices.designatedEntity`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L77), [`Canteen.ITA.InvestmentServices.safeHarbour`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L80), [`Canteen.ITA.InvestmentServices.armsLengthFor247`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L89), [`Canteen.ITA.InvestmentServices.actorIncluded`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L94), [`Canteen.ITA.InvestmentServices.actorPayment`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L97), [`Canteen.ITA.InvestmentServices.Cessation.applies`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L114), [`Canteen.ITA.InvestmentServices.Cessation.gains`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L116), [`Canteen.ITA.InvestmentServices.Cessation.newCosts`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L118), [`Canteen.ITA.InvestmentServices.binding`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L123), [`Canteen.ITA.InvestmentServices.no_provider`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L126), [`Canteen.ITA.InvestmentServices.newCosts_length`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L129), [`Canteen.ITA.InvestmentServices.explain`](../../Canteen/ITA/S115_2/InvestmentServices.lean#L132)
 
 ### R70. A corporation's year, to taxable income and tax
 

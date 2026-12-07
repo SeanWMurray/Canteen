@@ -361,8 +361,9 @@ flowchart BT
   v352["209 carved-out income"]:::prov
   v353["249(1) taxation years"]:::prov
   v354["79(1) surrender definitions"]:::prov
-  v355["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v356["50(2) bad personal-use debts"]:::prov
+  v355["115.2 investment services"]:::prov
+  v356["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v357["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -500,13 +501,13 @@ flowchart BT
   v26 --> v346
   v256 --> v348
   v180 --> v350
-  v19 --> v355
-  v20 --> v355
-  v32 --> v355
-  v80 --> v355
-  v71 --> v355
-  v81 --> v355
-  v73 --> v355
-  v35 --> v355
+  v19 --> v356
+  v20 --> v356
+  v32 --> v356
+  v80 --> v356
+  v71 --> v356
+  v81 --> v356
+  v73 --> v356
+  v35 --> v356
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

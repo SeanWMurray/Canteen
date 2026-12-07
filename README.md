@@ -413,6 +413,7 @@ Canteen/
     S209/CarvedOutIncome.lean     209: carved-out income (Part XII.1)
     S249/TaxationYear.lean        249(1)-(3), 99: taxation years
     S79/SurrenderDefinitions.lean 79(1)-(7), 79.1(1)-(4): surrender definitions
+    S115_2/InvestmentServices.lean115.2, 115(2.1)-(6), 115.1: non-resident businesses
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

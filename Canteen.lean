@@ -375,6 +375,7 @@ import Canteen.ITA.S93_2.ForeignEntityShares
 import Canteen.ITA.S209.CarvedOutIncome
 import Canteen.ITA.S249.TaxationYear
 import Canteen.ITA.S79.SurrenderDefinitions
+import Canteen.ITA.S115_2.InvestmentServices
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -795,3 +796,4 @@ import Canteen.Tests.ForeignEntityShares
 import Canteen.Tests.CarvedOutIncome
 import Canteen.Tests.TaxationYear
 import Canteen.Tests.SurrenderDefinitions
+import Canteen.Tests.InvestmentServices

@@ -333,6 +333,7 @@ import Canteen.ITA.S93_2.ForeignEntityShares
 import Canteen.ITA.S209.CarvedOutIncome
 import Canteen.ITA.S249.TaxationYear
 import Canteen.ITA.S79.SurrenderDefinitions
+import Canteen.ITA.S115_2.InvestmentServices
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -781,6 +782,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S209.CarvedOutIncome, "209 carved-out income"),
    (`Canteen.ITA.S249.TaxationYear, "249(1) taxation years"),
    (`Canteen.ITA.S79.SurrenderDefinitions, "79(1) surrender definitions"),
+   (`Canteen.ITA.S115_2.InvestmentServices, "115.2 investment services"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

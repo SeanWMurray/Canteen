@@ -346,6 +346,7 @@ import Canteen.ITA.S93_2.ForeignEntityShares
 import Canteen.ITA.S209.CarvedOutIncome
 import Canteen.ITA.S249.TaxationYear
 import Canteen.ITA.S79.SurrenderDefinitions
+import Canteen.ITA.S115_2.InvestmentServices
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4983,6 +4984,23 @@ def blueprint : Blueprint where
             ``SurrenderDefinitions.reserveAfterSeizure, ``SurrenderDefinitions.reserve_le,
             ``SurrenderDefinitions.specified_le, ``SurrenderDefinitions.explain],
           uses := ["R187", "R346"] },
+        { id := "R348", kind := .law, title := "Non-resident businesses: investment services, resource cessation, actors and agreements", citation := "ITA 115.2, 115(2.1), (2.2), (4)-(6), 115.1"
+          statement := "A non-resident fund or investor does not carry on business in Canada merely because a Canadian service " ++
+            "provider manages, trades, administers or markets qualified investments for it, if an individual is " ++
+            "unaffiliated, a fund has not courted Canadian investors or filed a prospectus and (after a year) is no " ++
+            "more than 25% owned by the provider's affiliates, or a partnership is new, mostly unaffiliated or its " ++
+            "member unaffiliated; a non-resident actor's Part XIII amounts stay out of taxable income earned in " ++
+            "Canada without a 216.1 election, the loan-out corporation's later payment being neither deductible nor " ++
+            "taxable; a non-resident leaving its Canadian resource businesses has a year-end and a deemed disposition " ++
+            "of its resource property at value; and competent-authority agreements bind."
+          lean := [``InvestmentServices.Investment.qualified, ``InvestmentServices.Service.designated,
+            ``InvestmentServices.designatedEntity, ``InvestmentServices.safeHarbour,
+            ``InvestmentServices.armsLengthFor247, ``InvestmentServices.actorIncluded,
+            ``InvestmentServices.actorPayment, ``InvestmentServices.Cessation.applies,
+            ``InvestmentServices.Cessation.gains, ``InvestmentServices.Cessation.newCosts,
+            ``InvestmentServices.binding, ``InvestmentServices.no_provider,
+            ``InvestmentServices.newCosts_length, ``InvestmentServices.explain],
+          uses := ["R169", "R347"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
