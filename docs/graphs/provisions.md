@@ -375,8 +375,9 @@ flowchart BT
   v366["132.2 fund mergers"]:::prov
   v367["132.11 Dec 15 year-end"]:::prov
   v368["137.1 deposit insurers"]:::prov
-  v369["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v370["50(2) bad personal-use debts"]:::prov
+  v369["210.2 Part XII.2"]:::prov
+  v370["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v371["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -514,13 +515,13 @@ flowchart BT
   v26 --> v346
   v256 --> v348
   v180 --> v350
-  v19 --> v369
-  v20 --> v369
-  v32 --> v369
-  v80 --> v369
-  v71 --> v369
-  v81 --> v369
-  v73 --> v369
-  v35 --> v369
+  v19 --> v370
+  v20 --> v370
+  v32 --> v370
+  v80 --> v370
+  v71 --> v370
+  v81 --> v370
+  v73 --> v370
+  v35 --> v370
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

@@ -360,6 +360,7 @@ import Canteen.ITA.S215.PartXIIIRemittance
 import Canteen.ITA.S132_2.MutualFundMergers
 import Canteen.ITA.S132_11.FundYearEnd
 import Canteen.ITA.S137_1.DepositInsurers
+import Canteen.ITA.S210_2.DesignatedBeneficiaries
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5218,6 +5219,24 @@ def blueprint : Blueprint where
             ``DepositInsurers.publicCorporation, ``DepositInsurers.deemedListed, ``DepositInsurers.tax_sbd_19,
             ``DepositInsurers.cdic_qualifies, ``DepositInsurers.member_amended, ``DepositInsurers.explain],
           uses := ["R136", "R235", "R360"] },
+        { id := "R362", kind := .law, title := "Part XII.2: a trust's designated income where it has designated beneficiaries", citation := "ITA 210, 210.2, 210.3"
+          statement := "A trust (other than a graduated rate estate, mutual fund trust, exempt, 108(1) excluded or non-resident " ++
+            "trust) with a designated beneficiary (a non-resident, an exempt person that bought in, or a trust or " ++
+            "partnership tainted by one) that deducts income paid to beneficiaries pays 40% of the least of its " ++
+            "designated income (from Canadian real, timber and resource property, Canadian businesses and taxable " ++
+            "Canadian property gains, net of their losses), its income, and 100/60 of the deduction; and 2/3 of a " ++
+            "designated beneficiary's amateur athlete trust amount; other beneficiaries, and non-residents taxed " ++
+            "under Part I, may be credited their proportionate share of the tax, shared through partnerships; the " ++
+            "return is due in 90 days; and trustees are liable."
+          lean := [``DesignatedBeneficiaries.Beneficiary.designated,
+            ``DesignatedBeneficiaries.Beneficiary.designatedFor210_3,
+            ``DesignatedBeneficiaries.Source.counted, ``DesignatedBeneficiaries.designatedIncome,
+            ``DesignatedBeneficiaries.TrustKind.liable, ``DesignatedBeneficiaries.partXII2Tax,
+            ``DesignatedBeneficiaries.amateurTrustTax, ``DesignatedBeneficiaries.credit,
+            ``DesignatedBeneficiaries.memberCredit, ``DesignatedBeneficiaries.returnDue,
+            ``DesignatedBeneficiaries.credit_le, ``DesignatedBeneficiaries.mft_none,
+            ``DesignatedBeneficiaries.residents_none, ``DesignatedBeneficiaries.explain],
+          uses := ["R91", "R361"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
