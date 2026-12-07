@@ -396,6 +396,7 @@ import Canteen.ITA.S125_4.FilmCreditRules
 import Canteen.ITA.S222.CollectionMeasures
 import Canteen.ITA.S138_1.SegregatedFundMergers
 import Canteen.ITA.S128_2.CorporateMigration
+import Canteen.ITA.S110_6.ExemptionLimits
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5835,6 +5836,16 @@ def blueprint : Blueprint where
             ``CorporateMigration.taxWithRestoration, ``CorporateMigration.purchase_no_change,
             ``CorporateMigration.increase_le, ``CorporateMigration.explain],
           uses := ["R216", "R396"] },
+        { id := "R398", kind := .law, title := "The capital gains exemption: the overall cap, residence, non-resident periods, reserves and NISA accounts", citation := "ITA 110.6(1.1), (4), (5), (13), (31)"
+          statement := "NISA accounts count as nil in the share asset tests; the year's deduction is capped at the (2)(a) and " ++
+            "(2.2) amounts; an individual resident during the year and throughout the year before or after is " ++
+            "resident throughout; non-resident periods' gains are nil; and a reserve inclusion from qualifying " ++
+            "property reduces the deduction by the excess claimed through reserves over full claims each year."
+          lean := [``ExemptionLimits.assetsForTests, ``ExemptionLimits.totalDeduction,
+            ``ExemptionLimits.residentThroughout, ``ExemptionLimits.gainsCounted,
+            ``ExemptionLimits.afterReserveRule, ``ExemptionLimits.total_le, ``ExemptionLimits.reserve_le,
+            ``ExemptionLimits.explain],
+          uses := ["R19", "R397"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

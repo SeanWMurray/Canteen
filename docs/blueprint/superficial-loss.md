@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 437 statements:** 418 proven, 16 encoded, 3 not formalized.
+**Status of the 438 statements:** 419 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -437,16 +437,17 @@ graph TD
   n424["R395 · Collection measures: certificates and memorials, seizure and sale, jeopardy orders and departing taxpayers"]:::proven
   n425["R396 · Segregated fund mergers"]:::proven
   n426["R397 · Corporate migration on amalgamation, and the emigration tax's paid-up capital restoration for foreign affiliate dumping"]:::proven
-  n427["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n428["R87 · The student loan interest credit"]:::proven
-  n429["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n430["R35 · An individual's year, to taxable income and tax"]:::proven
-  n431["R48 · The minimum tax"]:::proven
-  n432["R11 · The principal residence exemption"]:::proven
-  n433["R2 · Cost of the substituted property"]:::proven
-  n434["N1 · Inputs decided by other provisions"]:::notFormalized
-  n435["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n436["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n427["R398 · The capital gains exemption: the overall cap, residence, non-resident periods, reserves and NISA accounts"]:::proven
+  n428["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n429["R87 · The student loan interest credit"]:::proven
+  n430["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n431["R35 · An individual's year, to taxable income and tax"]:::proven
+  n432["R48 · The minimum tax"]:::proven
+  n433["R11 · The principal residence exemption"]:::proven
+  n434["R2 · Cost of the substituted property"]:::proven
+  n435["N1 · Inputs decided by other provisions"]:::notFormalized
+  n436["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n437["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1072,59 +1073,61 @@ graph TD
   n424 --> n425
   n245 --> n426
   n425 --> n426
-  n44 --> n427
-  n45 --> n427
-  n57 --> n427
-  n60 --> n427
-  n77 --> n427
-  n78 --> n427
-  n80 --> n427
-  n101 --> n427
-  n102 --> n427
-  n103 --> n427
-  n44 --> n430
-  n45 --> n430
-  n53 --> n430
-  n55 --> n430
-  n56 --> n430
-  n58 --> n430
-  n73 --> n430
-  n74 --> n430
-  n75 --> n430
-  n76 --> n430
-  n81 --> n430
-  n82 --> n430
-  n83 --> n430
-  n84 --> n430
-  n85 --> n430
-  n87 --> n430
-  n88 --> n430
-  n89 --> n430
-  n90 --> n430
-  n91 --> n430
-  n92 --> n430
-  n93 --> n430
-  n94 --> n430
-  n97 --> n430
-  n100 --> n430
-  n428 --> n430
-  n429 --> n430
+  n53 --> n427
+  n426 --> n427
+  n44 --> n428
+  n45 --> n428
+  n57 --> n428
+  n60 --> n428
+  n77 --> n428
+  n78 --> n428
+  n80 --> n428
+  n101 --> n428
+  n102 --> n428
+  n103 --> n428
+  n44 --> n431
+  n45 --> n431
+  n53 --> n431
+  n55 --> n431
+  n56 --> n431
+  n58 --> n431
+  n73 --> n431
+  n74 --> n431
+  n75 --> n431
+  n76 --> n431
+  n81 --> n431
+  n82 --> n431
+  n83 --> n431
+  n84 --> n431
+  n85 --> n431
+  n87 --> n431
+  n88 --> n431
+  n89 --> n431
+  n90 --> n431
+  n91 --> n431
+  n92 --> n431
+  n93 --> n431
+  n94 --> n431
+  n97 --> n431
+  n100 --> n431
+  n429 --> n431
   n430 --> n431
-  n44 --> n432
-  n50 --> n432
-  n11 --> n433
-  n1 --> n434
-  n5 --> n434
-  n6 --> n434
-  n8 --> n434
-  n37 --> n434
-  n433 --> n434
-  n38 --> n434
-  n30 --> n435
-  n32 --> n436
-  n34 --> n436
-  n39 --> n436
-  n42 --> n436
+  n431 --> n432
+  n44 --> n433
+  n50 --> n433
+  n11 --> n434
+  n1 --> n435
+  n5 --> n435
+  n6 --> n435
+  n8 --> n435
+  n37 --> n435
+  n434 --> n435
+  n38 --> n435
+  n30 --> n436
+  n32 --> n437
+  n34 --> n437
+  n39 --> n437
+  n42 --> n437
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1568,16 +1571,17 @@ graph TD
   n424["R395"]:::proven
   n425["R396"]:::proven
   n426["R397"]:::proven
-  n427["R70"]:::proven
-  n428["R87"]:::proven
-  n429["R94"]:::proven
-  n430["R35"]:::proven
-  n431["R48"]:::proven
-  n432["R11"]:::proven
-  n433["R2"]:::proven
-  n434["N1"]:::notFormalized
-  n435["N2"]:::notFormalized
-  n436["N4"]:::notFormalized
+  n427["R398"]:::proven
+  n428["R70"]:::proven
+  n429["R87"]:::proven
+  n430["R94"]:::proven
+  n431["R35"]:::proven
+  n432["R48"]:::proven
+  n433["R11"]:::proven
+  n434["R2"]:::proven
+  n435["N1"]:::notFormalized
+  n436["N2"]:::notFormalized
+  n437["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2286,68 +2290,70 @@ graph TD
   n424 -.-> n425
   n245 --> n426
   n425 -.-> n426
-  n44 --> n427
-  n57 --> n427
-  n45 --> n427
-  n101 --> n427
-  n102 --> n427
-  n103 --> n427
-  n78 --> n427
-  n77 --> n427
-  n80 --> n427
-  n60 -.-> n427
-  n93 --> n430
-  n55 --> n430
-  n94 --> n430
-  n81 --> n430
-  n91 --> n430
-  n84 --> n430
-  n58 --> n430
-  n87 --> n430
-  n97 --> n430
-  n429 --> n430
-  n44 --> n430
-  n73 --> n430
-  n56 --> n430
-  n100 --> n430
-  n92 --> n430
-  n85 --> n430
-  n53 --> n430
-  n45 --> n430
-  n89 --> n430
-  n90 --> n430
-  n428 --> n430
-  n82 --> n430
-  n74 --> n430
-  n83 --> n430
-  n76 --> n430
-  n75 --> n430
-  n88 -.-> n430
+  n53 -.-> n427
+  n426 -.-> n427
+  n44 --> n428
+  n57 --> n428
+  n45 --> n428
+  n101 --> n428
+  n102 --> n428
+  n103 --> n428
+  n78 --> n428
+  n77 --> n428
+  n80 --> n428
+  n60 -.-> n428
+  n93 --> n431
   n55 --> n431
-  n430 --> n431
+  n94 --> n431
   n81 --> n431
   n91 --> n431
   n84 --> n431
   n58 --> n431
   n87 --> n431
+  n97 --> n431
+  n430 --> n431
+  n44 --> n431
   n73 --> n431
-  n45 --> n431
+  n56 --> n431
   n100 --> n431
-  n44 -.-> n432
-  n50 -.-> n432
-  n11 -.-> n433
-  n1 -.-> n434
-  n5 -.-> n434
-  n6 -.-> n434
-  n8 -.-> n434
-  n37 -.-> n434
-  n433 -.-> n434
-  n38 -.-> n434
-  n30 -.-> n435
-  n32 -.-> n436
-  n34 -.-> n436
-  n39 -.-> n436
-  n42 -.-> n436
+  n92 --> n431
+  n85 --> n431
+  n53 --> n431
+  n45 --> n431
+  n89 --> n431
+  n90 --> n431
+  n429 --> n431
+  n82 --> n431
+  n74 --> n431
+  n83 --> n431
+  n76 --> n431
+  n75 --> n431
+  n88 -.-> n431
+  n55 --> n432
+  n431 --> n432
+  n81 --> n432
+  n91 --> n432
+  n84 --> n432
+  n58 --> n432
+  n87 --> n432
+  n73 --> n432
+  n45 --> n432
+  n100 --> n432
+  n44 -.-> n433
+  n50 -.-> n433
+  n11 -.-> n434
+  n1 -.-> n435
+  n5 -.-> n435
+  n6 -.-> n435
+  n8 -.-> n435
+  n37 -.-> n435
+  n434 -.-> n435
+  n38 -.-> n435
+  n30 -.-> n436
+  n32 -.-> n437
+  n34 -.-> n437
+  n39 -.-> n437
+  n42 -.-> n437
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5782,6 +5788,14 @@ When all of one related segregated fund's property moves to another, its benefic
 A non-resident predecessor amalgamating into a Canadian corporation becomes resident just before, and a resident one merging into a foreign corporation ceases to be, but not on purchases or wind-ups; and an emigrating corporation whose paid-up capital was ground under 212.3 for a CRIC's investment has it restored, for the emigration tax, by the lesser of the grind and its subject corporation holdings.
 
 **Lean:** [`Canteen.ITA.CorporateMigration.Reorg.covered`](../../Canteen/ITA/S128_2/CorporateMigration.lean#L37), [`Canteen.ITA.CorporateMigration.change`](../../Canteen/ITA/S128_2/CorporateMigration.lean#L45), [`Canteen.ITA.CorporateMigration.Restoration.applies`](../../Canteen/ITA/S128_2/CorporateMigration.lean#L67), [`Canteen.ITA.CorporateMigration.Restoration.increase`](../../Canteen/ITA/S128_2/CorporateMigration.lean#L69), [`Canteen.ITA.CorporateMigration.taxWithRestoration`](../../Canteen/ITA/S128_2/CorporateMigration.lean#L73), [`Canteen.ITA.CorporateMigration.purchase_no_change`](../../Canteen/ITA/S128_2/CorporateMigration.lean#L77), [`Canteen.ITA.CorporateMigration.increase_le`](../../Canteen/ITA/S128_2/CorporateMigration.lean#L79), [`Canteen.ITA.CorporateMigration.explain`](../../Canteen/ITA/S128_2/CorporateMigration.lean#L84)
+
+### R398. The capital gains exemption: the overall cap, residence, non-resident periods, reserves and NISA accounts
+
+**Status:** proven · **Citation:** ITA 110.6(1.1), (4), (5), (13), (31) · **Uses:** R19, R397
+
+NISA accounts count as nil in the share asset tests; the year's deduction is capped at the (2)(a) and (2.2) amounts; an individual resident during the year and throughout the year before or after is resident throughout; non-resident periods' gains are nil; and a reserve inclusion from qualifying property reduces the deduction by the excess claimed through reserves over full claims each year.
+
+**Lean:** [`Canteen.ITA.ExemptionLimits.assetsForTests`](../../Canteen/ITA/S110_6/ExemptionLimits.lean#L26), [`Canteen.ITA.ExemptionLimits.totalDeduction`](../../Canteen/ITA/S110_6/ExemptionLimits.lean#L29), [`Canteen.ITA.ExemptionLimits.residentThroughout`](../../Canteen/ITA/S110_6/ExemptionLimits.lean#L32), [`Canteen.ITA.ExemptionLimits.gainsCounted`](../../Canteen/ITA/S110_6/ExemptionLimits.lean#L36), [`Canteen.ITA.ExemptionLimits.afterReserveRule`](../../Canteen/ITA/S110_6/ExemptionLimits.lean#L39), [`Canteen.ITA.ExemptionLimits.total_le`](../../Canteen/ITA/S110_6/ExemptionLimits.lean#L44), [`Canteen.ITA.ExemptionLimits.reserve_le`](../../Canteen/ITA/S110_6/ExemptionLimits.lean#L46), [`Canteen.ITA.ExemptionLimits.explain`](../../Canteen/ITA/S110_6/ExemptionLimits.lean#L51)
 
 ### R70. A corporation's year, to taxable income and tax
 

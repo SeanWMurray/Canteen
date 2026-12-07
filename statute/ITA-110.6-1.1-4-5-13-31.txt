@@ -1,0 +1,15 @@
+Income Tax Act, subsections 110.6(1.1), (4), (5), (13) and (31)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+110.6(1.1) For the purposes of the definitions qualified small business corporation share and share of the capital stock of a family farm or fishing corporation in subsection (1), the fair market value of a net income stabilization account is deemed to be nil.
+
+110.6(4) Notwithstanding subsections (2) and (2.1), the total amount that may be deducted under this section in computing an individual’s income for a taxation year shall not exceed the total of the amount determined by the formula in paragraph (2)(a) and the amount that may be deducted under subsection (2.2), in respect of the individual for the year.
+
+110.6(5) For the purposes of subsections (2) to (2.2), an individual is deemed to have been resident in Canada throughout a particular taxation year if(a)the individual was resident in Canada at any time in the particular taxation year; and(b)the individual was resident in Canada throughout the immediately preceding taxation year or throughout the immediately following taxation year.
+
+110.6(13) For the purposes of this section, the amount determined under paragraph 3(b) in respect of an individual for a period throughout which the individual was not resident in Canada is nil.
+
+110.6(31) If an amount is included in an individual’s income for a particular taxation year because of subparagraph 40(1)(a)(ii) in respect of a disposition of property in a preceding taxation year that, at the time of the disposition, is qualified farm or fishing property, a qualified small business corporation share, qualified farm property or qualified fishing property, the total of all amounts deductible by the individual for the particular year under this section is reduced by the amount, if any, determined by the formulaA – BwhereAis the total of all amounts each of which is an amount deductible under this section by the individual for the particular year or a preceding taxation year, computed without reference to this subsection; andBis the total of all amounts each of which is an amount that would be deductible under this section by the individual for the particular year or a preceding taxation year if the individual had not for any preceding taxation year claimed a reserve under subparagraph 40(1)(a)(iii) and had claimed, for each taxation year ending before the particular year, the amount that would have been deductible under this section.

@@ -425,6 +425,7 @@ import Canteen.ITA.S125_4.FilmCreditRules
 import Canteen.ITA.S222.CollectionMeasures
 import Canteen.ITA.S138_1.SegregatedFundMergers
 import Canteen.ITA.S128_2.CorporateMigration
+import Canteen.ITA.S110_6.ExemptionLimits
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -895,3 +896,4 @@ import Canteen.Tests.FilmCreditRules
 import Canteen.Tests.CollectionMeasures
 import Canteen.Tests.SegregatedFundMergers
 import Canteen.Tests.CorporateMigration
+import Canteen.Tests.ExemptionLimits
