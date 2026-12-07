@@ -392,6 +392,7 @@ import Canteen.ITA.S137_1.DepositInsurers
 import Canteen.ITA.S210_2.DesignatedBeneficiaries
 import Canteen.ITA.S227.WithholdingTrust
 import Canteen.ITA.S153.SourceWithholding
+import Canteen.ITA.S161.InstalmentInterest
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -829,3 +830,4 @@ import Canteen.Tests.DepositInsurers
 import Canteen.Tests.DesignatedBeneficiaries
 import Canteen.Tests.WithholdingTrust
 import Canteen.Tests.SourceWithholding
+import Canteen.Tests.InstalmentInterest

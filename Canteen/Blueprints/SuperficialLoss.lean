@@ -363,6 +363,7 @@ import Canteen.ITA.S137_1.DepositInsurers
 import Canteen.ITA.S210_2.DesignatedBeneficiaries
 import Canteen.ITA.S227.WithholdingTrust
 import Canteen.ITA.S153.SourceWithholding
+import Canteen.ITA.S161.InstalmentInterest
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5272,6 +5273,24 @@ def blueprint : Blueprint where
             ``SourceWithholding.withheld_hardship_le, ``SourceWithholding.actor_not_withheld,
             ``SourceWithholding.qualifying_needs_cert, ``SourceWithholding.explain],
           uses := ["R222", "R363"] },
+        { id := "R365", kind := .law, title := "Instalments net of refunds and credits, interest relief, carrybacks, penalty interest and corporate interest offset", citation := "ITA 157(2)-(4), 161(4), (4.01), (6)-(11), 161.1"
+          statement := "A corporation's monthly (or quarterly) instalments are reduced by a twelfth (or quarter) of its dividend " ++
+            "refund and refundable credits; an individual's instalments for interest are the least of the methods; " ++
+            "interest stops while tax on blocked foreign income is postponed and starts 90 days after notice of a " ++
+            "foreign tax adjustment; interest runs on tax before carrybacks until 30 days after the latest of the " ++
+            "later year's end, its return and the request; penalty interest runs from the return's due date, the " ++
+            "balance-due day, liability or assessment; and a corporation may offset an accumulated overpayment " ++
+            "against an accumulated underpayment, up to the lesser, effective once both accrue, on application within " ++
+            "90 days of the latest notice."
+          lean := [``InstalmentInterest.monthly, ``InstalmentInterest.quarterly,
+            ``InstalmentInterest.leastMethod, ``InstalmentInterest.interestDays,
+            ``InstalmentInterest.foreignAdjustmentStart, ``InstalmentInterest.taxForInterest,
+            ``InstalmentInterest.carrybackPaidOn, ``InstalmentInterest.penaltyInterestFrom,
+            ``InstalmentInterest.Reallocation.valid, ``InstalmentInterest.Reallocation.after,
+            ``InstalmentInterest.repayable, ``InstalmentInterest.monthly_le,
+            ``InstalmentInterest.least_le_head, ``InstalmentInterest.carryback_after,
+            ``InstalmentInterest.explain],
+          uses := ["R220", "R364"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

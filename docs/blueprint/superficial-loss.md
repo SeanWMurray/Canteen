@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 404 statements:** 385 proven, 16 encoded, 3 not formalized.
+**Status of the 405 statements:** 386 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -404,16 +404,17 @@ graph TD
   n391["R362 · Part XII.2: a trust's designated income where it has designated beneficiaries"]:::proven
   n392["R363 · Amounts withheld: the deemed trust, receivers, refunds, interest and the $500 threshold"]:::proven
   n393["R364 · Withholding at source: payments covered, option bonuses, adjustments, overpayments, unknown owners and non-resident employers"]:::proven
-  n394["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n395["R87 · The student loan interest credit"]:::proven
-  n396["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n397["R35 · An individual's year, to taxable income and tax"]:::proven
-  n398["R48 · The minimum tax"]:::proven
-  n399["R11 · The principal residence exemption"]:::proven
-  n400["R2 · Cost of the substituted property"]:::proven
-  n401["N1 · Inputs decided by other provisions"]:::notFormalized
-  n402["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n403["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n394["R365 · Instalments net of refunds and credits, interest relief, carrybacks, penalty interest and corporate interest offset"]:::proven
+  n395["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n396["R87 · The student loan interest credit"]:::proven
+  n397["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n398["R35 · An individual's year, to taxable income and tax"]:::proven
+  n399["R48 · The minimum tax"]:::proven
+  n400["R11 · The principal residence exemption"]:::proven
+  n401["R2 · Cost of the substituted property"]:::proven
+  n402["N1 · Inputs decided by other provisions"]:::notFormalized
+  n403["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n404["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -962,59 +963,61 @@ graph TD
   n391 --> n392
   n251 --> n393
   n392 --> n393
-  n44 --> n394
-  n45 --> n394
-  n57 --> n394
-  n60 --> n394
-  n77 --> n394
-  n78 --> n394
-  n80 --> n394
-  n101 --> n394
-  n102 --> n394
-  n103 --> n394
-  n44 --> n397
-  n45 --> n397
-  n53 --> n397
-  n55 --> n397
-  n56 --> n397
-  n58 --> n397
-  n73 --> n397
-  n74 --> n397
-  n75 --> n397
-  n76 --> n397
-  n81 --> n397
-  n82 --> n397
-  n83 --> n397
-  n84 --> n397
-  n85 --> n397
-  n87 --> n397
-  n88 --> n397
-  n89 --> n397
-  n90 --> n397
-  n91 --> n397
-  n92 --> n397
-  n93 --> n397
-  n94 --> n397
-  n97 --> n397
-  n100 --> n397
-  n395 --> n397
-  n396 --> n397
+  n249 --> n394
+  n393 --> n394
+  n44 --> n395
+  n45 --> n395
+  n57 --> n395
+  n60 --> n395
+  n77 --> n395
+  n78 --> n395
+  n80 --> n395
+  n101 --> n395
+  n102 --> n395
+  n103 --> n395
+  n44 --> n398
+  n45 --> n398
+  n53 --> n398
+  n55 --> n398
+  n56 --> n398
+  n58 --> n398
+  n73 --> n398
+  n74 --> n398
+  n75 --> n398
+  n76 --> n398
+  n81 --> n398
+  n82 --> n398
+  n83 --> n398
+  n84 --> n398
+  n85 --> n398
+  n87 --> n398
+  n88 --> n398
+  n89 --> n398
+  n90 --> n398
+  n91 --> n398
+  n92 --> n398
+  n93 --> n398
+  n94 --> n398
+  n97 --> n398
+  n100 --> n398
+  n396 --> n398
   n397 --> n398
-  n44 --> n399
-  n50 --> n399
-  n11 --> n400
-  n1 --> n401
-  n5 --> n401
-  n6 --> n401
-  n8 --> n401
-  n37 --> n401
-  n400 --> n401
-  n38 --> n401
-  n30 --> n402
-  n32 --> n403
-  n34 --> n403
-  n39 --> n403
-  n42 --> n403
+  n398 --> n399
+  n44 --> n400
+  n50 --> n400
+  n11 --> n401
+  n1 --> n402
+  n5 --> n402
+  n6 --> n402
+  n8 --> n402
+  n37 --> n402
+  n401 --> n402
+  n38 --> n402
+  n30 --> n403
+  n32 --> n404
+  n34 --> n404
+  n39 --> n404
+  n42 --> n404
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1425,16 +1428,17 @@ graph TD
   n391["R362"]:::proven
   n392["R363"]:::proven
   n393["R364"]:::proven
-  n394["R70"]:::proven
-  n395["R87"]:::proven
-  n396["R94"]:::proven
-  n397["R35"]:::proven
-  n398["R48"]:::proven
-  n399["R11"]:::proven
-  n400["R2"]:::proven
-  n401["N1"]:::notFormalized
-  n402["N2"]:::notFormalized
-  n403["N4"]:::notFormalized
+  n394["R365"]:::proven
+  n395["R70"]:::proven
+  n396["R87"]:::proven
+  n397["R94"]:::proven
+  n398["R35"]:::proven
+  n399["R48"]:::proven
+  n400["R11"]:::proven
+  n401["R2"]:::proven
+  n402["N1"]:::notFormalized
+  n403["N2"]:::notFormalized
+  n404["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2063,68 +2067,70 @@ graph TD
   n391 -.-> n392
   n251 -.-> n393
   n392 -.-> n393
-  n44 --> n394
-  n57 --> n394
-  n45 --> n394
-  n101 --> n394
-  n102 --> n394
-  n103 --> n394
-  n78 --> n394
-  n77 --> n394
-  n80 --> n394
-  n60 -.-> n394
-  n93 --> n397
-  n55 --> n397
-  n94 --> n397
-  n81 --> n397
-  n91 --> n397
-  n84 --> n397
-  n58 --> n397
-  n87 --> n397
-  n97 --> n397
-  n396 --> n397
-  n44 --> n397
-  n73 --> n397
-  n56 --> n397
-  n100 --> n397
-  n92 --> n397
-  n85 --> n397
-  n53 --> n397
-  n45 --> n397
-  n89 --> n397
-  n90 --> n397
-  n395 --> n397
-  n82 --> n397
-  n74 --> n397
-  n83 --> n397
-  n76 --> n397
-  n75 --> n397
-  n88 -.-> n397
+  n249 -.-> n394
+  n393 -.-> n394
+  n44 --> n395
+  n57 --> n395
+  n45 --> n395
+  n101 --> n395
+  n102 --> n395
+  n103 --> n395
+  n78 --> n395
+  n77 --> n395
+  n80 --> n395
+  n60 -.-> n395
+  n93 --> n398
   n55 --> n398
-  n397 --> n398
+  n94 --> n398
   n81 --> n398
   n91 --> n398
   n84 --> n398
   n58 --> n398
   n87 --> n398
+  n97 --> n398
+  n397 --> n398
+  n44 --> n398
   n73 --> n398
-  n45 --> n398
+  n56 --> n398
   n100 --> n398
-  n44 -.-> n399
-  n50 -.-> n399
-  n11 -.-> n400
-  n1 -.-> n401
-  n5 -.-> n401
-  n6 -.-> n401
-  n8 -.-> n401
-  n37 -.-> n401
-  n400 -.-> n401
-  n38 -.-> n401
-  n30 -.-> n402
-  n32 -.-> n403
-  n34 -.-> n403
-  n39 -.-> n403
-  n42 -.-> n403
+  n92 --> n398
+  n85 --> n398
+  n53 --> n398
+  n45 --> n398
+  n89 --> n398
+  n90 --> n398
+  n396 --> n398
+  n82 --> n398
+  n74 --> n398
+  n83 --> n398
+  n76 --> n398
+  n75 --> n398
+  n88 -.-> n398
+  n55 --> n399
+  n398 --> n399
+  n81 --> n399
+  n91 --> n399
+  n84 --> n399
+  n58 --> n399
+  n87 --> n399
+  n73 --> n399
+  n45 --> n399
+  n100 --> n399
+  n44 -.-> n400
+  n50 -.-> n400
+  n11 -.-> n401
+  n1 -.-> n402
+  n5 -.-> n402
+  n6 -.-> n402
+  n8 -.-> n402
+  n37 -.-> n402
+  n401 -.-> n402
+  n38 -.-> n402
+  n30 -.-> n403
+  n32 -.-> n404
+  n34 -.-> n404
+  n39 -.-> n404
+  n42 -.-> n404
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5295,6 +5301,14 @@ Amounts withheld are held in trust for the Crown and, if unremitted, an equal va
 Payers of remuneration, pensions, retiring allowances, fees for services and the other listed amounts withhold and remit the prescribed amount, except actor amounts, certified treaty-resident employers' pay to short-stay treaty-exempt employees and waived fees; stock option benefits are bonuses net of the 110(1)(d) deduction and deferred amounts; the Minister may reduce withholding for hardship and payees may elect more; withholding on an error overpayment is undone if elected within three years with the net repaid; and holders of income for unknown owners remit a third of dividends and half of interest and net proceeds within 60 days.
 
 **Lean:** [`Canteen.ITA.SourceWithholding.Facts.withholds`](../../Canteen/ITA/S153/SourceWithholding.lean#L54), [`Canteen.ITA.SourceWithholding.optionBonus`](../../Canteen/ITA/S153/SourceWithholding.lean#L63), [`Canteen.ITA.SourceWithholding.withheld`](../../Canteen/ITA/S153/SourceWithholding.lean#L69), [`Canteen.ITA.SourceWithholding.throughInstitution`](../../Canteen/ITA/S153/SourceWithholding.lean#L76), [`Canteen.ITA.SourceWithholding.overpaymentRepayable`](../../Canteen/ITA/S153/SourceWithholding.lean#L81), [`Canteen.ITA.SourceWithholding.unknownOwner`](../../Canteen/ITA/S153/SourceWithholding.lean#L88), [`Canteen.ITA.SourceWithholding.qualifyingEmployee`](../../Canteen/ITA/S153/SourceWithholding.lean#L95), [`Canteen.ITA.SourceWithholding.qualifyingEmployer`](../../Canteen/ITA/S153/SourceWithholding.lean#L99), [`Canteen.ITA.SourceWithholding.withheld_hardship_le`](../../Canteen/ITA/S153/SourceWithholding.lean#L106), [`Canteen.ITA.SourceWithholding.actor_not_withheld`](../../Canteen/ITA/S153/SourceWithholding.lean#L109), [`Canteen.ITA.SourceWithholding.qualifying_needs_cert`](../../Canteen/ITA/S153/SourceWithholding.lean#L111), [`Canteen.ITA.SourceWithholding.explain`](../../Canteen/ITA/S153/SourceWithholding.lean#L114)
+
+### R365. Instalments net of refunds and credits, interest relief, carrybacks, penalty interest and corporate interest offset
+
+**Status:** proven · **Citation:** ITA 157(2)-(4), 161(4), (4.01), (6)-(11), 161.1 · **Uses:** R220, R364
+
+A corporation's monthly (or quarterly) instalments are reduced by a twelfth (or quarter) of its dividend refund and refundable credits; an individual's instalments for interest are the least of the methods; interest stops while tax on blocked foreign income is postponed and starts 90 days after notice of a foreign tax adjustment; interest runs on tax before carrybacks until 30 days after the latest of the later year's end, its return and the request; penalty interest runs from the return's due date, the balance-due day, liability or assessment; and a corporation may offset an accumulated overpayment against an accumulated underpayment, up to the lesser, effective once both accrue, on application within 90 days of the latest notice.
+
+**Lean:** [`Canteen.ITA.InstalmentInterest.monthly`](../../Canteen/ITA/S161/InstalmentInterest.lean#L39), [`Canteen.ITA.InstalmentInterest.quarterly`](../../Canteen/ITA/S161/InstalmentInterest.lean#L42), [`Canteen.ITA.InstalmentInterest.leastMethod`](../../Canteen/ITA/S161/InstalmentInterest.lean#L47), [`Canteen.ITA.InstalmentInterest.interestDays`](../../Canteen/ITA/S161/InstalmentInterest.lean#L54), [`Canteen.ITA.InstalmentInterest.foreignAdjustmentStart`](../../Canteen/ITA/S161/InstalmentInterest.lean#L58), [`Canteen.ITA.InstalmentInterest.taxForInterest`](../../Canteen/ITA/S161/InstalmentInterest.lean#L61), [`Canteen.ITA.InstalmentInterest.carrybackPaidOn`](../../Canteen/ITA/S161/InstalmentInterest.lean#L64), [`Canteen.ITA.InstalmentInterest.penaltyInterestFrom`](../../Canteen/ITA/S161/InstalmentInterest.lean#L81), [`Canteen.ITA.InstalmentInterest.Reallocation.valid`](../../Canteen/ITA/S161/InstalmentInterest.lean#L106), [`Canteen.ITA.InstalmentInterest.Reallocation.after`](../../Canteen/ITA/S161/InstalmentInterest.lean#L112), [`Canteen.ITA.InstalmentInterest.repayable`](../../Canteen/ITA/S161/InstalmentInterest.lean#L116), [`Canteen.ITA.InstalmentInterest.monthly_le`](../../Canteen/ITA/S161/InstalmentInterest.lean#L119), [`Canteen.ITA.InstalmentInterest.least_le_head`](../../Canteen/ITA/S161/InstalmentInterest.lean#L122), [`Canteen.ITA.InstalmentInterest.carryback_after`](../../Canteen/ITA/S161/InstalmentInterest.lean#L130), [`Canteen.ITA.InstalmentInterest.explain`](../../Canteen/ITA/S161/InstalmentInterest.lean#L134)
 
 ### R70. A corporation's year, to taxable income and tax
 
