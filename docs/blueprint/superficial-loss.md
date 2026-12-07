@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 402 statements:** 383 proven, 16 encoded, 3 not formalized.
+**Status of the 403 statements:** 384 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -402,16 +402,17 @@ graph TD
   n389["R360 · Mutual fund trusts' December 15 year-end"]:::proven
   n390["R361 · Deposit insurance corporations and their members; demutualized life insurers"]:::proven
   n391["R362 · Part XII.2: a trust's designated income where it has designated beneficiaries"]:::proven
-  n392["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n393["R87 · The student loan interest credit"]:::proven
-  n394["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n395["R35 · An individual's year, to taxable income and tax"]:::proven
-  n396["R48 · The minimum tax"]:::proven
-  n397["R11 · The principal residence exemption"]:::proven
-  n398["R2 · Cost of the substituted property"]:::proven
-  n399["N1 · Inputs decided by other provisions"]:::notFormalized
-  n400["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n401["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n392["R363 · Amounts withheld: the deemed trust, receivers, refunds, interest and the $500 threshold"]:::proven
+  n393["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n394["R87 · The student loan interest credit"]:::proven
+  n395["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n396["R35 · An individual's year, to taxable income and tax"]:::proven
+  n397["R48 · The minimum tax"]:::proven
+  n398["R11 · The principal residence exemption"]:::proven
+  n399["R2 · Cost of the substituted property"]:::proven
+  n400["N1 · Inputs decided by other provisions"]:::notFormalized
+  n401["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n402["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -955,59 +956,62 @@ graph TD
   n389 --> n390
   n121 --> n391
   n390 --> n391
-  n44 --> n392
-  n45 --> n392
-  n57 --> n392
-  n60 --> n392
-  n77 --> n392
-  n78 --> n392
-  n80 --> n392
-  n101 --> n392
-  n102 --> n392
-  n103 --> n392
-  n44 --> n395
-  n45 --> n395
-  n53 --> n395
-  n55 --> n395
-  n56 --> n395
-  n58 --> n395
-  n73 --> n395
-  n74 --> n395
-  n75 --> n395
-  n76 --> n395
-  n81 --> n395
-  n82 --> n395
-  n83 --> n395
-  n84 --> n395
-  n85 --> n395
-  n87 --> n395
-  n88 --> n395
-  n89 --> n395
-  n90 --> n395
-  n91 --> n395
-  n92 --> n395
-  n93 --> n395
-  n94 --> n395
-  n97 --> n395
-  n100 --> n395
-  n393 --> n395
-  n394 --> n395
+  n251 --> n392
+  n387 --> n392
+  n391 --> n392
+  n44 --> n393
+  n45 --> n393
+  n57 --> n393
+  n60 --> n393
+  n77 --> n393
+  n78 --> n393
+  n80 --> n393
+  n101 --> n393
+  n102 --> n393
+  n103 --> n393
+  n44 --> n396
+  n45 --> n396
+  n53 --> n396
+  n55 --> n396
+  n56 --> n396
+  n58 --> n396
+  n73 --> n396
+  n74 --> n396
+  n75 --> n396
+  n76 --> n396
+  n81 --> n396
+  n82 --> n396
+  n83 --> n396
+  n84 --> n396
+  n85 --> n396
+  n87 --> n396
+  n88 --> n396
+  n89 --> n396
+  n90 --> n396
+  n91 --> n396
+  n92 --> n396
+  n93 --> n396
+  n94 --> n396
+  n97 --> n396
+  n100 --> n396
+  n394 --> n396
   n395 --> n396
-  n44 --> n397
-  n50 --> n397
-  n11 --> n398
-  n1 --> n399
-  n5 --> n399
-  n6 --> n399
-  n8 --> n399
-  n37 --> n399
-  n398 --> n399
-  n38 --> n399
-  n30 --> n400
-  n32 --> n401
-  n34 --> n401
-  n39 --> n401
-  n42 --> n401
+  n396 --> n397
+  n44 --> n398
+  n50 --> n398
+  n11 --> n399
+  n1 --> n400
+  n5 --> n400
+  n6 --> n400
+  n8 --> n400
+  n37 --> n400
+  n399 --> n400
+  n38 --> n400
+  n30 --> n401
+  n32 --> n402
+  n34 --> n402
+  n39 --> n402
+  n42 --> n402
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1416,16 +1420,17 @@ graph TD
   n389["R360"]:::proven
   n390["R361"]:::proven
   n391["R362"]:::proven
-  n392["R70"]:::proven
-  n393["R87"]:::proven
-  n394["R94"]:::proven
-  n395["R35"]:::proven
-  n396["R48"]:::proven
-  n397["R11"]:::proven
-  n398["R2"]:::proven
-  n399["N1"]:::notFormalized
-  n400["N2"]:::notFormalized
-  n401["N4"]:::notFormalized
+  n392["R363"]:::proven
+  n393["R70"]:::proven
+  n394["R87"]:::proven
+  n395["R94"]:::proven
+  n396["R35"]:::proven
+  n397["R48"]:::proven
+  n398["R11"]:::proven
+  n399["R2"]:::proven
+  n400["N1"]:::notFormalized
+  n401["N2"]:::notFormalized
+  n402["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2049,68 +2054,71 @@ graph TD
   n389 -.-> n390
   n121 -.-> n391
   n390 -.-> n391
-  n44 --> n392
-  n57 --> n392
-  n45 --> n392
-  n101 --> n392
-  n102 --> n392
-  n103 --> n392
-  n78 --> n392
-  n77 --> n392
-  n80 --> n392
-  n60 -.-> n392
-  n93 --> n395
-  n55 --> n395
-  n94 --> n395
-  n81 --> n395
-  n91 --> n395
-  n84 --> n395
-  n58 --> n395
-  n87 --> n395
-  n97 --> n395
-  n394 --> n395
-  n44 --> n395
-  n73 --> n395
-  n56 --> n395
-  n100 --> n395
-  n92 --> n395
-  n85 --> n395
-  n53 --> n395
-  n45 --> n395
-  n89 --> n395
-  n90 --> n395
-  n393 --> n395
-  n82 --> n395
-  n74 --> n395
-  n83 --> n395
-  n76 --> n395
-  n75 --> n395
-  n88 -.-> n395
+  n251 -.-> n392
+  n387 -.-> n392
+  n391 -.-> n392
+  n44 --> n393
+  n57 --> n393
+  n45 --> n393
+  n101 --> n393
+  n102 --> n393
+  n103 --> n393
+  n78 --> n393
+  n77 --> n393
+  n80 --> n393
+  n60 -.-> n393
+  n93 --> n396
   n55 --> n396
-  n395 --> n396
+  n94 --> n396
   n81 --> n396
   n91 --> n396
   n84 --> n396
   n58 --> n396
   n87 --> n396
+  n97 --> n396
+  n395 --> n396
+  n44 --> n396
   n73 --> n396
-  n45 --> n396
+  n56 --> n396
   n100 --> n396
-  n44 -.-> n397
-  n50 -.-> n397
-  n11 -.-> n398
-  n1 -.-> n399
-  n5 -.-> n399
-  n6 -.-> n399
-  n8 -.-> n399
-  n37 -.-> n399
-  n398 -.-> n399
-  n38 -.-> n399
-  n30 -.-> n400
-  n32 -.-> n401
-  n34 -.-> n401
-  n39 -.-> n401
-  n42 -.-> n401
+  n92 --> n396
+  n85 --> n396
+  n53 --> n396
+  n45 --> n396
+  n89 --> n396
+  n90 --> n396
+  n394 --> n396
+  n82 --> n396
+  n74 --> n396
+  n83 --> n396
+  n76 --> n396
+  n75 --> n396
+  n88 -.-> n396
+  n55 --> n397
+  n396 --> n397
+  n81 --> n397
+  n91 --> n397
+  n84 --> n397
+  n58 --> n397
+  n87 --> n397
+  n73 --> n397
+  n45 --> n397
+  n100 --> n397
+  n44 -.-> n398
+  n50 -.-> n398
+  n11 -.-> n399
+  n1 -.-> n400
+  n5 -.-> n400
+  n6 -.-> n400
+  n8 -.-> n400
+  n37 -.-> n400
+  n399 -.-> n400
+  n38 -.-> n400
+  n30 -.-> n401
+  n32 -.-> n402
+  n34 -.-> n402
+  n39 -.-> n402
+  n42 -.-> n402
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5265,6 +5273,14 @@ A credit union stabilization fund holding at least half its property (by cost) i
 A trust (other than a graduated rate estate, mutual fund trust, exempt, 108(1) excluded or non-resident trust) with a designated beneficiary (a non-resident, an exempt person that bought in, or a trust or partnership tainted by one) that deducts income paid to beneficiaries pays 40% of the least of its designated income (from Canadian real, timber and resource property, Canadian businesses and taxable Canadian property gains, net of their losses), its income, and 100/60 of the deduction; and 2/3 of a designated beneficiary's amateur athlete trust amount; other beneficiaries, and non-residents taxed under Part I, may be credited their proportionate share of the tax, shared through partnerships; the return is due in 90 days; and trustees are liable.
 
 **Lean:** [`Canteen.ITA.DesignatedBeneficiaries.Beneficiary.designated`](../../Canteen/ITA/S210_2/DesignatedBeneficiaries.lean#L55), [`Canteen.ITA.DesignatedBeneficiaries.Beneficiary.designatedFor210_3`](../../Canteen/ITA/S210_2/DesignatedBeneficiaries.lean#L62), [`Canteen.ITA.DesignatedBeneficiaries.Source.counted`](../../Canteen/ITA/S210_2/DesignatedBeneficiaries.lean#L77), [`Canteen.ITA.DesignatedBeneficiaries.designatedIncome`](../../Canteen/ITA/S210_2/DesignatedBeneficiaries.lean#L81), [`Canteen.ITA.DesignatedBeneficiaries.TrustKind.liable`](../../Canteen/ITA/S210_2/DesignatedBeneficiaries.lean#L92), [`Canteen.ITA.DesignatedBeneficiaries.partXII2Tax`](../../Canteen/ITA/S210_2/DesignatedBeneficiaries.lean#L96), [`Canteen.ITA.DesignatedBeneficiaries.amateurTrustTax`](../../Canteen/ITA/S210_2/DesignatedBeneficiaries.lean#L103), [`Canteen.ITA.DesignatedBeneficiaries.credit`](../../Canteen/ITA/S210_2/DesignatedBeneficiaries.lean#L109), [`Canteen.ITA.DesignatedBeneficiaries.memberCredit`](../../Canteen/ITA/S210_2/DesignatedBeneficiaries.lean#L113), [`Canteen.ITA.DesignatedBeneficiaries.returnDue`](../../Canteen/ITA/S210_2/DesignatedBeneficiaries.lean#L116), [`Canteen.ITA.DesignatedBeneficiaries.credit_le`](../../Canteen/ITA/S210_2/DesignatedBeneficiaries.lean#L122), [`Canteen.ITA.DesignatedBeneficiaries.mft_none`](../../Canteen/ITA/S210_2/DesignatedBeneficiaries.lean#L127), [`Canteen.ITA.DesignatedBeneficiaries.residents_none`](../../Canteen/ITA/S210_2/DesignatedBeneficiaries.lean#L129), [`Canteen.ITA.DesignatedBeneficiaries.explain`](../../Canteen/ITA/S210_2/DesignatedBeneficiaries.lean#L132)
+
+### R363. Amounts withheld: the deemed trust, receivers, refunds, interest and the $500 threshold
+
+**Status:** proven · **Citation:** ITA 227(1)-(7.1), (8.1)-(8.6), (9.1)-(16) · **Uses:** R222, R358, R362
+
+Amounts withheld are held in trust for the Crown and, if unremitted, an equal value of the payer's property is the Crown's with its proceeds paid ahead of secured creditors; receivers, trustees, secured creditors and similar persons causing payments are jointly liable; excess Part XIII tax is refunded on application within two years (less other Crown debts), and tax on a repaid shareholder loan up to the tax on an equal dividend; interest on unwithheld employee amounts runs from the 15th of the next month (to April 30 for residents); payers owe the whole unwithheld tax of non-residents; qualifying non-resident employers escape the penalty after reasonable inquiry; the late-remittance penalty applies only above $500 unless knowing; and each establishment is a separate person for repeated failures.
+
+**Lean:** [`Canteen.ITA.WithholdingTrust.distribute`](../../Canteen/ITA/S227/WithholdingTrust.lean#L42), [`Canteen.ITA.WithholdingTrust.Role.specified`](../../Canteen/ITA/S227/WithholdingTrust.lean#L57), [`Canteen.ITA.WithholdingTrust.jointlyLiable`](../../Canteen/ITA/S227/WithholdingTrust.lean#L61), [`Canteen.ITA.WithholdingTrust.excessRefund`](../../Canteen/ITA/S227/WithholdingTrust.lean#L66), [`Canteen.ITA.WithholdingTrust.loanRefund`](../../Canteen/ITA/S227/WithholdingTrust.lean#L71), [`Canteen.ITA.WithholdingTrust.claimAmount`](../../Canteen/ITA/S227/WithholdingTrust.lean#L78), [`Canteen.ITA.WithholdingTrust.interestDays`](../../Canteen/ITA/S227/WithholdingTrust.lean#L81), [`Canteen.ITA.WithholdingTrust.interest`](../../Canteen/ITA/S227/WithholdingTrust.lean#L86), [`Canteen.ITA.WithholdingTrust.taxLiability`](../../Canteen/ITA/S227/WithholdingTrust.lean#L89), [`Canteen.ITA.WithholdingTrust.penaltyApplies`](../../Canteen/ITA/S227/WithholdingTrust.lean#L93), [`Canteen.ITA.WithholdingTrust.penaltyBase`](../../Canteen/ITA/S227/WithholdingTrust.lean#L100), [`Canteen.ITA.WithholdingTrust.repeatFailure`](../../Canteen/ITA/S227/WithholdingTrust.lean#L104), [`Canteen.ITA.WithholdingTrust.dueDespiteAgreement`](../../Canteen/ITA/S227/WithholdingTrust.lean#L107), [`Canteen.ITA.WithholdingTrust.crown_first`](../../Canteen/ITA/S227/WithholdingTrust.lean#L110), [`Canteen.ITA.WithholdingTrust.distribute_sums`](../../Canteen/ITA/S227/WithholdingTrust.lean#L116), [`Canteen.ITA.WithholdingTrust.small_remittance`](../../Canteen/ITA/S227/WithholdingTrust.lean#L121), [`Canteen.ITA.WithholdingTrust.explain`](../../Canteen/ITA/S227/WithholdingTrust.lean#L124)
 
 ### R70. A corporation's year, to taxable income and tax
 

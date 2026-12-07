@@ -361,6 +361,7 @@ import Canteen.ITA.S132_2.MutualFundMergers
 import Canteen.ITA.S132_11.FundYearEnd
 import Canteen.ITA.S137_1.DepositInsurers
 import Canteen.ITA.S210_2.DesignatedBeneficiaries
+import Canteen.ITA.S227.WithholdingTrust
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5237,6 +5238,24 @@ def blueprint : Blueprint where
             ``DesignatedBeneficiaries.credit_le, ``DesignatedBeneficiaries.mft_none,
             ``DesignatedBeneficiaries.residents_none, ``DesignatedBeneficiaries.explain],
           uses := ["R91", "R361"] },
+        { id := "R363", kind := .law, title := "Amounts withheld: the deemed trust, receivers, refunds, interest and the $500 threshold", citation := "ITA 227(1)-(7.1), (8.1)-(8.6), (9.1)-(16)"
+          statement := "Amounts withheld are held in trust for the Crown and, if unremitted, an equal value of the payer's " ++
+            "property is the Crown's with its proceeds paid ahead of secured creditors; receivers, trustees, secured " ++
+            "creditors and similar persons causing payments are jointly liable; excess Part XIII tax is refunded on " ++
+            "application within two years (less other Crown debts), and tax on a repaid shareholder loan up to the " ++
+            "tax on an equal dividend; interest on unwithheld employee amounts runs from the 15th of the next month " ++
+            "(to April 30 for residents); payers owe the whole unwithheld tax of non-residents; qualifying " ++
+            "non-resident employers escape the penalty after reasonable inquiry; the late-remittance penalty applies " ++
+            "only above $500 unless knowing; and each establishment is a separate person for repeated failures."
+          lean := [``WithholdingTrust.distribute, ``WithholdingTrust.Role.specified,
+            ``WithholdingTrust.jointlyLiable, ``WithholdingTrust.excessRefund, ``WithholdingTrust.loanRefund,
+            ``WithholdingTrust.claimAmount, ``WithholdingTrust.interestDays, ``WithholdingTrust.interest,
+            ``WithholdingTrust.taxLiability, ``WithholdingTrust.penaltyApplies,
+            ``WithholdingTrust.penaltyBase, ``WithholdingTrust.repeatFailure,
+            ``WithholdingTrust.dueDespiteAgreement, ``WithholdingTrust.crown_first,
+            ``WithholdingTrust.distribute_sums, ``WithholdingTrust.small_remittance,
+            ``WithholdingTrust.explain],
+          uses := ["R222", "R358", "R362"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
