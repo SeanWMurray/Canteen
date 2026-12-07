@@ -396,6 +396,7 @@ import Canteen.ITA.S161.InstalmentInterest
 import Canteen.ITA.S163.FalseStatements
 import Canteen.ITA.S162.InformationReturnPenalties
 import Canteen.ITA.S49.Options
+import Canteen.ITA.S233_8.CountryByCountry
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -837,3 +838,4 @@ import Canteen.Tests.InstalmentInterest
 import Canteen.Tests.FalseStatements
 import Canteen.Tests.InformationReturnPenalties
 import Canteen.Tests.Options
+import Canteen.Tests.CountryByCountry

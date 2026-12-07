@@ -367,6 +367,7 @@ import Canteen.ITA.S161.InstalmentInterest
 import Canteen.ITA.S163.FalseStatements
 import Canteen.ITA.S162.InformationReturnPenalties
 import Canteen.ITA.S49.Options
+import Canteen.ITA.S233_8.CountryByCountry
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5353,6 +5354,20 @@ def blueprint : Blueprint where
             ``Options.armsLength_expiry, ``Options.call_ge, ``Options.put_le, ``Options.initial_le,
             ``Options.adjusted_same, ``Options.explain],
           uses := ["R8", "R312", "R367"] },
+        { id := "R369", kind := .law, title := "Country-by-country reporting: multinational groups, who files in Canada, surrogate parents and the due date", citation := "ITA 233.8"
+          statement := "A group that consolidates, spans two or more jurisdictions and had at least 750 million euros of revenue " ++
+            "last year must file a country-by-country report: its ultimate parent if resident in Canada, otherwise " ++
+            "each Canadian constituent entity (or one designated) if the parent's jurisdiction requires no report, " ++
+            "has no exchange agreement with Canada, or is in a notified systemic failure, unless a surrogate parent " ++
+            "files in a jurisdiction that exchanges with Canada; the report is due 12 months after the year's end or, " ++
+            "if later, 30 days after a systemic-failure notice."
+          lean := [``CountryByCountry.Group.excluded, ``CountryByCountry.multiJurisdiction,
+            ``CountryByCountry.Group.mne, ``CountryByCountry.partnershipResidence,
+            ``CountryByCountry.Facts.localTrigger, ``CountryByCountry.Surrogate.relieves,
+            ``CountryByCountry.Facts.filer, ``CountryByCountry.twelveMonthsAfter, ``CountryByCountry.dueDate,
+            ``CountryByCountry.excluded_not_mne, ``CountryByCountry.domestic_not_mne,
+            ``CountryByCountry.parent_files, ``CountryByCountry.due_no_notice, ``CountryByCountry.explain],
+          uses := ["R247", "R368"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

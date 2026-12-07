@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 408 statements:** 389 proven, 16 encoded, 3 not formalized.
+**Status of the 409 statements:** 390 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -408,16 +408,17 @@ graph TD
   n395["R366 · Penalties: repeated failure to report, gross negligence, flow-through renunciations, foreign reporting and trust returns"]:::proven
   n396["R367 · Penalties: information returns, missing identifiers, SR&ED claim preparers, partnership returns and non-resident corporations"]:::proven
   n397["R368 · Options: granting, expiry of treasury options, exercise of calls and puts, amended returns and extensions"]:::proven
-  n398["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n399["R87 · The student loan interest credit"]:::proven
-  n400["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n401["R35 · An individual's year, to taxable income and tax"]:::proven
-  n402["R48 · The minimum tax"]:::proven
-  n403["R11 · The principal residence exemption"]:::proven
-  n404["R2 · Cost of the substituted property"]:::proven
-  n405["N1 · Inputs decided by other provisions"]:::notFormalized
-  n406["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n407["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n398["R369 · Country-by-country reporting: multinational groups, who files in Canada, surrogate parents and the due date"]:::proven
+  n399["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n400["R87 · The student loan interest credit"]:::proven
+  n401["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n402["R35 · An individual's year, to taxable income and tax"]:::proven
+  n403["R48 · The minimum tax"]:::proven
+  n404["R11 · The principal residence exemption"]:::proven
+  n405["R2 · Cost of the substituted property"]:::proven
+  n406["N1 · Inputs decided by other provisions"]:::notFormalized
+  n407["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n408["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -976,59 +977,61 @@ graph TD
   n44 --> n397
   n341 --> n397
   n396 --> n397
-  n44 --> n398
-  n45 --> n398
-  n57 --> n398
-  n60 --> n398
-  n77 --> n398
-  n78 --> n398
-  n80 --> n398
-  n101 --> n398
-  n102 --> n398
-  n103 --> n398
-  n44 --> n401
-  n45 --> n401
-  n53 --> n401
-  n55 --> n401
-  n56 --> n401
-  n58 --> n401
-  n73 --> n401
-  n74 --> n401
-  n75 --> n401
-  n76 --> n401
-  n81 --> n401
-  n82 --> n401
-  n83 --> n401
-  n84 --> n401
-  n85 --> n401
-  n87 --> n401
-  n88 --> n401
-  n89 --> n401
-  n90 --> n401
-  n91 --> n401
-  n92 --> n401
-  n93 --> n401
-  n94 --> n401
-  n97 --> n401
-  n100 --> n401
-  n399 --> n401
-  n400 --> n401
+  n276 --> n398
+  n397 --> n398
+  n44 --> n399
+  n45 --> n399
+  n57 --> n399
+  n60 --> n399
+  n77 --> n399
+  n78 --> n399
+  n80 --> n399
+  n101 --> n399
+  n102 --> n399
+  n103 --> n399
+  n44 --> n402
+  n45 --> n402
+  n53 --> n402
+  n55 --> n402
+  n56 --> n402
+  n58 --> n402
+  n73 --> n402
+  n74 --> n402
+  n75 --> n402
+  n76 --> n402
+  n81 --> n402
+  n82 --> n402
+  n83 --> n402
+  n84 --> n402
+  n85 --> n402
+  n87 --> n402
+  n88 --> n402
+  n89 --> n402
+  n90 --> n402
+  n91 --> n402
+  n92 --> n402
+  n93 --> n402
+  n94 --> n402
+  n97 --> n402
+  n100 --> n402
+  n400 --> n402
   n401 --> n402
-  n44 --> n403
-  n50 --> n403
-  n11 --> n404
-  n1 --> n405
-  n5 --> n405
-  n6 --> n405
-  n8 --> n405
-  n37 --> n405
-  n404 --> n405
-  n38 --> n405
-  n30 --> n406
-  n32 --> n407
-  n34 --> n407
-  n39 --> n407
-  n42 --> n407
+  n402 --> n403
+  n44 --> n404
+  n50 --> n404
+  n11 --> n405
+  n1 --> n406
+  n5 --> n406
+  n6 --> n406
+  n8 --> n406
+  n37 --> n406
+  n405 --> n406
+  n38 --> n406
+  n30 --> n407
+  n32 --> n408
+  n34 --> n408
+  n39 --> n408
+  n42 --> n408
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1443,16 +1446,17 @@ graph TD
   n395["R366"]:::proven
   n396["R367"]:::proven
   n397["R368"]:::proven
-  n398["R70"]:::proven
-  n399["R87"]:::proven
-  n400["R94"]:::proven
-  n401["R35"]:::proven
-  n402["R48"]:::proven
-  n403["R11"]:::proven
-  n404["R2"]:::proven
-  n405["N1"]:::notFormalized
-  n406["N2"]:::notFormalized
-  n407["N4"]:::notFormalized
+  n398["R369"]:::proven
+  n399["R70"]:::proven
+  n400["R87"]:::proven
+  n401["R94"]:::proven
+  n402["R35"]:::proven
+  n403["R48"]:::proven
+  n404["R11"]:::proven
+  n405["R2"]:::proven
+  n406["N1"]:::notFormalized
+  n407["N2"]:::notFormalized
+  n408["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2091,68 +2095,70 @@ graph TD
   n44 -.-> n397
   n341 -.-> n397
   n396 -.-> n397
-  n44 --> n398
-  n57 --> n398
-  n45 --> n398
-  n101 --> n398
-  n102 --> n398
-  n103 --> n398
-  n78 --> n398
-  n77 --> n398
-  n80 --> n398
-  n60 -.-> n398
-  n93 --> n401
-  n55 --> n401
-  n94 --> n401
-  n81 --> n401
-  n91 --> n401
-  n84 --> n401
-  n58 --> n401
-  n87 --> n401
-  n97 --> n401
-  n400 --> n401
-  n44 --> n401
-  n73 --> n401
-  n56 --> n401
-  n100 --> n401
-  n92 --> n401
-  n85 --> n401
-  n53 --> n401
-  n45 --> n401
-  n89 --> n401
-  n90 --> n401
-  n399 --> n401
-  n82 --> n401
-  n74 --> n401
-  n83 --> n401
-  n76 --> n401
-  n75 --> n401
-  n88 -.-> n401
+  n276 -.-> n398
+  n397 -.-> n398
+  n44 --> n399
+  n57 --> n399
+  n45 --> n399
+  n101 --> n399
+  n102 --> n399
+  n103 --> n399
+  n78 --> n399
+  n77 --> n399
+  n80 --> n399
+  n60 -.-> n399
+  n93 --> n402
   n55 --> n402
-  n401 --> n402
+  n94 --> n402
   n81 --> n402
   n91 --> n402
   n84 --> n402
   n58 --> n402
   n87 --> n402
+  n97 --> n402
+  n401 --> n402
+  n44 --> n402
   n73 --> n402
-  n45 --> n402
+  n56 --> n402
   n100 --> n402
-  n44 -.-> n403
-  n50 -.-> n403
-  n11 -.-> n404
-  n1 -.-> n405
-  n5 -.-> n405
-  n6 -.-> n405
-  n8 -.-> n405
-  n37 -.-> n405
-  n404 -.-> n405
-  n38 -.-> n405
-  n30 -.-> n406
-  n32 -.-> n407
-  n34 -.-> n407
-  n39 -.-> n407
-  n42 -.-> n407
+  n92 --> n402
+  n85 --> n402
+  n53 --> n402
+  n45 --> n402
+  n89 --> n402
+  n90 --> n402
+  n400 --> n402
+  n82 --> n402
+  n74 --> n402
+  n83 --> n402
+  n76 --> n402
+  n75 --> n402
+  n88 -.-> n402
+  n55 --> n403
+  n402 --> n403
+  n81 --> n403
+  n91 --> n403
+  n84 --> n403
+  n58 --> n403
+  n87 --> n403
+  n73 --> n403
+  n45 --> n403
+  n100 --> n403
+  n44 -.-> n404
+  n50 -.-> n404
+  n11 -.-> n405
+  n1 -.-> n406
+  n5 -.-> n406
+  n6 -.-> n406
+  n8 -.-> n406
+  n37 -.-> n406
+  n405 -.-> n406
+  n38 -.-> n406
+  n30 -.-> n407
+  n32 -.-> n408
+  n34 -.-> n408
+  n39 -.-> n408
+  n42 -.-> n408
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5355,6 +5361,14 @@ A non-resident corporation filing late pays at least the greater of $100 and $25
 Granting an option (other than on a principal residence or a corporation's or trust's own securities to be issued) is a disposition at a nil cost; a treasury option expiring is one too, unless held by and granted to arm's length persons (corporations) or for flow-through expenses; on a call's exercise the premium is added to the vendor's proceeds and the option's cost to the purchaser's cost, and on a put's the option's cost is deducted from the vendor's proceeds and the premium from the grantor's cost; the grantor may amend each earlier grant year to exclude the premium; and extensions are new grants but the same option.
 
 **Lean:** [`Canteen.ITA.Options.Kind`](../../Canteen/ITA/S49/Options.lean#L34), [`Canteen.ITA.Options.grantGain`](../../Canteen/ITA/S49/Options.lean#L44), [`Canteen.ITA.Options.Holder`](../../Canteen/ITA/S49/Options.lean#L50), [`Canteen.ITA.Options.expiryGain`](../../Canteen/ITA/S49/Options.lean#L58), [`Canteen.ITA.Options.callProceeds`](../../Canteen/ITA/S49/Options.lean#L68), [`Canteen.ITA.Options.callCost`](../../Canteen/ITA/S49/Options.lean#L71), [`Canteen.ITA.Options.specifiedAdjustments`](../../Canteen/ITA/S49/Options.lean#L75), [`Canteen.ITA.Options.adjustedBase`](../../Canteen/ITA/S49/Options.lean#L78), [`Canteen.ITA.Options.putProceeds`](../../Canteen/ITA/S49/Options.lean#L82), [`Canteen.ITA.Options.putCost`](../../Canteen/ITA/S49/Options.lean#L85), [`Canteen.ITA.Options.initialYearIncome`](../../Canteen/ITA/S49/Options.lean#L90), [`Canteen.ITA.Options.Written.total`](../../Canteen/ITA/S49/Options.lean#L104), [`Canteen.ITA.Options.Written.proceeds`](../../Canteen/ITA/S49/Options.lean#L106), [`Canteen.ITA.Options.treasury_no_grant`](../../Canteen/ITA/S49/Options.lean#L112), [`Canteen.ITA.Options.armsLength_expiry`](../../Canteen/ITA/S49/Options.lean#L115), [`Canteen.ITA.Options.call_ge`](../../Canteen/ITA/S49/Options.lean#L118), [`Canteen.ITA.Options.put_le`](../../Canteen/ITA/S49/Options.lean#L120), [`Canteen.ITA.Options.initial_le`](../../Canteen/ITA/S49/Options.lean#L122), [`Canteen.ITA.Options.adjusted_same`](../../Canteen/ITA/S49/Options.lean#L127), [`Canteen.ITA.Options.explain`](../../Canteen/ITA/S49/Options.lean#L131)
+
+### R369. Country-by-country reporting: multinational groups, who files in Canada, surrogate parents and the due date
+
+**Status:** proven · **Citation:** ITA 233.8 · **Uses:** R247, R368
+
+A group that consolidates, spans two or more jurisdictions and had at least 750 million euros of revenue last year must file a country-by-country report: its ultimate parent if resident in Canada, otherwise each Canadian constituent entity (or one designated) if the parent's jurisdiction requires no report, has no exchange agreement with Canada, or is in a notified systemic failure, unless a surrogate parent files in a jurisdiction that exchanges with Canada; the report is due 12 months after the year's end or, if later, 30 days after a systemic-failure notice.
+
+**Lean:** [`Canteen.ITA.CountryByCountry.Group.excluded`](../../Canteen/ITA/S233_8/CountryByCountry.lean#L47), [`Canteen.ITA.CountryByCountry.multiJurisdiction`](../../Canteen/ITA/S233_8/CountryByCountry.lean#L50), [`Canteen.ITA.CountryByCountry.Group.mne`](../../Canteen/ITA/S233_8/CountryByCountry.lean#L55), [`Canteen.ITA.CountryByCountry.partnershipResidence`](../../Canteen/ITA/S233_8/CountryByCountry.lean#L58), [`Canteen.ITA.CountryByCountry.Facts.localTrigger`](../../Canteen/ITA/S233_8/CountryByCountry.lean#L89), [`Canteen.ITA.CountryByCountry.Surrogate.relieves`](../../Canteen/ITA/S233_8/CountryByCountry.lean#L93), [`Canteen.ITA.CountryByCountry.Facts.filer`](../../Canteen/ITA/S233_8/CountryByCountry.lean#L106), [`Canteen.ITA.CountryByCountry.twelveMonthsAfter`](../../Canteen/ITA/S233_8/CountryByCountry.lean#L116), [`Canteen.ITA.CountryByCountry.dueDate`](../../Canteen/ITA/S233_8/CountryByCountry.lean#L120), [`Canteen.ITA.CountryByCountry.excluded_not_mne`](../../Canteen/ITA/S233_8/CountryByCountry.lean#L126), [`Canteen.ITA.CountryByCountry.domestic_not_mne`](../../Canteen/ITA/S233_8/CountryByCountry.lean#L129), [`Canteen.ITA.CountryByCountry.parent_files`](../../Canteen/ITA/S233_8/CountryByCountry.lean#L132), [`Canteen.ITA.CountryByCountry.due_no_notice`](../../Canteen/ITA/S233_8/CountryByCountry.lean#L135), [`Canteen.ITA.CountryByCountry.explain`](../../Canteen/ITA/S233_8/CountryByCountry.lean#L137)
 
 ### R70. A corporation's year, to taxable income and tax
 
