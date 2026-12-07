@@ -343,6 +343,7 @@ import Canteen.ITA.S138.TransitionContinuity
 import Canteen.ITA.S131.FundSwitches
 import Canteen.ITA.S93_4.ForeignAccrualBusinessIncome
 import Canteen.ITA.S93_2.ForeignEntityShares
+import Canteen.ITA.S209.CarvedOutIncome
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4938,6 +4939,21 @@ def blueprint : Blueprint where
             ``ForeignEntityShares.deemedControlled, ``ForeignEntityShares.section94_2Applies,
             ``ForeignEntityShares.purposes, ``ForeignEntityShares.explain],
           uses := ["R173", "R343"] },
+        { id := "R345", kind := .law, title := "Tax on carved-out income", citation := "ITA 209 (Part XII.1)"
+          statement := "Resource interests carved out to transfer deductions (capped production payments, interests expected to " ++
+            "end or shrink within 10 years or a head lease's remaining term, those others may acquire, or " ++
+            "flow-through interests, held to reduce this tax) are carved-out property unless earned by farming in, " ++
+            "retained by the farmor, taken on a sale, retained on a disposition or acquired from a non-arm's length " ++
+            "person without an avoidance purpose, held by an exempt person or prescribed; their income without " ++
+            "section 20, Subdivision E and 104 deductions, less attributable COGPE and oil sands CDE, is taxed at " ++
+            "45%, paid in monthly instalments. Proven: the tax never exceeds the carved-out income, and the " ++
+            "instalments and balance add up to it."
+          lean := [``CarvedOutIncome.Property, ``CarvedOutIncome.Property.horizon,
+            ``CarvedOutIncome.Property.shortLived, ``CarvedOutIncome.Exclusion.survives,
+            ``CarvedOutIncome.Property.carvedOut, ``CarvedOutIncome.headLease,
+            ``CarvedOutIncome.Income.carvedOut, ``CarvedOutIncome.tax, ``CarvedOutIncome.instalments,
+            ``CarvedOutIncome.tax_le, ``CarvedOutIncome.instalments_whole, ``CarvedOutIncome.explain],
+          uses := ["R169", "R344"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

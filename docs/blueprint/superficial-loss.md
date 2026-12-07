@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 384 statements:** 365 proven, 16 encoded, 3 not formalized.
+**Status of the 385 statements:** 366 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -384,16 +384,17 @@ graph TD
   n371["R342 · Mutual fund corporations: refund interest, section 84, fund switches and start-ups"]:::proven
   n372["R343 · Foreign accrual business income of CCPCs"]:::proven
   n373["R344 · Non-share foreign corporations and specified unit trusts"]:::proven
-  n374["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n375["R87 · The student loan interest credit"]:::proven
-  n376["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n377["R35 · An individual's year, to taxable income and tax"]:::proven
-  n378["R48 · The minimum tax"]:::proven
-  n379["R11 · The principal residence exemption"]:::proven
-  n380["R2 · Cost of the substituted property"]:::proven
-  n381["N1 · Inputs decided by other provisions"]:::notFormalized
-  n382["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n383["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n374["R345 · Tax on carved-out income"]:::proven
+  n375["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n376["R87 · The student loan interest credit"]:::proven
+  n377["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n378["R35 · An individual's year, to taxable income and tax"]:::proven
+  n379["R48 · The minimum tax"]:::proven
+  n380["R11 · The principal residence exemption"]:::proven
+  n381["R2 · Cost of the substituted property"]:::proven
+  n382["N1 · Inputs decided by other provisions"]:::notFormalized
+  n383["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n384["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -895,59 +896,61 @@ graph TD
   n371 --> n372
   n202 --> n373
   n372 --> n373
-  n44 --> n374
-  n45 --> n374
-  n57 --> n374
-  n60 --> n374
-  n77 --> n374
-  n78 --> n374
-  n80 --> n374
-  n101 --> n374
-  n102 --> n374
-  n103 --> n374
-  n44 --> n377
-  n45 --> n377
-  n53 --> n377
-  n55 --> n377
-  n56 --> n377
-  n58 --> n377
-  n73 --> n377
-  n74 --> n377
-  n75 --> n377
-  n76 --> n377
-  n81 --> n377
-  n82 --> n377
-  n83 --> n377
-  n84 --> n377
-  n85 --> n377
-  n87 --> n377
-  n88 --> n377
-  n89 --> n377
-  n90 --> n377
-  n91 --> n377
-  n92 --> n377
-  n93 --> n377
-  n94 --> n377
-  n97 --> n377
-  n100 --> n377
-  n375 --> n377
-  n376 --> n377
+  n198 --> n374
+  n373 --> n374
+  n44 --> n375
+  n45 --> n375
+  n57 --> n375
+  n60 --> n375
+  n77 --> n375
+  n78 --> n375
+  n80 --> n375
+  n101 --> n375
+  n102 --> n375
+  n103 --> n375
+  n44 --> n378
+  n45 --> n378
+  n53 --> n378
+  n55 --> n378
+  n56 --> n378
+  n58 --> n378
+  n73 --> n378
+  n74 --> n378
+  n75 --> n378
+  n76 --> n378
+  n81 --> n378
+  n82 --> n378
+  n83 --> n378
+  n84 --> n378
+  n85 --> n378
+  n87 --> n378
+  n88 --> n378
+  n89 --> n378
+  n90 --> n378
+  n91 --> n378
+  n92 --> n378
+  n93 --> n378
+  n94 --> n378
+  n97 --> n378
+  n100 --> n378
+  n376 --> n378
   n377 --> n378
-  n44 --> n379
-  n50 --> n379
-  n11 --> n380
-  n1 --> n381
-  n5 --> n381
-  n6 --> n381
-  n8 --> n381
-  n37 --> n381
-  n380 --> n381
-  n38 --> n381
-  n30 --> n382
-  n32 --> n383
-  n34 --> n383
-  n39 --> n383
-  n42 --> n383
+  n378 --> n379
+  n44 --> n380
+  n50 --> n380
+  n11 --> n381
+  n1 --> n382
+  n5 --> n382
+  n6 --> n382
+  n8 --> n382
+  n37 --> n382
+  n381 --> n382
+  n38 --> n382
+  n30 --> n383
+  n32 --> n384
+  n34 --> n384
+  n39 --> n384
+  n42 --> n384
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1338,16 +1341,17 @@ graph TD
   n371["R342"]:::proven
   n372["R343"]:::proven
   n373["R344"]:::proven
-  n374["R70"]:::proven
-  n375["R87"]:::proven
-  n376["R94"]:::proven
-  n377["R35"]:::proven
-  n378["R48"]:::proven
-  n379["R11"]:::proven
-  n380["R2"]:::proven
-  n381["N1"]:::notFormalized
-  n382["N2"]:::notFormalized
-  n383["N4"]:::notFormalized
+  n374["R345"]:::proven
+  n375["R70"]:::proven
+  n376["R87"]:::proven
+  n377["R94"]:::proven
+  n378["R35"]:::proven
+  n379["R48"]:::proven
+  n380["R11"]:::proven
+  n381["R2"]:::proven
+  n382["N1"]:::notFormalized
+  n383["N2"]:::notFormalized
+  n384["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1929,68 +1933,70 @@ graph TD
   n371 -.-> n372
   n202 -.-> n373
   n372 -.-> n373
-  n44 --> n374
-  n57 --> n374
-  n45 --> n374
-  n101 --> n374
-  n102 --> n374
-  n103 --> n374
-  n78 --> n374
-  n77 --> n374
-  n80 --> n374
-  n60 -.-> n374
-  n93 --> n377
-  n55 --> n377
-  n94 --> n377
-  n81 --> n377
-  n91 --> n377
-  n84 --> n377
-  n58 --> n377
-  n87 --> n377
-  n97 --> n377
-  n376 --> n377
-  n44 --> n377
-  n73 --> n377
-  n56 --> n377
-  n100 --> n377
-  n92 --> n377
-  n85 --> n377
-  n53 --> n377
-  n45 --> n377
-  n89 --> n377
-  n90 --> n377
-  n375 --> n377
-  n82 --> n377
-  n74 --> n377
-  n83 --> n377
-  n76 --> n377
-  n75 --> n377
-  n88 -.-> n377
+  n198 -.-> n374
+  n373 -.-> n374
+  n44 --> n375
+  n57 --> n375
+  n45 --> n375
+  n101 --> n375
+  n102 --> n375
+  n103 --> n375
+  n78 --> n375
+  n77 --> n375
+  n80 --> n375
+  n60 -.-> n375
+  n93 --> n378
   n55 --> n378
-  n377 --> n378
+  n94 --> n378
   n81 --> n378
   n91 --> n378
   n84 --> n378
   n58 --> n378
   n87 --> n378
+  n97 --> n378
+  n377 --> n378
+  n44 --> n378
   n73 --> n378
-  n45 --> n378
+  n56 --> n378
   n100 --> n378
-  n44 -.-> n379
-  n50 -.-> n379
-  n11 -.-> n380
-  n1 -.-> n381
-  n5 -.-> n381
-  n6 -.-> n381
-  n8 -.-> n381
-  n37 -.-> n381
-  n380 -.-> n381
-  n38 -.-> n381
-  n30 -.-> n382
-  n32 -.-> n383
-  n34 -.-> n383
-  n39 -.-> n383
-  n42 -.-> n383
+  n92 --> n378
+  n85 --> n378
+  n53 --> n378
+  n45 --> n378
+  n89 --> n378
+  n90 --> n378
+  n376 --> n378
+  n82 --> n378
+  n74 --> n378
+  n83 --> n378
+  n76 --> n378
+  n75 --> n378
+  n88 -.-> n378
+  n55 --> n379
+  n378 --> n379
+  n81 --> n379
+  n91 --> n379
+  n84 --> n379
+  n58 --> n379
+  n87 --> n379
+  n73 --> n379
+  n45 --> n379
+  n100 --> n379
+  n44 -.-> n380
+  n50 -.-> n380
+  n11 -.-> n381
+  n1 -.-> n382
+  n5 -.-> n382
+  n6 -.-> n382
+  n8 -.-> n382
+  n37 -.-> n382
+  n381 -.-> n382
+  n38 -.-> n382
+  n30 -.-> n383
+  n32 -.-> n384
+  n34 -.-> n384
+  n39 -.-> n384
+  n42 -.-> n384
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5001,6 +5007,14 @@ A CCPC or substantive CCPC may elect to treat the part of its controlled foreign
 Equity interests in a non-resident corporation without share capital are classes of 100 shares each, held by value, and a contribution of affiliate shares or debt that increases a class's value is an exchange for new shares unless elected out; and an Australian or Indian unit trust in which a Canadian taxpayer's foreign affiliate and its non-arm's length persons hold at least 10% of a class is, for the taxpayer's affiliate results, 233.4 and 212.3, a non-resident corporation with classes of 100 shares, controlled by the Canadian taxpayer with the greatest equity percentage, with 94.2 switched off. Proven: no holder is deemed to own more than the 100 shares of a class.
 
 **Lean:** [`Canteen.ITA.ForeignEntityShares.deemedShares`](../../Canteen/ITA/S93_2/ForeignEntityShares.lean#L43), [`Canteen.ITA.ForeignEntityShares.classes`](../../Canteen/ITA/S93_2/ForeignEntityShares.lean#L48), [`Canteen.ITA.ForeignEntityShares.deemed_le_100`](../../Canteen/ITA/S93_2/ForeignEntityShares.lean#L60), [`Canteen.ITA.ForeignEntityShares.equityInterest`](../../Canteen/ITA/S93_2/ForeignEntityShares.lean#L70), [`Canteen.ITA.ForeignEntityShares.newSharesIssued`](../../Canteen/ITA/S93_2/ForeignEntityShares.lean#L75), [`Canteen.ITA.ForeignEntityShares.Trust.specified`](../../Canteen/ITA/S93_2/ForeignEntityShares.lean#L90), [`Canteen.ITA.ForeignEntityShares.Situation.applies`](../../Canteen/ITA/S93_2/ForeignEntityShares.lean#L107), [`Canteen.ITA.ForeignEntityShares.controller`](../../Canteen/ITA/S93_2/ForeignEntityShares.lean#L112), [`Canteen.ITA.ForeignEntityShares.deemedControlled`](../../Canteen/ITA/S93_2/ForeignEntityShares.lean#L118), [`Canteen.ITA.ForeignEntityShares.section94_2Applies`](../../Canteen/ITA/S93_2/ForeignEntityShares.lean#L123), [`Canteen.ITA.ForeignEntityShares.purposes`](../../Canteen/ITA/S93_2/ForeignEntityShares.lean#L126), [`Canteen.ITA.ForeignEntityShares.explain`](../../Canteen/ITA/S93_2/ForeignEntityShares.lean#L130)
+
+### R345. Tax on carved-out income
+
+**Status:** proven · **Citation:** ITA 209 (Part XII.1) · **Uses:** R169, R344
+
+Resource interests carved out to transfer deductions (capped production payments, interests expected to end or shrink within 10 years or a head lease's remaining term, those others may acquire, or flow-through interests, held to reduce this tax) are carved-out property unless earned by farming in, retained by the farmor, taken on a sale, retained on a disposition or acquired from a non-arm's length person without an avoidance purpose, held by an exempt person or prescribed; their income without section 20, Subdivision E and 104 deductions, less attributable COGPE and oil sands CDE, is taxed at 45%, paid in monthly instalments. Proven: the tax never exceeds the carved-out income, and the instalments and balance add up to it.
+
+**Lean:** [`Canteen.ITA.CarvedOutIncome.Property`](../../Canteen/ITA/S209/CarvedOutIncome.lean#L45), [`Canteen.ITA.CarvedOutIncome.Property.horizon`](../../Canteen/ITA/S209/CarvedOutIncome.lean#L62), [`Canteen.ITA.CarvedOutIncome.Property.shortLived`](../../Canteen/ITA/S209/CarvedOutIncome.lean#L65), [`Canteen.ITA.CarvedOutIncome.Exclusion.survives`](../../Canteen/ITA/S209/CarvedOutIncome.lean#L69), [`Canteen.ITA.CarvedOutIncome.Property.carvedOut`](../../Canteen/ITA/S209/CarvedOutIncome.lean#L74), [`Canteen.ITA.CarvedOutIncome.headLease`](../../Canteen/ITA/S209/CarvedOutIncome.lean#L81), [`Canteen.ITA.CarvedOutIncome.Income.carvedOut`](../../Canteen/ITA/S209/CarvedOutIncome.lean#L94), [`Canteen.ITA.CarvedOutIncome.tax`](../../Canteen/ITA/S209/CarvedOutIncome.lean#L96), [`Canteen.ITA.CarvedOutIncome.instalments`](../../Canteen/ITA/S209/CarvedOutIncome.lean#L100), [`Canteen.ITA.CarvedOutIncome.tax_le`](../../Canteen/ITA/S209/CarvedOutIncome.lean#L105), [`Canteen.ITA.CarvedOutIncome.instalments_whole`](../../Canteen/ITA/S209/CarvedOutIncome.lean#L110), [`Canteen.ITA.CarvedOutIncome.explain`](../../Canteen/ITA/S209/CarvedOutIncome.lean#L112)
 
 ### R70. A corporation's year, to taxable income and tax
 

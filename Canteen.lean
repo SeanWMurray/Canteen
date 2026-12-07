@@ -372,6 +372,7 @@ import Canteen.ITA.S138.TransitionContinuity
 import Canteen.ITA.S131.FundSwitches
 import Canteen.ITA.S93_4.ForeignAccrualBusinessIncome
 import Canteen.ITA.S93_2.ForeignEntityShares
+import Canteen.ITA.S209.CarvedOutIncome
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -789,3 +790,4 @@ import Canteen.Tests.TransitionContinuity
 import Canteen.Tests.FundSwitches
 import Canteen.Tests.ForeignAccrualBusinessIncome
 import Canteen.Tests.ForeignEntityShares
+import Canteen.Tests.CarvedOutIncome
