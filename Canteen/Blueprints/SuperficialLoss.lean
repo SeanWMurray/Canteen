@@ -385,6 +385,7 @@ import Canteen.ITA.S220.TaxpayerRelief
 import Canteen.ITA.S148.LifeInsurancePolicies
 import Canteen.ITA.S12_2.PolicyAccrual
 import Canteen.ITA.S164.Refunds
+import Canteen.ITA.S230.BooksAndRecords
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5660,6 +5661,25 @@ def blueprint : Blueprint where
             ``Refunds.repayment_le_assessed, ``Refunds.setOff_total, ``Refunds.no_refund_outstanding,
             ``Refunds.explain],
           uses := ["R378", "R379", "R383", "R385"] },
+        { id := "R387", kind := .law, title := "Books and records, audits, requirements, foreign-based information and compliance orders", citation := "ITA 230(1), (2.1) to (8), 231.1(1), (3), 231.2, 231.6, 231.7"
+          statement := "Businesses keep books and records in Canada for six years after the last year they relate to (or the " ++
+            "prescribed period, six years after a late return, through disputes and as demanded, unless the Minister " ++
+            "permits disposal); auditors enter dwellings only with consent or a warrant; requirements about unnamed " ++
+            "persons need judicial authorization; foreign-based information may be required on at least 90 days' " ++
+            "notice, with review suspending the notice and reassessment periods and non-compliance barring the " ++
+            "evidence; and compliance orders issue after five clear days."
+          lean := [``BooksAndRecords.mustKeep, ``BooksAndRecords.placeOk, ``BooksAndRecords.Retention.until,
+            ``BooksAndRecords.Retention.mayDispose, ``BooksAndRecords.readableRequired,
+            ``BooksAndRecords.mayEnter, ``BooksAndRecords.warrantAvailable, ``BooksAndRecords.Service.valid,
+            ``BooksAndRecords.requirementValid, ``BooksAndRecords.authorizationAvailable,
+            ``BooksAndRecords.subject, ``BooksAndRecords.noticeValid, ``BooksAndRecords.reviewTimely,
+            ``BooksAndRecords.unreasonable, ``BooksAndRecords.reviewDays, ``BooksAndRecords.extended,
+            ``BooksAndRecords.evidenceBarred, ``BooksAndRecords.complianceOrder,
+            ``BooksAndRecords.hearingTimely, ``BooksAndRecords.stayed,
+            ``BooksAndRecords.dispose_with_permission, ``BooksAndRecords.no_order_if_privileged,
+            ``BooksAndRecords.related_nonresident_reasonable, ``BooksAndRecords.setAside_not_barred,
+            ``BooksAndRecords.explain],
+          uses := ["R378", "R386"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
