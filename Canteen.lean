@@ -459,6 +459,7 @@ import Canteen.ITA.S127.CreditOrdering
 import Canteen.ITA.S258.ForeignPreferredDividends
 import Canteen.ITA.S20.ReserveRecoveryRules
 import Canteen.ITA.S88.WindUpInterestCapacity
+import Canteen.ITA.S13.VesselClasses
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -963,3 +964,4 @@ import Canteen.Tests.CreditOrdering
 import Canteen.Tests.ForeignPreferredDividends
 import Canteen.Tests.ReserveRecoveryRules
 import Canteen.Tests.WindUpInterestCapacity
+import Canteen.Tests.VesselClasses

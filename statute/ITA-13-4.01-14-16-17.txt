@@ -1,0 +1,13 @@
+Income Tax Act, subsections 13(4.01), (14), (16) and (17)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+13(4.01) For the purposes of subparagraph (4)(c)(ii), the period beginning on March 15, 2020 and ending on March 12, 2022 is not to be counted.
+
+13(14) For the purposes of this section, section 20 and any regulations made under paragraph 20(1)(a), a vessel in respect of which any conversion cost is incurred after March 23, 1967 shall, to the extent of the conversion cost, be deemed to be included in a separate prescribed class.
+
+13(16) Where a vessel owned by a taxpayer is disposed of by the taxpayer, the taxpayer may, if subsection 13(15) does not apply to the proceeds of disposition or if the taxpayer did not make an election under paragraph 13(15)(b) in respect of the vessel, within the time specified for the filing of a return of the taxpayer’s income for the taxation year in which the vessel was disposed of, elect to have the proceeds that would be included in computing the taxpayer’s income for the year under this Part treated as proceeds of disposition of property of another prescribed class that includes a vessel owned by the taxpayer.
+
+13(17) Where a separate prescribed class has been constituted either under this Act or the Canadian Vessel Construction Assistance Act by reason of the conversion of a vessel owned by a taxpayer and the vessel is disposed of by the taxpayer, if no election in respect of the vessel was made under paragraph 13(15)(b), the separate prescribed class constituted by reason of the conversion shall be deemed to have been transferred to the class in which the vessel was included immediately before the disposition thereof.

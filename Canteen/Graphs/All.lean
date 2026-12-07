@@ -417,6 +417,7 @@ import Canteen.ITA.S127.CreditOrdering
 import Canteen.ITA.S258.ForeignPreferredDividends
 import Canteen.ITA.S20.ReserveRecoveryRules
 import Canteen.ITA.S88.WindUpInterestCapacity
+import Canteen.ITA.S13.VesselClasses
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -949,6 +950,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S258.ForeignPreferredDividends, "258 foreign preferred dividends"),
    (`Canteen.ITA.S20.ReserveRecoveryRules, "20, 44, 50 reserves and recoveries"),
    (`Canteen.ITA.S88.WindUpInterestCapacity, "88 interest capacity on a winding-up"),
+   (`Canteen.ITA.S13.VesselClasses, "13 vessel classes"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

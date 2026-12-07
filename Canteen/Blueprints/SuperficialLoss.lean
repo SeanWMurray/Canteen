@@ -430,6 +430,7 @@ import Canteen.ITA.S127.CreditOrdering
 import Canteen.ITA.S258.ForeignPreferredDividends
 import Canteen.ITA.S20.ReserveRecoveryRules
 import Canteen.ITA.S88.WindUpInterestCapacity
+import Canteen.ITA.S13.VesselClasses
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6317,6 +6318,15 @@ def blueprint : Blueprint where
             ``WindUpInterestCapacity.cumulative_mono, ``WindUpInterestCapacity.additionH_le,
             ``WindUpInterestCapacity.explain],
           uses := ["R32", "R144", "R190", "R320", "R430"] },
+        { id := "R432", kind := .law, title := "Vessel conversion classes, the vessel proceeds election, and the pandemic pause in depreciable replacement periods", citation := "ITA 13(4.01), (14), (16), (17)"
+          statement := "A vessel's conversion costs form a separate class that rejoins the vessel's class on its disposition; " ++
+            "the owner may elect to credit a vessel's proceeds to another vessel class it owns, deferring recapture; " ++
+            "and the 13(4) replacement period does not run from March 15, 2020 to March 12, 2022."
+          lean := [``VesselClasses.pausedDays, ``VesselClasses.extendedDeadline, ``VesselClasses.Vessel,
+            ``VesselClasses.Vessel.mergedUcc, ``VesselClasses.Vessel.recapture,
+            ``VesselClasses.Vessel.otherClassUcc, ``VesselClasses.election_helps,
+            ``VesselClasses.conversion_shelters, ``VesselClasses.explain],
+          uses := ["R96", "R122", "R430", "R431"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

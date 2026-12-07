@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 471 statements:** 452 proven, 16 encoded, 3 not formalized.
+**Status of the 472 statements:** 453 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -471,16 +471,17 @@ graph TD
   n458["R429 · Dividends on term preferred and guaranteed shares of non-residents treated as interest, and pre-1978 income bonds"]:::proven
   n459["R430 · Bad debts on class 14.1 property, food and transportation reserves, soft costs against rent, the pandemic pause in replacement periods, and worthless shares revived"]:::proven
   n460["R431 · Interest capacity and adjusted taxable income carried up on a winding-up"]:::proven
-  n461["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n462["R87 · The student loan interest credit"]:::proven
-  n463["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n464["R35 · An individual's year, to taxable income and tax"]:::proven
-  n465["R48 · The minimum tax"]:::proven
-  n466["R11 · The principal residence exemption"]:::proven
-  n467["R2 · Cost of the substituted property"]:::proven
-  n468["N1 · Inputs decided by other provisions"]:::notFormalized
-  n469["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n470["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n461["R432 · Vessel conversion classes, the vessel proceeds election, and the pandemic pause in depreciable replacement periods"]:::proven
+  n462["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n463["R87 · The student loan interest credit"]:::proven
+  n464["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n465["R35 · An individual's year, to taxable income and tax"]:::proven
+  n466["R48 · The minimum tax"]:::proven
+  n467["R11 · The principal residence exemption"]:::proven
+  n468["R2 · Cost of the substituted property"]:::proven
+  n469["N1 · Inputs decided by other provisions"]:::notFormalized
+  n470["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n471["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1224,59 +1225,63 @@ graph TD
   n219 --> n460
   n349 --> n460
   n459 --> n460
-  n44 --> n461
-  n45 --> n461
-  n57 --> n461
-  n60 --> n461
-  n77 --> n461
-  n78 --> n461
-  n80 --> n461
-  n101 --> n461
-  n102 --> n461
-  n103 --> n461
-  n44 --> n464
-  n45 --> n464
-  n53 --> n464
-  n55 --> n464
-  n56 --> n464
-  n58 --> n464
-  n73 --> n464
-  n74 --> n464
-  n75 --> n464
-  n76 --> n464
-  n81 --> n464
-  n82 --> n464
-  n83 --> n464
-  n84 --> n464
-  n85 --> n464
-  n87 --> n464
-  n88 --> n464
-  n89 --> n464
-  n90 --> n464
-  n91 --> n464
-  n92 --> n464
-  n93 --> n464
-  n94 --> n464
-  n97 --> n464
-  n100 --> n464
-  n462 --> n464
-  n463 --> n464
+  n125 --> n461
+  n151 --> n461
+  n459 --> n461
+  n460 --> n461
+  n44 --> n462
+  n45 --> n462
+  n57 --> n462
+  n60 --> n462
+  n77 --> n462
+  n78 --> n462
+  n80 --> n462
+  n101 --> n462
+  n102 --> n462
+  n103 --> n462
+  n44 --> n465
+  n45 --> n465
+  n53 --> n465
+  n55 --> n465
+  n56 --> n465
+  n58 --> n465
+  n73 --> n465
+  n74 --> n465
+  n75 --> n465
+  n76 --> n465
+  n81 --> n465
+  n82 --> n465
+  n83 --> n465
+  n84 --> n465
+  n85 --> n465
+  n87 --> n465
+  n88 --> n465
+  n89 --> n465
+  n90 --> n465
+  n91 --> n465
+  n92 --> n465
+  n93 --> n465
+  n94 --> n465
+  n97 --> n465
+  n100 --> n465
+  n463 --> n465
   n464 --> n465
-  n44 --> n466
-  n50 --> n466
-  n11 --> n467
-  n1 --> n468
-  n5 --> n468
-  n6 --> n468
-  n8 --> n468
-  n37 --> n468
-  n467 --> n468
-  n38 --> n468
-  n30 --> n469
-  n32 --> n470
-  n34 --> n470
-  n39 --> n470
-  n42 --> n470
+  n465 --> n466
+  n44 --> n467
+  n50 --> n467
+  n11 --> n468
+  n1 --> n469
+  n5 --> n469
+  n6 --> n469
+  n8 --> n469
+  n37 --> n469
+  n468 --> n469
+  n38 --> n469
+  n30 --> n470
+  n32 --> n471
+  n34 --> n471
+  n39 --> n471
+  n42 --> n471
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1754,16 +1759,17 @@ graph TD
   n458["R429"]:::proven
   n459["R430"]:::proven
   n460["R431"]:::proven
-  n461["R70"]:::proven
-  n462["R87"]:::proven
-  n463["R94"]:::proven
-  n464["R35"]:::proven
-  n465["R48"]:::proven
-  n466["R11"]:::proven
-  n467["R2"]:::proven
-  n468["N1"]:::notFormalized
-  n469["N2"]:::notFormalized
-  n470["N4"]:::notFormalized
+  n461["R432"]:::proven
+  n462["R70"]:::proven
+  n463["R87"]:::proven
+  n464["R94"]:::proven
+  n465["R35"]:::proven
+  n466["R48"]:::proven
+  n467["R11"]:::proven
+  n468["R2"]:::proven
+  n469["N1"]:::notFormalized
+  n470["N2"]:::notFormalized
+  n471["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2594,68 +2600,72 @@ graph TD
   n219 -.-> n460
   n349 -.-> n460
   n459 -.-> n460
-  n44 --> n461
-  n57 --> n461
-  n45 --> n461
-  n101 --> n461
-  n102 --> n461
-  n103 --> n461
-  n78 --> n461
-  n77 --> n461
-  n80 --> n461
-  n60 -.-> n461
-  n93 --> n464
-  n55 --> n464
-  n94 --> n464
-  n81 --> n464
-  n91 --> n464
-  n84 --> n464
-  n58 --> n464
-  n87 --> n464
-  n97 --> n464
-  n463 --> n464
-  n44 --> n464
-  n73 --> n464
-  n56 --> n464
-  n100 --> n464
-  n92 --> n464
-  n85 --> n464
-  n53 --> n464
-  n45 --> n464
-  n89 --> n464
-  n90 --> n464
-  n462 --> n464
-  n82 --> n464
-  n74 --> n464
-  n83 --> n464
-  n76 --> n464
-  n75 --> n464
-  n88 -.-> n464
+  n125 -.-> n461
+  n151 -.-> n461
+  n459 -.-> n461
+  n460 -.-> n461
+  n44 --> n462
+  n57 --> n462
+  n45 --> n462
+  n101 --> n462
+  n102 --> n462
+  n103 --> n462
+  n78 --> n462
+  n77 --> n462
+  n80 --> n462
+  n60 -.-> n462
+  n93 --> n465
   n55 --> n465
-  n464 --> n465
+  n94 --> n465
   n81 --> n465
   n91 --> n465
   n84 --> n465
   n58 --> n465
   n87 --> n465
+  n97 --> n465
+  n464 --> n465
+  n44 --> n465
   n73 --> n465
-  n45 --> n465
+  n56 --> n465
   n100 --> n465
-  n44 -.-> n466
-  n50 -.-> n466
-  n11 -.-> n467
-  n1 -.-> n468
-  n5 -.-> n468
-  n6 -.-> n468
-  n8 -.-> n468
-  n37 -.-> n468
-  n467 -.-> n468
-  n38 -.-> n468
-  n30 -.-> n469
-  n32 -.-> n470
-  n34 -.-> n470
-  n39 -.-> n470
-  n42 -.-> n470
+  n92 --> n465
+  n85 --> n465
+  n53 --> n465
+  n45 --> n465
+  n89 --> n465
+  n90 --> n465
+  n463 --> n465
+  n82 --> n465
+  n74 --> n465
+  n83 --> n465
+  n76 --> n465
+  n75 --> n465
+  n88 -.-> n465
+  n55 --> n466
+  n465 --> n466
+  n81 --> n466
+  n91 --> n466
+  n84 --> n466
+  n58 --> n466
+  n87 --> n466
+  n73 --> n466
+  n45 --> n466
+  n100 --> n466
+  n44 -.-> n467
+  n50 -.-> n467
+  n11 -.-> n468
+  n1 -.-> n469
+  n5 -.-> n469
+  n6 -.-> n469
+  n8 -.-> n469
+  n37 -.-> n469
+  n468 -.-> n469
+  n38 -.-> n469
+  n30 -.-> n470
+  n32 -.-> n471
+  n34 -.-> n471
+  n39 -.-> n471
+  n42 -.-> n471
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6362,6 +6372,14 @@ A bad debt on a 13(39) disposition is three-quarters deductible; a reserve for u
 On an 88(1.1) winding-up, the subsidiary's excess, absorbed and transferred capacity counts toward the parent's cumulative unused excess capacity in the parent year in which each subsidiary year ended; and when the parent deducts an inherited non-capital loss, the 18.2(1) adjusted taxable income addition uses the subsidiary's interest and add-back amounts for its loss year.
 
 **Lean:** [`Canteen.ITA.WindUpInterestCapacity.Capacity`](../../Canteen/ITA/S88/WindUpInterestCapacity.lean#L24), [`Canteen.ITA.WindUpInterestCapacity.Capacity.unused`](../../Canteen/ITA/S88/WindUpInterestCapacity.lean#L33), [`Canteen.ITA.WindUpInterestCapacity.combined`](../../Canteen/ITA/S88/WindUpInterestCapacity.lean#L35), [`Canteen.ITA.WindUpInterestCapacity.cumulative`](../../Canteen/ITA/S88/WindUpInterestCapacity.lean#L38), [`Canteen.ITA.WindUpInterestCapacity.additionH`](../../Canteen/ITA/S88/WindUpInterestCapacity.lean#L42), [`Canteen.ITA.WindUpInterestCapacity.parentAdditionH`](../../Canteen/ITA/S88/WindUpInterestCapacity.lean#L45), [`Canteen.ITA.WindUpInterestCapacity.cumulative_mono`](../../Canteen/ITA/S88/WindUpInterestCapacity.lean#L49), [`Canteen.ITA.WindUpInterestCapacity.additionH_le`](../../Canteen/ITA/S88/WindUpInterestCapacity.lean#L52), [`Canteen.ITA.WindUpInterestCapacity.explain`](../../Canteen/ITA/S88/WindUpInterestCapacity.lean#L57)
+
+### R432. Vessel conversion classes, the vessel proceeds election, and the pandemic pause in depreciable replacement periods
+
+**Status:** proven · **Citation:** ITA 13(4.01), (14), (16), (17) · **Uses:** R96, R122, R430, R431
+
+A vessel's conversion costs form a separate class that rejoins the vessel's class on its disposition; the owner may elect to credit a vessel's proceeds to another vessel class it owns, deferring recapture; and the 13(4) replacement period does not run from March 15, 2020 to March 12, 2022.
+
+**Lean:** [`Canteen.ITA.VesselClasses.pausedDays`](../../Canteen/ITA/S13/VesselClasses.lean#L28), [`Canteen.ITA.VesselClasses.extendedDeadline`](../../Canteen/ITA/S13/VesselClasses.lean#L33), [`Canteen.ITA.VesselClasses.Vessel`](../../Canteen/ITA/S13/VesselClasses.lean#L38), [`Canteen.ITA.VesselClasses.Vessel.mergedUcc`](../../Canteen/ITA/S13/VesselClasses.lean#L48), [`Canteen.ITA.VesselClasses.Vessel.recapture`](../../Canteen/ITA/S13/VesselClasses.lean#L51), [`Canteen.ITA.VesselClasses.Vessel.otherClassUcc`](../../Canteen/ITA/S13/VesselClasses.lean#L57), [`Canteen.ITA.VesselClasses.election_helps`](../../Canteen/ITA/S13/VesselClasses.lean#L60), [`Canteen.ITA.VesselClasses.conversion_shelters`](../../Canteen/ITA/S13/VesselClasses.lean#L64), [`Canteen.ITA.VesselClasses.explain`](../../Canteen/ITA/S13/VesselClasses.lean#L67)
 
 ### R70. A corporation's year, to taxable income and tax
 

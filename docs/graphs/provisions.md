@@ -445,8 +445,9 @@ flowchart BT
   v436["258 foreign preferred dividends"]:::prov
   v437["20, 44, 50 reserves and recoveries"]:::prov
   v438["88 interest capacity on a winding-up"]:::prov
-  v439["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v440["50(2) bad personal-use debts"]:::prov
+  v439["13 vessel classes"]:::prov
+  v440["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v441["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -602,13 +603,13 @@ flowchart BT
   v385 --> v416
   v385 --> v417
   v385 --> v424
-  v19 --> v439
-  v20 --> v439
-  v32 --> v439
-  v80 --> v439
-  v71 --> v439
-  v81 --> v439
-  v73 --> v439
-  v35 --> v439
+  v19 --> v440
+  v20 --> v440
+  v32 --> v440
+  v80 --> v440
+  v71 --> v440
+  v81 --> v440
+  v73 --> v440
+  v35 --> v440
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
