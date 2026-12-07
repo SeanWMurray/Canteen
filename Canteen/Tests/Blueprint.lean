@@ -439,6 +439,7 @@ R338: proven
 R339: proven
 R340: proven
 R341: proven
+R342: proven
 R70: proven
 R87: proven
 R94: proven

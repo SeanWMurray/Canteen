@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 381 statements:** 362 proven, 16 encoded, 3 not formalized.
+**Status of the 382 statements:** 363 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -381,16 +381,17 @@ graph TD
   n368["R339 · Insurers' property and business transfers"]:::proven
   n369["R340 · Insurers carrying on business in and outside Canada"]:::proven
   n370["R341 · The IFRS 17 transition: signs, reporting, excluded policies and continuity"]:::proven
-  n371["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n372["R87 · The student loan interest credit"]:::proven
-  n373["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n374["R35 · An individual's year, to taxable income and tax"]:::proven
-  n375["R48 · The minimum tax"]:::proven
-  n376["R11 · The principal residence exemption"]:::proven
-  n377["R2 · Cost of the substituted property"]:::proven
-  n378["N1 · Inputs decided by other provisions"]:::notFormalized
-  n379["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n380["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n371["R342 · Mutual fund corporations: refund interest, section 84, fund switches and start-ups"]:::proven
+  n372["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n373["R87 · The student loan interest credit"]:::proven
+  n374["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n375["R35 · An individual's year, to taxable income and tax"]:::proven
+  n376["R48 · The minimum tax"]:::proven
+  n377["R11 · The principal residence exemption"]:::proven
+  n378["R2 · Cost of the substituted property"]:::proven
+  n379["N1 · Inputs decided by other provisions"]:::notFormalized
+  n380["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n381["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -886,59 +887,61 @@ graph TD
   n278 --> n370
   n368 --> n370
   n369 --> n370
-  n44 --> n371
-  n45 --> n371
-  n57 --> n371
-  n60 --> n371
-  n77 --> n371
-  n78 --> n371
-  n80 --> n371
-  n101 --> n371
-  n102 --> n371
-  n103 --> n371
-  n44 --> n374
-  n45 --> n374
-  n53 --> n374
-  n55 --> n374
-  n56 --> n374
-  n58 --> n374
-  n73 --> n374
-  n74 --> n374
-  n75 --> n374
-  n76 --> n374
-  n81 --> n374
-  n82 --> n374
-  n83 --> n374
-  n84 --> n374
-  n85 --> n374
-  n87 --> n374
-  n88 --> n374
-  n89 --> n374
-  n90 --> n374
-  n91 --> n374
-  n92 --> n374
-  n93 --> n374
-  n94 --> n374
-  n97 --> n374
-  n100 --> n374
-  n372 --> n374
-  n373 --> n374
+  n283 --> n371
+  n370 --> n371
+  n44 --> n372
+  n45 --> n372
+  n57 --> n372
+  n60 --> n372
+  n77 --> n372
+  n78 --> n372
+  n80 --> n372
+  n101 --> n372
+  n102 --> n372
+  n103 --> n372
+  n44 --> n375
+  n45 --> n375
+  n53 --> n375
+  n55 --> n375
+  n56 --> n375
+  n58 --> n375
+  n73 --> n375
+  n74 --> n375
+  n75 --> n375
+  n76 --> n375
+  n81 --> n375
+  n82 --> n375
+  n83 --> n375
+  n84 --> n375
+  n85 --> n375
+  n87 --> n375
+  n88 --> n375
+  n89 --> n375
+  n90 --> n375
+  n91 --> n375
+  n92 --> n375
+  n93 --> n375
+  n94 --> n375
+  n97 --> n375
+  n100 --> n375
+  n373 --> n375
   n374 --> n375
-  n44 --> n376
-  n50 --> n376
-  n11 --> n377
-  n1 --> n378
-  n5 --> n378
-  n6 --> n378
-  n8 --> n378
-  n37 --> n378
-  n377 --> n378
-  n38 --> n378
-  n30 --> n379
-  n32 --> n380
-  n34 --> n380
-  n39 --> n380
-  n42 --> n380
+  n375 --> n376
+  n44 --> n377
+  n50 --> n377
+  n11 --> n378
+  n1 --> n379
+  n5 --> n379
+  n6 --> n379
+  n8 --> n379
+  n37 --> n379
+  n378 --> n379
+  n38 --> n379
+  n30 --> n380
+  n32 --> n381
+  n34 --> n381
+  n39 --> n381
+  n42 --> n381
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1326,16 +1329,17 @@ graph TD
   n368["R339"]:::proven
   n369["R340"]:::proven
   n370["R341"]:::proven
-  n371["R70"]:::proven
-  n372["R87"]:::proven
-  n373["R94"]:::proven
-  n374["R35"]:::proven
-  n375["R48"]:::proven
-  n376["R11"]:::proven
-  n377["R2"]:::proven
-  n378["N1"]:::notFormalized
-  n379["N2"]:::notFormalized
-  n380["N4"]:::notFormalized
+  n371["R342"]:::proven
+  n372["R70"]:::proven
+  n373["R87"]:::proven
+  n374["R94"]:::proven
+  n375["R35"]:::proven
+  n376["R48"]:::proven
+  n377["R11"]:::proven
+  n378["R2"]:::proven
+  n379["N1"]:::notFormalized
+  n380["N2"]:::notFormalized
+  n381["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1911,68 +1915,70 @@ graph TD
   n278 --> n370
   n368 -.-> n370
   n369 -.-> n370
-  n44 --> n371
-  n57 --> n371
-  n45 --> n371
-  n101 --> n371
-  n102 --> n371
-  n103 --> n371
-  n78 --> n371
-  n77 --> n371
-  n80 --> n371
-  n60 -.-> n371
-  n93 --> n374
-  n55 --> n374
-  n94 --> n374
-  n81 --> n374
-  n91 --> n374
-  n84 --> n374
-  n58 --> n374
-  n87 --> n374
-  n97 --> n374
-  n373 --> n374
-  n44 --> n374
-  n73 --> n374
-  n56 --> n374
-  n100 --> n374
-  n92 --> n374
-  n85 --> n374
-  n53 --> n374
-  n45 --> n374
-  n89 --> n374
-  n90 --> n374
-  n372 --> n374
-  n82 --> n374
-  n74 --> n374
-  n83 --> n374
-  n76 --> n374
-  n75 --> n374
-  n88 -.-> n374
+  n283 -.-> n371
+  n370 -.-> n371
+  n44 --> n372
+  n57 --> n372
+  n45 --> n372
+  n101 --> n372
+  n102 --> n372
+  n103 --> n372
+  n78 --> n372
+  n77 --> n372
+  n80 --> n372
+  n60 -.-> n372
+  n93 --> n375
   n55 --> n375
-  n374 --> n375
+  n94 --> n375
   n81 --> n375
   n91 --> n375
   n84 --> n375
   n58 --> n375
   n87 --> n375
+  n97 --> n375
+  n374 --> n375
+  n44 --> n375
   n73 --> n375
-  n45 --> n375
+  n56 --> n375
   n100 --> n375
-  n44 -.-> n376
-  n50 -.-> n376
-  n11 -.-> n377
-  n1 -.-> n378
-  n5 -.-> n378
-  n6 -.-> n378
-  n8 -.-> n378
-  n37 -.-> n378
-  n377 -.-> n378
-  n38 -.-> n378
-  n30 -.-> n379
-  n32 -.-> n380
-  n34 -.-> n380
-  n39 -.-> n380
-  n42 -.-> n380
+  n92 --> n375
+  n85 --> n375
+  n53 --> n375
+  n45 --> n375
+  n89 --> n375
+  n90 --> n375
+  n373 --> n375
+  n82 --> n375
+  n74 --> n375
+  n83 --> n375
+  n76 --> n375
+  n75 --> n375
+  n88 -.-> n375
+  n55 --> n376
+  n375 --> n376
+  n81 --> n376
+  n91 --> n376
+  n84 --> n376
+  n58 --> n376
+  n87 --> n376
+  n73 --> n376
+  n45 --> n376
+  n100 --> n376
+  n44 -.-> n377
+  n50 -.-> n377
+  n11 -.-> n378
+  n1 -.-> n379
+  n5 -.-> n379
+  n6 -.-> n379
+  n8 -.-> n379
+  n37 -.-> n379
+  n378 -.-> n379
+  n38 -.-> n379
+  n30 -.-> n380
+  n32 -.-> n381
+  n34 -.-> n381
+  n39 -.-> n381
+  n42 -.-> n381
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4959,6 +4965,14 @@ Anyone undertaking insurance risks carries on an insurance business; a multinati
 Insurance contract balances are signed by how they are reported (reversed for reinsurance held); reported amounts come from IFRS statements, the accepted or a consistent non-consolidated balance sheet, or are nil; the IFRS reserve transition amount is computed without excluded policies, net of acquisition costs 18(9.02) denied; a parent on a wind-up, a new corporation on an amalgamation and a related transferee of an insurance business continue the five-year reversal; and otherwise a discontinued business takes the unreversed balance into its last year, an insurer ceasing to exist being treated as ceasing the business at the latest just before its last year-end. Proven: the insurer's and successor's reversals together are exactly the original schedule, and discontinuance completes the reversal.
 
 **Lean:** [`Canteen.ITA.TransitionContinuity.signed`](../../Canteen/ITA/S138/TransitionContinuity.lean#L38), [`Canteen.ITA.TransitionContinuity.source`](../../Canteen/ITA/S138/TransitionContinuity.lean#L46), [`Canteen.ITA.TransitionContinuity.ifrsTransition`](../../Canteen/ITA/S138/TransitionContinuity.lean#L55), [`Canteen.ITA.TransitionContinuity.continued`](../../Canteen/ITA/S138/TransitionContinuity.lean#L65), [`Canteen.ITA.TransitionContinuity.continued_whole`](../../Canteen/ITA/S138/TransitionContinuity.lean#L71), [`Canteen.ITA.TransitionContinuity.transferApplies`](../../Canteen/ITA/S138/TransitionContinuity.lean#L75), [`Canteen.ITA.TransitionContinuity.transferred`](../../Canteen/ITA/S138/TransitionContinuity.lean#L79), [`Canteen.ITA.TransitionContinuity.discontinue`](../../Canteen/ITA/S138/TransitionContinuity.lean#L87), [`Canteen.ITA.TransitionContinuity.discontinue_completes`](../../Canteen/ITA/S138/TransitionContinuity.lean#L94), [`Canteen.ITA.TransitionContinuity.ceasedAt`](../../Canteen/ITA/S138/TransitionContinuity.lean#L98), [`Canteen.ITA.TransitionContinuity.explain`](../../Canteen/ITA/S138/TransitionContinuity.lean#L102)
+
+### R342. Mutual fund corporations: refund interest, section 84, fund switches and start-ups
+
+**Status:** proven · **Citation:** ITA 131(3)-(4.1), (8.01), (11) · **Uses:** R254, R341
+
+A capital gains refund may be applied to other liabilities and carries interest from the later of 120 days after the year-end and 30 days after a late return, overpaid interest being clawed back; section 84 deems no dividends from a mutual fund corporation (unless an electing labour-sponsored corporation); a switch between investment-fund classes of a mutual fund corporation gets no 51, 85, 85.1, 86 or 87 rollover unless it is a bona fide whole-class reorganization, a same-class switch within one fund, or a Desjardins same-fund exchange, all backed by the same property; corporations incorporated in 2015 to March 21, 2016 could elect to be mutual fund corporations until 2017; and a prescribed labour-sponsored corporation loses its capital dividend account. Proven: a refund applied and paid adds up to the refund.
+
+**Lean:** [`Canteen.ITA.FundSwitches.interestStart`](../../Canteen/ITA/S131/FundSwitches.lean#L43), [`Canteen.ITA.FundSwitches.interestDays`](../../Canteen/ITA/S131/FundSwitches.lean#L51), [`Canteen.ITA.FundSwitches.overpaidInterest`](../../Canteen/ITA/S131/FundSwitches.lean#L54), [`Canteen.ITA.FundSwitches.applyRefund`](../../Canteen/ITA/S131/FundSwitches.lean#L57), [`Canteen.ITA.FundSwitches.applied_whole`](../../Canteen/ITA/S131/FundSwitches.lean#L62), [`Canteen.ITA.FundSwitches.section84Applies`](../../Canteen/ITA/S131/FundSwitches.lean#L66), [`Canteen.ITA.FundSwitches.Exchange`](../../Canteen/ITA/S131/FundSwitches.lean#L72), [`Canteen.ITA.FundSwitches.Exchange.rolloverAvailable`](../../Canteen/ITA/S131/FundSwitches.lean#L90), [`Canteen.ITA.FundSwitches.switch`](../../Canteen/ITA/S131/FundSwitches.lean#L97), [`Canteen.ITA.FundSwitches.deemedMutualFund`](../../Canteen/ITA/S131/FundSwitches.lean#L103), [`Canteen.ITA.FundSwitches.lsvcc`](../../Canteen/ITA/S131/FundSwitches.lean#L123), [`Canteen.ITA.FundSwitches.explain`](../../Canteen/ITA/S131/FundSwitches.lean#L128)
 
 ### R70. A corporation's year, to taxable income and tax
 

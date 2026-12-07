@@ -340,6 +340,7 @@ import Canteen.ITA.S27_1.EmissionsAllowances
 import Canteen.ITA.S138.InsuranceTransfers
 import Canteen.ITA.S138.MultinationalInsurers
 import Canteen.ITA.S138.TransitionContinuity
+import Canteen.ITA.S131.FundSwitches
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4887,6 +4888,20 @@ def blueprint : Blueprint where
             ``TransitionContinuity.discontinue_completes, ``TransitionContinuity.ceasedAt,
             ``TransitionContinuity.explain],
           uses := ["R249", "R339", "R340"] },
+        { id := "R342", kind := .law, title := "Mutual fund corporations: refund interest, section 84, fund switches and start-ups", citation := "ITA 131(3)-(4.1), (8.01), (11)"
+          statement := "A capital gains refund may be applied to other liabilities and carries interest from the later of 120 " ++
+            "days after the year-end and 30 days after a late return, overpaid interest being clawed back; section 84 " ++
+            "deems no dividends from a mutual fund corporation (unless an electing labour-sponsored corporation); a " ++
+            "switch between investment-fund classes of a mutual fund corporation gets no 51, 85, 85.1, 86 or 87 " ++
+            "rollover unless it is a bona fide whole-class reorganization, a same-class switch within one fund, or a " ++
+            "Desjardins same-fund exchange, all backed by the same property; corporations incorporated in 2015 to " ++
+            "March 21, 2016 could elect to be mutual fund corporations until 2017; and a prescribed labour-sponsored " ++
+            "corporation loses its capital dividend account. Proven: a refund applied and paid adds up to the refund."
+          lean := [``FundSwitches.interestStart, ``FundSwitches.interestDays, ``FundSwitches.overpaidInterest,
+            ``FundSwitches.applyRefund, ``FundSwitches.applied_whole, ``FundSwitches.section84Applies,
+            ``FundSwitches.Exchange, ``FundSwitches.Exchange.rolloverAvailable, ``FundSwitches.switch,
+            ``FundSwitches.deemedMutualFund, ``FundSwitches.lsvcc, ``FundSwitches.explain],
+          uses := ["R254", "R341"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
