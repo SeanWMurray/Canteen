@@ -4,8 +4,8 @@ import Canteen.Core.Finding
 import Canteen.ITA.S152.Reassessment
 
 /-!
-# Assessments and determinations: losses, GAAR amounts and partnerships: 152(1), (1.1) to (3), (3.4), (3.5), (4.4), (7) to
-# (10)
+# Assessments and determinations: losses, GAAR amounts and partnerships: 152(1), (1.1) to (3), (3.4), (3.5), (4.4),
+# (7) to (10)
 
 *Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-152-1-3-4.4-7-10.txt`):
 
@@ -109,6 +109,7 @@ theorem alt_le (l c : Bool) (a s x : Cents) (h : alternativeBasis l c a s = some
   · cases h; exact Nat.min_le_left _ _
 
 def explain (m : Members) (fpe filed : Date) : Finding :=
-  ⟨true, [⟨s!"The partnership may be determined until {determinationDeadline m fpe filed}.", "ITA 152(1.4)"⟩], []⟩
+  ⟨true,
+    [⟨s!"The partnership may be determined until {determinationDeadline m fpe filed}.", "ITA 152(1.4)"⟩], []⟩
 
 end Canteen.ITA.Determinations

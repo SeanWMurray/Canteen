@@ -389,6 +389,7 @@ import Canteen.ITA.S230.BooksAndRecords
 import Canteen.ITA.S222.Collections
 import Canteen.ITA.S163_2.ThirdPartyPenalties
 import Canteen.ITA.S152.Determinations
+import Canteen.ITA.S7.OptionRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5724,6 +5725,25 @@ def blueprint : Blueprint where
             ``Determinations.request_needed, ``Determinations.liability_fixed, ``Determinations.alt_le,
             ``Determinations.explain],
           uses := ["R378", "R389"] },
+        { id := "R391", kind := .law, title := "Stock options: the $200,000 vesting limit, the employer's deduction, cash-outs, exchanges and ordering", citation := "ITA 7(1.11), (1.3) to (7), 110(0.1), (1)(e), (1.1) to (1.9), (2.1)"
+          statement := "For employees of non-CCPC employers with over $500 million of revenue, grant-date value vesting in a " ++
+            "year beyond $200,000 is non-qualified: the employee loses the half deduction and the notifying employer " ++
+            "deducts the benefit; employers may elect to forgo deducting cash-outs so employees keep the deduction; " ++
+            "repricings and splits adjust the price test; option and share exchanges that do not increase value are " ++
+            "continuations; and identical securities are disposed of ordinary shares first, then option lots by " ++
+            "agreement, with a 30-day identification."
+          lean := [``OptionRules.specifiedPerson, ``OptionRules.proRataVestingYear,
+            ``OptionRules.nonQualifiedValue, ``OptionRules.nonQualifiedCount, ``OptionRules.split,
+            ``OptionRules.limitApplies, ``OptionRules.notified, ``OptionRules.EmployerClaim.deduction,
+            ``OptionRules.employeeDeduction, ``OptionRules.exerciseOrder, ``OptionRules.cashOutDeduction,
+            ``OptionRules.cashOutEmployeeDeduction, ``OptionRules.adjustedGrantValue,
+            ``OptionRules.repricedAsNewGrant, ``OptionRules.donatedDeduction,
+            ``OptionRules.optionExchangeRollover, ``OptionRules.shareExchangeRollover,
+            ``OptionRules.mftNonArmsLength, ``OptionRules.dispositionOrder, ``OptionRules.identified,
+            ``OptionRules.cancellationBenefit, ``OptionRules.section7Applies, ``OptionRules.employerIncome,
+            ``OptionRules.nonQualified_le, ``OptionRules.under_limit, ``OptionRules.employer_only_nq,
+            ``OptionRules.explain],
+          uses := ["R68", "R369", "R390"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

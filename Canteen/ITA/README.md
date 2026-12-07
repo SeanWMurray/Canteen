@@ -387,6 +387,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S222/Collections.lean`: 222, 224: collection limitation period, garnishment and the 224(1.2) super-priority
 - `S163_2/ThirdPartyPenalties.lean`: 163.2: third-party civil penalties on planners, valuators and preparers
 - `S152/Determinations.lean`: 152(1), (1.1) to (3), (7) to (10): loss, GAAR and partnership determinations and assessments
+- `S7/OptionRules.lean`: 7(1.11), (1.3) to (7), 110(0.1), (1)(e), (1.1) to (1.9), (2.1): the $200,000 vesting limit, employer deduction, cash-outs and exchanges
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

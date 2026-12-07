@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 430 statements:** 411 proven, 16 encoded, 3 not formalized.
+**Status of the 431 statements:** 412 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -430,16 +430,17 @@ graph TD
   n417["R388 · Collection: the limitation period, garnishment and the super-priority for withholdings"]:::proven
   n418["R389 · Third-party civil penalties: planners, valuators and preparers"]:::proven
   n419["R390 · Assessments and determinations: losses, GAAR amounts and partnerships"]:::proven
-  n420["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n421["R87 · The student loan interest credit"]:::proven
-  n422["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n423["R35 · An individual's year, to taxable income and tax"]:::proven
-  n424["R48 · The minimum tax"]:::proven
-  n425["R11 · The principal residence exemption"]:::proven
-  n426["R2 · Cost of the substituted property"]:::proven
-  n427["N1 · Inputs decided by other provisions"]:::notFormalized
-  n428["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n429["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n420["R391 · Stock options: the $200,000 vesting limit, the employer's deduction, cash-outs, exchanges and ordering"]:::proven
+  n421["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n422["R87 · The student loan interest credit"]:::proven
+  n423["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n424["R35 · An individual's year, to taxable income and tax"]:::proven
+  n425["R48 · The minimum tax"]:::proven
+  n426["R11 · The principal residence exemption"]:::proven
+  n427["R2 · Cost of the substituted property"]:::proven
+  n428["N1 · Inputs decided by other provisions"]:::notFormalized
+  n429["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n430["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1049,59 +1050,62 @@ graph TD
   n417 --> n418
   n407 --> n419
   n418 --> n419
-  n44 --> n420
-  n45 --> n420
-  n57 --> n420
-  n60 --> n420
-  n77 --> n420
-  n78 --> n420
-  n80 --> n420
-  n101 --> n420
-  n102 --> n420
-  n103 --> n420
-  n44 --> n423
-  n45 --> n423
-  n53 --> n423
-  n55 --> n423
-  n56 --> n423
-  n58 --> n423
-  n73 --> n423
-  n74 --> n423
-  n75 --> n423
-  n76 --> n423
-  n81 --> n423
-  n82 --> n423
-  n83 --> n423
-  n84 --> n423
-  n85 --> n423
-  n87 --> n423
-  n88 --> n423
-  n89 --> n423
-  n90 --> n423
-  n91 --> n423
-  n92 --> n423
-  n93 --> n423
-  n94 --> n423
-  n97 --> n423
-  n100 --> n423
-  n421 --> n423
-  n422 --> n423
+  n100 --> n420
+  n398 --> n420
+  n419 --> n420
+  n44 --> n421
+  n45 --> n421
+  n57 --> n421
+  n60 --> n421
+  n77 --> n421
+  n78 --> n421
+  n80 --> n421
+  n101 --> n421
+  n102 --> n421
+  n103 --> n421
+  n44 --> n424
+  n45 --> n424
+  n53 --> n424
+  n55 --> n424
+  n56 --> n424
+  n58 --> n424
+  n73 --> n424
+  n74 --> n424
+  n75 --> n424
+  n76 --> n424
+  n81 --> n424
+  n82 --> n424
+  n83 --> n424
+  n84 --> n424
+  n85 --> n424
+  n87 --> n424
+  n88 --> n424
+  n89 --> n424
+  n90 --> n424
+  n91 --> n424
+  n92 --> n424
+  n93 --> n424
+  n94 --> n424
+  n97 --> n424
+  n100 --> n424
+  n422 --> n424
   n423 --> n424
-  n44 --> n425
-  n50 --> n425
-  n11 --> n426
-  n1 --> n427
-  n5 --> n427
-  n6 --> n427
-  n8 --> n427
-  n37 --> n427
-  n426 --> n427
-  n38 --> n427
-  n30 --> n428
-  n32 --> n429
-  n34 --> n429
-  n39 --> n429
-  n42 --> n429
+  n424 --> n425
+  n44 --> n426
+  n50 --> n426
+  n11 --> n427
+  n1 --> n428
+  n5 --> n428
+  n6 --> n428
+  n8 --> n428
+  n37 --> n428
+  n427 --> n428
+  n38 --> n428
+  n30 --> n429
+  n32 --> n430
+  n34 --> n430
+  n39 --> n430
+  n42 --> n430
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1538,16 +1542,17 @@ graph TD
   n417["R388"]:::proven
   n418["R389"]:::proven
   n419["R390"]:::proven
-  n420["R70"]:::proven
-  n421["R87"]:::proven
-  n422["R94"]:::proven
-  n423["R35"]:::proven
-  n424["R48"]:::proven
-  n425["R11"]:::proven
-  n426["R2"]:::proven
-  n427["N1"]:::notFormalized
-  n428["N2"]:::notFormalized
-  n429["N4"]:::notFormalized
+  n420["R391"]:::proven
+  n421["R70"]:::proven
+  n422["R87"]:::proven
+  n423["R94"]:::proven
+  n424["R35"]:::proven
+  n425["R48"]:::proven
+  n426["R11"]:::proven
+  n427["R2"]:::proven
+  n428["N1"]:::notFormalized
+  n429["N2"]:::notFormalized
+  n430["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2238,68 +2243,72 @@ graph TD
   n417 -.-> n418
   n407 --> n419
   n418 -.-> n419
-  n44 --> n420
-  n57 --> n420
-  n45 --> n420
-  n101 --> n420
-  n102 --> n420
-  n103 --> n420
-  n78 --> n420
-  n77 --> n420
-  n80 --> n420
-  n60 -.-> n420
-  n93 --> n423
-  n55 --> n423
-  n94 --> n423
-  n81 --> n423
-  n91 --> n423
-  n84 --> n423
-  n58 --> n423
-  n87 --> n423
-  n97 --> n423
-  n422 --> n423
-  n44 --> n423
-  n73 --> n423
-  n56 --> n423
-  n100 --> n423
-  n92 --> n423
-  n85 --> n423
-  n53 --> n423
-  n45 --> n423
-  n89 --> n423
-  n90 --> n423
-  n421 --> n423
-  n82 --> n423
-  n74 --> n423
-  n83 --> n423
-  n76 --> n423
-  n75 --> n423
-  n88 -.-> n423
+  n407 --> n420
+  n100 -.-> n420
+  n398 -.-> n420
+  n419 -.-> n420
+  n44 --> n421
+  n57 --> n421
+  n45 --> n421
+  n101 --> n421
+  n102 --> n421
+  n103 --> n421
+  n78 --> n421
+  n77 --> n421
+  n80 --> n421
+  n60 -.-> n421
+  n93 --> n424
   n55 --> n424
-  n423 --> n424
+  n94 --> n424
   n81 --> n424
   n91 --> n424
   n84 --> n424
   n58 --> n424
   n87 --> n424
+  n97 --> n424
+  n423 --> n424
+  n44 --> n424
   n73 --> n424
-  n45 --> n424
+  n56 --> n424
   n100 --> n424
-  n44 -.-> n425
-  n50 -.-> n425
-  n11 -.-> n426
-  n1 -.-> n427
-  n5 -.-> n427
-  n6 -.-> n427
-  n8 -.-> n427
-  n37 -.-> n427
-  n426 -.-> n427
-  n38 -.-> n427
-  n30 -.-> n428
-  n32 -.-> n429
-  n34 -.-> n429
-  n39 -.-> n429
-  n42 -.-> n429
+  n92 --> n424
+  n85 --> n424
+  n53 --> n424
+  n45 --> n424
+  n89 --> n424
+  n90 --> n424
+  n422 --> n424
+  n82 --> n424
+  n74 --> n424
+  n83 --> n424
+  n76 --> n424
+  n75 --> n424
+  n88 -.-> n424
+  n55 --> n425
+  n424 --> n425
+  n81 --> n425
+  n91 --> n425
+  n84 --> n425
+  n58 --> n425
+  n87 --> n425
+  n73 --> n425
+  n45 --> n425
+  n100 --> n425
+  n44 -.-> n426
+  n50 -.-> n426
+  n11 -.-> n427
+  n1 -.-> n428
+  n5 -.-> n428
+  n6 -.-> n428
+  n8 -.-> n428
+  n37 -.-> n428
+  n427 -.-> n428
+  n38 -.-> n428
+  n30 -.-> n429
+  n32 -.-> n430
+  n34 -.-> n430
+  n39 -.-> n430
+  n42 -.-> n430
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5678,6 +5687,14 @@ A person who knowingly or culpably makes a false statement another could use pay
 Loss determinations are made only on request and bind both sides; GAAR amounts are determined only while relevant to a year not yet ended; a partnership's income and loss may be determined within 3 years after the later of its information return's due date and filing, binding members who may be reassessed within a year after appeals; liability does not depend on assessment; and an alternative basis may support an assessment after the normal reassessment period unless lost evidence prevents it.
 
 **Lean:** [`Canteen.ITA.Determinations.lossDetermined`](../../Canteen/ITA/S152/Determinations.lean#L44), [`Canteen.ITA.Determinations.gaarDetermination`](../../Canteen/ITA/S152/Determinations.lean#L47), [`Canteen.ITA.Determinations.gaarAmountDeterminable`](../../Canteen/ITA/S152/Determinations.lean#L50), [`Canteen.ITA.Determinations.returnDue`](../../Canteen/ITA/S152/Determinations.lean#L60), [`Canteen.ITA.Determinations.determinationDeadline`](../../Canteen/ITA/S152/Determinations.lean#L69), [`Canteen.ITA.Determinations.waiverValid`](../../Canteen/ITA/S152/Determinations.lean#L74), [`Canteen.ITA.Determinations.memberDeadline`](../../Canteen/ITA/S152/Determinations.lean#L77), [`Canteen.ITA.Determinations.nonExistenceDeadline`](../../Canteen/ITA/S152/Determinations.lean#L80), [`Canteen.ITA.Determinations.determinationValid`](../../Canteen/ITA/S152/Determinations.lean#L84), [`Canteen.ITA.Determinations.liability`](../../Canteen/ITA/S152/Determinations.lean#L89), [`Canteen.ITA.Determinations.alternativeBasis`](../../Canteen/ITA/S152/Determinations.lean#L92), [`Canteen.ITA.Determinations.assessedForAgreements`](../../Canteen/ITA/S152/Determinations.lean#L97), [`Canteen.ITA.Determinations.request_needed`](../../Canteen/ITA/S152/Determinations.lean#L102), [`Canteen.ITA.Determinations.liability_fixed`](../../Canteen/ITA/S152/Determinations.lean#L104), [`Canteen.ITA.Determinations.alt_le`](../../Canteen/ITA/S152/Determinations.lean#L106), [`Canteen.ITA.Determinations.explain`](../../Canteen/ITA/S152/Determinations.lean#L111)
+
+### R391. Stock options: the $200,000 vesting limit, the employer's deduction, cash-outs, exchanges and ordering
+
+**Status:** proven · **Citation:** ITA 7(1.11), (1.3) to (7), 110(0.1), (1)(e), (1.1) to (1.9), (2.1) · **Uses:** R68, R369, R390
+
+For employees of non-CCPC employers with over $500 million of revenue, grant-date value vesting in a year beyond $200,000 is non-qualified: the employee loses the half deduction and the notifying employer deducts the benefit; employers may elect to forgo deducting cash-outs so employees keep the deduction; repricings and splits adjust the price test; option and share exchanges that do not increase value are continuations; and identical securities are disposed of ordinary shares first, then option lots by agreement, with a 30-day identification.
+
+**Lean:** [`Canteen.ITA.OptionRules.specifiedPerson`](../../Canteen/ITA/S7/OptionRules.lean#L52), [`Canteen.ITA.OptionRules.proRataVestingYear`](../../Canteen/ITA/S7/OptionRules.lean#L56), [`Canteen.ITA.OptionRules.nonQualifiedValue`](../../Canteen/ITA/S7/OptionRules.lean#L66), [`Canteen.ITA.OptionRules.nonQualifiedCount`](../../Canteen/ITA/S7/OptionRules.lean#L70), [`Canteen.ITA.OptionRules.split`](../../Canteen/ITA/S7/OptionRules.lean#L73), [`Canteen.ITA.OptionRules.limitApplies`](../../Canteen/ITA/S7/OptionRules.lean#L79), [`Canteen.ITA.OptionRules.notified`](../../Canteen/ITA/S7/OptionRules.lean#L85), [`Canteen.ITA.OptionRules.EmployerClaim.deduction`](../../Canteen/ITA/S7/OptionRules.lean#L102), [`Canteen.ITA.OptionRules.employeeDeduction`](../../Canteen/ITA/S7/OptionRules.lean#L107), [`Canteen.ITA.OptionRules.exerciseOrder`](../../Canteen/ITA/S7/OptionRules.lean#L111), [`Canteen.ITA.OptionRules.cashOutDeduction`](../../Canteen/ITA/S7/OptionRules.lean#L118), [`Canteen.ITA.OptionRules.cashOutEmployeeDeduction`](../../Canteen/ITA/S7/OptionRules.lean#L123), [`Canteen.ITA.OptionRules.adjustedGrantValue`](../../Canteen/ITA/S7/OptionRules.lean#L129), [`Canteen.ITA.OptionRules.repricedAsNewGrant`](../../Canteen/ITA/S7/OptionRules.lean#L133), [`Canteen.ITA.OptionRules.donatedDeduction`](../../Canteen/ITA/S7/OptionRules.lean#L138), [`Canteen.ITA.OptionRules.optionExchangeRollover`](../../Canteen/ITA/S7/OptionRules.lean#L144), [`Canteen.ITA.OptionRules.shareExchangeRollover`](../../Canteen/ITA/S7/OptionRules.lean#L148), [`Canteen.ITA.OptionRules.mftNonArmsLength`](../../Canteen/ITA/S7/OptionRules.lean#L152), [`Canteen.ITA.OptionRules.dispositionOrder`](../../Canteen/ITA/S7/OptionRules.lean#L167), [`Canteen.ITA.OptionRules.identified`](../../Canteen/ITA/S7/OptionRules.lean#L177), [`Canteen.ITA.OptionRules.cancellationBenefit`](../../Canteen/ITA/S7/OptionRules.lean#L181), [`Canteen.ITA.OptionRules.section7Applies`](../../Canteen/ITA/S7/OptionRules.lean#L186), [`Canteen.ITA.OptionRules.employerIncome`](../../Canteen/ITA/S7/OptionRules.lean#L189), [`Canteen.ITA.OptionRules.nonQualified_le`](../../Canteen/ITA/S7/OptionRules.lean#L196), [`Canteen.ITA.OptionRules.under_limit`](../../Canteen/ITA/S7/OptionRules.lean#L198), [`Canteen.ITA.OptionRules.employer_only_nq`](../../Canteen/ITA/S7/OptionRules.lean#L200), [`Canteen.ITA.OptionRules.explain`](../../Canteen/ITA/S7/OptionRules.lean#L203)
 
 ### R70. A corporation's year, to taxable income and tax
 
