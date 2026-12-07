@@ -351,6 +351,7 @@ import Canteen.ITA.S19.Advertising
 import Canteen.ITA.S80_1.ExpropriationAssets
 import Canteen.ITA.S76.PaymentInKind
 import Canteen.ITA.S67_7.DeniedOutlays
+import Canteen.ITA.S9.BusinessIncome
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5069,6 +5070,19 @@ def blueprint : Blueprint where
             ``DeniedOutlays.rentalDeductible, ``DeniedOutlays.nonCompliant_days_le,
             ``DeniedOutlays.nonCompliant_le, ``DeniedOutlays.compliant_all, ``DeniedOutlays.explain],
           uses := ["R210", "R351"] },
+        { id := "R353", kind := .law, title := "Income and loss from a business or property, and a proprietor's fiscal periods", citation := "ITA 9, 11, 13(5.5), (12), (18.1), 18(9.02)"
+          statement := "Income from a business or property is its profit for the year and a loss is computed by the same rules, " ++
+            "capital gains and losses on disposing of a property being no part of its income or loss; a proprietor's " ++
+            "business income for a year is that of the fiscal periods ending in it (plus 34.1 additional income); a " ++
+            "20(1)(cc) amount on account of capital cost is capital cost allowance in the later of the year and the " ++
+            "year of acquisition; a lease cancellation payment is not for the use of the property; the Class 43.1 " ++
+            "Technical Guide is conclusive on engineering matters; and an insurer's acquisition outlay is for " ++
+            "services in the year the policy is issued."
+          lean := [``BusinessIncome.counted, ``BusinessIncome.profit, ``BusinessIncome.proprietorIncome,
+            ``BusinessIncome.forUseOfProperty, ``BusinessIncome.deemedCcaYear, ``BusinessIncome.meetsCriteria,
+            ``BusinessIncome.servicesYear, ``BusinessIncome.profit_one_sided, ``BusinessIncome.single_period,
+            ``BusinessIncome.deemed_after_acquired, ``BusinessIncome.explain],
+          uses := ["R96", "R143", "R352"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -1,0 +1,23 @@
+Income Tax Act, sections 9 and 11, subsections 13(5.5), (12) and (18.1), and 18(9.02)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+9(1) Subject to this Part, a taxpayer’s income for a taxation year from a business or property is the taxpayer’s profit from that business or property for the year.
+
+9(2) Subject to section 31, a taxpayer’s loss for a taxation year from a business or property is the amount of the taxpayer’s loss, if any, for the taxation year from that source computed by applying the provisions of this Act respecting computation of income from that source with such modifications as the circumstances require.
+
+9(3) In this Act, “income from a property” does not include any capital gain from the disposition of that property and “loss from a property” does not include any capital loss from the disposition of that property.
+
+11(1) Subject to section 34.1, if an individual is a proprietor of a business, the individual’s income from the business for a taxation year is deemed to be the individual’s income from the business for the fiscal periods of the business that end in the year.
+
+11(2) Where an individual’s income for a taxation year includes income from a business the fiscal period of which does not coincide with the calendar year, unless the context otherwise requires, a reference in this Subdivision or section 80.3 to a “taxation year” or “year” shall, in respect of the business, be read as a reference to a fiscal period of the business ending in the year.
+
+13(5.5) For the purposes of subsection 13(5.4), an amount deductible by a taxpayer under paragraph 20(1)(z) or 20(1)(z.1) in respect of a cancellation of a lease of property shall, for greater certainty, be deemed not to be an outlay or expense that was made or incurred by the taxpayer for the use of, or the right to use, the property.
+
+13(12) Where, in computing the income of a taxpayer for a taxation year, an amount has been deducted under paragraph 20(1)(cc) or the taxpayer has elected under subsection 20(9) to make a deduction in respect of an amount that would otherwise have been deductible under that paragraph, the amount shall, if it was a payment on account of the capital cost of depreciable property, be deemed to have been allowed to the taxpayer in respect of the property under regulations made under paragraph 20(1)(a) in computing the income of the taxpayer(a)for the year, or(b)for the year in which the property was acquired,whichever is the later.
+
+13(18.1) For the purpose of determining whether property meets the criteria set out in the Income Tax Regulations in respect of prescribed energy conservation property, the Technical Guide to Class 43.1 and 43.2, as amended from time to time and published by the Department of Natural Resources, shall apply conclusively with respect to engineering and scientific matters.
+
+18(9.02) For the purpose of subsection (9), an outlay or expense made or incurred by an insurer in a taxation year on account of the acquisition of an insurance policy at any time prior to the issuance of the policy is deemed to be an expense incurred as consideration for services rendered in the particular year that the policy is issued.
