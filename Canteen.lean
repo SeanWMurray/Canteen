@@ -420,6 +420,7 @@ import Canteen.ITA.S163_2.ThirdPartyPenalties
 import Canteen.ITA.S152.Determinations
 import Canteen.ITA.S7.OptionRules
 import Canteen.ITA.S250.InternationalShipping
+import Canteen.ITA.S156.IndividualInstalments
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -885,3 +886,4 @@ import Canteen.Tests.ThirdPartyPenalties
 import Canteen.Tests.Determinations
 import Canteen.Tests.OptionRules
 import Canteen.Tests.InternationalShipping
+import Canteen.Tests.IndividualInstalments

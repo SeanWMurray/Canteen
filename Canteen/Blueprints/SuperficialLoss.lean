@@ -391,6 +391,7 @@ import Canteen.ITA.S163_2.ThirdPartyPenalties
 import Canteen.ITA.S152.Determinations
 import Canteen.ITA.S7.OptionRules
 import Canteen.ITA.S250.InternationalShipping
+import Canteen.ITA.S156.IndividualInstalments
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5762,6 +5763,20 @@ def blueprint : Blueprint where
             ``InternationalShipping.recaptureExempt, ``InternationalShipping.no_election,
             ``InternationalShipping.vessel_le, ``InternationalShipping.explain],
           uses := ["R248", "R391"] },
+        { id := "R393", kind := .law, title := "Instalments by individuals: sole proprietors, farmers and fishers", citation := "ITA 155, 156, 156.1"
+          statement := "An individual whose net tax owing exceeds $3,000 ($1,800 in Quebec) this year and in either of the two " ++
+            "preceding years pays quarterly a quarter of the estimate or prior base, or the no-calculation amounts " ++
+            "from the two preceding bases; a farmer or fisher (exempt if any of the three years is within the " ++
+            "threshold) pays two-thirds by December 31; nothing falls due after death; and the balance is due on the " ++
+            "balance-due day."
+          lean := [``IndividualInstalments.threshold, ``IndividualInstalments.Taxes.netTaxOwing,
+            ``IndividualInstalments.required, ``IndividualInstalments.quarterDays,
+            ``IndividualInstalments.Method.payments, ``IndividualInstalments.mftPayments,
+            ``IndividualInstalments.farmerPayment, ``IndividualInstalments.leastTotal,
+            ``IndividualInstalments.dueBeforeDeath, ``IndividualInstalments.balance,
+            ``IndividualInstalments.gre_exempt, ``IndividualInstalments.estimate_four,
+            ``IndividualInstalments.explain],
+          uses := ["R365", "R392"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
