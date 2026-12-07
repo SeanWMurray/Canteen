@@ -1,0 +1,21 @@
+Income Tax Act, subsections 249(1) to (3) and section 99
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+249(1) In this Act, except as expressly otherwise provided, a taxation year is(a)in the case of a corporation or Canadian resident partnership, a fiscal period;(b)in the case of a graduated rate estate, the period for which the accounts of the estate are made up for purposes of assessment under this Act; and(c)in any other case, a calendar year.
+
+249(1.1) When a taxation year is referred to by reference to a calendar year, the reference is to the taxation year or taxation years that coincide with, or that end in, that calendar year.
+
+249(2) For the purposes of this Act,(a)a reference to a taxation year ending in another year includes a reference to a taxation year ending coincidentally with that other year; and(b)a reference to a fiscal period ending in a taxation year includes a reference to a fiscal period ending coincidentally with that year.
+
+249(3) If a fiscal period of a corporation exceeds 365 days and for that reason the corporation does not have a taxation year that ends in a particular calendar year, for the purposes of this Act,(a)the corporation’s first taxation year that would otherwise end in the immediately following calendar year is deemed to end on the last day of the particular calendar year and its next taxation year is deemed to commence on the first day of the immediately following calendar year; and(b)the corporation’s first fiscal period that would otherwise end in the immediately following calendar year is deemed to end on the last day of the particular calendar year and its next fiscal period is deemed to commence on the first day of the immediately following calendar year.
+
+99(1) Subject to subsection (2), if, at any particular time in a fiscal period of a partnership, the partnership would, if this Act were read without reference to subsection 98(1), have ceased to exist, the fiscal period is deemed to have ended immediately before the time that is immediately before that particular time.
+
+99(2) Where an individual was a member of a partnership that, at any time in a fiscal period of a partnership, has or would have, but for subsection 98(1), ceased to exist, for the purposes of computing the individual’s income for a taxation year the partnership’s fiscal period may, if the individual so elects and subsection 249.1(4) does not apply in respect of the partnership, be deemed to have ended immediately before the time when the fiscal period of the partnership would have ended if the partnership had not so ceased to exist.
+
+99(3) An election under subsection 99(2) is not valid unless the individual was resident in Canada at the time when the fiscal period of the partnership would, if the election were valid, be deemed to have ended.
+
+99(4) An election under subsection 99(2) is not valid if, for the individual’s taxation year in which a fiscal period of the partnership would not, if the election were valid, be deemed to have ended but in which it would otherwise have ended, the individual elects to have applicable the rules set out in the Income Tax Application Rules that apply when two or more fiscal periods of a partnership end in the same taxation year.

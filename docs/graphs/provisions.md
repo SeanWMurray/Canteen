@@ -359,8 +359,9 @@ flowchart BT
   v350["93.4 FABI"]:::prov
   v351["93.3 specified trusts"]:::prov
   v352["209 carved-out income"]:::prov
-  v353["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v354["50(2) bad personal-use debts"]:::prov
+  v353["249(1) taxation years"]:::prov
+  v354["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v355["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -498,13 +499,13 @@ flowchart BT
   v26 --> v346
   v256 --> v348
   v180 --> v350
-  v19 --> v353
-  v20 --> v353
-  v32 --> v353
-  v80 --> v353
-  v71 --> v353
-  v81 --> v353
-  v73 --> v353
-  v35 --> v353
+  v19 --> v354
+  v20 --> v354
+  v32 --> v354
+  v80 --> v354
+  v71 --> v354
+  v81 --> v354
+  v73 --> v354
+  v35 --> v354
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

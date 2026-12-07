@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 385 statements:** 366 proven, 16 encoded, 3 not formalized.
+**Status of the 386 statements:** 367 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -385,16 +385,17 @@ graph TD
   n372["R343 · Foreign accrual business income of CCPCs"]:::proven
   n373["R344 · Non-share foreign corporations and specified unit trusts"]:::proven
   n374["R345 · Tax on carved-out income"]:::proven
-  n375["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n376["R87 · The student loan interest credit"]:::proven
-  n377["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n378["R35 · An individual's year, to taxable income and tax"]:::proven
-  n379["R48 · The minimum tax"]:::proven
-  n380["R11 · The principal residence exemption"]:::proven
-  n381["R2 · Cost of the substituted property"]:::proven
-  n382["N1 · Inputs decided by other provisions"]:::notFormalized
-  n383["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n384["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n375["R346 · Taxation years and a ceasing partnership's fiscal period"]:::proven
+  n376["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n377["R87 · The student loan interest credit"]:::proven
+  n378["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n379["R35 · An individual's year, to taxable income and tax"]:::proven
+  n380["R48 · The minimum tax"]:::proven
+  n381["R11 · The principal residence exemption"]:::proven
+  n382["R2 · Cost of the substituted property"]:::proven
+  n383["N1 · Inputs decided by other provisions"]:::notFormalized
+  n384["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n385["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -898,59 +899,61 @@ graph TD
   n372 --> n373
   n198 --> n374
   n373 --> n374
-  n44 --> n375
-  n45 --> n375
-  n57 --> n375
-  n60 --> n375
-  n77 --> n375
-  n78 --> n375
-  n80 --> n375
-  n101 --> n375
-  n102 --> n375
-  n103 --> n375
-  n44 --> n378
-  n45 --> n378
-  n53 --> n378
-  n55 --> n378
-  n56 --> n378
-  n58 --> n378
-  n73 --> n378
-  n74 --> n378
-  n75 --> n378
-  n76 --> n378
-  n81 --> n378
-  n82 --> n378
-  n83 --> n378
-  n84 --> n378
-  n85 --> n378
-  n87 --> n378
-  n88 --> n378
-  n89 --> n378
-  n90 --> n378
-  n91 --> n378
-  n92 --> n378
-  n93 --> n378
-  n94 --> n378
-  n97 --> n378
-  n100 --> n378
-  n376 --> n378
-  n377 --> n378
+  n244 --> n375
+  n374 --> n375
+  n44 --> n376
+  n45 --> n376
+  n57 --> n376
+  n60 --> n376
+  n77 --> n376
+  n78 --> n376
+  n80 --> n376
+  n101 --> n376
+  n102 --> n376
+  n103 --> n376
+  n44 --> n379
+  n45 --> n379
+  n53 --> n379
+  n55 --> n379
+  n56 --> n379
+  n58 --> n379
+  n73 --> n379
+  n74 --> n379
+  n75 --> n379
+  n76 --> n379
+  n81 --> n379
+  n82 --> n379
+  n83 --> n379
+  n84 --> n379
+  n85 --> n379
+  n87 --> n379
+  n88 --> n379
+  n89 --> n379
+  n90 --> n379
+  n91 --> n379
+  n92 --> n379
+  n93 --> n379
+  n94 --> n379
+  n97 --> n379
+  n100 --> n379
+  n377 --> n379
   n378 --> n379
-  n44 --> n380
-  n50 --> n380
-  n11 --> n381
-  n1 --> n382
-  n5 --> n382
-  n6 --> n382
-  n8 --> n382
-  n37 --> n382
-  n381 --> n382
-  n38 --> n382
-  n30 --> n383
-  n32 --> n384
-  n34 --> n384
-  n39 --> n384
-  n42 --> n384
+  n379 --> n380
+  n44 --> n381
+  n50 --> n381
+  n11 --> n382
+  n1 --> n383
+  n5 --> n383
+  n6 --> n383
+  n8 --> n383
+  n37 --> n383
+  n382 --> n383
+  n38 --> n383
+  n30 --> n384
+  n32 --> n385
+  n34 --> n385
+  n39 --> n385
+  n42 --> n385
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1342,16 +1345,17 @@ graph TD
   n372["R343"]:::proven
   n373["R344"]:::proven
   n374["R345"]:::proven
-  n375["R70"]:::proven
-  n376["R87"]:::proven
-  n377["R94"]:::proven
-  n378["R35"]:::proven
-  n379["R48"]:::proven
-  n380["R11"]:::proven
-  n381["R2"]:::proven
-  n382["N1"]:::notFormalized
-  n383["N2"]:::notFormalized
-  n384["N4"]:::notFormalized
+  n375["R346"]:::proven
+  n376["R70"]:::proven
+  n377["R87"]:::proven
+  n378["R94"]:::proven
+  n379["R35"]:::proven
+  n380["R48"]:::proven
+  n381["R11"]:::proven
+  n382["R2"]:::proven
+  n383["N1"]:::notFormalized
+  n384["N2"]:::notFormalized
+  n385["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1935,68 +1939,70 @@ graph TD
   n372 -.-> n373
   n198 -.-> n374
   n373 -.-> n374
-  n44 --> n375
-  n57 --> n375
-  n45 --> n375
-  n101 --> n375
-  n102 --> n375
-  n103 --> n375
-  n78 --> n375
-  n77 --> n375
-  n80 --> n375
-  n60 -.-> n375
-  n93 --> n378
-  n55 --> n378
-  n94 --> n378
-  n81 --> n378
-  n91 --> n378
-  n84 --> n378
-  n58 --> n378
-  n87 --> n378
-  n97 --> n378
-  n377 --> n378
-  n44 --> n378
-  n73 --> n378
-  n56 --> n378
-  n100 --> n378
-  n92 --> n378
-  n85 --> n378
-  n53 --> n378
-  n45 --> n378
-  n89 --> n378
-  n90 --> n378
-  n376 --> n378
-  n82 --> n378
-  n74 --> n378
-  n83 --> n378
-  n76 --> n378
-  n75 --> n378
-  n88 -.-> n378
+  n244 -.-> n375
+  n374 -.-> n375
+  n44 --> n376
+  n57 --> n376
+  n45 --> n376
+  n101 --> n376
+  n102 --> n376
+  n103 --> n376
+  n78 --> n376
+  n77 --> n376
+  n80 --> n376
+  n60 -.-> n376
+  n93 --> n379
   n55 --> n379
-  n378 --> n379
+  n94 --> n379
   n81 --> n379
   n91 --> n379
   n84 --> n379
   n58 --> n379
   n87 --> n379
+  n97 --> n379
+  n378 --> n379
+  n44 --> n379
   n73 --> n379
-  n45 --> n379
+  n56 --> n379
   n100 --> n379
-  n44 -.-> n380
-  n50 -.-> n380
-  n11 -.-> n381
-  n1 -.-> n382
-  n5 -.-> n382
-  n6 -.-> n382
-  n8 -.-> n382
-  n37 -.-> n382
-  n381 -.-> n382
-  n38 -.-> n382
-  n30 -.-> n383
-  n32 -.-> n384
-  n34 -.-> n384
-  n39 -.-> n384
-  n42 -.-> n384
+  n92 --> n379
+  n85 --> n379
+  n53 --> n379
+  n45 --> n379
+  n89 --> n379
+  n90 --> n379
+  n377 --> n379
+  n82 --> n379
+  n74 --> n379
+  n83 --> n379
+  n76 --> n379
+  n75 --> n379
+  n88 -.-> n379
+  n55 --> n380
+  n379 --> n380
+  n81 --> n380
+  n91 --> n380
+  n84 --> n380
+  n58 --> n380
+  n87 --> n380
+  n73 --> n380
+  n45 --> n380
+  n100 --> n380
+  n44 -.-> n381
+  n50 -.-> n381
+  n11 -.-> n382
+  n1 -.-> n383
+  n5 -.-> n383
+  n6 -.-> n383
+  n8 -.-> n383
+  n37 -.-> n383
+  n382 -.-> n383
+  n38 -.-> n383
+  n30 -.-> n384
+  n32 -.-> n385
+  n34 -.-> n385
+  n39 -.-> n385
+  n42 -.-> n385
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5015,6 +5021,14 @@ Equity interests in a non-resident corporation without share capital are classes
 Resource interests carved out to transfer deductions (capped production payments, interests expected to end or shrink within 10 years or a head lease's remaining term, those others may acquire, or flow-through interests, held to reduce this tax) are carved-out property unless earned by farming in, retained by the farmor, taken on a sale, retained on a disposition or acquired from a non-arm's length person without an avoidance purpose, held by an exempt person or prescribed; their income without section 20, Subdivision E and 104 deductions, less attributable COGPE and oil sands CDE, is taxed at 45%, paid in monthly instalments. Proven: the tax never exceeds the carved-out income, and the instalments and balance add up to it.
 
 **Lean:** [`Canteen.ITA.CarvedOutIncome.Property`](../../Canteen/ITA/S209/CarvedOutIncome.lean#L45), [`Canteen.ITA.CarvedOutIncome.Property.horizon`](../../Canteen/ITA/S209/CarvedOutIncome.lean#L62), [`Canteen.ITA.CarvedOutIncome.Property.shortLived`](../../Canteen/ITA/S209/CarvedOutIncome.lean#L65), [`Canteen.ITA.CarvedOutIncome.Exclusion.survives`](../../Canteen/ITA/S209/CarvedOutIncome.lean#L69), [`Canteen.ITA.CarvedOutIncome.Property.carvedOut`](../../Canteen/ITA/S209/CarvedOutIncome.lean#L74), [`Canteen.ITA.CarvedOutIncome.headLease`](../../Canteen/ITA/S209/CarvedOutIncome.lean#L81), [`Canteen.ITA.CarvedOutIncome.Income.carvedOut`](../../Canteen/ITA/S209/CarvedOutIncome.lean#L94), [`Canteen.ITA.CarvedOutIncome.tax`](../../Canteen/ITA/S209/CarvedOutIncome.lean#L96), [`Canteen.ITA.CarvedOutIncome.instalments`](../../Canteen/ITA/S209/CarvedOutIncome.lean#L100), [`Canteen.ITA.CarvedOutIncome.tax_le`](../../Canteen/ITA/S209/CarvedOutIncome.lean#L105), [`Canteen.ITA.CarvedOutIncome.instalments_whole`](../../Canteen/ITA/S209/CarvedOutIncome.lean#L110), [`Canteen.ITA.CarvedOutIncome.explain`](../../Canteen/ITA/S209/CarvedOutIncome.lean#L112)
+
+### R346. Taxation years and a ceasing partnership's fiscal period
+
+**Status:** proven · **Citation:** ITA 249(1)-(3), 99 · **Uses:** R215, R345
+
+A corporation's or resident partnership's taxation year is its fiscal period, a graduated rate estate's its accounting period, and anyone else's the calendar year; a year referred to by a calendar year is each one ending in it; a corporation whose long fiscal period leaves a calendar year without a year-end is deemed to have one on December 31; and a partnership that would cease to exist but for 98(1) ends its fiscal period just before, unless a resident individual member validly elects to keep its normal year-end. Proven: inserting the deemed year-ends keeps every actual one.
+
+**Lean:** [`Canteen.ITA.TaxationYear.period`](../../Canteen/ITA/S249/TaxationYear.lean#L38), [`Canteen.ITA.TaxationYear.referredTo`](../../Canteen/ITA/S249/TaxationYear.lean#L44), [`Canteen.ITA.TaxationYear.withDeemedEnds`](../../Canteen/ITA/S249/TaxationYear.lean#L49), [`Canteen.ITA.TaxationYear.kept`](../../Canteen/ITA/S249/TaxationYear.lean#L55), [`Canteen.ITA.TaxationYear.endsOn`](../../Canteen/ITA/S249/TaxationYear.lean#L67), [`Canteen.ITA.TaxationYear.Member.validElection`](../../Canteen/ITA/S249/TaxationYear.lean#L80), [`Canteen.ITA.TaxationYear.memberPeriodEnd`](../../Canteen/ITA/S249/TaxationYear.lean#L82), [`Canteen.ITA.TaxationYear.explain`](../../Canteen/ITA/S249/TaxationYear.lean#L86)
 
 ### R70. A corporation's year, to taxable income and tax
 

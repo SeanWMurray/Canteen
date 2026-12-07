@@ -344,6 +344,7 @@ import Canteen.ITA.S131.FundSwitches
 import Canteen.ITA.S93_4.ForeignAccrualBusinessIncome
 import Canteen.ITA.S93_2.ForeignEntityShares
 import Canteen.ITA.S209.CarvedOutIncome
+import Canteen.ITA.S249.TaxationYear
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -4954,6 +4955,17 @@ def blueprint : Blueprint where
             ``CarvedOutIncome.Income.carvedOut, ``CarvedOutIncome.tax, ``CarvedOutIncome.instalments,
             ``CarvedOutIncome.tax_le, ``CarvedOutIncome.instalments_whole, ``CarvedOutIncome.explain],
           uses := ["R169", "R344"] },
+        { id := "R346", kind := .law, title := "Taxation years and a ceasing partnership's fiscal period", citation := "ITA 249(1)-(3), 99"
+          statement := "A corporation's or resident partnership's taxation year is its fiscal period, a graduated rate estate's " ++
+            "its accounting period, and anyone else's the calendar year; a year referred to by a calendar year is " ++
+            "each one ending in it; a corporation whose long fiscal period leaves a calendar year without a year-end " ++
+            "is deemed to have one on December 31; and a partnership that would cease to exist but for 98(1) ends its " ++
+            "fiscal period just before, unless a resident individual member validly elects to keep its normal " ++
+            "year-end. Proven: inserting the deemed year-ends keeps every actual one."
+          lean := [``TaxationYear.period, ``TaxationYear.referredTo, ``TaxationYear.withDeemedEnds,
+            ``TaxationYear.kept, ``TaxationYear.endsOn, ``TaxationYear.Member.validElection,
+            ``TaxationYear.memberPeriodEnd, ``TaxationYear.explain],
+          uses := ["R215", "R345"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -342,6 +342,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S93_4/ForeignAccrualBusinessIncome.lean`: 93.4: foreign accrual business income of CCPCs and substantive CCPCs (the split 91(4) and 113(1) deductions, transitional elections and tax-free surplus)
 - `S93_2/ForeignEntityShares.lean`: 93.2 and 93.3: equity interests in non-resident corporations without share capital, and Australian and Indian unit trusts treated as corporations
 - `S209/CarvedOutIncome.lean`: 209: Part XII.1 tax on carved-out income from resource properties
+- `S249/TaxationYear.lean`: 249(1) to (3) and 99: taxation years, long fiscal periods, and a ceasing partnership's fiscal period
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
