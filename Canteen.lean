@@ -416,6 +416,7 @@ import Canteen.ITA.S12_2.PolicyAccrual
 import Canteen.ITA.S164.Refunds
 import Canteen.ITA.S230.BooksAndRecords
 import Canteen.ITA.S222.Collections
+import Canteen.ITA.S163_2.ThirdPartyPenalties
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -877,3 +878,4 @@ import Canteen.Tests.PolicyAccrual
 import Canteen.Tests.Refunds
 import Canteen.Tests.BooksAndRecords
 import Canteen.Tests.Collections
+import Canteen.Tests.ThirdPartyPenalties

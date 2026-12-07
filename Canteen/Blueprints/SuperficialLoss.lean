@@ -387,6 +387,7 @@ import Canteen.ITA.S12_2.PolicyAccrual
 import Canteen.ITA.S164.Refunds
 import Canteen.ITA.S230.BooksAndRecords
 import Canteen.ITA.S222.Collections
+import Canteen.ITA.S163_2.ThirdPartyPenalties
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5693,6 +5694,20 @@ def blueprint : Blueprint where
             ``Collections.remainingOwed, ``Collections.validService, ``Collections.oral_no_restart,
             ``Collections.superPriority_le, ``Collections.failure_le, ``Collections.explain],
           uses := ["R378", "R379", "R386"] },
+        { id := "R389", kind := .law, title := "Third-party civil penalties: planners, valuators and preparers", citation := "ITA 163.2"
+          statement := "A person who knowingly or culpably makes a false statement another could use pays the greater of $1,000 " ++
+            "and its gross entitlements from the planning or valuation (one penalty per arrangement), or for a " ++
+            "statement to or for another, the greater of $1,000 and the lesser of the other's 163(2) penalty and " ++
+            "$100,000 plus its gross compensation; good-faith reliance, clerical work and the client's own employees " ++
+            "are excluded, and values outside the prescribed range are deemed culpably false."
+          lean := [``ThirdPartyPenalties.Conduct.culpable, ``ThirdPartyPenalties.Role.liable,
+            ``ThirdPartyPenalties.liable, ``ThirdPartyPenalties.plannerPenalty,
+            ``ThirdPartyPenalties.preparerPenalty, ``ThirdPartyPenalties.otherPenalty,
+            ``ThirdPartyPenalties.combined, ``ThirdPartyPenalties.laterAssessment,
+            ``ThirdPartyPenalties.statementCount, ``ThirdPartyPenalties.valuationDeemedFalse,
+            ``ThirdPartyPenalties.planner_floor, ``ThirdPartyPenalties.preparer_floor,
+            ``ThirdPartyPenalties.clerical_not_liable, ``ThirdPartyPenalties.explain],
+          uses := ["R366", "R388"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
