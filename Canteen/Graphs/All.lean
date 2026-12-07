@@ -396,6 +396,7 @@ import Canteen.ITA.S149.ExemptEntities
 import Canteen.ITA.S149.ExemptStatus
 import Canteen.ITA.S169.Appeals
 import Canteen.ITA.S150.ReturnFiling
+import Canteen.ITA.S160_4.RefundsAndTransfers
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -907,6 +908,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S149.ExemptStatus, "149 exempt status"),
    (`Canteen.ITA.S169.Appeals, "169 appeals"),
    (`Canteen.ITA.S150.ReturnFiling, "150 returns"),
+   (`Canteen.ITA.S160_4.RefundsAndTransfers, "160.4 insolvent transfers"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

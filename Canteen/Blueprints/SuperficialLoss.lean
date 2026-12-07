@@ -409,6 +409,7 @@ import Canteen.ITA.S149.ExemptEntities
 import Canteen.ITA.S149.ExemptStatus
 import Canteen.ITA.S169.Appeals
 import Canteen.ITA.S150.ReturnFiling
+import Canteen.ITA.S160_4.RefundsAndTransfers
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6015,6 +6016,19 @@ def blueprint : Blueprint where
             ``ReturnFiling.bareTrustFiles, ``ReturnFiling.representativeFiles, ``ReturnFiling.charity_not,
             ``ReturnFiling.exception_no_bare, ``ReturnFiling.corporation_six_months, ``ReturnFiling.explain],
           uses := ["R84", "R378", "R409"] },
+        { id := "R411", kind := .law, title := "Transfers by a corporation denied the 61.3 deduction, and excess refunds", citation := "ITA 160.4, 160.1(1), (3), (4)"
+          statement := "A non-arm's length transferee of property from a corporation that thereby loses its 61.3 deduction is " ++
+            "jointly liable for the lesser of the corporation's tax for the year and the shortfall in consideration, " ++
+            "as is an onward transferee meant to defeat collection; the corporation's payments discharge the " ++
+            "transferee only below the joint amount; and an excess refund is payable from the day refunded, with " ++
+            "interest unless it came from a benefit or the carbon rebate."
+          lean := [``RefundsAndTransfers.Transfer.shortfall, ``RefundsAndTransfers.firstLiability,
+            ``RefundsAndTransfers.onwardLiability, ``RefundsAndTransfers.remainingJoint,
+            ``RefundsAndTransfers.Excess.payableFrom, ``RefundsAndTransfers.Excess.bearsInterest,
+            ``RefundsAndTransfers.Excess.interestDays, ``RefundsAndTransfers.first_le_tax,
+            ``RefundsAndTransfers.first_le_shortfall, ``RefundsAndTransfers.remaining_le,
+            ``RefundsAndTransfers.rebate_no_interest, ``RefundsAndTransfers.explain],
+          uses := ["R138", "R239", "R410"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
