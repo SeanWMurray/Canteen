@@ -413,6 +413,7 @@ import Canteen.ITA.S15.LoanBenefitRules
 import Canteen.ITA.S39.CapitalLossRules
 import Canteen.ITA.S40.NegativeCostRules
 import Canteen.ITA.S52.CostRules
+import Canteen.ITA.S127.CreditOrdering
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -941,6 +942,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S39.CapitalLossRules, "39 capital loss rules"),
    (`Canteen.ITA.S40.NegativeCostRules, "40 negative cost rules"),
    (`Canteen.ITA.S52.CostRules, "52 cost rules"),
+   (`Canteen.ITA.S127.CreditOrdering, "126, 127 credit ordering"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

@@ -426,6 +426,7 @@ import Canteen.ITA.S15.LoanBenefitRules
 import Canteen.ITA.S39.CapitalLossRules
 import Canteen.ITA.S40.NegativeCostRules
 import Canteen.ITA.S52.CostRules
+import Canteen.ITA.S127.CreditOrdering
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6268,6 +6269,16 @@ def blueprint : Blueprint where
             ``CostRules.stock_dividend, ``CostRules.branch_le, ``CostRules.section7_excluded,
             ``CostRules.explain],
           uses := ["R86", "R154", "R178", "R426"] },
+        { id := "R428", kind := .law, title := "Credit ordering: business foreign tax credits claimed, a cooperative's investment tax credit against patronage withholding, and partnership years for assistance", citation := "ITA 126(2.3), 127(6), (23)"
+          statement := "A business foreign tax credit claim goes first to the year's business-income tax, then to unused credits " ++
+            "earliest first, each only as far as not already claimed; a cooperative may keep patronage withholdings " ++
+            "up to its unused investment tax credit, which it reduces; and a partnership's fiscal period is its year " ++
+            "for assistance recapture."
+          lean := [``CreditOrdering.Unused.left, ``CreditOrdering.applyUnused, ``CreditOrdering.byYear,
+            ``CreditOrdering.split, ``CreditOrdering.keepable, ``CreditOrdering.keep,
+            ``CreditOrdering.itcAfter, ``CreditOrdering.filingDueMonths, ``CreditOrdering.keep_le,
+            ``CreditOrdering.current_first, ``CreditOrdering.applyUnused_length, ``CreditOrdering.explain],
+          uses := ["R174", "R205", "R227", "R245", "R427"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

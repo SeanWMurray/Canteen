@@ -441,8 +441,9 @@ flowchart BT
   v432["39 capital loss rules"]:::prov
   v433["40 negative cost rules"]:::prov
   v434["52 cost rules"]:::prov
-  v435["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v436["50(2) bad personal-use debts"]:::prov
+  v435["126, 127 credit ordering"]:::prov
+  v436["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v437["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -598,13 +599,13 @@ flowchart BT
   v385 --> v416
   v385 --> v417
   v385 --> v424
-  v19 --> v435
-  v20 --> v435
-  v32 --> v435
-  v80 --> v435
-  v71 --> v435
-  v81 --> v435
-  v73 --> v435
-  v35 --> v435
+  v19 --> v436
+  v20 --> v436
+  v32 --> v436
+  v80 --> v436
+  v71 --> v436
+  v81 --> v436
+  v73 --> v436
+  v35 --> v436
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
