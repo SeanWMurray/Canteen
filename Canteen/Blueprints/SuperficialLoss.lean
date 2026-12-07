@@ -357,6 +357,7 @@ import Canteen.ITA.S237_1.TaxShelters
 import Canteen.ITA.S97.PartnershipTransfers
 import Canteen.ITA.S116.ClearanceCertificates
 import Canteen.ITA.S215.PartXIIIRemittance
+import Canteen.ITA.S132_2.MutualFundMergers
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5168,6 +5169,25 @@ def blueprint : Blueprint where
             ``PartXIIIRemittance.laterInclusion, ``PartXIIIRemittance.shortfall_tops_up,
             ``PartXIIIRemittance.nr6_le_gross, ``PartXIIIRemittance.explain],
           uses := ["R83", "R357"] },
+        { id := "R359", kind := .law, title := "Mutual fund mergers: qualifying exchanges", citation := "ITA 132.2"
+          statement := "A mutual fund corporation (not a SIFT wind-up corporation) or trust transferring substantially all its " ++
+            "property to mutual fund trusts for units, its shares redeemed for those units within 60 days class by " ++
+            "class, on a joint election due six months later, makes a qualifying exchange: each fund's retained " ++
+            "property is reset at the lesser of value and the greater of cost amount and a designated amount, with a " ++
+            "terminal deduction for excess UCC; transferred property moves at the lesser of value and the greatest of " ++
+            "cost amount, agreed amount and non-unit consideration, depreciable property keeping its capital cost; " ++
+            "investors roll over at their cost amount, affiliated investors' later losses being denied; the " ++
+            "transferee takes a proportionate share of the net refundable capital gains tax on hand; and pre-merger " ++
+            "losses expire."
+          lean := [``MutualFundMergers.Exchange.qualifying, ``MutualFundMergers.dueMonth,
+            ``MutualFundMergers.retainedAmount, ``MutualFundMergers.retainedDepreciable,
+            ``MutualFundMergers.classDeduction, ``MutualFundMergers.transferAmount,
+            ``MutualFundMergers.transfereeCapital, ``MutualFundMergers.considerationCost,
+            ``MutualFundMergers.investorRollover, ``MutualFundMergers.affiliatedProceeds,
+            ``MutualFundMergers.rcgtohAddition, ``MutualFundMergers.lossesAfter,
+            ``MutualFundMergers.rcgtoh_le, ``MutualFundMergers.transfer_le_value,
+            ``MutualFundMergers.affiliated_no_loss, ``MutualFundMergers.explain],
+          uses := ["R254", "R342", "R358"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

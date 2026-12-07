@@ -355,6 +355,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S97/PartnershipTransfers.lean`: 97(1), (3) to (5), 100(1.3) to (1.5) and 102: transfers without election, the bump denial, preserved capital cost, dilutions and Canadian partnerships
 - `S116/ClearanceCertificates.lean`: 116(1) to (4), (5.02), (5.1), (5.2), (5.4) and (6) to (8): a non-resident's notices, payments and certificates, and excluded property
 - `S215/PartXIIIRemittance.lean`: 215 and 216(2) to (8): who withholds Part XIII tax, exceptions and liability, and the rental election's NR6 undertaking, refunds and later recapture
+- `S132_2/MutualFundMergers.lean`: 132.2: mutual fund mergers (qualifying exchanges)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

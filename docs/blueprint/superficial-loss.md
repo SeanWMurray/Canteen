@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 398 statements:** 379 proven, 16 encoded, 3 not formalized.
+**Status of the 399 statements:** 380 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -398,16 +398,17 @@ graph TD
   n385["R356 · Partnerships: transfers without election, the bump denial, preserved capital cost, dilutions and Canadian partnerships"]:::proven
   n386["R357 · Non-residents disposing of taxable Canadian property: notices, payments, certificates and excluded property"]:::proven
   n387["R358 · Part XIII withholding: who withholds, exceptions and liability; the rental election's mechanics"]:::proven
-  n388["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n389["R87 · The student loan interest credit"]:::proven
-  n390["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n391["R35 · An individual's year, to taxable income and tax"]:::proven
-  n392["R48 · The minimum tax"]:::proven
-  n393["R11 · The principal residence exemption"]:::proven
-  n394["R2 · Cost of the substituted property"]:::proven
-  n395["N1 · Inputs decided by other provisions"]:::notFormalized
-  n396["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n397["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n388["R359 · Mutual fund mergers: qualifying exchanges"]:::proven
+  n389["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n390["R87 · The student loan interest credit"]:::proven
+  n391["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n392["R35 · An individual's year, to taxable income and tax"]:::proven
+  n393["R48 · The minimum tax"]:::proven
+  n394["R11 · The principal residence exemption"]:::proven
+  n395["R2 · Cost of the substituted property"]:::proven
+  n396["N1 · Inputs decided by other provisions"]:::notFormalized
+  n397["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n398["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -941,59 +942,62 @@ graph TD
   n385 --> n386
   n114 --> n387
   n386 --> n387
-  n44 --> n388
-  n45 --> n388
-  n57 --> n388
-  n60 --> n388
-  n77 --> n388
-  n78 --> n388
-  n80 --> n388
-  n101 --> n388
-  n102 --> n388
-  n103 --> n388
-  n44 --> n391
-  n45 --> n391
-  n53 --> n391
-  n55 --> n391
-  n56 --> n391
-  n58 --> n391
-  n73 --> n391
-  n74 --> n391
-  n75 --> n391
-  n76 --> n391
-  n81 --> n391
-  n82 --> n391
-  n83 --> n391
-  n84 --> n391
-  n85 --> n391
-  n87 --> n391
-  n88 --> n391
-  n89 --> n391
-  n90 --> n391
-  n91 --> n391
-  n92 --> n391
-  n93 --> n391
-  n94 --> n391
-  n97 --> n391
-  n100 --> n391
-  n389 --> n391
-  n390 --> n391
+  n283 --> n388
+  n371 --> n388
+  n387 --> n388
+  n44 --> n389
+  n45 --> n389
+  n57 --> n389
+  n60 --> n389
+  n77 --> n389
+  n78 --> n389
+  n80 --> n389
+  n101 --> n389
+  n102 --> n389
+  n103 --> n389
+  n44 --> n392
+  n45 --> n392
+  n53 --> n392
+  n55 --> n392
+  n56 --> n392
+  n58 --> n392
+  n73 --> n392
+  n74 --> n392
+  n75 --> n392
+  n76 --> n392
+  n81 --> n392
+  n82 --> n392
+  n83 --> n392
+  n84 --> n392
+  n85 --> n392
+  n87 --> n392
+  n88 --> n392
+  n89 --> n392
+  n90 --> n392
+  n91 --> n392
+  n92 --> n392
+  n93 --> n392
+  n94 --> n392
+  n97 --> n392
+  n100 --> n392
+  n390 --> n392
   n391 --> n392
-  n44 --> n393
-  n50 --> n393
-  n11 --> n394
-  n1 --> n395
-  n5 --> n395
-  n6 --> n395
-  n8 --> n395
-  n37 --> n395
-  n394 --> n395
-  n38 --> n395
-  n30 --> n396
-  n32 --> n397
-  n34 --> n397
-  n39 --> n397
-  n42 --> n397
+  n392 --> n393
+  n44 --> n394
+  n50 --> n394
+  n11 --> n395
+  n1 --> n396
+  n5 --> n396
+  n6 --> n396
+  n8 --> n396
+  n37 --> n396
+  n395 --> n396
+  n38 --> n396
+  n30 --> n397
+  n32 --> n398
+  n34 --> n398
+  n39 --> n398
+  n42 --> n398
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1398,16 +1402,17 @@ graph TD
   n385["R356"]:::proven
   n386["R357"]:::proven
   n387["R358"]:::proven
-  n388["R70"]:::proven
-  n389["R87"]:::proven
-  n390["R94"]:::proven
-  n391["R35"]:::proven
-  n392["R48"]:::proven
-  n393["R11"]:::proven
-  n394["R2"]:::proven
-  n395["N1"]:::notFormalized
-  n396["N2"]:::notFormalized
-  n397["N4"]:::notFormalized
+  n388["R359"]:::proven
+  n389["R70"]:::proven
+  n390["R87"]:::proven
+  n391["R94"]:::proven
+  n392["R35"]:::proven
+  n393["R48"]:::proven
+  n394["R11"]:::proven
+  n395["R2"]:::proven
+  n396["N1"]:::notFormalized
+  n397["N2"]:::notFormalized
+  n398["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2021,68 +2026,71 @@ graph TD
   n385 -.-> n386
   n114 -.-> n387
   n386 -.-> n387
-  n44 --> n388
-  n57 --> n388
-  n45 --> n388
-  n101 --> n388
-  n102 --> n388
-  n103 --> n388
-  n78 --> n388
-  n77 --> n388
-  n80 --> n388
-  n60 -.-> n388
-  n93 --> n391
-  n55 --> n391
-  n94 --> n391
-  n81 --> n391
-  n91 --> n391
-  n84 --> n391
-  n58 --> n391
-  n87 --> n391
-  n97 --> n391
-  n390 --> n391
-  n44 --> n391
-  n73 --> n391
-  n56 --> n391
-  n100 --> n391
-  n92 --> n391
-  n85 --> n391
-  n53 --> n391
-  n45 --> n391
-  n89 --> n391
-  n90 --> n391
-  n389 --> n391
-  n82 --> n391
-  n74 --> n391
-  n83 --> n391
-  n76 --> n391
-  n75 --> n391
-  n88 -.-> n391
+  n283 -.-> n388
+  n371 -.-> n388
+  n387 -.-> n388
+  n44 --> n389
+  n57 --> n389
+  n45 --> n389
+  n101 --> n389
+  n102 --> n389
+  n103 --> n389
+  n78 --> n389
+  n77 --> n389
+  n80 --> n389
+  n60 -.-> n389
+  n93 --> n392
   n55 --> n392
-  n391 --> n392
+  n94 --> n392
   n81 --> n392
   n91 --> n392
   n84 --> n392
   n58 --> n392
   n87 --> n392
+  n97 --> n392
+  n391 --> n392
+  n44 --> n392
   n73 --> n392
-  n45 --> n392
+  n56 --> n392
   n100 --> n392
-  n44 -.-> n393
-  n50 -.-> n393
-  n11 -.-> n394
-  n1 -.-> n395
-  n5 -.-> n395
-  n6 -.-> n395
-  n8 -.-> n395
-  n37 -.-> n395
-  n394 -.-> n395
-  n38 -.-> n395
-  n30 -.-> n396
-  n32 -.-> n397
-  n34 -.-> n397
-  n39 -.-> n397
-  n42 -.-> n397
+  n92 --> n392
+  n85 --> n392
+  n53 --> n392
+  n45 --> n392
+  n89 --> n392
+  n90 --> n392
+  n390 --> n392
+  n82 --> n392
+  n74 --> n392
+  n83 --> n392
+  n76 --> n392
+  n75 --> n392
+  n88 -.-> n392
+  n55 --> n393
+  n392 --> n393
+  n81 --> n393
+  n91 --> n393
+  n84 --> n393
+  n58 --> n393
+  n87 --> n393
+  n73 --> n393
+  n45 --> n393
+  n100 --> n393
+  n44 -.-> n394
+  n50 -.-> n394
+  n11 -.-> n395
+  n1 -.-> n396
+  n5 -.-> n396
+  n6 -.-> n396
+  n8 -.-> n396
+  n37 -.-> n396
+  n395 -.-> n396
+  n38 -.-> n396
+  n30 -.-> n397
+  n32 -.-> n398
+  n34 -.-> n398
+  n39 -.-> n398
+  n42 -.-> n398
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5205,6 +5213,14 @@ A non-resident disposing of taxable Canadian property that is not excluded (list
 The payer of an amount subject to Part XIII tax withholds and remits it (a paying agent or a receiving agent instead where one is involved), except an emigrating corporation's deemed dividend to an arm's length non-resident corporation and an individual's residential rent (which the non-resident remits itself), and a payer that fails is liable for the shortfall and may recover it; a 216 return is due within 24 months, or 6 with an undertaking under which the agent remits 25% of the net rent available and tops up to 25% of the gross if the non-resident defaults; the tax withheld over the 216 tax is refunded; and a later disposition producing recapture of CCA claimed under 216 requires a return including it.
 
 **Lean:** [`Canteen.ITA.PartXIIIRemittance.remitter`](../../Canteen/ITA/S215/PartXIIIRemittance.lean#L60), [`Canteen.ITA.PartXIIIRemittance.tax`](../../Canteen/ITA/S215/PartXIIIRemittance.lean#L68), [`Canteen.ITA.PartXIIIRemittance.failureLiability`](../../Canteen/ITA/S215/PartXIIIRemittance.lean#L71), [`Canteen.ITA.PartXIIIRemittance.electionDeadlineMonths`](../../Canteen/ITA/S215/PartXIIIRemittance.lean#L76), [`Canteen.ITA.PartXIIIRemittance.refund`](../../Canteen/ITA/S215/PartXIIIRemittance.lean#L79), [`Canteen.ITA.PartXIIIRemittance.nr6Remittance`](../../Canteen/ITA/S215/PartXIIIRemittance.lean#L82), [`Canteen.ITA.PartXIIIRemittance.nr6Shortfall`](../../Canteen/ITA/S215/PartXIIIRemittance.lean#L85), [`Canteen.ITA.PartXIIIRemittance.laterReturnRequired`](../../Canteen/ITA/S215/PartXIIIRemittance.lean#L90), [`Canteen.ITA.PartXIIIRemittance.laterInclusion`](../../Canteen/ITA/S215/PartXIIIRemittance.lean#L94), [`Canteen.ITA.PartXIIIRemittance.shortfall_tops_up`](../../Canteen/ITA/S215/PartXIIIRemittance.lean#L99), [`Canteen.ITA.PartXIIIRemittance.nr6_le_gross`](../../Canteen/ITA/S215/PartXIIIRemittance.lean#L102), [`Canteen.ITA.PartXIIIRemittance.explain`](../../Canteen/ITA/S215/PartXIIIRemittance.lean#L104)
+
+### R359. Mutual fund mergers: qualifying exchanges
+
+**Status:** proven · **Citation:** ITA 132.2 · **Uses:** R254, R342, R358
+
+A mutual fund corporation (not a SIFT wind-up corporation) or trust transferring substantially all its property to mutual fund trusts for units, its shares redeemed for those units within 60 days class by class, on a joint election due six months later, makes a qualifying exchange: each fund's retained property is reset at the lesser of value and the greater of cost amount and a designated amount, with a terminal deduction for excess UCC; transferred property moves at the lesser of value and the greatest of cost amount, agreed amount and non-unit consideration, depreciable property keeping its capital cost; investors roll over at their cost amount, affiliated investors' later losses being denied; the transferee takes a proportionate share of the net refundable capital gains tax on hand; and pre-merger losses expire.
+
+**Lean:** [`Canteen.ITA.MutualFundMergers.Exchange.qualifying`](../../Canteen/ITA/S132_2/MutualFundMergers.lean#L68), [`Canteen.ITA.MutualFundMergers.dueMonth`](../../Canteen/ITA/S132_2/MutualFundMergers.lean#L76), [`Canteen.ITA.MutualFundMergers.retainedAmount`](../../Canteen/ITA/S132_2/MutualFundMergers.lean#L82), [`Canteen.ITA.MutualFundMergers.retainedDepreciable`](../../Canteen/ITA/S132_2/MutualFundMergers.lean#L85), [`Canteen.ITA.MutualFundMergers.classDeduction`](../../Canteen/ITA/S132_2/MutualFundMergers.lean#L89), [`Canteen.ITA.MutualFundMergers.transferAmount`](../../Canteen/ITA/S132_2/MutualFundMergers.lean#L94), [`Canteen.ITA.MutualFundMergers.transfereeCapital`](../../Canteen/ITA/S132_2/MutualFundMergers.lean#L99), [`Canteen.ITA.MutualFundMergers.considerationCost`](../../Canteen/ITA/S132_2/MutualFundMergers.lean#L105), [`Canteen.ITA.MutualFundMergers.investorRollover`](../../Canteen/ITA/S132_2/MutualFundMergers.lean#L108), [`Canteen.ITA.MutualFundMergers.affiliatedProceeds`](../../Canteen/ITA/S132_2/MutualFundMergers.lean#L111), [`Canteen.ITA.MutualFundMergers.rcgtohAddition`](../../Canteen/ITA/S132_2/MutualFundMergers.lean#L117), [`Canteen.ITA.MutualFundMergers.lossesAfter`](../../Canteen/ITA/S132_2/MutualFundMergers.lean#L121), [`Canteen.ITA.MutualFundMergers.rcgtoh_le`](../../Canteen/ITA/S132_2/MutualFundMergers.lean#L127), [`Canteen.ITA.MutualFundMergers.transfer_le_value`](../../Canteen/ITA/S132_2/MutualFundMergers.lean#L132), [`Canteen.ITA.MutualFundMergers.affiliated_no_loss`](../../Canteen/ITA/S132_2/MutualFundMergers.lean#L134), [`Canteen.ITA.MutualFundMergers.explain`](../../Canteen/ITA/S132_2/MutualFundMergers.lean#L139)
 
 ### R70. A corporation's year, to taxable income and tax
 
