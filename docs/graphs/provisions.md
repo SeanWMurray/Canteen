@@ -393,8 +393,9 @@ flowchart BT
   v384["261 transitions"]:::prov
   v385["152 reassessment"]:::prov
   v386["165 225.1 objections"]:::prov
-  v387["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v388["50(2) bad personal-use debts"]:::prov
+  v387["16 blended payments"]:::prov
+  v388["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v389["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -534,13 +535,13 @@ flowchart BT
   v180 --> v350
   v230 --> v384
   v385 --> v386
-  v19 --> v387
-  v20 --> v387
-  v32 --> v387
-  v80 --> v387
-  v71 --> v387
-  v81 --> v387
-  v73 --> v387
-  v35 --> v387
+  v19 --> v388
+  v20 --> v388
+  v32 --> v388
+  v80 --> v388
+  v71 --> v388
+  v81 --> v388
+  v73 --> v388
+  v35 --> v388
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

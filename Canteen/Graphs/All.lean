@@ -365,6 +365,7 @@ import Canteen.ITA.S143.Congregations
 import Canteen.ITA.S261.CurrencyTransitions
 import Canteen.ITA.S152.Reassessment
 import Canteen.ITA.S165.Objections
+import Canteen.ITA.S16.BlendedPayments
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -845,6 +846,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S261.CurrencyTransitions, "261 transitions"),
    (`Canteen.ITA.S152.Reassessment, "152 reassessment"),
    (`Canteen.ITA.S165.Objections, "165 225.1 objections"),
+   (`Canteen.ITA.S16.BlendedPayments, "16 blended payments"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

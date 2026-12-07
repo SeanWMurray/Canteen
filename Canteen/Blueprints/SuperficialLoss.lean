@@ -378,6 +378,7 @@ import Canteen.ITA.S143.Congregations
 import Canteen.ITA.S261.CurrencyTransitions
 import Canteen.ITA.S152.Reassessment
 import Canteen.ITA.S165.Objections
+import Canteen.ITA.S16.BlendedPayments
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5548,6 +5549,18 @@ def blueprint : Blueprint where
             ``Objections.excluded_always, ``Objections.small_not_large, ``Objections.pending_objection,
             ``Objections.further_le, ``Objections.explain],
           uses := ["R197", "R378"] },
+        { id := "R380", kind := .law, title := "Blended payments, deep-discount obligations of exempt, non-resident and government issuers, and indexed debt", citation := "ITA 16"
+          statement := "A payment that is partly interest or other income and partly capital is split, the interest being " ++
+            "interest on a debt obligation and other income included when received (not for annuities or discount " ++
+            "obligations); the discount on an obligation of an exempt, non-resident or government issuer yielding " ++
+            "more than 4/3 of its stated rate is income of its first resident, taxable owner holding it as capital " ++
+            "property; and the prescribed inflation adjustment on indexed debt is interest received or paid, the " ++
+            "holder's being suspended while it is impaired and reserved."
+          lean := [``BlendedPayments.Payment.split, ``BlendedPayments.Obligation.deepDiscount,
+            ``BlendedPayments.discountIncluded, ``BlendedPayments.indexedInterest,
+            ``BlendedPayments.split_total, ``BlendedPayments.market_rate_no_discount,
+            ``BlendedPayments.impaired_nothing, ``BlendedPayments.explain],
+          uses := ["R305", "R379"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
