@@ -410,6 +410,7 @@ import Canteen.ITA.S186.PartIVRules
 import Canteen.ITA.S111.ForeignCurrencyDebtLoss
 import Canteen.ITA.S125.PassiveGrindAssociation
 import Canteen.ITA.S15.LoanBenefitRules
+import Canteen.ITA.S39.CapitalLossRules
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -935,6 +936,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S111.ForeignCurrencyDebtLoss, "111(12) foreign currency debts"),
    (`Canteen.ITA.S125.PassiveGrindAssociation, "125 deemed association for the grind"),
    (`Canteen.ITA.S15.LoanBenefitRules, "15, 80.4 loan and benefit rules"),
+   (`Canteen.ITA.S39.CapitalLossRules, "39 capital loss rules"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

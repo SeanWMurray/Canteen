@@ -438,8 +438,9 @@ flowchart BT
   v429["111(12) foreign currency debts"]:::prov
   v430["125 deemed association for the grind"]:::prov
   v431["15, 80.4 loan and benefit rules"]:::prov
-  v432["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v433["50(2) bad personal-use debts"]:::prov
+  v432["39 capital loss rules"]:::prov
+  v433["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v434["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -595,13 +596,13 @@ flowchart BT
   v385 --> v416
   v385 --> v417
   v385 --> v424
-  v19 --> v432
-  v20 --> v432
-  v32 --> v432
-  v80 --> v432
-  v71 --> v432
-  v81 --> v432
-  v73 --> v432
-  v35 --> v432
+  v19 --> v433
+  v20 --> v433
+  v32 --> v433
+  v80 --> v433
+  v71 --> v433
+  v81 --> v433
+  v73 --> v433
+  v35 --> v433
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

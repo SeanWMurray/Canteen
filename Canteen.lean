@@ -452,6 +452,7 @@ import Canteen.ITA.S186.PartIVRules
 import Canteen.ITA.S111.ForeignCurrencyDebtLoss
 import Canteen.ITA.S125.PassiveGrindAssociation
 import Canteen.ITA.S15.LoanBenefitRules
+import Canteen.ITA.S39.CapitalLossRules
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -949,3 +950,4 @@ import Canteen.Tests.PartIVRules
 import Canteen.Tests.ForeignCurrencyDebtLoss
 import Canteen.Tests.PassiveGrindAssociation
 import Canteen.Tests.LoanBenefitRules
+import Canteen.Tests.CapitalLossRules

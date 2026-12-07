@@ -423,6 +423,7 @@ import Canteen.ITA.S186.PartIVRules
 import Canteen.ITA.S111.ForeignCurrencyDebtLoss
 import Canteen.ITA.S125.PassiveGrindAssociation
 import Canteen.ITA.S15.LoanBenefitRules
+import Canteen.ITA.S39.CapitalLossRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6229,6 +6230,19 @@ def blueprint : Blueprint where
             ``LoanBenefitRules.rate_capped, ``LoanBenefitRules.benefit_le, ``LoanBenefitRules.no_election,
             ``LoanBenefitRules.explain],
           uses := ["R46", "R98", "R171", "R179", "R423"] },
+        { id := "R425", kind := .law, title := "Bonds bought back, partnerships' Canadian securities, the business investment loss reduction, recovered debts, guarantees and repaid assistance", citation := "ITA 39(3), (4.1), (9), (11) to (13)"
+          statement := "Buying back one's own bond below its issue price gives a capital gain, above the greater of principal " ++
+            "and issue price a capital loss; a partner's Canadian securities election covers the partnership's; an " ++
+            "individual's business investment loss is reduced by earlier capital gains deductions grossed up by era; " ++
+            "a recovered 20(4.2) debt gives a taxable capital gain; a guarantee payment for a small business " ++
+            "corporation becomes its debt; and assistance repaid after a disposition is a capital loss."
+          lean := [``CapitalLossRules.buyBack, ``CapitalLossRules.partnershipCovered,
+            ``CapitalLossRules.Era.grossUp, ``CapitalLossRules.available, ``CapitalLossRules.reduction,
+            ``CapitalLossRules.bilAfter, ``CapitalLossRules.recoveredGain,
+            ``CapitalLossRules.guaranteeDebtSbc, ``CapitalLossRules.repaymentLoss,
+            ``CapitalLossRules.reduction_le, ``CapitalLossRules.no_deductions, ``CapitalLossRules.not_sbc,
+            ``CapitalLossRules.explain],
+          uses := ["R8", "R19", "R36", "R37", "R424"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
