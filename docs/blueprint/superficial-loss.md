@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 429 statements:** 410 proven, 16 encoded, 3 not formalized.
+**Status of the 430 statements:** 411 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -429,16 +429,17 @@ graph TD
   n416["R387 · Books and records, audits, requirements, foreign-based information and compliance orders"]:::proven
   n417["R388 · Collection: the limitation period, garnishment and the super-priority for withholdings"]:::proven
   n418["R389 · Third-party civil penalties: planners, valuators and preparers"]:::proven
-  n419["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n420["R87 · The student loan interest credit"]:::proven
-  n421["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n422["R35 · An individual's year, to taxable income and tax"]:::proven
-  n423["R48 · The minimum tax"]:::proven
-  n424["R11 · The principal residence exemption"]:::proven
-  n425["R2 · Cost of the substituted property"]:::proven
-  n426["N1 · Inputs decided by other provisions"]:::notFormalized
-  n427["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n428["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n419["R390 · Assessments and determinations: losses, GAAR amounts and partnerships"]:::proven
+  n420["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n421["R87 · The student loan interest credit"]:::proven
+  n422["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n423["R35 · An individual's year, to taxable income and tax"]:::proven
+  n424["R48 · The minimum tax"]:::proven
+  n425["R11 · The principal residence exemption"]:::proven
+  n426["R2 · Cost of the substituted property"]:::proven
+  n427["N1 · Inputs decided by other provisions"]:::notFormalized
+  n428["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n429["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1046,59 +1047,61 @@ graph TD
   n415 --> n417
   n395 --> n418
   n417 --> n418
-  n44 --> n419
-  n45 --> n419
-  n57 --> n419
-  n60 --> n419
-  n77 --> n419
-  n78 --> n419
-  n80 --> n419
-  n101 --> n419
-  n102 --> n419
-  n103 --> n419
-  n44 --> n422
-  n45 --> n422
-  n53 --> n422
-  n55 --> n422
-  n56 --> n422
-  n58 --> n422
-  n73 --> n422
-  n74 --> n422
-  n75 --> n422
-  n76 --> n422
-  n81 --> n422
-  n82 --> n422
-  n83 --> n422
-  n84 --> n422
-  n85 --> n422
-  n87 --> n422
-  n88 --> n422
-  n89 --> n422
-  n90 --> n422
-  n91 --> n422
-  n92 --> n422
-  n93 --> n422
-  n94 --> n422
-  n97 --> n422
-  n100 --> n422
-  n420 --> n422
-  n421 --> n422
+  n407 --> n419
+  n418 --> n419
+  n44 --> n420
+  n45 --> n420
+  n57 --> n420
+  n60 --> n420
+  n77 --> n420
+  n78 --> n420
+  n80 --> n420
+  n101 --> n420
+  n102 --> n420
+  n103 --> n420
+  n44 --> n423
+  n45 --> n423
+  n53 --> n423
+  n55 --> n423
+  n56 --> n423
+  n58 --> n423
+  n73 --> n423
+  n74 --> n423
+  n75 --> n423
+  n76 --> n423
+  n81 --> n423
+  n82 --> n423
+  n83 --> n423
+  n84 --> n423
+  n85 --> n423
+  n87 --> n423
+  n88 --> n423
+  n89 --> n423
+  n90 --> n423
+  n91 --> n423
+  n92 --> n423
+  n93 --> n423
+  n94 --> n423
+  n97 --> n423
+  n100 --> n423
+  n421 --> n423
   n422 --> n423
-  n44 --> n424
-  n50 --> n424
-  n11 --> n425
-  n1 --> n426
-  n5 --> n426
-  n6 --> n426
-  n8 --> n426
-  n37 --> n426
-  n425 --> n426
-  n38 --> n426
-  n30 --> n427
-  n32 --> n428
-  n34 --> n428
-  n39 --> n428
-  n42 --> n428
+  n423 --> n424
+  n44 --> n425
+  n50 --> n425
+  n11 --> n426
+  n1 --> n427
+  n5 --> n427
+  n6 --> n427
+  n8 --> n427
+  n37 --> n427
+  n426 --> n427
+  n38 --> n427
+  n30 --> n428
+  n32 --> n429
+  n34 --> n429
+  n39 --> n429
+  n42 --> n429
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1534,16 +1537,17 @@ graph TD
   n416["R387"]:::proven
   n417["R388"]:::proven
   n418["R389"]:::proven
-  n419["R70"]:::proven
-  n420["R87"]:::proven
-  n421["R94"]:::proven
-  n422["R35"]:::proven
-  n423["R48"]:::proven
-  n424["R11"]:::proven
-  n425["R2"]:::proven
-  n426["N1"]:::notFormalized
-  n427["N2"]:::notFormalized
-  n428["N4"]:::notFormalized
+  n419["R390"]:::proven
+  n420["R70"]:::proven
+  n421["R87"]:::proven
+  n422["R94"]:::proven
+  n423["R35"]:::proven
+  n424["R48"]:::proven
+  n425["R11"]:::proven
+  n426["R2"]:::proven
+  n427["N1"]:::notFormalized
+  n428["N2"]:::notFormalized
+  n429["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2232,68 +2236,70 @@ graph TD
   n415 -.-> n417
   n395 --> n418
   n417 -.-> n418
-  n44 --> n419
-  n57 --> n419
-  n45 --> n419
-  n101 --> n419
-  n102 --> n419
-  n103 --> n419
-  n78 --> n419
-  n77 --> n419
-  n80 --> n419
-  n60 -.-> n419
-  n93 --> n422
-  n55 --> n422
-  n94 --> n422
-  n81 --> n422
-  n91 --> n422
-  n84 --> n422
-  n58 --> n422
-  n87 --> n422
-  n97 --> n422
-  n421 --> n422
-  n44 --> n422
-  n73 --> n422
-  n56 --> n422
-  n100 --> n422
-  n92 --> n422
-  n85 --> n422
-  n53 --> n422
-  n45 --> n422
-  n89 --> n422
-  n90 --> n422
-  n420 --> n422
-  n82 --> n422
-  n74 --> n422
-  n83 --> n422
-  n76 --> n422
-  n75 --> n422
-  n88 -.-> n422
+  n407 --> n419
+  n418 -.-> n419
+  n44 --> n420
+  n57 --> n420
+  n45 --> n420
+  n101 --> n420
+  n102 --> n420
+  n103 --> n420
+  n78 --> n420
+  n77 --> n420
+  n80 --> n420
+  n60 -.-> n420
+  n93 --> n423
   n55 --> n423
-  n422 --> n423
+  n94 --> n423
   n81 --> n423
   n91 --> n423
   n84 --> n423
   n58 --> n423
   n87 --> n423
+  n97 --> n423
+  n422 --> n423
+  n44 --> n423
   n73 --> n423
-  n45 --> n423
+  n56 --> n423
   n100 --> n423
-  n44 -.-> n424
-  n50 -.-> n424
-  n11 -.-> n425
-  n1 -.-> n426
-  n5 -.-> n426
-  n6 -.-> n426
-  n8 -.-> n426
-  n37 -.-> n426
-  n425 -.-> n426
-  n38 -.-> n426
-  n30 -.-> n427
-  n32 -.-> n428
-  n34 -.-> n428
-  n39 -.-> n428
-  n42 -.-> n428
+  n92 --> n423
+  n85 --> n423
+  n53 --> n423
+  n45 --> n423
+  n89 --> n423
+  n90 --> n423
+  n421 --> n423
+  n82 --> n423
+  n74 --> n423
+  n83 --> n423
+  n76 --> n423
+  n75 --> n423
+  n88 -.-> n423
+  n55 --> n424
+  n423 --> n424
+  n81 --> n424
+  n91 --> n424
+  n84 --> n424
+  n58 --> n424
+  n87 --> n424
+  n73 --> n424
+  n45 --> n424
+  n100 --> n424
+  n44 -.-> n425
+  n50 -.-> n425
+  n11 -.-> n426
+  n1 -.-> n427
+  n5 -.-> n427
+  n6 -.-> n427
+  n8 -.-> n427
+  n37 -.-> n427
+  n426 -.-> n427
+  n38 -.-> n427
+  n30 -.-> n428
+  n32 -.-> n429
+  n34 -.-> n429
+  n39 -.-> n429
+  n42 -.-> n429
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5664,6 +5670,14 @@ No action to collect a tax debt may begin after its limitation period, which beg
 A person who knowingly or culpably makes a false statement another could use pays the greater of $1,000 and its gross entitlements from the planning or valuation (one penalty per arrangement), or for a statement to or for another, the greater of $1,000 and the lesser of the other's 163(2) penalty and $100,000 plus its gross compensation; good-faith reliance, clerical work and the client's own employees are excluded, and values outside the prescribed range are deemed culpably false.
 
 **Lean:** [`Canteen.ITA.ThirdPartyPenalties.Conduct.culpable`](../../Canteen/ITA/S163_2/ThirdPartyPenalties.lean#L44), [`Canteen.ITA.ThirdPartyPenalties.Role.liable`](../../Canteen/ITA/S163_2/ThirdPartyPenalties.lean#L59), [`Canteen.ITA.ThirdPartyPenalties.liable`](../../Canteen/ITA/S163_2/ThirdPartyPenalties.lean#L64), [`Canteen.ITA.ThirdPartyPenalties.plannerPenalty`](../../Canteen/ITA/S163_2/ThirdPartyPenalties.lean#L69), [`Canteen.ITA.ThirdPartyPenalties.preparerPenalty`](../../Canteen/ITA/S163_2/ThirdPartyPenalties.lean#L74), [`Canteen.ITA.ThirdPartyPenalties.otherPenalty`](../../Canteen/ITA/S163_2/ThirdPartyPenalties.lean#L79), [`Canteen.ITA.ThirdPartyPenalties.combined`](../../Canteen/ITA/S163_2/ThirdPartyPenalties.lean#L83), [`Canteen.ITA.ThirdPartyPenalties.laterAssessment`](../../Canteen/ITA/S163_2/ThirdPartyPenalties.lean#L86), [`Canteen.ITA.ThirdPartyPenalties.statementCount`](../../Canteen/ITA/S163_2/ThirdPartyPenalties.lean#L92), [`Canteen.ITA.ThirdPartyPenalties.valuationDeemedFalse`](../../Canteen/ITA/S163_2/ThirdPartyPenalties.lean#L97), [`Canteen.ITA.ThirdPartyPenalties.planner_floor`](../../Canteen/ITA/S163_2/ThirdPartyPenalties.lean#L102), [`Canteen.ITA.ThirdPartyPenalties.preparer_floor`](../../Canteen/ITA/S163_2/ThirdPartyPenalties.lean#L107), [`Canteen.ITA.ThirdPartyPenalties.clerical_not_liable`](../../Canteen/ITA/S163_2/ThirdPartyPenalties.lean#L109), [`Canteen.ITA.ThirdPartyPenalties.explain`](../../Canteen/ITA/S163_2/ThirdPartyPenalties.lean#L112)
+
+### R390. Assessments and determinations: losses, GAAR amounts and partnerships
+
+**Status:** proven · **Citation:** ITA 152(1), (1.1) to (3), (3.4), (3.5), (4.4), (7) to (10) · **Uses:** R378, R389
+
+Loss determinations are made only on request and bind both sides; GAAR amounts are determined only while relevant to a year not yet ended; a partnership's income and loss may be determined within 3 years after the later of its information return's due date and filing, binding members who may be reassessed within a year after appeals; liability does not depend on assessment; and an alternative basis may support an assessment after the normal reassessment period unless lost evidence prevents it.
+
+**Lean:** [`Canteen.ITA.Determinations.lossDetermined`](../../Canteen/ITA/S152/Determinations.lean#L44), [`Canteen.ITA.Determinations.gaarDetermination`](../../Canteen/ITA/S152/Determinations.lean#L47), [`Canteen.ITA.Determinations.gaarAmountDeterminable`](../../Canteen/ITA/S152/Determinations.lean#L50), [`Canteen.ITA.Determinations.returnDue`](../../Canteen/ITA/S152/Determinations.lean#L60), [`Canteen.ITA.Determinations.determinationDeadline`](../../Canteen/ITA/S152/Determinations.lean#L69), [`Canteen.ITA.Determinations.waiverValid`](../../Canteen/ITA/S152/Determinations.lean#L74), [`Canteen.ITA.Determinations.memberDeadline`](../../Canteen/ITA/S152/Determinations.lean#L77), [`Canteen.ITA.Determinations.nonExistenceDeadline`](../../Canteen/ITA/S152/Determinations.lean#L80), [`Canteen.ITA.Determinations.determinationValid`](../../Canteen/ITA/S152/Determinations.lean#L84), [`Canteen.ITA.Determinations.liability`](../../Canteen/ITA/S152/Determinations.lean#L89), [`Canteen.ITA.Determinations.alternativeBasis`](../../Canteen/ITA/S152/Determinations.lean#L92), [`Canteen.ITA.Determinations.assessedForAgreements`](../../Canteen/ITA/S152/Determinations.lean#L97), [`Canteen.ITA.Determinations.request_needed`](../../Canteen/ITA/S152/Determinations.lean#L102), [`Canteen.ITA.Determinations.liability_fixed`](../../Canteen/ITA/S152/Determinations.lean#L104), [`Canteen.ITA.Determinations.alt_le`](../../Canteen/ITA/S152/Determinations.lean#L106), [`Canteen.ITA.Determinations.explain`](../../Canteen/ITA/S152/Determinations.lean#L111)
 
 ### R70. A corporation's year, to taxable income and tax
 

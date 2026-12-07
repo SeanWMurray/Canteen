@@ -388,6 +388,7 @@ import Canteen.ITA.S164.Refunds
 import Canteen.ITA.S230.BooksAndRecords
 import Canteen.ITA.S222.Collections
 import Canteen.ITA.S163_2.ThirdPartyPenalties
+import Canteen.ITA.S152.Determinations
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5708,6 +5709,21 @@ def blueprint : Blueprint where
             ``ThirdPartyPenalties.planner_floor, ``ThirdPartyPenalties.preparer_floor,
             ``ThirdPartyPenalties.clerical_not_liable, ``ThirdPartyPenalties.explain],
           uses := ["R366", "R388"] },
+        { id := "R390", kind := .law, title := "Assessments and determinations: losses, GAAR amounts and partnerships", citation := "ITA 152(1), (1.1) to (3), (3.4), (3.5), (4.4), (7) to (10)"
+          statement := "Loss determinations are made only on request and bind both sides; GAAR amounts are determined only while " ++
+            "relevant to a year not yet ended; a partnership's income and loss may be determined within 3 years after " ++
+            "the later of its information return's due date and filing, binding members who may be reassessed within " ++
+            "a year after appeals; liability does not depend on assessment; and an alternative basis may support an " ++
+            "assessment after the normal reassessment period unless lost evidence prevents it."
+          lean := [``Determinations.lossDetermined, ``Determinations.gaarDetermination,
+            ``Determinations.gaarAmountDeterminable, ``Determinations.returnDue,
+            ``Determinations.determinationDeadline, ``Determinations.waiverValid,
+            ``Determinations.memberDeadline, ``Determinations.nonExistenceDeadline,
+            ``Determinations.determinationValid, ``Determinations.liability,
+            ``Determinations.alternativeBasis, ``Determinations.assessedForAgreements,
+            ``Determinations.request_needed, ``Determinations.liability_fixed, ``Determinations.alt_le,
+            ``Determinations.explain],
+          uses := ["R378", "R389"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
