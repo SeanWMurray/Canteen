@@ -340,6 +340,7 @@ import Canteen.ITA.S76.PaymentInKind
 import Canteen.ITA.S67_7.DeniedOutlays
 import Canteen.ITA.S9.BusinessIncome
 import Canteen.ITA.S237_4.DisclosureFiling
+import Canteen.ITA.S237_1.TaxShelters
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -795,6 +796,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S67_7.DeniedOutlays, "67.7 short-term rentals"),
    (`Canteen.ITA.S9.BusinessIncome, "9 business income"),
    (`Canteen.ITA.S237_4.DisclosureFiling, "237.4 disclosure filing"),
+   (`Canteen.ITA.S237_1.TaxShelters, "237.1 tax shelters"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

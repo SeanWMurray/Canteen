@@ -353,6 +353,7 @@ import Canteen.ITA.S76.PaymentInKind
 import Canteen.ITA.S67_7.DeniedOutlays
 import Canteen.ITA.S9.BusinessIncome
 import Canteen.ITA.S237_4.DisclosureFiling
+import Canteen.ITA.S237_1.TaxShelters
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5102,6 +5103,21 @@ def blueprint : Blueprint where
             ``DisclosureFiling.clerical_never, ``DisclosureFiling.earliest_le,
             ``DisclosureFiling.deadlineCD_none, ``DisclosureFiling.explain],
           uses := ["R177", "R182", "R353"] },
+        { id := "R355", kind := .law, title := "Tax shelters: the definition, identification numbers, promoters, investors' claims and penalties", citation := "ITA 237.1"
+          statement := "A leveraged gifting arrangement is a tax shelter, and so is a gift-of-property arrangement or a property " ++
+            "(not a flow-through share or prescribed property) for which the deductions, losses and other tax amounts " ++
+            "represented for the years ending within four years at some year-end equal or exceed its cost less " ++
+            "expected prescribed benefits; promoters must obtain an identification number, sell only in its " ++
+            "designated year, display it with the legend and file information returns by the end of February (or 30 " ++
+            "days after discontinuing); investors claim nothing without the form or while a promoter penalty is " ++
+            "unpaid; and early sales or false applications cost the greater of $500 and 25% of the consideration or " ++
+            "represented donation value, unreported investors 25%."
+          lean := [``TaxShelters.testYears, ``TaxShelters.taxShelter, ``TaxShelters.promoter,
+            ``TaxShelters.salePermitted, ``TaxShelters.legends, ``TaxShelters.claimable,
+            ``TaxShelters.returnDue, ``TaxShelters.earlySalePenalty, ``TaxShelters.unreportedPenalty,
+            ``TaxShelters.limitedRecourse_always, ``TaxShelters.flowThrough_never,
+            ``TaxShelters.penalty_floor, ``TaxShelters.due_le, ``TaxShelters.explain],
+          uses := ["R260", "R354"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

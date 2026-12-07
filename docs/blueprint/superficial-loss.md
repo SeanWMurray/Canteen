@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 394 statements:** 375 proven, 16 encoded, 3 not formalized.
+**Status of the 395 statements:** 376 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -394,16 +394,17 @@ graph TD
   n381["R352 · Outlays denied: bribes and non-compliant short-term rentals"]:::proven
   n382["R353 · Income and loss from a business or property, and a proprietor's fiscal periods"]:::proven
   n383["R354 · Mandatory disclosure: who files, when, exclusions and voluntary filing; GAAR assessments of others"]:::proven
-  n384["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n385["R87 · The student loan interest credit"]:::proven
-  n386["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n387["R35 · An individual's year, to taxable income and tax"]:::proven
-  n388["R48 · The minimum tax"]:::proven
-  n389["R11 · The principal residence exemption"]:::proven
-  n390["R2 · Cost of the substituted property"]:::proven
-  n391["N1 · Inputs decided by other provisions"]:::notFormalized
-  n392["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n393["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n384["R355 · Tax shelters: the definition, identification numbers, promoters, investors' claims and penalties"]:::proven
+  n385["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n386["R87 · The student loan interest credit"]:::proven
+  n387["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n388["R35 · An individual's year, to taxable income and tax"]:::proven
+  n389["R48 · The minimum tax"]:::proven
+  n390["R11 · The principal residence exemption"]:::proven
+  n391["R2 · Cost of the substituted property"]:::proven
+  n392["N1 · Inputs decided by other provisions"]:::notFormalized
+  n393["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n394["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -928,59 +929,61 @@ graph TD
   n206 --> n383
   n211 --> n383
   n382 --> n383
-  n44 --> n384
-  n45 --> n384
-  n57 --> n384
-  n60 --> n384
-  n77 --> n384
-  n78 --> n384
-  n80 --> n384
-  n101 --> n384
-  n102 --> n384
-  n103 --> n384
-  n44 --> n387
-  n45 --> n387
-  n53 --> n387
-  n55 --> n387
-  n56 --> n387
-  n58 --> n387
-  n73 --> n387
-  n74 --> n387
-  n75 --> n387
-  n76 --> n387
-  n81 --> n387
-  n82 --> n387
-  n83 --> n387
-  n84 --> n387
-  n85 --> n387
-  n87 --> n387
-  n88 --> n387
-  n89 --> n387
-  n90 --> n387
-  n91 --> n387
-  n92 --> n387
-  n93 --> n387
-  n94 --> n387
-  n97 --> n387
-  n100 --> n387
-  n385 --> n387
-  n386 --> n387
+  n289 --> n384
+  n383 --> n384
+  n44 --> n385
+  n45 --> n385
+  n57 --> n385
+  n60 --> n385
+  n77 --> n385
+  n78 --> n385
+  n80 --> n385
+  n101 --> n385
+  n102 --> n385
+  n103 --> n385
+  n44 --> n388
+  n45 --> n388
+  n53 --> n388
+  n55 --> n388
+  n56 --> n388
+  n58 --> n388
+  n73 --> n388
+  n74 --> n388
+  n75 --> n388
+  n76 --> n388
+  n81 --> n388
+  n82 --> n388
+  n83 --> n388
+  n84 --> n388
+  n85 --> n388
+  n87 --> n388
+  n88 --> n388
+  n89 --> n388
+  n90 --> n388
+  n91 --> n388
+  n92 --> n388
+  n93 --> n388
+  n94 --> n388
+  n97 --> n388
+  n100 --> n388
+  n386 --> n388
   n387 --> n388
-  n44 --> n389
-  n50 --> n389
-  n11 --> n390
-  n1 --> n391
-  n5 --> n391
-  n6 --> n391
-  n8 --> n391
-  n37 --> n391
-  n390 --> n391
-  n38 --> n391
-  n30 --> n392
-  n32 --> n393
-  n34 --> n393
-  n39 --> n393
-  n42 --> n393
+  n388 --> n389
+  n44 --> n390
+  n50 --> n390
+  n11 --> n391
+  n1 --> n392
+  n5 --> n392
+  n6 --> n392
+  n8 --> n392
+  n37 --> n392
+  n391 --> n392
+  n38 --> n392
+  n30 --> n393
+  n32 --> n394
+  n34 --> n394
+  n39 --> n394
+  n42 --> n394
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1381,16 +1384,17 @@ graph TD
   n381["R352"]:::proven
   n382["R353"]:::proven
   n383["R354"]:::proven
-  n384["R70"]:::proven
-  n385["R87"]:::proven
-  n386["R94"]:::proven
-  n387["R35"]:::proven
-  n388["R48"]:::proven
-  n389["R11"]:::proven
-  n390["R2"]:::proven
-  n391["N1"]:::notFormalized
-  n392["N2"]:::notFormalized
-  n393["N4"]:::notFormalized
+  n384["R355"]:::proven
+  n385["R70"]:::proven
+  n386["R87"]:::proven
+  n387["R94"]:::proven
+  n388["R35"]:::proven
+  n389["R48"]:::proven
+  n390["R11"]:::proven
+  n391["R2"]:::proven
+  n392["N1"]:::notFormalized
+  n393["N2"]:::notFormalized
+  n394["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -1995,68 +1999,70 @@ graph TD
   n206 -.-> n383
   n211 -.-> n383
   n382 -.-> n383
-  n44 --> n384
-  n57 --> n384
-  n45 --> n384
-  n101 --> n384
-  n102 --> n384
-  n103 --> n384
-  n78 --> n384
-  n77 --> n384
-  n80 --> n384
-  n60 -.-> n384
-  n93 --> n387
-  n55 --> n387
-  n94 --> n387
-  n81 --> n387
-  n91 --> n387
-  n84 --> n387
-  n58 --> n387
-  n87 --> n387
-  n97 --> n387
-  n386 --> n387
-  n44 --> n387
-  n73 --> n387
-  n56 --> n387
-  n100 --> n387
-  n92 --> n387
-  n85 --> n387
-  n53 --> n387
-  n45 --> n387
-  n89 --> n387
-  n90 --> n387
-  n385 --> n387
-  n82 --> n387
-  n74 --> n387
-  n83 --> n387
-  n76 --> n387
-  n75 --> n387
-  n88 -.-> n387
+  n289 -.-> n384
+  n383 -.-> n384
+  n44 --> n385
+  n57 --> n385
+  n45 --> n385
+  n101 --> n385
+  n102 --> n385
+  n103 --> n385
+  n78 --> n385
+  n77 --> n385
+  n80 --> n385
+  n60 -.-> n385
+  n93 --> n388
   n55 --> n388
-  n387 --> n388
+  n94 --> n388
   n81 --> n388
   n91 --> n388
   n84 --> n388
   n58 --> n388
   n87 --> n388
+  n97 --> n388
+  n387 --> n388
+  n44 --> n388
   n73 --> n388
-  n45 --> n388
+  n56 --> n388
   n100 --> n388
-  n44 -.-> n389
-  n50 -.-> n389
-  n11 -.-> n390
-  n1 -.-> n391
-  n5 -.-> n391
-  n6 -.-> n391
-  n8 -.-> n391
-  n37 -.-> n391
-  n390 -.-> n391
-  n38 -.-> n391
-  n30 -.-> n392
-  n32 -.-> n393
-  n34 -.-> n393
-  n39 -.-> n393
-  n42 -.-> n393
+  n92 --> n388
+  n85 --> n388
+  n53 --> n388
+  n45 --> n388
+  n89 --> n388
+  n90 --> n388
+  n386 --> n388
+  n82 --> n388
+  n74 --> n388
+  n83 --> n388
+  n76 --> n388
+  n75 --> n388
+  n88 -.-> n388
+  n55 --> n389
+  n388 --> n389
+  n81 --> n389
+  n91 --> n389
+  n84 --> n389
+  n58 --> n389
+  n87 --> n389
+  n73 --> n389
+  n45 --> n389
+  n100 --> n389
+  n44 -.-> n390
+  n50 -.-> n390
+  n11 -.-> n391
+  n1 -.-> n392
+  n5 -.-> n392
+  n6 -.-> n392
+  n8 -.-> n392
+  n37 -.-> n392
+  n391 -.-> n392
+  n38 -.-> n392
+  n30 -.-> n393
+  n32 -.-> n394
+  n34 -.-> n394
+  n39 -.-> n394
+  n42 -.-> n394
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5147,6 +5153,14 @@ Income from a business or property is its profit for the year and a loss is comp
 A notifiable transaction (or one substantially similar, read broadly) is reported by each person expecting a benefit and one entering into it for them, unless they took prudent care, within 90 days of the earliest of becoming obliged and entering into it, and by each advisor, promoter and related fee earner who knew or should have known, by the earliest of those days, an employer's or partnership's return covering its people and clerical help never obliged; one return covers a series; a reported tax shelter or flow-through share takes a series out of 237.3 unless used to avoid it; voluntary returns filed on time, or up to a year late with a 1-year extension, are deemed filed for 245(5.1); reporting corporations file each uncertain tax treatment by the filing-due date; and anyone may ask within 180 days of another's GAAR reassessment to be assessed on the same transaction.
 
 **Lean:** [`Canteen.ITA.DisclosureFiling.Person.mustFile`](../../Canteen/ITA/S237_4/DisclosureFiling.lean#L66), [`Canteen.ITA.DisclosureFiling.earliest`](../../Canteen/ITA/S237_4/DisclosureFiling.lean#L83), [`Canteen.ITA.DisclosureFiling.Dates.first`](../../Canteen/ITA/S237_4/DisclosureFiling.lean#L90), [`Canteen.ITA.DisclosureFiling.deadlineAB`](../../Canteen/ITA/S237_4/DisclosureFiling.lean#L92), [`Canteen.ITA.DisclosureFiling.deadlineCD`](../../Canteen/ITA/S237_4/DisclosureFiling.lean#L95), [`Canteen.ITA.DisclosureFiling.substantiallySimilar`](../../Canteen/ITA/S237_4/DisclosureFiling.lean#L100), [`Canteen.ITA.DisclosureFiling.stillReportable`](../../Canteen/ITA/S237_4/DisclosureFiling.lean#L104), [`Canteen.ITA.DisclosureFiling.covered`](../../Canteen/ITA/S237_4/DisclosureFiling.lean#L109), [`Canteen.ITA.DisclosureFiling.voluntary`](../../Canteen/ITA/S237_4/DisclosureFiling.lean#L114), [`Canteen.ITA.DisclosureFiling.uncertainReturns`](../../Canteen/ITA/S237_4/DisclosureFiling.lean#L123), [`Canteen.ITA.DisclosureFiling.requestValid`](../../Canteen/ITA/S237_4/DisclosureFiling.lean#L128), [`Canteen.ITA.DisclosureFiling.permittedAdjustments`](../../Canteen/ITA/S237_4/DisclosureFiling.lean#L132), [`Canteen.ITA.DisclosureFiling.clerical_never`](../../Canteen/ITA/S237_4/DisclosureFiling.lean#L137), [`Canteen.ITA.DisclosureFiling.earliest_le`](../../Canteen/ITA/S237_4/DisclosureFiling.lean#L140), [`Canteen.ITA.DisclosureFiling.deadlineCD_none`](../../Canteen/ITA/S237_4/DisclosureFiling.lean#L144), [`Canteen.ITA.DisclosureFiling.explain`](../../Canteen/ITA/S237_4/DisclosureFiling.lean#L146)
+
+### R355. Tax shelters: the definition, identification numbers, promoters, investors' claims and penalties
+
+**Status:** proven · **Citation:** ITA 237.1 · **Uses:** R260, R354
+
+A leveraged gifting arrangement is a tax shelter, and so is a gift-of-property arrangement or a property (not a flow-through share or prescribed property) for which the deductions, losses and other tax amounts represented for the years ending within four years at some year-end equal or exceed its cost less expected prescribed benefits; promoters must obtain an identification number, sell only in its designated year, display it with the legend and file information returns by the end of February (or 30 days after discontinuing); investors claim nothing without the form or while a promoter penalty is unpaid; and early sales or false applications cost the greater of $500 and 25% of the consideration or represented donation value, unreported investors 25%.
+
+**Lean:** [`Canteen.ITA.TaxShelters.testYears`](../../Canteen/ITA/S237_1/TaxShelters.lean#L59), [`Canteen.ITA.TaxShelters.taxShelter`](../../Canteen/ITA/S237_1/TaxShelters.lean#L66), [`Canteen.ITA.TaxShelters.promoter`](../../Canteen/ITA/S237_1/TaxShelters.lean#L74), [`Canteen.ITA.TaxShelters.salePermitted`](../../Canteen/ITA/S237_1/TaxShelters.lean#L80), [`Canteen.ITA.TaxShelters.legends`](../../Canteen/ITA/S237_1/TaxShelters.lean#L87), [`Canteen.ITA.TaxShelters.claimable`](../../Canteen/ITA/S237_1/TaxShelters.lean#L95), [`Canteen.ITA.TaxShelters.returnDue`](../../Canteen/ITA/S237_1/TaxShelters.lean#L101), [`Canteen.ITA.TaxShelters.earlySalePenalty`](../../Canteen/ITA/S237_1/TaxShelters.lean#L110), [`Canteen.ITA.TaxShelters.unreportedPenalty`](../../Canteen/ITA/S237_1/TaxShelters.lean#L114), [`Canteen.ITA.TaxShelters.limitedRecourse_always`](../../Canteen/ITA/S237_1/TaxShelters.lean#L118), [`Canteen.ITA.TaxShelters.flowThrough_never`](../../Canteen/ITA/S237_1/TaxShelters.lean#L120), [`Canteen.ITA.TaxShelters.penalty_floor`](../../Canteen/ITA/S237_1/TaxShelters.lean#L123), [`Canteen.ITA.TaxShelters.due_le`](../../Canteen/ITA/S237_1/TaxShelters.lean#L125), [`Canteen.ITA.TaxShelters.explain`](../../Canteen/ITA/S237_1/TaxShelters.lean#L130)
 
 ### R70. A corporation's year, to taxable income and tax
 
