@@ -397,6 +397,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S110_6/ExemptionLimits.lean`: 110.6(1.1), (4), (5), (13), (31): capital gains exemption cap, residence and reserves
 - `S248/SalesTaxCredits.lean`: 248(15) to (18.1): GST/HST and QST input tax credits as government assistance
 - `S248/GeneralRules.lean`: 248(19) to (21), (24), (26) to (28), (34), (42), (43): partitions, debts, no double counting and substantive CCPC anti-avoidance
+- `S248/SubstitutionAndSeries.lean`: 248(5), (10), (12), (25): substituted property, series of transactions, identical obligations and beneficial interests
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

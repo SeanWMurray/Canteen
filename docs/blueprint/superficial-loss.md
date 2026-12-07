@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 440 statements:** 421 proven, 16 encoded, 3 not formalized.
+**Status of the 441 statements:** 422 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -440,16 +440,17 @@ graph TD
   n427["R398 · The capital gains exemption: the overall cap, residence, non-resident periods, reserves and NISA accounts"]:::proven
   n428["R399 · GST/HST and QST input tax credits as government assistance"]:::proven
   n429["R400 · General rules: available for use, partitions, accounting methods, debts, no double counting, limited-recourse gift repayments, synthetic equity and the substantive CCPC anti-avoidance rule"]:::proven
-  n430["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n431["R87 · The student loan interest credit"]:::proven
-  n432["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n433["R35 · An individual's year, to taxable income and tax"]:::proven
-  n434["R48 · The minimum tax"]:::proven
-  n435["R11 · The principal residence exemption"]:::proven
-  n436["R2 · Cost of the substituted property"]:::proven
-  n437["N1 · Inputs decided by other provisions"]:::notFormalized
-  n438["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n439["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n430["R401 · Substituted property, series of transactions, identical debt obligations and beneficial interests in trusts"]:::proven
+  n431["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n432["R87 · The student loan interest credit"]:::proven
+  n433["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n434["R35 · An individual's year, to taxable income and tax"]:::proven
+  n435["R48 · The minimum tax"]:::proven
+  n436["R11 · The principal residence exemption"]:::proven
+  n437["R2 · Cost of the substituted property"]:::proven
+  n438["N1 · Inputs decided by other provisions"]:::notFormalized
+  n439["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n440["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1081,59 +1082,63 @@ graph TD
   n427 --> n428
   n224 --> n429
   n428 --> n429
-  n44 --> n430
-  n45 --> n430
   n57 --> n430
-  n60 --> n430
-  n77 --> n430
-  n78 --> n430
-  n80 --> n430
-  n101 --> n430
-  n102 --> n430
-  n103 --> n430
-  n44 --> n433
-  n45 --> n433
-  n53 --> n433
-  n55 --> n433
-  n56 --> n433
-  n58 --> n433
-  n73 --> n433
-  n74 --> n433
-  n75 --> n433
-  n76 --> n433
-  n81 --> n433
-  n82 --> n433
-  n83 --> n433
-  n84 --> n433
-  n85 --> n433
-  n87 --> n433
-  n88 --> n433
-  n89 --> n433
-  n90 --> n433
-  n91 --> n433
-  n92 --> n433
-  n93 --> n433
-  n94 --> n433
-  n97 --> n433
-  n100 --> n433
-  n431 --> n433
-  n432 --> n433
+  n118 --> n430
+  n206 --> n430
+  n429 --> n430
+  n44 --> n431
+  n45 --> n431
+  n57 --> n431
+  n60 --> n431
+  n77 --> n431
+  n78 --> n431
+  n80 --> n431
+  n101 --> n431
+  n102 --> n431
+  n103 --> n431
+  n44 --> n434
+  n45 --> n434
+  n53 --> n434
+  n55 --> n434
+  n56 --> n434
+  n58 --> n434
+  n73 --> n434
+  n74 --> n434
+  n75 --> n434
+  n76 --> n434
+  n81 --> n434
+  n82 --> n434
+  n83 --> n434
+  n84 --> n434
+  n85 --> n434
+  n87 --> n434
+  n88 --> n434
+  n89 --> n434
+  n90 --> n434
+  n91 --> n434
+  n92 --> n434
+  n93 --> n434
+  n94 --> n434
+  n97 --> n434
+  n100 --> n434
+  n432 --> n434
   n433 --> n434
-  n44 --> n435
-  n50 --> n435
-  n11 --> n436
-  n1 --> n437
-  n5 --> n437
-  n6 --> n437
-  n8 --> n437
-  n37 --> n437
-  n436 --> n437
-  n38 --> n437
-  n30 --> n438
-  n32 --> n439
-  n34 --> n439
-  n39 --> n439
-  n42 --> n439
+  n434 --> n435
+  n44 --> n436
+  n50 --> n436
+  n11 --> n437
+  n1 --> n438
+  n5 --> n438
+  n6 --> n438
+  n8 --> n438
+  n37 --> n438
+  n437 --> n438
+  n38 --> n438
+  n30 --> n439
+  n32 --> n440
+  n34 --> n440
+  n39 --> n440
+  n42 --> n440
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1580,16 +1585,17 @@ graph TD
   n427["R398"]:::proven
   n428["R399"]:::proven
   n429["R400"]:::proven
-  n430["R70"]:::proven
-  n431["R87"]:::proven
-  n432["R94"]:::proven
-  n433["R35"]:::proven
-  n434["R48"]:::proven
-  n435["R11"]:::proven
-  n436["R2"]:::proven
-  n437["N1"]:::notFormalized
-  n438["N2"]:::notFormalized
-  n439["N4"]:::notFormalized
+  n430["R401"]:::proven
+  n431["R70"]:::proven
+  n432["R87"]:::proven
+  n433["R94"]:::proven
+  n434["R35"]:::proven
+  n435["R48"]:::proven
+  n436["R11"]:::proven
+  n437["R2"]:::proven
+  n438["N1"]:::notFormalized
+  n439["N2"]:::notFormalized
+  n440["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2304,68 +2310,72 @@ graph TD
   n427 -.-> n428
   n224 -.-> n429
   n428 -.-> n429
-  n44 --> n430
-  n57 --> n430
-  n45 --> n430
-  n101 --> n430
-  n102 --> n430
-  n103 --> n430
-  n78 --> n430
-  n77 --> n430
-  n80 --> n430
-  n60 -.-> n430
-  n93 --> n433
-  n55 --> n433
-  n94 --> n433
-  n81 --> n433
-  n91 --> n433
-  n84 --> n433
-  n58 --> n433
-  n87 --> n433
-  n97 --> n433
-  n432 --> n433
-  n44 --> n433
-  n73 --> n433
-  n56 --> n433
-  n100 --> n433
-  n92 --> n433
-  n85 --> n433
-  n53 --> n433
-  n45 --> n433
-  n89 --> n433
-  n90 --> n433
-  n431 --> n433
-  n82 --> n433
-  n74 --> n433
-  n83 --> n433
-  n76 --> n433
-  n75 --> n433
-  n88 -.-> n433
+  n57 -.-> n430
+  n118 -.-> n430
+  n206 -.-> n430
+  n429 -.-> n430
+  n44 --> n431
+  n57 --> n431
+  n45 --> n431
+  n101 --> n431
+  n102 --> n431
+  n103 --> n431
+  n78 --> n431
+  n77 --> n431
+  n80 --> n431
+  n60 -.-> n431
+  n93 --> n434
   n55 --> n434
-  n433 --> n434
+  n94 --> n434
   n81 --> n434
   n91 --> n434
   n84 --> n434
   n58 --> n434
   n87 --> n434
+  n97 --> n434
+  n433 --> n434
+  n44 --> n434
   n73 --> n434
-  n45 --> n434
+  n56 --> n434
   n100 --> n434
-  n44 -.-> n435
-  n50 -.-> n435
-  n11 -.-> n436
-  n1 -.-> n437
-  n5 -.-> n437
-  n6 -.-> n437
-  n8 -.-> n437
-  n37 -.-> n437
-  n436 -.-> n437
-  n38 -.-> n437
-  n30 -.-> n438
-  n32 -.-> n439
-  n34 -.-> n439
-  n39 -.-> n439
-  n42 -.-> n439
+  n92 --> n434
+  n85 --> n434
+  n53 --> n434
+  n45 --> n434
+  n89 --> n434
+  n90 --> n434
+  n432 --> n434
+  n82 --> n434
+  n74 --> n434
+  n83 --> n434
+  n76 --> n434
+  n75 --> n434
+  n88 -.-> n434
+  n55 --> n435
+  n434 --> n435
+  n81 --> n435
+  n91 --> n435
+  n84 --> n435
+  n58 --> n435
+  n87 --> n435
+  n73 --> n435
+  n45 --> n435
+  n100 --> n435
+  n44 -.-> n436
+  n50 -.-> n436
+  n11 -.-> n437
+  n1 -.-> n438
+  n5 -.-> n438
+  n6 -.-> n438
+  n8 -.-> n438
+  n37 -.-> n438
+  n437 -.-> n438
+  n38 -.-> n438
+  n30 -.-> n439
+  n32 -.-> n440
+  n34 -.-> n440
+  n39 -.-> n440
+  n42 -.-> n440
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5824,6 +5834,14 @@ An input tax credit is government assistance received when the tax was paid or p
 A partition of co-owned property is a disposition and acquisition only to the extent a co-owner's value changes, and a continuation if every share is unchanged; equity and consolidation accounting are not used; liabilities for borrowing, property, services or deductible amounts are obligations at their amount; nothing counts twice; repaying limited-recourse gift debt is a further gift; and a non-CCPC structured to avoid the 123.3 tax is a substantive CCPC until it becomes a CCPC, has a loss restriction event or emigrates.
 
 **Lean:** [`Canteen.ITA.GeneralRules.CoOwner.keptBp`](../../Canteen/ITA/S248/GeneralRules.lean#L43), [`Canteen.ITA.GeneralRules.CoOwner.costDisposed`](../../Canteen/ITA/S248/GeneralRules.lean#L46), [`Canteen.ITA.GeneralRules.CoOwner.proceedsDisposed`](../../Canteen/ITA/S248/GeneralRules.lean#L48), [`Canteen.ITA.GeneralRules.CoOwner.acquired`](../../Canteen/ITA/S248/GeneralRules.lean#L51), [`Canteen.ITA.GeneralRules.continuation`](../../Canteen/ITA/S248/GeneralRules.lean#L54), [`Canteen.ITA.GeneralRules.obligationPrincipal`](../../Canteen/ITA/S248/GeneralRules.lean#L62), [`Canteen.ITA.GeneralRules.partOf`](../../Canteen/ITA/S248/GeneralRules.lean#L67), [`Canteen.ITA.GeneralRules.notTwice`](../../Canteen/ITA/S248/GeneralRules.lean#L71), [`Canteen.ITA.GeneralRules.deemedGift`](../../Canteen/ITA/S248/GeneralRules.lean#L76), [`Canteen.ITA.GeneralRules.arrangements`](../../Canteen/ITA/S248/GeneralRules.lean#L83), [`Canteen.ITA.GeneralRules.deemedSubstantive`](../../Canteen/ITA/S248/GeneralRules.lean#L90), [`Canteen.ITA.GeneralRules.methodAllowed`](../../Canteen/ITA/S248/GeneralRules.lean#L95), [`Canteen.ITA.GeneralRules.kept_le`](../../Canteen/ITA/S248/GeneralRules.lean#L99), [`Canteen.ITA.GeneralRules.notTwice_le`](../../Canteen/ITA/S248/GeneralRules.lean#L104), [`Canteen.ITA.GeneralRules.explain`](../../Canteen/ITA/S248/GeneralRules.lean#L106)
+
+### R401. Substituted property, series of transactions, identical debt obligations and beneficial interests in trusts
+
+**Status:** proven · **Citation:** ITA 248(5), (10), (12), (25) · **Uses:** R23, R88, R177, R400
+
+Property acquired through any chain of substitutions, and a stock dividend share, is substituted for the original; a series includes related transactions completed in contemplation of it; two obligations of a debtor are identical if all rights but principal match; and a person is beneficially interested in a trust if it has any right as a beneficiary, is a member of an interested partnership, or might become one through a discretion where the trust got property or assistance from it or a related person.
+
+**Lean:** [`Canteen.ITA.SubstitutionAndSeries.Substitution`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L31), [`Canteen.ITA.SubstitutionAndSeries.reach`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L43), [`Canteen.ITA.SubstitutionAndSeries.substituted`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L47), [`Canteen.ITA.SubstitutionAndSeries.series`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L62), [`Canteen.ITA.SubstitutionAndSeries.identical`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L77), [`Canteen.ITA.SubstitutionAndSeries.Link.tainted`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L98), [`Canteen.ITA.SubstitutionAndSeries.Interest.deemed`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L115), [`Canteen.ITA.SubstitutionAndSeries.Interest.interested`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L119), [`Canteen.ITA.SubstitutionAndSeries.substituted_self`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L121), [`Canteen.ITA.SubstitutionAndSeries.series_length_le`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L124), [`Canteen.ITA.SubstitutionAndSeries.identical_principal`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L127), [`Canteen.ITA.SubstitutionAndSeries.right_interested`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L130), [`Canteen.ITA.SubstitutionAndSeries.explain`](../../Canteen/ITA/S248/SubstitutionAndSeries.lean#L133)
 
 ### R70. A corporation's year, to taxable income and tax
 

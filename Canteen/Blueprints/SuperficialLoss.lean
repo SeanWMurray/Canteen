@@ -399,6 +399,7 @@ import Canteen.ITA.S128_2.CorporateMigration
 import Canteen.ITA.S110_6.ExemptionLimits
 import Canteen.ITA.S248.SalesTaxCredits
 import Canteen.ITA.S248.GeneralRules
+import Canteen.ITA.S248.SubstitutionAndSeries
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5874,6 +5875,20 @@ def blueprint : Blueprint where
             ``GeneralRules.deemedSubstantive, ``GeneralRules.methodAllowed, ``GeneralRules.kept_le,
             ``GeneralRules.notTwice_le, ``GeneralRules.explain],
           uses := ["R195", "R399"] },
+        { id := "R401", kind := .law, title := "Substituted property, series of transactions, identical debt obligations and beneficial interests in trusts", citation := "ITA 248(5), (10), (12), (25)"
+          statement := "Property acquired through any chain of substitutions, and a stock dividend share, is substituted for the " ++
+            "original; a series includes related transactions completed in contemplation of it; two obligations of a " ++
+            "debtor are identical if all rights but principal match; and a person is beneficially interested in a " ++
+            "trust if it has any right as a beneficiary, is a member of an interested partnership, or might become " ++
+            "one through a discretion where the trust got property or assistance from it or a related person."
+          lean := [``SubstitutionAndSeries.Substitution, ``SubstitutionAndSeries.reach,
+            ``SubstitutionAndSeries.substituted, ``SubstitutionAndSeries.series,
+            ``SubstitutionAndSeries.identical, ``SubstitutionAndSeries.Link.tainted,
+            ``SubstitutionAndSeries.Interest.deemed, ``SubstitutionAndSeries.Interest.interested,
+            ``SubstitutionAndSeries.substituted_self, ``SubstitutionAndSeries.series_length_le,
+            ``SubstitutionAndSeries.identical_principal, ``SubstitutionAndSeries.right_interested,
+            ``SubstitutionAndSeries.explain],
+          uses := ["R23", "R88", "R177", "R400"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
