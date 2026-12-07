@@ -372,6 +372,7 @@ import Canteen.ITA.S144.ProfitSharing
 import Canteen.ITA.S233_1.RelatedNonResidents
 import Canteen.ITA.S20_01.PlanDeductions
 import Canteen.ITA.S138_1.SegregatedFunds
+import Canteen.ITA.S20_2.ForeignBankInterest
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5441,6 +5442,21 @@ def blueprint : Blueprint where
             ``SegregatedFunds.baseAfter, ``SegregatedFunds.registered_excluded, ``SegregatedFunds.feeLoss_le,
             ``SegregatedFunds.baseAfter_le, ``SegregatedFunds.gain_no_loss, ``SegregatedFunds.explain],
           uses := ["R249", "R372"] },
+        { id := "R374", kind := .law, title := "Authorized foreign banks: interest on the Canadian branch's liabilities and branch advances", citation := "ITA 20.2"
+          statement := "For each calculation period of at most 31 days, an authorized foreign bank deducts, if its liabilities " ++
+            "to others and branch advances are at least 95% of its Canadian assets, its interest on those liabilities " ++
+            "plus a proportion of the notional interest on its advances (or, if the liabilities alone reach 95%, a " ++
+            "proportion of their interest), and otherwise that interest and the notional interest, plus the bank rate " ++
+            "on any shortfall it claims up to 95% of its assets; only amounts recorded consistently with the branch " ++
+            "financial statements count."
+          lean := [``ForeignBankInterest.branchAdvance, ``ForeignBankInterest.validPeriods,
+            ``ForeignBankInterest.Period.fullyFunded, ``ForeignBankInterest.Period.liabilitiesSuffice,
+            ``ForeignBankInterest.Period.caseAi, ``ForeignBankInterest.Period.caseAii,
+            ``ForeignBankInterest.Period.caseB, ``ForeignBankInterest.Period.deduction,
+            ``ForeignBankInterest.yearDeduction, ``ForeignBankInterest.counts,
+            ``ForeignBankInterest.caseAii_le, ``ForeignBankInterest.caseAi_le, ``ForeignBankInterest.caseB_ge,
+            ``ForeignBankInterest.explain],
+          uses := ["R313", "R373"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
