@@ -420,6 +420,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S186/PartIVRules.lean`: 186(1.1), (3), (6): Part IV rules
 - `S111/ForeignCurrencyDebtLoss.lean`: 111(12): foreign currency debts on a loss restriction event
 - `S125/PassiveGrindAssociation.lean`: 125(3.1), (5.2): assignments and deemed association for the grind
+- `S15/LoanBenefitRules.lean`: 15(2.1) to (4), 80.4(1) to (8): loan and benefit rules
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 463 statements:** 444 proven, 16 encoded, 3 not formalized.
+**Status of the 464 statements:** 445 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -463,16 +463,17 @@ graph TD
   n450["R421 · Part IV: assessable dividends, subject corporations, the Part IV.1 reduction and partnership dividends"]:::proven
   n451["R422 · Foreign currency debts on a loss restriction event"]:::proven
   n452["R423 · Business limit assigned away, and corporations deemed associated for the passive income grind"]:::proven
-  n453["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n454["R87 · The student loan interest credit"]:::proven
-  n455["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n456["R35 · An individual's year, to taxable income and tax"]:::proven
-  n457["R48 · The minimum tax"]:::proven
-  n458["R11 · The principal residence exemption"]:::proven
-  n459["R2 · Cost of the substituted property"]:::proven
-  n460["N1 · Inputs decided by other provisions"]:::notFormalized
-  n461["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n462["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n453["R424 · Connected persons, pertinent loans, partnership lending, the employee share trust and employee ownership trust exceptions, income bonds, and the deemed interest benefit"]:::proven
+  n454["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n455["R87 · The student loan interest credit"]:::proven
+  n456["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n457["R35 · An individual's year, to taxable income and tax"]:::proven
+  n458["R48 · The minimum tax"]:::proven
+  n459["R11 · The principal residence exemption"]:::proven
+  n460["R2 · Cost of the substituted property"]:::proven
+  n461["N1 · Inputs decided by other provisions"]:::notFormalized
+  n462["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n463["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1178,59 +1179,64 @@ graph TD
   n227 --> n452
   n444 --> n452
   n451 --> n452
-  n44 --> n453
-  n45 --> n453
-  n57 --> n453
-  n60 --> n453
-  n77 --> n453
-  n78 --> n453
-  n80 --> n453
-  n101 --> n453
-  n102 --> n453
-  n103 --> n453
-  n44 --> n456
-  n45 --> n456
-  n53 --> n456
-  n55 --> n456
-  n56 --> n456
-  n58 --> n456
-  n73 --> n456
-  n74 --> n456
-  n75 --> n456
-  n76 --> n456
-  n81 --> n456
-  n82 --> n456
-  n83 --> n456
-  n84 --> n456
-  n85 --> n456
-  n87 --> n456
-  n88 --> n456
-  n89 --> n456
-  n90 --> n456
-  n91 --> n456
-  n92 --> n456
-  n93 --> n456
-  n94 --> n456
-  n97 --> n456
-  n100 --> n456
-  n454 --> n456
-  n455 --> n456
+  n79 --> n453
+  n127 --> n453
+  n200 --> n453
+  n208 --> n453
+  n452 --> n453
+  n44 --> n454
+  n45 --> n454
+  n57 --> n454
+  n60 --> n454
+  n77 --> n454
+  n78 --> n454
+  n80 --> n454
+  n101 --> n454
+  n102 --> n454
+  n103 --> n454
+  n44 --> n457
+  n45 --> n457
+  n53 --> n457
+  n55 --> n457
+  n56 --> n457
+  n58 --> n457
+  n73 --> n457
+  n74 --> n457
+  n75 --> n457
+  n76 --> n457
+  n81 --> n457
+  n82 --> n457
+  n83 --> n457
+  n84 --> n457
+  n85 --> n457
+  n87 --> n457
+  n88 --> n457
+  n89 --> n457
+  n90 --> n457
+  n91 --> n457
+  n92 --> n457
+  n93 --> n457
+  n94 --> n457
+  n97 --> n457
+  n100 --> n457
+  n455 --> n457
   n456 --> n457
-  n44 --> n458
-  n50 --> n458
-  n11 --> n459
-  n1 --> n460
-  n5 --> n460
-  n6 --> n460
-  n8 --> n460
-  n37 --> n460
-  n459 --> n460
-  n38 --> n460
-  n30 --> n461
-  n32 --> n462
-  n34 --> n462
-  n39 --> n462
-  n42 --> n462
+  n457 --> n458
+  n44 --> n459
+  n50 --> n459
+  n11 --> n460
+  n1 --> n461
+  n5 --> n461
+  n6 --> n461
+  n8 --> n461
+  n37 --> n461
+  n460 --> n461
+  n38 --> n461
+  n30 --> n462
+  n32 --> n463
+  n34 --> n463
+  n39 --> n463
+  n42 --> n463
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1700,16 +1706,17 @@ graph TD
   n450["R421"]:::proven
   n451["R422"]:::proven
   n452["R423"]:::proven
-  n453["R70"]:::proven
-  n454["R87"]:::proven
-  n455["R94"]:::proven
-  n456["R35"]:::proven
-  n457["R48"]:::proven
-  n458["R11"]:::proven
-  n459["R2"]:::proven
-  n460["N1"]:::notFormalized
-  n461["N2"]:::notFormalized
-  n462["N4"]:::notFormalized
+  n453["R424"]:::proven
+  n454["R70"]:::proven
+  n455["R87"]:::proven
+  n456["R94"]:::proven
+  n457["R35"]:::proven
+  n458["R48"]:::proven
+  n459["R11"]:::proven
+  n460["R2"]:::proven
+  n461["N1"]:::notFormalized
+  n462["N2"]:::notFormalized
+  n463["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2502,68 +2509,73 @@ graph TD
   n227 -.-> n452
   n444 -.-> n452
   n451 -.-> n452
-  n44 --> n453
-  n57 --> n453
-  n45 --> n453
-  n101 --> n453
-  n102 --> n453
-  n103 --> n453
-  n78 --> n453
-  n77 --> n453
-  n80 --> n453
-  n60 -.-> n453
-  n93 --> n456
-  n55 --> n456
-  n94 --> n456
-  n81 --> n456
-  n91 --> n456
-  n84 --> n456
-  n58 --> n456
-  n87 --> n456
-  n97 --> n456
-  n455 --> n456
-  n44 --> n456
-  n73 --> n456
-  n56 --> n456
-  n100 --> n456
-  n92 --> n456
-  n85 --> n456
-  n53 --> n456
-  n45 --> n456
-  n89 --> n456
-  n90 --> n456
-  n454 --> n456
-  n82 --> n456
-  n74 --> n456
-  n83 --> n456
-  n76 --> n456
-  n75 --> n456
-  n88 -.-> n456
+  n79 -.-> n453
+  n127 -.-> n453
+  n200 -.-> n453
+  n208 -.-> n453
+  n452 -.-> n453
+  n44 --> n454
+  n57 --> n454
+  n45 --> n454
+  n101 --> n454
+  n102 --> n454
+  n103 --> n454
+  n78 --> n454
+  n77 --> n454
+  n80 --> n454
+  n60 -.-> n454
+  n93 --> n457
   n55 --> n457
-  n456 --> n457
+  n94 --> n457
   n81 --> n457
   n91 --> n457
   n84 --> n457
   n58 --> n457
   n87 --> n457
+  n97 --> n457
+  n456 --> n457
+  n44 --> n457
   n73 --> n457
-  n45 --> n457
+  n56 --> n457
   n100 --> n457
-  n44 -.-> n458
-  n50 -.-> n458
-  n11 -.-> n459
-  n1 -.-> n460
-  n5 -.-> n460
-  n6 -.-> n460
-  n8 -.-> n460
-  n37 -.-> n460
-  n459 -.-> n460
-  n38 -.-> n460
-  n30 -.-> n461
-  n32 -.-> n462
-  n34 -.-> n462
-  n39 -.-> n462
-  n42 -.-> n462
+  n92 --> n457
+  n85 --> n457
+  n53 --> n457
+  n45 --> n457
+  n89 --> n457
+  n90 --> n457
+  n455 --> n457
+  n82 --> n457
+  n74 --> n457
+  n83 --> n457
+  n76 --> n457
+  n75 --> n457
+  n88 -.-> n457
+  n55 --> n458
+  n457 --> n458
+  n81 --> n458
+  n91 --> n458
+  n84 --> n458
+  n58 --> n458
+  n87 --> n458
+  n73 --> n458
+  n45 --> n458
+  n100 --> n458
+  n44 -.-> n459
+  n50 -.-> n459
+  n11 -.-> n460
+  n1 -.-> n461
+  n5 -.-> n461
+  n6 -.-> n461
+  n8 -.-> n461
+  n37 -.-> n461
+  n460 -.-> n461
+  n38 -.-> n461
+  n30 -.-> n462
+  n32 -.-> n463
+  n34 -.-> n463
+  n39 -.-> n463
+  n42 -.-> n463
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6206,6 +6218,14 @@ On a loss restriction event a foreign currency debt is a deemed property with an
 A corporation's business limit is reduced by what it assigns under 125(3.2); and a corporation that lends or transfers property to a related but unassociated corporation, one reason being to reduce the group's adjusted aggregate investment income, is deemed associated with it for the passive income grind.
 
 **Lean:** [`Canteen.ITA.PassiveGrindAssociation.limitAfterAssignments`](../../Canteen/ITA/S125/PassiveGrindAssociation.lean#L24), [`Canteen.ITA.PassiveGrindAssociation.Related`](../../Canteen/ITA/S125/PassiveGrindAssociation.lean#L27), [`Canteen.ITA.PassiveGrindAssociation.Related.deemedAssociated`](../../Canteen/ITA/S125/PassiveGrindAssociation.lean#L39), [`Canteen.ITA.PassiveGrindAssociation.e`](../../Canteen/ITA/S125/PassiveGrindAssociation.lean#L44), [`Canteen.ITA.PassiveGrindAssociation.grind`](../../Canteen/ITA/S125/PassiveGrindAssociation.lean#L48), [`Canteen.ITA.PassiveGrindAssociation.limit_le`](../../Canteen/ITA/S125/PassiveGrindAssociation.lean#L51), [`Canteen.ITA.PassiveGrindAssociation.own_le`](../../Canteen/ITA/S125/PassiveGrindAssociation.lean#L53), [`Canteen.ITA.PassiveGrindAssociation.no_purpose`](../../Canteen/ITA/S125/PassiveGrindAssociation.lean#L55), [`Canteen.ITA.PassiveGrindAssociation.explain`](../../Canteen/ITA/S125/PassiveGrindAssociation.lean#L58)
+
+### R424. Connected persons, pertinent loans, partnership lending, the employee share trust and employee ownership trust exceptions, income bonds, and the deemed interest benefit
+
+**Status:** proven · **Citation:** ITA 15(2.1), (2.11), (2.14), (2.31), (2.5), (2.51), (2.7), (3), (4), 80.4(1), (1.1), (4), (6) to (8) · **Uses:** R46, R98, R171, R179, R423
+
+Non-arm's length and affiliated persons other than foreign affiliates are connected with a shareholder; an upstream loan by a Canadian subsidiary to its controlling non-resident group, owing after March 28, 2012, is a pertinent loan if jointly elected in time; partnership lending is at arm's length only if every member is; employee share trusts and 15-year employee ownership trust buyouts are excepted from 15(2); non-deductible income bond payments are dividends; and a loan because of employment or personal services carries a benefit of prescribed-rate interest plus employer-paid interest, less interest paid within 30 days, home loans capped at the rate when received and reset every five years.
+
+**Lean:** [`Canteen.ITA.LoanBenefitRules.connected`](../../Canteen/ITA/S15/LoanBenefitRules.lean#L52), [`Canteen.ITA.LoanBenefitRules.qualifyingCanadianPartnership`](../../Canteen/ITA/S15/LoanBenefitRules.lean#L56), [`Canteen.ITA.LoanBenefitRules.PertinentLoan.qualifies`](../../Canteen/ITA/S15/LoanBenefitRules.lean#L71), [`Canteen.ITA.LoanBenefitRules.armsLengthLending`](../../Canteen/ITA/S15/LoanBenefitRules.lean#L79), [`Canteen.ITA.LoanBenefitRules.employeeShareTrust`](../../Canteen/ITA/S15/LoanBenefitRules.lean#L84), [`Canteen.ITA.LoanBenefitRules.employeeOwnershipTrust`](../../Canteen/ITA/S15/LoanBenefitRules.lean#L87), [`Canteen.ITA.LoanBenefitRules.partnershipSpecifiedEmployee`](../../Canteen/ITA/S15/LoanBenefitRules.lean#L90), [`Canteen.ITA.LoanBenefitRules.incomeBondDividend`](../../Canteen/ITA/S15/LoanBenefitRules.lean#L95), [`Canteen.ITA.LoanBenefitRules.becauseOfEmployment`](../../Canteen/ITA/S15/LoanBenefitRules.lean#L101), [`Canteen.ITA.LoanBenefitRules.Period.rate`](../../Canteen/ITA/S15/LoanBenefitRules.lean#L113), [`Canteen.ITA.LoanBenefitRules.Period.interest`](../../Canteen/ITA/S15/LoanBenefitRules.lean#L118), [`Canteen.ITA.LoanBenefitRules.deemedReceivedYear`](../../Canteen/ITA/S15/LoanBenefitRules.lean#L120), [`Canteen.ITA.LoanBenefitRules.benefit`](../../Canteen/ITA/S15/LoanBenefitRules.lean#L124), [`Canteen.ITA.LoanBenefitRules.homePurchasePart`](../../Canteen/ITA/S15/LoanBenefitRules.lean#L128), [`Canteen.ITA.LoanBenefitRules.specifiedInterest`](../../Canteen/ITA/S15/LoanBenefitRules.lean#L132), [`Canteen.ITA.LoanBenefitRules.fa_not_connected`](../../Canteen/ITA/S15/LoanBenefitRules.lean#L137), [`Canteen.ITA.LoanBenefitRules.rate_capped`](../../Canteen/ITA/S15/LoanBenefitRules.lean#L139), [`Canteen.ITA.LoanBenefitRules.benefit_le`](../../Canteen/ITA/S15/LoanBenefitRules.lean#L142), [`Canteen.ITA.LoanBenefitRules.no_election`](../../Canteen/ITA/S15/LoanBenefitRules.lean#L144), [`Canteen.ITA.LoanBenefitRules.explain`](../../Canteen/ITA/S15/LoanBenefitRules.lean#L147)
 
 ### R70. A corporation's year, to taxable income and tax
 

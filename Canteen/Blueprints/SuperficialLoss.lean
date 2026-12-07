@@ -422,6 +422,7 @@ import Canteen.ITA.S84_1.SurplusStrippingRules
 import Canteen.ITA.S186.PartIVRules
 import Canteen.ITA.S111.ForeignCurrencyDebtLoss
 import Canteen.ITA.S125.PassiveGrindAssociation
+import Canteen.ITA.S15.LoanBenefitRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6209,6 +6210,25 @@ def blueprint : Blueprint where
             ``PassiveGrindAssociation.own_le, ``PassiveGrindAssociation.no_purpose,
             ``PassiveGrindAssociation.explain],
           uses := ["R72", "R136", "R198", "R415", "R422"] },
+        { id := "R424", kind := .law, title := "Connected persons, pertinent loans, partnership lending, the employee share trust and employee ownership trust exceptions, income bonds, and the deemed interest benefit", citation := "ITA 15(2.1), (2.11), (2.14), (2.31), (2.5), (2.51), (2.7), (3), (4), 80.4(1), (1.1), (4), (6) to (8)"
+          statement := "Non-arm's length and affiliated persons other than foreign affiliates are connected with a shareholder; " ++
+            "an upstream loan by a Canadian subsidiary to its controlling non-resident group, owing after March 28, " ++
+            "2012, is a pertinent loan if jointly elected in time; partnership lending is at arm's length only if " ++
+            "every member is; employee share trusts and 15-year employee ownership trust buyouts are excepted from " ++
+            "15(2); non-deductible income bond payments are dividends; and a loan because of employment or personal " ++
+            "services carries a benefit of prescribed-rate interest plus employer-paid interest, less interest paid " ++
+            "within 30 days, home loans capped at the rate when received and reset every five years."
+          lean := [``LoanBenefitRules.connected, ``LoanBenefitRules.qualifyingCanadianPartnership,
+            ``LoanBenefitRules.PertinentLoan.qualifies, ``LoanBenefitRules.armsLengthLending,
+            ``LoanBenefitRules.employeeShareTrust, ``LoanBenefitRules.employeeOwnershipTrust,
+            ``LoanBenefitRules.partnershipSpecifiedEmployee, ``LoanBenefitRules.incomeBondDividend,
+            ``LoanBenefitRules.becauseOfEmployment, ``LoanBenefitRules.Period.rate,
+            ``LoanBenefitRules.Period.interest, ``LoanBenefitRules.deemedReceivedYear,
+            ``LoanBenefitRules.benefit, ``LoanBenefitRules.homePurchasePart,
+            ``LoanBenefitRules.specifiedInterest, ``LoanBenefitRules.fa_not_connected,
+            ``LoanBenefitRules.rate_capped, ``LoanBenefitRules.benefit_le, ``LoanBenefitRules.no_election,
+            ``LoanBenefitRules.explain],
+          uses := ["R46", "R98", "R171", "R179", "R423"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
