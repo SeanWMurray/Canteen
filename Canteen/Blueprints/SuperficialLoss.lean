@@ -418,6 +418,7 @@ import Canteen.ITA.S88.AffiliateLiquidation
 import Canteen.ITA.S88.WindingUpRules
 import Canteen.ITA.S87.ForeignMergerRules
 import Canteen.ITA.S112.FinancialInstitutionShares
+import Canteen.ITA.S84_1.SurplusStrippingRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6156,6 +6157,23 @@ def blueprint : Blueprint where
             ``FinancialInstitutionShares.not_applies, ``FinancialInstitutionShares.exchanged_le,
             ``FinancialInstitutionShares.interest_le, ``FinancialInstitutionShares.explain],
           uses := ["R63", "R142", "R241", "R418"] },
+        { id := "R420", kind := .law, title := "Paid-up capital reductions on term preferred and guaranteed shares, contributed surplus limits, and the 84.1 arm's length, exemption and control rules", citation := "ITA 84(4.2), (4.3), (10), (11), 84.1(2.01), (2.1), (2.2), (3)"
+          statement := "A paid-up capital reduction on a financial institution's term preferred share or a guaranteed share is a " ++
+            "dividend; contributed surplus for 84(1)(c.3) is cut by public dividends paid beyond retained earnings " ++
+            "and, on acquiring connected shares, limited to their paid-up capital over the consideration; issued, " ++
+            "elected and chained shares are non-arm's length acquisitions; a reserve-claimed exemption is the lesser " ++
+            "of reserve plus twice the deduction and twice the maximum; family holdings are attributed in testing a " ++
+            "group of fewer than six; and 84.1(3) restores paid-up capital ground by 84.1(1)(a) as deemed dividends " ++
+            "arise."
+          lean := [``SurplusStrippingRules.PucReduction, ``SurplusStrippingRules.PucReduction.dividend,
+            ``SurplusStrippingRules.PublicDividend.deduction, ``SurplusStrippingRules.surplusFor_c3,
+            ``SurplusStrippingRules.connectedSurplus, ``SurplusStrippingRules.Acquisition.nonArms,
+            ``SurplusStrippingRules.deemedExemption, ``SurplusStrippingRules.taxpayerShares,
+            ``SurplusStrippingRules.inControllingGroup, ``SurplusStrippingRules.pucAddition,
+            ``SurplusStrippingRules.redemption_no_dividend, ``SurplusStrippingRules.connected_le,
+            ``SurplusStrippingRules.addition_le, ``SurplusStrippingRules.surplus_le,
+            ``SurplusStrippingRules.issued_nonArms, ``SurplusStrippingRules.explain],
+          uses := ["R18", "R19", "R31", "R54", "R142", "R419"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

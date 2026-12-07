@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 459 statements:** 440 proven, 16 encoded, 3 not formalized.
+**Status of the 460 statements:** 441 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -459,16 +459,17 @@ graph TD
   n446["R417 · Winding-up: a later-formed parent, resource pools, cash-method farm inventory, non-arm's length history and amended foreign affiliate designations"]:::proven
   n447["R418 · Wholly-owned subsidiaries, amalgamated insurers, foreign mergers followed by a sale outside the group, and same-country foreign mergers of taxable Canadian property"]:::proven
   n448["R419 · Financial institutions' mark-to-market shares, the 112(5.2) proceeds adjustment, share exchanges, synthetic dispositions and partnership share losses"]:::proven
-  n449["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n450["R87 · The student loan interest credit"]:::proven
-  n451["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n452["R35 · An individual's year, to taxable income and tax"]:::proven
-  n453["R48 · The minimum tax"]:::proven
-  n454["R11 · The principal residence exemption"]:::proven
-  n455["R2 · Cost of the substituted property"]:::proven
-  n456["N1 · Inputs decided by other provisions"]:::notFormalized
-  n457["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n458["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n449["R420 · Paid-up capital reductions on term preferred and guaranteed shares, contributed surplus limits, and the 84.1 arm's length, exemption and control rules"]:::proven
+  n450["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n451["R87 · The student loan interest credit"]:::proven
+  n452["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n453["R35 · An individual's year, to taxable income and tax"]:::proven
+  n454["R48 · The minimum tax"]:::proven
+  n455["R11 · The principal residence exemption"]:::proven
+  n456["R2 · Cost of the substituted property"]:::proven
+  n457["N1 · Inputs decided by other provisions"]:::notFormalized
+  n458["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n459["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1157,59 +1158,65 @@ graph TD
   n171 --> n448
   n270 --> n448
   n447 --> n448
-  n44 --> n449
-  n45 --> n449
-  n57 --> n449
-  n60 --> n449
-  n77 --> n449
-  n78 --> n449
-  n80 --> n449
-  n101 --> n449
-  n102 --> n449
-  n103 --> n449
-  n44 --> n452
-  n45 --> n452
-  n53 --> n452
-  n55 --> n452
-  n56 --> n452
-  n58 --> n452
-  n73 --> n452
-  n74 --> n452
-  n75 --> n452
-  n76 --> n452
-  n81 --> n452
-  n82 --> n452
-  n83 --> n452
-  n84 --> n452
-  n85 --> n452
-  n87 --> n452
-  n88 --> n452
-  n89 --> n452
-  n90 --> n452
-  n91 --> n452
-  n92 --> n452
-  n93 --> n452
-  n94 --> n452
-  n97 --> n452
-  n100 --> n452
-  n450 --> n452
-  n451 --> n452
+  n52 --> n449
+  n53 --> n449
+  n65 --> n449
+  n86 --> n449
+  n171 --> n449
+  n448 --> n449
+  n44 --> n450
+  n45 --> n450
+  n57 --> n450
+  n60 --> n450
+  n77 --> n450
+  n78 --> n450
+  n80 --> n450
+  n101 --> n450
+  n102 --> n450
+  n103 --> n450
+  n44 --> n453
+  n45 --> n453
+  n53 --> n453
+  n55 --> n453
+  n56 --> n453
+  n58 --> n453
+  n73 --> n453
+  n74 --> n453
+  n75 --> n453
+  n76 --> n453
+  n81 --> n453
+  n82 --> n453
+  n83 --> n453
+  n84 --> n453
+  n85 --> n453
+  n87 --> n453
+  n88 --> n453
+  n89 --> n453
+  n90 --> n453
+  n91 --> n453
+  n92 --> n453
+  n93 --> n453
+  n94 --> n453
+  n97 --> n453
+  n100 --> n453
+  n451 --> n453
   n452 --> n453
-  n44 --> n454
-  n50 --> n454
-  n11 --> n455
-  n1 --> n456
-  n5 --> n456
-  n6 --> n456
-  n8 --> n456
-  n37 --> n456
-  n455 --> n456
-  n38 --> n456
-  n30 --> n457
-  n32 --> n458
-  n34 --> n458
-  n39 --> n458
-  n42 --> n458
+  n453 --> n454
+  n44 --> n455
+  n50 --> n455
+  n11 --> n456
+  n1 --> n457
+  n5 --> n457
+  n6 --> n457
+  n8 --> n457
+  n37 --> n457
+  n456 --> n457
+  n38 --> n457
+  n30 --> n458
+  n32 --> n459
+  n34 --> n459
+  n39 --> n459
+  n42 --> n459
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1675,16 +1682,17 @@ graph TD
   n446["R417"]:::proven
   n447["R418"]:::proven
   n448["R419"]:::proven
-  n449["R70"]:::proven
-  n450["R87"]:::proven
-  n451["R94"]:::proven
-  n452["R35"]:::proven
-  n453["R48"]:::proven
-  n454["R11"]:::proven
-  n455["R2"]:::proven
-  n456["N1"]:::notFormalized
-  n457["N2"]:::notFormalized
-  n458["N4"]:::notFormalized
+  n449["R420"]:::proven
+  n450["R70"]:::proven
+  n451["R87"]:::proven
+  n452["R94"]:::proven
+  n453["R35"]:::proven
+  n454["R48"]:::proven
+  n455["R11"]:::proven
+  n456["R2"]:::proven
+  n457["N1"]:::notFormalized
+  n458["N2"]:::notFormalized
+  n459["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2460,68 +2468,74 @@ graph TD
   n171 -.-> n448
   n270 -.-> n448
   n447 -.-> n448
-  n44 --> n449
-  n57 --> n449
-  n45 --> n449
-  n101 --> n449
-  n102 --> n449
-  n103 --> n449
-  n78 --> n449
-  n77 --> n449
-  n80 --> n449
-  n60 -.-> n449
-  n93 --> n452
-  n55 --> n452
-  n94 --> n452
-  n81 --> n452
-  n91 --> n452
-  n84 --> n452
-  n58 --> n452
-  n87 --> n452
-  n97 --> n452
-  n451 --> n452
-  n44 --> n452
-  n73 --> n452
-  n56 --> n452
-  n100 --> n452
-  n92 --> n452
-  n85 --> n452
-  n53 --> n452
-  n45 --> n452
-  n89 --> n452
-  n90 --> n452
-  n450 --> n452
-  n82 --> n452
-  n74 --> n452
-  n83 --> n452
-  n76 --> n452
-  n75 --> n452
-  n88 -.-> n452
+  n52 -.-> n449
+  n53 -.-> n449
+  n65 -.-> n449
+  n86 -.-> n449
+  n171 -.-> n449
+  n448 -.-> n449
+  n44 --> n450
+  n57 --> n450
+  n45 --> n450
+  n101 --> n450
+  n102 --> n450
+  n103 --> n450
+  n78 --> n450
+  n77 --> n450
+  n80 --> n450
+  n60 -.-> n450
+  n93 --> n453
   n55 --> n453
-  n452 --> n453
+  n94 --> n453
   n81 --> n453
   n91 --> n453
   n84 --> n453
   n58 --> n453
   n87 --> n453
+  n97 --> n453
+  n452 --> n453
+  n44 --> n453
   n73 --> n453
-  n45 --> n453
+  n56 --> n453
   n100 --> n453
-  n44 -.-> n454
-  n50 -.-> n454
-  n11 -.-> n455
-  n1 -.-> n456
-  n5 -.-> n456
-  n6 -.-> n456
-  n8 -.-> n456
-  n37 -.-> n456
-  n455 -.-> n456
-  n38 -.-> n456
-  n30 -.-> n457
-  n32 -.-> n458
-  n34 -.-> n458
-  n39 -.-> n458
-  n42 -.-> n458
+  n92 --> n453
+  n85 --> n453
+  n53 --> n453
+  n45 --> n453
+  n89 --> n453
+  n90 --> n453
+  n451 --> n453
+  n82 --> n453
+  n74 --> n453
+  n83 --> n453
+  n76 --> n453
+  n75 --> n453
+  n88 -.-> n453
+  n55 --> n454
+  n453 --> n454
+  n81 --> n454
+  n91 --> n454
+  n84 --> n454
+  n58 --> n454
+  n87 --> n454
+  n73 --> n454
+  n45 --> n454
+  n100 --> n454
+  n44 -.-> n455
+  n50 -.-> n455
+  n11 -.-> n456
+  n1 -.-> n457
+  n5 -.-> n457
+  n6 -.-> n457
+  n8 -.-> n457
+  n37 -.-> n457
+  n456 -.-> n457
+  n38 -.-> n457
+  n30 -.-> n458
+  n32 -.-> n459
+  n34 -.-> n459
+  n39 -.-> n459
+  n42 -.-> n459
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6132,6 +6146,14 @@ A subsidiary wholly-owned corporation is owned entirely by the parent and its wh
 A financial institution deducts no dividend on its mark-to-market shares (tracking property included, taxable preferred shares excluded, insurers' policy-backing shares excepted); on disposing of such a share with substantial or redemption dividends, or of one held under 365 days, its proceeds become A + B − (C − D); synthetic disposition periods of 30 days or more break the holding period; exchanged shares carry dividends and cap the loss reduction by cost base; and a non-capital partnership interest's cost falls by the partner's share of the partnership's share losses.
 
 **Lean:** [`Canteen.ITA.FinancialInstitutionShares.Share.markToMarket`](../../Canteen/ITA/S112/FinancialInstitutionShares.lean#L65), [`Canteen.ITA.FinancialInstitutionShares.insurerException`](../../Canteen/ITA/S112/FinancialInstitutionShares.lean#L71), [`Canteen.ITA.FinancialInstitutionShares.deductionDenied`](../../Canteen/ITA/S112/FinancialInstitutionShares.lean#L76), [`Canteen.ITA.FinancialInstitutionShares.held365`](../../Canteen/ITA/S112/FinancialInstitutionShares.lean#L82), [`Canteen.ITA.FinancialInstitutionShares.Disposition`](../../Canteen/ITA/S112/FinancialInstitutionShares.lean#L100), [`Canteen.ITA.FinancialInstitutionShares.Disposition.applies`](../../Canteen/ITA/S112/FinancialInstitutionShares.lean#L130), [`Canteen.ITA.FinancialInstitutionShares.Disposition.counts`](../../Canteen/ITA/S112/FinancialInstitutionShares.lean#L132), [`Canteen.ITA.FinancialInstitutionShares.Disposition.b`](../../Canteen/ITA/S112/FinancialInstitutionShares.lean#L140), [`Canteen.ITA.FinancialInstitutionShares.Disposition.adjustedProceeds`](../../Canteen/ITA/S112/FinancialInstitutionShares.lean#L144), [`Canteen.ITA.FinancialInstitutionShares.designationCounted`](../../Canteen/ITA/S112/FinancialInstitutionShares.lean#L153), [`Canteen.ITA.FinancialInstitutionShares.dividendFollowing`](../../Canteen/ITA/S112/FinancialInstitutionShares.lean#L159), [`Canteen.ITA.FinancialInstitutionShares.exchangedReduction`](../../Canteen/ITA/S112/FinancialInstitutionShares.lean#L167), [`Canteen.ITA.FinancialInstitutionShares.coveredLots`](../../Canteen/ITA/S112/FinancialInstitutionShares.lean#L173), [`Canteen.ITA.FinancialInstitutionShares.deemedLossShare`](../../Canteen/ITA/S112/FinancialInstitutionShares.lean#L180), [`Canteen.ITA.FinancialInstitutionShares.interestCost`](../../Canteen/ITA/S112/FinancialInstitutionShares.lean#L185), [`Canteen.ITA.FinancialInstitutionShares.transfereeCost`](../../Canteen/ITA/S112/FinancialInstitutionShares.lean#L188), [`Canteen.ITA.FinancialInstitutionShares.preferred_not_mtm`](../../Canteen/ITA/S112/FinancialInstitutionShares.lean#L193), [`Canteen.ITA.FinancialInstitutionShares.not_applies`](../../Canteen/ITA/S112/FinancialInstitutionShares.lean#L201), [`Canteen.ITA.FinancialInstitutionShares.exchanged_le`](../../Canteen/ITA/S112/FinancialInstitutionShares.lean#L205), [`Canteen.ITA.FinancialInstitutionShares.interest_le`](../../Canteen/ITA/S112/FinancialInstitutionShares.lean#L208), [`Canteen.ITA.FinancialInstitutionShares.explain`](../../Canteen/ITA/S112/FinancialInstitutionShares.lean#L217)
+
+### R420. Paid-up capital reductions on term preferred and guaranteed shares, contributed surplus limits, and the 84.1 arm's length, exemption and control rules
+
+**Status:** proven · **Citation:** ITA 84(4.2), (4.3), (10), (11), 84.1(2.01), (2.1), (2.2), (3) · **Uses:** R18, R19, R31, R54, R142, R419
+
+A paid-up capital reduction on a financial institution's term preferred share or a guaranteed share is a dividend; contributed surplus for 84(1)(c.3) is cut by public dividends paid beyond retained earnings and, on acquiring connected shares, limited to their paid-up capital over the consideration; issued, elected and chained shares are non-arm's length acquisitions; a reserve-claimed exemption is the lesser of reserve plus twice the deduction and twice the maximum; family holdings are attributed in testing a group of fewer than six; and 84.1(3) restores paid-up capital ground by 84.1(1)(a) as deemed dividends arise.
+
+**Lean:** [`Canteen.ITA.SurplusStrippingRules.PucReduction`](../../Canteen/ITA/S84_1/SurplusStrippingRules.lean#L43), [`Canteen.ITA.SurplusStrippingRules.PucReduction.dividend`](../../Canteen/ITA/S84_1/SurplusStrippingRules.lean#L55), [`Canteen.ITA.SurplusStrippingRules.PublicDividend.deduction`](../../Canteen/ITA/S84_1/SurplusStrippingRules.lean#L68), [`Canteen.ITA.SurplusStrippingRules.surplusFor_c3`](../../Canteen/ITA/S84_1/SurplusStrippingRules.lean#L71), [`Canteen.ITA.SurplusStrippingRules.connectedSurplus`](../../Canteen/ITA/S84_1/SurplusStrippingRules.lean#L75), [`Canteen.ITA.SurplusStrippingRules.Acquisition.nonArms`](../../Canteen/ITA/S84_1/SurplusStrippingRules.lean#L91), [`Canteen.ITA.SurplusStrippingRules.deemedExemption`](../../Canteen/ITA/S84_1/SurplusStrippingRules.lean#L97), [`Canteen.ITA.SurplusStrippingRules.taxpayerShares`](../../Canteen/ITA/S84_1/SurplusStrippingRules.lean#L120), [`Canteen.ITA.SurplusStrippingRules.inControllingGroup`](../../Canteen/ITA/S84_1/SurplusStrippingRules.lean#L132), [`Canteen.ITA.SurplusStrippingRules.pucAddition`](../../Canteen/ITA/S84_1/SurplusStrippingRules.lean#L141), [`Canteen.ITA.SurplusStrippingRules.redemption_no_dividend`](../../Canteen/ITA/S84_1/SurplusStrippingRules.lean#L146), [`Canteen.ITA.SurplusStrippingRules.connected_le`](../../Canteen/ITA/S84_1/SurplusStrippingRules.lean#L149), [`Canteen.ITA.SurplusStrippingRules.addition_le`](../../Canteen/ITA/S84_1/SurplusStrippingRules.lean#L151), [`Canteen.ITA.SurplusStrippingRules.surplus_le`](../../Canteen/ITA/S84_1/SurplusStrippingRules.lean#L153), [`Canteen.ITA.SurplusStrippingRules.issued_nonArms`](../../Canteen/ITA/S84_1/SurplusStrippingRules.lean#L155), [`Canteen.ITA.SurplusStrippingRules.explain`](../../Canteen/ITA/S84_1/SurplusStrippingRules.lean#L158)
 
 ### R70. A corporation's year, to taxable income and tax
 
