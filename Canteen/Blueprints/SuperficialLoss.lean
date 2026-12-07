@@ -365,6 +365,7 @@ import Canteen.ITA.S227.WithholdingTrust
 import Canteen.ITA.S153.SourceWithholding
 import Canteen.ITA.S161.InstalmentInterest
 import Canteen.ITA.S163.FalseStatements
+import Canteen.ITA.S162.InformationReturnPenalties
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5309,6 +5310,33 @@ def blueprint : Blueprint where
             ``FalseStatements.trustShares, ``FalseStatements.trustReturnPenalty, ``FalseStatements.gn_floor,
             ``FalseStatements.repeated_le_tenth, ``FalseStatements.foreign_floor, ``FalseStatements.explain],
           uses := ["R246", "R365"] },
+        { id := "R367", kind := .law, title := "Penalties: information returns, missing identifiers, SR&ED claim preparers, partnership returns and non-resident corporations", citation := "ITA 162(2.1), (3) to (6), (7.01) to (8.1), (10.4), (11)"
+          statement := "A non-resident corporation filing late pays at least the greater of $100 and $25 a day up to 100; each " ++
+            "missing item on a prescribed form or identifier not provided on request costs $100 unless excused; a " ++
+            "false or missing SR&ED claim preparer disclosure costs $1,000, shared by the claimant and any preparer " ++
+            "lacking due diligence; late information returns cost the greater of $100 and $10 to $75 a day (by " ++
+            "volume) up to 100 days, and paper returns $125 to $2,500 by volume; a partnership return costs the " ++
+            "greater of $100 and $25 a day, and on a repeated failure after a demand $100 a member a month up to 24; " ++
+            "tax preparers and corporations not filing electronically pay $25, $100 or $1,000; partnership penalties " ++
+            "are assessed as for a corporation; a non-resident trust is a 100-share corporation for 162(10.1); and " ++
+            "carrybacks do not reduce the late-filing penalty."
+          lean := [``InformationReturnPenalties.nonResidentLate,
+            ``InformationReturnPenalties.representativeReturn,
+            ``InformationReturnPenalties.ownershipCertificate, ``InformationReturnPenalties.Omission.excused,
+            ``InformationReturnPenalties.missingInformation, ``InformationReturnPenalties.Request.excused,
+            ``InformationReturnPenalties.missingNumber, ``InformationReturnPenalties.claimPreparer,
+            ``InformationReturnPenalties.preparerInformation, ``InformationReturnPenalties.Party.liable,
+            ``InformationReturnPenalties.dailyRate, ``InformationReturnPenalties.lateReturns,
+            ``InformationReturnPenalties.wrongManner, ``InformationReturnPenalties.partnershipReturn,
+            ``InformationReturnPenalties.corporateElectronic, ``InformationReturnPenalties.taxPreparer,
+            ``InformationReturnPenalties.underSection160_5, ``InformationReturnPenalties.repeatedPartnership,
+            ``InformationReturnPenalties.assessedAsCorporation, ``InformationReturnPenalties.trustShares,
+            ``InformationReturnPenalties.shareCost, ``InformationReturnPenalties.penaltyBase,
+            ``InformationReturnPenalties.nonResident_ge, ``InformationReturnPenalties.representative_le,
+            ``InformationReturnPenalties.wrongManner_small, ``InformationReturnPenalties.charity_exempt,
+            ``InformationReturnPenalties.lateReturns_floor, ``InformationReturnPenalties.repeated_le,
+            ``InformationReturnPenalties.diligent_preparer, ``InformationReturnPenalties.explain],
+          uses := ["R246", "R247", "R366"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -363,6 +363,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S153/SourceWithholding.lean`: 153: withholding at source, stock option bonuses, overpayments, unknown owners and qualifying non-resident employers
 - `S161/InstalmentInterest.lean`: 157(2) to (4), 161(4), (4.01), (6) to (11) and 161.1: instalments net of refunds and credits, interest relief, carrybacks, penalty interest and corporate interest offset
 - `S163/FalseStatements.lean`: 163: repeated failure to report, gross negligence, flow-through, foreign reporting and trust return penalties
+- `S162/InformationReturnPenalties.lean`: 162: non-resident, information return, identifier, SR&ED preparer and partnership penalties
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

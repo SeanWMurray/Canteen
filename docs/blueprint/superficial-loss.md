@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 406 statements:** 387 proven, 16 encoded, 3 not formalized.
+**Status of the 407 statements:** 388 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -406,16 +406,17 @@ graph TD
   n393["R364 · Withholding at source: payments covered, option bonuses, adjustments, overpayments, unknown owners and non-resident employers"]:::proven
   n394["R365 · Instalments net of refunds and credits, interest relief, carrybacks, penalty interest and corporate interest offset"]:::proven
   n395["R366 · Penalties: repeated failure to report, gross negligence, flow-through renunciations, foreign reporting and trust returns"]:::proven
-  n396["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n397["R87 · The student loan interest credit"]:::proven
-  n398["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n399["R35 · An individual's year, to taxable income and tax"]:::proven
-  n400["R48 · The minimum tax"]:::proven
-  n401["R11 · The principal residence exemption"]:::proven
-  n402["R2 · Cost of the substituted property"]:::proven
-  n403["N1 · Inputs decided by other provisions"]:::notFormalized
-  n404["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n405["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n396["R367 · Penalties: information returns, missing identifiers, SR&ED claim preparers, partnership returns and non-resident corporations"]:::proven
+  n397["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n398["R87 · The student loan interest credit"]:::proven
+  n399["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n400["R35 · An individual's year, to taxable income and tax"]:::proven
+  n401["R48 · The minimum tax"]:::proven
+  n402["R11 · The principal residence exemption"]:::proven
+  n403["R2 · Cost of the substituted property"]:::proven
+  n404["N1 · Inputs decided by other provisions"]:::notFormalized
+  n405["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n406["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -968,59 +969,62 @@ graph TD
   n393 --> n394
   n275 --> n395
   n394 --> n395
-  n44 --> n396
-  n45 --> n396
-  n57 --> n396
-  n60 --> n396
-  n77 --> n396
-  n78 --> n396
-  n80 --> n396
-  n101 --> n396
-  n102 --> n396
-  n103 --> n396
-  n44 --> n399
-  n45 --> n399
-  n53 --> n399
-  n55 --> n399
-  n56 --> n399
-  n58 --> n399
-  n73 --> n399
-  n74 --> n399
-  n75 --> n399
-  n76 --> n399
-  n81 --> n399
-  n82 --> n399
-  n83 --> n399
-  n84 --> n399
-  n85 --> n399
-  n87 --> n399
-  n88 --> n399
-  n89 --> n399
-  n90 --> n399
-  n91 --> n399
-  n92 --> n399
-  n93 --> n399
-  n94 --> n399
-  n97 --> n399
-  n100 --> n399
-  n397 --> n399
-  n398 --> n399
+  n275 --> n396
+  n276 --> n396
+  n395 --> n396
+  n44 --> n397
+  n45 --> n397
+  n57 --> n397
+  n60 --> n397
+  n77 --> n397
+  n78 --> n397
+  n80 --> n397
+  n101 --> n397
+  n102 --> n397
+  n103 --> n397
+  n44 --> n400
+  n45 --> n400
+  n53 --> n400
+  n55 --> n400
+  n56 --> n400
+  n58 --> n400
+  n73 --> n400
+  n74 --> n400
+  n75 --> n400
+  n76 --> n400
+  n81 --> n400
+  n82 --> n400
+  n83 --> n400
+  n84 --> n400
+  n85 --> n400
+  n87 --> n400
+  n88 --> n400
+  n89 --> n400
+  n90 --> n400
+  n91 --> n400
+  n92 --> n400
+  n93 --> n400
+  n94 --> n400
+  n97 --> n400
+  n100 --> n400
+  n398 --> n400
   n399 --> n400
-  n44 --> n401
-  n50 --> n401
-  n11 --> n402
-  n1 --> n403
-  n5 --> n403
-  n6 --> n403
-  n8 --> n403
-  n37 --> n403
-  n402 --> n403
-  n38 --> n403
-  n30 --> n404
-  n32 --> n405
-  n34 --> n405
-  n39 --> n405
-  n42 --> n405
+  n400 --> n401
+  n44 --> n402
+  n50 --> n402
+  n11 --> n403
+  n1 --> n404
+  n5 --> n404
+  n6 --> n404
+  n8 --> n404
+  n37 --> n404
+  n403 --> n404
+  n38 --> n404
+  n30 --> n405
+  n32 --> n406
+  n34 --> n406
+  n39 --> n406
+  n42 --> n406
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1433,16 +1437,17 @@ graph TD
   n393["R364"]:::proven
   n394["R365"]:::proven
   n395["R366"]:::proven
-  n396["R70"]:::proven
-  n397["R87"]:::proven
-  n398["R94"]:::proven
-  n399["R35"]:::proven
-  n400["R48"]:::proven
-  n401["R11"]:::proven
-  n402["R2"]:::proven
-  n403["N1"]:::notFormalized
-  n404["N2"]:::notFormalized
-  n405["N4"]:::notFormalized
+  n396["R367"]:::proven
+  n397["R70"]:::proven
+  n398["R87"]:::proven
+  n399["R94"]:::proven
+  n400["R35"]:::proven
+  n401["R48"]:::proven
+  n402["R11"]:::proven
+  n403["R2"]:::proven
+  n404["N1"]:::notFormalized
+  n405["N2"]:::notFormalized
+  n406["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2075,68 +2080,71 @@ graph TD
   n393 -.-> n394
   n275 -.-> n395
   n394 -.-> n395
-  n44 --> n396
-  n57 --> n396
-  n45 --> n396
-  n101 --> n396
-  n102 --> n396
-  n103 --> n396
-  n78 --> n396
-  n77 --> n396
-  n80 --> n396
-  n60 -.-> n396
-  n93 --> n399
-  n55 --> n399
-  n94 --> n399
-  n81 --> n399
-  n91 --> n399
-  n84 --> n399
-  n58 --> n399
-  n87 --> n399
-  n97 --> n399
-  n398 --> n399
-  n44 --> n399
-  n73 --> n399
-  n56 --> n399
-  n100 --> n399
-  n92 --> n399
-  n85 --> n399
-  n53 --> n399
-  n45 --> n399
-  n89 --> n399
-  n90 --> n399
-  n397 --> n399
-  n82 --> n399
-  n74 --> n399
-  n83 --> n399
-  n76 --> n399
-  n75 --> n399
-  n88 -.-> n399
+  n275 -.-> n396
+  n276 -.-> n396
+  n395 -.-> n396
+  n44 --> n397
+  n57 --> n397
+  n45 --> n397
+  n101 --> n397
+  n102 --> n397
+  n103 --> n397
+  n78 --> n397
+  n77 --> n397
+  n80 --> n397
+  n60 -.-> n397
+  n93 --> n400
   n55 --> n400
-  n399 --> n400
+  n94 --> n400
   n81 --> n400
   n91 --> n400
   n84 --> n400
   n58 --> n400
   n87 --> n400
+  n97 --> n400
+  n399 --> n400
+  n44 --> n400
   n73 --> n400
-  n45 --> n400
+  n56 --> n400
   n100 --> n400
-  n44 -.-> n401
-  n50 -.-> n401
-  n11 -.-> n402
-  n1 -.-> n403
-  n5 -.-> n403
-  n6 -.-> n403
-  n8 -.-> n403
-  n37 -.-> n403
-  n402 -.-> n403
-  n38 -.-> n403
-  n30 -.-> n404
-  n32 -.-> n405
-  n34 -.-> n405
-  n39 -.-> n405
-  n42 -.-> n405
+  n92 --> n400
+  n85 --> n400
+  n53 --> n400
+  n45 --> n400
+  n89 --> n400
+  n90 --> n400
+  n398 --> n400
+  n82 --> n400
+  n74 --> n400
+  n83 --> n400
+  n76 --> n400
+  n75 --> n400
+  n88 -.-> n400
+  n55 --> n401
+  n400 --> n401
+  n81 --> n401
+  n91 --> n401
+  n84 --> n401
+  n58 --> n401
+  n87 --> n401
+  n73 --> n401
+  n45 --> n401
+  n100 --> n401
+  n44 -.-> n402
+  n50 -.-> n402
+  n11 -.-> n403
+  n1 -.-> n404
+  n5 -.-> n404
+  n6 -.-> n404
+  n8 -.-> n404
+  n37 -.-> n404
+  n403 -.-> n404
+  n38 -.-> n404
+  n30 -.-> n405
+  n32 -.-> n406
+  n34 -.-> n406
+  n39 -.-> n406
+  n42 -.-> n406
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5323,6 +5331,14 @@ A corporation's monthly (or quarterly) instalments are reduced by a twelfth (or 
 A second failure within four years to report $500 or more costs the lesser of 10% of it and half the gross-negligence base net of withholding; a knowing or grossly negligent false statement costs the greater of $100 and half the tax on the understatement (unreported income net of its deductions, and deductions claimed beyond those allowed, carrybacks ignored) plus refundable credits overclaimed; false flow-through renunciations cost 25% of the excess known; false foreign reporting costs $24,000 or 5% of contributions, foreign property cost, or the affiliate's shares and debt (20% of what controlled affiliates hold, trusts as 100-share corporations), or $2,500 or 5% of trust distributions and loans; and a false or missing trust return costs the greater of $2,500 and 5% of its property; the Minister bears the burden of proof.
 
 **Lean:** [`Canteen.ITA.FalseStatements.Understatement.total`](../../Canteen/ITA/S163/FalseStatements.lean#L49), [`Canteen.ITA.FalseStatements.taxAttributable`](../../Canteen/ITA/S163/FalseStatements.lean#L55), [`Canteen.ITA.FalseStatements.creditsOverclaimed`](../../Canteen/ITA/S163/FalseStatements.lean#L59), [`Canteen.ITA.FalseStatements.grossNegligencePenalty`](../../Canteen/ITA/S163/FalseStatements.lean#L62), [`Canteen.ITA.FalseStatements.repeatedLiable`](../../Canteen/ITA/S163/FalseStatements.lean#L67), [`Canteen.ITA.FalseStatements.repeatedPenalty`](../../Canteen/ITA/S163/FalseStatements.lean#L71), [`Canteen.ITA.FalseStatements.flowThroughPenalty`](../../Canteen/ITA/S163/FalseStatements.lean#L76), [`Canteen.ITA.FalseStatements.foreignPenalty`](../../Canteen/ITA/S163/FalseStatements.lean#L95), [`Canteen.ITA.FalseStatements.trustShares`](../../Canteen/ITA/S163/FalseStatements.lean#L103), [`Canteen.ITA.FalseStatements.trustReturnPenalty`](../../Canteen/ITA/S163/FalseStatements.lean#L112), [`Canteen.ITA.FalseStatements.gn_floor`](../../Canteen/ITA/S163/FalseStatements.lean#L115), [`Canteen.ITA.FalseStatements.repeated_le_tenth`](../../Canteen/ITA/S163/FalseStatements.lean#L117), [`Canteen.ITA.FalseStatements.foreign_floor`](../../Canteen/ITA/S163/FalseStatements.lean#L121), [`Canteen.ITA.FalseStatements.explain`](../../Canteen/ITA/S163/FalseStatements.lean#L129)
+
+### R367. Penalties: information returns, missing identifiers, SR&ED claim preparers, partnership returns and non-resident corporations
+
+**Status:** proven · **Citation:** ITA 162(2.1), (3) to (6), (7.01) to (8.1), (10.4), (11) · **Uses:** R246, R247, R366
+
+A non-resident corporation filing late pays at least the greater of $100 and $25 a day up to 100; each missing item on a prescribed form or identifier not provided on request costs $100 unless excused; a false or missing SR&ED claim preparer disclosure costs $1,000, shared by the claimant and any preparer lacking due diligence; late information returns cost the greater of $100 and $10 to $75 a day (by volume) up to 100 days, and paper returns $125 to $2,500 by volume; a partnership return costs the greater of $100 and $25 a day, and on a repeated failure after a demand $100 a member a month up to 24; tax preparers and corporations not filing electronically pay $25, $100 or $1,000; partnership penalties are assessed as for a corporation; a non-resident trust is a 100-share corporation for 162(10.1); and carrybacks do not reduce the late-filing penalty.
+
+**Lean:** [`Canteen.ITA.InformationReturnPenalties.nonResidentLate`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L46), [`Canteen.ITA.InformationReturnPenalties.representativeReturn`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L49), [`Canteen.ITA.InformationReturnPenalties.ownershipCertificate`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L52), [`Canteen.ITA.InformationReturnPenalties.Omission.excused`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L65), [`Canteen.ITA.InformationReturnPenalties.missingInformation`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L67), [`Canteen.ITA.InformationReturnPenalties.Request.excused`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L79), [`Canteen.ITA.InformationReturnPenalties.missingNumber`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L84), [`Canteen.ITA.InformationReturnPenalties.claimPreparer`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L89), [`Canteen.ITA.InformationReturnPenalties.preparerInformation`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L92), [`Canteen.ITA.InformationReturnPenalties.Party.liable`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L103), [`Canteen.ITA.InformationReturnPenalties.dailyRate`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L110), [`Canteen.ITA.InformationReturnPenalties.lateReturns`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L115), [`Canteen.ITA.InformationReturnPenalties.wrongManner`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L119), [`Canteen.ITA.InformationReturnPenalties.partnershipReturn`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L124), [`Canteen.ITA.InformationReturnPenalties.corporateElectronic`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L128), [`Canteen.ITA.InformationReturnPenalties.taxPreparer`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L131), [`Canteen.ITA.InformationReturnPenalties.underSection160_5`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L134), [`Canteen.ITA.InformationReturnPenalties.repeatedPartnership`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L137), [`Canteen.ITA.InformationReturnPenalties.assessedAsCorporation`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L146), [`Canteen.ITA.InformationReturnPenalties.trustShares`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L152), [`Canteen.ITA.InformationReturnPenalties.shareCost`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L155), [`Canteen.ITA.InformationReturnPenalties.penaltyBase`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L158), [`Canteen.ITA.InformationReturnPenalties.nonResident_ge`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L161), [`Canteen.ITA.InformationReturnPenalties.representative_le`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L163), [`Canteen.ITA.InformationReturnPenalties.wrongManner_small`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L165), [`Canteen.ITA.InformationReturnPenalties.charity_exempt`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L168), [`Canteen.ITA.InformationReturnPenalties.lateReturns_floor`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L171), [`Canteen.ITA.InformationReturnPenalties.repeated_le`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L176), [`Canteen.ITA.InformationReturnPenalties.diligent_preparer`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L182), [`Canteen.ITA.InformationReturnPenalties.explain`](../../Canteen/ITA/S162/InformationReturnPenalties.lean#L184)
 
 ### R70. A corporation's year, to taxable income and tax
 
