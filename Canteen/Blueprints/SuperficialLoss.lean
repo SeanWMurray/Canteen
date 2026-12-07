@@ -377,6 +377,7 @@ import Canteen.ITA.S181_3.FinancialInstitutionCapital
 import Canteen.ITA.S143.Congregations
 import Canteen.ITA.S261.CurrencyTransitions
 import Canteen.ITA.S152.Reassessment
+import Canteen.ITA.S165.Objections
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5533,6 +5534,20 @@ def blueprint : Blueprint where
             ``Reassessment.carrybackRequired, ``Reassessment.within_normal, ``Reassessment.unrelated_barred,
             ``Reassessment.fraud_unlimited, ``Reassessment.explain],
           uses := ["R354", "R377"] },
+        { id := "R379", kind := .law, title := "Objections and the restrictions on collection while disputed, with the large-corporation rules", citation := "ITA 165, 225.1"
+          statement := "An objection is due 90 days after the assessment (individuals: or a year after their filing-due date); a " ++
+            "large corporation's must describe each issue with the relief sought and its reasons (curable within 60 " ++
+            "days of a request), and limits its later objections to those issues and that relief; collection waits 90 " ++
+            "days after the assessment, and for disputed amounts until 90 days after the objection is decided or the " ++
+            "appeal ends, except for withholdings and similar amounts; but a large corporation, with more than $10 " ++
+            "million of taxable capital employed in Canada with related corporations, may have half the disputed " ++
+            "amount collected."
+          lean := [``Objections.objectionDue, ``Objections.objectable, ``Objections.Issue.complies,
+            ``Objections.furtherRelief, ``Objections.partnershipObjector, ``Objections.largeCorporation,
+            ``Objections.commencement, ``Objections.mayCollect, ``Objections.largeCollectible,
+            ``Objections.excluded_always, ``Objections.small_not_large, ``Objections.pending_objection,
+            ``Objections.further_le, ``Objections.explain],
+          uses := ["R197", "R378"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

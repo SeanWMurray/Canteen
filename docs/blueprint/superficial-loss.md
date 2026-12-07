@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 418 statements:** 399 proven, 16 encoded, 3 not formalized.
+**Status of the 419 statements:** 400 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -418,16 +418,17 @@ graph TD
   n405["R376 · Communal organizations: the congregation's deemed trust, the allocation election and gifts"]:::proven
   n406["R377 · Functional currency: pre-transition debts, instalments, carrybacks, wind-ups and amalgamations, and related-party rules"]:::proven
   n407["R378 · Reassessment periods: the normal period, extended periods, waivers, carrybacks and consequential reassessments"]:::proven
-  n408["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n409["R87 · The student loan interest credit"]:::proven
-  n410["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n411["R35 · An individual's year, to taxable income and tax"]:::proven
-  n412["R48 · The minimum tax"]:::proven
-  n413["R11 · The principal residence exemption"]:::proven
-  n414["R2 · Cost of the substituted property"]:::proven
-  n415["N1 · Inputs decided by other provisions"]:::notFormalized
-  n416["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n417["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n408["R379 · Objections and the restrictions on collection while disputed, with the large-corporation rules"]:::proven
+  n409["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n410["R87 · The student loan interest credit"]:::proven
+  n411["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n412["R35 · An individual's year, to taxable income and tax"]:::proven
+  n413["R48 · The minimum tax"]:::proven
+  n414["R11 · The principal residence exemption"]:::proven
+  n415["R2 · Cost of the substituted property"]:::proven
+  n416["N1 · Inputs decided by other provisions"]:::notFormalized
+  n417["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n418["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1009,59 +1010,61 @@ graph TD
   n405 --> n406
   n383 --> n407
   n406 --> n407
-  n44 --> n408
-  n45 --> n408
-  n57 --> n408
-  n60 --> n408
-  n77 --> n408
-  n78 --> n408
-  n80 --> n408
-  n101 --> n408
-  n102 --> n408
-  n103 --> n408
-  n44 --> n411
-  n45 --> n411
-  n53 --> n411
-  n55 --> n411
-  n56 --> n411
-  n58 --> n411
-  n73 --> n411
-  n74 --> n411
-  n75 --> n411
-  n76 --> n411
-  n81 --> n411
-  n82 --> n411
-  n83 --> n411
-  n84 --> n411
-  n85 --> n411
-  n87 --> n411
-  n88 --> n411
-  n89 --> n411
-  n90 --> n411
-  n91 --> n411
-  n92 --> n411
-  n93 --> n411
-  n94 --> n411
-  n97 --> n411
-  n100 --> n411
-  n409 --> n411
-  n410 --> n411
+  n226 --> n408
+  n407 --> n408
+  n44 --> n409
+  n45 --> n409
+  n57 --> n409
+  n60 --> n409
+  n77 --> n409
+  n78 --> n409
+  n80 --> n409
+  n101 --> n409
+  n102 --> n409
+  n103 --> n409
+  n44 --> n412
+  n45 --> n412
+  n53 --> n412
+  n55 --> n412
+  n56 --> n412
+  n58 --> n412
+  n73 --> n412
+  n74 --> n412
+  n75 --> n412
+  n76 --> n412
+  n81 --> n412
+  n82 --> n412
+  n83 --> n412
+  n84 --> n412
+  n85 --> n412
+  n87 --> n412
+  n88 --> n412
+  n89 --> n412
+  n90 --> n412
+  n91 --> n412
+  n92 --> n412
+  n93 --> n412
+  n94 --> n412
+  n97 --> n412
+  n100 --> n412
+  n410 --> n412
   n411 --> n412
-  n44 --> n413
-  n50 --> n413
-  n11 --> n414
-  n1 --> n415
-  n5 --> n415
-  n6 --> n415
-  n8 --> n415
-  n37 --> n415
-  n414 --> n415
-  n38 --> n415
-  n30 --> n416
-  n32 --> n417
-  n34 --> n417
-  n39 --> n417
-  n42 --> n417
+  n412 --> n413
+  n44 --> n414
+  n50 --> n414
+  n11 --> n415
+  n1 --> n416
+  n5 --> n416
+  n6 --> n416
+  n8 --> n416
+  n37 --> n416
+  n415 --> n416
+  n38 --> n416
+  n30 --> n417
+  n32 --> n418
+  n34 --> n418
+  n39 --> n418
+  n42 --> n418
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1486,16 +1489,17 @@ graph TD
   n405["R376"]:::proven
   n406["R377"]:::proven
   n407["R378"]:::proven
-  n408["R70"]:::proven
-  n409["R87"]:::proven
-  n410["R94"]:::proven
-  n411["R35"]:::proven
-  n412["R48"]:::proven
-  n413["R11"]:::proven
-  n414["R2"]:::proven
-  n415["N1"]:::notFormalized
-  n416["N2"]:::notFormalized
-  n417["N4"]:::notFormalized
+  n408["R379"]:::proven
+  n409["R70"]:::proven
+  n410["R87"]:::proven
+  n411["R94"]:::proven
+  n412["R35"]:::proven
+  n413["R48"]:::proven
+  n414["R11"]:::proven
+  n415["R2"]:::proven
+  n416["N1"]:::notFormalized
+  n417["N2"]:::notFormalized
+  n418["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2157,68 +2161,70 @@ graph TD
   n405 -.-> n406
   n383 -.-> n407
   n406 -.-> n407
-  n44 --> n408
-  n57 --> n408
-  n45 --> n408
-  n101 --> n408
-  n102 --> n408
-  n103 --> n408
-  n78 --> n408
-  n77 --> n408
-  n80 --> n408
-  n60 -.-> n408
-  n93 --> n411
-  n55 --> n411
-  n94 --> n411
-  n81 --> n411
-  n91 --> n411
-  n84 --> n411
-  n58 --> n411
-  n87 --> n411
-  n97 --> n411
-  n410 --> n411
-  n44 --> n411
-  n73 --> n411
-  n56 --> n411
-  n100 --> n411
-  n92 --> n411
-  n85 --> n411
-  n53 --> n411
-  n45 --> n411
-  n89 --> n411
-  n90 --> n411
-  n409 --> n411
-  n82 --> n411
-  n74 --> n411
-  n83 --> n411
-  n76 --> n411
-  n75 --> n411
-  n88 -.-> n411
+  n407 --> n408
+  n226 -.-> n408
+  n44 --> n409
+  n57 --> n409
+  n45 --> n409
+  n101 --> n409
+  n102 --> n409
+  n103 --> n409
+  n78 --> n409
+  n77 --> n409
+  n80 --> n409
+  n60 -.-> n409
+  n93 --> n412
   n55 --> n412
-  n411 --> n412
+  n94 --> n412
   n81 --> n412
   n91 --> n412
   n84 --> n412
   n58 --> n412
   n87 --> n412
+  n97 --> n412
+  n411 --> n412
+  n44 --> n412
   n73 --> n412
-  n45 --> n412
+  n56 --> n412
   n100 --> n412
-  n44 -.-> n413
-  n50 -.-> n413
-  n11 -.-> n414
-  n1 -.-> n415
-  n5 -.-> n415
-  n6 -.-> n415
-  n8 -.-> n415
-  n37 -.-> n415
-  n414 -.-> n415
-  n38 -.-> n415
-  n30 -.-> n416
-  n32 -.-> n417
-  n34 -.-> n417
-  n39 -.-> n417
-  n42 -.-> n417
+  n92 --> n412
+  n85 --> n412
+  n53 --> n412
+  n45 --> n412
+  n89 --> n412
+  n90 --> n412
+  n410 --> n412
+  n82 --> n412
+  n74 --> n412
+  n83 --> n412
+  n76 --> n412
+  n75 --> n412
+  n88 -.-> n412
+  n55 --> n413
+  n412 --> n413
+  n81 --> n413
+  n91 --> n413
+  n84 --> n413
+  n58 --> n413
+  n87 --> n413
+  n73 --> n413
+  n45 --> n413
+  n100 --> n413
+  n44 -.-> n414
+  n50 -.-> n414
+  n11 -.-> n415
+  n1 -.-> n416
+  n5 -.-> n416
+  n6 -.-> n416
+  n8 -.-> n416
+  n37 -.-> n416
+  n415 -.-> n416
+  n38 -.-> n416
+  n30 -.-> n417
+  n32 -.-> n418
+  n34 -.-> n418
+  n39 -.-> n418
+  n42 -.-> n418
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5501,6 +5507,14 @@ Each payment of a pre-transition or pre-reversion debt recognizes, pro rata, the
 A year may be reassessed within three years of the original assessment (four for mutual fund trusts and corporations other than CCPCs), and after that only on a listed ground and only as to the matter it concerns: at any time for misrepresentation or under a waiver (until six months after its revocation); three more years for carrybacks, transactions with non-arm's length non-residents and foreign affiliates and other listed matters; six for reduced carried-back losses, ten for 84.1(2.32) transfers; three or four years after late tax shelter, disclosure or EIFEL returns; unreported real property dispositions until three years after they are reported; a year after provincial reallocations; consequential years until a year after appeals end; and carrybacks claimed in time must be reassessed.
 
 **Lean:** [`Canteen.ITA.Reassessment.addYears`](../../Canteen/ITA/S152/Reassessment.lean#L39), [`Canteen.ITA.Reassessment.addMonths`](../../Canteen/ITA/S152/Reassessment.lean#L43), [`Canteen.ITA.Reassessment.fourYear`](../../Canteen/ITA/S152/Reassessment.lean#L52), [`Canteen.ITA.Reassessment.normalEnd`](../../Canteen/ITA/S152/Reassessment.lean#L55), [`Canteen.ITA.Reassessment.Ground.deadline`](../../Canteen/ITA/S152/Reassessment.lean#L82), [`Canteen.ITA.Reassessment.allowed`](../../Canteen/ITA/S152/Reassessment.lean#L98), [`Canteen.ITA.Reassessment.consequentialDeadline`](../../Canteen/ITA/S152/Reassessment.lean#L111), [`Canteen.ITA.Reassessment.partIVDeadline`](../../Canteen/ITA/S152/Reassessment.lean#L116), [`Canteen.ITA.Reassessment.carrybackRequired`](../../Canteen/ITA/S152/Reassessment.lean#L119), [`Canteen.ITA.Reassessment.within_normal`](../../Canteen/ITA/S152/Reassessment.lean#L123), [`Canteen.ITA.Reassessment.unrelated_barred`](../../Canteen/ITA/S152/Reassessment.lean#L127), [`Canteen.ITA.Reassessment.fraud_unlimited`](../../Canteen/ITA/S152/Reassessment.lean#L133), [`Canteen.ITA.Reassessment.explain`](../../Canteen/ITA/S152/Reassessment.lean#L135)
+
+### R379. Objections and the restrictions on collection while disputed, with the large-corporation rules
+
+**Status:** proven · **Citation:** ITA 165, 225.1 · **Uses:** R197, R378
+
+An objection is due 90 days after the assessment (individuals: or a year after their filing-due date); a large corporation's must describe each issue with the relief sought and its reasons (curable within 60 days of a request), and limits its later objections to those issues and that relief; collection waits 90 days after the assessment, and for disputed amounts until 90 days after the objection is decided or the appeal ends, except for withholdings and similar amounts; but a large corporation, with more than $10 million of taxable capital employed in Canada with related corporations, may have half the disputed amount collected.
+
+**Lean:** [`Canteen.ITA.Objections.objectionDue`](../../Canteen/ITA/S165/Objections.lean#L36), [`Canteen.ITA.Objections.objectable`](../../Canteen/ITA/S165/Objections.lean#L41), [`Canteen.ITA.Objections.Issue.complies`](../../Canteen/ITA/S165/Objections.lean#L54), [`Canteen.ITA.Objections.furtherRelief`](../../Canteen/ITA/S165/Objections.lean#L59), [`Canteen.ITA.Objections.partnershipObjector`](../../Canteen/ITA/S165/Objections.lean#L64), [`Canteen.ITA.Objections.largeCorporation`](../../Canteen/ITA/S165/Objections.lean#L69), [`Canteen.ITA.Objections.commencement`](../../Canteen/ITA/S165/Objections.lean#L81), [`Canteen.ITA.Objections.mayCollect`](../../Canteen/ITA/S165/Objections.lean#L97), [`Canteen.ITA.Objections.largeCollectible`](../../Canteen/ITA/S165/Objections.lean#L110), [`Canteen.ITA.Objections.excluded_always`](../../Canteen/ITA/S165/Objections.lean#L115), [`Canteen.ITA.Objections.small_not_large`](../../Canteen/ITA/S165/Objections.lean#L117), [`Canteen.ITA.Objections.pending_objection`](../../Canteen/ITA/S165/Objections.lean#L120), [`Canteen.ITA.Objections.further_le`](../../Canteen/ITA/S165/Objections.lean#L126), [`Canteen.ITA.Objections.explain`](../../Canteen/ITA/S165/Objections.lean#L133)
 
 ### R70. A corporation's year, to taxable income and tax
 
