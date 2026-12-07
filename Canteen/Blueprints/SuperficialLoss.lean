@@ -355,6 +355,7 @@ import Canteen.ITA.S9.BusinessIncome
 import Canteen.ITA.S237_4.DisclosureFiling
 import Canteen.ITA.S237_1.TaxShelters
 import Canteen.ITA.S97.PartnershipTransfers
+import Canteen.ITA.S116.ClearanceCertificates
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5133,6 +5134,23 @@ def blueprint : Blueprint where
             ``PartnershipTransfers.preserved_ucc, ``PartnershipTransfers.no_dilution_gain,
             ``PartnershipTransfers.explain],
           uses := ["R102", "R103", "R355"] },
+        { id := "R357", kind := .law, title := "Non-residents disposing of taxable Canadian property: notices, payments, certificates and excluded property", citation := "ITA 116(1)-(4), (5.02), (5.1), (5.2), (5.4), (6)-(8)"
+          statement := "A non-resident disposing of taxable Canadian property that is not excluded (listed shares, debt, fund " ++
+            "units, ordinary inventory, regulated insurers' and banks' property, property taxable only by deeming, " ++
+            "options and interests in them, and treaty-exempt property unless sold to a related buyer who gave no " ++
+            "notice) may notify in advance and, paying 25% of the estimated gain, obtain a certificate limited to the " ++
+            "estimate, and must otherwise notify within 10 days of disposing unless the advance notice covered the " ++
+            "buyer, proceeds and ACB; gifts and non-arm's length sales use value; (5.2) property follows its own " ++
+            "certificate; and certificates for residential property may be refused while Underused Housing Tax " ++
+            "obligations are outstanding."
+          lean := [``ClearanceCertificates.Property.treatyExempt, ``ClearanceCertificates.Property.excluded,
+            ``ClearanceCertificates.Property.inRegime, ``ClearanceCertificates.measure,
+            ``ClearanceCertificates.payment, ``ClearanceCertificates.afterNoticeRequired,
+            ``ClearanceCertificates.afterNoticeDue, ``ClearanceCertificates.purchaserNoticeTimely,
+            ``ClearanceCertificates.certificateIssued, ``ClearanceCertificates.certificateLimit,
+            ``ClearanceCertificates.payment_le, ``ClearanceCertificates.excluded_listed,
+            ``ClearanceCertificates.explain],
+          uses := ["R84", "R356"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
