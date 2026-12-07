@@ -1,0 +1,15 @@
+Income Tax Act, subsections 20(4.2), (6), (29), 44(1.01) and 50(1.1)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+20(4.2) If an amount is deductible under subsection (4) in respect of the disposition of a depreciable property and subsection 13(39) applied to the disposition of the depreciable property, the amount deductible under subsection (4) is equal to 3/4 of the amount that would be deductible without reference to this subsection.
+
+20(6) Where an amount is deductible in computing income for a taxation year under paragraph 20(1)(m) as a reserve in respect of(a)articles of food or drink that it is reasonably anticipated will have to be delivered after the end of the year, or(b)transportation that it is reasonably anticipated will have to be provided after the end of the year,there shall be substituted for the amount determined under that paragraph an amount not exceeding the total of amounts included in computing the taxpayer’s income from the business for the year that were received or receivable (depending on the method regularly followed by the taxpayer in computing the taxpayer’s profit) in the year in respect of(c)articles of food or drink not delivered before the end of the year, or(d)transportation not provided before the end of the year, as the case may be.
+
+20(29) Where, because of subsection 18(3.1), a deduction would, but for this subsection, not be allowed to a taxpayer in respect of an outlay or expense in respect of a building, or part thereof, and the outlay or expense would, but for that subsection and without reference to this subsection, be deductible in computing the taxpayer’s income for a taxation year, there may be deducted in respect of such outlays and expenses in computing the taxpayer’s income for the year an amount equal to the lesser of(a)the total of all such outlays or expenses, and(b)the taxpayer’s income for the year from renting the building or the part thereof computed without reference to subsection 20(28) and this subsection.
+
+44(1.01) For the purposes of paragraphs (1)(c) and (d), the period beginning on March 15, 2020 and ending on March 12, 2022 is not to be counted.
+
+50(1.1) Where(a)a taxpayer is deemed because of subparagraph 50(1)(b)(iii) to have disposed of a share of the capital stock of a corporation at the end of a taxation year, and(b)the taxpayer or a person with whom the taxpayer is not dealing at arm’s length owns the share at the earliest time, during the 24-month period immediately following the disposition, that the corporation or a corporation controlled by it carries on business,the taxpayer or the person, as the case may be, shall be deemed to have disposed of the share at that earliest time for proceeds of disposition equal to its adjusted cost base to the taxpayer determined immediately before the time of the disposition referred to in paragraph 50(1.1)(a) and to have reacquired it immediately after that earliest time at a cost equal to those proceeds.

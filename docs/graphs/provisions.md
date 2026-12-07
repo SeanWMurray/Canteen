@@ -443,8 +443,9 @@ flowchart BT
   v434["52 cost rules"]:::prov
   v435["126, 127 credit ordering"]:::prov
   v436["258 foreign preferred dividends"]:::prov
-  v437["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v438["50(2) bad personal-use debts"]:::prov
+  v437["20, 44, 50 reserves and recoveries"]:::prov
+  v438["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v439["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -600,13 +601,13 @@ flowchart BT
   v385 --> v416
   v385 --> v417
   v385 --> v424
-  v19 --> v437
-  v20 --> v437
-  v32 --> v437
-  v80 --> v437
-  v71 --> v437
-  v81 --> v437
-  v73 --> v437
-  v35 --> v437
+  v19 --> v438
+  v20 --> v438
+  v32 --> v438
+  v80 --> v438
+  v71 --> v438
+  v81 --> v438
+  v73 --> v438
+  v35 --> v438
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

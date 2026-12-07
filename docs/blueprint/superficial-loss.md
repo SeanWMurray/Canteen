@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 469 statements:** 450 proven, 16 encoded, 3 not formalized.
+**Status of the 470 statements:** 451 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -469,16 +469,17 @@ graph TD
   n456["R427 · Cost of property included in income, dividends in kind, shares for a branch's property, shares of a corporation becoming resident, and corporations formed in a series"]:::proven
   n457["R428 · Credit ordering: business foreign tax credits claimed, a cooperative's investment tax credit against patronage withholding, and partnership years for assistance"]:::proven
   n458["R429 · Dividends on term preferred and guaranteed shares of non-residents treated as interest, and pre-1978 income bonds"]:::proven
-  n459["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n460["R87 · The student loan interest credit"]:::proven
-  n461["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n462["R35 · An individual's year, to taxable income and tax"]:::proven
-  n463["R48 · The minimum tax"]:::proven
-  n464["R11 · The principal residence exemption"]:::proven
-  n465["R2 · Cost of the substituted property"]:::proven
-  n466["N1 · Inputs decided by other provisions"]:::notFormalized
-  n467["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n468["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n459["R430 · Bad debts on class 14.1 property, food and transportation reserves, soft costs against rent, the pandemic pause in replacement periods, and worthless shares revived"]:::proven
+  n460["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n461["R87 · The student loan interest credit"]:::proven
+  n462["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n463["R35 · An individual's year, to taxable income and tax"]:::proven
+  n464["R48 · The minimum tax"]:::proven
+  n465["R11 · The principal residence exemption"]:::proven
+  n466["R2 · Cost of the substituted property"]:::proven
+  n467["N1 · Inputs decided by other provisions"]:::notFormalized
+  n468["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n469["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1211,59 +1212,65 @@ graph TD
   n203 --> n458
   n448 --> n458
   n457 --> n458
-  n44 --> n459
-  n45 --> n459
-  n57 --> n459
-  n60 --> n459
-  n77 --> n459
-  n78 --> n459
-  n80 --> n459
-  n101 --> n459
-  n102 --> n459
-  n103 --> n459
-  n44 --> n462
-  n45 --> n462
-  n53 --> n462
-  n55 --> n462
-  n56 --> n462
-  n58 --> n462
-  n73 --> n462
-  n74 --> n462
-  n75 --> n462
-  n76 --> n462
-  n81 --> n462
-  n82 --> n462
-  n83 --> n462
-  n84 --> n462
-  n85 --> n462
-  n87 --> n462
-  n88 --> n462
-  n89 --> n462
-  n90 --> n462
-  n91 --> n462
-  n92 --> n462
-  n93 --> n462
-  n94 --> n462
-  n97 --> n462
-  n100 --> n462
-  n460 --> n462
-  n461 --> n462
+  n62 --> n459
+  n70 --> n459
+  n109 --> n459
+  n286 --> n459
+  n336 --> n459
+  n458 --> n459
+  n44 --> n460
+  n45 --> n460
+  n57 --> n460
+  n60 --> n460
+  n77 --> n460
+  n78 --> n460
+  n80 --> n460
+  n101 --> n460
+  n102 --> n460
+  n103 --> n460
+  n44 --> n463
+  n45 --> n463
+  n53 --> n463
+  n55 --> n463
+  n56 --> n463
+  n58 --> n463
+  n73 --> n463
+  n74 --> n463
+  n75 --> n463
+  n76 --> n463
+  n81 --> n463
+  n82 --> n463
+  n83 --> n463
+  n84 --> n463
+  n85 --> n463
+  n87 --> n463
+  n88 --> n463
+  n89 --> n463
+  n90 --> n463
+  n91 --> n463
+  n92 --> n463
+  n93 --> n463
+  n94 --> n463
+  n97 --> n463
+  n100 --> n463
+  n461 --> n463
   n462 --> n463
-  n44 --> n464
-  n50 --> n464
-  n11 --> n465
-  n1 --> n466
-  n5 --> n466
-  n6 --> n466
-  n8 --> n466
-  n37 --> n466
-  n465 --> n466
-  n38 --> n466
-  n30 --> n467
-  n32 --> n468
-  n34 --> n468
-  n39 --> n468
-  n42 --> n468
+  n463 --> n464
+  n44 --> n465
+  n50 --> n465
+  n11 --> n466
+  n1 --> n467
+  n5 --> n467
+  n6 --> n467
+  n8 --> n467
+  n37 --> n467
+  n466 --> n467
+  n38 --> n467
+  n30 --> n468
+  n32 --> n469
+  n34 --> n469
+  n39 --> n469
+  n42 --> n469
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1739,16 +1746,17 @@ graph TD
   n456["R427"]:::proven
   n457["R428"]:::proven
   n458["R429"]:::proven
-  n459["R70"]:::proven
-  n460["R87"]:::proven
-  n461["R94"]:::proven
-  n462["R35"]:::proven
-  n463["R48"]:::proven
-  n464["R11"]:::proven
-  n465["R2"]:::proven
-  n466["N1"]:::notFormalized
-  n467["N2"]:::notFormalized
-  n468["N4"]:::notFormalized
+  n459["R430"]:::proven
+  n460["R70"]:::proven
+  n461["R87"]:::proven
+  n462["R94"]:::proven
+  n463["R35"]:::proven
+  n464["R48"]:::proven
+  n465["R11"]:::proven
+  n466["R2"]:::proven
+  n467["N1"]:::notFormalized
+  n468["N2"]:::notFormalized
+  n469["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2568,68 +2576,74 @@ graph TD
   n203 -.-> n458
   n448 -.-> n458
   n457 -.-> n458
-  n44 --> n459
-  n57 --> n459
-  n45 --> n459
-  n101 --> n459
-  n102 --> n459
-  n103 --> n459
-  n78 --> n459
-  n77 --> n459
-  n80 --> n459
-  n60 -.-> n459
-  n93 --> n462
-  n55 --> n462
-  n94 --> n462
-  n81 --> n462
-  n91 --> n462
-  n84 --> n462
-  n58 --> n462
-  n87 --> n462
-  n97 --> n462
-  n461 --> n462
-  n44 --> n462
-  n73 --> n462
-  n56 --> n462
-  n100 --> n462
-  n92 --> n462
-  n85 --> n462
-  n53 --> n462
-  n45 --> n462
-  n89 --> n462
-  n90 --> n462
-  n460 --> n462
-  n82 --> n462
-  n74 --> n462
-  n83 --> n462
-  n76 --> n462
-  n75 --> n462
-  n88 -.-> n462
+  n62 -.-> n459
+  n70 -.-> n459
+  n109 -.-> n459
+  n286 -.-> n459
+  n336 -.-> n459
+  n458 -.-> n459
+  n44 --> n460
+  n57 --> n460
+  n45 --> n460
+  n101 --> n460
+  n102 --> n460
+  n103 --> n460
+  n78 --> n460
+  n77 --> n460
+  n80 --> n460
+  n60 -.-> n460
+  n93 --> n463
   n55 --> n463
-  n462 --> n463
+  n94 --> n463
   n81 --> n463
   n91 --> n463
   n84 --> n463
   n58 --> n463
   n87 --> n463
+  n97 --> n463
+  n462 --> n463
+  n44 --> n463
   n73 --> n463
-  n45 --> n463
+  n56 --> n463
   n100 --> n463
-  n44 -.-> n464
-  n50 -.-> n464
-  n11 -.-> n465
-  n1 -.-> n466
-  n5 -.-> n466
-  n6 -.-> n466
-  n8 -.-> n466
-  n37 -.-> n466
-  n465 -.-> n466
-  n38 -.-> n466
-  n30 -.-> n467
-  n32 -.-> n468
-  n34 -.-> n468
-  n39 -.-> n468
-  n42 -.-> n468
+  n92 --> n463
+  n85 --> n463
+  n53 --> n463
+  n45 --> n463
+  n89 --> n463
+  n90 --> n463
+  n461 --> n463
+  n82 --> n463
+  n74 --> n463
+  n83 --> n463
+  n76 --> n463
+  n75 --> n463
+  n88 -.-> n463
+  n55 --> n464
+  n463 --> n464
+  n81 --> n464
+  n91 --> n464
+  n84 --> n464
+  n58 --> n464
+  n87 --> n464
+  n73 --> n464
+  n45 --> n464
+  n100 --> n464
+  n44 -.-> n465
+  n50 -.-> n465
+  n11 -.-> n466
+  n1 -.-> n467
+  n5 -.-> n467
+  n6 -.-> n467
+  n8 -.-> n467
+  n37 -.-> n467
+  n466 -.-> n467
+  n38 -.-> n467
+  n30 -.-> n468
+  n32 -.-> n469
+  n34 -.-> n469
+  n39 -.-> n469
+  n42 -.-> n469
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6320,6 +6334,14 @@ A business foreign tax credit claim goes first to the year's business-income tax
 Interest on income bonds and dividends on shares grandfathered from the term preferred rules before November 17, 1978 are term preferred dividends for 112(2.1); and a non-resident corporation's dividend on a financial institution's term preferred share, a grandfathered share, or a guaranteed share held without a substantial interest, that 112(2.2) or (2.4) would deny, is interest rather than a dividend, except its return-of-capital part.
 
 **Lean:** [`Canteen.ITA.ForeignPreferredDividends.termPreferredDividend`](../../Canteen/ITA/S258/ForeignPreferredDividends.lean#L33), [`Canteen.ITA.ForeignPreferredDividends.Route`](../../Canteen/ITA/S258/ForeignPreferredDividends.lean#L39), [`Canteen.ITA.ForeignPreferredDividends.Dividend.interest`](../../Canteen/ITA/S258/ForeignPreferredDividends.lean#L56), [`Canteen.ITA.ForeignPreferredDividends.Dividend.dividend`](../../Canteen/ITA/S258/ForeignPreferredDividends.lean#L64), [`Canteen.ITA.ForeignPreferredDividends.interest_le`](../../Canteen/ITA/S258/ForeignPreferredDividends.lean#L67), [`Canteen.ITA.ForeignPreferredDividends.substantial_out`](../../Canteen/ITA/S258/ForeignPreferredDividends.lean#L79), [`Canteen.ITA.ForeignPreferredDividends.explain`](../../Canteen/ITA/S258/ForeignPreferredDividends.lean#L81)
+
+### R430. Bad debts on class 14.1 property, food and transportation reserves, soft costs against rent, the pandemic pause in replacement periods, and worthless shares revived
+
+**Status:** proven · **Citation:** ITA 20(4.2), (6), (29), 44(1.01), 50(1.1) · **Uses:** R28, R37, R78, R257, R307, R429
+
+A bad debt on a 13(39) disposition is three-quarters deductible; a reserve for undelivered food, drink or transportation is capped at the year's related receipts; building soft costs denied by 18(3.1) are deductible up to the building's rental income; the replacement property periods do not run from March 15, 2020 to March 12, 2022; and a share claimed worthless under 50(1)(b)(iii) is deemed sold at its old cost if the business resumes within 24 months.
+
+**Lean:** [`Canteen.ITA.ReserveRecoveryRules.badDebt14_1`](../../Canteen/ITA/S20/ReserveRecoveryRules.lean#L33), [`Canteen.ITA.ReserveRecoveryRules.foodTransportReserve`](../../Canteen/ITA/S20/ReserveRecoveryRules.lean#L37), [`Canteen.ITA.ReserveRecoveryRules.softCostDeduction`](../../Canteen/ITA/S20/ReserveRecoveryRules.lean#L41), [`Canteen.ITA.ReserveRecoveryRules.pausedDays`](../../Canteen/ITA/S20/ReserveRecoveryRules.lean#L48), [`Canteen.ITA.ReserveRecoveryRules.extendedDeadline`](../../Canteen/ITA/S20/ReserveRecoveryRules.lean#L54), [`Canteen.ITA.ReserveRecoveryRules.inTime`](../../Canteen/ITA/S20/ReserveRecoveryRules.lean#L57), [`Canteen.ITA.ReserveRecoveryRules.revivalGain`](../../Canteen/ITA/S20/ReserveRecoveryRules.lean#L62), [`Canteen.ITA.ReserveRecoveryRules.badDebt_le`](../../Canteen/ITA/S20/ReserveRecoveryRules.lean#L67), [`Canteen.ITA.ReserveRecoveryRules.soft_le`](../../Canteen/ITA/S20/ReserveRecoveryRules.lean#L72), [`Canteen.ITA.ReserveRecoveryRules.no_revival`](../../Canteen/ITA/S20/ReserveRecoveryRules.lean#L74), [`Canteen.ITA.ReserveRecoveryRules.explain`](../../Canteen/ITA/S20/ReserveRecoveryRules.lean#L76)
 
 ### R70. A corporation's year, to taxable income and tax
 

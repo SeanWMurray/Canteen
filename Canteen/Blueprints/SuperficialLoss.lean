@@ -428,6 +428,7 @@ import Canteen.ITA.S40.NegativeCostRules
 import Canteen.ITA.S52.CostRules
 import Canteen.ITA.S127.CreditOrdering
 import Canteen.ITA.S258.ForeignPreferredDividends
+import Canteen.ITA.S20.ReserveRecoveryRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6291,6 +6292,19 @@ def blueprint : Blueprint where
             ``ForeignPreferredDividends.interest_le, ``ForeignPreferredDividends.substantial_out,
             ``ForeignPreferredDividends.explain],
           uses := ["R142", "R174", "R419", "R428"] },
+        { id := "R430", kind := .law, title := "Bad debts on class 14.1 property, food and transportation reserves, soft costs against rent, the pandemic pause in replacement periods, and worthless shares revived", citation := "ITA 20(4.2), (6), (29), 44(1.01), 50(1.1)"
+          statement := "A bad debt on a 13(39) disposition is three-quarters deductible; a reserve for undelivered food, drink " ++
+            "or transportation is capped at the year's related receipts; building soft costs denied by 18(3.1) are " ++
+            "deductible up to the building's rental income; the replacement property periods do not run from March " ++
+            "15, 2020 to March 12, 2022; and a share claimed worthless under 50(1)(b)(iii) is deemed sold at its old " ++
+            "cost if the business resumes within 24 months."
+          lean := [``ReserveRecoveryRules.badDebt14_1, ``ReserveRecoveryRules.foodTransportReserve,
+            ``ReserveRecoveryRules.softCostDeduction, ``ReserveRecoveryRules.pausedDays,
+            ``ReserveRecoveryRules.extendedDeadline, ``ReserveRecoveryRules.inTime,
+            ``ReserveRecoveryRules.revivalGain, ``ReserveRecoveryRules.badDebt_le,
+            ``ReserveRecoveryRules.soft_le, ``ReserveRecoveryRules.no_revival,
+            ``ReserveRecoveryRules.explain],
+          uses := ["R28", "R37", "R78", "R257", "R307", "R429"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
