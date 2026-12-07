@@ -403,6 +403,7 @@ import Canteen.ITA.S248.SubstitutionAndSeries
 import Canteen.ITA.S239.Offences
 import Canteen.ITA.S244.Procedure
 import Canteen.ITA.S127.FarmFuelCharge
+import Canteen.ITA.S127.AirQualityCredit
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5928,6 +5929,20 @@ def blueprint : Blueprint where
             ``FarmFuelCharge.provinceOf, ``FarmFuelCharge.particularYear, ``FarmFuelCharge.small_farm,
             ``FarmFuelCharge.not_filed, ``FarmFuelCharge.amalgamated_nil, ``FarmFuelCharge.explain],
           uses := ["R145", "R239", "R403"] },
+        { id := "R405", kind := .law, title := "The air quality improvement tax credit", citation := "ITA 127.43"
+          statement := "A qualifying corporation (a CCPC with under $15,000,000 of group taxable capital), an individual or a " ++
+            "partnership is deemed to have paid 25% of its total ventilation expense: the lesser of its per-location " ++
+            "expenses (each capped at $10,000 less prior and affiliates' claims, after unrepaid assistance) and " ++
+            "$50,000 times its share (100%, or a filed agreement's percentage if affiliates also claim) less prior " ++
+            "claims; partners get their (tiered) specified proportion of 25% of the partnership's."
+          lean := [``AirQualityCredit.qualifyingCorporation, ``AirQualityCredit.Entity.eligible,
+            ``AirQualityCredit.inPeriod, ``AirQualityCredit.qualifyingLocation,
+            ``AirQualityCredit.Location.expense, ``AirQualityCredit.share,
+            ``AirQualityCredit.totalVentilation, ``AirQualityCredit.deemedPaid, ``AirQualityCredit.memberPaid,
+            ``AirQualityCredit.tieredProportion, ``AirQualityCredit.affiliated,
+            ``AirQualityCredit.location_le, ``AirQualityCredit.total_le, ``AirQualityCredit.credit_le,
+            ``AirQualityCredit.explain],
+          uses := ["R136", "R404"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

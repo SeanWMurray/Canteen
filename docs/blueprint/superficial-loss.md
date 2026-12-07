@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 444 statements:** 425 proven, 16 encoded, 3 not formalized.
+**Status of the 445 statements:** 426 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -444,16 +444,17 @@ graph TD
   n431["R402 · Offences: evasion, false refund claims, failure to file or comply, shelter numbers, confidentiality and designated numbers"]:::proven
   n432["R403 · Procedure and evidence: prosecutions, the limitation period, when notices are sent and received, and partnerships"]:::proven
   n433["R404 · Return of fuel charge proceeds to farmers, and the small business carbon rebate's remaining rules"]:::proven
-  n434["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n435["R87 · The student loan interest credit"]:::proven
-  n436["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n437["R35 · An individual's year, to taxable income and tax"]:::proven
-  n438["R48 · The minimum tax"]:::proven
-  n439["R11 · The principal residence exemption"]:::proven
-  n440["R2 · Cost of the substituted property"]:::proven
-  n441["N1 · Inputs decided by other provisions"]:::notFormalized
-  n442["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n443["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n434["R405 · The air quality improvement tax credit"]:::proven
+  n435["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n436["R87 · The student loan interest credit"]:::proven
+  n437["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n438["R35 · An individual's year, to taxable income and tax"]:::proven
+  n439["R48 · The minimum tax"]:::proven
+  n440["R11 · The principal residence exemption"]:::proven
+  n441["R2 · Cost of the substituted property"]:::proven
+  n442["N1 · Inputs decided by other provisions"]:::notFormalized
+  n443["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n444["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1097,59 +1098,61 @@ graph TD
   n174 --> n433
   n268 --> n433
   n432 --> n433
-  n44 --> n434
-  n45 --> n434
-  n57 --> n434
-  n60 --> n434
-  n77 --> n434
-  n78 --> n434
-  n80 --> n434
-  n101 --> n434
-  n102 --> n434
-  n103 --> n434
-  n44 --> n437
-  n45 --> n437
-  n53 --> n437
-  n55 --> n437
-  n56 --> n437
-  n58 --> n437
-  n73 --> n437
-  n74 --> n437
-  n75 --> n437
-  n76 --> n437
-  n81 --> n437
-  n82 --> n437
-  n83 --> n437
-  n84 --> n437
-  n85 --> n437
-  n87 --> n437
-  n88 --> n437
-  n89 --> n437
-  n90 --> n437
-  n91 --> n437
-  n92 --> n437
-  n93 --> n437
-  n94 --> n437
-  n97 --> n437
-  n100 --> n437
-  n435 --> n437
-  n436 --> n437
+  n165 --> n434
+  n433 --> n434
+  n44 --> n435
+  n45 --> n435
+  n57 --> n435
+  n60 --> n435
+  n77 --> n435
+  n78 --> n435
+  n80 --> n435
+  n101 --> n435
+  n102 --> n435
+  n103 --> n435
+  n44 --> n438
+  n45 --> n438
+  n53 --> n438
+  n55 --> n438
+  n56 --> n438
+  n58 --> n438
+  n73 --> n438
+  n74 --> n438
+  n75 --> n438
+  n76 --> n438
+  n81 --> n438
+  n82 --> n438
+  n83 --> n438
+  n84 --> n438
+  n85 --> n438
+  n87 --> n438
+  n88 --> n438
+  n89 --> n438
+  n90 --> n438
+  n91 --> n438
+  n92 --> n438
+  n93 --> n438
+  n94 --> n438
+  n97 --> n438
+  n100 --> n438
+  n436 --> n438
   n437 --> n438
-  n44 --> n439
-  n50 --> n439
-  n11 --> n440
-  n1 --> n441
-  n5 --> n441
-  n6 --> n441
-  n8 --> n441
-  n37 --> n441
-  n440 --> n441
-  n38 --> n441
-  n30 --> n442
-  n32 --> n443
-  n34 --> n443
-  n39 --> n443
-  n42 --> n443
+  n438 --> n439
+  n44 --> n440
+  n50 --> n440
+  n11 --> n441
+  n1 --> n442
+  n5 --> n442
+  n6 --> n442
+  n8 --> n442
+  n37 --> n442
+  n441 --> n442
+  n38 --> n442
+  n30 --> n443
+  n32 --> n444
+  n34 --> n444
+  n39 --> n444
+  n42 --> n444
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1600,16 +1603,17 @@ graph TD
   n431["R402"]:::proven
   n432["R403"]:::proven
   n433["R404"]:::proven
-  n434["R70"]:::proven
-  n435["R87"]:::proven
-  n436["R94"]:::proven
-  n437["R35"]:::proven
-  n438["R48"]:::proven
-  n439["R11"]:::proven
-  n440["R2"]:::proven
-  n441["N1"]:::notFormalized
-  n442["N2"]:::notFormalized
-  n443["N4"]:::notFormalized
+  n434["R405"]:::proven
+  n435["R70"]:::proven
+  n436["R87"]:::proven
+  n437["R94"]:::proven
+  n438["R35"]:::proven
+  n439["R48"]:::proven
+  n440["R11"]:::proven
+  n441["R2"]:::proven
+  n442["N1"]:::notFormalized
+  n443["N2"]:::notFormalized
+  n444["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2337,68 +2341,70 @@ graph TD
   n174 -.-> n433
   n268 -.-> n433
   n432 -.-> n433
-  n44 --> n434
-  n57 --> n434
-  n45 --> n434
-  n101 --> n434
-  n102 --> n434
-  n103 --> n434
-  n78 --> n434
-  n77 --> n434
-  n80 --> n434
-  n60 -.-> n434
-  n93 --> n437
-  n55 --> n437
-  n94 --> n437
-  n81 --> n437
-  n91 --> n437
-  n84 --> n437
-  n58 --> n437
-  n87 --> n437
-  n97 --> n437
-  n436 --> n437
-  n44 --> n437
-  n73 --> n437
-  n56 --> n437
-  n100 --> n437
-  n92 --> n437
-  n85 --> n437
-  n53 --> n437
-  n45 --> n437
-  n89 --> n437
-  n90 --> n437
-  n435 --> n437
-  n82 --> n437
-  n74 --> n437
-  n83 --> n437
-  n76 --> n437
-  n75 --> n437
-  n88 -.-> n437
+  n165 -.-> n434
+  n433 -.-> n434
+  n44 --> n435
+  n57 --> n435
+  n45 --> n435
+  n101 --> n435
+  n102 --> n435
+  n103 --> n435
+  n78 --> n435
+  n77 --> n435
+  n80 --> n435
+  n60 -.-> n435
+  n93 --> n438
   n55 --> n438
-  n437 --> n438
+  n94 --> n438
   n81 --> n438
   n91 --> n438
   n84 --> n438
   n58 --> n438
   n87 --> n438
+  n97 --> n438
+  n437 --> n438
+  n44 --> n438
   n73 --> n438
-  n45 --> n438
+  n56 --> n438
   n100 --> n438
-  n44 -.-> n439
-  n50 -.-> n439
-  n11 -.-> n440
-  n1 -.-> n441
-  n5 -.-> n441
-  n6 -.-> n441
-  n8 -.-> n441
-  n37 -.-> n441
-  n440 -.-> n441
-  n38 -.-> n441
-  n30 -.-> n442
-  n32 -.-> n443
-  n34 -.-> n443
-  n39 -.-> n443
-  n42 -.-> n443
+  n92 --> n438
+  n85 --> n438
+  n53 --> n438
+  n45 --> n438
+  n89 --> n438
+  n90 --> n438
+  n436 --> n438
+  n82 --> n438
+  n74 --> n438
+  n83 --> n438
+  n76 --> n438
+  n75 --> n438
+  n88 -.-> n438
+  n55 --> n439
+  n438 --> n439
+  n81 --> n439
+  n91 --> n439
+  n84 --> n439
+  n58 --> n439
+  n87 --> n439
+  n73 --> n439
+  n45 --> n439
+  n100 --> n439
+  n44 -.-> n440
+  n50 -.-> n440
+  n11 -.-> n441
+  n1 -.-> n442
+  n5 -.-> n442
+  n6 -.-> n442
+  n8 -.-> n442
+  n37 -.-> n442
+  n441 -.-> n442
+  n38 -.-> n442
+  n30 -.-> n443
+  n32 -.-> n444
+  n34 -.-> n444
+  n39 -.-> n444
+  n42 -.-> n444
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5889,6 +5895,14 @@ An information may be laid by an authorized person within 8 years after the matt
 A farmer with $25,000 or more of farming deductions is deemed to have paid, for each designated province and calendar year, the payment rate times its eligible farming expenses allocated to the province, prorated by the days of its year in the calendar year; partners get their (tiered) specified proportion of the partnership's amount; and the small business carbon rebate is not income, ignores employees of a corporation amalgamated that year, places each employee in one province and uses the first year ending in a calendar year.
 
 **Lean:** [`Canteen.ITA.FarmFuelCharge.relevantProportion`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L38), [`Canteen.ITA.FarmFuelCharge.eligibleExpenses`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L42), [`Canteen.ITA.FarmFuelCharge.Province.rate`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L55), [`Canteen.ITA.FarmFuelCharge.daysIn`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L57), [`Canteen.ITA.FarmFuelCharge.days`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L63), [`Canteen.ITA.FarmFuelCharge.Province.amount`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L66), [`Canteen.ITA.FarmFuelCharge.deemedPaid`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L71), [`Canteen.ITA.FarmFuelCharge.tieredProportion`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L75), [`Canteen.ITA.FarmFuelCharge.memberPaid`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L78), [`Canteen.ITA.FarmFuelCharge.assistance`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L82), [`Canteen.ITA.FarmFuelCharge.rebateIncluded`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L87), [`Canteen.ITA.FarmFuelCharge.continuesPredecessor`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L90), [`Canteen.ITA.FarmFuelCharge.employeesCounted`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L94), [`Canteen.ITA.FarmFuelCharge.provinceOf`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L98), [`Canteen.ITA.FarmFuelCharge.particularYear`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L105), [`Canteen.ITA.FarmFuelCharge.small_farm`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L114), [`Canteen.ITA.FarmFuelCharge.not_filed`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L117), [`Canteen.ITA.FarmFuelCharge.amalgamated_nil`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L119), [`Canteen.ITA.FarmFuelCharge.explain`](../../Canteen/ITA/S127/FarmFuelCharge.lean#L122)
+
+### R405. The air quality improvement tax credit
+
+**Status:** proven · **Citation:** ITA 127.43 · **Uses:** R136, R404
+
+A qualifying corporation (a CCPC with under $15,000,000 of group taxable capital), an individual or a partnership is deemed to have paid 25% of its total ventilation expense: the lesser of its per-location expenses (each capped at $10,000 less prior and affiliates' claims, after unrepaid assistance) and $50,000 times its share (100%, or a filed agreement's percentage if affiliates also claim) less prior claims; partners get their (tiered) specified proportion of 25% of the partnership's.
+
+**Lean:** [`Canteen.ITA.AirQualityCredit.qualifyingCorporation`](../../Canteen/ITA/S127/AirQualityCredit.lean#L34), [`Canteen.ITA.AirQualityCredit.Entity.eligible`](../../Canteen/ITA/S127/AirQualityCredit.lean#L45), [`Canteen.ITA.AirQualityCredit.inPeriod`](../../Canteen/ITA/S127/AirQualityCredit.lean#L50), [`Canteen.ITA.AirQualityCredit.qualifyingLocation`](../../Canteen/ITA/S127/AirQualityCredit.lean#L54), [`Canteen.ITA.AirQualityCredit.Location.expense`](../../Canteen/ITA/S127/AirQualityCredit.lean#L71), [`Canteen.ITA.AirQualityCredit.share`](../../Canteen/ITA/S127/AirQualityCredit.lean#L83), [`Canteen.ITA.AirQualityCredit.totalVentilation`](../../Canteen/ITA/S127/AirQualityCredit.lean#L89), [`Canteen.ITA.AirQualityCredit.deemedPaid`](../../Canteen/ITA/S127/AirQualityCredit.lean#L95), [`Canteen.ITA.AirQualityCredit.memberPaid`](../../Canteen/ITA/S127/AirQualityCredit.lean#L99), [`Canteen.ITA.AirQualityCredit.tieredProportion`](../../Canteen/ITA/S127/AirQualityCredit.lean#L103), [`Canteen.ITA.AirQualityCredit.affiliated`](../../Canteen/ITA/S127/AirQualityCredit.lean#L106), [`Canteen.ITA.AirQualityCredit.location_le`](../../Canteen/ITA/S127/AirQualityCredit.lean#L109), [`Canteen.ITA.AirQualityCredit.total_le`](../../Canteen/ITA/S127/AirQualityCredit.lean#L112), [`Canteen.ITA.AirQualityCredit.credit_le`](../../Canteen/ITA/S127/AirQualityCredit.lean#L115), [`Canteen.ITA.AirQualityCredit.explain`](../../Canteen/ITA/S127/AirQualityCredit.lean#L120)
 
 ### R70. A corporation's year, to taxable income and tax
 
