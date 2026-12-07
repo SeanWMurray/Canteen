@@ -379,6 +379,7 @@ import Canteen.ITA.S261.CurrencyTransitions
 import Canteen.ITA.S152.Reassessment
 import Canteen.ITA.S165.Objections
 import Canteen.ITA.S16.BlendedPayments
+import Canteen.ITA.S59.ResourceDisposals
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5561,6 +5562,17 @@ def blueprint : Blueprint where
             ``BlendedPayments.split_total, ``BlendedPayments.market_rate_no_discount,
             ``BlendedPayments.impaired_nothing, ``BlendedPayments.explain],
           uses := ["R305", "R379"] },
+        { id := "R381", kind := .law, title := "Dispositions of foreign resource property, through partnerships, and negative resource pool inclusions", citation := "ITA 59(1), (1.1), (3.2), (5), (6)"
+          statement := "On disposing of a foreign resource property, the proceeds receivable in the year, less non-deductible " ++
+            "disposal costs and the amount designated against the country's pool, are income; a partner's share of a " ++
+            "partnership's such proceeds (without designation) are its own proceeds at the fiscal period's end, " ++
+            "against which it may designate; and negative exploration, development and foreign resource pools and the " ++
+            "66(10.4) and (12.4) amounts are income."
+          lean := [``ResourceDisposals.inclusion, ``ResourceDisposals.partnerProceeds,
+            ``ResourceDisposals.partnerInclusion, ``ResourceDisposals.Negative.total,
+            ``ResourceDisposals.designation_reduces, ``ResourceDisposals.inclusion_le,
+            ``ResourceDisposals.explain],
+          uses := ["R207", "R169", "R380"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

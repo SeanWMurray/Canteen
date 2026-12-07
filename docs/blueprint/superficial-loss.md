@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 420 statements:** 401 proven, 16 encoded, 3 not formalized.
+**Status of the 421 statements:** 402 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -420,16 +420,17 @@ graph TD
   n407["R378 · Reassessment periods: the normal period, extended periods, waivers, carrybacks and consequential reassessments"]:::proven
   n408["R379 · Objections and the restrictions on collection while disputed, with the large-corporation rules"]:::proven
   n409["R380 · Blended payments, deep-discount obligations of exempt, non-resident and government issuers, and indexed debt"]:::proven
-  n410["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n411["R87 · The student loan interest credit"]:::proven
-  n412["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n413["R35 · An individual's year, to taxable income and tax"]:::proven
-  n414["R48 · The minimum tax"]:::proven
-  n415["R11 · The principal residence exemption"]:::proven
-  n416["R2 · Cost of the substituted property"]:::proven
-  n417["N1 · Inputs decided by other provisions"]:::notFormalized
-  n418["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n419["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n410["R381 · Dispositions of foreign resource property, through partnerships, and negative resource pool inclusions"]:::proven
+  n411["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n412["R87 · The student loan interest credit"]:::proven
+  n413["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n414["R35 · An individual's year, to taxable income and tax"]:::proven
+  n415["R48 · The minimum tax"]:::proven
+  n416["R11 · The principal residence exemption"]:::proven
+  n417["R2 · Cost of the substituted property"]:::proven
+  n418["N1 · Inputs decided by other provisions"]:::notFormalized
+  n419["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n420["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1015,59 +1016,62 @@ graph TD
   n407 --> n408
   n334 --> n409
   n408 --> n409
-  n44 --> n410
-  n45 --> n410
-  n57 --> n410
-  n60 --> n410
-  n77 --> n410
-  n78 --> n410
-  n80 --> n410
-  n101 --> n410
-  n102 --> n410
-  n103 --> n410
-  n44 --> n413
-  n45 --> n413
-  n53 --> n413
-  n55 --> n413
-  n56 --> n413
-  n58 --> n413
-  n73 --> n413
-  n74 --> n413
-  n75 --> n413
-  n76 --> n413
-  n81 --> n413
-  n82 --> n413
-  n83 --> n413
-  n84 --> n413
-  n85 --> n413
-  n87 --> n413
-  n88 --> n413
-  n89 --> n413
-  n90 --> n413
-  n91 --> n413
-  n92 --> n413
-  n93 --> n413
-  n94 --> n413
-  n97 --> n413
-  n100 --> n413
-  n411 --> n413
-  n412 --> n413
+  n236 --> n410
+  n198 --> n410
+  n409 --> n410
+  n44 --> n411
+  n45 --> n411
+  n57 --> n411
+  n60 --> n411
+  n77 --> n411
+  n78 --> n411
+  n80 --> n411
+  n101 --> n411
+  n102 --> n411
+  n103 --> n411
+  n44 --> n414
+  n45 --> n414
+  n53 --> n414
+  n55 --> n414
+  n56 --> n414
+  n58 --> n414
+  n73 --> n414
+  n74 --> n414
+  n75 --> n414
+  n76 --> n414
+  n81 --> n414
+  n82 --> n414
+  n83 --> n414
+  n84 --> n414
+  n85 --> n414
+  n87 --> n414
+  n88 --> n414
+  n89 --> n414
+  n90 --> n414
+  n91 --> n414
+  n92 --> n414
+  n93 --> n414
+  n94 --> n414
+  n97 --> n414
+  n100 --> n414
+  n412 --> n414
   n413 --> n414
-  n44 --> n415
-  n50 --> n415
-  n11 --> n416
-  n1 --> n417
-  n5 --> n417
-  n6 --> n417
-  n8 --> n417
-  n37 --> n417
-  n416 --> n417
-  n38 --> n417
-  n30 --> n418
-  n32 --> n419
-  n34 --> n419
-  n39 --> n419
-  n42 --> n419
+  n414 --> n415
+  n44 --> n416
+  n50 --> n416
+  n11 --> n417
+  n1 --> n418
+  n5 --> n418
+  n6 --> n418
+  n8 --> n418
+  n37 --> n418
+  n417 --> n418
+  n38 --> n418
+  n30 --> n419
+  n32 --> n420
+  n34 --> n420
+  n39 --> n420
+  n42 --> n420
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1494,16 +1498,17 @@ graph TD
   n407["R378"]:::proven
   n408["R379"]:::proven
   n409["R380"]:::proven
-  n410["R70"]:::proven
-  n411["R87"]:::proven
-  n412["R94"]:::proven
-  n413["R35"]:::proven
-  n414["R48"]:::proven
-  n415["R11"]:::proven
-  n416["R2"]:::proven
-  n417["N1"]:::notFormalized
-  n418["N2"]:::notFormalized
-  n419["N4"]:::notFormalized
+  n410["R381"]:::proven
+  n411["R70"]:::proven
+  n412["R87"]:::proven
+  n413["R94"]:::proven
+  n414["R35"]:::proven
+  n415["R48"]:::proven
+  n416["R11"]:::proven
+  n417["R2"]:::proven
+  n418["N1"]:::notFormalized
+  n419["N2"]:::notFormalized
+  n420["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2169,68 +2174,71 @@ graph TD
   n226 -.-> n408
   n334 -.-> n409
   n408 -.-> n409
-  n44 --> n410
-  n57 --> n410
-  n45 --> n410
-  n101 --> n410
-  n102 --> n410
-  n103 --> n410
-  n78 --> n410
-  n77 --> n410
-  n80 --> n410
-  n60 -.-> n410
-  n93 --> n413
-  n55 --> n413
-  n94 --> n413
-  n81 --> n413
-  n91 --> n413
-  n84 --> n413
-  n58 --> n413
-  n87 --> n413
-  n97 --> n413
-  n412 --> n413
-  n44 --> n413
-  n73 --> n413
-  n56 --> n413
-  n100 --> n413
-  n92 --> n413
-  n85 --> n413
-  n53 --> n413
-  n45 --> n413
-  n89 --> n413
-  n90 --> n413
-  n411 --> n413
-  n82 --> n413
-  n74 --> n413
-  n83 --> n413
-  n76 --> n413
-  n75 --> n413
-  n88 -.-> n413
+  n236 -.-> n410
+  n198 -.-> n410
+  n409 -.-> n410
+  n44 --> n411
+  n57 --> n411
+  n45 --> n411
+  n101 --> n411
+  n102 --> n411
+  n103 --> n411
+  n78 --> n411
+  n77 --> n411
+  n80 --> n411
+  n60 -.-> n411
+  n93 --> n414
   n55 --> n414
-  n413 --> n414
+  n94 --> n414
   n81 --> n414
   n91 --> n414
   n84 --> n414
   n58 --> n414
   n87 --> n414
+  n97 --> n414
+  n413 --> n414
+  n44 --> n414
   n73 --> n414
-  n45 --> n414
+  n56 --> n414
   n100 --> n414
-  n44 -.-> n415
-  n50 -.-> n415
-  n11 -.-> n416
-  n1 -.-> n417
-  n5 -.-> n417
-  n6 -.-> n417
-  n8 -.-> n417
-  n37 -.-> n417
-  n416 -.-> n417
-  n38 -.-> n417
-  n30 -.-> n418
-  n32 -.-> n419
-  n34 -.-> n419
-  n39 -.-> n419
-  n42 -.-> n419
+  n92 --> n414
+  n85 --> n414
+  n53 --> n414
+  n45 --> n414
+  n89 --> n414
+  n90 --> n414
+  n412 --> n414
+  n82 --> n414
+  n74 --> n414
+  n83 --> n414
+  n76 --> n414
+  n75 --> n414
+  n88 -.-> n414
+  n55 --> n415
+  n414 --> n415
+  n81 --> n415
+  n91 --> n415
+  n84 --> n415
+  n58 --> n415
+  n87 --> n415
+  n73 --> n415
+  n45 --> n415
+  n100 --> n415
+  n44 -.-> n416
+  n50 -.-> n416
+  n11 -.-> n417
+  n1 -.-> n418
+  n5 -.-> n418
+  n6 -.-> n418
+  n8 -.-> n418
+  n37 -.-> n418
+  n417 -.-> n418
+  n38 -.-> n418
+  n30 -.-> n419
+  n32 -.-> n420
+  n34 -.-> n420
+  n39 -.-> n420
+  n42 -.-> n420
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5529,6 +5537,14 @@ An objection is due 90 days after the assessment (individuals: or a year after t
 A payment that is partly interest or other income and partly capital is split, the interest being interest on a debt obligation and other income included when received (not for annuities or discount obligations); the discount on an obligation of an exempt, non-resident or government issuer yielding more than 4/3 of its stated rate is income of its first resident, taxable owner holding it as capital property; and the prescribed inflation adjustment on indexed debt is interest received or paid, the holder's being suspended while it is impaired and reserved.
 
 **Lean:** [`Canteen.ITA.BlendedPayments.Payment.split`](../../Canteen/ITA/S16/BlendedPayments.lean#L41), [`Canteen.ITA.BlendedPayments.Obligation.deepDiscount`](../../Canteen/ITA/S16/BlendedPayments.lean#L65), [`Canteen.ITA.BlendedPayments.discountIncluded`](../../Canteen/ITA/S16/BlendedPayments.lean#L69), [`Canteen.ITA.BlendedPayments.indexedInterest`](../../Canteen/ITA/S16/BlendedPayments.lean#L76), [`Canteen.ITA.BlendedPayments.split_total`](../../Canteen/ITA/S16/BlendedPayments.lean#L85), [`Canteen.ITA.BlendedPayments.market_rate_no_discount`](../../Canteen/ITA/S16/BlendedPayments.lean#L94), [`Canteen.ITA.BlendedPayments.impaired_nothing`](../../Canteen/ITA/S16/BlendedPayments.lean#L97), [`Canteen.ITA.BlendedPayments.explain`](../../Canteen/ITA/S16/BlendedPayments.lean#L99)
+
+### R381. Dispositions of foreign resource property, through partnerships, and negative resource pool inclusions
+
+**Status:** proven · **Citation:** ITA 59(1), (1.1), (3.2), (5), (6) · **Uses:** R207, R169, R380
+
+On disposing of a foreign resource property, the proceeds receivable in the year, less non-deductible disposal costs and the amount designated against the country's pool, are income; a partner's share of a partnership's such proceeds (without designation) are its own proceeds at the fiscal period's end, against which it may designate; and negative exploration, development and foreign resource pools and the 66(10.4) and (12.4) amounts are income.
+
+**Lean:** [`Canteen.ITA.ResourceDisposals.inclusion`](../../Canteen/ITA/S59/ResourceDisposals.lean#L27), [`Canteen.ITA.ResourceDisposals.partnerProceeds`](../../Canteen/ITA/S59/ResourceDisposals.lean#L31), [`Canteen.ITA.ResourceDisposals.partnerInclusion`](../../Canteen/ITA/S59/ResourceDisposals.lean#L35), [`Canteen.ITA.ResourceDisposals.Negative.total`](../../Canteen/ITA/S59/ResourceDisposals.lean#L49), [`Canteen.ITA.ResourceDisposals.designation_reduces`](../../Canteen/ITA/S59/ResourceDisposals.lean#L51), [`Canteen.ITA.ResourceDisposals.inclusion_le`](../../Canteen/ITA/S59/ResourceDisposals.lean#L54), [`Canteen.ITA.ResourceDisposals.explain`](../../Canteen/ITA/S59/ResourceDisposals.lean#L56)
 
 ### R70. A corporation's year, to taxable income and tax
 
