@@ -410,8 +410,9 @@ flowchart BT
   v401["125.4 film rules"]:::prov
   v402["223 collection measures"]:::prov
   v403["138.2 fund mergers"]:::prov
-  v404["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v405["50(2) bad personal-use debts"]:::prov
+  v404["128.2 migration"]:::prov
+  v405["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v406["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -561,13 +562,14 @@ flowchart BT
   v385 --> v398
   v206 --> v401
   v385 --> v403
-  v19 --> v404
-  v20 --> v404
-  v32 --> v404
-  v80 --> v404
-  v71 --> v404
-  v81 --> v404
-  v73 --> v404
-  v35 --> v404
+  v223 --> v404
+  v19 --> v405
+  v20 --> v405
+  v32 --> v405
+  v80 --> v405
+  v71 --> v405
+  v81 --> v405
+  v73 --> v405
+  v35 --> v405
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

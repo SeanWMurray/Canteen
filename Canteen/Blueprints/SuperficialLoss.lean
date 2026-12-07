@@ -395,6 +395,7 @@ import Canteen.ITA.S156.IndividualInstalments
 import Canteen.ITA.S125_4.FilmCreditRules
 import Canteen.ITA.S222.CollectionMeasures
 import Canteen.ITA.S138_1.SegregatedFundMergers
+import Canteen.ITA.S128_2.CorporateMigration
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5824,6 +5825,16 @@ def blueprint : Blueprint where
             ``SegregatedFundMergers.lossesCarriedOver, ``SegregatedFundMergers.transfer_le_value,
             ``SegregatedFundMergers.flow_le_gains, ``SegregatedFundMergers.explain],
           uses := ["R373", "R395"] },
+        { id := "R397", kind := .law, title := "Corporate migration on amalgamation, and the emigration tax's paid-up capital restoration for foreign affiliate dumping", citation := "ITA 128.2, 219.1(3) to (5)"
+          statement := "A non-resident predecessor amalgamating into a Canadian corporation becomes resident just before, and a " ++
+            "resident one merging into a foreign corporation ceases to be, but not on purchases or wind-ups; and an " ++
+            "emigrating corporation whose paid-up capital was ground under 212.3 for a CRIC's investment has it " ++
+            "restored, for the emigration tax, by the lesser of the grind and its subject corporation holdings."
+          lean := [``CorporateMigration.Reorg.covered, ``CorporateMigration.change,
+            ``CorporateMigration.Restoration.applies, ``CorporateMigration.Restoration.increase,
+            ``CorporateMigration.taxWithRestoration, ``CorporateMigration.purchase_no_change,
+            ``CorporateMigration.increase_le, ``CorporateMigration.explain],
+          uses := ["R216", "R396"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

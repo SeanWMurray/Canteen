@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 436 statements:** 417 proven, 16 encoded, 3 not formalized.
+**Status of the 437 statements:** 418 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -436,16 +436,17 @@ graph TD
   n423["R394 · Film credits: what labour counts, co-producers, tax shelters, revoked certificates and no doubling"]:::proven
   n424["R395 · Collection measures: certificates and memorials, seizure and sale, jeopardy orders and departing taxpayers"]:::proven
   n425["R396 · Segregated fund mergers"]:::proven
-  n426["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n427["R87 · The student loan interest credit"]:::proven
-  n428["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n429["R35 · An individual's year, to taxable income and tax"]:::proven
-  n430["R48 · The minimum tax"]:::proven
-  n431["R11 · The principal residence exemption"]:::proven
-  n432["R2 · Cost of the substituted property"]:::proven
-  n433["N1 · Inputs decided by other provisions"]:::notFormalized
-  n434["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n435["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n426["R397 · Corporate migration on amalgamation, and the emigration tax's paid-up capital restoration for foreign affiliate dumping"]:::proven
+  n427["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n428["R87 · The student loan interest credit"]:::proven
+  n429["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n430["R35 · An individual's year, to taxable income and tax"]:::proven
+  n431["R48 · The minimum tax"]:::proven
+  n432["R11 · The principal residence exemption"]:::proven
+  n433["R2 · Cost of the substituted property"]:::proven
+  n434["N1 · Inputs decided by other provisions"]:::notFormalized
+  n435["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n436["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1069,59 +1070,61 @@ graph TD
   n423 --> n424
   n402 --> n425
   n424 --> n425
-  n44 --> n426
-  n45 --> n426
-  n57 --> n426
-  n60 --> n426
-  n77 --> n426
-  n78 --> n426
-  n80 --> n426
-  n101 --> n426
-  n102 --> n426
-  n103 --> n426
-  n44 --> n429
-  n45 --> n429
-  n53 --> n429
-  n55 --> n429
-  n56 --> n429
-  n58 --> n429
-  n73 --> n429
-  n74 --> n429
-  n75 --> n429
-  n76 --> n429
-  n81 --> n429
-  n82 --> n429
-  n83 --> n429
-  n84 --> n429
-  n85 --> n429
-  n87 --> n429
-  n88 --> n429
-  n89 --> n429
-  n90 --> n429
-  n91 --> n429
-  n92 --> n429
-  n93 --> n429
-  n94 --> n429
-  n97 --> n429
-  n100 --> n429
-  n427 --> n429
-  n428 --> n429
+  n245 --> n426
+  n425 --> n426
+  n44 --> n427
+  n45 --> n427
+  n57 --> n427
+  n60 --> n427
+  n77 --> n427
+  n78 --> n427
+  n80 --> n427
+  n101 --> n427
+  n102 --> n427
+  n103 --> n427
+  n44 --> n430
+  n45 --> n430
+  n53 --> n430
+  n55 --> n430
+  n56 --> n430
+  n58 --> n430
+  n73 --> n430
+  n74 --> n430
+  n75 --> n430
+  n76 --> n430
+  n81 --> n430
+  n82 --> n430
+  n83 --> n430
+  n84 --> n430
+  n85 --> n430
+  n87 --> n430
+  n88 --> n430
+  n89 --> n430
+  n90 --> n430
+  n91 --> n430
+  n92 --> n430
+  n93 --> n430
+  n94 --> n430
+  n97 --> n430
+  n100 --> n430
+  n428 --> n430
   n429 --> n430
-  n44 --> n431
-  n50 --> n431
-  n11 --> n432
-  n1 --> n433
-  n5 --> n433
-  n6 --> n433
-  n8 --> n433
-  n37 --> n433
-  n432 --> n433
-  n38 --> n433
-  n30 --> n434
-  n32 --> n435
-  n34 --> n435
-  n39 --> n435
-  n42 --> n435
+  n430 --> n431
+  n44 --> n432
+  n50 --> n432
+  n11 --> n433
+  n1 --> n434
+  n5 --> n434
+  n6 --> n434
+  n8 --> n434
+  n37 --> n434
+  n433 --> n434
+  n38 --> n434
+  n30 --> n435
+  n32 --> n436
+  n34 --> n436
+  n39 --> n436
+  n42 --> n436
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1564,16 +1567,17 @@ graph TD
   n423["R394"]:::proven
   n424["R395"]:::proven
   n425["R396"]:::proven
-  n426["R70"]:::proven
-  n427["R87"]:::proven
-  n428["R94"]:::proven
-  n429["R35"]:::proven
-  n430["R48"]:::proven
-  n431["R11"]:::proven
-  n432["R2"]:::proven
-  n433["N1"]:::notFormalized
-  n434["N2"]:::notFormalized
-  n435["N4"]:::notFormalized
+  n426["R397"]:::proven
+  n427["R70"]:::proven
+  n428["R87"]:::proven
+  n429["R94"]:::proven
+  n430["R35"]:::proven
+  n431["R48"]:::proven
+  n432["R11"]:::proven
+  n433["R2"]:::proven
+  n434["N1"]:::notFormalized
+  n435["N2"]:::notFormalized
+  n436["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2280,68 +2284,70 @@ graph TD
   n407 --> n425
   n402 -.-> n425
   n424 -.-> n425
-  n44 --> n426
-  n57 --> n426
-  n45 --> n426
-  n101 --> n426
-  n102 --> n426
-  n103 --> n426
-  n78 --> n426
-  n77 --> n426
-  n80 --> n426
-  n60 -.-> n426
-  n93 --> n429
-  n55 --> n429
-  n94 --> n429
-  n81 --> n429
-  n91 --> n429
-  n84 --> n429
-  n58 --> n429
-  n87 --> n429
-  n97 --> n429
-  n428 --> n429
-  n44 --> n429
-  n73 --> n429
-  n56 --> n429
-  n100 --> n429
-  n92 --> n429
-  n85 --> n429
-  n53 --> n429
-  n45 --> n429
-  n89 --> n429
-  n90 --> n429
-  n427 --> n429
-  n82 --> n429
-  n74 --> n429
-  n83 --> n429
-  n76 --> n429
-  n75 --> n429
-  n88 -.-> n429
+  n245 --> n426
+  n425 -.-> n426
+  n44 --> n427
+  n57 --> n427
+  n45 --> n427
+  n101 --> n427
+  n102 --> n427
+  n103 --> n427
+  n78 --> n427
+  n77 --> n427
+  n80 --> n427
+  n60 -.-> n427
+  n93 --> n430
   n55 --> n430
-  n429 --> n430
+  n94 --> n430
   n81 --> n430
   n91 --> n430
   n84 --> n430
   n58 --> n430
   n87 --> n430
+  n97 --> n430
+  n429 --> n430
+  n44 --> n430
   n73 --> n430
-  n45 --> n430
+  n56 --> n430
   n100 --> n430
-  n44 -.-> n431
-  n50 -.-> n431
-  n11 -.-> n432
-  n1 -.-> n433
-  n5 -.-> n433
-  n6 -.-> n433
-  n8 -.-> n433
-  n37 -.-> n433
-  n432 -.-> n433
-  n38 -.-> n433
-  n30 -.-> n434
-  n32 -.-> n435
-  n34 -.-> n435
-  n39 -.-> n435
-  n42 -.-> n435
+  n92 --> n430
+  n85 --> n430
+  n53 --> n430
+  n45 --> n430
+  n89 --> n430
+  n90 --> n430
+  n428 --> n430
+  n82 --> n430
+  n74 --> n430
+  n83 --> n430
+  n76 --> n430
+  n75 --> n430
+  n88 -.-> n430
+  n55 --> n431
+  n430 --> n431
+  n81 --> n431
+  n91 --> n431
+  n84 --> n431
+  n58 --> n431
+  n87 --> n431
+  n73 --> n431
+  n45 --> n431
+  n100 --> n431
+  n44 -.-> n432
+  n50 -.-> n432
+  n11 -.-> n433
+  n1 -.-> n434
+  n5 -.-> n434
+  n6 -.-> n434
+  n8 -.-> n434
+  n37 -.-> n434
+  n433 -.-> n434
+  n38 -.-> n434
+  n30 -.-> n435
+  n32 -.-> n436
+  n34 -.-> n436
+  n39 -.-> n436
+  n42 -.-> n436
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5768,6 +5774,14 @@ Unpaid tax, CPP, EI and agreeing-province amounts may be certified as Federal Co
 When all of one related segregated fund's property moves to another, its beneficiaries receive only interests in the other, the trustee is resident and elects within six months, the funds' years end, earlier losses lapse, beneficiaries roll over at cost amount, each fund property is disposed of at the lesser of value and the greater of cost amount and the amount designated, and net losses on the transfer do not flow out to policyholders.
 
 **Lean:** [`Canteen.ITA.SegregatedFundMergers.Transfer.due`](../../Canteen/ITA/S138_1/SegregatedFundMergers.lean#L39), [`Canteen.ITA.SegregatedFundMergers.Transfer.qualifying`](../../Canteen/ITA/S138_1/SegregatedFundMergers.lean#L46), [`Canteen.ITA.SegregatedFundMergers.transferAmount`](../../Canteen/ITA/S138_1/SegregatedFundMergers.lean#L51), [`Canteen.ITA.SegregatedFundMergers.result`](../../Canteen/ITA/S138_1/SegregatedFundMergers.lean#L55), [`Canteen.ITA.SegregatedFundMergers.lossesFlowingOut`](../../Canteen/ITA/S138_1/SegregatedFundMergers.lean#L60), [`Canteen.ITA.SegregatedFundMergers.beneficiaryRollover`](../../Canteen/ITA/S138_1/SegregatedFundMergers.lean#L65), [`Canteen.ITA.SegregatedFundMergers.lossesCarriedOver`](../../Canteen/ITA/S138_1/SegregatedFundMergers.lean#L68), [`Canteen.ITA.SegregatedFundMergers.transfer_le_value`](../../Canteen/ITA/S138_1/SegregatedFundMergers.lean#L71), [`Canteen.ITA.SegregatedFundMergers.flow_le_gains`](../../Canteen/ITA/S138_1/SegregatedFundMergers.lean#L73), [`Canteen.ITA.SegregatedFundMergers.explain`](../../Canteen/ITA/S138_1/SegregatedFundMergers.lean#L75)
+
+### R397. Corporate migration on amalgamation, and the emigration tax's paid-up capital restoration for foreign affiliate dumping
+
+**Status:** proven · **Citation:** ITA 128.2, 219.1(3) to (5) · **Uses:** R216, R396
+
+A non-resident predecessor amalgamating into a Canadian corporation becomes resident just before, and a resident one merging into a foreign corporation ceases to be, but not on purchases or wind-ups; and an emigrating corporation whose paid-up capital was ground under 212.3 for a CRIC's investment has it restored, for the emigration tax, by the lesser of the grind and its subject corporation holdings.
+
+**Lean:** [`Canteen.ITA.CorporateMigration.Reorg.covered`](../../Canteen/ITA/S128_2/CorporateMigration.lean#L37), [`Canteen.ITA.CorporateMigration.change`](../../Canteen/ITA/S128_2/CorporateMigration.lean#L45), [`Canteen.ITA.CorporateMigration.Restoration.applies`](../../Canteen/ITA/S128_2/CorporateMigration.lean#L67), [`Canteen.ITA.CorporateMigration.Restoration.increase`](../../Canteen/ITA/S128_2/CorporateMigration.lean#L69), [`Canteen.ITA.CorporateMigration.taxWithRestoration`](../../Canteen/ITA/S128_2/CorporateMigration.lean#L73), [`Canteen.ITA.CorporateMigration.purchase_no_change`](../../Canteen/ITA/S128_2/CorporateMigration.lean#L77), [`Canteen.ITA.CorporateMigration.increase_le`](../../Canteen/ITA/S128_2/CorporateMigration.lean#L79), [`Canteen.ITA.CorporateMigration.explain`](../../Canteen/ITA/S128_2/CorporateMigration.lean#L84)
 
 ### R70. A corporation's year, to taxable income and tax
 
