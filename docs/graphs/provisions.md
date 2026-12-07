@@ -381,8 +381,9 @@ flowchart BT
   v372["161 interest"]:::prov
   v373["163 penalties"]:::prov
   v374["162 information returns"]:::prov
-  v375["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v376["50(2) bad personal-use debts"]:::prov
+  v375["49 options"]:::prov
+  v376["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v377["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -520,13 +521,13 @@ flowchart BT
   v26 --> v346
   v256 --> v348
   v180 --> v350
-  v19 --> v375
-  v20 --> v375
-  v32 --> v375
-  v80 --> v375
-  v71 --> v375
-  v81 --> v375
-  v73 --> v375
-  v35 --> v375
+  v19 --> v376
+  v20 --> v376
+  v32 --> v376
+  v80 --> v376
+  v71 --> v376
+  v81 --> v376
+  v73 --> v376
+  v35 --> v376
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

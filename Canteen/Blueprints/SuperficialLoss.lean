@@ -366,6 +366,7 @@ import Canteen.ITA.S153.SourceWithholding
 import Canteen.ITA.S161.InstalmentInterest
 import Canteen.ITA.S163.FalseStatements
 import Canteen.ITA.S162.InformationReturnPenalties
+import Canteen.ITA.S49.Options
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5337,6 +5338,21 @@ def blueprint : Blueprint where
             ``InformationReturnPenalties.lateReturns_floor, ``InformationReturnPenalties.repeated_le,
             ``InformationReturnPenalties.diligent_preparer, ``InformationReturnPenalties.explain],
           uses := ["R246", "R247", "R366"] },
+        { id := "R368", kind := .law, title := "Options: granting, expiry of treasury options, exercise of calls and puts, amended returns and extensions", citation := "ITA 49"
+          statement := "Granting an option (other than on a principal residence or a corporation's or trust's own securities to " ++
+            "be issued) is a disposition at a nil cost; a treasury option expiring is one too, unless held by and " ++
+            "granted to arm's length persons (corporations) or for flow-through expenses; on a call's exercise the " ++
+            "premium is added to the vendor's proceeds and the option's cost to the purchaser's cost, and on a put's " ++
+            "the option's cost is deducted from the vendor's proceeds and the premium from the grantor's cost; the " ++
+            "grantor may amend each earlier grant year to exclude the premium; and extensions are new grants but the " ++
+            "same option."
+          lean := [``Options.Kind, ``Options.grantGain, ``Options.Holder, ``Options.expiryGain,
+            ``Options.callProceeds, ``Options.callCost, ``Options.specifiedAdjustments,
+            ``Options.adjustedBase, ``Options.putProceeds, ``Options.putCost, ``Options.initialYearIncome,
+            ``Options.Written.total, ``Options.Written.proceeds, ``Options.treasury_no_grant,
+            ``Options.armsLength_expiry, ``Options.call_ge, ``Options.put_le, ``Options.initial_le,
+            ``Options.adjusted_same, ``Options.explain],
+          uses := ["R8", "R312", "R367"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
