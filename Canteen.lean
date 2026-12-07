@@ -439,6 +439,7 @@ import Canteen.ITA.S149.ExemptStatus
 import Canteen.ITA.S169.Appeals
 import Canteen.ITA.S150.ReturnFiling
 import Canteen.ITA.S160_4.RefundsAndTransfers
+import Canteen.ITA.S150_1.ElectronicFiling
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -923,3 +924,4 @@ import Canteen.Tests.ExemptStatus
 import Canteen.Tests.Appeals
 import Canteen.Tests.ReturnFiling
 import Canteen.Tests.RefundsAndTransfers
+import Canteen.Tests.ElectronicFiling

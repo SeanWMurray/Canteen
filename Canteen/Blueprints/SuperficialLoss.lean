@@ -410,6 +410,7 @@ import Canteen.ITA.S149.ExemptStatus
 import Canteen.ITA.S169.Appeals
 import Canteen.ITA.S150.ReturnFiling
 import Canteen.ITA.S160_4.RefundsAndTransfers
+import Canteen.ITA.S150_1.ElectronicFiling
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6029,6 +6030,18 @@ def blueprint : Blueprint where
             ``RefundsAndTransfers.first_le_shortfall, ``RefundsAndTransfers.remaining_le,
             ``RefundsAndTransfers.rebate_no_interest, ``RefundsAndTransfers.explain],
           uses := ["R138", "R239", "R410"] },
+        { id := "R412", kind := .law, title := "Electronic filing and payment", citation := "ITA 150.1, 160.5"
+          statement := "A prescribed corporation must file electronically ($1,000 otherwise); a tax preparer (paid for more than " ++
+            "five returns of a kind) must file all but five of each kind electronically ($25 per individual and $100 " ++
+            "per corporate paper return otherwise); an electronic return is filed when acceptance is acknowledged; " ++
+            "and payments over $10,000 must be made electronically unless that cannot reasonably be done."
+          lean := [``ElectronicFiling.taxPreparer, ``ElectronicFiling.paperFailures,
+            ``ElectronicFiling.preparerPenalty, ``ElectronicFiling.corporationPenalty,
+            ``ElectronicFiling.filedOn, ``ElectronicFiling.noticeReceived,
+            ``ElectronicFiling.mustPayElectronically, ``ElectronicFiling.five_free,
+            ``ElectronicFiling.employee_not_preparer, ``ElectronicFiling.small_payment,
+            ``ElectronicFiling.explain],
+          uses := ["R367", "R410", "R411"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

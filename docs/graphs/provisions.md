@@ -425,8 +425,9 @@ flowchart BT
   v416["169 appeals"]:::prov
   v417["150 returns"]:::prov
   v418["160.4 insolvent transfers"]:::prov
-  v419["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v420["50(2) bad personal-use debts"]:::prov
+  v419["150.1 electronic filing"]:::prov
+  v420["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v421["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -581,13 +582,13 @@ flowchart BT
   v385 --> v415
   v385 --> v416
   v385 --> v417
-  v19 --> v419
-  v20 --> v419
-  v32 --> v419
-  v80 --> v419
-  v71 --> v419
-  v81 --> v419
-  v73 --> v419
-  v35 --> v419
+  v19 --> v420
+  v20 --> v420
+  v32 --> v420
+  v80 --> v420
+  v71 --> v420
+  v81 --> v420
+  v73 --> v420
+  v35 --> v420
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
