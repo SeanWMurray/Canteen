@@ -400,6 +400,7 @@ import Canteen.ITA.S233_8.CountryByCountry
 import Canteen.ITA.S144.ProfitSharing
 import Canteen.ITA.S233_1.RelatedNonResidents
 import Canteen.ITA.S20_01.PlanDeductions
+import Canteen.ITA.S138_1.SegregatedFunds
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -845,3 +846,4 @@ import Canteen.Tests.CountryByCountry
 import Canteen.Tests.ProfitSharing
 import Canteen.Tests.RelatedNonResidents
 import Canteen.Tests.PlanDeductions
+import Canteen.Tests.SegregatedFunds

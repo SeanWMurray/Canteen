@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 412 statements:** 393 proven, 16 encoded, 3 not formalized.
+**Status of the 413 statements:** 394 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -412,16 +412,17 @@ graph TD
   n399["R370 · Employees profit sharing plans: the plan, the employer's deduction, allocations, receipts, distributions and leaving"]:::proven
   n400["R371 · Information returns for transactions with non-arm's length non-residents and transfers to foreign trusts"]:::proven
   n401["R372 · A business owner's private health services plan premiums, and an employer's employee benefit plan contributions"]:::proven
-  n402["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n403["R87 · The student loan interest credit"]:::proven
-  n404["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n405["R35 · An individual's year, to taxable income and tax"]:::proven
-  n406["R48 · The minimum tax"]:::proven
-  n407["R11 · The principal residence exemption"]:::proven
-  n408["R2 · Cost of the substituted property"]:::proven
-  n409["N1 · Inputs decided by other provisions"]:::notFormalized
-  n410["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n411["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n402["R373 · Segregated funds: the deemed trust, policyholders' interests, transfers, acquisition fees, gains and losses, and cost bases"]:::proven
+  n403["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n404["R87 · The student loan interest credit"]:::proven
+  n405["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n406["R35 · An individual's year, to taxable income and tax"]:::proven
+  n407["R48 · The minimum tax"]:::proven
+  n408["R11 · The principal residence exemption"]:::proven
+  n409["R2 · Cost of the substituted property"]:::proven
+  n410["N1 · Inputs decided by other provisions"]:::notFormalized
+  n411["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n412["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -989,59 +990,61 @@ graph TD
   n399 --> n400
   n382 --> n401
   n400 --> n401
-  n44 --> n402
-  n45 --> n402
-  n57 --> n402
-  n60 --> n402
-  n77 --> n402
-  n78 --> n402
-  n80 --> n402
-  n101 --> n402
-  n102 --> n402
-  n103 --> n402
-  n44 --> n405
-  n45 --> n405
-  n53 --> n405
-  n55 --> n405
-  n56 --> n405
-  n58 --> n405
-  n73 --> n405
-  n74 --> n405
-  n75 --> n405
-  n76 --> n405
-  n81 --> n405
-  n82 --> n405
-  n83 --> n405
-  n84 --> n405
-  n85 --> n405
-  n87 --> n405
-  n88 --> n405
-  n89 --> n405
-  n90 --> n405
-  n91 --> n405
-  n92 --> n405
-  n93 --> n405
-  n94 --> n405
-  n97 --> n405
-  n100 --> n405
-  n403 --> n405
-  n404 --> n405
+  n278 --> n402
+  n401 --> n402
+  n44 --> n403
+  n45 --> n403
+  n57 --> n403
+  n60 --> n403
+  n77 --> n403
+  n78 --> n403
+  n80 --> n403
+  n101 --> n403
+  n102 --> n403
+  n103 --> n403
+  n44 --> n406
+  n45 --> n406
+  n53 --> n406
+  n55 --> n406
+  n56 --> n406
+  n58 --> n406
+  n73 --> n406
+  n74 --> n406
+  n75 --> n406
+  n76 --> n406
+  n81 --> n406
+  n82 --> n406
+  n83 --> n406
+  n84 --> n406
+  n85 --> n406
+  n87 --> n406
+  n88 --> n406
+  n89 --> n406
+  n90 --> n406
+  n91 --> n406
+  n92 --> n406
+  n93 --> n406
+  n94 --> n406
+  n97 --> n406
+  n100 --> n406
+  n404 --> n406
   n405 --> n406
-  n44 --> n407
-  n50 --> n407
-  n11 --> n408
-  n1 --> n409
-  n5 --> n409
-  n6 --> n409
-  n8 --> n409
-  n37 --> n409
-  n408 --> n409
-  n38 --> n409
-  n30 --> n410
-  n32 --> n411
-  n34 --> n411
-  n39 --> n411
-  n42 --> n411
+  n406 --> n407
+  n44 --> n408
+  n50 --> n408
+  n11 --> n409
+  n1 --> n410
+  n5 --> n410
+  n6 --> n410
+  n8 --> n410
+  n37 --> n410
+  n409 --> n410
+  n38 --> n410
+  n30 --> n411
+  n32 --> n412
+  n34 --> n412
+  n39 --> n412
+  n42 --> n412
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1460,16 +1463,17 @@ graph TD
   n399["R370"]:::proven
   n400["R371"]:::proven
   n401["R372"]:::proven
-  n402["R70"]:::proven
-  n403["R87"]:::proven
-  n404["R94"]:::proven
-  n405["R35"]:::proven
-  n406["R48"]:::proven
-  n407["R11"]:::proven
-  n408["R2"]:::proven
-  n409["N1"]:::notFormalized
-  n410["N2"]:::notFormalized
-  n411["N4"]:::notFormalized
+  n402["R373"]:::proven
+  n403["R70"]:::proven
+  n404["R87"]:::proven
+  n405["R94"]:::proven
+  n406["R35"]:::proven
+  n407["R48"]:::proven
+  n408["R11"]:::proven
+  n409["R2"]:::proven
+  n410["N1"]:::notFormalized
+  n411["N2"]:::notFormalized
+  n412["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2117,68 +2121,70 @@ graph TD
   n399 -.-> n400
   n382 -.-> n401
   n400 -.-> n401
-  n44 --> n402
-  n57 --> n402
-  n45 --> n402
-  n101 --> n402
-  n102 --> n402
-  n103 --> n402
-  n78 --> n402
-  n77 --> n402
-  n80 --> n402
-  n60 -.-> n402
-  n93 --> n405
-  n55 --> n405
-  n94 --> n405
-  n81 --> n405
-  n91 --> n405
-  n84 --> n405
-  n58 --> n405
-  n87 --> n405
-  n97 --> n405
-  n404 --> n405
-  n44 --> n405
-  n73 --> n405
-  n56 --> n405
-  n100 --> n405
-  n92 --> n405
-  n85 --> n405
-  n53 --> n405
-  n45 --> n405
-  n89 --> n405
-  n90 --> n405
-  n403 --> n405
-  n82 --> n405
-  n74 --> n405
-  n83 --> n405
-  n76 --> n405
-  n75 --> n405
-  n88 -.-> n405
+  n278 -.-> n402
+  n401 -.-> n402
+  n44 --> n403
+  n57 --> n403
+  n45 --> n403
+  n101 --> n403
+  n102 --> n403
+  n103 --> n403
+  n78 --> n403
+  n77 --> n403
+  n80 --> n403
+  n60 -.-> n403
+  n93 --> n406
   n55 --> n406
-  n405 --> n406
+  n94 --> n406
   n81 --> n406
   n91 --> n406
   n84 --> n406
   n58 --> n406
   n87 --> n406
+  n97 --> n406
+  n405 --> n406
+  n44 --> n406
   n73 --> n406
-  n45 --> n406
+  n56 --> n406
   n100 --> n406
-  n44 -.-> n407
-  n50 -.-> n407
-  n11 -.-> n408
-  n1 -.-> n409
-  n5 -.-> n409
-  n6 -.-> n409
-  n8 -.-> n409
-  n37 -.-> n409
-  n408 -.-> n409
-  n38 -.-> n409
-  n30 -.-> n410
-  n32 -.-> n411
-  n34 -.-> n411
-  n39 -.-> n411
-  n42 -.-> n411
+  n92 --> n406
+  n85 --> n406
+  n53 --> n406
+  n45 --> n406
+  n89 --> n406
+  n90 --> n406
+  n404 --> n406
+  n82 --> n406
+  n74 --> n406
+  n83 --> n406
+  n76 --> n406
+  n75 --> n406
+  n88 -.-> n406
+  n55 --> n407
+  n406 --> n407
+  n81 --> n407
+  n91 --> n407
+  n84 --> n407
+  n58 --> n407
+  n87 --> n407
+  n73 --> n407
+  n45 --> n407
+  n100 --> n407
+  n44 -.-> n408
+  n50 -.-> n408
+  n11 -.-> n409
+  n1 -.-> n410
+  n5 -.-> n410
+  n6 -.-> n410
+  n8 -.-> n410
+  n37 -.-> n410
+  n409 -.-> n410
+  n38 -.-> n410
+  n30 -.-> n411
+  n32 -.-> n412
+  n34 -.-> n412
+  n39 -.-> n412
+  n42 -.-> n412
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5413,6 +5419,14 @@ A Canadian resident, a non-resident carrying on business in Canada, or a partner
 An individual mainly earning business income deducts private health services plan premiums for their family under a qualifying contract, limited, where at least half of the covered people are arm's length full-time employees, to the cost of equivalent coverage for them, and otherwise to $1,500 a covered adult and $750 a covered minor a year (and to that equivalent cost if there are such employees); and an employer deducts what an employee benefit plan's custodian allocates to it (payments to employees and heirs beyond the plan's income), up to its unrecovered contributions, and the rest once the plan's obligations are met.
 
 **Lean:** [`Canteen.ITA.PlanDeductions.eligibleIn`](../../Canteen/ITA/S20_01/PlanDeductions.lean#L38), [`Canteen.ITA.PlanDeductions.Insurer.qualifies`](../../Canteen/ITA/S20_01/PlanDeductions.lean#L46), [`Canteen.ITA.PlanDeductions.Employee.equivalentCost`](../../Canteen/ITA/S20_01/PlanDeductions.lean#L62), [`Canteen.ITA.PlanDeductions.Period.qualifyingArmsLength`](../../Canteen/ITA/S20_01/PlanDeductions.lean#L76), [`Canteen.ITA.PlanDeductions.Period.halfTest`](../../Canteen/ITA/S20_01/PlanDeductions.lean#L80), [`Canteen.ITA.PlanDeductions.leastEquivalent`](../../Canteen/ITA/S20_01/PlanDeductions.lean#L85), [`Canteen.ITA.PlanDeductions.Period.formula`](../../Canteen/ITA/S20_01/PlanDeductions.lean#L90), [`Canteen.ITA.PlanDeductions.Period.limit`](../../Canteen/ITA/S20_01/PlanDeductions.lean#L93), [`Canteen.ITA.PlanDeductions.phspDeduction`](../../Canteen/ITA/S20_01/PlanDeductions.lean#L99), [`Canteen.ITA.PlanDeductions.custodianAllocation`](../../Canteen/ITA/S20_01/PlanDeductions.lean#L105), [`Canteen.ITA.PlanDeductions.planIncome`](../../Canteen/ITA/S20_01/PlanDeductions.lean#L108), [`Canteen.ITA.PlanDeductions.allocatedDeduction`](../../Canteen/ITA/S20_01/PlanDeductions.lean#L111), [`Canteen.ITA.PlanDeductions.terminalDeduction`](../../Canteen/ITA/S20_01/PlanDeductions.lean#L115), [`Canteen.ITA.PlanDeductions.phsp_le`](../../Canteen/ITA/S20_01/PlanDeductions.lean#L119), [`Canteen.ITA.PlanDeductions.allocated_le`](../../Canteen/ITA/S20_01/PlanDeductions.lean#L127), [`Canteen.ITA.PlanDeductions.no_completion`](../../Canteen/ITA/S20_01/PlanDeductions.lean#L129), [`Canteen.ITA.PlanDeductions.explain`](../../Canteen/ITA/S20_01/PlanDeductions.lean#L131)
+
+### R373. Segregated funds: the deemed trust, policyholders' interests, transfers, acquisition fees, gains and losses, and cost bases
+
+**Status:** proven · **Citation:** ITA 138.1 · **Uses:** R249, R372
+
+A life insurer's segregated fund is a trust it administers, whose property and income are not the insurer's; the insurer's seed money and the policyholders' net premiums are interests in it; transfers into and out of the fund are payments and premiums of the insurer and proceeds and cost to the policyholder; the acquisition fee is a capital loss of the trust as interests are disposed of, pro rata; the trust's gains and losses are the policyholders'; the trustee may elect deemed dispositions on withdrawals; property cost bases fall by policyholders' losses on redemptions; and policies in registered plans are excluded.
+
+**Lean:** [`Canteen.ITA.SegregatedFunds.applies`](../../Canteen/ITA/S138_1/SegregatedFunds.lean#L38), [`Canteen.ITA.SegregatedFunds.residentFor`](../../Canteen/ITA/S138_1/SegregatedFunds.lean#L41), [`Canteen.ITA.SegregatedFunds.insurerInterestCost`](../../Canteen/ITA/S138_1/SegregatedFunds.lean#L44), [`Canteen.ITA.SegregatedFunds.acquisitionFee`](../../Canteen/ITA/S138_1/SegregatedFunds.lean#L47), [`Canteen.ITA.SegregatedFunds.policyholderCost`](../../Canteen/ITA/S138_1/SegregatedFunds.lean#L52), [`Canteen.ITA.SegregatedFunds.transferIn`](../../Canteen/ITA/S138_1/SegregatedFunds.lean#L64), [`Canteen.ITA.SegregatedFunds.transferOutPremium`](../../Canteen/ITA/S138_1/SegregatedFunds.lean#L67), [`Canteen.ITA.SegregatedFunds.feeLoss`](../../Canteen/ITA/S138_1/SegregatedFunds.lean#L72), [`Canteen.ITA.SegregatedFunds.feeLosses`](../../Canteen/ITA/S138_1/SegregatedFunds.lean#L76), [`Canteen.ITA.SegregatedFunds.flowThrough`](../../Canteen/ITA/S138_1/SegregatedFunds.lean#L81), [`Canteen.ITA.SegregatedFunds.electedProceeds`](../../Canteen/ITA/S138_1/SegregatedFunds.lean#L86), [`Canteen.ITA.SegregatedFunds.unallocatedLossSuperficial`](../../Canteen/ITA/S138_1/SegregatedFunds.lean#L90), [`Canteen.ITA.SegregatedFunds.lossAvailable`](../../Canteen/ITA/S138_1/SegregatedFunds.lean#L93), [`Canteen.ITA.SegregatedFunds.baseAfter`](../../Canteen/ITA/S138_1/SegregatedFunds.lean#L98), [`Canteen.ITA.SegregatedFunds.registered_excluded`](../../Canteen/ITA/S138_1/SegregatedFunds.lean#L102), [`Canteen.ITA.SegregatedFunds.feeLoss_le`](../../Canteen/ITA/S138_1/SegregatedFunds.lean#L107), [`Canteen.ITA.SegregatedFunds.baseAfter_le`](../../Canteen/ITA/S138_1/SegregatedFunds.lean#L112), [`Canteen.ITA.SegregatedFunds.gain_no_loss`](../../Canteen/ITA/S138_1/SegregatedFunds.lean#L117), [`Canteen.ITA.SegregatedFunds.explain`](../../Canteen/ITA/S138_1/SegregatedFunds.lean#L120)
 
 ### R70. A corporation's year, to taxable income and tax
 

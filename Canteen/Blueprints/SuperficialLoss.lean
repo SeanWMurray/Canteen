@@ -371,6 +371,7 @@ import Canteen.ITA.S233_8.CountryByCountry
 import Canteen.ITA.S144.ProfitSharing
 import Canteen.ITA.S233_1.RelatedNonResidents
 import Canteen.ITA.S20_01.PlanDeductions
+import Canteen.ITA.S138_1.SegregatedFunds
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5423,6 +5424,23 @@ def blueprint : Blueprint where
             ``PlanDeductions.allocatedDeduction, ``PlanDeductions.terminalDeduction, ``PlanDeductions.phsp_le,
             ``PlanDeductions.allocated_le, ``PlanDeductions.no_completion, ``PlanDeductions.explain],
           uses := ["R353", "R371"] },
+        { id := "R373", kind := .law, title := "Segregated funds: the deemed trust, policyholders' interests, transfers, acquisition fees, gains and losses, and cost bases", citation := "ITA 138.1"
+          statement := "A life insurer's segregated fund is a trust it administers, whose property and income are not the " ++
+            "insurer's; the insurer's seed money and the policyholders' net premiums are interests in it; transfers " ++
+            "into and out of the fund are payments and premiums of the insurer and proceeds and cost to the " ++
+            "policyholder; the acquisition fee is a capital loss of the trust as interests are disposed of, pro rata; " ++
+            "the trust's gains and losses are the policyholders'; the trustee may elect deemed dispositions on " ++
+            "withdrawals; property cost bases fall by policyholders' losses on redemptions; and policies in " ++
+            "registered plans are excluded."
+          lean := [``SegregatedFunds.applies, ``SegregatedFunds.residentFor,
+            ``SegregatedFunds.insurerInterestCost, ``SegregatedFunds.acquisitionFee,
+            ``SegregatedFunds.policyholderCost, ``SegregatedFunds.transferIn,
+            ``SegregatedFunds.transferOutPremium, ``SegregatedFunds.feeLoss, ``SegregatedFunds.feeLosses,
+            ``SegregatedFunds.flowThrough, ``SegregatedFunds.electedProceeds,
+            ``SegregatedFunds.unallocatedLossSuperficial, ``SegregatedFunds.lossAvailable,
+            ``SegregatedFunds.baseAfter, ``SegregatedFunds.registered_excluded, ``SegregatedFunds.feeLoss_le,
+            ``SegregatedFunds.baseAfter_le, ``SegregatedFunds.gain_no_loss, ``SegregatedFunds.explain],
+          uses := ["R249", "R372"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

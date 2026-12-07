@@ -358,6 +358,7 @@ import Canteen.ITA.S233_8.CountryByCountry
 import Canteen.ITA.S144.ProfitSharing
 import Canteen.ITA.S233_1.RelatedNonResidents
 import Canteen.ITA.S20_01.PlanDeductions
+import Canteen.ITA.S138_1.SegregatedFunds
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -831,6 +832,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S144.ProfitSharing, "144 EPSPs"),
    (`Canteen.ITA.S233_1.RelatedNonResidents, "233.1 233.2 returns"),
    (`Canteen.ITA.S20_01.PlanDeductions, "20.01 32.1 plans"),
+   (`Canteen.ITA.S138_1.SegregatedFunds, "138.1 segregated funds"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
