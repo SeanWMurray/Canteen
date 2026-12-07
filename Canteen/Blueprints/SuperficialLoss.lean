@@ -383,6 +383,7 @@ import Canteen.ITA.S59.ResourceDisposals
 import Canteen.ITA.S132.MutualFundTrusts
 import Canteen.ITA.S220.TaxpayerRelief
 import Canteen.ITA.S148.LifeInsurancePolicies
+import Canteen.ITA.S12_2.PolicyAccrual
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5630,6 +5631,17 @@ def blueprint : Blueprint where
             ``LifeInsurancePolicies.transfer_ge_value, ``LifeInsurancePolicies.counted_le,
             ``LifeInsurancePolicies.explain],
           uses := ["R373", "R383"] },
+        { id := "R385", kind := .law, title := "Annual accrual on non-exempt life insurance policies and annuities", citation := "ITA 12.2(1), (5), (8), (10) to (13)"
+          statement := "A holder of a post-1989 interest in a non-exempt life insurance policy (not a prescribed annuity) " ++
+            "includes, on each anniversary day, the accumulating fund over the adjusted cost basis, which then rises " ++
+            "by the inclusion; an annuity's year-end excess of 148(9) subtractions over additions is included; and " ++
+            "post-1989 unfixed premiums and riders on pre-1990 contracts are separate contracts."
+          lean := [``PolicyAccrual.Interest.accrues, ``PolicyAccrual.anniversary,
+            ``PolicyAccrual.anniversariesIn, ``PolicyAccrual.accrue, ``PolicyAccrual.inclusion,
+            ``PolicyAccrual.annuityRecapture, ``PolicyAccrual.separateContractPremium,
+            ``PolicyAccrual.riderSeparate, ``PolicyAccrual.exempt_nil, ``PolicyAccrual.accrue_basis,
+            ``PolicyAccrual.explain],
+          uses := ["R384"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
