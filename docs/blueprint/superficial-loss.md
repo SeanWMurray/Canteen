@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 416 statements:** 397 proven, 16 encoded, 3 not formalized.
+**Status of the 417 statements:** 398 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -416,16 +416,17 @@ graph TD
   n403["R374 · Authorized foreign banks: interest on the Canadian branch's liabilities and branch advances"]:::proven
   n404["R375 · Taxable capital of financial institutions and insurers, and partnership interests and loans through trusts in the investment allowance"]:::proven
   n405["R376 · Communal organizations: the congregation's deemed trust, the allocation election and gifts"]:::proven
-  n406["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n407["R87 · The student loan interest credit"]:::proven
-  n408["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n409["R35 · An individual's year, to taxable income and tax"]:::proven
-  n410["R48 · The minimum tax"]:::proven
-  n411["R11 · The principal residence exemption"]:::proven
-  n412["R2 · Cost of the substituted property"]:::proven
-  n413["N1 · Inputs decided by other provisions"]:::notFormalized
-  n414["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n415["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n406["R377 · Functional currency: pre-transition debts, instalments, carrybacks, wind-ups and amalgamations, and related-party rules"]:::proven
+  n407["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n408["R87 · The student loan interest credit"]:::proven
+  n409["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n410["R35 · An individual's year, to taxable income and tax"]:::proven
+  n411["R48 · The minimum tax"]:::proven
+  n412["R11 · The principal residence exemption"]:::proven
+  n413["R2 · Cost of the substituted property"]:::proven
+  n414["N1 · Inputs decided by other provisions"]:::notFormalized
+  n415["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n416["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1003,59 +1004,61 @@ graph TD
   n121 --> n405
   n401 --> n405
   n404 --> n405
-  n44 --> n406
-  n45 --> n406
-  n57 --> n406
-  n60 --> n406
-  n77 --> n406
-  n78 --> n406
-  n80 --> n406
-  n101 --> n406
-  n102 --> n406
-  n103 --> n406
-  n44 --> n409
-  n45 --> n409
-  n53 --> n409
-  n55 --> n409
-  n56 --> n409
-  n58 --> n409
-  n73 --> n409
-  n74 --> n409
-  n75 --> n409
-  n76 --> n409
-  n81 --> n409
-  n82 --> n409
-  n83 --> n409
-  n84 --> n409
-  n85 --> n409
-  n87 --> n409
-  n88 --> n409
-  n89 --> n409
-  n90 --> n409
-  n91 --> n409
-  n92 --> n409
-  n93 --> n409
-  n94 --> n409
-  n97 --> n409
-  n100 --> n409
-  n407 --> n409
-  n408 --> n409
+  n252 --> n406
+  n405 --> n406
+  n44 --> n407
+  n45 --> n407
+  n57 --> n407
+  n60 --> n407
+  n77 --> n407
+  n78 --> n407
+  n80 --> n407
+  n101 --> n407
+  n102 --> n407
+  n103 --> n407
+  n44 --> n410
+  n45 --> n410
+  n53 --> n410
+  n55 --> n410
+  n56 --> n410
+  n58 --> n410
+  n73 --> n410
+  n74 --> n410
+  n75 --> n410
+  n76 --> n410
+  n81 --> n410
+  n82 --> n410
+  n83 --> n410
+  n84 --> n410
+  n85 --> n410
+  n87 --> n410
+  n88 --> n410
+  n89 --> n410
+  n90 --> n410
+  n91 --> n410
+  n92 --> n410
+  n93 --> n410
+  n94 --> n410
+  n97 --> n410
+  n100 --> n410
+  n408 --> n410
   n409 --> n410
-  n44 --> n411
-  n50 --> n411
-  n11 --> n412
-  n1 --> n413
-  n5 --> n413
-  n6 --> n413
-  n8 --> n413
-  n37 --> n413
-  n412 --> n413
-  n38 --> n413
-  n30 --> n414
-  n32 --> n415
-  n34 --> n415
-  n39 --> n415
-  n42 --> n415
+  n410 --> n411
+  n44 --> n412
+  n50 --> n412
+  n11 --> n413
+  n1 --> n414
+  n5 --> n414
+  n6 --> n414
+  n8 --> n414
+  n37 --> n414
+  n413 --> n414
+  n38 --> n414
+  n30 --> n415
+  n32 --> n416
+  n34 --> n416
+  n39 --> n416
+  n42 --> n416
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1478,16 +1481,17 @@ graph TD
   n403["R374"]:::proven
   n404["R375"]:::proven
   n405["R376"]:::proven
-  n406["R70"]:::proven
-  n407["R87"]:::proven
-  n408["R94"]:::proven
-  n409["R35"]:::proven
-  n410["R48"]:::proven
-  n411["R11"]:::proven
-  n412["R2"]:::proven
-  n413["N1"]:::notFormalized
-  n414["N2"]:::notFormalized
-  n415["N4"]:::notFormalized
+  n406["R377"]:::proven
+  n407["R70"]:::proven
+  n408["R87"]:::proven
+  n409["R94"]:::proven
+  n410["R35"]:::proven
+  n411["R48"]:::proven
+  n412["R11"]:::proven
+  n413["R2"]:::proven
+  n414["N1"]:::notFormalized
+  n415["N2"]:::notFormalized
+  n416["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2145,68 +2149,70 @@ graph TD
   n121 -.-> n405
   n401 -.-> n405
   n404 -.-> n405
-  n44 --> n406
-  n57 --> n406
-  n45 --> n406
-  n101 --> n406
-  n102 --> n406
-  n103 --> n406
-  n78 --> n406
-  n77 --> n406
-  n80 --> n406
-  n60 -.-> n406
-  n93 --> n409
-  n55 --> n409
-  n94 --> n409
-  n81 --> n409
-  n91 --> n409
-  n84 --> n409
-  n58 --> n409
-  n87 --> n409
-  n97 --> n409
-  n408 --> n409
-  n44 --> n409
-  n73 --> n409
-  n56 --> n409
-  n100 --> n409
-  n92 --> n409
-  n85 --> n409
-  n53 --> n409
-  n45 --> n409
-  n89 --> n409
-  n90 --> n409
-  n407 --> n409
-  n82 --> n409
-  n74 --> n409
-  n83 --> n409
-  n76 --> n409
-  n75 --> n409
-  n88 -.-> n409
+  n252 --> n406
+  n405 -.-> n406
+  n44 --> n407
+  n57 --> n407
+  n45 --> n407
+  n101 --> n407
+  n102 --> n407
+  n103 --> n407
+  n78 --> n407
+  n77 --> n407
+  n80 --> n407
+  n60 -.-> n407
+  n93 --> n410
   n55 --> n410
-  n409 --> n410
+  n94 --> n410
   n81 --> n410
   n91 --> n410
   n84 --> n410
   n58 --> n410
   n87 --> n410
+  n97 --> n410
+  n409 --> n410
+  n44 --> n410
   n73 --> n410
-  n45 --> n410
+  n56 --> n410
   n100 --> n410
-  n44 -.-> n411
-  n50 -.-> n411
-  n11 -.-> n412
-  n1 -.-> n413
-  n5 -.-> n413
-  n6 -.-> n413
-  n8 -.-> n413
-  n37 -.-> n413
-  n412 -.-> n413
-  n38 -.-> n413
-  n30 -.-> n414
-  n32 -.-> n415
-  n34 -.-> n415
-  n39 -.-> n415
-  n42 -.-> n415
+  n92 --> n410
+  n85 --> n410
+  n53 --> n410
+  n45 --> n410
+  n89 --> n410
+  n90 --> n410
+  n408 --> n410
+  n82 --> n410
+  n74 --> n410
+  n83 --> n410
+  n76 --> n410
+  n75 --> n410
+  n88 -.-> n410
+  n55 --> n411
+  n410 --> n411
+  n81 --> n411
+  n91 --> n411
+  n84 --> n411
+  n58 --> n411
+  n87 --> n411
+  n73 --> n411
+  n45 --> n411
+  n100 --> n411
+  n44 -.-> n412
+  n50 -.-> n412
+  n11 -.-> n413
+  n1 -.-> n414
+  n5 -.-> n414
+  n6 -.-> n414
+  n8 -.-> n414
+  n37 -.-> n414
+  n413 -.-> n414
+  n38 -.-> n414
+  n30 -.-> n415
+  n32 -.-> n416
+  n34 -.-> n416
+  n39 -.-> n416
+  n42 -.-> n416
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5473,6 +5479,14 @@ A financial institution's capital is its long-term debt, equity and undeducted r
 A congregation whose members live and work together, own nothing and devote their lives to it, and which carries on businesses partly to support them, is taxed as a trust owning its and its wholly owned agencies' property, with no deduction for members' wages; on its election specifying one designated adult per family, its taxable income is allocated 80% by family units (designated members a full share, others half) and 20% equally, less additional allocations, the business part remaining business income; the election binds only if earlier resulting taxes are paid; and its gifts may be passed to the members in proportion.
 
 **Lean:** [`Canteen.ITA.Congregations.congregation`](../../Canteen/ITA/S143/Congregations.lean#L38), [`Canteen.ITA.Congregations.businessAgency`](../../Canteen/ITA/S143/Congregations.lean#L42), [`Canteen.ITA.Congregations.trustDeemed`](../../Canteen/ITA/S143/Congregations.lean#L45), [`Canteen.ITA.Congregations.trustDeductions`](../../Canteen/ITA/S143/Congregations.lean#L49), [`Canteen.ITA.Congregations.allocation`](../../Canteen/ITA/S143/Congregations.lean#L64), [`Canteen.ITA.Congregations.allocations`](../../Canteen/ITA/S143/Congregations.lean#L74), [`Canteen.ITA.Congregations.Family.valid`](../../Canteen/ITA/S143/Congregations.lean#L83), [`Canteen.ITA.Congregations.electionBinds`](../../Canteen/ITA/S143/Congregations.lean#L86), [`Canteen.ITA.Congregations.businessPart`](../../Canteen/ITA/S143/Congregations.lean#L90), [`Canteen.ITA.Congregations.memberGift`](../../Canteen/ITA/S143/Congregations.lean#L96), [`Canteen.ITA.Congregations.no_congregation`](../../Canteen/ITA/S143/Congregations.lean#L100), [`Canteen.ITA.Congregations.salaries_ignored`](../../Canteen/ITA/S143/Congregations.lean#L102), [`Canteen.ITA.Congregations.two_designated`](../../Canteen/ITA/S143/Congregations.lean#L104), [`Canteen.ITA.Congregations.gift_le`](../../Canteen/ITA/S143/Congregations.lean#L107), [`Canteen.ITA.Congregations.explain`](../../Canteen/ITA/S143/Congregations.lean#L112)
+
+### R377. Functional currency: pre-transition debts, instalments, carrybacks, wind-ups and amalgamations, and related-party rules
+
+**Status:** proven · **Citation:** ITA 261(10) to (22) · **Uses:** R223, R376
+
+Each payment of a pre-transition or pre-reversion debt recognizes, pro rata, the currency gain or loss frozen at the change of regime; functional currency instalments and balances are converted on their due dates; losses and credits carried back across regimes are converted at the last day of the earlier regime; on a wind-up or amalgamation the subsidiary or predecessor reports in the parent's or new corporation's currency, and predecessors with the same functional currency pass it on; the Minister may direct the currency for related transfers meant to change it; and a fluctuation between related parties' currencies that would reduce income is ignored.
+
+**Lean:** [`Canteen.ITA.CurrencyTransitions.paymentResult`](../../Canteen/ITA/S261/CurrencyTransitions.lean#L46), [`Canteen.ITA.CurrencyTransitions.reversionaryA`](../../Canteen/ITA/S261/CurrencyTransitions.lean#L50), [`Canteen.ITA.CurrencyTransitions.paymentResults`](../../Canteen/ITA/S261/CurrencyTransitions.lean#L54), [`Canteen.ITA.CurrencyTransitions.parkedPayment`](../../Canteen/ITA/S261/CurrencyTransitions.lean#L58), [`Canteen.ITA.CurrencyTransitions.instalmentsCad`](../../Canteen/ITA/S261/CurrencyTransitions.lean#L64), [`Canteen.ITA.CurrencyTransitions.balanceCad`](../../Canteen/ITA/S261/CurrencyTransitions.lean#L67), [`Canteen.ITA.CurrencyTransitions.deemedTaxPayable`](../../Canteen/ITA/S261/CurrencyTransitions.lean#L72), [`Canteen.ITA.CurrencyTransitions.convertBack`](../../Canteen/ITA/S261/CurrencyTransitions.lean#L82), [`Canteen.ITA.CurrencyTransitions.carriedBack`](../../Canteen/ITA/S261/CurrencyTransitions.lean#L85), [`Canteen.ITA.CurrencyTransitions.Combination.reportingAfter`](../../Canteen/ITA/S261/CurrencyTransitions.lean#L102), [`Canteen.ITA.CurrencyTransitions.Combination.deemedRevocation`](../../Canteen/ITA/S261/CurrencyTransitions.lean#L105), [`Canteen.ITA.CurrencyTransitions.Combination.instantReversion`](../../Canteen/ITA/S261/CurrencyTransitions.lean#L108), [`Canteen.ITA.CurrencyTransitions.amalgamatedCurrency`](../../Canteen/ITA/S261/CurrencyTransitions.lean#L111), [`Canteen.ITA.CurrencyTransitions.ministerMayDirect`](../../Canteen/ITA/S261/CurrencyTransitions.lean#L119), [`Canteen.ITA.CurrencyTransitions.specifiedResult`](../../Canteen/ITA/S261/CurrencyTransitions.lean#L123), [`Canteen.ITA.CurrencyTransitions.membersParty`](../../Canteen/ITA/S261/CurrencyTransitions.lean#L128), [`Canteen.ITA.CurrencyTransitions.full_repayment`](../../Canteen/ITA/S261/CurrencyTransitions.lean#L131), [`Canteen.ITA.CurrencyTransitions.same_regime`](../../Canteen/ITA/S261/CurrencyTransitions.lean#L136), [`Canteen.ITA.CurrencyTransitions.fluctuation_never_hurts`](../../Canteen/ITA/S261/CurrencyTransitions.lean#L139), [`Canteen.ITA.CurrencyTransitions.windup_adopts`](../../Canteen/ITA/S261/CurrencyTransitions.lean#L144), [`Canteen.ITA.CurrencyTransitions.explain`](../../Canteen/ITA/S261/CurrencyTransitions.lean#L146)
 
 ### R70. A corporation's year, to taxable income and tax
 

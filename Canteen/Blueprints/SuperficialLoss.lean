@@ -375,6 +375,7 @@ import Canteen.ITA.S138_1.SegregatedFunds
 import Canteen.ITA.S20_2.ForeignBankInterest
 import Canteen.ITA.S181_3.FinancialInstitutionCapital
 import Canteen.ITA.S143.Congregations
+import Canteen.ITA.S261.CurrencyTransitions
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5496,6 +5497,26 @@ def blueprint : Blueprint where
             ``Congregations.memberGift, ``Congregations.no_congregation, ``Congregations.salaries_ignored,
             ``Congregations.two_designated, ``Congregations.gift_le, ``Congregations.explain],
           uses := ["R91", "R372", "R375"] },
+        { id := "R377", kind := .law, title := "Functional currency: pre-transition debts, instalments, carrybacks, wind-ups and amalgamations, and related-party rules", citation := "ITA 261(10) to (22)"
+          statement := "Each payment of a pre-transition or pre-reversion debt recognizes, pro rata, the currency gain or loss " ++
+            "frozen at the change of regime; functional currency instalments and balances are converted on their due " ++
+            "dates; losses and credits carried back across regimes are converted at the last day of the earlier " ++
+            "regime; on a wind-up or amalgamation the subsidiary or predecessor reports in the parent's or new " ++
+            "corporation's currency, and predecessors with the same functional currency pass it on; the Minister may " ++
+            "direct the currency for related transfers meant to change it; and a fluctuation between related parties' " ++
+            "currencies that would reduce income is ignored."
+          lean := [``CurrencyTransitions.paymentResult, ``CurrencyTransitions.reversionaryA,
+            ``CurrencyTransitions.paymentResults, ``CurrencyTransitions.parkedPayment,
+            ``CurrencyTransitions.instalmentsCad, ``CurrencyTransitions.balanceCad,
+            ``CurrencyTransitions.deemedTaxPayable, ``CurrencyTransitions.convertBack,
+            ``CurrencyTransitions.carriedBack, ``CurrencyTransitions.Combination.reportingAfter,
+            ``CurrencyTransitions.Combination.deemedRevocation,
+            ``CurrencyTransitions.Combination.instantReversion, ``CurrencyTransitions.amalgamatedCurrency,
+            ``CurrencyTransitions.ministerMayDirect, ``CurrencyTransitions.specifiedResult,
+            ``CurrencyTransitions.membersParty, ``CurrencyTransitions.full_repayment,
+            ``CurrencyTransitions.same_regime, ``CurrencyTransitions.fluctuation_never_hurts,
+            ``CurrencyTransitions.windup_adopts, ``CurrencyTransitions.explain],
+          uses := ["R223", "R376"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
