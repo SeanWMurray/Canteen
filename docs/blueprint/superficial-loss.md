@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 427 statements:** 408 proven, 16 encoded, 3 not formalized.
+**Status of the 428 statements:** 409 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -427,16 +427,17 @@ graph TD
   n414["R385 · Annual accrual on non-exempt life insurance policies and annuities"]:::proven
   n415["R386 · Refunds: overpayments, repayments pending objection, set-off, refund interest and carrybacks"]:::proven
   n416["R387 · Books and records, audits, requirements, foreign-based information and compliance orders"]:::proven
-  n417["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n418["R87 · The student loan interest credit"]:::proven
-  n419["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n420["R35 · An individual's year, to taxable income and tax"]:::proven
-  n421["R48 · The minimum tax"]:::proven
-  n422["R11 · The principal residence exemption"]:::proven
-  n423["R2 · Cost of the substituted property"]:::proven
-  n424["N1 · Inputs decided by other provisions"]:::notFormalized
-  n425["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n426["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n417["R388 · Collection: the limitation period, garnishment and the super-priority for withholdings"]:::proven
+  n418["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n419["R87 · The student loan interest credit"]:::proven
+  n420["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n421["R35 · An individual's year, to taxable income and tax"]:::proven
+  n422["R48 · The minimum tax"]:::proven
+  n423["R11 · The principal residence exemption"]:::proven
+  n424["R2 · Cost of the substituted property"]:::proven
+  n425["N1 · Inputs decided by other provisions"]:::notFormalized
+  n426["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n427["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1039,59 +1040,62 @@ graph TD
   n414 --> n415
   n407 --> n416
   n415 --> n416
-  n44 --> n417
-  n45 --> n417
-  n57 --> n417
-  n60 --> n417
-  n77 --> n417
-  n78 --> n417
-  n80 --> n417
-  n101 --> n417
-  n102 --> n417
-  n103 --> n417
-  n44 --> n420
-  n45 --> n420
-  n53 --> n420
-  n55 --> n420
-  n56 --> n420
-  n58 --> n420
-  n73 --> n420
-  n74 --> n420
-  n75 --> n420
-  n76 --> n420
-  n81 --> n420
-  n82 --> n420
-  n83 --> n420
-  n84 --> n420
-  n85 --> n420
-  n87 --> n420
-  n88 --> n420
-  n89 --> n420
-  n90 --> n420
-  n91 --> n420
-  n92 --> n420
-  n93 --> n420
-  n94 --> n420
-  n97 --> n420
-  n100 --> n420
-  n418 --> n420
-  n419 --> n420
+  n407 --> n417
+  n408 --> n417
+  n415 --> n417
+  n44 --> n418
+  n45 --> n418
+  n57 --> n418
+  n60 --> n418
+  n77 --> n418
+  n78 --> n418
+  n80 --> n418
+  n101 --> n418
+  n102 --> n418
+  n103 --> n418
+  n44 --> n421
+  n45 --> n421
+  n53 --> n421
+  n55 --> n421
+  n56 --> n421
+  n58 --> n421
+  n73 --> n421
+  n74 --> n421
+  n75 --> n421
+  n76 --> n421
+  n81 --> n421
+  n82 --> n421
+  n83 --> n421
+  n84 --> n421
+  n85 --> n421
+  n87 --> n421
+  n88 --> n421
+  n89 --> n421
+  n90 --> n421
+  n91 --> n421
+  n92 --> n421
+  n93 --> n421
+  n94 --> n421
+  n97 --> n421
+  n100 --> n421
+  n419 --> n421
   n420 --> n421
-  n44 --> n422
-  n50 --> n422
-  n11 --> n423
-  n1 --> n424
-  n5 --> n424
-  n6 --> n424
-  n8 --> n424
-  n37 --> n424
-  n423 --> n424
-  n38 --> n424
-  n30 --> n425
-  n32 --> n426
-  n34 --> n426
-  n39 --> n426
-  n42 --> n426
+  n421 --> n422
+  n44 --> n423
+  n50 --> n423
+  n11 --> n424
+  n1 --> n425
+  n5 --> n425
+  n6 --> n425
+  n8 --> n425
+  n37 --> n425
+  n424 --> n425
+  n38 --> n425
+  n30 --> n426
+  n32 --> n427
+  n34 --> n427
+  n39 --> n427
+  n42 --> n427
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1525,16 +1529,17 @@ graph TD
   n414["R385"]:::proven
   n415["R386"]:::proven
   n416["R387"]:::proven
-  n417["R70"]:::proven
-  n418["R87"]:::proven
-  n419["R94"]:::proven
-  n420["R35"]:::proven
-  n421["R48"]:::proven
-  n422["R11"]:::proven
-  n423["R2"]:::proven
-  n424["N1"]:::notFormalized
-  n425["N2"]:::notFormalized
-  n426["N4"]:::notFormalized
+  n417["R388"]:::proven
+  n418["R70"]:::proven
+  n419["R87"]:::proven
+  n420["R94"]:::proven
+  n421["R35"]:::proven
+  n422["R48"]:::proven
+  n423["R11"]:::proven
+  n424["R2"]:::proven
+  n425["N1"]:::notFormalized
+  n426["N2"]:::notFormalized
+  n427["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2218,68 +2223,71 @@ graph TD
   n414 -.-> n415
   n407 --> n416
   n415 -.-> n416
-  n44 --> n417
-  n57 --> n417
-  n45 --> n417
-  n101 --> n417
-  n102 --> n417
-  n103 --> n417
-  n78 --> n417
-  n77 --> n417
-  n80 --> n417
-  n60 -.-> n417
-  n93 --> n420
-  n55 --> n420
-  n94 --> n420
-  n81 --> n420
-  n91 --> n420
-  n84 --> n420
-  n58 --> n420
-  n87 --> n420
-  n97 --> n420
-  n419 --> n420
-  n44 --> n420
-  n73 --> n420
-  n56 --> n420
-  n100 --> n420
-  n92 --> n420
-  n85 --> n420
-  n53 --> n420
-  n45 --> n420
-  n89 --> n420
-  n90 --> n420
-  n418 --> n420
-  n82 --> n420
-  n74 --> n420
-  n83 --> n420
-  n76 --> n420
-  n75 --> n420
-  n88 -.-> n420
+  n407 --> n417
+  n408 -.-> n417
+  n415 -.-> n417
+  n44 --> n418
+  n57 --> n418
+  n45 --> n418
+  n101 --> n418
+  n102 --> n418
+  n103 --> n418
+  n78 --> n418
+  n77 --> n418
+  n80 --> n418
+  n60 -.-> n418
+  n93 --> n421
   n55 --> n421
-  n420 --> n421
+  n94 --> n421
   n81 --> n421
   n91 --> n421
   n84 --> n421
   n58 --> n421
   n87 --> n421
+  n97 --> n421
+  n420 --> n421
+  n44 --> n421
   n73 --> n421
-  n45 --> n421
+  n56 --> n421
   n100 --> n421
-  n44 -.-> n422
-  n50 -.-> n422
-  n11 -.-> n423
-  n1 -.-> n424
-  n5 -.-> n424
-  n6 -.-> n424
-  n8 -.-> n424
-  n37 -.-> n424
-  n423 -.-> n424
-  n38 -.-> n424
-  n30 -.-> n425
-  n32 -.-> n426
-  n34 -.-> n426
-  n39 -.-> n426
-  n42 -.-> n426
+  n92 --> n421
+  n85 --> n421
+  n53 --> n421
+  n45 --> n421
+  n89 --> n421
+  n90 --> n421
+  n419 --> n421
+  n82 --> n421
+  n74 --> n421
+  n83 --> n421
+  n76 --> n421
+  n75 --> n421
+  n88 -.-> n421
+  n55 --> n422
+  n421 --> n422
+  n81 --> n422
+  n91 --> n422
+  n84 --> n422
+  n58 --> n422
+  n87 --> n422
+  n73 --> n422
+  n45 --> n422
+  n100 --> n422
+  n44 -.-> n423
+  n50 -.-> n423
+  n11 -.-> n424
+  n1 -.-> n425
+  n5 -.-> n425
+  n6 -.-> n425
+  n8 -.-> n425
+  n37 -.-> n425
+  n424 -.-> n425
+  n38 -.-> n425
+  n30 -.-> n426
+  n32 -.-> n427
+  n34 -.-> n427
+  n39 -.-> n427
+  n42 -.-> n427
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5634,6 +5642,14 @@ A corporation's overpayment is its Parts I, I.3, VI and VI.1 payments less what 
 Businesses keep books and records in Canada for six years after the last year they relate to (or the prescribed period, six years after a late return, through disputes and as demanded, unless the Minister permits disposal); auditors enter dwellings only with consent or a warrant; requirements about unnamed persons need judicial authorization; foreign-based information may be required on at least 90 days' notice, with review suspending the notice and reassessment periods and non-compliance barring the evidence; and compliance orders issue after five clear days.
 
 **Lean:** [`Canteen.ITA.BooksAndRecords.mustKeep`](../../Canteen/ITA/S230/BooksAndRecords.lean#L51), [`Canteen.ITA.BooksAndRecords.placeOk`](../../Canteen/ITA/S230/BooksAndRecords.lean#L54), [`Canteen.ITA.BooksAndRecords.Retention.until`](../../Canteen/ITA/S230/BooksAndRecords.lean#L72), [`Canteen.ITA.BooksAndRecords.Retention.mayDispose`](../../Canteen/ITA/S230/BooksAndRecords.lean#L82), [`Canteen.ITA.BooksAndRecords.readableRequired`](../../Canteen/ITA/S230/BooksAndRecords.lean#L85), [`Canteen.ITA.BooksAndRecords.mayEnter`](../../Canteen/ITA/S230/BooksAndRecords.lean#L90), [`Canteen.ITA.BooksAndRecords.warrantAvailable`](../../Canteen/ITA/S230/BooksAndRecords.lean#L93), [`Canteen.ITA.BooksAndRecords.Service.valid`](../../Canteen/ITA/S230/BooksAndRecords.lean#L100), [`Canteen.ITA.BooksAndRecords.requirementValid`](../../Canteen/ITA/S230/BooksAndRecords.lean#L104), [`Canteen.ITA.BooksAndRecords.authorizationAvailable`](../../Canteen/ITA/S230/BooksAndRecords.lean#L108), [`Canteen.ITA.BooksAndRecords.subject`](../../Canteen/ITA/S230/BooksAndRecords.lean#L112), [`Canteen.ITA.BooksAndRecords.noticeValid`](../../Canteen/ITA/S230/BooksAndRecords.lean#L115), [`Canteen.ITA.BooksAndRecords.reviewTimely`](../../Canteen/ITA/S230/BooksAndRecords.lean#L119), [`Canteen.ITA.BooksAndRecords.unreasonable`](../../Canteen/ITA/S230/BooksAndRecords.lean#L130), [`Canteen.ITA.BooksAndRecords.reviewDays`](../../Canteen/ITA/S230/BooksAndRecords.lean#L136), [`Canteen.ITA.BooksAndRecords.extended`](../../Canteen/ITA/S230/BooksAndRecords.lean#L139), [`Canteen.ITA.BooksAndRecords.evidenceBarred`](../../Canteen/ITA/S230/BooksAndRecords.lean#L141), [`Canteen.ITA.BooksAndRecords.complianceOrder`](../../Canteen/ITA/S230/BooksAndRecords.lean#L147), [`Canteen.ITA.BooksAndRecords.hearingTimely`](../../Canteen/ITA/S230/BooksAndRecords.lean#L150), [`Canteen.ITA.BooksAndRecords.stayed`](../../Canteen/ITA/S230/BooksAndRecords.lean#L153), [`Canteen.ITA.BooksAndRecords.dispose_with_permission`](../../Canteen/ITA/S230/BooksAndRecords.lean#L156), [`Canteen.ITA.BooksAndRecords.no_order_if_privileged`](../../Canteen/ITA/S230/BooksAndRecords.lean#L159), [`Canteen.ITA.BooksAndRecords.related_nonresident_reasonable`](../../Canteen/ITA/S230/BooksAndRecords.lean#L162), [`Canteen.ITA.BooksAndRecords.setAside_not_barred`](../../Canteen/ITA/S230/BooksAndRecords.lean#L164), [`Canteen.ITA.BooksAndRecords.explain`](../../Canteen/ITA/S230/BooksAndRecords.lean#L167)
+
+### R388. Collection: the limitation period, garnishment and the super-priority for withholdings
+
+**Status:** proven · **Citation:** ITA 222, 224 · **Uses:** R378, R379, R386
+
+No action to collect a tax debt may begin after its limitation period, which begins 90 days after the last notice and runs 10 years, restarting on written acknowledgements, payments, actions and derivative assessments and extended by stays, security and non-residence; the Minister may garnish amounts payable within a year, advances within 90 days and periodic payments; withholding debts take money ahead of secured creditors; and a person ignoring a requirement owes the amount required.
+
+**Lean:** [`Canteen.ITA.Collections.start`](../../Canteen/ITA/S222/Collections.lean#L42), [`Canteen.ITA.Collections.Restart.restarts`](../../Canteen/ITA/S222/Collections.lean#L59), [`Canteen.ITA.Collections.periodEnd`](../../Canteen/ITA/S222/Collections.lean#L63), [`Canteen.ITA.Collections.mayCommence`](../../Canteen/ITA/S222/Collections.lean#L70), [`Canteen.ITA.Collections.garnishable`](../../Canteen/ITA/S222/Collections.lean#L76), [`Canteen.ITA.Collections.advanceGarnishable`](../../Canteen/ITA/S222/Collections.lean#L87), [`Canteen.ITA.Collections.periodic`](../../Canteen/ITA/S222/Collections.lean#L93), [`Canteen.ITA.Collections.superPriority`](../../Canteen/ITA/S222/Collections.lean#L102), [`Canteen.ITA.Collections.failureLiability`](../../Canteen/ITA/S222/Collections.lean#L109), [`Canteen.ITA.Collections.remainingOwed`](../../Canteen/ITA/S222/Collections.lean#L113), [`Canteen.ITA.Collections.validService`](../../Canteen/ITA/S222/Collections.lean#L116), [`Canteen.ITA.Collections.oral_no_restart`](../../Canteen/ITA/S222/Collections.lean#L119), [`Canteen.ITA.Collections.superPriority_le`](../../Canteen/ITA/S222/Collections.lean#L122), [`Canteen.ITA.Collections.failure_le`](../../Canteen/ITA/S222/Collections.lean#L127), [`Canteen.ITA.Collections.explain`](../../Canteen/ITA/S222/Collections.lean#L132)
 
 ### R70. A corporation's year, to taxable income and tax
 

@@ -401,8 +401,9 @@ flowchart BT
   v392["12.2 accrual"]:::prov
   v393["164 refunds"]:::prov
   v394["230 records"]:::prov
-  v395["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v396["50(2) bad personal-use debts"]:::prov
+  v395["222 collection"]:::prov
+  v396["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v397["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -546,13 +547,14 @@ flowchart BT
   v385 --> v392
   v385 --> v393
   v385 --> v394
-  v19 --> v395
-  v20 --> v395
-  v32 --> v395
-  v80 --> v395
-  v71 --> v395
-  v81 --> v395
-  v73 --> v395
-  v35 --> v395
+  v385 --> v395
+  v19 --> v396
+  v20 --> v396
+  v32 --> v396
+  v80 --> v396
+  v71 --> v396
+  v81 --> v396
+  v73 --> v396
+  v35 --> v396
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

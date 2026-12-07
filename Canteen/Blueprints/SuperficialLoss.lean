@@ -386,6 +386,7 @@ import Canteen.ITA.S148.LifeInsurancePolicies
 import Canteen.ITA.S12_2.PolicyAccrual
 import Canteen.ITA.S164.Refunds
 import Canteen.ITA.S230.BooksAndRecords
+import Canteen.ITA.S222.Collections
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5680,6 +5681,18 @@ def blueprint : Blueprint where
             ``BooksAndRecords.related_nonresident_reasonable, ``BooksAndRecords.setAside_not_barred,
             ``BooksAndRecords.explain],
           uses := ["R378", "R386"] },
+        { id := "R388", kind := .law, title := "Collection: the limitation period, garnishment and the super-priority for withholdings", citation := "ITA 222, 224"
+          statement := "No action to collect a tax debt may begin after its limitation period, which begins 90 days after the " ++
+            "last notice and runs 10 years, restarting on written acknowledgements, payments, actions and derivative " ++
+            "assessments and extended by stays, security and non-residence; the Minister may garnish amounts payable " ++
+            "within a year, advances within 90 days and periodic payments; withholding debts take money ahead of " ++
+            "secured creditors; and a person ignoring a requirement owes the amount required."
+          lean := [``Collections.start, ``Collections.Restart.restarts, ``Collections.periodEnd,
+            ``Collections.mayCommence, ``Collections.garnishable, ``Collections.advanceGarnishable,
+            ``Collections.periodic, ``Collections.superPriority, ``Collections.failureLiability,
+            ``Collections.remainingOwed, ``Collections.validService, ``Collections.oral_no_restart,
+            ``Collections.superPriority_le, ``Collections.failure_le, ``Collections.explain],
+          uses := ["R378", "R379", "R386"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
