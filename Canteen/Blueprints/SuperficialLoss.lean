@@ -368,6 +368,7 @@ import Canteen.ITA.S163.FalseStatements
 import Canteen.ITA.S162.InformationReturnPenalties
 import Canteen.ITA.S49.Options
 import Canteen.ITA.S233_8.CountryByCountry
+import Canteen.ITA.S144.ProfitSharing
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5368,6 +5369,25 @@ def blueprint : Blueprint where
             ``CountryByCountry.excluded_not_mne, ``CountryByCountry.domestic_not_mne,
             ``CountryByCountry.parent_files, ``CountryByCountry.due_no_notice, ``CountryByCountry.explain],
           uses := ["R247", "R368"] },
+        { id := "R370", kind := .law, title := "Employees profit sharing plans: the plan, the employer's deduction, allocations, receipts, distributions and leaving", citation := "ITA 144"
+          statement := "An arrangement requiring profit-based payments to a trustee who allocates all contributions, income, " ++
+            "gains and losses each year is an employees profit sharing plan, whose trust pays no tax; the employer " ++
+            "deducts payments made in the year or within 120 days after; employees include allocations other than " ++
+            "their own payments, capital gains (which are theirs) and Canadian dividends (which may be allocated as " ++
+            "deemed taxable dividends), with designated foreign income and tax; receipts are taxed only beyond what " ++
+            "is shown to come from amounts already taxed or exempt; property distributed passes at the trust's cost " ++
+            "amount, apportioned; and an employee who leaves deducts the contingent allocations taxed but never " ++
+            "received."
+          lean := [``ProfitSharing.Plan.qualifies, ``ProfitSharing.trustTax,
+            ``ProfitSharing.yearEndsOnRegistration, ``ProfitSharing.employerDeduction,
+            ``ProfitSharing.Allocation.included, ``ProfitSharing.Allocation.gainsAndLosses,
+            ``ProfitSharing.Allocation.deemedDividend, ``ProfitSharing.validFor8,
+            ``ProfitSharing.foreignTaxShare, ``ProfitSharing.electedProceeds, ``ProfitSharing.Shown.total,
+            ``ProfitSharing.receiptIncluded, ``ProfitSharing.distributedCosts, ``ProfitSharing.trustProceeds,
+            ``ProfitSharing.ceasingDeduction, ``ProfitSharing.nonQualifying_taxed, ``ProfitSharing.deemed_le,
+            ``ProfitSharing.receipt_le, ``ProfitSharing.ceasing_le, ``ProfitSharing.distributed_length,
+            ``ProfitSharing.late_payment, ``ProfitSharing.explain],
+          uses := ["R91", "R272", "R369"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
