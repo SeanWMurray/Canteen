@@ -364,8 +364,9 @@ flowchart BT
   v355["115.2 investment services"]:::prov
   v356["19 foreign advertising"]:::prov
   v357["80.1 expropriation assets"]:::prov
-  v358["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v359["50(2) bad personal-use debts"]:::prov
+  v358["76 payment in kind"]:::prov
+  v359["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v360["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -503,13 +504,13 @@ flowchart BT
   v26 --> v346
   v256 --> v348
   v180 --> v350
-  v19 --> v358
-  v20 --> v358
-  v32 --> v358
-  v80 --> v358
-  v71 --> v358
-  v81 --> v358
-  v73 --> v358
-  v35 --> v358
+  v19 --> v359
+  v20 --> v359
+  v32 --> v359
+  v80 --> v359
+  v71 --> v359
+  v81 --> v359
+  v73 --> v359
+  v35 --> v359
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

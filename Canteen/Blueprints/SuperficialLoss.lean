@@ -349,6 +349,7 @@ import Canteen.ITA.S79.SurrenderDefinitions
 import Canteen.ITA.S115_2.InvestmentServices
 import Canteen.ITA.S19.Advertising
 import Canteen.ITA.S80_1.ExpropriationAssets
+import Canteen.ITA.S76.PaymentInKind
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5041,6 +5042,19 @@ def blueprint : Blueprint where
             ``ExpropriationAssets.addition_le_tax, ``ExpropriationAssets.deduction_le,
             ``ExpropriationAssets.cost_le, ``ExpropriationAssets.explain],
           uses := ["R173", "R221", "R349"] },
+        { id := "R351", kind := .law, title := "Securities taken for an income debt, grain tickets, and debts moved into or out of a Canadian business", citation := "ITA 76, 76.1"
+          statement := "A security or evidence of indebtedness taken in satisfaction of a payable debt that would be income is " ++
+            "income at its value when received (or when the debt becomes payable, if received earlier and not payable " ++
+            "before then); a cash purchase ticket for Canadian grain delivered to an elevator and payable without " ++
+            "interest after the year-end is income in the next year; and a non-resident's foreign-currency debt " ++
+            "leaving its Canadian business is deemed settled at its principal then, one entering it being measured " ++
+            "from its Canadian dollar amount then."
+          lean := [``PaymentInKind.included, ``PaymentInKind.receivedOn, ``PaymentInKind.Grain.listed,
+            ``PaymentInKind.Ticket.deferred, ``PaymentInKind.Ticket.yearIncluded, ``PaymentInKind.fx,
+            ``PaymentInKind.Debt.leave, ``PaymentInKind.Debt.enter, ``PaymentInKind.Debt.repay,
+            ``PaymentInKind.fx_one_sided, ``PaymentInKind.enter_measured, ``PaymentInKind.ticket_next,
+            ``PaymentInKind.explain],
+          uses := ["R167", "R225", "R350"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

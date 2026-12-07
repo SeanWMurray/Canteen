@@ -336,6 +336,7 @@ import Canteen.ITA.S79.SurrenderDefinitions
 import Canteen.ITA.S115_2.InvestmentServices
 import Canteen.ITA.S19.Advertising
 import Canteen.ITA.S80_1.ExpropriationAssets
+import Canteen.ITA.S76.PaymentInKind
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -787,6 +788,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S115_2.InvestmentServices, "115.2 investment services"),
    (`Canteen.ITA.S19.Advertising, "19 foreign advertising"),
    (`Canteen.ITA.S80_1.ExpropriationAssets, "80.1 expropriation assets"),
+   (`Canteen.ITA.S76.PaymentInKind, "76 payment in kind"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
