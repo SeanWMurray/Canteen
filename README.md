@@ -494,6 +494,7 @@ Canteen/
     S40/NegativeCostRules.lean    40: negative cost rules
     S52/CostRules.lean            52, 69(14): cost rules
     S127/CreditOrdering.lean      126(2.3), 127(6), (23): credit ordering
+    S258/ForeignPreferredDividends.lean258: foreign preferred dividends as interest
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

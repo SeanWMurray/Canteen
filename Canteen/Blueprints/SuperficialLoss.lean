@@ -427,6 +427,7 @@ import Canteen.ITA.S39.CapitalLossRules
 import Canteen.ITA.S40.NegativeCostRules
 import Canteen.ITA.S52.CostRules
 import Canteen.ITA.S127.CreditOrdering
+import Canteen.ITA.S258.ForeignPreferredDividends
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6279,6 +6280,17 @@ def blueprint : Blueprint where
             ``CreditOrdering.itcAfter, ``CreditOrdering.filingDueMonths, ``CreditOrdering.keep_le,
             ``CreditOrdering.current_first, ``CreditOrdering.applyUnused_length, ``CreditOrdering.explain],
           uses := ["R174", "R205", "R227", "R245", "R427"] },
+        { id := "R429", kind := .law, title := "Dividends on term preferred and guaranteed shares of non-residents treated as interest, and pre-1978 income bonds", citation := "ITA 258(2) to (6)"
+          statement := "Interest on income bonds and dividends on shares grandfathered from the term preferred rules before " ++
+            "November 17, 1978 are term preferred dividends for 112(2.1); and a non-resident corporation's dividend " ++
+            "on a financial institution's term preferred share, a grandfathered share, or a guaranteed share held " ++
+            "without a substantial interest, that 112(2.2) or (2.4) would deny, is interest rather than a dividend, " ++
+            "except its return-of-capital part."
+          lean := [``ForeignPreferredDividends.termPreferredDividend, ``ForeignPreferredDividends.Route,
+            ``ForeignPreferredDividends.Dividend.interest, ``ForeignPreferredDividends.Dividend.dividend,
+            ``ForeignPreferredDividends.interest_le, ``ForeignPreferredDividends.substantial_out,
+            ``ForeignPreferredDividends.explain],
+          uses := ["R142", "R174", "R419", "R428"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

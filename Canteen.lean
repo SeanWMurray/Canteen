@@ -456,6 +456,7 @@ import Canteen.ITA.S39.CapitalLossRules
 import Canteen.ITA.S40.NegativeCostRules
 import Canteen.ITA.S52.CostRules
 import Canteen.ITA.S127.CreditOrdering
+import Canteen.ITA.S258.ForeignPreferredDividends
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -957,3 +958,4 @@ import Canteen.Tests.CapitalLossRules
 import Canteen.Tests.NegativeCostRules
 import Canteen.Tests.CostRules
 import Canteen.Tests.CreditOrdering
+import Canteen.Tests.ForeignPreferredDividends

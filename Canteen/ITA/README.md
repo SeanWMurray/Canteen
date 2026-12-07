@@ -425,6 +425,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S40/NegativeCostRules.lean`: 40(3.111) to (3.2), (12): negative cost rules
 - `S52/CostRules.lean`: 52(1), (2), (7), (8), 69(14): cost rules
 - `S127/CreditOrdering.lean`: 126(2.3), 127(6), (23): credit ordering
+- `S258/ForeignPreferredDividends.lean`: 258(2) to (6): foreign preferred dividends as interest
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
