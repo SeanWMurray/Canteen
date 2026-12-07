@@ -396,8 +396,9 @@ flowchart BT
   v387["16 blended payments"]:::prov
   v388["59 resource disposals"]:::prov
   v389["132 MFTs"]:::prov
-  v390["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v391["50(2) bad personal-use debts"]:::prov
+  v390["220 relief"]:::prov
+  v391["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v392["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -537,13 +538,14 @@ flowchart BT
   v180 --> v350
   v230 --> v384
   v385 --> v386
-  v19 --> v390
-  v20 --> v390
-  v32 --> v390
-  v80 --> v390
-  v71 --> v390
-  v81 --> v390
-  v73 --> v390
-  v35 --> v390
+  v386 --> v390
+  v19 --> v391
+  v20 --> v391
+  v32 --> v391
+  v80 --> v391
+  v71 --> v391
+  v81 --> v391
+  v73 --> v391
+  v35 --> v391
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

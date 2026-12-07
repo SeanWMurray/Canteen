@@ -381,6 +381,7 @@ import Canteen.ITA.S165.Objections
 import Canteen.ITA.S16.BlendedPayments
 import Canteen.ITA.S59.ResourceDisposals
 import Canteen.ITA.S132.MutualFundTrusts
+import Canteen.ITA.S220.TaxpayerRelief
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5592,6 +5593,20 @@ def blueprint : Blueprint where
             ``MutualFundTrusts.refund_le, ``MutualFundTrusts.addition_le, ``MutualFundTrusts.resident_fund,
             ``MutualFundTrusts.nonDeductible_le, ``MutualFundTrusts.explain],
           uses := ["R254", "R91", "R381"] },
+        { id := "R383", kind := .law, title := "The Minister's discretions: waiving forms, cancelling penalties and interest, late elections, security and assigned refunds", citation := "ITA 220(2.1) to (4.2), (6), (7)"
+          statement := "The Minister may waive prescribed forms (but not late SR&ED or credit forms); within ten calendar years " ++
+            "after a year, cancel its penalties and interest, and extend, amend or revoke elections under prescribed " ++
+            "provisions, deemed made on time, with every earlier-beginning year reassessed and a penalty of $100 a " ++
+            "complete month late up to $8,000; must accept adequate security for amounts in controversy (beyond what " ++
+            "a large corporation may have collected) and surrender any excess; and corporations may assign refunds " ++
+            "without binding the Crown."
+          lean := [``TaxpayerRelief.mayWaiveForm, ``TaxpayerRelief.reliefDeadline,
+            ``TaxpayerRelief.afterRelief, ``TaxpayerRelief.lateElectionAvailable,
+            ``TaxpayerRelief.completeMonths, ``TaxpayerRelief.lateElectionPenalty,
+            ``TaxpayerRelief.yearsReassessed, ``TaxpayerRelief.securityRequired, ``TaxpayerRelief.surrendered,
+            ``TaxpayerRelief.crownBound, ``TaxpayerRelief.penalty_le, ``TaxpayerRelief.relief_le,
+            ``TaxpayerRelief.security_le, ``TaxpayerRelief.explain],
+          uses := ["R379", "R382"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
