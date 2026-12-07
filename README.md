@@ -486,6 +486,7 @@ Canteen/
     S87/ForeignMergerRules.lean   87: foreign merger rules
     S112/FinancialInstitutionShares.lean112: financial institution shares
     S84_1/SurplusStrippingRules.lean84, 84.1: surplus stripping rules
+    S186/PartIVRules.lean         186: Part IV rules
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not
