@@ -428,8 +428,9 @@ flowchart BT
   v419["150.1 electronic filing"]:::prov
   v420["248 interpretation"]:::prov
   v421["251.2 trust LRE"]:::prov
-  v422["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v423["50(2) bad personal-use debts"]:::prov
+  v422["256 control exceptions"]:::prov
+  v423["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v424["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -584,13 +585,13 @@ flowchart BT
   v385 --> v415
   v385 --> v416
   v385 --> v417
-  v19 --> v422
-  v20 --> v422
-  v32 --> v422
-  v80 --> v422
-  v71 --> v422
-  v81 --> v422
-  v73 --> v422
-  v35 --> v422
+  v19 --> v423
+  v20 --> v423
+  v32 --> v423
+  v80 --> v423
+  v71 --> v423
+  v81 --> v423
+  v73 --> v423
+  v35 --> v423
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

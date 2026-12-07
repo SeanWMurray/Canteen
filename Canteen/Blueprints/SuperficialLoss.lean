@@ -413,6 +413,7 @@ import Canteen.ITA.S160_4.RefundsAndTransfers
 import Canteen.ITA.S150_1.ElectronicFiling
 import Canteen.ITA.S248.InterpretationRules
 import Canteen.ITA.S251_2.TrustLossRestriction
+import Canteen.ITA.S256.ControlExceptions
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6075,6 +6076,20 @@ def blueprint : Blueprint where
             ``TrustLossRestriction.grandfathered_none, ``TrustLossRestriction.no_change,
             ``TrustLossRestriction.fixed_without_discretion, ``TrustLossRestriction.explain],
           uses := ["R3", "R20", "R413"] },
+        { id := "R415", kind := .law, title := "Control and association: specified shares, safeguarding arrangements, executors and trustees, control in fact, simultaneous control, and corporations without share capital", citation := "ITA 256(1.6), (3) to (5), (5.11), (6) to (6.2), (8.1)"
+          statement := "Specified-class and term preferred shares are ignored (and are liabilities) for the 256(1.2) tests; " ++
+            "control held only to safeguard a debt or shares under an enforceable agreement returning it to arm's " ++
+            "length persons is not control or association; common executors of unrelated estates and corporate " ++
+            "trustees do not associate; control in fact weighs every factor; whoever controls a parent (or each group " ++
+            "member) also controls the subsidiary; and members of a non-share corporation are shareholders."
+          lean := [``ControlExceptions.counted, ``ControlExceptions.deemedLiability,
+            ``ControlExceptions.Safeguard.applies, ``ControlExceptions.controls,
+            ``ControlExceptions.associatedThroughControl, ``ControlExceptions.executorAssociated,
+            ``ControlExceptions.trusteeAssociated, ``ControlExceptions.influence,
+            ``ControlExceptions.controllers, ``ControlExceptions.groups,
+            ``ControlExceptions.participantShares, ``ControlExceptions.safeguard_not_control,
+            ``ControlExceptions.counted_le, ``ControlExceptions.trustee_rule, ``ControlExceptions.explain],
+          uses := ["R73", "R20", "R414"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
