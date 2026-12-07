@@ -391,6 +391,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S250/InternationalShipping.lean`: 250(6) to (6.05), 81(1)(c) to (c.4): international shipping residence and exemptions
 - `S156/IndividualInstalments.lean`: 155, 156, 156.1: instalments by individuals, farmers and fishers
 - `S125_4/FilmCreditRules.lean`: 125.4(1.1), (2), (4), (6), (7), 125.5(2), (4) to (6): film credit labour, shelters, revocation and doubling
+- `S222/CollectionMeasures.lean`: 223, 225, 225.2, 226: certificates, memorials, seizure, jeopardy orders and departing taxpayers
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

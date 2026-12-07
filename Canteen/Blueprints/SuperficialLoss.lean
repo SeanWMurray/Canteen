@@ -393,6 +393,7 @@ import Canteen.ITA.S7.OptionRules
 import Canteen.ITA.S250.InternationalShipping
 import Canteen.ITA.S156.IndividualInstalments
 import Canteen.ITA.S125_4.FilmCreditRules
+import Canteen.ITA.S222.CollectionMeasures
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5794,6 +5795,22 @@ def blueprint : Blueprint where
             ``FilmCreditRules.profit_based_excluded, ``FilmCreditRules.shelter_nil,
             ``FilmCreditRules.explain],
           uses := ["R199", "R393"] },
+        { id := "R395", kind := .law, title := "Collection measures: certificates and memorials, seizure and sale, jeopardy orders and departing taxpayers", citation := "ITA 223, 225, 225.2, 226"
+          statement := "Unpaid tax, CPP, EI and agreeing-province amounts may be certified as Federal Court judgments with " ++
+            "interest and costs, and memorials charge the debtor's property behind earlier perfected interests " ++
+            "(secured in bankruptcy); goods may be seized after 30 days' notice and auctioned after 10 days, the " ++
+            "surplus returned; a judge must authorize immediate collection on reasonable grounds of jeopardy, served " ++
+            "within 72 hours and reviewable within 30 days without appeal; and a departing taxpayer's taxes are " ++
+            "payable at once."
+          lean := [``CollectionMeasures.Source.certifiable, ``CollectionMeasures.judgmentAmount,
+            ``CollectionMeasures.ranksBehind, ``CollectionMeasures.memorialRecovery,
+            ``CollectionMeasures.saleAllowed, ``CollectionMeasures.seizureAllowed,
+            ``CollectionMeasures.auctionAllowed, ``CollectionMeasures.surplus, ``CollectionMeasures.seizable,
+            ``CollectionMeasures.authorized, ``CollectionMeasures.servedInTime,
+            ``CollectionMeasures.reviewTimely, ``CollectionMeasures.appealable,
+            ``CollectionMeasures.demandable, ``CollectionMeasures.surplus_le,
+            ``CollectionMeasures.recovery_le, ``CollectionMeasures.no_appeal, ``CollectionMeasures.explain],
+          uses := ["R379", "R388", "R394"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
