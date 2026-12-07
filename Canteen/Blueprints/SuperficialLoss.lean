@@ -370,6 +370,7 @@ import Canteen.ITA.S49.Options
 import Canteen.ITA.S233_8.CountryByCountry
 import Canteen.ITA.S144.ProfitSharing
 import Canteen.ITA.S233_1.RelatedNonResidents
+import Canteen.ITA.S20_01.PlanDeductions
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5406,6 +5407,22 @@ def blueprint : Blueprint where
             ``RelatedNonResidents.nonResident_not_reporting, ``RelatedNonResidents.exempt_no_return,
             ``RelatedNonResidents.elected_ge, ``RelatedNonResidents.explain],
           uses := ["R247", "R370"] },
+        { id := "R372", kind := .law, title := "A business owner's private health services plan premiums, and an employer's employee benefit plan contributions", citation := "ITA 20.01, 32.1"
+          statement := "An individual mainly earning business income deducts private health services plan premiums for their " ++
+            "family under a qualifying contract, limited, where at least half of the covered people are arm's length " ++
+            "full-time employees, to the cost of equivalent coverage for them, and otherwise to $1,500 a covered " ++
+            "adult and $750 a covered minor a year (and to that equivalent cost if there are such employees); and an " ++
+            "employer deducts what an employee benefit plan's custodian allocates to it (payments to employees and " ++
+            "heirs beyond the plan's income), up to its unrecovered contributions, and the rest once the plan's " ++
+            "obligations are met."
+          lean := [``PlanDeductions.eligibleIn, ``PlanDeductions.Insurer.qualifies,
+            ``PlanDeductions.Employee.equivalentCost, ``PlanDeductions.Period.qualifyingArmsLength,
+            ``PlanDeductions.Period.halfTest, ``PlanDeductions.leastEquivalent,
+            ``PlanDeductions.Period.formula, ``PlanDeductions.Period.limit, ``PlanDeductions.phspDeduction,
+            ``PlanDeductions.custodianAllocation, ``PlanDeductions.planIncome,
+            ``PlanDeductions.allocatedDeduction, ``PlanDeductions.terminalDeduction, ``PlanDeductions.phsp_le,
+            ``PlanDeductions.allocated_le, ``PlanDeductions.no_completion, ``PlanDeductions.explain],
+          uses := ["R353", "R371"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
