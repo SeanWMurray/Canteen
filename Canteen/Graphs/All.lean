@@ -371,6 +371,7 @@ import Canteen.ITA.S132.MutualFundTrusts
 import Canteen.ITA.S220.TaxpayerRelief
 import Canteen.ITA.S148.LifeInsurancePolicies
 import Canteen.ITA.S12_2.PolicyAccrual
+import Canteen.ITA.S164.Refunds
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -857,6 +858,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S220.TaxpayerRelief, "220 relief"),
    (`Canteen.ITA.S148.LifeInsurancePolicies, "148 life insurance"),
    (`Canteen.ITA.S12_2.PolicyAccrual, "12.2 accrual"),
+   (`Canteen.ITA.S164.Refunds, "164 refunds"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

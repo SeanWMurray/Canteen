@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 425 statements:** 406 proven, 16 encoded, 3 not formalized.
+**Status of the 426 statements:** 407 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -425,16 +425,17 @@ graph TD
   n412["R383 · The Minister's discretions: waiving forms, cancelling penalties and interest, late elections, security and assigned refunds"]:::proven
   n413["R384 · Life insurance policies: dispositions, proceeds, adjusted cost basis, non-arm's length transfers and rollovers"]:::proven
   n414["R385 · Annual accrual on non-exempt life insurance policies and annuities"]:::proven
-  n415["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n416["R87 · The student loan interest credit"]:::proven
-  n417["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n418["R35 · An individual's year, to taxable income and tax"]:::proven
-  n419["R48 · The minimum tax"]:::proven
-  n420["R11 · The principal residence exemption"]:::proven
-  n421["R2 · Cost of the substituted property"]:::proven
-  n422["N1 · Inputs decided by other provisions"]:::notFormalized
-  n423["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n424["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n415["R386 · Refunds: overpayments, repayments pending objection, set-off, refund interest and carrybacks"]:::proven
+  n416["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n417["R87 · The student loan interest credit"]:::proven
+  n418["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n419["R35 · An individual's year, to taxable income and tax"]:::proven
+  n420["R48 · The minimum tax"]:::proven
+  n421["R11 · The principal residence exemption"]:::proven
+  n422["R2 · Cost of the substituted property"]:::proven
+  n423["N1 · Inputs decided by other provisions"]:::notFormalized
+  n424["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n425["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1031,59 +1032,63 @@ graph TD
   n402 --> n413
   n412 --> n413
   n413 --> n414
-  n44 --> n415
-  n45 --> n415
-  n57 --> n415
-  n60 --> n415
-  n77 --> n415
-  n78 --> n415
-  n80 --> n415
-  n101 --> n415
-  n102 --> n415
-  n103 --> n415
-  n44 --> n418
-  n45 --> n418
-  n53 --> n418
-  n55 --> n418
-  n56 --> n418
-  n58 --> n418
-  n73 --> n418
-  n74 --> n418
-  n75 --> n418
-  n76 --> n418
-  n81 --> n418
-  n82 --> n418
-  n83 --> n418
-  n84 --> n418
-  n85 --> n418
-  n87 --> n418
-  n88 --> n418
-  n89 --> n418
-  n90 --> n418
-  n91 --> n418
-  n92 --> n418
-  n93 --> n418
-  n94 --> n418
-  n97 --> n418
-  n100 --> n418
-  n416 --> n418
-  n417 --> n418
+  n407 --> n415
+  n408 --> n415
+  n412 --> n415
+  n414 --> n415
+  n44 --> n416
+  n45 --> n416
+  n57 --> n416
+  n60 --> n416
+  n77 --> n416
+  n78 --> n416
+  n80 --> n416
+  n101 --> n416
+  n102 --> n416
+  n103 --> n416
+  n44 --> n419
+  n45 --> n419
+  n53 --> n419
+  n55 --> n419
+  n56 --> n419
+  n58 --> n419
+  n73 --> n419
+  n74 --> n419
+  n75 --> n419
+  n76 --> n419
+  n81 --> n419
+  n82 --> n419
+  n83 --> n419
+  n84 --> n419
+  n85 --> n419
+  n87 --> n419
+  n88 --> n419
+  n89 --> n419
+  n90 --> n419
+  n91 --> n419
+  n92 --> n419
+  n93 --> n419
+  n94 --> n419
+  n97 --> n419
+  n100 --> n419
+  n417 --> n419
   n418 --> n419
-  n44 --> n420
-  n50 --> n420
-  n11 --> n421
-  n1 --> n422
-  n5 --> n422
-  n6 --> n422
-  n8 --> n422
-  n37 --> n422
-  n421 --> n422
-  n38 --> n422
-  n30 --> n423
-  n32 --> n424
-  n34 --> n424
-  n39 --> n424
-  n42 --> n424
+  n419 --> n420
+  n44 --> n421
+  n50 --> n421
+  n11 --> n422
+  n1 --> n423
+  n5 --> n423
+  n6 --> n423
+  n8 --> n423
+  n37 --> n423
+  n422 --> n423
+  n38 --> n423
+  n30 --> n424
+  n32 --> n425
+  n34 --> n425
+  n39 --> n425
+  n42 --> n425
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1515,16 +1520,17 @@ graph TD
   n412["R383"]:::proven
   n413["R384"]:::proven
   n414["R385"]:::proven
-  n415["R70"]:::proven
-  n416["R87"]:::proven
-  n417["R94"]:::proven
-  n418["R35"]:::proven
-  n419["R48"]:::proven
-  n420["R11"]:::proven
-  n421["R2"]:::proven
-  n422["N1"]:::notFormalized
-  n423["N2"]:::notFormalized
-  n424["N4"]:::notFormalized
+  n415["R386"]:::proven
+  n416["R70"]:::proven
+  n417["R87"]:::proven
+  n418["R94"]:::proven
+  n419["R35"]:::proven
+  n420["R48"]:::proven
+  n421["R11"]:::proven
+  n422["R2"]:::proven
+  n423["N1"]:::notFormalized
+  n424["N2"]:::notFormalized
+  n425["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2202,68 +2208,72 @@ graph TD
   n412 -.-> n413
   n407 --> n414
   n413 -.-> n414
-  n44 --> n415
-  n57 --> n415
-  n45 --> n415
-  n101 --> n415
-  n102 --> n415
-  n103 --> n415
-  n78 --> n415
-  n77 --> n415
-  n80 --> n415
-  n60 -.-> n415
-  n93 --> n418
-  n55 --> n418
-  n94 --> n418
-  n81 --> n418
-  n91 --> n418
-  n84 --> n418
-  n58 --> n418
-  n87 --> n418
-  n97 --> n418
-  n417 --> n418
-  n44 --> n418
-  n73 --> n418
-  n56 --> n418
-  n100 --> n418
-  n92 --> n418
-  n85 --> n418
-  n53 --> n418
-  n45 --> n418
-  n89 --> n418
-  n90 --> n418
-  n416 --> n418
-  n82 --> n418
-  n74 --> n418
-  n83 --> n418
-  n76 --> n418
-  n75 --> n418
-  n88 -.-> n418
+  n407 --> n415
+  n408 -.-> n415
+  n412 -.-> n415
+  n414 -.-> n415
+  n44 --> n416
+  n57 --> n416
+  n45 --> n416
+  n101 --> n416
+  n102 --> n416
+  n103 --> n416
+  n78 --> n416
+  n77 --> n416
+  n80 --> n416
+  n60 -.-> n416
+  n93 --> n419
   n55 --> n419
-  n418 --> n419
+  n94 --> n419
   n81 --> n419
   n91 --> n419
   n84 --> n419
   n58 --> n419
   n87 --> n419
+  n97 --> n419
+  n418 --> n419
+  n44 --> n419
   n73 --> n419
-  n45 --> n419
+  n56 --> n419
   n100 --> n419
-  n44 -.-> n420
-  n50 -.-> n420
-  n11 -.-> n421
-  n1 -.-> n422
-  n5 -.-> n422
-  n6 -.-> n422
-  n8 -.-> n422
-  n37 -.-> n422
-  n421 -.-> n422
-  n38 -.-> n422
-  n30 -.-> n423
-  n32 -.-> n424
-  n34 -.-> n424
-  n39 -.-> n424
-  n42 -.-> n424
+  n92 --> n419
+  n85 --> n419
+  n53 --> n419
+  n45 --> n419
+  n89 --> n419
+  n90 --> n419
+  n417 --> n419
+  n82 --> n419
+  n74 --> n419
+  n83 --> n419
+  n76 --> n419
+  n75 --> n419
+  n88 -.-> n419
+  n55 --> n420
+  n419 --> n420
+  n81 --> n420
+  n91 --> n420
+  n84 --> n420
+  n58 --> n420
+  n87 --> n420
+  n73 --> n420
+  n45 --> n420
+  n100 --> n420
+  n44 -.-> n421
+  n50 -.-> n421
+  n11 -.-> n422
+  n1 -.-> n423
+  n5 -.-> n423
+  n6 -.-> n423
+  n8 -.-> n423
+  n37 -.-> n423
+  n422 -.-> n423
+  n38 -.-> n423
+  n30 -.-> n424
+  n32 -.-> n425
+  n34 -.-> n425
+  n39 -.-> n425
+  n42 -.-> n425
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5602,6 +5612,14 @@ A policyholder includes proceeds over adjusted cost basis on disposing of an int
 A holder of a post-1989 interest in a non-exempt life insurance policy (not a prescribed annuity) includes, on each anniversary day, the accumulating fund over the adjusted cost basis, which then rises by the inclusion; an annuity's year-end excess of 148(9) subtractions over additions is included; and post-1989 unfixed premiums and riders on pre-1990 contracts are separate contracts.
 
 **Lean:** [`Canteen.ITA.PolicyAccrual.Interest.accrues`](../../Canteen/ITA/S12_2/PolicyAccrual.lean#L39), [`Canteen.ITA.PolicyAccrual.anniversary`](../../Canteen/ITA/S12_2/PolicyAccrual.lean#L44), [`Canteen.ITA.PolicyAccrual.anniversariesIn`](../../Canteen/ITA/S12_2/PolicyAccrual.lean#L47), [`Canteen.ITA.PolicyAccrual.accrue`](../../Canteen/ITA/S12_2/PolicyAccrual.lean#L53), [`Canteen.ITA.PolicyAccrual.inclusion`](../../Canteen/ITA/S12_2/PolicyAccrual.lean#L62), [`Canteen.ITA.PolicyAccrual.annuityRecapture`](../../Canteen/ITA/S12_2/PolicyAccrual.lean#L67), [`Canteen.ITA.PolicyAccrual.separateContractPremium`](../../Canteen/ITA/S12_2/PolicyAccrual.lean#L73), [`Canteen.ITA.PolicyAccrual.riderSeparate`](../../Canteen/ITA/S12_2/PolicyAccrual.lean#L77), [`Canteen.ITA.PolicyAccrual.exempt_nil`](../../Canteen/ITA/S12_2/PolicyAccrual.lean#L81), [`Canteen.ITA.PolicyAccrual.accrue_basis`](../../Canteen/ITA/S12_2/PolicyAccrual.lean#L84), [`Canteen.ITA.PolicyAccrual.explain`](../../Canteen/ITA/S12_2/PolicyAccrual.lean#L91)
+
+### R386. Refunds: overpayments, repayments pending objection, set-off, refund interest and carrybacks
+
+**Status:** proven · **Citation:** ITA 164(1) to (1.7), (2), (2.01), (3) to (5.1), (7) · **Uses:** R378, R379, R383, R385
+
+A corporation's overpayment is its Parts I, I.3, VI and VI.1 payments less what is payable; it is refunded if the return was filed within 3 years (refundable credits before assessment); amounts paid and security beyond the uncontested amount (plus half the contested amount for a large corporation) are repaid once an objection is 120 days old or appealed; refunds are set off against other debts and withheld while returns are outstanding; refund interest runs from the latest of 120 days after the year-end, 30 days after a late return and the overpayment; and carryback overpayments arise 30 days after the later year's return or request.
+
+**Lean:** [`Canteen.ITA.Refunds.overpayment`](../../Canteen/ITA/S164/Refunds.lean#L50), [`Canteen.ITA.Refunds.refundable`](../../Canteen/ITA/S164/Refunds.lean#L55), [`Canteen.ITA.Refunds.beforeAssessment`](../../Canteen/ITA/S164/Refunds.lean#L58), [`Canteen.ITA.Refunds.mustRefund`](../../Canteen/ITA/S164/Refunds.lean#L62), [`Canteen.ITA.Refunds.Late.allowed`](../../Canteen/ITA/S164/Refunds.lean#L74), [`Canteen.ITA.Refunds.Pending.eligible`](../../Canteen/ITA/S164/Refunds.lean#L99), [`Canteen.ITA.Refunds.Pending.repayment`](../../Canteen/ITA/S164/Refunds.lean#L102), [`Canteen.ITA.Refunds.jeopardyApplicationTimely`](../../Canteen/ITA/S164/Refunds.lean#L109), [`Canteen.ITA.Refunds.excessInstalments`](../../Canteen/ITA/S164/Refunds.lean#L115), [`Canteen.ITA.Refunds.instalmentsCounted`](../../Canteen/ITA/S164/Refunds.lean#L119), [`Canteen.ITA.Refunds.setOff`](../../Canteen/ITA/S164/Refunds.lean#L124), [`Canteen.ITA.Refunds.mayRefund`](../../Canteen/ITA/S164/Refunds.lean#L127), [`Canteen.ITA.Refunds.InterestFacts.start`](../../Canteen/ITA/S164/Refunds.lean#L143), [`Canteen.ITA.Refunds.reliefStart`](../../Canteen/ITA/S164/Refunds.lean#L149), [`Canteen.ITA.Refunds.carrybackArose`](../../Canteen/ITA/S164/Refunds.lean#L152), [`Canteen.ITA.Refunds.interestDays`](../../Canteen/ITA/S164/Refunds.lean#L157), [`Canteen.ITA.Refunds.interest`](../../Canteen/ITA/S164/Refunds.lean#L160), [`Canteen.ITA.Refunds.interestExcess`](../../Canteen/ITA/S164/Refunds.lean#L166), [`Canteen.ITA.Refunds.repayment_le_assessed`](../../Canteen/ITA/S164/Refunds.lean#L172), [`Canteen.ITA.Refunds.setOff_total`](../../Canteen/ITA/S164/Refunds.lean#L177), [`Canteen.ITA.Refunds.no_refund_outstanding`](../../Canteen/ITA/S164/Refunds.lean#L180), [`Canteen.ITA.Refunds.explain`](../../Canteen/ITA/S164/Refunds.lean#L183)
 
 ### R70. A corporation's year, to taxable income and tax
 

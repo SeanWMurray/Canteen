@@ -384,6 +384,7 @@ import Canteen.ITA.S132.MutualFundTrusts
 import Canteen.ITA.S220.TaxpayerRelief
 import Canteen.ITA.S148.LifeInsurancePolicies
 import Canteen.ITA.S12_2.PolicyAccrual
+import Canteen.ITA.S164.Refunds
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5642,6 +5643,23 @@ def blueprint : Blueprint where
             ``PolicyAccrual.riderSeparate, ``PolicyAccrual.exempt_nil, ``PolicyAccrual.accrue_basis,
             ``PolicyAccrual.explain],
           uses := ["R384"] },
+        { id := "R386", kind := .law, title := "Refunds: overpayments, repayments pending objection, set-off, refund interest and carrybacks", citation := "ITA 164(1) to (1.7), (2), (2.01), (3) to (5.1), (7)"
+          statement := "A corporation's overpayment is its Parts I, I.3, VI and VI.1 payments less what is payable; it is " ++
+            "refunded if the return was filed within 3 years (refundable credits before assessment); amounts paid and " ++
+            "security beyond the uncontested amount (plus half the contested amount for a large corporation) are " ++
+            "repaid once an objection is 120 days old or appealed; refunds are set off against other debts and " ++
+            "withheld while returns are outstanding; refund interest runs from the latest of 120 days after the " ++
+            "year-end, 30 days after a late return and the overpayment; and carryback overpayments arise 30 days " ++
+            "after the later year's return or request."
+          lean := [``Refunds.overpayment, ``Refunds.refundable, ``Refunds.beforeAssessment,
+            ``Refunds.mustRefund, ``Refunds.Late.allowed, ``Refunds.Pending.eligible,
+            ``Refunds.Pending.repayment, ``Refunds.jeopardyApplicationTimely, ``Refunds.excessInstalments,
+            ``Refunds.instalmentsCounted, ``Refunds.setOff, ``Refunds.mayRefund,
+            ``Refunds.InterestFacts.start, ``Refunds.reliefStart, ``Refunds.carrybackArose,
+            ``Refunds.interestDays, ``Refunds.interest, ``Refunds.interestExcess,
+            ``Refunds.repayment_le_assessed, ``Refunds.setOff_total, ``Refunds.no_refund_outstanding,
+            ``Refunds.explain],
+          uses := ["R378", "R379", "R383", "R385"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
