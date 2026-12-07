@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 433 statements:** 414 proven, 16 encoded, 3 not formalized.
+**Status of the 434 statements:** 415 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -433,16 +433,17 @@ graph TD
   n420["R391 · Stock options: the $200,000 vesting limit, the employer's deduction, cash-outs, exchanges and ordering"]:::proven
   n421["R392 · International shipping: foreign-incorporated shipping corporations, holding entities and the exemptions"]:::proven
   n422["R393 · Instalments by individuals: sole proprietors, farmers and fishers"]:::proven
-  n423["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n424["R87 · The student loan interest credit"]:::proven
-  n425["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n426["R35 · An individual's year, to taxable income and tax"]:::proven
-  n427["R48 · The minimum tax"]:::proven
-  n428["R11 · The principal residence exemption"]:::proven
-  n429["R2 · Cost of the substituted property"]:::proven
-  n430["N1 · Inputs decided by other provisions"]:::notFormalized
-  n431["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n432["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n423["R394 · Film credits: what labour counts, co-producers, tax shelters, revoked certificates and no doubling"]:::proven
+  n424["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n425["R87 · The student loan interest credit"]:::proven
+  n426["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n427["R35 · An individual's year, to taxable income and tax"]:::proven
+  n428["R48 · The minimum tax"]:::proven
+  n429["R11 · The principal residence exemption"]:::proven
+  n430["R2 · Cost of the substituted property"]:::proven
+  n431["N1 · Inputs decided by other provisions"]:::notFormalized
+  n432["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n433["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1059,59 +1060,61 @@ graph TD
   n420 --> n421
   n394 --> n422
   n421 --> n422
-  n44 --> n423
-  n45 --> n423
-  n57 --> n423
-  n60 --> n423
-  n77 --> n423
-  n78 --> n423
-  n80 --> n423
-  n101 --> n423
-  n102 --> n423
-  n103 --> n423
-  n44 --> n426
-  n45 --> n426
-  n53 --> n426
-  n55 --> n426
-  n56 --> n426
-  n58 --> n426
-  n73 --> n426
-  n74 --> n426
-  n75 --> n426
-  n76 --> n426
-  n81 --> n426
-  n82 --> n426
-  n83 --> n426
-  n84 --> n426
-  n85 --> n426
-  n87 --> n426
-  n88 --> n426
-  n89 --> n426
-  n90 --> n426
-  n91 --> n426
-  n92 --> n426
-  n93 --> n426
-  n94 --> n426
-  n97 --> n426
-  n100 --> n426
-  n424 --> n426
-  n425 --> n426
+  n228 --> n423
+  n422 --> n423
+  n44 --> n424
+  n45 --> n424
+  n57 --> n424
+  n60 --> n424
+  n77 --> n424
+  n78 --> n424
+  n80 --> n424
+  n101 --> n424
+  n102 --> n424
+  n103 --> n424
+  n44 --> n427
+  n45 --> n427
+  n53 --> n427
+  n55 --> n427
+  n56 --> n427
+  n58 --> n427
+  n73 --> n427
+  n74 --> n427
+  n75 --> n427
+  n76 --> n427
+  n81 --> n427
+  n82 --> n427
+  n83 --> n427
+  n84 --> n427
+  n85 --> n427
+  n87 --> n427
+  n88 --> n427
+  n89 --> n427
+  n90 --> n427
+  n91 --> n427
+  n92 --> n427
+  n93 --> n427
+  n94 --> n427
+  n97 --> n427
+  n100 --> n427
+  n425 --> n427
   n426 --> n427
-  n44 --> n428
-  n50 --> n428
-  n11 --> n429
-  n1 --> n430
-  n5 --> n430
-  n6 --> n430
-  n8 --> n430
-  n37 --> n430
-  n429 --> n430
-  n38 --> n430
-  n30 --> n431
-  n32 --> n432
-  n34 --> n432
-  n39 --> n432
-  n42 --> n432
+  n427 --> n428
+  n44 --> n429
+  n50 --> n429
+  n11 --> n430
+  n1 --> n431
+  n5 --> n431
+  n6 --> n431
+  n8 --> n431
+  n37 --> n431
+  n430 --> n431
+  n38 --> n431
+  n30 --> n432
+  n32 --> n433
+  n34 --> n433
+  n39 --> n433
+  n42 --> n433
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1551,16 +1554,17 @@ graph TD
   n420["R391"]:::proven
   n421["R392"]:::proven
   n422["R393"]:::proven
-  n423["R70"]:::proven
-  n424["R87"]:::proven
-  n425["R94"]:::proven
-  n426["R35"]:::proven
-  n427["R48"]:::proven
-  n428["R11"]:::proven
-  n429["R2"]:::proven
-  n430["N1"]:::notFormalized
-  n431["N2"]:::notFormalized
-  n432["N4"]:::notFormalized
+  n423["R394"]:::proven
+  n424["R70"]:::proven
+  n425["R87"]:::proven
+  n426["R94"]:::proven
+  n427["R35"]:::proven
+  n428["R48"]:::proven
+  n429["R11"]:::proven
+  n430["R2"]:::proven
+  n431["N1"]:::notFormalized
+  n432["N2"]:::notFormalized
+  n433["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2259,68 +2263,70 @@ graph TD
   n420 -.-> n421
   n394 -.-> n422
   n421 -.-> n422
-  n44 --> n423
-  n57 --> n423
-  n45 --> n423
-  n101 --> n423
-  n102 --> n423
-  n103 --> n423
-  n78 --> n423
-  n77 --> n423
-  n80 --> n423
-  n60 -.-> n423
-  n93 --> n426
-  n55 --> n426
-  n94 --> n426
-  n81 --> n426
-  n91 --> n426
-  n84 --> n426
-  n58 --> n426
-  n87 --> n426
-  n97 --> n426
-  n425 --> n426
-  n44 --> n426
-  n73 --> n426
-  n56 --> n426
-  n100 --> n426
-  n92 --> n426
-  n85 --> n426
-  n53 --> n426
-  n45 --> n426
-  n89 --> n426
-  n90 --> n426
-  n424 --> n426
-  n82 --> n426
-  n74 --> n426
-  n83 --> n426
-  n76 --> n426
-  n75 --> n426
-  n88 -.-> n426
+  n228 --> n423
+  n422 -.-> n423
+  n44 --> n424
+  n57 --> n424
+  n45 --> n424
+  n101 --> n424
+  n102 --> n424
+  n103 --> n424
+  n78 --> n424
+  n77 --> n424
+  n80 --> n424
+  n60 -.-> n424
+  n93 --> n427
   n55 --> n427
-  n426 --> n427
+  n94 --> n427
   n81 --> n427
   n91 --> n427
   n84 --> n427
   n58 --> n427
   n87 --> n427
+  n97 --> n427
+  n426 --> n427
+  n44 --> n427
   n73 --> n427
-  n45 --> n427
+  n56 --> n427
   n100 --> n427
-  n44 -.-> n428
-  n50 -.-> n428
-  n11 -.-> n429
-  n1 -.-> n430
-  n5 -.-> n430
-  n6 -.-> n430
-  n8 -.-> n430
-  n37 -.-> n430
-  n429 -.-> n430
-  n38 -.-> n430
-  n30 -.-> n431
-  n32 -.-> n432
-  n34 -.-> n432
-  n39 -.-> n432
-  n42 -.-> n432
+  n92 --> n427
+  n85 --> n427
+  n53 --> n427
+  n45 --> n427
+  n89 --> n427
+  n90 --> n427
+  n425 --> n427
+  n82 --> n427
+  n74 --> n427
+  n83 --> n427
+  n76 --> n427
+  n75 --> n427
+  n88 -.-> n427
+  n55 --> n428
+  n427 --> n428
+  n81 --> n428
+  n91 --> n428
+  n84 --> n428
+  n58 --> n428
+  n87 --> n428
+  n73 --> n428
+  n45 --> n428
+  n100 --> n428
+  n44 -.-> n429
+  n50 -.-> n429
+  n11 -.-> n430
+  n1 -.-> n431
+  n5 -.-> n431
+  n6 -.-> n431
+  n8 -.-> n431
+  n37 -.-> n431
+  n430 -.-> n431
+  n38 -.-> n431
+  n30 -.-> n432
+  n32 -.-> n433
+  n34 -.-> n433
+  n39 -.-> n433
+  n42 -.-> n433
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5723,6 +5729,14 @@ A foreign-formed corporation whose principal business is international shipping,
 An individual whose net tax owing exceeds $3,000 ($1,800 in Quebec) this year and in either of the two preceding years pays quarterly a quarter of the estimate or prior base, or the no-calculation amounts from the two preceding bases; a farmer or fisher (exempt if any of the three years is within the threshold) pays two-thirds by December 31; nothing falls due after death; and the balance is due on the balance-due day.
 
 **Lean:** [`Canteen.ITA.IndividualInstalments.threshold`](../../Canteen/ITA/S156/IndividualInstalments.lean#L35), [`Canteen.ITA.IndividualInstalments.Taxes.netTaxOwing`](../../Canteen/ITA/S156/IndividualInstalments.lean#L49), [`Canteen.ITA.IndividualInstalments.required`](../../Canteen/ITA/S156/IndividualInstalments.lean#L55), [`Canteen.ITA.IndividualInstalments.quarterDays`](../../Canteen/ITA/S156/IndividualInstalments.lean#L64), [`Canteen.ITA.IndividualInstalments.Method.payments`](../../Canteen/ITA/S156/IndividualInstalments.lean#L73), [`Canteen.ITA.IndividualInstalments.mftPayments`](../../Canteen/ITA/S156/IndividualInstalments.lean#L81), [`Canteen.ITA.IndividualInstalments.farmerPayment`](../../Canteen/ITA/S156/IndividualInstalments.lean#L84), [`Canteen.ITA.IndividualInstalments.leastTotal`](../../Canteen/ITA/S156/IndividualInstalments.lean#L87), [`Canteen.ITA.IndividualInstalments.dueBeforeDeath`](../../Canteen/ITA/S156/IndividualInstalments.lean#L94), [`Canteen.ITA.IndividualInstalments.balance`](../../Canteen/ITA/S156/IndividualInstalments.lean#L98), [`Canteen.ITA.IndividualInstalments.gre_exempt`](../../Canteen/ITA/S156/IndividualInstalments.lean#L101), [`Canteen.ITA.IndividualInstalments.estimate_four`](../../Canteen/ITA/S156/IndividualInstalments.lean#L103), [`Canteen.ITA.IndividualInstalments.explain`](../../Canteen/ITA/S156/IndividualInstalments.lean#L105)
+
+### R394. Film credits: what labour counts, co-producers, tax shelters, revoked certificates and no doubling
+
+**Status:** proven · **Citation:** ITA 125.4(1.1), (2), (4), (6), (7), 125.5(2), (4) to (6) · **Uses:** R199, R393
+
+Labour expenditure for the film credits excludes profit- or revenue-based pay, (for the Canadian credit) non-resident non-citizens' services, post-production work outside the listed duties, SR&ED amounts, payments to a co-producer and (for the services credit) marketing and other productions' costs; tax shelter productions get no credit; revoked certificates are deemed never issued, episode by episode; productions with 2020 or 2021 labour get a third year to begin; and the services credit is unavailable where the Canadian credit is claimed.
+
+**Lean:** [`Canteen.ITA.FilmCreditRules.Duty.listed`](../../Canteen/ITA/S125_4/FilmCreditRules.lean#L40), [`Canteen.ITA.FilmCreditRules.Payment.countsCanadian`](../../Canteen/ITA/S125_4/FilmCreditRules.lean#L65), [`Canteen.ITA.FilmCreditRules.Payment.countsServices`](../../Canteen/ITA/S125_4/FilmCreditRules.lean#L70), [`Canteen.ITA.FilmCreditRules.labourCanadian`](../../Canteen/ITA/S125_4/FilmCreditRules.lean#L74), [`Canteen.ITA.FilmCreditRules.labourServices`](../../Canteen/ITA/S125_4/FilmCreditRules.lean#L76), [`Canteen.ITA.FilmCreditRules.coProducerCost`](../../Canteen/ITA/S125_4/FilmCreditRules.lean#L78), [`Canteen.ITA.FilmCreditRules.commencementYears`](../../Canteen/ITA/S125_4/FilmCreditRules.lean#L83), [`Canteen.ITA.FilmCreditRules.creditAllowed`](../../Canteen/ITA/S125_4/FilmCreditRules.lean#L86), [`Canteen.ITA.FilmCreditRules.seriesCost`](../../Canteen/ITA/S125_4/FilmCreditRules.lean#L89), [`Canteen.ITA.FilmCreditRules.certified`](../../Canteen/ITA/S125_4/FilmCreditRules.lean#L92), [`Canteen.ITA.FilmCreditRules.servicesCreditAllowed`](../../Canteen/ITA/S125_4/FilmCreditRules.lean#L95), [`Canteen.ITA.FilmCreditRules.credit`](../../Canteen/ITA/S125_4/FilmCreditRules.lean#L98), [`Canteen.ITA.FilmCreditRules.profit_based_excluded`](../../Canteen/ITA/S125_4/FilmCreditRules.lean#L102), [`Canteen.ITA.FilmCreditRules.shelter_nil`](../../Canteen/ITA/S125_4/FilmCreditRules.lean#L105), [`Canteen.ITA.FilmCreditRules.explain`](../../Canteen/ITA/S125_4/FilmCreditRules.lean#L108)
 
 ### R70. A corporation's year, to taxable income and tax
 

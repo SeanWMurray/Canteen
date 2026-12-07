@@ -392,6 +392,7 @@ import Canteen.ITA.S152.Determinations
 import Canteen.ITA.S7.OptionRules
 import Canteen.ITA.S250.InternationalShipping
 import Canteen.ITA.S156.IndividualInstalments
+import Canteen.ITA.S125_4.FilmCreditRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5777,6 +5778,22 @@ def blueprint : Blueprint where
             ``IndividualInstalments.gre_exempt, ``IndividualInstalments.estimate_four,
             ``IndividualInstalments.explain],
           uses := ["R365", "R392"] },
+        { id := "R394", kind := .law, title := "Film credits: what labour counts, co-producers, tax shelters, revoked certificates and no doubling", citation := "ITA 125.4(1.1), (2), (4), (6), (7), 125.5(2), (4) to (6)"
+          statement := "Labour expenditure for the film credits excludes profit- or revenue-based pay, (for the Canadian credit) " ++
+            "non-resident non-citizens' services, post-production work outside the listed duties, SR&ED amounts, " ++
+            "payments to a co-producer and (for the services credit) marketing and other productions' costs; tax " ++
+            "shelter productions get no credit; revoked certificates are deemed never issued, episode by episode; " ++
+            "productions with 2020 or 2021 labour get a third year to begin; and the services credit is unavailable " ++
+            "where the Canadian credit is claimed."
+          lean := [``FilmCreditRules.Duty.listed, ``FilmCreditRules.Payment.countsCanadian,
+            ``FilmCreditRules.Payment.countsServices, ``FilmCreditRules.labourCanadian,
+            ``FilmCreditRules.labourServices, ``FilmCreditRules.coProducerCost,
+            ``FilmCreditRules.commencementYears, ``FilmCreditRules.creditAllowed,
+            ``FilmCreditRules.seriesCost, ``FilmCreditRules.certified,
+            ``FilmCreditRules.servicesCreditAllowed, ``FilmCreditRules.credit,
+            ``FilmCreditRules.profit_based_excluded, ``FilmCreditRules.shelter_nil,
+            ``FilmCreditRules.explain],
+          uses := ["R199", "R393"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
