@@ -416,8 +416,9 @@ flowchart BT
   v407["248 general rules"]:::prov
   v408["248 substitution and series"]:::prov
   v409["239 offences"]:::prov
-  v410["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v411["50(2) bad personal-use debts"]:::prov
+  v410["244 procedure"]:::prov
+  v411["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v412["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -568,13 +569,14 @@ flowchart BT
   v206 --> v401
   v385 --> v403
   v223 --> v404
-  v19 --> v410
-  v20 --> v410
-  v32 --> v410
-  v80 --> v410
-  v71 --> v410
-  v81 --> v410
-  v73 --> v410
-  v35 --> v410
+  v385 --> v410
+  v19 --> v411
+  v20 --> v411
+  v32 --> v411
+  v80 --> v411
+  v71 --> v411
+  v81 --> v411
+  v73 --> v411
+  v35 --> v411
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

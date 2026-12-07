@@ -401,6 +401,7 @@ import Canteen.ITA.S248.SalesTaxCredits
 import Canteen.ITA.S248.GeneralRules
 import Canteen.ITA.S248.SubstitutionAndSeries
 import Canteen.ITA.S239.Offences
+import Canteen.ITA.S244.Procedure
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5900,6 +5901,17 @@ def blueprint : Blueprint where
             ``Offences.sentence, ``Offences.civilPenaltyStands, ``Offences.appealStayed,
             ``Offences.fine_range, ``Offences.penalty_without_conviction, ``Offences.explain],
           uses := ["R366", "R367", "R401"] },
+        { id := "R403", kind := .law, title := "Procedure and evidence: prosecutions, the limitation period, when notices are sent and received, and partnerships", citation := "ITA 244(1) to (6.1), (14) to (15), (20) to (22)"
+          statement := "An information may be laid by an authorized person within 8 years after the matter arose, where the " ++
+            "accused resides or carries on business; a notice of assessment is presumed sent on its date and the " ++
+            "assessment made then; a business-number notice posted online is sent and received when posted unless " ++
+            "mail was requested 30 days before; and a notice to a partnership's address, or a general partner, " ++
+            "reaches every member."
+          lean := [``Procedure.mayLay, ``Procedure.jurisdiction, ``Procedure.limitationEnds,
+            ``Procedure.timely, ``Procedure.presumedSent, ``Procedure.assessedOn,
+            ``Procedure.givenToAllMembers, ``Procedure.mail_presumed, ``Procedure.limited_partner_not,
+            ``Procedure.explain],
+          uses := ["R390", "R402"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
