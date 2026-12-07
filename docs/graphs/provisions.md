@@ -405,8 +405,9 @@ flowchart BT
   v396["163.2 advisor penalties"]:::prov
   v397["152 determinations"]:::prov
   v398["7 option limits"]:::prov
-  v399["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v400["50(2) bad personal-use debts"]:::prov
+  v399["250(6) shipping"]:::prov
+  v400["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v401["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -554,13 +555,13 @@ flowchart BT
   v373 --> v396
   v385 --> v397
   v385 --> v398
-  v19 --> v399
-  v20 --> v399
-  v32 --> v399
-  v80 --> v399
-  v71 --> v399
-  v81 --> v399
-  v73 --> v399
-  v35 --> v399
+  v19 --> v400
+  v20 --> v400
+  v32 --> v400
+  v80 --> v400
+  v71 --> v400
+  v81 --> v400
+  v73 --> v400
+  v35 --> v400
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 431 statements:** 412 proven, 16 encoded, 3 not formalized.
+**Status of the 432 statements:** 413 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -431,16 +431,17 @@ graph TD
   n418["R389 · Third-party civil penalties: planners, valuators and preparers"]:::proven
   n419["R390 · Assessments and determinations: losses, GAAR amounts and partnerships"]:::proven
   n420["R391 · Stock options: the $200,000 vesting limit, the employer's deduction, cash-outs, exchanges and ordering"]:::proven
-  n421["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n422["R87 · The student loan interest credit"]:::proven
-  n423["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n424["R35 · An individual's year, to taxable income and tax"]:::proven
-  n425["R48 · The minimum tax"]:::proven
-  n426["R11 · The principal residence exemption"]:::proven
-  n427["R2 · Cost of the substituted property"]:::proven
-  n428["N1 · Inputs decided by other provisions"]:::notFormalized
-  n429["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n430["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n421["R392 · International shipping: foreign-incorporated shipping corporations, holding entities and the exemptions"]:::proven
+  n422["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n423["R87 · The student loan interest credit"]:::proven
+  n424["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n425["R35 · An individual's year, to taxable income and tax"]:::proven
+  n426["R48 · The minimum tax"]:::proven
+  n427["R11 · The principal residence exemption"]:::proven
+  n428["R2 · Cost of the substituted property"]:::proven
+  n429["N1 · Inputs decided by other provisions"]:::notFormalized
+  n430["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n431["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1053,59 +1054,61 @@ graph TD
   n100 --> n420
   n398 --> n420
   n419 --> n420
-  n44 --> n421
-  n45 --> n421
-  n57 --> n421
-  n60 --> n421
-  n77 --> n421
-  n78 --> n421
-  n80 --> n421
-  n101 --> n421
-  n102 --> n421
-  n103 --> n421
-  n44 --> n424
-  n45 --> n424
-  n53 --> n424
-  n55 --> n424
-  n56 --> n424
-  n58 --> n424
-  n73 --> n424
-  n74 --> n424
-  n75 --> n424
-  n76 --> n424
-  n81 --> n424
-  n82 --> n424
-  n83 --> n424
-  n84 --> n424
-  n85 --> n424
-  n87 --> n424
-  n88 --> n424
-  n89 --> n424
-  n90 --> n424
-  n91 --> n424
-  n92 --> n424
-  n93 --> n424
-  n94 --> n424
-  n97 --> n424
-  n100 --> n424
-  n422 --> n424
-  n423 --> n424
+  n277 --> n421
+  n420 --> n421
+  n44 --> n422
+  n45 --> n422
+  n57 --> n422
+  n60 --> n422
+  n77 --> n422
+  n78 --> n422
+  n80 --> n422
+  n101 --> n422
+  n102 --> n422
+  n103 --> n422
+  n44 --> n425
+  n45 --> n425
+  n53 --> n425
+  n55 --> n425
+  n56 --> n425
+  n58 --> n425
+  n73 --> n425
+  n74 --> n425
+  n75 --> n425
+  n76 --> n425
+  n81 --> n425
+  n82 --> n425
+  n83 --> n425
+  n84 --> n425
+  n85 --> n425
+  n87 --> n425
+  n88 --> n425
+  n89 --> n425
+  n90 --> n425
+  n91 --> n425
+  n92 --> n425
+  n93 --> n425
+  n94 --> n425
+  n97 --> n425
+  n100 --> n425
+  n423 --> n425
   n424 --> n425
-  n44 --> n426
-  n50 --> n426
-  n11 --> n427
-  n1 --> n428
-  n5 --> n428
-  n6 --> n428
-  n8 --> n428
-  n37 --> n428
-  n427 --> n428
-  n38 --> n428
-  n30 --> n429
-  n32 --> n430
-  n34 --> n430
-  n39 --> n430
-  n42 --> n430
+  n425 --> n426
+  n44 --> n427
+  n50 --> n427
+  n11 --> n428
+  n1 --> n429
+  n5 --> n429
+  n6 --> n429
+  n8 --> n429
+  n37 --> n429
+  n428 --> n429
+  n38 --> n429
+  n30 --> n430
+  n32 --> n431
+  n34 --> n431
+  n39 --> n431
+  n42 --> n431
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1543,16 +1546,17 @@ graph TD
   n418["R389"]:::proven
   n419["R390"]:::proven
   n420["R391"]:::proven
-  n421["R70"]:::proven
-  n422["R87"]:::proven
-  n423["R94"]:::proven
-  n424["R35"]:::proven
-  n425["R48"]:::proven
-  n426["R11"]:::proven
-  n427["R2"]:::proven
-  n428["N1"]:::notFormalized
-  n429["N2"]:::notFormalized
-  n430["N4"]:::notFormalized
+  n421["R392"]:::proven
+  n422["R70"]:::proven
+  n423["R87"]:::proven
+  n424["R94"]:::proven
+  n425["R35"]:::proven
+  n426["R48"]:::proven
+  n427["R11"]:::proven
+  n428["R2"]:::proven
+  n429["N1"]:::notFormalized
+  n430["N2"]:::notFormalized
+  n431["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2247,68 +2251,70 @@ graph TD
   n100 -.-> n420
   n398 -.-> n420
   n419 -.-> n420
-  n44 --> n421
-  n57 --> n421
-  n45 --> n421
-  n101 --> n421
-  n102 --> n421
-  n103 --> n421
-  n78 --> n421
-  n77 --> n421
-  n80 --> n421
-  n60 -.-> n421
-  n93 --> n424
-  n55 --> n424
-  n94 --> n424
-  n81 --> n424
-  n91 --> n424
-  n84 --> n424
-  n58 --> n424
-  n87 --> n424
-  n97 --> n424
-  n423 --> n424
-  n44 --> n424
-  n73 --> n424
-  n56 --> n424
-  n100 --> n424
-  n92 --> n424
-  n85 --> n424
-  n53 --> n424
-  n45 --> n424
-  n89 --> n424
-  n90 --> n424
-  n422 --> n424
-  n82 --> n424
-  n74 --> n424
-  n83 --> n424
-  n76 --> n424
-  n75 --> n424
-  n88 -.-> n424
+  n277 -.-> n421
+  n420 -.-> n421
+  n44 --> n422
+  n57 --> n422
+  n45 --> n422
+  n101 --> n422
+  n102 --> n422
+  n103 --> n422
+  n78 --> n422
+  n77 --> n422
+  n80 --> n422
+  n60 -.-> n422
+  n93 --> n425
   n55 --> n425
-  n424 --> n425
+  n94 --> n425
   n81 --> n425
   n91 --> n425
   n84 --> n425
   n58 --> n425
   n87 --> n425
+  n97 --> n425
+  n424 --> n425
+  n44 --> n425
   n73 --> n425
-  n45 --> n425
+  n56 --> n425
   n100 --> n425
-  n44 -.-> n426
-  n50 -.-> n426
-  n11 -.-> n427
-  n1 -.-> n428
-  n5 -.-> n428
-  n6 -.-> n428
-  n8 -.-> n428
-  n37 -.-> n428
-  n427 -.-> n428
-  n38 -.-> n428
-  n30 -.-> n429
-  n32 -.-> n430
-  n34 -.-> n430
-  n39 -.-> n430
-  n42 -.-> n430
+  n92 --> n425
+  n85 --> n425
+  n53 --> n425
+  n45 --> n425
+  n89 --> n425
+  n90 --> n425
+  n423 --> n425
+  n82 --> n425
+  n74 --> n425
+  n83 --> n425
+  n76 --> n425
+  n75 --> n425
+  n88 -.-> n425
+  n55 --> n426
+  n425 --> n426
+  n81 --> n426
+  n91 --> n426
+  n84 --> n426
+  n58 --> n426
+  n87 --> n426
+  n73 --> n426
+  n45 --> n426
+  n100 --> n426
+  n44 -.-> n427
+  n50 -.-> n427
+  n11 -.-> n428
+  n1 -.-> n429
+  n5 -.-> n429
+  n6 -.-> n429
+  n8 -.-> n429
+  n37 -.-> n429
+  n428 -.-> n429
+  n38 -.-> n429
+  n30 -.-> n430
+  n32 -.-> n431
+  n34 -.-> n431
+  n39 -.-> n431
+  n42 -.-> n431
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5695,6 +5701,14 @@ Loss determinations are made only on request and bind both sides; GAAR amounts a
 For employees of non-CCPC employers with over $500 million of revenue, grant-date value vesting in a year beyond $200,000 is non-qualified: the employee loses the half deduction and the notifying employer deducts the benefit; employers may elect to forgo deducting cash-outs so employees keep the deduction; repricings and splits adjust the price test; option and share exchanges that do not increase value are continuations; and identical securities are disposed of ordinary shares first, then option lots by agreement, with a 30-day identification.
 
 **Lean:** [`Canteen.ITA.OptionRules.specifiedPerson`](../../Canteen/ITA/S7/OptionRules.lean#L52), [`Canteen.ITA.OptionRules.proRataVestingYear`](../../Canteen/ITA/S7/OptionRules.lean#L56), [`Canteen.ITA.OptionRules.nonQualifiedValue`](../../Canteen/ITA/S7/OptionRules.lean#L66), [`Canteen.ITA.OptionRules.nonQualifiedCount`](../../Canteen/ITA/S7/OptionRules.lean#L70), [`Canteen.ITA.OptionRules.split`](../../Canteen/ITA/S7/OptionRules.lean#L73), [`Canteen.ITA.OptionRules.limitApplies`](../../Canteen/ITA/S7/OptionRules.lean#L79), [`Canteen.ITA.OptionRules.notified`](../../Canteen/ITA/S7/OptionRules.lean#L85), [`Canteen.ITA.OptionRules.EmployerClaim.deduction`](../../Canteen/ITA/S7/OptionRules.lean#L102), [`Canteen.ITA.OptionRules.employeeDeduction`](../../Canteen/ITA/S7/OptionRules.lean#L107), [`Canteen.ITA.OptionRules.exerciseOrder`](../../Canteen/ITA/S7/OptionRules.lean#L111), [`Canteen.ITA.OptionRules.cashOutDeduction`](../../Canteen/ITA/S7/OptionRules.lean#L118), [`Canteen.ITA.OptionRules.cashOutEmployeeDeduction`](../../Canteen/ITA/S7/OptionRules.lean#L123), [`Canteen.ITA.OptionRules.adjustedGrantValue`](../../Canteen/ITA/S7/OptionRules.lean#L129), [`Canteen.ITA.OptionRules.repricedAsNewGrant`](../../Canteen/ITA/S7/OptionRules.lean#L133), [`Canteen.ITA.OptionRules.donatedDeduction`](../../Canteen/ITA/S7/OptionRules.lean#L138), [`Canteen.ITA.OptionRules.optionExchangeRollover`](../../Canteen/ITA/S7/OptionRules.lean#L144), [`Canteen.ITA.OptionRules.shareExchangeRollover`](../../Canteen/ITA/S7/OptionRules.lean#L148), [`Canteen.ITA.OptionRules.mftNonArmsLength`](../../Canteen/ITA/S7/OptionRules.lean#L152), [`Canteen.ITA.OptionRules.dispositionOrder`](../../Canteen/ITA/S7/OptionRules.lean#L167), [`Canteen.ITA.OptionRules.identified`](../../Canteen/ITA/S7/OptionRules.lean#L177), [`Canteen.ITA.OptionRules.cancellationBenefit`](../../Canteen/ITA/S7/OptionRules.lean#L181), [`Canteen.ITA.OptionRules.section7Applies`](../../Canteen/ITA/S7/OptionRules.lean#L186), [`Canteen.ITA.OptionRules.employerIncome`](../../Canteen/ITA/S7/OptionRules.lean#L189), [`Canteen.ITA.OptionRules.nonQualified_le`](../../Canteen/ITA/S7/OptionRules.lean#L196), [`Canteen.ITA.OptionRules.under_limit`](../../Canteen/ITA/S7/OptionRules.lean#L198), [`Canteen.ITA.OptionRules.employer_only_nq`](../../Canteen/ITA/S7/OptionRules.lean#L200), [`Canteen.ITA.OptionRules.explain`](../../Canteen/ITA/S7/OptionRules.lean#L203)
+
+### R392. International shipping: foreign-incorporated shipping corporations, holding entities and the exemptions
+
+**Status:** proven · **Citation:** ITA 250(6) to (6.05), 81(1)(c) to (c.4), 248(1) international shipping · **Uses:** R248, R391
+
+A foreign-formed corporation whose principal business is international shipping, or that holds eligible interests (25% of votes and value) in eligible entities making up half its property, with substantially all its revenue from shipping and those interests, not continued into Canada and electing, is resident only in its home country; service entities owned by eligible entities are treated as shipping; non-residents' shipping income is exempt on reciprocity, and qualifying Canadian corporations' shipping income, vessel gains and recapture are exempt.
+
+**Lean:** [`Canteen.ITA.InternationalShipping.Activity.shipping`](../../Canteen/ITA/S250/InternationalShipping.lean#L52), [`Canteen.ITA.InternationalShipping.internationalTraffic`](../../Canteen/ITA/S250/InternationalShipping.lean#L61), [`Canteen.ITA.InternationalShipping.eligibleInterest`](../../Canteen/ITA/S250/InternationalShipping.lean#L73), [`Canteen.ITA.InternationalShipping.Corporation.businessTest`](../../Canteen/ITA/S250/InternationalShipping.lean#L97), [`Canteen.ITA.InternationalShipping.Corporation.revenueTest`](../../Canteen/ITA/S250/InternationalShipping.lean#L100), [`Canteen.ITA.InternationalShipping.Corporation.deemedNonResident`](../../Canteen/ITA/S250/InternationalShipping.lean#L102), [`Canteen.ITA.InternationalShipping.Corporation.eligibleEntity`](../../Canteen/ITA/S250/InternationalShipping.lean#L106), [`Canteen.ITA.InternationalShipping.ServiceEntity.deemedShipping`](../../Canteen/ITA/S250/InternationalShipping.lean#L123), [`Canteen.ITA.InternationalShipping.nonResidentExempt`](../../Canteen/ITA/S250/InternationalShipping.lean#L130), [`Canteen.ITA.InternationalShipping.residentExempt`](../../Canteen/ITA/S250/InternationalShipping.lean#L133), [`Canteen.ITA.InternationalShipping.vesselGainExempt`](../../Canteen/ITA/S250/InternationalShipping.lean#L137), [`Canteen.ITA.InternationalShipping.recaptureExempt`](../../Canteen/ITA/S250/InternationalShipping.lean#L142), [`Canteen.ITA.InternationalShipping.no_election`](../../Canteen/ITA/S250/InternationalShipping.lean#L145), [`Canteen.ITA.InternationalShipping.vessel_le`](../../Canteen/ITA/S250/InternationalShipping.lean#L148), [`Canteen.ITA.InternationalShipping.explain`](../../Canteen/ITA/S250/InternationalShipping.lean#L153)
 
 ### R70. A corporation's year, to taxable income and tax
 

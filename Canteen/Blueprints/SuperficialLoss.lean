@@ -390,6 +390,7 @@ import Canteen.ITA.S222.Collections
 import Canteen.ITA.S163_2.ThirdPartyPenalties
 import Canteen.ITA.S152.Determinations
 import Canteen.ITA.S7.OptionRules
+import Canteen.ITA.S250.InternationalShipping
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -5744,6 +5745,23 @@ def blueprint : Blueprint where
             ``OptionRules.nonQualified_le, ``OptionRules.under_limit, ``OptionRules.employer_only_nq,
             ``OptionRules.explain],
           uses := ["R68", "R369", "R390"] },
+        { id := "R392", kind := .law, title := "International shipping: foreign-incorporated shipping corporations, holding entities and the exemptions", citation := "ITA 250(6) to (6.05), 81(1)(c) to (c.4), 248(1) international shipping"
+          statement := "A foreign-formed corporation whose principal business is international shipping, or that holds eligible " ++
+            "interests (25% of votes and value) in eligible entities making up half its property, with substantially " ++
+            "all its revenue from shipping and those interests, not continued into Canada and electing, is resident " ++
+            "only in its home country; service entities owned by eligible entities are treated as shipping; " ++
+            "non-residents' shipping income is exempt on reciprocity, and qualifying Canadian corporations' shipping " ++
+            "income, vessel gains and recapture are exempt."
+          lean := [``InternationalShipping.Activity.shipping, ``InternationalShipping.internationalTraffic,
+            ``InternationalShipping.eligibleInterest, ``InternationalShipping.Corporation.businessTest,
+            ``InternationalShipping.Corporation.revenueTest,
+            ``InternationalShipping.Corporation.deemedNonResident,
+            ``InternationalShipping.Corporation.eligibleEntity,
+            ``InternationalShipping.ServiceEntity.deemedShipping, ``InternationalShipping.nonResidentExempt,
+            ``InternationalShipping.residentExempt, ``InternationalShipping.vesselGainExempt,
+            ``InternationalShipping.recaptureExempt, ``InternationalShipping.no_election,
+            ``InternationalShipping.vessel_le, ``InternationalShipping.explain],
+          uses := ["R248", "R391"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
