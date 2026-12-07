@@ -416,6 +416,7 @@ import Canteen.ITA.S251_2.TrustLossRestriction
 import Canteen.ITA.S256.ControlExceptions
 import Canteen.ITA.S88.AffiliateLiquidation
 import Canteen.ITA.S88.WindingUpRules
+import Canteen.ITA.S87.ForeignMergerRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6117,6 +6118,23 @@ def blueprint : Blueprint where
             ``WindingUpRules.designation, ``WindingUpRules.cost_le_value, ``WindingUpRules.no_history,
             ``WindingUpRules.explain],
           uses := ["R32", "R256", "R416"] },
+        { id := "R418", kind := .law, title := "Wholly-owned subsidiaries, amalgamated insurers, foreign mergers followed by a sale outside the group, and same-country foreign mergers of taxable Canadian property", citation := "ITA 87(1.4), (2.2), (8.3) to (8.5)"
+          statement := "A subsidiary wholly-owned corporation is owned entirely by the parent and its wholly-owned subsidiaries; " ++
+            "an amalgamated insurer continues its predecessors for the insurance provisions; the 87(8) foreign merger " ++
+            "rollover is denied where the merged affiliate is sold in the series to an arm's length acquirer or a " ++
+            "non-arm's length non-resident outside the exceptions; and related same-country predecessors that jointly " ++
+            "elect roll taxable Canadian property shares and trust interests at adjusted cost base and partnership " ++
+            "interests at cost."
+          lean := [``ForeignMergerRules.whollyOwned, ``ForeignMergerRules.continuesFor,
+            ``ForeignMergerRules.armsLength, ``ForeignMergerRules.nonArmsNonResident,
+            ``ForeignMergerRules.Sale, ``ForeignMergerRules.Sale.deniesRollover,
+            ``ForeignMergerRules.gainOnMerger, ``ForeignMergerRules.newShareCost,
+            ``ForeignMergerRules.SameCountry, ``ForeignMergerRules.SameCountry.applies,
+            ``ForeignMergerRules.SameCountry.gain, ``ForeignMergerRules.SameCountry.newCost,
+            ``ForeignMergerRules.needs_affiliate, ``ForeignMergerRules.rollover_nil,
+            ``ForeignMergerRules.applies_nil, ``ForeignMergerRules.needs_election,
+            ``ForeignMergerRules.explain],
+          uses := ["R191", "R317", "R417"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

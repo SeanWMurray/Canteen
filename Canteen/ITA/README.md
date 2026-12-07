@@ -414,6 +414,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S256/ControlExceptions.lean`: 256(1.6), (3) to (5), (5.11), (6) to (6.2), (8.1): control and association exceptions
 - `S88/AffiliateLiquidation.lean`: 88(3) to (3.5): liquidating a foreign affiliate
 - `S88/WindingUpRules.lean`: 88(1.3), (1.5) to (1.9): winding-up rules
+- `S87/ForeignMergerRules.lean`: 87(1.4), (2.2), (8.3) to (8.5): foreign merger rules
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

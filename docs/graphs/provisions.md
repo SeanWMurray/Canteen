@@ -431,8 +431,9 @@ flowchart BT
   v422["256 control exceptions"]:::prov
   v423["88 affiliate liquidation"]:::prov
   v424["88 winding-up rules"]:::prov
-  v425["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v426["50(2) bad personal-use debts"]:::prov
+  v425["87 foreign merger rules"]:::prov
+  v426["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v427["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -588,13 +589,13 @@ flowchart BT
   v385 --> v416
   v385 --> v417
   v385 --> v424
-  v19 --> v425
-  v20 --> v425
-  v32 --> v425
-  v80 --> v425
-  v71 --> v425
-  v81 --> v425
-  v73 --> v425
-  v35 --> v425
+  v19 --> v426
+  v20 --> v426
+  v32 --> v426
+  v80 --> v426
+  v71 --> v426
+  v81 --> v426
+  v73 --> v426
+  v35 --> v426
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
