@@ -456,6 +456,7 @@ import Canteen.ITA.S73.FamilyFarmRules
 import Canteen.ITA.S67_7.RentalRelief2024
 import Canteen.ITA.S127.RefundAssociation
 import Canteen.ITA.S88.WindUpPartnerships
+import Canteen.ITA.S212.RoyaltyWithholding
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6698,6 +6699,19 @@ def blueprint : Blueprint where
             ``WindUpPartnerships.resource_nil, ``WindUpPartnerships.partnership_not_disposed,
             ``WindUpPartnerships.bumpValue_le, ``WindUpPartnerships.room_le, ``WindUpPartnerships.explain],
           uses := ["R32", "R101", "R137", "R141", "R158", "R241", "R356", "R456"] },
+        { id := "R458", kind := .law, title := "Part XIII tax on rents, royalties and similar payments, and its exemptions", citation := "ITA 212(1)(d), (16)"
+          statement := "A non-resident pays 25% (or the treaty rate) on rents, royalties and similar payments: for the use of " ++
+            "property or rights in Canada, for know-how or services paid by reference to use, production, sales or " ++
+            "profits (not services in selling property or negotiating a contract), for agreeing not to use them, and " ++
+            "dependent on use of or production from Canadian property; but not on cultural copyright royalties, " ++
+            "short-term railway rolling stock (only where the other country reciprocates), research cost-sharing, " ++
+            "rent for property used outside Canada, arm's length payments deductible from a foreign business or for " ++
+            "aircraft, or amounts within 212(5)."
+          lean := [``RoyaltyWithholding.Kind, ``RoyaltyWithholding.Exclusion,
+            ``RoyaltyWithholding.Kind.within, ``RoyaltyWithholding.Exclusion.applies,
+            ``RoyaltyWithholding.taxable, ``RoyaltyWithholding.tax, ``RoyaltyWithholding.excluded_nil,
+            ``RoyaltyWithholding.tax_le, ``RoyaltyWithholding.not_reciprocal, ``RoyaltyWithholding.explain],
+          uses := ["R82", "R83", "R442", "R457"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

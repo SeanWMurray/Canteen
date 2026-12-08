@@ -454,6 +454,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S67_7/RentalRelief2024.lean`: 67.7(3), (4): 2024 short-term rental compliance relief and reassessment
 - `S127/RefundAssociation.lean`: 127.1(2.1) to (2.3): the refundable research credit for corporations associated only through rights to shares
 - `S88/WindUpPartnerships.lean`: 88(1)(a)(i), (a.1) to (a.3), (c)(i), (d)(ii.1), (e): resource property, partnership interests and the partnership bump on a winding-up
+- `S212/RoyaltyWithholding.lean`: 212(1)(d), (16): Part XIII tax on rents, royalties and similar payments
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

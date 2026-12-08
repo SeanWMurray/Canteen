@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 497 statements:** 478 proven, 16 encoded, 3 not formalized.
+**Status of the 498 statements:** 479 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -497,16 +497,17 @@ graph TD
   n484["R455 · Short-term rentals: 2024 compliance relief and reassessment"]:::proven
   n485["R456 · The refundable research credit for corporations associated only through rights to shares"]:::proven
   n486["R457 · Winding up a subsidiary: resource property, partnership interests, financial institutions' debts, and the bump on a partnership interest"]:::proven
-  n487["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n488["R87 · The student loan interest credit"]:::proven
-  n489["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n490["R35 · An individual's year, to taxable income and tax"]:::proven
-  n491["R48 · The minimum tax"]:::proven
-  n492["R11 · The principal residence exemption"]:::proven
-  n493["R2 · Cost of the substituted property"]:::proven
-  n494["N1 · Inputs decided by other provisions"]:::notFormalized
-  n495["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n496["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n487["R458 · Part XIII tax on rents, royalties and similar payments, and its exemptions"]:::proven
+  n488["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n489["R87 · The student loan interest credit"]:::proven
+  n490["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n491["R35 · An individual's year, to taxable income and tax"]:::proven
+  n492["R48 · The minimum tax"]:::proven
+  n493["R11 · The principal residence exemption"]:::proven
+  n494["R2 · Cost of the substituted property"]:::proven
+  n495["N1 · Inputs decided by other provisions"]:::notFormalized
+  n496["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n497["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1339,59 +1340,63 @@ graph TD
   n270 --> n486
   n385 --> n486
   n485 --> n486
-  n44 --> n487
-  n45 --> n487
-  n57 --> n487
-  n60 --> n487
-  n77 --> n487
-  n78 --> n487
-  n80 --> n487
-  n101 --> n487
-  n102 --> n487
-  n103 --> n487
-  n44 --> n490
-  n45 --> n490
-  n53 --> n490
-  n55 --> n490
-  n56 --> n490
-  n58 --> n490
-  n73 --> n490
-  n74 --> n490
-  n75 --> n490
-  n76 --> n490
-  n81 --> n490
-  n82 --> n490
-  n83 --> n490
-  n84 --> n490
-  n85 --> n490
-  n87 --> n490
-  n88 --> n490
-  n89 --> n490
-  n90 --> n490
-  n91 --> n490
-  n92 --> n490
-  n93 --> n490
-  n94 --> n490
-  n97 --> n490
-  n100 --> n490
-  n488 --> n490
-  n489 --> n490
+  n113 --> n487
+  n114 --> n487
+  n471 --> n487
+  n486 --> n487
+  n44 --> n488
+  n45 --> n488
+  n57 --> n488
+  n60 --> n488
+  n77 --> n488
+  n78 --> n488
+  n80 --> n488
+  n101 --> n488
+  n102 --> n488
+  n103 --> n488
+  n44 --> n491
+  n45 --> n491
+  n53 --> n491
+  n55 --> n491
+  n56 --> n491
+  n58 --> n491
+  n73 --> n491
+  n74 --> n491
+  n75 --> n491
+  n76 --> n491
+  n81 --> n491
+  n82 --> n491
+  n83 --> n491
+  n84 --> n491
+  n85 --> n491
+  n87 --> n491
+  n88 --> n491
+  n89 --> n491
+  n90 --> n491
+  n91 --> n491
+  n92 --> n491
+  n93 --> n491
+  n94 --> n491
+  n97 --> n491
+  n100 --> n491
+  n489 --> n491
   n490 --> n491
-  n44 --> n492
-  n50 --> n492
-  n11 --> n493
-  n1 --> n494
-  n5 --> n494
-  n6 --> n494
-  n8 --> n494
-  n37 --> n494
-  n493 --> n494
-  n38 --> n494
-  n30 --> n495
-  n32 --> n496
-  n34 --> n496
-  n39 --> n496
-  n42 --> n496
+  n491 --> n492
+  n44 --> n493
+  n50 --> n493
+  n11 --> n494
+  n1 --> n495
+  n5 --> n495
+  n6 --> n495
+  n8 --> n495
+  n37 --> n495
+  n494 --> n495
+  n38 --> n495
+  n30 --> n496
+  n32 --> n497
+  n34 --> n497
+  n39 --> n497
+  n42 --> n497
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1895,16 +1900,17 @@ graph TD
   n484["R455"]:::proven
   n485["R456"]:::proven
   n486["R457"]:::proven
-  n487["R70"]:::proven
-  n488["R87"]:::proven
-  n489["R94"]:::proven
-  n490["R35"]:::proven
-  n491["R48"]:::proven
-  n492["R11"]:::proven
-  n493["R2"]:::proven
-  n494["N1"]:::notFormalized
-  n495["N2"]:::notFormalized
-  n496["N4"]:::notFormalized
+  n487["R458"]:::proven
+  n488["R70"]:::proven
+  n489["R87"]:::proven
+  n490["R94"]:::proven
+  n491["R35"]:::proven
+  n492["R48"]:::proven
+  n493["R11"]:::proven
+  n494["R2"]:::proven
+  n495["N1"]:::notFormalized
+  n496["N2"]:::notFormalized
+  n497["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2824,68 +2830,72 @@ graph TD
   n270 -.-> n486
   n385 -.-> n486
   n485 -.-> n486
-  n44 --> n487
-  n57 --> n487
-  n45 --> n487
-  n101 --> n487
-  n102 --> n487
-  n103 --> n487
-  n78 --> n487
-  n77 --> n487
-  n80 --> n487
-  n60 -.-> n487
-  n93 --> n490
-  n55 --> n490
-  n94 --> n490
-  n81 --> n490
-  n91 --> n490
-  n84 --> n490
-  n58 --> n490
-  n87 --> n490
-  n97 --> n490
-  n489 --> n490
-  n44 --> n490
-  n73 --> n490
-  n56 --> n490
-  n100 --> n490
-  n92 --> n490
-  n85 --> n490
-  n53 --> n490
-  n45 --> n490
-  n89 --> n490
-  n90 --> n490
-  n488 --> n490
-  n82 --> n490
-  n74 --> n490
-  n83 --> n490
-  n76 --> n490
-  n75 --> n490
-  n88 -.-> n490
+  n113 -.-> n487
+  n114 -.-> n487
+  n471 -.-> n487
+  n486 -.-> n487
+  n44 --> n488
+  n57 --> n488
+  n45 --> n488
+  n101 --> n488
+  n102 --> n488
+  n103 --> n488
+  n78 --> n488
+  n77 --> n488
+  n80 --> n488
+  n60 -.-> n488
+  n93 --> n491
   n55 --> n491
-  n490 --> n491
+  n94 --> n491
   n81 --> n491
   n91 --> n491
   n84 --> n491
   n58 --> n491
   n87 --> n491
+  n97 --> n491
+  n490 --> n491
+  n44 --> n491
   n73 --> n491
-  n45 --> n491
+  n56 --> n491
   n100 --> n491
-  n44 -.-> n492
-  n50 -.-> n492
-  n11 -.-> n493
-  n1 -.-> n494
-  n5 -.-> n494
-  n6 -.-> n494
-  n8 -.-> n494
-  n37 -.-> n494
-  n493 -.-> n494
-  n38 -.-> n494
-  n30 -.-> n495
-  n32 -.-> n496
-  n34 -.-> n496
-  n39 -.-> n496
-  n42 -.-> n496
+  n92 --> n491
+  n85 --> n491
+  n53 --> n491
+  n45 --> n491
+  n89 --> n491
+  n90 --> n491
+  n489 --> n491
+  n82 --> n491
+  n74 --> n491
+  n83 --> n491
+  n76 --> n491
+  n75 --> n491
+  n88 -.-> n491
+  n55 --> n492
+  n491 --> n492
+  n81 --> n492
+  n91 --> n492
+  n84 --> n492
+  n58 --> n492
+  n87 --> n492
+  n73 --> n492
+  n45 --> n492
+  n100 --> n492
+  n44 -.-> n493
+  n50 -.-> n493
+  n11 -.-> n494
+  n1 -.-> n495
+  n5 -.-> n495
+  n6 -.-> n495
+  n8 -.-> n495
+  n37 -.-> n495
+  n494 -.-> n495
+  n38 -.-> n495
+  n30 -.-> n496
+  n32 -.-> n497
+  n34 -.-> n497
+  n39 -.-> n497
+  n42 -.-> n497
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6800,6 +6810,14 @@ A CCPC associated with another corporation only through 256(1.2)(a), sharing sha
 On a section 88 winding-up, resource property is distributed for nil, other property at its cost amount, while partnership interests (and, between financial institutions, specified debt obligations) are not disposed of and keep their cost; the parent's cost of other property is the proceeds less any section 80 reduction, plus the bump; and a partnership interest's value for the bump limit leaves out the accrued gain reasonably attributable to the partnership's depreciable property, resource property and inventory, and property dropped into it in the series.
 
 **Lean:** [`Canteen.ITA.WindUpPartnerships.Kind`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L38), [`Canteen.ITA.WindUpPartnerships.proceeds`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L46), [`Canteen.ITA.WindUpPartnerships.disposedFor88_2_1`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L54), [`Canteen.ITA.WindUpPartnerships.baseCost`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L57), [`Canteen.ITA.WindUpPartnerships.parentCost`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L64), [`Canteen.ITA.WindUpPartnerships.Interest`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L70), [`Canteen.ITA.WindUpPartnerships.Interest.valueA`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L86), [`Canteen.ITA.WindUpPartnerships.Interest.excluded`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L90), [`Canteen.ITA.WindUpPartnerships.Interest.bumpValue`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L94), [`Canteen.ITA.WindUpPartnerships.Interest.bumpRoom`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L97), [`Canteen.ITA.WindUpPartnerships.resource_nil`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L101), [`Canteen.ITA.WindUpPartnerships.partnership_not_disposed`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L103), [`Canteen.ITA.WindUpPartnerships.bumpValue_le`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L105), [`Canteen.ITA.WindUpPartnerships.room_le`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L111), [`Canteen.ITA.WindUpPartnerships.explain`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L114)
+
+### R458. Part XIII tax on rents, royalties and similar payments, and its exemptions
+
+**Status:** proven · **Citation:** ITA 212(1)(d), (16) · **Uses:** R82, R83, R442, R457
+
+A non-resident pays 25% (or the treaty rate) on rents, royalties and similar payments: for the use of property or rights in Canada, for know-how or services paid by reference to use, production, sales or profits (not services in selling property or negotiating a contract), for agreeing not to use them, and dependent on use of or production from Canadian property; but not on cultural copyright royalties, short-term railway rolling stock (only where the other country reciprocates), research cost-sharing, rent for property used outside Canada, arm's length payments deductible from a foreign business or for aircraft, or amounts within 212(5).
+
+**Lean:** [`Canteen.ITA.RoyaltyWithholding.Kind`](../../Canteen/ITA/S212/RoyaltyWithholding.lean#L34), [`Canteen.ITA.RoyaltyWithholding.Exclusion`](../../Canteen/ITA/S212/RoyaltyWithholding.lean#L49), [`Canteen.ITA.RoyaltyWithholding.Kind.within`](../../Canteen/ITA/S212/RoyaltyWithholding.lean#L60), [`Canteen.ITA.RoyaltyWithholding.Exclusion.applies`](../../Canteen/ITA/S212/RoyaltyWithholding.lean#L70), [`Canteen.ITA.RoyaltyWithholding.taxable`](../../Canteen/ITA/S212/RoyaltyWithholding.lean#L75), [`Canteen.ITA.RoyaltyWithholding.tax`](../../Canteen/ITA/S212/RoyaltyWithholding.lean#L77), [`Canteen.ITA.RoyaltyWithholding.excluded_nil`](../../Canteen/ITA/S212/RoyaltyWithholding.lean#L81), [`Canteen.ITA.RoyaltyWithholding.tax_le`](../../Canteen/ITA/S212/RoyaltyWithholding.lean#L84), [`Canteen.ITA.RoyaltyWithholding.not_reciprocal`](../../Canteen/ITA/S212/RoyaltyWithholding.lean#L90), [`Canteen.ITA.RoyaltyWithholding.explain`](../../Canteen/ITA/S212/RoyaltyWithholding.lean#L94)
 
 ### R70. A corporation's year, to taxable income and tax
 
