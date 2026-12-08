@@ -515,6 +515,7 @@ Canteen/
     S85/RolloverElections.lean    85(6) to (9), 212.2: rollover elections
     S94/NonResidentTrustLimits.lean94(4), (5.2), (14), (15): non-resident trust limits
     S15/ForeignDivisions.lean     15(1.5), (2.12), (2.13), (2.15): foreign divisions and late PLOI elections
+    S85/CostContinuity.lean       85(5), (5.1), 87(2.12), 186(5): cost continuity
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

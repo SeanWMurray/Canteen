@@ -448,6 +448,7 @@ import Canteen.ITA.S142.InsurerTransition
 import Canteen.ITA.S85.RolloverElections
 import Canteen.ITA.S94.NonResidentTrustLimits
 import Canteen.ITA.S15.ForeignDivisions
+import Canteen.ITA.S85.CostContinuity
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6579,6 +6580,19 @@ def blueprint : Blueprint where
             ``ForeignDivisions.cost_eq_proceeds, ``ForeignDivisions.penalty_mono, ``ForeignDivisions.unpaid,
             ``ForeignDivisions.explain],
           uses := ["R32", "R33", "R424", "R448"] },
+        { id := "R450", kind := .law, title := "Continuity on rollovers and amalgamations: depreciable cost, employees' tools, the interest-limit loss add-back, and subject corporations", citation := "ITA 85(5), (5.1), 87(2.12), 186(5)"
+          statement := "Depreciable property rolled into a corporation for less than its capital cost keeps the transferor's " ++
+            "capital cost, the shortfall deemed allowance already claimed (an employee's tools likewise at their " ++
+            "original cost); an amalgamated corporation deducting a predecessor's loss computes the 18.2 add-back " ++
+            "with that predecessor's loss year; and a subject corporation is private for 87(2)(aa) and 129, its " ++
+            "non-eligible refundable dividend tax on hand leaving out the Part I refundable portion."
+          lean := [``CostContinuity.Transfer, ``CostContinuity.Transfer.capitalCost,
+            ``CostContinuity.Transfer.deemedAllowance, ``CostContinuity.Transfer.undepreciated,
+            ``CostContinuity.LossYear, ``CostContinuity.addBack, ``CostContinuity.amalgamatedAddBack,
+            ``CostContinuity.Purpose, ``CostContinuity.deemedPrivate, ``CostContinuity.subjectNerdtoh,
+            ``CostContinuity.no_double, ``CostContinuity.addBack_le, ``CostContinuity.subject_le,
+            ``CostContinuity.explain],
+          uses := ["R17", "R24", "R45", "R111", "R144", "R421", "R449"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

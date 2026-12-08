@@ -446,6 +446,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S85/RolloverElections.lean`: 85(6) to (9), 212.2: rollover elections
 - `S94/NonResidentTrustLimits.lean`: 94(4), (5.2), (14), (15): non-resident trust limits
 - `S15/ForeignDivisions.lean`: 15(1.5), (2.12), (2.13), (2.15): foreign divisions and late pertinent loan elections
+- `S85/CostContinuity.lean`: 85(5), (5.1), 87(2.12), 186(5): cost continuity on rollovers and amalgamations
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

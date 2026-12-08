@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 489 statements:** 470 proven, 16 encoded, 3 not formalized.
+**Status of the 490 statements:** 471 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -489,16 +489,17 @@ graph TD
   n476["R447 · Section 85 elections: the deadline, late and amended elections and their penalty; and non-residents stripping demutualization shares"]:::proven
   n477["R448 · Non-resident trusts: where deemed residence does not reach, the year of ceasing, widely held listed property, and the anti-avoidance rules"]:::proven
   n478["R449 · Foreign divisions of non-resident corporations, and late pertinent loan or indebtedness elections"]:::proven
-  n479["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n480["R87 · The student loan interest credit"]:::proven
-  n481["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n482["R35 · An individual's year, to taxable income and tax"]:::proven
-  n483["R48 · The minimum tax"]:::proven
-  n484["R11 · The principal residence exemption"]:::proven
-  n485["R2 · Cost of the substituted property"]:::proven
-  n486["N1 · Inputs decided by other provisions"]:::notFormalized
-  n487["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n488["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n479["R450 · Continuity on rollovers and amalgamations: depreciable cost, employees' tools, the interest-limit loss add-back, and subject corporations"]:::proven
+  n480["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n481["R87 · The student loan interest credit"]:::proven
+  n482["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n483["R35 · An individual's year, to taxable income and tax"]:::proven
+  n484["R48 · The minimum tax"]:::proven
+  n485["R11 · The principal residence exemption"]:::proven
+  n486["R2 · Cost of the substituted property"]:::proven
+  n487["N1 · Inputs decided by other provisions"]:::notFormalized
+  n488["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n489["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1295,59 +1296,66 @@ graph TD
   n67 --> n478
   n453 --> n478
   n477 --> n478
-  n44 --> n479
-  n45 --> n479
-  n57 --> n479
-  n60 --> n479
-  n77 --> n479
+  n51 --> n479
+  n58 --> n479
   n78 --> n479
-  n80 --> n479
-  n101 --> n479
-  n102 --> n479
-  n103 --> n479
-  n44 --> n482
-  n45 --> n482
-  n53 --> n482
-  n55 --> n482
-  n56 --> n482
-  n58 --> n482
-  n73 --> n482
-  n74 --> n482
-  n75 --> n482
-  n76 --> n482
-  n81 --> n482
-  n82 --> n482
-  n83 --> n482
-  n84 --> n482
-  n85 --> n482
-  n87 --> n482
-  n88 --> n482
-  n89 --> n482
-  n90 --> n482
-  n91 --> n482
-  n92 --> n482
-  n93 --> n482
-  n94 --> n482
-  n97 --> n482
-  n100 --> n482
-  n480 --> n482
-  n481 --> n482
+  n140 --> n479
+  n173 --> n479
+  n450 --> n479
+  n478 --> n479
+  n44 --> n480
+  n45 --> n480
+  n57 --> n480
+  n60 --> n480
+  n77 --> n480
+  n78 --> n480
+  n80 --> n480
+  n101 --> n480
+  n102 --> n480
+  n103 --> n480
+  n44 --> n483
+  n45 --> n483
+  n53 --> n483
+  n55 --> n483
+  n56 --> n483
+  n58 --> n483
+  n73 --> n483
+  n74 --> n483
+  n75 --> n483
+  n76 --> n483
+  n81 --> n483
+  n82 --> n483
+  n83 --> n483
+  n84 --> n483
+  n85 --> n483
+  n87 --> n483
+  n88 --> n483
+  n89 --> n483
+  n90 --> n483
+  n91 --> n483
+  n92 --> n483
+  n93 --> n483
+  n94 --> n483
+  n97 --> n483
+  n100 --> n483
+  n481 --> n483
   n482 --> n483
-  n44 --> n484
-  n50 --> n484
-  n11 --> n485
-  n1 --> n486
-  n5 --> n486
-  n6 --> n486
-  n8 --> n486
-  n37 --> n486
-  n485 --> n486
-  n38 --> n486
-  n30 --> n487
-  n32 --> n488
-  n34 --> n488
-  n39 --> n488
-  n42 --> n488
+  n483 --> n484
+  n44 --> n485
+  n50 --> n485
+  n11 --> n486
+  n1 --> n487
+  n5 --> n487
+  n6 --> n487
+  n8 --> n487
+  n37 --> n487
+  n486 --> n487
+  n38 --> n487
+  n30 --> n488
+  n32 --> n489
+  n34 --> n489
+  n39 --> n489
+  n42 --> n489
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1843,16 +1851,17 @@ graph TD
   n476["R447"]:::proven
   n477["R448"]:::proven
   n478["R449"]:::proven
-  n479["R70"]:::proven
-  n480["R87"]:::proven
-  n481["R94"]:::proven
-  n482["R35"]:::proven
-  n483["R48"]:::proven
-  n484["R11"]:::proven
-  n485["R2"]:::proven
-  n486["N1"]:::notFormalized
-  n487["N2"]:::notFormalized
-  n488["N4"]:::notFormalized
+  n479["R450"]:::proven
+  n480["R70"]:::proven
+  n481["R87"]:::proven
+  n482["R94"]:::proven
+  n483["R35"]:::proven
+  n484["R48"]:::proven
+  n485["R11"]:::proven
+  n486["R2"]:::proven
+  n487["N1"]:::notFormalized
+  n488["N2"]:::notFormalized
+  n489["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2736,68 +2745,75 @@ graph TD
   n67 -.-> n478
   n453 -.-> n478
   n477 -.-> n478
-  n44 --> n479
-  n57 --> n479
-  n45 --> n479
-  n101 --> n479
-  n102 --> n479
-  n103 --> n479
-  n78 --> n479
-  n77 --> n479
-  n80 --> n479
-  n60 -.-> n479
-  n93 --> n482
-  n55 --> n482
-  n94 --> n482
-  n81 --> n482
-  n91 --> n482
-  n84 --> n482
-  n58 --> n482
-  n87 --> n482
-  n97 --> n482
-  n481 --> n482
-  n44 --> n482
-  n73 --> n482
-  n56 --> n482
-  n100 --> n482
-  n92 --> n482
-  n85 --> n482
-  n53 --> n482
-  n45 --> n482
-  n89 --> n482
-  n90 --> n482
-  n480 --> n482
-  n82 --> n482
-  n74 --> n482
-  n83 --> n482
-  n76 --> n482
-  n75 --> n482
-  n88 -.-> n482
+  n51 -.-> n479
+  n58 -.-> n479
+  n78 -.-> n479
+  n140 -.-> n479
+  n173 -.-> n479
+  n450 -.-> n479
+  n478 -.-> n479
+  n44 --> n480
+  n57 --> n480
+  n45 --> n480
+  n101 --> n480
+  n102 --> n480
+  n103 --> n480
+  n78 --> n480
+  n77 --> n480
+  n80 --> n480
+  n60 -.-> n480
+  n93 --> n483
   n55 --> n483
-  n482 --> n483
+  n94 --> n483
   n81 --> n483
   n91 --> n483
   n84 --> n483
   n58 --> n483
   n87 --> n483
+  n97 --> n483
+  n482 --> n483
+  n44 --> n483
   n73 --> n483
-  n45 --> n483
+  n56 --> n483
   n100 --> n483
-  n44 -.-> n484
-  n50 -.-> n484
-  n11 -.-> n485
-  n1 -.-> n486
-  n5 -.-> n486
-  n6 -.-> n486
-  n8 -.-> n486
-  n37 -.-> n486
-  n485 -.-> n486
-  n38 -.-> n486
-  n30 -.-> n487
-  n32 -.-> n488
-  n34 -.-> n488
-  n39 -.-> n488
-  n42 -.-> n488
+  n92 --> n483
+  n85 --> n483
+  n53 --> n483
+  n45 --> n483
+  n89 --> n483
+  n90 --> n483
+  n481 --> n483
+  n82 --> n483
+  n74 --> n483
+  n83 --> n483
+  n76 --> n483
+  n75 --> n483
+  n88 -.-> n483
+  n55 --> n484
+  n483 --> n484
+  n81 --> n484
+  n91 --> n484
+  n84 --> n484
+  n58 --> n484
+  n87 --> n484
+  n73 --> n484
+  n45 --> n484
+  n100 --> n484
+  n44 -.-> n485
+  n50 -.-> n485
+  n11 -.-> n486
+  n1 -.-> n487
+  n5 -.-> n487
+  n6 -.-> n487
+  n8 -.-> n487
+  n37 -.-> n487
+  n486 -.-> n487
+  n38 -.-> n487
+  n30 -.-> n488
+  n32 -.-> n489
+  n34 -.-> n489
+  n39 -.-> n489
+  n42 -.-> n489
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6648,6 +6664,14 @@ A deemed-resident trust is resident for taxing its income but not for 75(2), 128
 When a non-resident corporation divides under foreign law, a shareholder receiving new shares has a dividend in kind (pro rata) or a benefit (otherwise) equal to their value, the original corporation has no gain on distributing them, and property passing to a new corporation moves at fair market value; a late election to treat a loan as a pertinent loan or indebtedness is on time if made within three years with a $100-a-month penalty paid; and amalgamated and wound-up corporations continue their predecessors for those rules.
 
 **Lean:** [`Canteen.ITA.ForeignDivisions.Division`](../../Canteen/ITA/S15/ForeignDivisions.lean#L33), [`Canteen.ITA.ForeignDivisions.Treatment`](../../Canteen/ITA/S15/ForeignDivisions.lean#L42), [`Canteen.ITA.ForeignDivisions.Division.treatment`](../../Canteen/ITA/S15/ForeignDivisions.lean#L49), [`Canteen.ITA.ForeignDivisions.Treatment.amount`](../../Canteen/ITA/S15/ForeignDivisions.lean#L55), [`Canteen.ITA.ForeignDivisions.distributionGain`](../../Canteen/ITA/S15/ForeignDivisions.lean#L61), [`Canteen.ITA.ForeignDivisions.proceeds`](../../Canteen/ITA/S15/ForeignDivisions.lean#L64), [`Canteen.ITA.ForeignDivisions.newCost`](../../Canteen/ITA/S15/ForeignDivisions.lean#L67), [`Canteen.ITA.ForeignDivisions.propertyGain`](../../Canteen/ITA/S15/ForeignDivisions.lean#L70), [`Canteen.ITA.ForeignDivisions.penalty`](../../Canteen/ITA/S15/ForeignDivisions.lean#L75), [`Canteen.ITA.ForeignDivisions.lateElectionValid`](../../Canteen/ITA/S15/ForeignDivisions.lean#L78), [`Canteen.ITA.ForeignDivisions.Reorganization`](../../Canteen/ITA/S15/ForeignDivisions.lean#L84), [`Canteen.ITA.ForeignDivisions.continues`](../../Canteen/ITA/S15/ForeignDivisions.lean#L90), [`Canteen.ITA.ForeignDivisions.amount_eq`](../../Canteen/ITA/S15/ForeignDivisions.lean#L96), [`Canteen.ITA.ForeignDivisions.cost_eq_proceeds`](../../Canteen/ITA/S15/ForeignDivisions.lean#L100), [`Canteen.ITA.ForeignDivisions.penalty_mono`](../../Canteen/ITA/S15/ForeignDivisions.lean#L102), [`Canteen.ITA.ForeignDivisions.unpaid`](../../Canteen/ITA/S15/ForeignDivisions.lean#L104), [`Canteen.ITA.ForeignDivisions.explain`](../../Canteen/ITA/S15/ForeignDivisions.lean#L107)
+
+### R450. Continuity on rollovers and amalgamations: depreciable cost, employees' tools, the interest-limit loss add-back, and subject corporations
+
+**Status:** proven · **Citation:** ITA 85(5), (5.1), 87(2.12), 186(5) · **Uses:** R17, R24, R45, R111, R144, R421, R449
+
+Depreciable property rolled into a corporation for less than its capital cost keeps the transferor's capital cost, the shortfall deemed allowance already claimed (an employee's tools likewise at their original cost); an amalgamated corporation deducting a predecessor's loss computes the 18.2 add-back with that predecessor's loss year; and a subject corporation is private for 87(2)(aa) and 129, its non-eligible refundable dividend tax on hand leaving out the Part I refundable portion.
+
+**Lean:** [`Canteen.ITA.CostContinuity.Transfer`](../../Canteen/ITA/S85/CostContinuity.lean#L37), [`Canteen.ITA.CostContinuity.Transfer.capitalCost`](../../Canteen/ITA/S85/CostContinuity.lean#L44), [`Canteen.ITA.CostContinuity.Transfer.deemedAllowance`](../../Canteen/ITA/S85/CostContinuity.lean#L48), [`Canteen.ITA.CostContinuity.Transfer.undepreciated`](../../Canteen/ITA/S85/CostContinuity.lean#L51), [`Canteen.ITA.CostContinuity.LossYear`](../../Canteen/ITA/S85/CostContinuity.lean#L56), [`Canteen.ITA.CostContinuity.addBack`](../../Canteen/ITA/S85/CostContinuity.lean#L63), [`Canteen.ITA.CostContinuity.amalgamatedAddBack`](../../Canteen/ITA/S85/CostContinuity.lean#L67), [`Canteen.ITA.CostContinuity.Purpose`](../../Canteen/ITA/S85/CostContinuity.lean#L74), [`Canteen.ITA.CostContinuity.deemedPrivate`](../../Canteen/ITA/S85/CostContinuity.lean#L80), [`Canteen.ITA.CostContinuity.subjectNerdtoh`](../../Canteen/ITA/S85/CostContinuity.lean#L85), [`Canteen.ITA.CostContinuity.no_double`](../../Canteen/ITA/S85/CostContinuity.lean#L89), [`Canteen.ITA.CostContinuity.addBack_le`](../../Canteen/ITA/S85/CostContinuity.lean#L93), [`Canteen.ITA.CostContinuity.subject_le`](../../Canteen/ITA/S85/CostContinuity.lean#L100), [`Canteen.ITA.CostContinuity.explain`](../../Canteen/ITA/S85/CostContinuity.lean#L105)
 
 ### R70. A corporation's year, to taxable income and tax
 
