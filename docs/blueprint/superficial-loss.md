@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 496 statements:** 477 proven, 16 encoded, 3 not formalized.
+**Status of the 497 statements:** 478 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -496,16 +496,17 @@ graph TD
   n483["R454 · Farm property passing within the family: depreciable cost, NISA funds, family farm users, and a minor child's farm gains"]:::proven
   n484["R455 · Short-term rentals: 2024 compliance relief and reassessment"]:::proven
   n485["R456 · The refundable research credit for corporations associated only through rights to shares"]:::proven
-  n486["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n487["R87 · The student loan interest credit"]:::proven
-  n488["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n489["R35 · An individual's year, to taxable income and tax"]:::proven
-  n490["R48 · The minimum tax"]:::proven
-  n491["R11 · The principal residence exemption"]:::proven
-  n492["R2 · Cost of the substituted property"]:::proven
-  n493["N1 · Inputs decided by other provisions"]:::notFormalized
-  n494["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n495["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n486["R457 · Winding up a subsidiary: resource property, partnership interests, financial institutions' debts, and the bump on a partnership interest"]:::proven
+  n487["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n488["R87 · The student loan interest credit"]:::proven
+  n489["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n490["R35 · An individual's year, to taxable income and tax"]:::proven
+  n491["R48 · The minimum tax"]:::proven
+  n492["R11 · The principal residence exemption"]:::proven
+  n493["R2 · Cost of the substituted property"]:::proven
+  n494["N1 · Inputs decided by other provisions"]:::notFormalized
+  n495["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n496["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1330,59 +1331,67 @@ graph TD
   n195 --> n485
   n340 --> n485
   n484 --> n485
-  n44 --> n486
-  n45 --> n486
-  n57 --> n486
-  n60 --> n486
-  n77 --> n486
-  n78 --> n486
-  n80 --> n486
-  n101 --> n486
-  n102 --> n486
-  n103 --> n486
-  n44 --> n489
-  n45 --> n489
-  n53 --> n489
-  n55 --> n489
-  n56 --> n489
-  n58 --> n489
-  n73 --> n489
-  n74 --> n489
-  n75 --> n489
-  n76 --> n489
-  n81 --> n489
-  n82 --> n489
-  n83 --> n489
-  n84 --> n489
-  n85 --> n489
-  n87 --> n489
-  n88 --> n489
-  n89 --> n489
-  n90 --> n489
-  n91 --> n489
-  n92 --> n489
-  n93 --> n489
-  n94 --> n489
-  n97 --> n489
-  n100 --> n489
-  n487 --> n489
-  n488 --> n489
+  n66 --> n486
+  n130 --> n486
+  n166 --> n486
+  n170 --> n486
+  n187 --> n486
+  n270 --> n486
+  n385 --> n486
+  n485 --> n486
+  n44 --> n487
+  n45 --> n487
+  n57 --> n487
+  n60 --> n487
+  n77 --> n487
+  n78 --> n487
+  n80 --> n487
+  n101 --> n487
+  n102 --> n487
+  n103 --> n487
+  n44 --> n490
+  n45 --> n490
+  n53 --> n490
+  n55 --> n490
+  n56 --> n490
+  n58 --> n490
+  n73 --> n490
+  n74 --> n490
+  n75 --> n490
+  n76 --> n490
+  n81 --> n490
+  n82 --> n490
+  n83 --> n490
+  n84 --> n490
+  n85 --> n490
+  n87 --> n490
+  n88 --> n490
+  n89 --> n490
+  n90 --> n490
+  n91 --> n490
+  n92 --> n490
+  n93 --> n490
+  n94 --> n490
+  n97 --> n490
+  n100 --> n490
+  n488 --> n490
   n489 --> n490
-  n44 --> n491
-  n50 --> n491
-  n11 --> n492
-  n1 --> n493
-  n5 --> n493
-  n6 --> n493
-  n8 --> n493
-  n37 --> n493
-  n492 --> n493
-  n38 --> n493
-  n30 --> n494
-  n32 --> n495
-  n34 --> n495
-  n39 --> n495
-  n42 --> n495
+  n490 --> n491
+  n44 --> n492
+  n50 --> n492
+  n11 --> n493
+  n1 --> n494
+  n5 --> n494
+  n6 --> n494
+  n8 --> n494
+  n37 --> n494
+  n493 --> n494
+  n38 --> n494
+  n30 --> n495
+  n32 --> n496
+  n34 --> n496
+  n39 --> n496
+  n42 --> n496
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1885,16 +1894,17 @@ graph TD
   n483["R454"]:::proven
   n484["R455"]:::proven
   n485["R456"]:::proven
-  n486["R70"]:::proven
-  n487["R87"]:::proven
-  n488["R94"]:::proven
-  n489["R35"]:::proven
-  n490["R48"]:::proven
-  n491["R11"]:::proven
-  n492["R2"]:::proven
-  n493["N1"]:::notFormalized
-  n494["N2"]:::notFormalized
-  n495["N4"]:::notFormalized
+  n486["R457"]:::proven
+  n487["R70"]:::proven
+  n488["R87"]:::proven
+  n489["R94"]:::proven
+  n490["R35"]:::proven
+  n491["R48"]:::proven
+  n492["R11"]:::proven
+  n493["R2"]:::proven
+  n494["N1"]:::notFormalized
+  n495["N2"]:::notFormalized
+  n496["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2806,68 +2816,76 @@ graph TD
   n195 -.-> n485
   n340 -.-> n485
   n484 -.-> n485
-  n44 --> n486
-  n57 --> n486
-  n45 --> n486
-  n101 --> n486
-  n102 --> n486
-  n103 --> n486
-  n78 --> n486
-  n77 --> n486
-  n80 --> n486
-  n60 -.-> n486
-  n93 --> n489
-  n55 --> n489
-  n94 --> n489
-  n81 --> n489
-  n91 --> n489
-  n84 --> n489
-  n58 --> n489
-  n87 --> n489
-  n97 --> n489
-  n488 --> n489
-  n44 --> n489
-  n73 --> n489
-  n56 --> n489
-  n100 --> n489
-  n92 --> n489
-  n85 --> n489
-  n53 --> n489
-  n45 --> n489
-  n89 --> n489
-  n90 --> n489
-  n487 --> n489
-  n82 --> n489
-  n74 --> n489
-  n83 --> n489
-  n76 --> n489
-  n75 --> n489
-  n88 -.-> n489
+  n66 -.-> n486
+  n130 -.-> n486
+  n166 -.-> n486
+  n170 -.-> n486
+  n187 -.-> n486
+  n270 -.-> n486
+  n385 -.-> n486
+  n485 -.-> n486
+  n44 --> n487
+  n57 --> n487
+  n45 --> n487
+  n101 --> n487
+  n102 --> n487
+  n103 --> n487
+  n78 --> n487
+  n77 --> n487
+  n80 --> n487
+  n60 -.-> n487
+  n93 --> n490
   n55 --> n490
-  n489 --> n490
+  n94 --> n490
   n81 --> n490
   n91 --> n490
   n84 --> n490
   n58 --> n490
   n87 --> n490
+  n97 --> n490
+  n489 --> n490
+  n44 --> n490
   n73 --> n490
-  n45 --> n490
+  n56 --> n490
   n100 --> n490
-  n44 -.-> n491
-  n50 -.-> n491
-  n11 -.-> n492
-  n1 -.-> n493
-  n5 -.-> n493
-  n6 -.-> n493
-  n8 -.-> n493
-  n37 -.-> n493
-  n492 -.-> n493
-  n38 -.-> n493
-  n30 -.-> n494
-  n32 -.-> n495
-  n34 -.-> n495
-  n39 -.-> n495
-  n42 -.-> n495
+  n92 --> n490
+  n85 --> n490
+  n53 --> n490
+  n45 --> n490
+  n89 --> n490
+  n90 --> n490
+  n488 --> n490
+  n82 --> n490
+  n74 --> n490
+  n83 --> n490
+  n76 --> n490
+  n75 --> n490
+  n88 -.-> n490
+  n55 --> n491
+  n490 --> n491
+  n81 --> n491
+  n91 --> n491
+  n84 --> n491
+  n58 --> n491
+  n87 --> n491
+  n73 --> n491
+  n45 --> n491
+  n100 --> n491
+  n44 -.-> n492
+  n50 -.-> n492
+  n11 -.-> n493
+  n1 -.-> n494
+  n5 -.-> n494
+  n6 -.-> n494
+  n8 -.-> n494
+  n37 -.-> n494
+  n493 -.-> n494
+  n38 -.-> n494
+  n30 -.-> n495
+  n32 -.-> n496
+  n34 -.-> n496
+  n39 -.-> n496
+  n42 -.-> n496
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6774,6 +6792,14 @@ A short-term rental in a province or municipality requiring registration, a lice
 A CCPC associated with another corporation only through 256(1.2)(a), sharing shareholders with it but with at least one shareholder of either not a shareholder of the other, is not associated with it for the part of its refundable investment tax credit in respect of qualified expenditures, if the Minister is satisfied they are not otherwise associated and the differing shareholders are not there to meet this rule or 127(10.22).
 
 **Lean:** [`Canteen.ITA.RefundAssociation.Pair`](../../Canteen/ITA/S127/RefundAssociation.lean#L23), [`Canteen.ITA.RefundAssociation.Pair.dissociated`](../../Canteen/ITA/S127/RefundAssociation.lean#L38), [`Canteen.ITA.RefundAssociation.Pair.associatedForRefund`](../../Canteen/ITA/S127/RefundAssociation.lean#L43), [`Canteen.ITA.RefundAssociation.Pair.countedCapital`](../../Canteen/ITA/S127/RefundAssociation.lean#L46), [`Canteen.ITA.RefundAssociation.needs_minister`](../../Canteen/ITA/S127/RefundAssociation.lean#L50), [`Canteen.ITA.RefundAssociation.counted_ge`](../../Canteen/ITA/S127/RefundAssociation.lean#L53), [`Canteen.ITA.RefundAssociation.explain`](../../Canteen/ITA/S127/RefundAssociation.lean#L59)
+
+### R457. Winding up a subsidiary: resource property, partnership interests, financial institutions' debts, and the bump on a partnership interest
+
+**Status:** proven · **Citation:** ITA 88(1)(a)(i), (a.1) to (a.3), (c)(i), (d)(ii.1), (e) · **Uses:** R32, R101, R137, R141, R158, R241, R356, R456
+
+On a section 88 winding-up, resource property is distributed for nil, other property at its cost amount, while partnership interests (and, between financial institutions, specified debt obligations) are not disposed of and keep their cost; the parent's cost of other property is the proceeds less any section 80 reduction, plus the bump; and a partnership interest's value for the bump limit leaves out the accrued gain reasonably attributable to the partnership's depreciable property, resource property and inventory, and property dropped into it in the series.
+
+**Lean:** [`Canteen.ITA.WindUpPartnerships.Kind`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L38), [`Canteen.ITA.WindUpPartnerships.proceeds`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L46), [`Canteen.ITA.WindUpPartnerships.disposedFor88_2_1`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L54), [`Canteen.ITA.WindUpPartnerships.baseCost`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L57), [`Canteen.ITA.WindUpPartnerships.parentCost`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L64), [`Canteen.ITA.WindUpPartnerships.Interest`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L70), [`Canteen.ITA.WindUpPartnerships.Interest.valueA`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L86), [`Canteen.ITA.WindUpPartnerships.Interest.excluded`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L90), [`Canteen.ITA.WindUpPartnerships.Interest.bumpValue`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L94), [`Canteen.ITA.WindUpPartnerships.Interest.bumpRoom`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L97), [`Canteen.ITA.WindUpPartnerships.resource_nil`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L101), [`Canteen.ITA.WindUpPartnerships.partnership_not_disposed`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L103), [`Canteen.ITA.WindUpPartnerships.bumpValue_le`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L105), [`Canteen.ITA.WindUpPartnerships.room_le`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L111), [`Canteen.ITA.WindUpPartnerships.explain`](../../Canteen/ITA/S88/WindUpPartnerships.lean#L114)
 
 ### R70. A corporation's year, to taxable income and tax
 

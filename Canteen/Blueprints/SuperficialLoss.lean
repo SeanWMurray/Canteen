@@ -455,6 +455,7 @@ import Canteen.ITA.S48_1.GoingPublicElection
 import Canteen.ITA.S73.FamilyFarmRules
 import Canteen.ITA.S67_7.RentalRelief2024
 import Canteen.ITA.S127.RefundAssociation
+import Canteen.ITA.S88.WindUpPartnerships
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6682,6 +6683,21 @@ def blueprint : Blueprint where
             ``RefundAssociation.Pair.associatedForRefund, ``RefundAssociation.Pair.countedCapital,
             ``RefundAssociation.needs_minister, ``RefundAssociation.counted_ge, ``RefundAssociation.explain],
           uses := ["R73", "R166", "R311", "R455"] },
+        { id := "R457", kind := .law, title := "Winding up a subsidiary: resource property, partnership interests, financial institutions' debts, and the bump on a partnership interest", citation := "ITA 88(1)(a)(i), (a.1) to (a.3), (c)(i), (d)(ii.1), (e)"
+          statement := "On a section 88 winding-up, resource property is distributed for nil, other property at its cost amount, " ++
+            "while partnership interests (and, between financial institutions, specified debt obligations) are not " ++
+            "disposed of and keep their cost; the parent's cost of other property is the proceeds less any section 80 " ++
+            "reduction, plus the bump; and a partnership interest's value for the bump limit leaves out the accrued " ++
+            "gain reasonably attributable to the partnership's depreciable property, resource property and inventory, " ++
+            "and property dropped into it in the series."
+          lean := [``WindUpPartnerships.Kind, ``WindUpPartnerships.proceeds,
+            ``WindUpPartnerships.disposedFor88_2_1, ``WindUpPartnerships.baseCost,
+            ``WindUpPartnerships.parentCost, ``WindUpPartnerships.Interest,
+            ``WindUpPartnerships.Interest.valueA, ``WindUpPartnerships.Interest.excluded,
+            ``WindUpPartnerships.Interest.bumpValue, ``WindUpPartnerships.Interest.bumpRoom,
+            ``WindUpPartnerships.resource_nil, ``WindUpPartnerships.partnership_not_disposed,
+            ``WindUpPartnerships.bumpValue_le, ``WindUpPartnerships.room_le, ``WindUpPartnerships.explain],
+          uses := ["R32", "R101", "R137", "R141", "R158", "R241", "R356", "R456"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
