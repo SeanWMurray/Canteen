@@ -444,6 +444,7 @@ import Canteen.ITA.S67_7.RentalRelief2024
 import Canteen.ITA.S127.RefundAssociation
 import Canteen.ITA.S88.WindUpPartnerships
 import Canteen.ITA.S212.RoyaltyWithholding
+import Canteen.ITA.S20.WarrantyReserves
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1003,6 +1004,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S127.RefundAssociation, "127.1(2.2), (2.3) refund association"),
    (`Canteen.ITA.S88.WindUpPartnerships, "88(1)(d)(ii.1) partnership bump"),
    (`Canteen.ITA.S212.RoyaltyWithholding, "212(1)(d) royalty withholding"),
+   (`Canteen.ITA.S20.WarrantyReserves, "20(1)(m.1), (6), (7) warranty reserves"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

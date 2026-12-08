@@ -524,6 +524,7 @@ Canteen/
     S127/RefundAssociation.lean   127.1(2.1) to (2.3): refund association
     S88/WindUpPartnerships.lean   88(1)(a)(i), (a.1) to (a.3), (c)(i), (d)(ii.1), (e): wind-up partnerships
     S212/RoyaltyWithholding.lean  212(1)(d), (16): royalty withholding
+    S20/WarrantyReserves.lean     20(1)(m.1), 20(6), (7): warranty reserves
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

@@ -486,6 +486,7 @@ import Canteen.ITA.S67_7.RentalRelief2024
 import Canteen.ITA.S127.RefundAssociation
 import Canteen.ITA.S88.WindUpPartnerships
 import Canteen.ITA.S212.RoyaltyWithholding
+import Canteen.ITA.S20.WarrantyReserves
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1017,3 +1018,4 @@ import Canteen.Tests.RentalRelief2024
 import Canteen.Tests.RefundAssociation
 import Canteen.Tests.WindUpPartnerships
 import Canteen.Tests.RoyaltyWithholding
+import Canteen.Tests.WarrantyReserves

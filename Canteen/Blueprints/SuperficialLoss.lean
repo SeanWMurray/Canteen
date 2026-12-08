@@ -457,6 +457,7 @@ import Canteen.ITA.S67_7.RentalRelief2024
 import Canteen.ITA.S127.RefundAssociation
 import Canteen.ITA.S88.WindUpPartnerships
 import Canteen.ITA.S212.RoyaltyWithholding
+import Canteen.ITA.S20.WarrantyReserves
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6712,6 +6713,17 @@ def blueprint : Blueprint where
             ``RoyaltyWithholding.taxable, ``RoyaltyWithholding.tax, ``RoyaltyWithholding.excluded_nil,
             ``RoyaltyWithholding.tax_le, ``RoyaltyWithholding.not_reciprocal, ``RoyaltyWithholding.explain],
           uses := ["R82", "R83", "R442", "R457"] },
+        { id := "R459", kind := .law, title := "Reserves for extended warranties, food, drink and transportation, and reserves not allowed", citation := "ITA 20(1)(m.1), 20(6), (7)"
+          statement := "A manufacturer selling arm's length extended warranties on its own (or a related corporation's) products " ++
+            "may reserve for future goods and services up to the premium it paid a Canadian insurer for the later " ++
+            "liability; reserves for undelivered food, drink and transportation are capped at the year's receipts for " ++
+            "them; and 20(1)(m) allows no reserve for warranties, cash-method businesses, insurance (other than a " ++
+            "non-life insurer's prescribed policy reserve) or reclamation obligations."
+          lean := [``WarrantyReserves.Warranty, ``WarrantyReserves.Warranty.reserve,
+            ``WarrantyReserves.foodOrTransportReserve, ``WarrantyReserves.Purpose, ``WarrantyReserves.allowed,
+            ``WarrantyReserves.reserve_le_premium, ``WarrantyReserves.no_warranty_reserve,
+            ``WarrantyReserves.food_le, ``WarrantyReserves.explain],
+          uses := ["R78", "R167", "R249", "R458"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
