@@ -470,6 +470,7 @@ import Canteen.ITA.S67.JointVehiclesAndFines
 import Canteen.ITA.S101.PartnershipFarmland
 import Canteen.ITA.S256.ControlAcquisition
 import Canteen.ITA.S96.AtRiskReductions
+import Canteen.ITA.S212.OtherBusinessWithholding
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6878,6 +6879,15 @@ def blueprint : Blueprint where
             ``AtRiskReductions.credits_reduce, ``AtRiskReductions.transferee_le,
             ``AtRiskReductions.partnership_no_lpl],
           uses := ["R101", "R470"] },
+        { id := "R472", kind := .law, title := "Part XIII on timber royalties, patronage dividends and restrictive covenant amounts", citation := "ITA 212(1)(e), (g), (i)"
+          statement := "A non-resident pays 25% (or a lower treaty rate) on timber royalties computed by the timber cut, on " ++
+            "patronage dividends, and on restrictive covenant amounts that would be income if it were resident, other " ++
+            "than amounts 214(15) deems interest."
+          lean := [``OtherBusinessWithholding.Payment, ``OtherBusinessWithholding.Payment.amount,
+            ``OtherBusinessWithholding.Payment.taxable, ``OtherBusinessWithholding.Payment.tax,
+            ``OtherBusinessWithholding.explain, ``OtherBusinessWithholding.tax_le,
+            ``OtherBusinessWithholding.lump_sum_timber, ``OtherBusinessWithholding.deemed_interest],
+          uses := ["R82", "R150", "R471"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

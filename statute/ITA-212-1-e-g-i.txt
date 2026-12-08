@@ -1,0 +1,13 @@
+Income Tax Act, paragraphs 212(1)(e), (g) and (i)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+212(1) Every non-resident person shall pay an income tax of 25% on every amount that a person resident in Canada pays or credits, or is deemed by Part I to pay or credit, to the non-resident person as, on account or in lieu of payment of, or in satisfaction of, ...
+
+212(1)(e) a timber royalty in respect of a timber resource property or a timber limit in Canada (which, for the purposes of this Part, includes any consideration for a right under or pursuant to which a right to cut or take timber from a timber resource property or a timber limit in Canada is obtained or derived, to the extent that the consideration is dependent on, or computed by reference to, the amount of timber cut or taken);
+
+212(1)(g) a patronage dividend, that is, a payment made pursuant to an allocation in proportion to patronage as defined by section 135 or an amount that would, under subsection 135(7), be included in computing the non-resident person’s income if that person were resident in Canada;
+
+212(1)(i) an amount that would, if the non-resident person had been resident in Canada throughout the taxation year in which the amount was received or receivable, be required by paragraph 56(1)(m) or subsection 56.4(2) to be included in computing the non-resident person’s income for the taxation year, except an amount deemed to be a payment of interest and referred to in subsection 214(15);
