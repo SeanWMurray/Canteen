@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 522 statements:** 503 proven, 16 encoded, 3 not formalized.
+**Status of the 523 statements:** 504 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -522,16 +522,17 @@ graph TD
   n509["R480 · Resource property bought shortly before a loss restriction event"]:::proven
   n510["R481 · Foreign exploration and development expenses incurred before 2001: the 66(4) deduction"]:::proven
   n511["R482 · Part VI capital tax on life insurers and authorized foreign banks, with Regulations 8600 and 8605"]:::proven
-  n512["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n513["R87 · The student loan interest credit"]:::proven
-  n514["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n515["R35 · An individual's year, to taxable income and tax"]:::proven
-  n516["R48 · The minimum tax"]:::proven
-  n517["R11 · The principal residence exemption"]:::proven
-  n518["R2 · Cost of the substituted property"]:::proven
-  n519["N1 · Inputs decided by other provisions"]:::notFormalized
-  n520["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n521["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n512["R483 · The participating percentage of a share in a controlled foreign affiliate: 95(1) and Regulation 5904"]:::proven
+  n513["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n514["R87 · The student loan interest credit"]:::proven
+  n515["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n516["R35 · An individual's year, to taxable income and tax"]:::proven
+  n517["R48 · The minimum tax"]:::proven
+  n518["R11 · The principal residence exemption"]:::proven
+  n519["R2 · Cost of the substituted property"]:::proven
+  n520["N1 · Inputs decided by other provisions"]:::notFormalized
+  n521["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n522["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1448,59 +1449,61 @@ graph TD
   n509 --> n510
   n260 --> n511
   n404 --> n511
-  n44 --> n512
-  n45 --> n512
-  n57 --> n512
-  n60 --> n512
-  n77 --> n512
-  n78 --> n512
-  n80 --> n512
-  n101 --> n512
-  n102 --> n512
-  n103 --> n512
-  n44 --> n515
-  n45 --> n515
-  n53 --> n515
-  n55 --> n515
-  n56 --> n515
-  n58 --> n515
-  n73 --> n515
-  n74 --> n515
-  n75 --> n515
-  n76 --> n515
-  n81 --> n515
-  n82 --> n515
-  n83 --> n515
-  n84 --> n515
-  n85 --> n515
-  n87 --> n515
-  n88 --> n515
-  n89 --> n515
-  n90 --> n515
-  n91 --> n515
-  n92 --> n515
-  n93 --> n515
-  n94 --> n515
-  n97 --> n515
-  n100 --> n515
-  n513 --> n515
-  n514 --> n515
+  n202 --> n512
+  n321 --> n512
+  n44 --> n513
+  n45 --> n513
+  n57 --> n513
+  n60 --> n513
+  n77 --> n513
+  n78 --> n513
+  n80 --> n513
+  n101 --> n513
+  n102 --> n513
+  n103 --> n513
+  n44 --> n516
+  n45 --> n516
+  n53 --> n516
+  n55 --> n516
+  n56 --> n516
+  n58 --> n516
+  n73 --> n516
+  n74 --> n516
+  n75 --> n516
+  n76 --> n516
+  n81 --> n516
+  n82 --> n516
+  n83 --> n516
+  n84 --> n516
+  n85 --> n516
+  n87 --> n516
+  n88 --> n516
+  n89 --> n516
+  n90 --> n516
+  n91 --> n516
+  n92 --> n516
+  n93 --> n516
+  n94 --> n516
+  n97 --> n516
+  n100 --> n516
+  n514 --> n516
   n515 --> n516
-  n44 --> n517
-  n50 --> n517
-  n11 --> n518
-  n1 --> n519
-  n5 --> n519
-  n6 --> n519
-  n8 --> n519
-  n37 --> n519
-  n518 --> n519
-  n38 --> n519
-  n30 --> n520
-  n32 --> n521
-  n34 --> n521
-  n39 --> n521
-  n42 --> n521
+  n516 --> n517
+  n44 --> n518
+  n50 --> n518
+  n11 --> n519
+  n1 --> n520
+  n5 --> n520
+  n6 --> n520
+  n8 --> n520
+  n37 --> n520
+  n519 --> n520
+  n38 --> n520
+  n30 --> n521
+  n32 --> n522
+  n34 --> n522
+  n39 --> n522
+  n42 --> n522
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2029,16 +2032,17 @@ graph TD
   n509["R480"]:::proven
   n510["R481"]:::proven
   n511["R482"]:::proven
-  n512["R70"]:::proven
-  n513["R87"]:::proven
-  n514["R94"]:::proven
-  n515["R35"]:::proven
-  n516["R48"]:::proven
-  n517["R11"]:::proven
-  n518["R2"]:::proven
-  n519["N1"]:::notFormalized
-  n520["N2"]:::notFormalized
-  n521["N4"]:::notFormalized
+  n512["R483"]:::proven
+  n513["R70"]:::proven
+  n514["R87"]:::proven
+  n515["R94"]:::proven
+  n516["R35"]:::proven
+  n517["R48"]:::proven
+  n518["R11"]:::proven
+  n519["R2"]:::proven
+  n520["N1"]:::notFormalized
+  n521["N2"]:::notFormalized
+  n522["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3042,68 +3046,70 @@ graph TD
   n509 -.-> n510
   n404 --> n511
   n260 --> n511
-  n44 --> n512
-  n57 --> n512
-  n45 --> n512
-  n101 --> n512
-  n102 --> n512
-  n103 --> n512
-  n78 --> n512
-  n77 --> n512
-  n80 --> n512
-  n60 -.-> n512
-  n93 --> n515
-  n55 --> n515
-  n94 --> n515
-  n81 --> n515
-  n91 --> n515
-  n84 --> n515
-  n58 --> n515
-  n87 --> n515
-  n97 --> n515
-  n514 --> n515
-  n44 --> n515
-  n73 --> n515
-  n56 --> n515
-  n100 --> n515
-  n92 --> n515
-  n85 --> n515
-  n53 --> n515
-  n45 --> n515
-  n89 --> n515
-  n90 --> n515
-  n513 --> n515
-  n82 --> n515
-  n74 --> n515
-  n83 --> n515
-  n76 --> n515
-  n75 --> n515
-  n88 -.-> n515
+  n321 --> n512
+  n202 -.-> n512
+  n44 --> n513
+  n57 --> n513
+  n45 --> n513
+  n101 --> n513
+  n102 --> n513
+  n103 --> n513
+  n78 --> n513
+  n77 --> n513
+  n80 --> n513
+  n60 -.-> n513
+  n93 --> n516
   n55 --> n516
-  n515 --> n516
+  n94 --> n516
   n81 --> n516
   n91 --> n516
   n84 --> n516
   n58 --> n516
   n87 --> n516
+  n97 --> n516
+  n515 --> n516
+  n44 --> n516
   n73 --> n516
-  n45 --> n516
+  n56 --> n516
   n100 --> n516
-  n44 -.-> n517
-  n50 -.-> n517
-  n11 -.-> n518
-  n1 -.-> n519
-  n5 -.-> n519
-  n6 -.-> n519
-  n8 -.-> n519
-  n37 -.-> n519
-  n518 -.-> n519
-  n38 -.-> n519
-  n30 -.-> n520
-  n32 -.-> n521
-  n34 -.-> n521
-  n39 -.-> n521
-  n42 -.-> n521
+  n92 --> n516
+  n85 --> n516
+  n53 --> n516
+  n45 --> n516
+  n89 --> n516
+  n90 --> n516
+  n514 --> n516
+  n82 --> n516
+  n74 --> n516
+  n83 --> n516
+  n76 --> n516
+  n75 --> n516
+  n88 -.-> n516
+  n55 --> n517
+  n516 --> n517
+  n81 --> n517
+  n91 --> n517
+  n84 --> n517
+  n58 --> n517
+  n87 --> n517
+  n73 --> n517
+  n45 --> n517
+  n100 --> n517
+  n44 -.-> n518
+  n50 -.-> n518
+  n11 -.-> n519
+  n1 -.-> n520
+  n5 -.-> n520
+  n6 -.-> n520
+  n8 -.-> n520
+  n37 -.-> n520
+  n519 -.-> n520
+  n38 -.-> n520
+  n30 -.-> n521
+  n32 -.-> n522
+  n34 -.-> n522
+  n39 -.-> n522
+  n42 -.-> n522
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4065,7 +4071,7 @@ A purchaser of taxable Canadian property from a non-resident must remit 25% of t
 
 An individual who leaves Canada is deemed to have sold each property at its value and bought it back, except Canadian real and resource property, property of a business in Canada, excluded rights such as pensions and RRSPs, property brought to Canada by a short-term resident, and property elected on returning; the gains and losses are capital gains and losses of the year. An individual who arrives takes each property (other than taxable Canadian property, Canadian business property and excluded rights) at its value. Proven: excepted property keeps its cost, property deemed disposed of costs its value, Canadian real property is never deemed disposed of on leaving, and on arriving foreign property is stepped up while taxable Canadian property is not.
 
-**Lean:** [`Canteen.ITA.Emigration.Holding.deemed`](../../Canteen/ITA/S128_1/Emigration.lean#L61), [`Canteen.ITA.Emigration.dispositions`](../../Canteen/ITA/S128_1/Emigration.lean#L65), [`Canteen.ITA.Emigration.Holding.costAfter`](../../Canteen/ITA/S128_1/Emigration.lean#L70), [`Canteen.ITA.Emigration.netTaxableGains`](../../Canteen/ITA/S128_1/Emigration.lean#L73), [`Canteen.ITA.Emigration.Holding.excepted_keeps_cost`](../../Canteen/ITA/S128_1/Emigration.lean#L89), [`Canteen.ITA.Emigration.Holding.deemed_cost`](../../Canteen/ITA/S128_1/Emigration.lean#L93), [`Canteen.ITA.Emigration.Holding.real_property`](../../Canteen/ITA/S128_1/Emigration.lean#L97), [`Canteen.ITA.Emigration.Arriving.deemed`](../../Canteen/ITA/S128_1/Emigration.lean#L118), [`Canteen.ITA.Emigration.Arriving.costOnArrival`](../../Canteen/ITA/S128_1/Emigration.lean#L121), [`Canteen.ITA.Emigration.Arriving.step_up`](../../Canteen/ITA/S128_1/Emigration.lean#L124), [`Canteen.ITA.Emigration.Arriving.tcp_keeps_cost`](../../Canteen/ITA/S128_1/Emigration.lean#L129)
+**Lean:** [`Canteen.ITA.Emigration.Holding.deemed`](../../Canteen/ITA/S128_1/Emigration.lean#L62), [`Canteen.ITA.Emigration.dispositions`](../../Canteen/ITA/S128_1/Emigration.lean#L66), [`Canteen.ITA.Emigration.Holding.costAfter`](../../Canteen/ITA/S128_1/Emigration.lean#L71), [`Canteen.ITA.Emigration.netTaxableGains`](../../Canteen/ITA/S128_1/Emigration.lean#L74), [`Canteen.ITA.Emigration.Holding.excepted_keeps_cost`](../../Canteen/ITA/S128_1/Emigration.lean#L90), [`Canteen.ITA.Emigration.Holding.deemed_cost`](../../Canteen/ITA/S128_1/Emigration.lean#L94), [`Canteen.ITA.Emigration.Holding.real_property`](../../Canteen/ITA/S128_1/Emigration.lean#L98), [`Canteen.ITA.Emigration.Arriving.deemed`](../../Canteen/ITA/S128_1/Emigration.lean#L119), [`Canteen.ITA.Emigration.Arriving.costOnArrival`](../../Canteen/ITA/S128_1/Emigration.lean#L122), [`Canteen.ITA.Emigration.Arriving.step_up`](../../Canteen/ITA/S128_1/Emigration.lean#L125), [`Canteen.ITA.Emigration.Arriving.tcp_keeps_cost`](../../Canteen/ITA/S128_1/Emigration.lean#L130)
 
 ### R88. Reversionary trusts
 
@@ -7218,6 +7224,14 @@ A taxpayer resident throughout the year deducts its undeducted pre-2001 foreign 
 A resident life insurer's capital is A + B + 0.9C - 0.9D - E, and its taxable capital employed in Canada is its taxable capital, adjusted for its foreign insurance subsidiaries, in the proportion of its Canadian reserve liabilities to its total reserve liabilities plus theirs; a non-resident life insurer's is all of its branch capital, without reserves; an authorized foreign bank's capital is 10% of its risk-weighted assets plus its capital deductions.
 
 **Lean:** [`Canteen.ITA.InsurerAndForeignBankCapital.ReserveLiabilities`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L66), [`Canteen.ITA.InsurerAndForeignBankCapital.ReserveLiabilities.total`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L81), [`Canteen.ITA.InsurerAndForeignBankCapital.ForeignSubsidiary`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L88), [`Canteen.ITA.InsurerAndForeignBankCapital.ForeignSubsidiary.qualifies`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L106), [`Canteen.ITA.InsurerAndForeignBankCapital.ForeignSubsidiary.capital`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L110), [`Canteen.ITA.InsurerAndForeignBankCapital.ForeignSubsidiary.invested`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L113), [`Canteen.ITA.InsurerAndForeignBankCapital.added`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L118), [`Canteen.ITA.InsurerAndForeignBankCapital.subtracted`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L121), [`Canteen.ITA.InsurerAndForeignBankCapital.reserveAddition`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L125), [`Canteen.ITA.InsurerAndForeignBankCapital.lifeProportion`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L128), [`Canteen.ITA.InsurerAndForeignBankCapital.Kind`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L134), [`Canteen.ITA.InsurerAndForeignBankCapital.Branch.partVICapital`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L143), [`Canteen.ITA.InsurerAndForeignBankCapital.Kind.capital`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L147), [`Canteen.ITA.InsurerAndForeignBankCapital.eligible`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L154), [`Canteen.ITA.InsurerAndForeignBankCapital.investment`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L158), [`Canteen.ITA.InsurerAndForeignBankCapital.taxableCapital`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L165), [`Canteen.ITA.InsurerAndForeignBankCapital.Facts`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L170), [`Canteen.ITA.InsurerAndForeignBankCapital.Facts.employedInCanada`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L190), [`Canteen.ITA.InsurerAndForeignBankCapital.Facts.gross`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L193), [`Canteen.ITA.InsurerAndForeignBankCapital.sameCalendarYear`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L199), [`Canteen.ITA.InsurerAndForeignBankCapital.RelatedBy`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L204), [`Canteen.ITA.InsurerAndForeignBankCapital.RelatedBy.related`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L213), [`Canteen.ITA.InsurerAndForeignBankCapital.explain`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L236), [`Canteen.ITA.InsurerAndForeignBankCapital.partVI_le_partI3`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L221), [`Canteen.ITA.InsurerAndForeignBankCapital.added_subtracted`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L223), [`Canteen.ITA.InsurerAndForeignBankCapital.nonqualifying_ignored`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L228), [`Canteen.ITA.InsurerAndForeignBankCapital.taxable_le`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L232), [`Canteen.ITA.InsurerAndForeignBankCapital.crown_not_related`](../../Canteen/ITA/S190/InsurerAndForeignBankCapital.lean#L234)
+
+### R483. The participating percentage of a share in a controlled foreign affiliate: 95(1) and Regulation 5904
+
+**Status:** proven · **Citation:** ITA 95(1) "participating percentage"; ITR 5904 · **Uses:** R173, R292
+
+A share's participating percentage in a controlled foreign affiliate with more than $5,000 of foreign accrual property income is the taxpayer's equity percentage as if it owned only that share; where any corporation has more than one class or there is a cross-holding, each direct equity percentage in an affiliate follows the distribution entitlements of its classes (distributions and the expected distribution of the year's net surplus increase), or, when those are nil, the greater of its retained earnings and a quarter of its assets.
+
+**Lean:** [`Canteen.ITA.ParticipatingPercentage.ShareClass`](../../Canteen/ITA/S95/ParticipatingPercentage.lean#L49), [`Canteen.ITA.ParticipatingPercentage.ShareClass.entitlement`](../../Canteen/ITA/S95/ParticipatingPercentage.lean#L63), [`Canteen.ITA.ParticipatingPercentage.Corp`](../../Canteen/ITA/S95/ParticipatingPercentage.lean#L66), [`Canteen.ITA.ParticipatingPercentage.Corp.totalEntitlement`](../../Canteen/ITA/S95/ParticipatingPercentage.lean#L74), [`Canteen.ITA.ParticipatingPercentage.Corp.fallback`](../../Canteen/ITA/S95/ParticipatingPercentage.lean#L76), [`Canteen.ITA.ParticipatingPercentage.Corp.entitlements`](../../Canteen/ITA/S95/ParticipatingPercentage.lean#L79), [`Canteen.ITA.ParticipatingPercentage.Corp.prescribedDirect`](../../Canteen/ITA/S95/ParticipatingPercentage.lean#L84), [`Canteen.ITA.ParticipatingPercentage.Corp.ordinaryDirect`](../../Canteen/ITA/S95/ParticipatingPercentage.lean#L92), [`Canteen.ITA.ParticipatingPercentage.Holding`](../../Canteen/ITA/S95/ParticipatingPercentage.lean#L96), [`Canteen.ITA.ParticipatingPercentage.Facts`](../../Canteen/ITA/S95/ParticipatingPercentage.lean#L103), [`Canteen.ITA.ParticipatingPercentage.Facts.simple`](../../Canteen/ITA/S95/ParticipatingPercentage.lean#L120), [`Canteen.ITA.ParticipatingPercentage.Facts.owned`](../../Canteen/ITA/S95/ParticipatingPercentage.lean#L123), [`Canteen.ITA.ParticipatingPercentage.Facts.direct`](../../Canteen/ITA/S95/ParticipatingPercentage.lean#L131), [`Canteen.ITA.ParticipatingPercentage.Facts.equity`](../../Canteen/ITA/S95/ParticipatingPercentage.lean#L143), [`Canteen.ITA.ParticipatingPercentage.Facts.participating`](../../Canteen/ITA/S95/ParticipatingPercentage.lean#L146), [`Canteen.ITA.ParticipatingPercentage.Facts.holding`](../../Canteen/ITA/S95/ParticipatingPercentage.lean#L149), [`Canteen.ITA.ParticipatingPercentage.explain`](../../Canteen/ITA/S95/ParticipatingPercentage.lean#L166), [`Canteen.ITA.ParticipatingPercentage.small_nil`](../../Canteen/ITA/S95/ParticipatingPercentage.lean#L155), [`Canteen.ITA.ParticipatingPercentage.fallback_quarter`](../../Canteen/ITA/S95/ParticipatingPercentage.lean#L158), [`Canteen.ITA.ParticipatingPercentage.no_arrears`](../../Canteen/ITA/S95/ParticipatingPercentage.lean#L160), [`Canteen.ITA.ParticipatingPercentage.self_nil`](../../Canteen/ITA/S95/ParticipatingPercentage.lean#L163)
 
 ### R70. A corporation's year, to taxable income and tax
 

@@ -510,6 +510,7 @@ import Canteen.ITA.S191.LiabilityTransfer
 import Canteen.ITA.S66.ResourceControlTiming
 import Canteen.ITA.S66.ForeignExplorationDeduction
 import Canteen.ITA.S190.InsurerAndForeignBankCapital
+import Canteen.ITA.S95.ParticipatingPercentage
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1065,3 +1066,4 @@ import Canteen.Tests.LiabilityTransfer
 import Canteen.Tests.ResourceControlTiming
 import Canteen.Tests.ForeignExplorationDeduction
 import Canteen.Tests.InsurerAndForeignBankCapital
+import Canteen.Tests.ParticipatingPercentage

@@ -25,8 +25,9 @@ reacquired at a cost equal to the proceeds.
 
 For an individual. Each property's class under (i) to (v) is given; the gains and losses go into the
 section 38 computation (`CapitalGains`) as dispositions on capital account. The security election
-(220(4.5)), the 128.1(4)(d) election for property in (i) and (ii), (b.1), (6) to (8) and the corporate
-and trust rules ((a), (4)(e) and (5)) are not encoded.
+(220(4.5)), the 128.1(4)(d) election for property in (i) and (ii), (b.1), (5) and (6) to (8) are not
+encoded; a corporation's year end and deemed disposition ((4)(a), (b)) are in `CorporateEmigration`, and (4)(e) is
+repealed.
 -/
 
 namespace Canteen.ITA.Emigration

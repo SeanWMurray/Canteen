@@ -30,8 +30,8 @@ relevant tax factor − ½) and the withholding tax on it times the factor; (b) 
 and the foreign tax on it times (the factor − 1); (c) the lesser of the withholding tax on that part times the factor
 and the rest of it; (d) the part from pre-acquisition surplus.
 
-The affiliate's amounts, the participating percentage, the foreign taxes and the surplus parts of a dividend
-(prescribed by Part LIX of the Regulations) are given. The relevant tax factor is kept in tenths (40 or 19). Products are
+The affiliate's amounts, the participating percentage (computed in `ParticipatingPercentage`), the foreign taxes and
+the surplus parts of a dividend (prescribed by Part LIX of the Regulations) are given. The relevant tax factor is kept in tenths (40 or 19). Products are
 rounded down to the cent.
 -/
 

@@ -468,6 +468,7 @@ import Canteen.ITA.S191.LiabilityTransfer
 import Canteen.ITA.S66.ResourceControlTiming
 import Canteen.ITA.S66.ForeignExplorationDeduction
 import Canteen.ITA.S190.InsurerAndForeignBankCapital
+import Canteen.ITA.S95.ParticipatingPercentage
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1051,6 +1052,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S66.ResourceControlTiming, "66(11.4) timing"),
    (`Canteen.ITA.S66.ForeignExplorationDeduction, "66(4) FEDE"),
    (`Canteen.ITA.S190.InsurerAndForeignBankCapital, "Part VI life insurers, foreign banks"),
+   (`Canteen.ITA.S95.ParticipatingPercentage, "Participating percentage"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

@@ -481,6 +481,7 @@ import Canteen.ITA.S191.LiabilityTransfer
 import Canteen.ITA.S66.ResourceControlTiming
 import Canteen.ITA.S66.ForeignExplorationDeduction
 import Canteen.ITA.S190.InsurerAndForeignBankCapital
+import Canteen.ITA.S95.ParticipatingPercentage
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -7038,6 +7039,25 @@ def blueprint : Blueprint where
             ``InsurerAndForeignBankCapital.nonqualifying_ignored, ``InsurerAndForeignBankCapital.taxable_le,
             ``InsurerAndForeignBankCapital.crown_not_related],
           uses := ["R231", "R375"] },
+        { id := "R483", kind := .law, title := "The participating percentage of a share in a controlled foreign affiliate: 95(1) and Regulation 5904", citation := "ITA 95(1) \"participating percentage\"; ITR 5904"
+          statement := "A share's participating percentage in a controlled foreign affiliate with more than $5,000 of foreign " ++
+            "accrual property income is the taxpayer's equity percentage as if it owned only that share; where any " ++
+            "corporation has more than one class or there is a cross-holding, each direct equity percentage in an " ++
+            "affiliate follows the distribution entitlements of its classes (distributions and the expected " ++
+            "distribution of the year's net surplus increase), or, when those are nil, the greater of its retained " ++
+            "earnings and a quarter of its assets."
+          lean := [``ParticipatingPercentage.ShareClass, ``ParticipatingPercentage.ShareClass.entitlement,
+            ``ParticipatingPercentage.Corp, ``ParticipatingPercentage.Corp.totalEntitlement,
+            ``ParticipatingPercentage.Corp.fallback, ``ParticipatingPercentage.Corp.entitlements,
+            ``ParticipatingPercentage.Corp.prescribedDirect, ``ParticipatingPercentage.Corp.ordinaryDirect,
+            ``ParticipatingPercentage.Holding, ``ParticipatingPercentage.Facts,
+            ``ParticipatingPercentage.Facts.simple, ``ParticipatingPercentage.Facts.owned,
+            ``ParticipatingPercentage.Facts.direct, ``ParticipatingPercentage.Facts.equity,
+            ``ParticipatingPercentage.Facts.participating, ``ParticipatingPercentage.Facts.holding,
+            ``ParticipatingPercentage.explain, ``ParticipatingPercentage.small_nil,
+            ``ParticipatingPercentage.fallback_quarter, ``ParticipatingPercentage.no_arrears,
+            ``ParticipatingPercentage.self_nil],
+          uses := ["R173", "R292"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

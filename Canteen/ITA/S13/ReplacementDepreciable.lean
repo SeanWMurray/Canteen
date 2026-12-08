@@ -28,7 +28,7 @@ its land, the gain on one part may be elected to be proceeds of the other.
 
 Whether a property is a replacement (13(4.1), 44(5)), its kind, and the election are facts; the reasonableness in (a) is
 a judgment call. The amount used to acquire the replacement in time is given (with the deadline, as in
-`ReplacementProperty`, the taxpayer's). 44(7) is in `ReplacementProperty`; 13(4.2) and (4.3) are not encoded.
+`ReplacementProperty`, the taxpayer's). 44(7) is in `ReplacementProperty`; 13(4.2) and (4.3) are in `CcaAcquisitions`.
 -/
 
 namespace Canteen.ITA.ReplacementDepreciable
