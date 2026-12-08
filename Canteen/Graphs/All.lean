@@ -471,6 +471,7 @@ import Canteen.ITA.S190.InsurerAndForeignBankCapital
 import Canteen.ITA.S95.ParticipatingPercentage
 import Canteen.ITA.Reg5900.AffiliateBusinessLocation
 import Canteen.ITA.Reg5900.SurplusEntitlement
+import Canteen.ITA.S95.QualifyingParticipants
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1057,6 +1058,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S95.ParticipatingPercentage, "Participating percentage"),
    (`Canteen.ITA.Reg5900.AffiliateBusinessLocation, "Affiliate business location"),
    (`Canteen.ITA.Reg5900.SurplusEntitlement, "Surplus entitlement, tax-free surplus"),
+   (`Canteen.ITA.S95.QualifyingParticipants, "Qualifying members, shareholders"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

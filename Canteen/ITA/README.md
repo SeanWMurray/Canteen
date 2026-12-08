@@ -482,6 +482,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S95/ParticipatingPercentage.lean`: 95(1) "participating percentage" and Regulation 5904: the participating percentage of a share in a controlled foreign affiliate
 - `Reg5900/AffiliateBusinessLocation.lean`: Regulations 5906, 5907(11) to (11.2) and 5910: where a foreign affiliate carries on its active business, designated treaty countries, and deemed foreign oil and gas taxes
 - `Reg5900/SurplusEntitlement.lean`: Regulation 5905(1), (5.2) to (5.7) and (10) to (14): the surplus entitlement percentage, opening surplus on share trades, the tax-free surplus balance and the acquisition of control reduction
+- `S95/QualifyingParticipants.lean`: 95(2)(n) to (t), (v), (y) and (z): qualifying members and shareholders, designated corporations and partnerships, related-group extensions and partnership FAPI
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

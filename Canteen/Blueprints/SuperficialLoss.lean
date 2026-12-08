@@ -484,6 +484,7 @@ import Canteen.ITA.S190.InsurerAndForeignBankCapital
 import Canteen.ITA.S95.ParticipatingPercentage
 import Canteen.ITA.Reg5900.AffiliateBusinessLocation
 import Canteen.ITA.Reg5900.SurplusEntitlement
+import Canteen.ITA.S95.QualifyingParticipants
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -7095,6 +7096,26 @@ def blueprint : Blueprint where
             ``SurplusEntitlement.same_percentage, ``SurplusEntitlement.no_deficits_exempt,
             ``SurplusEntitlement.taxable_le_uft, ``SurplusEntitlement.value_covers],
           uses := ["R232", "R292", "R483"] },
+        { id := "R486", kind := .law, title := "Qualifying members and shareholders, designated corporations and partnerships, and related-group extensions: 95(2)(n) to (t), (v), (y), (z)", citation := "ITA 95(2)(n) to (t), (v), (y), (z)"
+          statement := "A partnership member qualifies if it works in the business or holds 1% of the interests by value (10% " ++
+            "with related persons); a shareholder qualifies with 1% and 10% of both the votes and the value; equity " ++
+            "held through partnerships, non-discretionary trusts and holding corporations is looked through by value; " ++
+            "a corporation or partnership more than half owned and controlled by the affiliate's group is designated; " ++
+            "a related Canadian corporation's qualifying-interest affiliates and their partnerships count; and " ++
+            "partnership FAPI already made active business income of another affiliate is excluded."
+          lean := [``QualifyingParticipants.lookThrough, ``QualifyingParticipants.lookThroughChain,
+            ``QualifyingParticipants.Membership, ``QualifyingParticipants.Membership.qualifying,
+            ``QualifyingParticipants.Shareholding, ``QualifyingParticipants.Shareholding.qualifying,
+            ``QualifyingParticipants.Corporation, ``QualifyingParticipants.Corporation.designated,
+            ``QualifyingParticipants.Partnership, ``QualifyingParticipants.Partnership.designated,
+            ``QualifyingParticipants.Relation, ``QualifyingParticipants.Relation.counts,
+            ``QualifyingParticipants.deemedQualifyingAffiliate,
+            ``QualifyingParticipants.deemedQualifyingPartnership,
+            ``QualifyingParticipants.fapiThroughPartnership, ``QualifyingParticipants.explain,
+            ``QualifyingParticipants.engaged_qualifies, ``QualifyingParticipants.majority_needed,
+            ``QualifyingParticipants.right_only, ``QualifyingParticipants.through_le,
+            ``QualifyingParticipants.lookThrough_le],
+          uses := ["R183", "R292"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

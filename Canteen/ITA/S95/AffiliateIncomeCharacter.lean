@@ -24,7 +24,8 @@ derived from amounts paid or payable by another such affiliate that are deductib
 business earnings (the recharacterization: a sister affiliate's interest paid out of its active business is active).
 
 The facts of each business and item of income are given; the part of a payment deductible against the payer's active
-business earnings is given as a share. Proportions are rounded down to the cent.
+business earnings is given as a share. Qualifying members and shareholders, and designated corporations and partnerships
+(95(2)(o) to (t)), are decided in `QualifyingParticipants`. Proportions are rounded down to the cent.
 -/
 
 namespace Canteen.ITA.AffiliateIncomeCharacter

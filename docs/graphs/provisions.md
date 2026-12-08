@@ -499,8 +499,9 @@ flowchart BT
   v490["Participating percentage"]:::prov
   v491["Affiliate business location"]:::prov
   v492["Surplus entitlement, tax-free surplus"]:::prov
-  v493["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v494["50(2) bad personal-use debts"]:::prov
+  v493["Qualifying members, shareholders"]:::prov
+  v494["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v495["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -675,13 +676,13 @@ flowchart BT
   v239 --> v491
   v490 --> v492
   v239 --> v492
-  v19 --> v493
-  v20 --> v493
-  v32 --> v493
-  v80 --> v493
-  v71 --> v493
-  v81 --> v493
-  v73 --> v493
-  v35 --> v493
+  v19 --> v494
+  v20 --> v494
+  v32 --> v494
+  v80 --> v494
+  v71 --> v494
+  v81 --> v494
+  v73 --> v494
+  v35 --> v494
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
