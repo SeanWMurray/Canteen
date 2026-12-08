@@ -434,6 +434,7 @@ import Canteen.ITA.S80.ForgivenessRemnants
 import Canteen.ITA.S142.InsurerTransition
 import Canteen.ITA.S85.RolloverElections
 import Canteen.ITA.S94.NonResidentTrustLimits
+import Canteen.ITA.S15.ForeignDivisions
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -983,6 +984,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S142.InsurerTransition, "142.51 insurer transition"),
    (`Canteen.ITA.S85.RolloverElections, "85(6)-(9) elections, 212.2"),
    (`Canteen.ITA.S94.NonResidentTrustLimits, "94(4)-(15) non-resident trust limits"),
+   (`Canteen.ITA.S15.ForeignDivisions, "15(1.5), (2.12)-(2.15) foreign divisions"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

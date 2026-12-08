@@ -447,6 +447,7 @@ import Canteen.ITA.S80.ForgivenessRemnants
 import Canteen.ITA.S142.InsurerTransition
 import Canteen.ITA.S85.RolloverElections
 import Canteen.ITA.S94.NonResidentTrustLimits
+import Canteen.ITA.S15.ForeignDivisions
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6563,6 +6564,21 @@ def blueprint : Blueprint where
             ``NonResidentTrustLimits.only_income, ``NonResidentTrustLimits.small_float,
             ``NonResidentTrustLimits.inclusion_le, ``NonResidentTrustLimits.explain],
           uses := ["R438", "R440", "R447"] },
+        { id := "R449", kind := .law, title := "Foreign divisions of non-resident corporations, and late pertinent loan or indebtedness elections", citation := "ITA 15(1.5), (2.12), (2.13), (2.15)"
+          statement := "When a non-resident corporation divides under foreign law, a shareholder receiving new shares has a " ++
+            "dividend in kind (pro rata) or a benefit (otherwise) equal to their value, the original corporation has " ++
+            "no gain on distributing them, and property passing to a new corporation moves at fair market value; a " ++
+            "late election to treat a loan as a pertinent loan or indebtedness is on time if made within three years " ++
+            "with a $100-a-month penalty paid; and amalgamated and wound-up corporations continue their predecessors " ++
+            "for those rules."
+          lean := [``ForeignDivisions.Division, ``ForeignDivisions.Treatment,
+            ``ForeignDivisions.Division.treatment, ``ForeignDivisions.Treatment.amount,
+            ``ForeignDivisions.distributionGain, ``ForeignDivisions.proceeds, ``ForeignDivisions.newCost,
+            ``ForeignDivisions.propertyGain, ``ForeignDivisions.penalty, ``ForeignDivisions.lateElectionValid,
+            ``ForeignDivisions.Reorganization, ``ForeignDivisions.continues, ``ForeignDivisions.amount_eq,
+            ``ForeignDivisions.cost_eq_proceeds, ``ForeignDivisions.penalty_mono, ``ForeignDivisions.unpaid,
+            ``ForeignDivisions.explain],
+          uses := ["R32", "R33", "R424", "R448"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
