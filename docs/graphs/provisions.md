@@ -461,8 +461,9 @@ flowchart BT
   v452["80 forgiveness remnants"]:::prov
   v453["142.51 insurer transition"]:::prov
   v454["85(6)-(9) elections, 212.2"]:::prov
-  v455["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v456["50(2) bad personal-use debts"]:::prov
+  v455["94(4)-(15) non-resident trust limits"]:::prov
+  v456["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v457["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -618,13 +619,13 @@ flowchart BT
   v385 --> v416
   v385 --> v417
   v385 --> v424
-  v19 --> v455
-  v20 --> v455
-  v32 --> v455
-  v80 --> v455
-  v71 --> v455
-  v81 --> v455
-  v73 --> v455
-  v35 --> v455
+  v19 --> v456
+  v20 --> v456
+  v32 --> v456
+  v80 --> v456
+  v71 --> v456
+  v81 --> v456
+  v73 --> v456
+  v35 --> v456
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

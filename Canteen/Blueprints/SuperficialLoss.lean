@@ -446,6 +446,7 @@ import Canteen.ITA.S212.StrippingConduits
 import Canteen.ITA.S80.ForgivenessRemnants
 import Canteen.ITA.S142.InsurerTransition
 import Canteen.ITA.S85.RolloverElections
+import Canteen.ITA.S94.NonResidentTrustLimits
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6547,6 +6548,21 @@ def blueprint : Blueprint where
             ``RolloverElections.penalty_cap, ``RolloverElections.on_time_penalty,
             ``RolloverElections.dividend_le, ``RolloverElections.explain],
           uses := ["R17", "R115", "R446"] },
+        { id := "R448", kind := .law, title := "Non-resident trusts: where deemed residence does not reach, the year of ceasing, widely held listed property, and the anti-avoidance rules", citation := "ITA 94(4), (5.2), (14), (15)"
+          statement := "A deemed-resident trust is resident for taxing its income but not for 75(2), 128.1, 70(6), 73(1), " ++
+            "others' withholding and the entity definitions; the year it ceases has a 90-day filing window after the " ++
+            "next year; widely held, publicly traded listed shares and interests (150 holders of $500, the group " ++
+            "holding at most 10%) and property the Minister accepts are not restricted property; and holdings made to " ++
+            "meet those tests do not count, restricted property's income in an exempt trust is the contributor's, and " ++
+            "an exempt trust losing fixed interests includes its growth with an interest charge."
+          lean := [``NonResidentTrustLimits.Purpose, ``NonResidentTrustLimits.residentFor,
+            ``NonResidentTrustLimits.returnOnTime, ``NonResidentTrustLimits.payableInCeasingYear,
+            ``NonResidentTrustLimits.Listed.notRestricted, ``NonResidentTrustLimits.ministerExcepted,
+            ``NonResidentTrustLimits.contributorInclusion,
+            ``NonResidentTrustLimits.lostFixedInterestInclusion, ``NonResidentTrustLimits.notionalExcess,
+            ``NonResidentTrustLimits.only_income, ``NonResidentTrustLimits.small_float,
+            ``NonResidentTrustLimits.inclusion_le, ``NonResidentTrustLimits.explain],
+          uses := ["R438", "R440", "R447"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

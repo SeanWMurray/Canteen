@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 487 statements:** 468 proven, 16 encoded, 3 not formalized.
+**Status of the 488 statements:** 469 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -487,16 +487,17 @@ graph TD
   n474["R445 · Debt forgiveness: the residual balance and directed persons' attributes, partnership members' deduction, the Minister's designations, partnership capital property, SIFT subsidiary trust debts, and assessing transfers"]:::proven
   n475["R446 · Insurers' 2023 transition of specified debt obligations to mark-to-market: the transition amount, its five-year reversal, successors, ceasing to be an insurer, and the transition-year disposition"]:::proven
   n476["R447 · Section 85 elections: the deadline, late and amended elections and their penalty; and non-residents stripping demutualization shares"]:::proven
-  n477["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n478["R87 · The student loan interest credit"]:::proven
-  n479["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n480["R35 · An individual's year, to taxable income and tax"]:::proven
-  n481["R48 · The minimum tax"]:::proven
-  n482["R11 · The principal residence exemption"]:::proven
-  n483["R2 · Cost of the substituted property"]:::proven
-  n484["N1 · Inputs decided by other provisions"]:::notFormalized
-  n485["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n486["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n477["R448 · Non-resident trusts: where deemed residence does not reach, the year of ceasing, widely held listed property, and the anti-avoidance rules"]:::proven
+  n478["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n479["R87 · The student loan interest credit"]:::proven
+  n480["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n481["R35 · An individual's year, to taxable income and tax"]:::proven
+  n482["R48 · The minimum tax"]:::proven
+  n483["R11 · The principal residence exemption"]:::proven
+  n484["R2 · Cost of the substituted property"]:::proven
+  n485["N1 · Inputs decided by other provisions"]:::notFormalized
+  n486["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n487["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1286,59 +1287,62 @@ graph TD
   n51 --> n476
   n144 --> n476
   n475 --> n476
-  n44 --> n477
-  n45 --> n477
-  n57 --> n477
-  n60 --> n477
-  n77 --> n477
-  n78 --> n477
-  n80 --> n477
-  n101 --> n477
-  n102 --> n477
-  n103 --> n477
-  n44 --> n480
-  n45 --> n480
-  n53 --> n480
-  n55 --> n480
-  n56 --> n480
-  n58 --> n480
-  n73 --> n480
-  n74 --> n480
-  n75 --> n480
-  n76 --> n480
-  n81 --> n480
-  n82 --> n480
-  n83 --> n480
-  n84 --> n480
-  n85 --> n480
-  n87 --> n480
-  n88 --> n480
-  n89 --> n480
-  n90 --> n480
-  n91 --> n480
-  n92 --> n480
-  n93 --> n480
-  n94 --> n480
-  n97 --> n480
-  n100 --> n480
-  n478 --> n480
-  n479 --> n480
+  n467 --> n477
+  n469 --> n477
+  n476 --> n477
+  n44 --> n478
+  n45 --> n478
+  n57 --> n478
+  n60 --> n478
+  n77 --> n478
+  n78 --> n478
+  n80 --> n478
+  n101 --> n478
+  n102 --> n478
+  n103 --> n478
+  n44 --> n481
+  n45 --> n481
+  n53 --> n481
+  n55 --> n481
+  n56 --> n481
+  n58 --> n481
+  n73 --> n481
+  n74 --> n481
+  n75 --> n481
+  n76 --> n481
+  n81 --> n481
+  n82 --> n481
+  n83 --> n481
+  n84 --> n481
+  n85 --> n481
+  n87 --> n481
+  n88 --> n481
+  n89 --> n481
+  n90 --> n481
+  n91 --> n481
+  n92 --> n481
+  n93 --> n481
+  n94 --> n481
+  n97 --> n481
+  n100 --> n481
+  n479 --> n481
   n480 --> n481
-  n44 --> n482
-  n50 --> n482
-  n11 --> n483
-  n1 --> n484
-  n5 --> n484
-  n6 --> n484
-  n8 --> n484
-  n37 --> n484
-  n483 --> n484
-  n38 --> n484
-  n30 --> n485
-  n32 --> n486
-  n34 --> n486
-  n39 --> n486
-  n42 --> n486
+  n481 --> n482
+  n44 --> n483
+  n50 --> n483
+  n11 --> n484
+  n1 --> n485
+  n5 --> n485
+  n6 --> n485
+  n8 --> n485
+  n37 --> n485
+  n484 --> n485
+  n38 --> n485
+  n30 --> n486
+  n32 --> n487
+  n34 --> n487
+  n39 --> n487
+  n42 --> n487
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1832,16 +1836,17 @@ graph TD
   n474["R445"]:::proven
   n475["R446"]:::proven
   n476["R447"]:::proven
-  n477["R70"]:::proven
-  n478["R87"]:::proven
-  n479["R94"]:::proven
-  n480["R35"]:::proven
-  n481["R48"]:::proven
-  n482["R11"]:::proven
-  n483["R2"]:::proven
-  n484["N1"]:::notFormalized
-  n485["N2"]:::notFormalized
-  n486["N4"]:::notFormalized
+  n477["R448"]:::proven
+  n478["R70"]:::proven
+  n479["R87"]:::proven
+  n480["R94"]:::proven
+  n481["R35"]:::proven
+  n482["R48"]:::proven
+  n483["R11"]:::proven
+  n484["R2"]:::proven
+  n485["N1"]:::notFormalized
+  n486["N2"]:::notFormalized
+  n487["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2718,68 +2723,71 @@ graph TD
   n51 -.-> n476
   n144 -.-> n476
   n475 -.-> n476
-  n44 --> n477
-  n57 --> n477
-  n45 --> n477
-  n101 --> n477
-  n102 --> n477
-  n103 --> n477
-  n78 --> n477
-  n77 --> n477
-  n80 --> n477
-  n60 -.-> n477
-  n93 --> n480
-  n55 --> n480
-  n94 --> n480
-  n81 --> n480
-  n91 --> n480
-  n84 --> n480
-  n58 --> n480
-  n87 --> n480
-  n97 --> n480
-  n479 --> n480
-  n44 --> n480
-  n73 --> n480
-  n56 --> n480
-  n100 --> n480
-  n92 --> n480
-  n85 --> n480
-  n53 --> n480
-  n45 --> n480
-  n89 --> n480
-  n90 --> n480
-  n478 --> n480
-  n82 --> n480
-  n74 --> n480
-  n83 --> n480
-  n76 --> n480
-  n75 --> n480
-  n88 -.-> n480
+  n467 -.-> n477
+  n469 -.-> n477
+  n476 -.-> n477
+  n44 --> n478
+  n57 --> n478
+  n45 --> n478
+  n101 --> n478
+  n102 --> n478
+  n103 --> n478
+  n78 --> n478
+  n77 --> n478
+  n80 --> n478
+  n60 -.-> n478
+  n93 --> n481
   n55 --> n481
-  n480 --> n481
+  n94 --> n481
   n81 --> n481
   n91 --> n481
   n84 --> n481
   n58 --> n481
   n87 --> n481
+  n97 --> n481
+  n480 --> n481
+  n44 --> n481
   n73 --> n481
-  n45 --> n481
+  n56 --> n481
   n100 --> n481
-  n44 -.-> n482
-  n50 -.-> n482
-  n11 -.-> n483
-  n1 -.-> n484
-  n5 -.-> n484
-  n6 -.-> n484
-  n8 -.-> n484
-  n37 -.-> n484
-  n483 -.-> n484
-  n38 -.-> n484
-  n30 -.-> n485
-  n32 -.-> n486
-  n34 -.-> n486
-  n39 -.-> n486
-  n42 -.-> n486
+  n92 --> n481
+  n85 --> n481
+  n53 --> n481
+  n45 --> n481
+  n89 --> n481
+  n90 --> n481
+  n479 --> n481
+  n82 --> n481
+  n74 --> n481
+  n83 --> n481
+  n76 --> n481
+  n75 --> n481
+  n88 -.-> n481
+  n55 --> n482
+  n481 --> n482
+  n81 --> n482
+  n91 --> n482
+  n84 --> n482
+  n58 --> n482
+  n87 --> n482
+  n73 --> n482
+  n45 --> n482
+  n100 --> n482
+  n44 -.-> n483
+  n50 -.-> n483
+  n11 -.-> n484
+  n1 -.-> n485
+  n5 -.-> n485
+  n6 -.-> n485
+  n8 -.-> n485
+  n37 -.-> n485
+  n484 -.-> n485
+  n38 -.-> n485
+  n30 -.-> n486
+  n32 -.-> n487
+  n34 -.-> n487
+  n39 -.-> n487
+  n42 -.-> n487
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6614,6 +6622,14 @@ An insurer whose specified debt obligations first become mark-to-market property
 An 85(1) or (2) election is due by the electors' earliest filing-due date, may be filed up to 3 years late (or later, or amended, if just and equitable) with a penalty of the lesser of 1/4% of the value over the elected amount per month late and $100 a month up to $8,000; and a non-resident's sale of shares in an expected series involving demutualization shares to a Canadian buyer is a deemed dividend of the proceeds over the shares' paid-up capital.
 
 **Lean:** [`Canteen.ITA.RolloverElections.Status`](../../Canteen/ITA/S85/RolloverElections.lean#L34), [`Canteen.ITA.RolloverElections.Status.valid`](../../Canteen/ITA/S85/RolloverElections.lean#L43), [`Canteen.ITA.RolloverElections.penalty`](../../Canteen/ITA/S85/RolloverElections.lean#L49), [`Canteen.ITA.RolloverElections.balanceOwing`](../../Canteen/ITA/S85/RolloverElections.lean#L53), [`Canteen.ITA.RolloverElections.Disposition`](../../Canteen/ITA/S85/RolloverElections.lean#L58), [`Canteen.ITA.RolloverElections.Disposition.applies`](../../Canteen/ITA/S85/RolloverElections.lean#L74), [`Canteen.ITA.RolloverElections.Disposition.dividend`](../../Canteen/ITA/S85/RolloverElections.lean#L77), [`Canteen.ITA.RolloverElections.penalty_cap`](../../Canteen/ITA/S85/RolloverElections.lean#L82), [`Canteen.ITA.RolloverElections.on_time_penalty`](../../Canteen/ITA/S85/RolloverElections.lean#L85), [`Canteen.ITA.RolloverElections.dividend_le`](../../Canteen/ITA/S85/RolloverElections.lean#L87), [`Canteen.ITA.RolloverElections.explain`](../../Canteen/ITA/S85/RolloverElections.lean#L92)
+
+### R448. Non-resident trusts: where deemed residence does not reach, the year of ceasing, widely held listed property, and the anti-avoidance rules
+
+**Status:** proven · **Citation:** ITA 94(4), (5.2), (14), (15) · **Uses:** R438, R440, R447
+
+A deemed-resident trust is resident for taxing its income but not for 75(2), 128.1, 70(6), 73(1), others' withholding and the entity definitions; the year it ceases has a 90-day filing window after the next year; widely held, publicly traded listed shares and interests (150 holders of $500, the group holding at most 10%) and property the Minister accepts are not restricted property; and holdings made to meet those tests do not count, restricted property's income in an exempt trust is the contributor's, and an exempt trust losing fixed interests includes its growth with an interest charge.
+
+**Lean:** [`Canteen.ITA.NonResidentTrustLimits.Purpose`](../../Canteen/ITA/S94/NonResidentTrustLimits.lean#L41), [`Canteen.ITA.NonResidentTrustLimits.residentFor`](../../Canteen/ITA/S94/NonResidentTrustLimits.lean#L55), [`Canteen.ITA.NonResidentTrustLimits.returnOnTime`](../../Canteen/ITA/S94/NonResidentTrustLimits.lean#L62), [`Canteen.ITA.NonResidentTrustLimits.payableInCeasingYear`](../../Canteen/ITA/S94/NonResidentTrustLimits.lean#L65), [`Canteen.ITA.NonResidentTrustLimits.Listed.notRestricted`](../../Canteen/ITA/S94/NonResidentTrustLimits.lean#L85), [`Canteen.ITA.NonResidentTrustLimits.ministerExcepted`](../../Canteen/ITA/S94/NonResidentTrustLimits.lean#L90), [`Canteen.ITA.NonResidentTrustLimits.contributorInclusion`](../../Canteen/ITA/S94/NonResidentTrustLimits.lean#L96), [`Canteen.ITA.NonResidentTrustLimits.lostFixedInterestInclusion`](../../Canteen/ITA/S94/NonResidentTrustLimits.lean#L100), [`Canteen.ITA.NonResidentTrustLimits.notionalExcess`](../../Canteen/ITA/S94/NonResidentTrustLimits.lean#L104), [`Canteen.ITA.NonResidentTrustLimits.only_income`](../../Canteen/ITA/S94/NonResidentTrustLimits.lean#L108), [`Canteen.ITA.NonResidentTrustLimits.small_float`](../../Canteen/ITA/S94/NonResidentTrustLimits.lean#L110), [`Canteen.ITA.NonResidentTrustLimits.inclusion_le`](../../Canteen/ITA/S94/NonResidentTrustLimits.lean#L113), [`Canteen.ITA.NonResidentTrustLimits.explain`](../../Canteen/ITA/S94/NonResidentTrustLimits.lean#L116)
 
 ### R70. A corporation's year, to taxable income and tax
 
