@@ -465,6 +465,7 @@ import Canteen.ITA.S7.OptionDispositions
 import Canteen.ITA.S82.DividendAdjustments
 import Canteen.ITA.S216.CorporateRentalElection
 import Canteen.ITA.S68.ConsiderationAllocation
+import Canteen.ITA.S34_2.StubShortfall
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6808,6 +6809,17 @@ def blueprint : Blueprint where
             ``ConsiderationAllocation.allocate_total, ``ConsiderationAllocation.symmetric,
             ``ConsiderationAllocation.contract_irrelevant, ``ConsiderationAllocation.explain],
           uses := ["R96", "R150", "R465"] },
+        { id := "R467", kind := .law, title := "The income shortfall adjustment for a designated stub period accrual", citation := "ITA 34.3(1) to (3)"
+          statement := "A corporation that designated an amount to reduce its stub period accrual of partnership income includes " ++
+            "interest at the prescribed rate on the shortfall between the accrual it should have included (the lesser " ++
+            "of the actual and the undesignated accrual) and what it did include, plus half of that interest beyond a " ++
+            "safe band of 25% of the interest on the full accrual."
+          lean := [``StubShortfall.Partnership, ``StubShortfall.Partnership.actual,
+            ``StubShortfall.Partnership.adjustment, ``StubShortfall.Partnership.safe, ``StubShortfall.applies,
+            ``StubShortfall.totalA, ``StubShortfall.totalB, ``StubShortfall.inclusion,
+            ``StubShortfall.penalty, ``StubShortfall.explain, ``StubShortfall.no_designation,
+            ``StubShortfall.penalty_nonneg, ``StubShortfall.inclusion_ge],
+          uses := ["R146", "R466"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
