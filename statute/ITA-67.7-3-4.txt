@@ -1,0 +1,9 @@
+Income Tax Act, subsections 67.7(3), (4)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+67.7(3) For the purposes of subsection (1), a short-term rental of a person or partnership is deemed not to be a non-compliant short-term rental for the 2024 taxation year of the person or partnership if(a)the short-term rental is located in a province or municipality that requires registration, a licence or a permit to operate as a short-term rental; and(b)the short-term rental complies with all applicable registration, licensing and permit requirements by December 31, 2024.
+
+67.7(4) Notwithstanding subsections 152(4) to (5), the Minister may make any assessments, reassessments and additional assessments of tax, interest and penalties and any determinations and redeterminations that are necessary to give effect to subsection (2) for any taxation year.

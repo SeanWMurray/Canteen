@@ -453,6 +453,7 @@ import Canteen.ITA.S80.SyntheticDispositions
 import Canteen.ITA.S218_3.PropertyFundInvestors
 import Canteen.ITA.S48_1.GoingPublicElection
 import Canteen.ITA.S73.FamilyFarmRules
+import Canteen.ITA.S67_7.RentalRelief2024
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6661,6 +6662,15 @@ def blueprint : Blueprint where
             ``FamilyFarmRules.leased_to_child_corp, ``FamilyFarmRules.breakdown_elected,
             ``FamilyFarmRules.one_side, ``FamilyFarmRules.explain],
           uses := ["R13", "R24", "R283", "R434", "R453"] },
+        { id := "R455", kind := .law, title := "Short-term rentals: 2024 compliance relief and reassessment", citation := "ITA 67.7(3), (4)"
+          statement := "A short-term rental in a province or municipality requiring registration, a licence or a permit that " ++
+            "complies with all of them by December 31, 2024 is not non-compliant for 2024, so none of its 2024 " ++
+            "expenses is denied; and the Minister may reassess any year to deny non-compliant amounts."
+          lean := [``RentalRelief2024.Rental, ``RentalRelief2024.Rental.relieved,
+            ``RentalRelief2024.Rental.days2024, ``RentalRelief2024.Rental.denied,
+            ``RentalRelief2024.reassessable, ``RentalRelief2024.relieved_nil, ``RentalRelief2024.denied_le,
+            ``RentalRelief2024.explain],
+          uses := ["R352", "R454"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

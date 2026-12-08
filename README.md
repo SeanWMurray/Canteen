@@ -520,6 +520,7 @@ Canteen/
     S218_3/PropertyFundInvestors.lean218.3: Part XIII.2 Canadian property mutual fund investors
     S48_1/GoingPublicElection.lean48.1: going-public election
     S73/FamilyFarmRules.lean      73(2), (5), 70(5.4), (9.8), 75.1: family farm rules
+    S67_7/RentalRelief2024.lean   67.7(3), (4): 2024 short-term rental relief
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not
