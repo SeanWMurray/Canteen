@@ -10,28 +10,28 @@ cumulative offset designation, late designations, partnership timing, and lithiu
 **66(12.1)** An amount receivable for property (not a share or Canadian resource property) or services whose original
 cost was primarily (a) Canadian exploration (or exploration and development) expense is added to G of cumulative
 Canadian exploration expense, and (b) primarily Canadian development expense to G of cumulative Canadian development
-expense. **(12.2), (12.3), (12.5)** Under an agreement to unitize an oil or gas field in Canada, an amount receivable from
-the other party for exploration, development or oil and gas property expense goes to G of the taxpayer's matching pool,
-and the amount payable is the payer's own expense of that kind. **(12.4)** An amount receivable for property (not foreign
-resource property) or services whose cost was primarily foreign exploration and development expense (a) reduces those
-expenses; (b) any excess over the undeducted expenses, less the part the taxpayer designates as relating to specified
-foreign exploration and development expense or foreign resource expense of a country, is a 59(3.2)(a) income amount;
-(c) the expenses are then nil. **(12.41)** The designated part goes to G of that country's cumulative foreign resource
-expense. **(12.42)** A partnership's receivable is its members' at the end of its fiscal period, by share.
+expense. **(12.2), (12.3), (12.5)** Under an agreement to unitize an oil or gas field in Canada, an amount receivable
+from the other party for exploration, development or oil and gas property expense goes to G of the taxpayer's matching
+pool, and the amount payable is the payer's own expense of that kind. **(12.4)** An amount receivable for property (not
+foreign resource property) or services whose cost was primarily foreign exploration and development expense (a) reduces
+those expenses; (b) any excess over the undeducted expenses, less the part the taxpayer designates as relating to
+specified foreign exploration and development expense or foreign resource expense of a country, is a 59(3.2)(a) income
+amount; (c) the expenses are then nil. **(12.41)** The designated part goes to G of that country's cumulative foreign
+resource expense. **(12.42)** A partnership's receivable is its members' at the end of its fiscal period, by share.
 
-**66(13)** An outlay deductible under more than one of 66, 66.1, 66.2 and 66.4 is deducted under one only. **(13.1)** In a year
-of less than 51 weeks, the rate-based limits are prorated by days over 365. **(14.2)** A corporation may designate, by its
-filing-due date, up to (a) where it deducted under 66.2(2), the lesser of 30% of its prescribed development expense and
-30% of its cumulative development expense less the 66.2(2) deduction, or (b) otherwise, the lesser of 30% of its
-prescribed development expense and 30% of its adjusted cumulative development expense **(14.3)** (its pool if it had not
-disposed of any resource property in the year); the amount goes to its cumulative offset account and comes off its
-pool after the year. **(14.4)** The Minister may permit a late or amended (14.1) or (14.2) designation, deemed on time if
-in prescribed form and the penalty is paid; an amended designation replaces the original. **(14.5)** The penalty is the
-lesser of 0.0025 × A × B (A the amount designated, or the change in it; B the months or part-months late) and $100 × B, at
-most $8,000. **(14.6)** Carved-out income (209(1)) is deductible.
+**66(13)** An outlay deductible under more than one of 66, 66.1, 66.2 and 66.4 is deducted under one only. **(13.1)** In
+a year of less than 51 weeks, the rate-based limits are prorated by days over 365. **(14.2)** A corporation may
+designate, by its filing-due date, up to (a) where it deducted under 66.2(2), the lesser of 30% of its prescribed
+development expense and 30% of its cumulative development expense less the 66.2(2) deduction, or (b) otherwise, the
+lesser of 30% of its prescribed development expense and 30% of its adjusted cumulative development expense **(14.3)**
+(its pool if it had not disposed of any resource property in the year); the amount goes to its cumulative offset account
+and comes off its pool after the year. **(14.4)** The Minister may permit a late or amended (14.1) or (14.2)
+designation, deemed on time if in prescribed form and the penalty is paid; an amended designation replaces the original.
+**(14.5)** The penalty is the lesser of 0.0025 × A × B (A the amount designated, or the change in it; B the months or
+part-months late) and $100 × B, at most $8,000. **(14.6)** Carved-out income (209(1)) is deductible.
 
-**66(16)** For flow-through share purposes, a partnership is a person with its fiscal period as its year. **(17)** For the
-(12.66)(d) look-back, a partnership and a corporation do not deal at arm's length in a calendar year if a (12.61)
+**66(16)** For flow-through share purposes, a partnership is a person with its fiscal period as its year. **(17)** For
+the (12.66)(d) look-back, a partnership and a corporation do not deal at arm's length in a calendar year if a (12.61)
 expense of the partnership would otherwise be the corporation's in that year and a share of it is, by 66.1(6)(h), the
 corporation's or a non-arm's length member's exploration expense; otherwise they do. **(18)** A member's share of a
 partnership's resource expense is made or incurred at the end of the fiscal period. **(19), (20)** A corporation cannot
@@ -41,8 +41,10 @@ corporation first incurred any part. **(21)** A well extracting material from a 
 feeding the same plant, or the Minister's one project, are one mine.
 
 Original costs, the agreements, the prescribed development expense, designations, relationships and the facts of the
-wells are given. Percentages and proration are rounded down. (14), (15.1) and 66(1) to (5), (10.4) and (11) to (11.6)
-are not encoded here.
+wells are given. Percentages and proration are rounded down. 66(1), (3), (4.1) to (4.3), (5), (10.4), (11.5), (11.6) and
+(15.1) are in `ExplorationRules`, (4) in `ForeignExplorationDeduction` and (11.4) in `ResourceControlTiming`; (2) (salt
+and potash before May 7, 1974), (11) (control acquired from 1977 to 1981) and (14) (the Income Tax Application Rules)
+are spent.
 -/
 
 namespace Canteen.ITA.ResourceAdjustments

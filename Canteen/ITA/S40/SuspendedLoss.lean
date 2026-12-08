@@ -8,8 +8,11 @@ import Canteen.ITA.S54.SuperficialLoss
 (verbatim in `statute/ITA-40-3.3-3.5.txt`).
 
 40(3.5)(c) and (d) deem the share owned, after a merger, an 88(1) winding-up or a redemption, by
-the new corporation, the parent or the issuer while it is affiliated with the transferor; (c)(iii)
-(foreign affiliates) is not encoded.
+the new corporation, the parent or the issuer while it is affiliated with the transferor; (c)(iii), where the transferor
+is a foreign affiliate of a taxpayer and the corporation goes through a qualifying (88(3.1)) or designated (95(1))
+liquidation and dissolution, deems the 88(3.1) taxpayer or the particular shareholder to own it while affiliated with
+the transferor, for the transferor's foreign accrual property income and surplus accounts (the only computations in
+which a foreign affiliate's loss counts).
 
 When a corporation, trust or partnership (the **transferor**) disposes of a capital property
 and, in the period from 30 days before to 30 days after, it or an affiliated person acquires the
@@ -92,6 +95,10 @@ inductive DeemedOwnerKind where
   | merger
   /-- (c)(ii): the corporation was wound up under 88(1); the parent is deemed to own the share. -/
   | windingUp88_1
+  /-- (c)(iii): the corporation went through a qualifying or designated liquidation and dissolution and the transferor
+  is a foreign affiliate of a taxpayer; the 88(3.1) taxpayer or the particular shareholder is deemed to own the share,
+  for the transferor's foreign accrual property income and surplus accounts. -/
+  | foreignLiquidation
   /-- (d): the share was redeemed, acquired or cancelled by the corporation (otherwise than where
   (b) or (c) applies); the corporation is deemed to own the share. -/
   | redemption

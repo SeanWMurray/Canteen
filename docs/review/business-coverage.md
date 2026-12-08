@@ -6,7 +6,7 @@ files and module headers, with ranges expanded, and compared them against the Ac
 read. A second pass read every module header's list of what it leaves out, because a subsection can be cited while some
 of its paragraphs are not encoded. A third pass looked for sections with no subsections that no module header sets out,
 since a passing mention ("section 68 does not apply") had hidden them from the first. The gaps the three passes found
-are encoded in R449 to R480, and the stale "not encoded" notes were corrected. What follows is what the passes left out,
+are encoded in R449 to R481, and the stale "not encoded" notes were corrected. What follows is what the passes left out,
 and why.
 
 ## Obsolete or transitional
@@ -59,12 +59,13 @@ and why.
   arrangement itself is in `S112/DividendDeductionDenial`.
 - 111(7.4) gives employee life and health trusts their loss carryover. The trusts themselves are in
   `S144_1/EmployeeHealthTrusts`.
-- 66(5) excludes dealers in resource rights from the resource deductions, and 66(2) covers salt and potash
-  exploration before May 7, 1974.
+- 66(2) covers salt and potash exploration before May 7, 1974, 66(11) acquisitions of control from 1977 to 1981, and
+  66(14) amounts under the Income Tax Application Rules. (66(5), on dealers in resource rights, is in
+  `ExplorationRules`.)
 
 ## Left out by module headers, now encoded
 
-The second pass found these named in the "not encoded" lists of existing modules. R463 to R465 and R470 to R480
+The second pass found these named in the "not encoded" lists of existing modules. R463 to R465 and R470 to R481
 encode them, and the module headers now point to them:
 
 - 7(1)(b) to (e): employee stock option dispositions, transfers to non-arm's length persons and options held at death
@@ -102,6 +103,12 @@ encode them, and the module headers now point to them:
   87(2)(b), added to `AmalgamationContinuity`.
 - 112(6.1)(b)(iii), (iv): when a redemption dividend on a share a trust or partnership holds is a qualified dividend,
   added to `StopLoss`.
+- 66(4): the deduction for foreign exploration and development expenses incurred before 2001
+  (`ForeignExplorationDeduction`, R481).
+- 18(9)(a)(ii), (iii)(A), (B) and (iv), 18(9.02) and 20(1)(c) for prepaid interest of corporations, partnerships and
+  trusts, added to `PrepaidExpenses`.
+- 40(3.5)(c)(iii): a foreign affiliate's suspended loss on a share of a corporation liquidated into a Canadian
+  taxpayer, added to `SuspendedLoss`.
 
 A later read of the same lists found more notes that had gone stale as other modules were added (the business limit
 allocation, the GRIP remnants, thin capitalization, the stop-loss rules, change of use, partnership allocations,

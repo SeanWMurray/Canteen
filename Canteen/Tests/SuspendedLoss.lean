@@ -74,6 +74,9 @@ example : releaseDate { redeemed with deemedOwner := some (owner .redemption (so
 -- (c)(i), (ii): likewise for the corporation formed on a merger, or the parent on an 88(1) winding-up.
 example : releaseDate { redeemed with deemedOwner := some (owner .merger) } = none := by decide
 example : releaseDate { redeemed with deemedOwner := some (owner .windingUp88_1 (some ⟨2026, 9, 1⟩)) } = some ⟨2026, 9, 1⟩ := by decide
+-- (c)(iii): a foreign affiliate's share of a sister affiliate liquidated into the Canadian parent: the loss waits while
+-- the parent stays affiliated with the transferor.
+example : releaseDate { redeemed with deemedOwner := some (owner .foreignLiquidation) } = none := by decide
 -- The other times in (3.4)(b) still release it.
 def lre : ReleaseEvents := { lossRestrictionEvent := some ⟨2026, 6, 1⟩ }
 example : releaseDate { redeemed with deemedOwner := some (owner .redemption), release := lre } = some ⟨2026, 6, 1⟩ := by decide

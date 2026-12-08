@@ -30,4 +30,27 @@ example : interest.deduction y2025 y2026 true = 0 ∧ interest.deduction y2025 y
 def lateRent : Outlay := { description := "rent paid late", kind := .rent, amount := 1000000, periodStart := ⟨2024, 1, 1⟩, periodEnd := ⟨2025, 6, 30⟩ }
 example : lateRent.deduction y2025 y2025 true = 1000000 := by decide +kernel
 
+-- 20(1)(c): a corporation deducting interest as it accrues takes the 2026 half in 2026.
+example : interest.deduction y2025 y2026 true true = 1200000 := by decide +kernel
+example : deduction { year := y2026, outlays := [(interest, y2025)], accrualInterest := true } = 1200000 := by
+  decide +kernel
+
+-- (a)(iii)(A): an insurer's reinsurance premium for the same year-straddling period is deducted when paid.
+def reinsurance : Outlay := { premium with description := "reinsurance", reinsurance := true }
+example : reinsurance.deduction y2025 y2025 true = 3650000 ∧ reinsurance.deduction y2025 y2026 true = 0 := by
+  decide +kernel
+-- The reinsurance exception reaches only insurance: on rent it changes nothing.
+example : ({ rent with reinsurance := true } : Outlay).deduction y2025 y2025 true = 1200000 := by decide +kernel
+-- (a)(ii): an insurer's premium tax on guaranteed renewable sickness policies, prepaid: deducted when paid.
+def premiumTax : Outlay := { rent with description := "premium tax", kind := .taxes, insurerPremiumTax := true }
+example : premiumTax.deduction y2025 y2025 true = 2400000 := by decide +kernel
+-- (a)(iv): a designated employee benefit prepaid for 2026: deferred like the rest.
+def benefit : Outlay := { rent with description := "health plan contributions", kind := .employeeBenefit }
+example : benefit.deduction y2025 y2025 true = 1200000 := by decide +kernel
+
+-- (9.02): an insurer spends $5,000 in 2025 acquiring a policy issued in March 2026: deducted in 2026.
+def acquisition : Outlay := acquisitionOutlay "policy acquisition" 500000 ⟨2026, 3, 1⟩
+example : acquisition.deduction y2025 y2025 true = 0 ∧ acquisition.deduction y2025 y2026 true = 500000 := by
+  decide +kernel
+
 end Canteen.Tests.PrepaidExpenses

@@ -1,0 +1,7 @@
+Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), subsection 18(9.02)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+18(9.02) For the purpose of subsection (9), an outlay or expense made or incurred by an insurer in a taxation year on account of the acquisition of an insurance policy at any time prior to the issuance of the policy is deemed to be an expense incurred as consideration for services rendered in the particular year that the policy is issued.
