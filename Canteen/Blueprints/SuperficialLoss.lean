@@ -451,6 +451,7 @@ import Canteen.ITA.S15.ForeignDivisions
 import Canteen.ITA.S85.CostContinuity
 import Canteen.ITA.S80.SyntheticDispositions
 import Canteen.ITA.S218_3.PropertyFundInvestors
+import Canteen.ITA.S48_1.GoingPublicElection
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6629,6 +6630,19 @@ def blueprint : Blueprint where
             ``PropertyFundInvestors.carryback_le, ``PropertyFundInvestors.withheld_eq,
             ``PropertyFundInvestors.fundLoss_le, ``PropertyFundInvestors.explain],
           uses := ["R82", "R382", "R451"] },
+        { id := "R453", kind := .law, title := "Crystallizing small business corporation shares when the corporation goes public", citation := "ITA 48.1"
+          statement := "An individual holding capital property shares of a small business corporation that stops being one " ++
+            "because shares are listed on a designated stock exchange may elect, by its filing-due date, to dispose " ++
+            "of and reacquire them at the greater of their cost and the lesser of their value and a designated " ++
+            "amount; a late election within two years is on time with the estimated penalty paid, the penalty being " ++
+            "the lesser of 1/4 of 1% of the gain and $100 for each month late."
+          lean := [``GoingPublicElection.Share, ``GoingPublicElection.Share.eligible,
+            ``GoingPublicElection.Share.proceeds, ``GoingPublicElection.Share.gain,
+            ``GoingPublicElection.Share.newCost, ``GoingPublicElection.penalty,
+            ``GoingPublicElection.lateValid, ``GoingPublicElection.balanceDue,
+            ``GoingPublicElection.proceeds_ge_cost, ``GoingPublicElection.proceeds_le_value,
+            ``GoingPublicElection.penalty_capped, ``GoingPublicElection.explain],
+          uses := ["R19", "R66", "R452"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

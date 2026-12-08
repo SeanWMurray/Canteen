@@ -449,6 +449,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S85/CostContinuity.lean`: 85(5), (5.1), 87(2.12), 186(5): cost continuity on rollovers and amalgamations
 - `S80/SyntheticDispositions.lean`: 80.6, 248(1) synthetic disposition definitions, 40(3.14): synthetic dispositions and limited partners
 - `S218_3/PropertyFundInvestors.lean`: 218.3: Part XIII.2, non-resident investors in Canadian property mutual funds
+- `S48_1/GoingPublicElection.lean`: 48.1: crystallizing small business corporation shares on a listing
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
