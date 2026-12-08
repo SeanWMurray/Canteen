@@ -479,6 +479,7 @@ import Canteen.ITA.S94.NonResidentTrustLimits
 import Canteen.ITA.S15.ForeignDivisions
 import Canteen.ITA.S85.CostContinuity
 import Canteen.ITA.S80.SyntheticDispositions
+import Canteen.ITA.S218_3.PropertyFundInvestors
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1003,3 +1004,4 @@ import Canteen.Tests.NonResidentTrustLimits
 import Canteen.Tests.ForeignDivisions
 import Canteen.Tests.CostContinuity
 import Canteen.Tests.SyntheticDispositions
+import Canteen.Tests.PropertyFundInvestors

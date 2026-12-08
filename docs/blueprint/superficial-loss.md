@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 491 statements:** 472 proven, 16 encoded, 3 not formalized.
+**Status of the 492 statements:** 473 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -491,16 +491,17 @@ graph TD
   n478["R449 · Foreign divisions of non-resident corporations, and late pertinent loan or indebtedness elections"]:::proven
   n479["R450 · Continuity on rollovers and amalgamations: depreciable cost, employees' tools, the interest-limit loss add-back, and subject corporations"]:::proven
   n480["R451 · Synthetic dispositions, and who is a limited partner for a partner's negative cost"]:::proven
-  n481["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n482["R87 · The student loan interest credit"]:::proven
-  n483["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n484["R35 · An individual's year, to taxable income and tax"]:::proven
-  n485["R48 · The minimum tax"]:::proven
-  n486["R11 · The principal residence exemption"]:::proven
-  n487["R2 · Cost of the substituted property"]:::proven
-  n488["N1 · Inputs decided by other provisions"]:::notFormalized
-  n489["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n490["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n481["R452 · Part XIII.2: non-resident investors in Canadian property mutual funds"]:::proven
+  n482["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n483["R87 · The student loan interest credit"]:::proven
+  n484["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n485["R35 · An individual's year, to taxable income and tax"]:::proven
+  n486["R48 · The minimum tax"]:::proven
+  n487["R11 · The principal residence exemption"]:::proven
+  n488["R2 · Cost of the substituted property"]:::proven
+  n489["N1 · Inputs decided by other provisions"]:::notFormalized
+  n490["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n491["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1308,59 +1309,62 @@ graph TD
   n448 --> n480
   n455 --> n480
   n479 --> n480
-  n44 --> n481
-  n45 --> n481
-  n57 --> n481
-  n60 --> n481
-  n77 --> n481
-  n78 --> n481
-  n80 --> n481
-  n101 --> n481
-  n102 --> n481
-  n103 --> n481
-  n44 --> n484
-  n45 --> n484
-  n53 --> n484
-  n55 --> n484
-  n56 --> n484
-  n58 --> n484
-  n73 --> n484
-  n74 --> n484
-  n75 --> n484
-  n76 --> n484
-  n81 --> n484
-  n82 --> n484
-  n83 --> n484
-  n84 --> n484
-  n85 --> n484
-  n87 --> n484
-  n88 --> n484
-  n89 --> n484
-  n90 --> n484
-  n91 --> n484
-  n92 --> n484
-  n93 --> n484
-  n94 --> n484
-  n97 --> n484
-  n100 --> n484
-  n482 --> n484
-  n483 --> n484
+  n113 --> n481
+  n411 --> n481
+  n480 --> n481
+  n44 --> n482
+  n45 --> n482
+  n57 --> n482
+  n60 --> n482
+  n77 --> n482
+  n78 --> n482
+  n80 --> n482
+  n101 --> n482
+  n102 --> n482
+  n103 --> n482
+  n44 --> n485
+  n45 --> n485
+  n53 --> n485
+  n55 --> n485
+  n56 --> n485
+  n58 --> n485
+  n73 --> n485
+  n74 --> n485
+  n75 --> n485
+  n76 --> n485
+  n81 --> n485
+  n82 --> n485
+  n83 --> n485
+  n84 --> n485
+  n85 --> n485
+  n87 --> n485
+  n88 --> n485
+  n89 --> n485
+  n90 --> n485
+  n91 --> n485
+  n92 --> n485
+  n93 --> n485
+  n94 --> n485
+  n97 --> n485
+  n100 --> n485
+  n483 --> n485
   n484 --> n485
-  n44 --> n486
-  n50 --> n486
-  n11 --> n487
-  n1 --> n488
-  n5 --> n488
-  n6 --> n488
-  n8 --> n488
-  n37 --> n488
-  n487 --> n488
-  n38 --> n488
-  n30 --> n489
-  n32 --> n490
-  n34 --> n490
-  n39 --> n490
-  n42 --> n490
+  n485 --> n486
+  n44 --> n487
+  n50 --> n487
+  n11 --> n488
+  n1 --> n489
+  n5 --> n489
+  n6 --> n489
+  n8 --> n489
+  n37 --> n489
+  n488 --> n489
+  n38 --> n489
+  n30 --> n490
+  n32 --> n491
+  n34 --> n491
+  n39 --> n491
+  n42 --> n491
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1858,16 +1862,17 @@ graph TD
   n478["R449"]:::proven
   n479["R450"]:::proven
   n480["R451"]:::proven
-  n481["R70"]:::proven
-  n482["R87"]:::proven
-  n483["R94"]:::proven
-  n484["R35"]:::proven
-  n485["R48"]:::proven
-  n486["R11"]:::proven
-  n487["R2"]:::proven
-  n488["N1"]:::notFormalized
-  n489["N2"]:::notFormalized
-  n490["N4"]:::notFormalized
+  n481["R452"]:::proven
+  n482["R70"]:::proven
+  n483["R87"]:::proven
+  n484["R94"]:::proven
+  n485["R35"]:::proven
+  n486["R48"]:::proven
+  n487["R11"]:::proven
+  n488["R2"]:::proven
+  n489["N1"]:::notFormalized
+  n490["N2"]:::notFormalized
+  n491["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2762,68 +2767,71 @@ graph TD
   n448 -.-> n480
   n455 -.-> n480
   n479 -.-> n480
-  n44 --> n481
-  n57 --> n481
-  n45 --> n481
-  n101 --> n481
-  n102 --> n481
-  n103 --> n481
-  n78 --> n481
-  n77 --> n481
-  n80 --> n481
-  n60 -.-> n481
-  n93 --> n484
-  n55 --> n484
-  n94 --> n484
-  n81 --> n484
-  n91 --> n484
-  n84 --> n484
-  n58 --> n484
-  n87 --> n484
-  n97 --> n484
-  n483 --> n484
-  n44 --> n484
-  n73 --> n484
-  n56 --> n484
-  n100 --> n484
-  n92 --> n484
-  n85 --> n484
-  n53 --> n484
-  n45 --> n484
-  n89 --> n484
-  n90 --> n484
-  n482 --> n484
-  n82 --> n484
-  n74 --> n484
-  n83 --> n484
-  n76 --> n484
-  n75 --> n484
-  n88 -.-> n484
+  n113 -.-> n481
+  n411 -.-> n481
+  n480 -.-> n481
+  n44 --> n482
+  n57 --> n482
+  n45 --> n482
+  n101 --> n482
+  n102 --> n482
+  n103 --> n482
+  n78 --> n482
+  n77 --> n482
+  n80 --> n482
+  n60 -.-> n482
+  n93 --> n485
   n55 --> n485
-  n484 --> n485
+  n94 --> n485
   n81 --> n485
   n91 --> n485
   n84 --> n485
   n58 --> n485
   n87 --> n485
+  n97 --> n485
+  n484 --> n485
+  n44 --> n485
   n73 --> n485
-  n45 --> n485
+  n56 --> n485
   n100 --> n485
-  n44 -.-> n486
-  n50 -.-> n486
-  n11 -.-> n487
-  n1 -.-> n488
-  n5 -.-> n488
-  n6 -.-> n488
-  n8 -.-> n488
-  n37 -.-> n488
-  n487 -.-> n488
-  n38 -.-> n488
-  n30 -.-> n489
-  n32 -.-> n490
-  n34 -.-> n490
-  n39 -.-> n490
-  n42 -.-> n490
+  n92 --> n485
+  n85 --> n485
+  n53 --> n485
+  n45 --> n485
+  n89 --> n485
+  n90 --> n485
+  n483 --> n485
+  n82 --> n485
+  n74 --> n485
+  n83 --> n485
+  n76 --> n485
+  n75 --> n485
+  n88 -.-> n485
+  n55 --> n486
+  n485 --> n486
+  n81 --> n486
+  n91 --> n486
+  n84 --> n486
+  n58 --> n486
+  n87 --> n486
+  n73 --> n486
+  n45 --> n486
+  n100 --> n486
+  n44 -.-> n487
+  n50 -.-> n487
+  n11 -.-> n488
+  n1 -.-> n489
+  n5 -.-> n489
+  n6 -.-> n489
+  n8 -.-> n489
+  n37 -.-> n489
+  n488 -.-> n489
+  n38 -.-> n489
+  n30 -.-> n490
+  n32 -.-> n491
+  n34 -.-> n491
+  n39 -.-> n491
+  n42 -.-> n491
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6690,6 +6698,14 @@ Depreciable property rolled into a corporation for less than its capital cost ke
 An arrangement by the taxpayer (or a non-arm's length party, for that purpose) eliminating substantially all its risk of loss and opportunity for gain on a property for a year or more deems the property disposed of and reacquired at fair market value, unless no gain or income would result, it is mark-to-market property, a lease of tangible property, a 51(1) exchange, or the property is disposed of under the arrangement within the year; and a member is a limited partner for 40(3.1) if, then or within three years, its liability is limited by law (beyond limited liability partnership protection), it is protected from loss, it exists to limit liability, or it avoids the rule by a disposition.
 
 **Lean:** [`Canteen.ITA.SyntheticDispositions.Arrangement`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L39), [`Canteen.ITA.SyntheticDispositions.Arrangement.isSynthetic`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L51), [`Canteen.ITA.SyntheticDispositions.Exception`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L57), [`Canteen.ITA.SyntheticDispositions.deemedDisposition`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L65), [`Canteen.ITA.SyntheticDispositions.deemedGain`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L69), [`Canteen.ITA.SyntheticDispositions.newCost`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L73), [`Canteen.ITA.SyntheticDispositions.Member`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L79), [`Canteen.ITA.SyntheticDispositions.Member.isLimitedPartner`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L90), [`Canteen.ITA.SyntheticDispositions.short_period`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L94), [`Canteen.ITA.SyntheticDispositions.excepted`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L98), [`Canteen.ITA.SyntheticDispositions.cost_bumped`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L101), [`Canteen.ITA.SyntheticDispositions.llp_general`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L105), [`Canteen.ITA.SyntheticDispositions.explain`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L108)
+
+### R452. Part XIII.2: non-resident investors in Canadian property mutual funds
+
+**Status:** proven · **Citation:** ITA 218.3 · **Uses:** R82, R382, R451
+
+A distribution by a listed mutual fund more than half of whose value is Canadian real, resource or timber property, to a non-resident investor, not otherwise taxed under Part I or XIII, is a nil-cost disposition taxed at 15% and withheld by the payer; an investor filing on time pays 15% of its distributions less its losses on the investments (capped at the distributions since acquiring them) and unused losses, recovering any excess withheld, and recovers up to three earlier years' tax, oldest first, against a later year's net loss; and a resident partner's share of a partnership's tax is credited against its Part I tax.
+
+**Lean:** [`Canteen.ITA.PropertyFundInvestors.Investment`](../../Canteen/ITA/S218_3/PropertyFundInvestors.lean#L37), [`Canteen.ITA.PropertyFundInvestors.Investment.qualifies`](../../Canteen/ITA/S218_3/PropertyFundInvestors.lean#L44), [`Canteen.ITA.PropertyFundInvestors.assessable`](../../Canteen/ITA/S218_3/PropertyFundInvestors.lean#L48), [`Canteen.ITA.PropertyFundInvestors.fifteen`](../../Canteen/ITA/S218_3/PropertyFundInvestors.lean#L51), [`Canteen.ITA.PropertyFundInvestors.fundLoss`](../../Canteen/ITA/S218_3/PropertyFundInvestors.lean#L54), [`Canteen.ITA.PropertyFundInvestors.flatTax`](../../Canteen/ITA/S218_3/PropertyFundInvestors.lean#L60), [`Canteen.ITA.PropertyFundInvestors.withheld`](../../Canteen/ITA/S218_3/PropertyFundInvestors.lean#L63), [`Canteen.ITA.PropertyFundInvestors.Year`](../../Canteen/ITA/S218_3/PropertyFundInvestors.lean#L68), [`Canteen.ITA.PropertyFundInvestors.Year.electiveTax`](../../Canteen/ITA/S218_3/PropertyFundInvestors.lean#L79), [`Canteen.ITA.PropertyFundInvestors.Year.refund`](../../Canteen/ITA/S218_3/PropertyFundInvestors.lean#L82), [`Canteen.ITA.PropertyFundInvestors.Year.carrybackRefund`](../../Canteen/ITA/S218_3/PropertyFundInvestors.lean#L85), [`Canteen.ITA.PropertyFundInvestors.applyRefund`](../../Canteen/ITA/S218_3/PropertyFundInvestors.lean#L89), [`Canteen.ITA.PropertyFundInvestors.memberCredit`](../../Canteen/ITA/S218_3/PropertyFundInvestors.lean#L96), [`Canteen.ITA.PropertyFundInvestors.elective_le_flat`](../../Canteen/ITA/S218_3/PropertyFundInvestors.lean#L100), [`Canteen.ITA.PropertyFundInvestors.carryback_le`](../../Canteen/ITA/S218_3/PropertyFundInvestors.lean#L103), [`Canteen.ITA.PropertyFundInvestors.withheld_eq`](../../Canteen/ITA/S218_3/PropertyFundInvestors.lean#L105), [`Canteen.ITA.PropertyFundInvestors.fundLoss_le`](../../Canteen/ITA/S218_3/PropertyFundInvestors.lean#L107), [`Canteen.ITA.PropertyFundInvestors.explain`](../../Canteen/ITA/S218_3/PropertyFundInvestors.lean#L109)
 
 ### R70. A corporation's year, to taxable income and tax
 

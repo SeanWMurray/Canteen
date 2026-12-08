@@ -450,6 +450,7 @@ import Canteen.ITA.S94.NonResidentTrustLimits
 import Canteen.ITA.S15.ForeignDivisions
 import Canteen.ITA.S85.CostContinuity
 import Canteen.ITA.S80.SyntheticDispositions
+import Canteen.ITA.S218_3.PropertyFundInvestors
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6610,6 +6611,24 @@ def blueprint : Blueprint where
             ``SyntheticDispositions.cost_bumped, ``SyntheticDispositions.llp_general,
             ``SyntheticDispositions.explain],
           uses := ["R101", "R419", "R426", "R450"] },
+        { id := "R452", kind := .law, title := "Part XIII.2: non-resident investors in Canadian property mutual funds", citation := "ITA 218.3"
+          statement := "A distribution by a listed mutual fund more than half of whose value is Canadian real, resource or " ++
+            "timber property, to a non-resident investor, not otherwise taxed under Part I or XIII, is a nil-cost " ++
+            "disposition taxed at 15% and withheld by the payer; an investor filing on time pays 15% of its " ++
+            "distributions less its losses on the investments (capped at the distributions since acquiring them) and " ++
+            "unused losses, recovering any excess withheld, and recovers up to three earlier years' tax, oldest " ++
+            "first, against a later year's net loss; and a resident partner's share of a partnership's tax is " ++
+            "credited against its Part I tax."
+          lean := [``PropertyFundInvestors.Investment, ``PropertyFundInvestors.Investment.qualifies,
+            ``PropertyFundInvestors.assessable, ``PropertyFundInvestors.fifteen,
+            ``PropertyFundInvestors.fundLoss, ``PropertyFundInvestors.flatTax,
+            ``PropertyFundInvestors.withheld, ``PropertyFundInvestors.Year,
+            ``PropertyFundInvestors.Year.electiveTax, ``PropertyFundInvestors.Year.refund,
+            ``PropertyFundInvestors.Year.carrybackRefund, ``PropertyFundInvestors.applyRefund,
+            ``PropertyFundInvestors.memberCredit, ``PropertyFundInvestors.elective_le_flat,
+            ``PropertyFundInvestors.carryback_le, ``PropertyFundInvestors.withheld_eq,
+            ``PropertyFundInvestors.fundLoss_le, ``PropertyFundInvestors.explain],
+          uses := ["R82", "R382", "R451"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
