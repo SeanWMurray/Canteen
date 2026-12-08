@@ -452,6 +452,7 @@ import Canteen.ITA.S85.CostContinuity
 import Canteen.ITA.S80.SyntheticDispositions
 import Canteen.ITA.S218_3.PropertyFundInvestors
 import Canteen.ITA.S48_1.GoingPublicElection
+import Canteen.ITA.S73.FamilyFarmRules
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6643,6 +6644,23 @@ def blueprint : Blueprint where
             ``GoingPublicElection.proceeds_ge_cost, ``GoingPublicElection.proceeds_le_value,
             ``GoingPublicElection.penalty_capped, ``GoingPublicElection.explain],
           uses := ["R19", "R66", "R452"] },
+        { id := "R454", kind := .law, title := "Farm property passing within the family: depreciable cost, NISA funds, family farm users, and a minor child's farm gains", citation := "ITA 73(2), (5), 70(5.4), (9.8), 75.1"
+          statement := "Depreciable property rolled to a spouse or child below the transferor's capital cost keeps that cost, " ++
+            "the excess deemed allowed; disposing of a NISA Fund No. 2 interest is a payout of its balance, except on " ++
+            "a marriage breakdown with the election (nothing) or to a corporation under 85 (the proceeds), and at " ++
+            "death the balance is paid out; property used principally in Canadian farming or fishing by the family " ++
+            "farm corporation or partnership of the individual, its spouse, child or parent is used by the individual " ++
+            "for the farm rollovers and the capital gains deduction; and a minor child's net gains or losses on farm " ++
+            "or fishing property rolled to it below value under 73(3) or (4) are the transferor's."
+          lean := [``FamilyFarmRules.capitalCost, ``FamilyFarmRules.deemedAllowed,
+            ``FamilyFarmRules.Disposition, ``FamilyFarmRules.deemedPaid, ``FamilyFarmRules.FamilyMember,
+            ``FamilyFarmRules.User, ``FamilyFarmRules.FamilyMember.counts, ``FamilyFarmRules.usedByIndividual,
+            ``FamilyFarmRules.ChildYear, ``FamilyFarmRules.ChildYear.applies,
+            ``FamilyFarmRules.ChildYear.transferorGain, ``FamilyFarmRules.ChildYear.transferorLoss,
+            ``FamilyFarmRules.ChildYear.childGains, ``FamilyFarmRules.cost_kept,
+            ``FamilyFarmRules.leased_to_child_corp, ``FamilyFarmRules.breakdown_elected,
+            ``FamilyFarmRules.one_side, ``FamilyFarmRules.explain],
+          uses := ["R13", "R24", "R283", "R434", "R453"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

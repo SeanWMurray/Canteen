@@ -467,8 +467,9 @@ flowchart BT
   v458["80.6, 40(3.14) synthetic dispositions"]:::prov
   v459["218.3 Part XIII.2"]:::prov
   v460["48.1 going-public election"]:::prov
-  v461["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v462["50(2) bad personal-use debts"]:::prov
+  v461["73(2), 70(9.8), 75.1 family farm rules"]:::prov
+  v462["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v463["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -624,13 +625,13 @@ flowchart BT
   v385 --> v416
   v385 --> v417
   v385 --> v424
-  v19 --> v461
-  v20 --> v461
-  v32 --> v461
-  v80 --> v461
-  v71 --> v461
-  v81 --> v461
-  v73 --> v461
-  v35 --> v461
+  v19 --> v462
+  v20 --> v462
+  v32 --> v462
+  v80 --> v462
+  v71 --> v462
+  v81 --> v462
+  v73 --> v462
+  v35 --> v462
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

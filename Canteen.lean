@@ -481,6 +481,7 @@ import Canteen.ITA.S85.CostContinuity
 import Canteen.ITA.S80.SyntheticDispositions
 import Canteen.ITA.S218_3.PropertyFundInvestors
 import Canteen.ITA.S48_1.GoingPublicElection
+import Canteen.ITA.S73.FamilyFarmRules
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1007,3 +1008,4 @@ import Canteen.Tests.CostContinuity
 import Canteen.Tests.SyntheticDispositions
 import Canteen.Tests.PropertyFundInvestors
 import Canteen.Tests.GoingPublicElection
+import Canteen.Tests.FamilyFarmRules
