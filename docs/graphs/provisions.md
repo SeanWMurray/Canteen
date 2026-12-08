@@ -459,8 +459,9 @@ flowchart BT
   v450["218 parent lending subsidiary"]:::prov
   v451["212.1 conduits, 214(18)"]:::prov
   v452["80 forgiveness remnants"]:::prov
-  v453["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v454["50(2) bad personal-use debts"]:::prov
+  v453["142.51 insurer transition"]:::prov
+  v454["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v455["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -616,13 +617,13 @@ flowchart BT
   v385 --> v416
   v385 --> v417
   v385 --> v424
-  v19 --> v453
-  v20 --> v453
-  v32 --> v453
-  v80 --> v453
-  v71 --> v453
-  v81 --> v453
-  v73 --> v453
-  v35 --> v453
+  v19 --> v454
+  v20 --> v454
+  v32 --> v454
+  v80 --> v454
+  v71 --> v454
+  v81 --> v454
+  v73 --> v454
+  v35 --> v454
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

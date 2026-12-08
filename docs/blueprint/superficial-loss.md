@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 485 statements:** 466 proven, 16 encoded, 3 not formalized.
+**Status of the 486 statements:** 467 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -485,16 +485,17 @@ graph TD
   n472["R443 · A non-resident parent's Canadian-dollar borrowing on-lent to its Canadian lending subsidiary"]:::proven
   n473["R444 · Non-resident surplus stripping through trusts and partnerships, the paid-up capital add-back, deemed ownership for group control, and hybrid interest as a dividend"]:::proven
   n474["R445 · Debt forgiveness: the residual balance and directed persons' attributes, partnership members' deduction, the Minister's designations, partnership capital property, SIFT subsidiary trust debts, and assessing transfers"]:::proven
-  n475["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n476["R87 · The student loan interest credit"]:::proven
-  n477["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n478["R35 · An individual's year, to taxable income and tax"]:::proven
-  n479["R48 · The minimum tax"]:::proven
-  n480["R11 · The principal residence exemption"]:::proven
-  n481["R2 · Cost of the substituted property"]:::proven
-  n482["N1 · Inputs decided by other provisions"]:::notFormalized
-  n483["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n484["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n475["R446 · Insurers' 2023 transition of specified debt obligations to mark-to-market: the transition amount, its five-year reversal, successors, ceasing to be an insurer, and the transition-year disposition"]:::proven
+  n476["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n477["R87 · The student loan interest credit"]:::proven
+  n478["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n479["R35 · An individual's year, to taxable income and tax"]:::proven
+  n480["R48 · The minimum tax"]:::proven
+  n481["R11 · The principal residence exemption"]:::proven
+  n482["R2 · Cost of the substituted property"]:::proven
+  n483["N1 · Inputs decided by other provisions"]:::notFormalized
+  n484["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n485["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1279,59 +1280,61 @@ graph TD
   n169 --> n474
   n466 --> n474
   n473 --> n474
-  n44 --> n475
-  n45 --> n475
-  n57 --> n475
-  n60 --> n475
-  n77 --> n475
-  n78 --> n475
-  n80 --> n475
-  n101 --> n475
-  n102 --> n475
-  n103 --> n475
-  n44 --> n478
-  n45 --> n478
-  n53 --> n478
-  n55 --> n478
-  n56 --> n478
-  n58 --> n478
-  n73 --> n478
-  n74 --> n478
-  n75 --> n478
-  n76 --> n478
-  n81 --> n478
-  n82 --> n478
-  n83 --> n478
-  n84 --> n478
-  n85 --> n478
-  n87 --> n478
-  n88 --> n478
-  n89 --> n478
-  n90 --> n478
-  n91 --> n478
-  n92 --> n478
-  n93 --> n478
-  n94 --> n478
-  n97 --> n478
-  n100 --> n478
-  n476 --> n478
-  n477 --> n478
+  n270 --> n475
+  n474 --> n475
+  n44 --> n476
+  n45 --> n476
+  n57 --> n476
+  n60 --> n476
+  n77 --> n476
+  n78 --> n476
+  n80 --> n476
+  n101 --> n476
+  n102 --> n476
+  n103 --> n476
+  n44 --> n479
+  n45 --> n479
+  n53 --> n479
+  n55 --> n479
+  n56 --> n479
+  n58 --> n479
+  n73 --> n479
+  n74 --> n479
+  n75 --> n479
+  n76 --> n479
+  n81 --> n479
+  n82 --> n479
+  n83 --> n479
+  n84 --> n479
+  n85 --> n479
+  n87 --> n479
+  n88 --> n479
+  n89 --> n479
+  n90 --> n479
+  n91 --> n479
+  n92 --> n479
+  n93 --> n479
+  n94 --> n479
+  n97 --> n479
+  n100 --> n479
+  n477 --> n479
   n478 --> n479
-  n44 --> n480
-  n50 --> n480
-  n11 --> n481
-  n1 --> n482
-  n5 --> n482
-  n6 --> n482
-  n8 --> n482
-  n37 --> n482
-  n481 --> n482
-  n38 --> n482
-  n30 --> n483
-  n32 --> n484
-  n34 --> n484
-  n39 --> n484
-  n42 --> n484
+  n479 --> n480
+  n44 --> n481
+  n50 --> n481
+  n11 --> n482
+  n1 --> n483
+  n5 --> n483
+  n6 --> n483
+  n8 --> n483
+  n37 --> n483
+  n482 --> n483
+  n38 --> n483
+  n30 --> n484
+  n32 --> n485
+  n34 --> n485
+  n39 --> n485
+  n42 --> n485
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1823,16 +1826,17 @@ graph TD
   n472["R443"]:::proven
   n473["R444"]:::proven
   n474["R445"]:::proven
-  n475["R70"]:::proven
-  n476["R87"]:::proven
-  n477["R94"]:::proven
-  n478["R35"]:::proven
-  n479["R48"]:::proven
-  n480["R11"]:::proven
-  n481["R2"]:::proven
-  n482["N1"]:::notFormalized
-  n483["N2"]:::notFormalized
-  n484["N4"]:::notFormalized
+  n475["R446"]:::proven
+  n476["R70"]:::proven
+  n477["R87"]:::proven
+  n478["R94"]:::proven
+  n479["R35"]:::proven
+  n480["R48"]:::proven
+  n481["R11"]:::proven
+  n482["R2"]:::proven
+  n483["N1"]:::notFormalized
+  n484["N2"]:::notFormalized
+  n485["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2704,68 +2708,70 @@ graph TD
   n169 -.-> n474
   n466 -.-> n474
   n473 -.-> n474
-  n44 --> n475
-  n57 --> n475
-  n45 --> n475
-  n101 --> n475
-  n102 --> n475
-  n103 --> n475
-  n78 --> n475
-  n77 --> n475
-  n80 --> n475
-  n60 -.-> n475
-  n93 --> n478
-  n55 --> n478
-  n94 --> n478
-  n81 --> n478
-  n91 --> n478
-  n84 --> n478
-  n58 --> n478
-  n87 --> n478
-  n97 --> n478
-  n477 --> n478
-  n44 --> n478
-  n73 --> n478
-  n56 --> n478
-  n100 --> n478
-  n92 --> n478
-  n85 --> n478
-  n53 --> n478
-  n45 --> n478
-  n89 --> n478
-  n90 --> n478
-  n476 --> n478
-  n82 --> n478
-  n74 --> n478
-  n83 --> n478
-  n76 --> n478
-  n75 --> n478
-  n88 -.-> n478
+  n270 -.-> n475
+  n474 -.-> n475
+  n44 --> n476
+  n57 --> n476
+  n45 --> n476
+  n101 --> n476
+  n102 --> n476
+  n103 --> n476
+  n78 --> n476
+  n77 --> n476
+  n80 --> n476
+  n60 -.-> n476
+  n93 --> n479
   n55 --> n479
-  n478 --> n479
+  n94 --> n479
   n81 --> n479
   n91 --> n479
   n84 --> n479
   n58 --> n479
   n87 --> n479
+  n97 --> n479
+  n478 --> n479
+  n44 --> n479
   n73 --> n479
-  n45 --> n479
+  n56 --> n479
   n100 --> n479
-  n44 -.-> n480
-  n50 -.-> n480
-  n11 -.-> n481
-  n1 -.-> n482
-  n5 -.-> n482
-  n6 -.-> n482
-  n8 -.-> n482
-  n37 -.-> n482
-  n481 -.-> n482
-  n38 -.-> n482
-  n30 -.-> n483
-  n32 -.-> n484
-  n34 -.-> n484
-  n39 -.-> n484
-  n42 -.-> n484
+  n92 --> n479
+  n85 --> n479
+  n53 --> n479
+  n45 --> n479
+  n89 --> n479
+  n90 --> n479
+  n477 --> n479
+  n82 --> n479
+  n74 --> n479
+  n83 --> n479
+  n76 --> n479
+  n75 --> n479
+  n88 -.-> n479
+  n55 --> n480
+  n479 --> n480
+  n81 --> n480
+  n91 --> n480
+  n84 --> n480
+  n58 --> n480
+  n87 --> n480
+  n73 --> n480
+  n45 --> n480
+  n100 --> n480
+  n44 -.-> n481
+  n50 -.-> n481
+  n11 -.-> n482
+  n1 -.-> n483
+  n5 -.-> n483
+  n6 -.-> n483
+  n8 -.-> n483
+  n37 -.-> n483
+  n482 -.-> n483
+  n38 -.-> n483
+  n30 -.-> n484
+  n32 -.-> n485
+  n34 -.-> n485
+  n39 -.-> n485
+  n42 -.-> n485
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6584,6 +6590,14 @@ Paid-up capital ground under 212.1(1.1)(b) is restored by the extra deemed divid
 The residual balance is the directed persons' gross tax attributes (what their losses and pools would absorb of the year's forgiven amounts) less what has been used; a partnership member may deduct up to its 80(13) share, taking that as its own forgiven amount; the Minister designates to the maximum for a debtor claiming 61.2 or 61.3; a partnership's ACB grind is capped at the property's accrued loss; a SIFT wind-up entity's debt from its subsidiary trust is, on election, settled at its cost with unpaid interest; and 80.04 transfers can be assessed at any time.
 
 **Lean:** [`Canteen.ITA.ForgivenessRemnants.grossTaxAttributes`](../../Canteen/ITA/S80/ForgivenessRemnants.lean#L41), [`Canteen.ITA.ForgivenessRemnants.residualBalance`](../../Canteen/ITA/S80/ForgivenessRemnants.lean#L46), [`Canteen.ITA.ForgivenessRemnants.memberDeduction`](../../Canteen/ITA/S80/ForgivenessRemnants.lean#L52), [`Canteen.ITA.ForgivenessRemnants.partnershipCapitalDesignation`](../../Canteen/ITA/S80/ForgivenessRemnants.lean#L58), [`Canteen.ITA.ForgivenessRemnants.designations`](../../Canteen/ITA/S80/ForgivenessRemnants.lean#L63), [`Canteen.ITA.ForgivenessRemnants.siftDebtPayment`](../../Canteen/ITA/S80/ForgivenessRemnants.lean#L69), [`Canteen.ITA.ForgivenessRemnants.memberAssessable`](../../Canteen/ITA/S80/ForgivenessRemnants.lean#L75), [`Canteen.ITA.ForgivenessRemnants.gross_le`](../../Canteen/ITA/S80/ForgivenessRemnants.lean#L79), [`Canteen.ITA.ForgivenessRemnants.member_le`](../../Canteen/ITA/S80/ForgivenessRemnants.lean#L91), [`Canteen.ITA.ForgivenessRemnants.capital_le`](../../Canteen/ITA/S80/ForgivenessRemnants.lean#L93), [`Canteen.ITA.ForgivenessRemnants.minister_max`](../../Canteen/ITA/S80/ForgivenessRemnants.lean#L95), [`Canteen.ITA.ForgivenessRemnants.explain`](../../Canteen/ITA/S80/ForgivenessRemnants.lean#L97)
+
+### R446. Insurers' 2023 transition of specified debt obligations to mark-to-market: the transition amount, its five-year reversal, successors, ceasing to be an insurer, and the transition-year disposition
+
+**Status:** proven · **Citation:** ITA 142.5(8.1), (8.2), 142.51 · **Uses:** R241, R445
+
+An insurer whose specified debt obligations first become mark-to-market property in its first year beginning after 2022 includes (or deducts) the base-year excess of their cost amount over value (or the reverse), reversing it pro rata over 1,825 days, carried on by an insurer successor on a winding-up, amalgamation or business transfer, and reversed at once if it ceases to be an insurer or the property stops being marked to market; and its unrecovered reserves and write-offs on a debt deemed disposed of in that year are income.
+
+**Lean:** [`Canteen.ITA.InsurerTransition.Holding`](../../Canteen/ITA/S142/InsurerTransition.lean#L35), [`Canteen.ITA.InsurerTransition.transitionAmount`](../../Canteen/ITA/S142/InsurerTransition.lean#L42), [`Canteen.ITA.InsurerTransition.transitionYearAdjustment`](../../Canteen/ITA/S142/InsurerTransition.lean#L46), [`Canteen.ITA.InsurerTransition.reversal`](../../Canteen/ITA/S142/InsurerTransition.lean#L51), [`Canteen.ITA.InsurerTransition.remaining`](../../Canteen/ITA/S142/InsurerTransition.lean#L55), [`Canteen.ITA.InsurerTransition.Successor.continues`](../../Canteen/ITA/S142/InsurerTransition.lean#L68), [`Canteen.ITA.InsurerTransition.acceleratedByStatusChange`](../../Canteen/ITA/S142/InsurerTransition.lean#L75), [`Canteen.ITA.InsurerTransition.reserveRecapture`](../../Canteen/ITA/S142/InsurerTransition.lean#L80), [`Canteen.ITA.InsurerTransition.full_reversal`](../../Canteen/ITA/S142/InsurerTransition.lean#L84), [`Canteen.ITA.InsurerTransition.no_days`](../../Canteen/ITA/S142/InsurerTransition.lean#L87), [`Canteen.ITA.InsurerTransition.none_stops`](../../Canteen/ITA/S142/InsurerTransition.lean#L89), [`Canteen.ITA.InsurerTransition.explain`](../../Canteen/ITA/S142/InsurerTransition.lean#L91)
 
 ### R70. A corporation's year, to taxable income and tax
 

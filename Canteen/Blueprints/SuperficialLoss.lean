@@ -444,6 +444,7 @@ import Canteen.ITA.S212.BackToBackLinks
 import Canteen.ITA.S218.ParentLendingSubsidiary
 import Canteen.ITA.S212.StrippingConduits
 import Canteen.ITA.S80.ForgivenessRemnants
+import Canteen.ITA.S142.InsurerTransition
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6519,6 +6520,20 @@ def blueprint : Blueprint where
             ``ForgivenessRemnants.member_le, ``ForgivenessRemnants.capital_le,
             ``ForgivenessRemnants.minister_max, ``ForgivenessRemnants.explain],
           uses := ["R137", "R138", "R139", "R140", "R437", "R444"] },
+        { id := "R446", kind := .law, title := "Insurers' 2023 transition of specified debt obligations to mark-to-market: the transition amount, its five-year reversal, successors, ceasing to be an insurer, and the transition-year disposition", citation := "ITA 142.5(8.1), (8.2), 142.51"
+          statement := "An insurer whose specified debt obligations first become mark-to-market property in its first year " ++
+            "beginning after 2022 includes (or deducts) the base-year excess of their cost amount over value (or the " ++
+            "reverse), reversing it pro rata over 1,825 days, carried on by an insurer successor on a winding-up, " ++
+            "amalgamation or business transfer, and reversed at once if it ceases to be an insurer or the property " ++
+            "stops being marked to market; and its unrecovered reserves and write-offs on a debt deemed disposed of " ++
+            "in that year are income."
+          lean := [``InsurerTransition.Holding, ``InsurerTransition.transitionAmount,
+            ``InsurerTransition.transitionYearAdjustment, ``InsurerTransition.reversal,
+            ``InsurerTransition.remaining, ``InsurerTransition.Successor.continues,
+            ``InsurerTransition.acceleratedByStatusChange, ``InsurerTransition.reserveRecapture,
+            ``InsurerTransition.full_reversal, ``InsurerTransition.no_days, ``InsurerTransition.none_stops,
+            ``InsurerTransition.explain],
+          uses := ["R241", "R445"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
