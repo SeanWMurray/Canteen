@@ -469,6 +469,7 @@ import Canteen.ITA.S34_2.StubShortfall
 import Canteen.ITA.S67.JointVehiclesAndFines
 import Canteen.ITA.S101.PartnershipFarmland
 import Canteen.ITA.S256.ControlAcquisition
+import Canteen.ITA.S96.AtRiskReductions
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6864,6 +6865,19 @@ def blueprint : Blueprint where
             ``ControlAcquisition.related_exchange, ``ControlAcquisition.rights_only_add,
             ``ControlAcquisition.public_needs_value],
           uses := ["R20", "R415", "R437", "R469"] },
+        { id := "R471", kind := .law, title := "A limited partner's at-risk room after credits, farm losses and resource expenses, and a transferee's cost", citation := "ITA 96(2.1)(b)(ii) to (iv), (f), 96(2.3), 111(1)(e)(ii)"
+          statement := "A limited partner's losses from business or property are deductible only up to its at-risk amount less " ++
+            "the investment and clean economy credits, farming losses and resource expenses flowed out to it; the " ++
+            "excess is a limited partnership loss (or, for a partner that is a partnership, cuts its share of the " ++
+            "loss); carried-forward losses are deductible on the same reduced room; and a purchaser of an interest " ++
+            "counts its cost at no more than the transferor's adjusted cost base."
+          lean := [``AtRiskReductions.Period, ``AtRiskReductions.Period.room,
+            ``AtRiskReductions.Period.deductible, ``AtRiskReductions.Period.limitedPartnershipLoss,
+            ``AtRiskReductions.Period.partnershipShare, ``AtRiskReductions.Period.carryforwardDeduction,
+            ``AtRiskReductions.transfereeCost, ``AtRiskReductions.explain, ``AtRiskReductions.split,
+            ``AtRiskReductions.credits_reduce, ``AtRiskReductions.transferee_le,
+            ``AtRiskReductions.partnership_no_lpl],
+          uses := ["R101", "R470"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

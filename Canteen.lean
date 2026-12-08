@@ -498,6 +498,7 @@ import Canteen.ITA.S34_2.StubShortfall
 import Canteen.ITA.S67.JointVehiclesAndFines
 import Canteen.ITA.S101.PartnershipFarmland
 import Canteen.ITA.S256.ControlAcquisition
+import Canteen.ITA.S96.AtRiskReductions
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1041,3 +1042,4 @@ import Canteen.Tests.StubShortfall
 import Canteen.Tests.JointVehiclesAndFines
 import Canteen.Tests.PartnershipFarmland
 import Canteen.Tests.ControlAcquisition
+import Canteen.Tests.AtRiskReductions

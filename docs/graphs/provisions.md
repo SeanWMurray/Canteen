@@ -484,8 +484,9 @@ flowchart BT
   v475["67.4, 67.6 joint vehicles and fines"]:::prov
   v476["101 partnership farmland"]:::prov
   v477["256(7), (8) acquisition of control"]:::prov
-  v478["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v479["50(2) bad personal-use debts"]:::prov
+  v478["96(2.1), (2.3) at-risk reductions"]:::prov
+  v479["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v480["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -644,13 +645,13 @@ flowchart BT
   v70 --> v472
   v185 --> v472
   v104 --> v475
-  v19 --> v478
-  v20 --> v478
-  v32 --> v478
-  v80 --> v478
-  v71 --> v478
-  v81 --> v478
-  v73 --> v478
-  v35 --> v478
+  v19 --> v479
+  v20 --> v479
+  v32 --> v479
+  v80 --> v479
+  v71 --> v479
+  v81 --> v479
+  v73 --> v479
+  v35 --> v479
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

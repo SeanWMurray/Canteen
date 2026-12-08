@@ -467,6 +467,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S67/JointVehiclesAndFines.lean`: 67.4, 67.41, 67.6: jointly owned vehicles, and fines and penalties
 - `S101/PartnershipFarmland.lean`: 101: restricted farm losses on partnership farmland
 - `S256/ControlAcquisition.lean`: 256(7)(a)(i)(E), (a)(ii)(B), (b) to (j), 256(8): acquisitions of control deemed and denied
+- `S96/AtRiskReductions.lean`: 96(2.1)(b)(ii) to (iv), (f), 96(2.3), 111(1)(e)(ii): at-risk reductions for limited partners
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

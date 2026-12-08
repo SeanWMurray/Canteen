@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 510 statements:** 491 proven, 16 encoded, 3 not formalized.
+**Status of the 511 statements:** 492 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -510,16 +510,17 @@ graph TD
   n497["R468 · Jointly owned or leased passenger vehicles, and fines and penalties"]:::proven
   n498["R469 · Restricted farm losses on farmland a partnership disposes of"]:::proven
   n499["R470 · Acquisitions of control deemed and denied: amalgamations, share exchanges, conversions, new holding corporations, trusts and rights"]:::proven
-  n500["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n501["R87 · The student loan interest credit"]:::proven
-  n502["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n503["R35 · An individual's year, to taxable income and tax"]:::proven
-  n504["R48 · The minimum tax"]:::proven
-  n505["R11 · The principal residence exemption"]:::proven
-  n506["R2 · Cost of the substituted property"]:::proven
-  n507["N1 · Inputs decided by other provisions"]:::notFormalized
-  n508["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n509["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n500["R471 · A limited partner's at-risk room after credits, farm losses and resource expenses, and a transferee's cost"]:::proven
+  n501["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n502["R87 · The student loan interest credit"]:::proven
+  n503["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n504["R35 · An individual's year, to taxable income and tax"]:::proven
+  n505["R48 · The minimum tax"]:::proven
+  n506["R11 · The principal residence exemption"]:::proven
+  n507["R2 · Cost of the substituted property"]:::proven
+  n508["N1 · Inputs decided by other provisions"]:::notFormalized
+  n509["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n510["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1396,59 +1397,61 @@ graph TD
   n444 --> n499
   n466 --> n499
   n498 --> n499
-  n44 --> n500
-  n45 --> n500
-  n57 --> n500
-  n60 --> n500
-  n77 --> n500
-  n78 --> n500
-  n80 --> n500
-  n101 --> n500
-  n102 --> n500
-  n103 --> n500
-  n44 --> n503
-  n45 --> n503
-  n53 --> n503
-  n55 --> n503
-  n56 --> n503
-  n58 --> n503
-  n73 --> n503
-  n74 --> n503
-  n75 --> n503
-  n76 --> n503
-  n81 --> n503
-  n82 --> n503
-  n83 --> n503
-  n84 --> n503
-  n85 --> n503
-  n87 --> n503
-  n88 --> n503
-  n89 --> n503
-  n90 --> n503
-  n91 --> n503
-  n92 --> n503
-  n93 --> n503
-  n94 --> n503
-  n97 --> n503
-  n100 --> n503
-  n501 --> n503
-  n502 --> n503
+  n130 --> n500
+  n499 --> n500
+  n44 --> n501
+  n45 --> n501
+  n57 --> n501
+  n60 --> n501
+  n77 --> n501
+  n78 --> n501
+  n80 --> n501
+  n101 --> n501
+  n102 --> n501
+  n103 --> n501
+  n44 --> n504
+  n45 --> n504
+  n53 --> n504
+  n55 --> n504
+  n56 --> n504
+  n58 --> n504
+  n73 --> n504
+  n74 --> n504
+  n75 --> n504
+  n76 --> n504
+  n81 --> n504
+  n82 --> n504
+  n83 --> n504
+  n84 --> n504
+  n85 --> n504
+  n87 --> n504
+  n88 --> n504
+  n89 --> n504
+  n90 --> n504
+  n91 --> n504
+  n92 --> n504
+  n93 --> n504
+  n94 --> n504
+  n97 --> n504
+  n100 --> n504
+  n502 --> n504
   n503 --> n504
-  n44 --> n505
-  n50 --> n505
-  n11 --> n506
-  n1 --> n507
-  n5 --> n507
-  n6 --> n507
-  n8 --> n507
-  n37 --> n507
-  n506 --> n507
-  n38 --> n507
-  n30 --> n508
-  n32 --> n509
-  n34 --> n509
-  n39 --> n509
-  n42 --> n509
+  n504 --> n505
+  n44 --> n506
+  n50 --> n506
+  n11 --> n507
+  n1 --> n508
+  n5 --> n508
+  n6 --> n508
+  n8 --> n508
+  n37 --> n508
+  n507 --> n508
+  n38 --> n508
+  n30 --> n509
+  n32 --> n510
+  n34 --> n510
+  n39 --> n510
+  n42 --> n510
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1965,16 +1968,17 @@ graph TD
   n497["R468"]:::proven
   n498["R469"]:::proven
   n499["R470"]:::proven
-  n500["R70"]:::proven
-  n501["R87"]:::proven
-  n502["R94"]:::proven
-  n503["R35"]:::proven
-  n504["R48"]:::proven
-  n505["R11"]:::proven
-  n506["R2"]:::proven
-  n507["N1"]:::notFormalized
-  n508["N2"]:::notFormalized
-  n509["N4"]:::notFormalized
+  n500["R471"]:::proven
+  n501["R70"]:::proven
+  n502["R87"]:::proven
+  n503["R94"]:::proven
+  n504["R35"]:::proven
+  n505["R48"]:::proven
+  n506["R11"]:::proven
+  n507["R2"]:::proven
+  n508["N1"]:::notFormalized
+  n509["N2"]:::notFormalized
+  n510["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2938,68 +2942,70 @@ graph TD
   n444 -.-> n499
   n466 -.-> n499
   n498 -.-> n499
-  n44 --> n500
-  n57 --> n500
-  n45 --> n500
-  n101 --> n500
-  n102 --> n500
-  n103 --> n500
-  n78 --> n500
-  n77 --> n500
-  n80 --> n500
-  n60 -.-> n500
-  n93 --> n503
-  n55 --> n503
-  n94 --> n503
-  n81 --> n503
-  n91 --> n503
-  n84 --> n503
-  n58 --> n503
-  n87 --> n503
-  n97 --> n503
-  n502 --> n503
-  n44 --> n503
-  n73 --> n503
-  n56 --> n503
-  n100 --> n503
-  n92 --> n503
-  n85 --> n503
-  n53 --> n503
-  n45 --> n503
-  n89 --> n503
-  n90 --> n503
-  n501 --> n503
-  n82 --> n503
-  n74 --> n503
-  n83 --> n503
-  n76 --> n503
-  n75 --> n503
-  n88 -.-> n503
+  n130 -.-> n500
+  n499 -.-> n500
+  n44 --> n501
+  n57 --> n501
+  n45 --> n501
+  n101 --> n501
+  n102 --> n501
+  n103 --> n501
+  n78 --> n501
+  n77 --> n501
+  n80 --> n501
+  n60 -.-> n501
+  n93 --> n504
   n55 --> n504
-  n503 --> n504
+  n94 --> n504
   n81 --> n504
   n91 --> n504
   n84 --> n504
   n58 --> n504
   n87 --> n504
+  n97 --> n504
+  n503 --> n504
+  n44 --> n504
   n73 --> n504
-  n45 --> n504
+  n56 --> n504
   n100 --> n504
-  n44 -.-> n505
-  n50 -.-> n505
-  n11 -.-> n506
-  n1 -.-> n507
-  n5 -.-> n507
-  n6 -.-> n507
-  n8 -.-> n507
-  n37 -.-> n507
-  n506 -.-> n507
-  n38 -.-> n507
-  n30 -.-> n508
-  n32 -.-> n509
-  n34 -.-> n509
-  n39 -.-> n509
-  n42 -.-> n509
+  n92 --> n504
+  n85 --> n504
+  n53 --> n504
+  n45 --> n504
+  n89 --> n504
+  n90 --> n504
+  n502 --> n504
+  n82 --> n504
+  n74 --> n504
+  n83 --> n504
+  n76 --> n504
+  n75 --> n504
+  n88 -.-> n504
+  n55 --> n505
+  n504 --> n505
+  n81 --> n505
+  n91 --> n505
+  n84 --> n505
+  n58 --> n505
+  n87 --> n505
+  n73 --> n505
+  n45 --> n505
+  n100 --> n505
+  n44 -.-> n506
+  n50 -.-> n506
+  n11 -.-> n507
+  n1 -.-> n508
+  n5 -.-> n508
+  n6 -.-> n508
+  n8 -.-> n508
+  n37 -.-> n508
+  n507 -.-> n508
+  n38 -.-> n508
+  n30 -.-> n509
+  n32 -.-> n510
+  n34 -.-> n510
+  n39 -.-> n510
+  n42 -.-> n510
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -7018,6 +7024,14 @@ A member of a partnership that disposes of farmland deducts half of its restrict
 Control of a predecessor is deemed acquired on an amalgamation by new controllers, and of each predecessor unless related, its shareholders would control the new corporation, or it is a merger of two; a share-for-share exchange, SIFT, partnership or trust conversion by two or more persons is an acquisition of control of the acquirer unless related, an affiliated majority holder exists, or one person would not control it; inserting a holding corporation under the same control, or a widely held one holding at least 95% of its value in the shares, is not; trusts' loss restriction events are, and changes of trustee are not; and a right acquired to avoid the loss rules is treated as exercised.
 
 **Lean:** [`Canteen.ITA.ControlAcquisition.butterflyException`](../../Canteen/ITA/S256/ControlAcquisition.lean#L60), [`Canteen.ITA.ControlAcquisition.estateRedemptionException`](../../Canteen/ITA/S256/ControlAcquisition.lean#L63), [`Canteen.ITA.ControlAcquisition.Predecessor`](../../Canteen/ITA/S256/ControlAcquisition.lean#L70), [`Canteen.ITA.ControlAcquisition.Predecessor.iiiRaw`](../../Canteen/ITA/S256/ControlAcquisition.lean#L83), [`Canteen.ITA.ControlAcquisition.mergerOfEquals`](../../Canteen/ITA/S256/ControlAcquisition.lean#L86), [`Canteen.ITA.ControlAcquisition.amalgamation`](../../Canteen/ITA/S256/ControlAcquisition.lean#L90), [`Canteen.ITA.ControlAcquisition.shareExchange`](../../Canteen/ITA/S256/ControlAcquisition.lean#L96), [`Canteen.ITA.ControlAcquisition.Conversion`](../../Canteen/ITA/S256/ControlAcquisition.lean#L100), [`Canteen.ITA.ControlAcquisition.Conversion.small`](../../Canteen/ITA/S256/ControlAcquisition.lean#L115), [`Canteen.ITA.ControlAcquisition.conversion`](../../Canteen/ITA/S256/ControlAcquisition.lean#L118), [`Canteen.ITA.ControlAcquisition.holdingInsertion`](../../Canteen/ITA/S256/ControlAcquisition.lean#L124), [`Canteen.ITA.ControlAcquisition.PublicInsertion`](../../Canteen/ITA/S256/ControlAcquisition.lean#L128), [`Canteen.ITA.ControlAcquisition.PublicInsertion.protected`](../../Canteen/ITA/S256/ControlAcquisition.lean#L138), [`Canteen.ITA.ControlAcquisition.trustOfTrust`](../../Canteen/ITA/S256/ControlAcquisition.lean#L144), [`Canteen.ITA.ControlAcquisition.siftWindUp`](../../Canteen/ITA/S256/ControlAcquisition.lean#L148), [`Canteen.ITA.ControlAcquisition.trustEvent`](../../Canteen/ITA/S256/ControlAcquisition.lean#L155), [`Canteen.ITA.ControlAcquisition.trusteeChange`](../../Canteen/ITA/S256/ControlAcquisition.lean#L158), [`Canteen.ITA.ControlAcquisition.controlAcquired`](../../Canteen/ITA/S256/ControlAcquisition.lean#L164), [`Canteen.ITA.ControlAcquisition.explain`](../../Canteen/ITA/S256/ControlAcquisition.lean#L168), [`Canteen.ITA.ControlAcquisition.merger_of_two`](../../Canteen/ITA/S256/ControlAcquisition.lean#L176), [`Canteen.ITA.ControlAcquisition.related_exchange`](../../Canteen/ITA/S256/ControlAcquisition.lean#L183), [`Canteen.ITA.ControlAcquisition.rights_only_add`](../../Canteen/ITA/S256/ControlAcquisition.lean#L186), [`Canteen.ITA.ControlAcquisition.public_needs_value`](../../Canteen/ITA/S256/ControlAcquisition.lean#L190)
+
+### R471. A limited partner's at-risk room after credits, farm losses and resource expenses, and a transferee's cost
+
+**Status:** proven · **Citation:** ITA 96(2.1)(b)(ii) to (iv), (f), 96(2.3), 111(1)(e)(ii) · **Uses:** R101, R470
+
+A limited partner's losses from business or property are deductible only up to its at-risk amount less the investment and clean economy credits, farming losses and resource expenses flowed out to it; the excess is a limited partnership loss (or, for a partner that is a partnership, cuts its share of the loss); carried-forward losses are deductible on the same reduced room; and a purchaser of an interest counts its cost at no more than the transferor's adjusted cost base.
+
+**Lean:** [`Canteen.ITA.AtRiskReductions.Period`](../../Canteen/ITA/S96/AtRiskReductions.lean#L31), [`Canteen.ITA.AtRiskReductions.Period.room`](../../Canteen/ITA/S96/AtRiskReductions.lean#L48), [`Canteen.ITA.AtRiskReductions.Period.deductible`](../../Canteen/ITA/S96/AtRiskReductions.lean#L51), [`Canteen.ITA.AtRiskReductions.Period.limitedPartnershipLoss`](../../Canteen/ITA/S96/AtRiskReductions.lean#L54), [`Canteen.ITA.AtRiskReductions.Period.partnershipShare`](../../Canteen/ITA/S96/AtRiskReductions.lean#L57), [`Canteen.ITA.AtRiskReductions.Period.carryforwardDeduction`](../../Canteen/ITA/S96/AtRiskReductions.lean#L60), [`Canteen.ITA.AtRiskReductions.transfereeCost`](../../Canteen/ITA/S96/AtRiskReductions.lean#L64), [`Canteen.ITA.AtRiskReductions.explain`](../../Canteen/ITA/S96/AtRiskReductions.lean#L71), [`Canteen.ITA.AtRiskReductions.split`](../../Canteen/ITA/S96/AtRiskReductions.lean#L84), [`Canteen.ITA.AtRiskReductions.credits_reduce`](../../Canteen/ITA/S96/AtRiskReductions.lean#L89), [`Canteen.ITA.AtRiskReductions.transferee_le`](../../Canteen/ITA/S96/AtRiskReductions.lean#L96), [`Canteen.ITA.AtRiskReductions.partnership_no_lpl`](../../Canteen/ITA/S96/AtRiskReductions.lean#L100)
 
 ### R70. A corporation's year, to taxable income and tax
 
