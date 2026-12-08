@@ -461,6 +461,7 @@ import Canteen.ITA.S20.WarrantyReserves
 import Canteen.ITA.S125.BusinessLimitAllocation
 import Canteen.ITA.S89.GripRemnants
 import Canteen.ITA.S18.PrepaidResearch
+import Canteen.ITA.S7.OptionDispositions
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6758,6 +6759,16 @@ def blueprint : Blueprint where
             ``PrepaidResearch.arms_length_contract_now, ``PrepaidResearch.total_kept,
             ``PrepaidResearch.explain],
           uses := ["R80", "R166", "R461"] },
+        { id := "R463", kind := .law, title := "Employee stock options disposed of, passed to non-arm's length persons, or held at death", citation := "ITA 7(1)(b), (c), (d), (e)"
+          statement := "An employee selling option rights to an arm's length person has an employment benefit of the " ++
+            "consideration less what it paid for them; where the rights pass to a non-arm's length person, the " ++
+            "employee is taxed when that person acquires the securities (on their value less what was paid) or sells " ++
+            "the rights at arm's length (on the consideration), or the successor is if the employee has died; and on " ++
+            "death the employee is taxed on the rights' value then."
+          lean := [``OptionDispositions.Recipient, ``OptionDispositions.Event, ``OptionDispositions.benefit,
+            ``OptionDispositions.recipient, ``OptionDispositions.benefit_le_value,
+            ``OptionDispositions.death_employee, ``OptionDispositions.explain],
+          uses := ["R68", "R391", "R462"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

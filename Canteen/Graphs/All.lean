@@ -448,6 +448,7 @@ import Canteen.ITA.S20.WarrantyReserves
 import Canteen.ITA.S125.BusinessLimitAllocation
 import Canteen.ITA.S89.GripRemnants
 import Canteen.ITA.S18.PrepaidResearch
+import Canteen.ITA.S7.OptionDispositions
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1011,6 +1012,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S125.BusinessLimitAllocation, "125(4), (5)(a) business limit allocation"),
    (`Canteen.ITA.S89.GripRemnants, "89(1) GRIP E (b), B"),
    (`Canteen.ITA.S18.PrepaidResearch, "18(9)(d), (e) prepaid research"),
+   (`Canteen.ITA.S7.OptionDispositions, "7(1)(b)-(e) option dispositions"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
