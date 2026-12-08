@@ -1,0 +1,11 @@
+Income Tax Act: 12(1)(i.1), 20(4.2), 39(11)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+12(1)(i.1) where an amount is received in the year on account of a debt in respect of which a deduction for bad debts was made under subsection 20(4.2) in computing the taxpayer’s income for a preceding taxation year, the amount determined by the formulaA × B/CwhereAis 1/2 of the amount so received,Bis the amount that was deducted under subsection 20(4.2) in respect of the debt, andCis the total of the amount that was so deducted under subsection 20(4.2) and the amount that was deemed by that subsection or subsection 20(4.3) to be an allowable capital loss in respect of the debt;
+
+20(4.2) If an amount is deductible under subsection (4) in respect of the disposition of a depreciable property and subsection 13(39) applied to the disposition of the depreciable property, the amount deductible under subsection (4) is equal to 3/4 of the amount that would be deductible without reference to this subsection.
+
+39(11) Where an amount is received in a taxation year on account of a debt (in this subsection referred to as the “recovered amount”) in respect of which a deduction for bad debts had been made under subsection 20(4.2) in computing a taxpayer’s income for a preceding taxation year, the amount, if any, by which 1/2 of the recovered amount exceeds the amount determined under paragraph 12(1)(i.1) in respect of the recovered amount is deemed to be a taxable capital gain of the taxpayer from a disposition of capital property in the year.

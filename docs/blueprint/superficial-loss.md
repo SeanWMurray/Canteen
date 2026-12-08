@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 514 statements:** 495 proven, 16 encoded, 3 not formalized.
+**Status of the 515 statements:** 496 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -514,16 +514,17 @@ graph TD
   n501["R472 · Part XIII on timber royalties, patronage dividends and restrictive covenant amounts"]:::proven
   n502["R473 · Transfers to a partnership that benefit a related person, and eligible derivatives"]:::proven
   n503["R474 · Designating which interest payments are thin capitalization dividends"]:::proven
-  n504["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n505["R87 · The student loan interest credit"]:::proven
-  n506["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n507["R35 · An individual's year, to taxable income and tax"]:::proven
-  n508["R48 · The minimum tax"]:::proven
-  n509["R11 · The principal residence exemption"]:::proven
-  n510["R2 · Cost of the substituted property"]:::proven
-  n511["N1 · Inputs decided by other provisions"]:::notFormalized
-  n512["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n513["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n504["R475 · Recovering a bad debt on class 14.1 property"]:::proven
+  n505["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n506["R87 · The student loan interest credit"]:::proven
+  n507["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n508["R35 · An individual's year, to taxable income and tax"]:::proven
+  n509["R48 · The minimum tax"]:::proven
+  n510["R11 · The principal residence exemption"]:::proven
+  n511["R2 · Cost of the substituted property"]:::proven
+  n512["N1 · Inputs decided by other provisions"]:::notFormalized
+  n513["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n514["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1411,59 +1412,63 @@ graph TD
   n112 --> n503
   n113 --> n503
   n502 --> n503
-  n44 --> n504
-  n45 --> n504
-  n57 --> n504
-  n60 --> n504
-  n77 --> n504
-  n78 --> n504
-  n80 --> n504
-  n101 --> n504
-  n102 --> n504
-  n103 --> n504
-  n44 --> n507
-  n45 --> n507
-  n53 --> n507
-  n55 --> n507
-  n56 --> n507
-  n58 --> n507
-  n73 --> n507
-  n74 --> n507
-  n75 --> n507
-  n76 --> n507
-  n81 --> n507
-  n82 --> n507
-  n83 --> n507
-  n84 --> n507
-  n85 --> n507
-  n87 --> n507
-  n88 --> n507
-  n89 --> n507
-  n90 --> n507
-  n91 --> n507
-  n92 --> n507
-  n93 --> n507
-  n94 --> n507
-  n97 --> n507
-  n100 --> n507
-  n505 --> n507
-  n506 --> n507
+  n459 --> n504
+  n454 --> n504
+  n108 --> n504
+  n503 --> n504
+  n44 --> n505
+  n45 --> n505
+  n57 --> n505
+  n60 --> n505
+  n77 --> n505
+  n78 --> n505
+  n80 --> n505
+  n101 --> n505
+  n102 --> n505
+  n103 --> n505
+  n44 --> n508
+  n45 --> n508
+  n53 --> n508
+  n55 --> n508
+  n56 --> n508
+  n58 --> n508
+  n73 --> n508
+  n74 --> n508
+  n75 --> n508
+  n76 --> n508
+  n81 --> n508
+  n82 --> n508
+  n83 --> n508
+  n84 --> n508
+  n85 --> n508
+  n87 --> n508
+  n88 --> n508
+  n89 --> n508
+  n90 --> n508
+  n91 --> n508
+  n92 --> n508
+  n93 --> n508
+  n94 --> n508
+  n97 --> n508
+  n100 --> n508
+  n506 --> n508
   n507 --> n508
-  n44 --> n509
-  n50 --> n509
-  n11 --> n510
-  n1 --> n511
-  n5 --> n511
-  n6 --> n511
-  n8 --> n511
-  n37 --> n511
-  n510 --> n511
-  n38 --> n511
-  n30 --> n512
-  n32 --> n513
-  n34 --> n513
-  n39 --> n513
-  n42 --> n513
+  n508 --> n509
+  n44 --> n510
+  n50 --> n510
+  n11 --> n511
+  n1 --> n512
+  n5 --> n512
+  n6 --> n512
+  n8 --> n512
+  n37 --> n512
+  n511 --> n512
+  n38 --> n512
+  n30 --> n513
+  n32 --> n514
+  n34 --> n514
+  n39 --> n514
+  n42 --> n514
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1984,16 +1989,17 @@ graph TD
   n501["R472"]:::proven
   n502["R473"]:::proven
   n503["R474"]:::proven
-  n504["R70"]:::proven
-  n505["R87"]:::proven
-  n506["R94"]:::proven
-  n507["R35"]:::proven
-  n508["R48"]:::proven
-  n509["R11"]:::proven
-  n510["R2"]:::proven
-  n511["N1"]:::notFormalized
-  n512["N2"]:::notFormalized
-  n513["N4"]:::notFormalized
+  n504["R475"]:::proven
+  n505["R70"]:::proven
+  n506["R87"]:::proven
+  n507["R94"]:::proven
+  n508["R35"]:::proven
+  n509["R48"]:::proven
+  n510["R11"]:::proven
+  n511["R2"]:::proven
+  n512["N1"]:::notFormalized
+  n513["N2"]:::notFormalized
+  n514["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2968,68 +2974,72 @@ graph TD
   n112 --> n503
   n113 -.-> n503
   n502 -.-> n503
-  n44 --> n504
-  n57 --> n504
-  n45 --> n504
-  n101 --> n504
-  n102 --> n504
-  n103 --> n504
-  n78 --> n504
-  n77 --> n504
-  n80 --> n504
-  n60 -.-> n504
-  n93 --> n507
-  n55 --> n507
-  n94 --> n507
-  n81 --> n507
-  n91 --> n507
-  n84 --> n507
-  n58 --> n507
-  n87 --> n507
-  n97 --> n507
-  n506 --> n507
-  n44 --> n507
-  n73 --> n507
-  n56 --> n507
-  n100 --> n507
-  n92 --> n507
-  n85 --> n507
-  n53 --> n507
-  n45 --> n507
-  n89 --> n507
-  n90 --> n507
-  n505 --> n507
-  n82 --> n507
-  n74 --> n507
-  n83 --> n507
-  n76 --> n507
-  n75 --> n507
-  n88 -.-> n507
+  n454 --> n504
+  n459 --> n504
+  n108 -.-> n504
+  n503 -.-> n504
+  n44 --> n505
+  n57 --> n505
+  n45 --> n505
+  n101 --> n505
+  n102 --> n505
+  n103 --> n505
+  n78 --> n505
+  n77 --> n505
+  n80 --> n505
+  n60 -.-> n505
+  n93 --> n508
   n55 --> n508
-  n507 --> n508
+  n94 --> n508
   n81 --> n508
   n91 --> n508
   n84 --> n508
   n58 --> n508
   n87 --> n508
+  n97 --> n508
+  n507 --> n508
+  n44 --> n508
   n73 --> n508
-  n45 --> n508
+  n56 --> n508
   n100 --> n508
-  n44 -.-> n509
-  n50 -.-> n509
-  n11 -.-> n510
-  n1 -.-> n511
-  n5 -.-> n511
-  n6 -.-> n511
-  n8 -.-> n511
-  n37 -.-> n511
-  n510 -.-> n511
-  n38 -.-> n511
-  n30 -.-> n512
-  n32 -.-> n513
-  n34 -.-> n513
-  n39 -.-> n513
-  n42 -.-> n513
+  n92 --> n508
+  n85 --> n508
+  n53 --> n508
+  n45 --> n508
+  n89 --> n508
+  n90 --> n508
+  n506 --> n508
+  n82 --> n508
+  n74 --> n508
+  n83 --> n508
+  n76 --> n508
+  n75 --> n508
+  n88 -.-> n508
+  n55 --> n509
+  n508 --> n509
+  n81 --> n509
+  n91 --> n509
+  n84 --> n509
+  n58 --> n509
+  n87 --> n509
+  n73 --> n509
+  n45 --> n509
+  n100 --> n509
+  n44 -.-> n510
+  n50 -.-> n510
+  n11 -.-> n511
+  n1 -.-> n512
+  n5 -.-> n512
+  n6 -.-> n512
+  n8 -.-> n512
+  n37 -.-> n512
+  n511 -.-> n512
+  n38 -.-> n512
+  n30 -.-> n513
+  n32 -.-> n514
+  n34 -.-> n514
+  n39 -.-> n514
+  n42 -.-> n514
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -7080,6 +7090,14 @@ Where property rolled into a partnership is worth more than both the considerati
 A corporation whose interest to a non-resident is partly deemed a dividend by 214(16)(a) may designate which of the year's interest payments to that person are the dividends; interest payable when the non-resident assigns the debt is deemed paid to it just before.
 
 **Lean:** [`Canteen.ITA.InterestDividendDesignation.Status`](../../Canteen/ITA/S214/InterestDividendDesignation.lean#L28), [`Canteen.ITA.InterestDividendDesignation.Payment`](../../Canteen/ITA/S214/InterestDividendDesignation.lean#L36), [`Canteen.ITA.InterestDividendDesignation.Payment.counts`](../../Canteen/ITA/S214/InterestDividendDesignation.lean#L45), [`Canteen.ITA.InterestDividendDesignation.Facts`](../../Canteen/ITA/S214/InterestDividendDesignation.lean#L52), [`Canteen.ITA.InterestDividendDesignation.counted`](../../Canteen/ITA/S214/InterestDividendDesignation.lean#L61), [`Canteen.ITA.InterestDividendDesignation.totalInterest`](../../Canteen/ITA/S214/InterestDividendDesignation.lean#L64), [`Canteen.ITA.InterestDividendDesignation.dividend`](../../Canteen/ITA/S214/InterestDividendDesignation.lean#L66), [`Canteen.ITA.InterestDividendDesignation.validDesignation`](../../Canteen/ITA/S214/InterestDividendDesignation.lean#L69), [`Canteen.ITA.InterestDividendDesignation.parts`](../../Canteen/ITA/S214/InterestDividendDesignation.lean#L73), [`Canteen.ITA.InterestDividendDesignation.tax`](../../Canteen/ITA/S214/InterestDividendDesignation.lean#L79), [`Canteen.ITA.InterestDividendDesignation.ofThinCap`](../../Canteen/ITA/S214/InterestDividendDesignation.lean#L84), [`Canteen.ITA.InterestDividendDesignation.explain`](../../Canteen/ITA/S214/InterestDividendDesignation.lean#L89), [`Canteen.ITA.InterestDividendDesignation.dividend_le_deemed`](../../Canteen/ITA/S214/InterestDividendDesignation.lean#L102), [`Canteen.ITA.InterestDividendDesignation.dividend_le_interest`](../../Canteen/ITA/S214/InterestDividendDesignation.lean#L104), [`Canteen.ITA.InterestDividendDesignation.prorated_le`](../../Canteen/ITA/S214/InterestDividendDesignation.lean#L106), [`Canteen.ITA.InterestDividendDesignation.on_interest_excluded`](../../Canteen/ITA/S214/InterestDividendDesignation.lean#L114)
+
+### R475. Recovering a bad debt on class 14.1 property
+
+**Status:** proven · **Citation:** ITA 12(1)(i.1), 20(4.2), 39(11) · **Uses:** R430, R425, R77, R474
+
+Half of an amount recovered on a debt deducted under 20(4.2) is split: the share the 20(4.2) deduction bears to it and the deemed allowable capital loss together is income, and the rest a taxable capital gain.
+
+**Lean:** [`Canteen.ITA.BadDebtRecovery.Facts`](../../Canteen/ITA/S12/BadDebtRecovery.lean#L26), [`Canteen.ITA.BadDebtRecovery.half`](../../Canteen/ITA/S12/BadDebtRecovery.lean#L35), [`Canteen.ITA.BadDebtRecovery.total`](../../Canteen/ITA/S12/BadDebtRecovery.lean#L38), [`Canteen.ITA.BadDebtRecovery.income`](../../Canteen/ITA/S12/BadDebtRecovery.lean#L41), [`Canteen.ITA.BadDebtRecovery.gain`](../../Canteen/ITA/S12/BadDebtRecovery.lean#L44), [`Canteen.ITA.BadDebtRecovery.ofDisposition`](../../Canteen/ITA/S12/BadDebtRecovery.lean#L47), [`Canteen.ITA.BadDebtRecovery.explain`](../../Canteen/ITA/S12/BadDebtRecovery.lean#L51), [`Canteen.ITA.BadDebtRecovery.income_le_half`](../../Canteen/ITA/S12/BadDebtRecovery.lean#L60), [`Canteen.ITA.BadDebtRecovery.income_add_gain`](../../Canteen/ITA/S12/BadDebtRecovery.lean#L69), [`Canteen.ITA.BadDebtRecovery.no_loss_all_income`](../../Canteen/ITA/S12/BadDebtRecovery.lean#L74)
 
 ### R70. A corporation's year, to taxable income and tax
 

@@ -488,8 +488,9 @@ flowchart BT
   v479["212(1)(e), (g), (i) withholding"]:::prov
   v480["97(2) with 85(1)(e.2)"]:::prov
   v481["214(16)(b) designation"]:::prov
-  v482["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v483["50(2) bad personal-use debts"]:::prov
+  v482["12(1)(i.1) recoveries"]:::prov
+  v483["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v484["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -650,13 +651,15 @@ flowchart BT
   v104 --> v475
   v109 --> v480
   v90 --> v481
-  v19 --> v482
-  v20 --> v482
-  v32 --> v482
-  v80 --> v482
-  v71 --> v482
-  v81 --> v482
-  v73 --> v482
-  v35 --> v482
+  v432 --> v482
+  v437 --> v482
+  v19 --> v483
+  v20 --> v483
+  v32 --> v483
+  v80 --> v483
+  v71 --> v483
+  v81 --> v483
+  v73 --> v483
+  v35 --> v483
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

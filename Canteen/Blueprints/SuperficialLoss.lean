@@ -473,6 +473,7 @@ import Canteen.ITA.S96.AtRiskReductions
 import Canteen.ITA.S212.OtherBusinessWithholding
 import Canteen.ITA.S97.PartnershipTransferBenefit
 import Canteen.ITA.S214.InterestDividendDesignation
+import Canteen.ITA.S12.BadDebtRecovery
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6916,6 +6917,15 @@ def blueprint : Blueprint where
             ``InterestDividendDesignation.dividend_le_interest, ``InterestDividendDesignation.prorated_le,
             ``InterestDividendDesignation.on_interest_excluded],
           uses := ["R81", "R82", "R473"] },
+        { id := "R475", kind := .law, title := "Recovering a bad debt on class 14.1 property", citation := "ITA 12(1)(i.1), 20(4.2), 39(11)"
+          statement := "Half of an amount recovered on a debt deducted under 20(4.2) is split: the share the 20(4.2) deduction " ++
+            "bears to it and the deemed allowable capital loss together is income, and the rest a taxable capital " ++
+            "gain."
+          lean := [``BadDebtRecovery.Facts, ``BadDebtRecovery.half, ``BadDebtRecovery.total,
+            ``BadDebtRecovery.income, ``BadDebtRecovery.gain, ``BadDebtRecovery.ofDisposition,
+            ``BadDebtRecovery.explain, ``BadDebtRecovery.income_le_half, ``BadDebtRecovery.income_add_gain,
+            ``BadDebtRecovery.no_loss_all_income],
+          uses := ["R430", "R425", "R77", "R474"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

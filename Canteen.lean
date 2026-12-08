@@ -502,6 +502,7 @@ import Canteen.ITA.S96.AtRiskReductions
 import Canteen.ITA.S212.OtherBusinessWithholding
 import Canteen.ITA.S97.PartnershipTransferBenefit
 import Canteen.ITA.S214.InterestDividendDesignation
+import Canteen.ITA.S12.BadDebtRecovery
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1049,3 +1050,4 @@ import Canteen.Tests.AtRiskReductions
 import Canteen.Tests.OtherBusinessWithholding
 import Canteen.Tests.PartnershipTransferBenefit
 import Canteen.Tests.InterestDividendDesignation
+import Canteen.Tests.BadDebtRecovery
