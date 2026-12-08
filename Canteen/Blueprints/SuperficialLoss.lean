@@ -438,6 +438,7 @@ import Canteen.ITA.S107.DistributionExceptions
 import Canteen.ITA.S107.SiftWindUps
 import Canteen.ITA.S94.NonResidentTrusts
 import Canteen.ITA.S94.DeemedContributions
+import Canteen.ITA.S94.ElectingContributors
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6434,6 +6435,23 @@ def blueprint : Blueprint where
             ``DeemedContributions.transferor_first, ``DeemedContributions.undirected,
             ``DeemedContributions.explain],
           uses := ["R438"] },
+        { id := "R440", kind := .law, title := "Non-resident trusts: reversionary and restricted property, contributors who arrive within 60 months, trust-to-trust transfers, electing contributors and joint contributors", citation := "ITA 94(8.1), (8.2), (9), (10) to (13), (16), (17)"
+          statement := "Property that may revert to a resident is restricted property transferred at non-arm's length; " ++
+            "restricted property is contributed at its highest value through the third calendar year after; a " ++
+            "contributor arriving within 60 months is connected for the earlier years; a deemed-resident trust's " ++
+            "transfer to another trust to avoid 94 makes it and its contributors contributors to the new trust; an " ++
+            "electing contributor includes its share of the trust's income net of loss deductions, with designated " ++
+            "foreign-source income and tax passing in proportion; and joint contributors answer for each other's tax " ++
+            "on the contribution."
+          lean := [``ElectingContributors.HeldProperty.reversionary,
+            ``ElectingContributors.restrictedContribution, ``ElectingContributors.nonResidentTimeAt,
+            ``ElectingContributors.Transfer.applies, ``ElectingContributors.Transfer.inherited,
+            ``ElectingContributors.Contribution.share, ``ElectingContributors.electingIncome,
+            ``ElectingContributors.foreignSource, ``ElectingContributors.foreignTaxPassed,
+            ``ElectingContributors.jointRecoverable, ``ElectingContributors.restricted_ge,
+            ``ElectingContributors.foreignTax_le, ``ElectingContributors.arrival_connects,
+            ``ElectingContributors.joint_le, ``ElectingContributors.explain],
+          uses := ["R174", "R438", "R439"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -453,8 +453,9 @@ flowchart BT
   v444["107(3), 88.1 SIFT wind-ups"]:::prov
   v445["94 non-resident trusts"]:::prov
   v446["94(2) deemed contributions"]:::prov
-  v447["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v448["50(2) bad personal-use debts"]:::prov
+  v447["94(8.1)-(17) electing contributors"]:::prov
+  v448["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v449["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -610,13 +611,13 @@ flowchart BT
   v385 --> v416
   v385 --> v417
   v385 --> v424
-  v19 --> v447
-  v20 --> v447
-  v32 --> v447
-  v80 --> v447
-  v71 --> v447
-  v81 --> v447
-  v73 --> v447
-  v35 --> v447
+  v19 --> v448
+  v20 --> v448
+  v32 --> v448
+  v80 --> v448
+  v71 --> v448
+  v81 --> v448
+  v73 --> v448
+  v35 --> v448
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
