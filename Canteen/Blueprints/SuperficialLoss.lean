@@ -440,6 +440,7 @@ import Canteen.ITA.S94.NonResidentTrusts
 import Canteen.ITA.S94.DeemedContributions
 import Canteen.ITA.S94.ElectingContributors
 import Canteen.ITA.S110_6.FlowThroughGains2025
+import Canteen.ITA.S212.BackToBackLinks
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6462,6 +6463,20 @@ def blueprint : Blueprint where
             ``FlowThroughGains2025.allowed_le, ``FlowThroughGains2025.allowed_le_old,
             ``FlowThroughGains2025.explain],
           uses := ["R19", "R299"] },
+        { id := "R442", kind := .law, title := "Back-to-back arrangements under Part XIII: relevant and ultimate funders and licensors, redeemable shares as debt, and shares and debts linked to a royalty", citation := "ITA 212(3.8), (3.81), (3.92) to (3.94)"
+          statement := "An ultimate funder is a relevant funder other than the immediate funder that is not itself a debtor " ++
+            "under the arrangements, or has a positive 212(3.2) C; a relevant funder's retractable, redeemable or " ++
+            "convertible shares are a debt at their value; a licensor's shares or debt whose return tracks the " ++
+            "royalty or the licensed property, or that the royalty arrangement depends on, held at non-arm's length " ++
+            "or for a tax purpose, are a relevant royalty arrangement; and an ultimate licensor is a relevant " ++
+            "licensor that is not itself a licensee."
+          lean := [``BackToBackLinks.FunderRole.relevant, ``BackToBackLinks.Funder.ultimate,
+            ``BackToBackLinks.specifiedShare, ``BackToBackLinks.shareDebt,
+            ``BackToBackLinks.LinkedInstrument.isRoyaltyArrangement, ``BackToBackLinks.ultimateLicensor,
+            ``BackToBackLinks.royaltyPayment, ``BackToBackLinks.immediate_not_ultimate,
+            ``BackToBackLinks.arms_length_needs_purpose, ``BackToBackLinks.plain_share,
+            ``BackToBackLinks.explain],
+          uses := ["R284", "R441"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 481 statements:** 462 proven, 16 encoded, 3 not formalized.
+**Status of the 482 statements:** 463 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -481,16 +481,17 @@ graph TD
   n468["R439 · Non-resident trusts: what counts as a contribution, by whom, and for how much"]:::proven
   n469["R440 · Non-resident trusts: reversionary and restricted property, contributors who arrive within 60 months, trust-to-trust transfers, electing contributors and joint contributors"]:::proven
   n470["R441 · The 2025 denial for qualified small business and farm or fishing gains realized before June 25, 2024 through straddling partnerships and trusts"]:::proven
-  n471["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n472["R87 · The student loan interest credit"]:::proven
-  n473["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n474["R35 · An individual's year, to taxable income and tax"]:::proven
-  n475["R48 · The minimum tax"]:::proven
-  n476["R11 · The principal residence exemption"]:::proven
-  n477["R2 · Cost of the substituted property"]:::proven
-  n478["N1 · Inputs decided by other provisions"]:::notFormalized
-  n479["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n480["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n471["R442 · Back-to-back arrangements under Part XIII: relevant and ultimate funders and licensors, redeemable shares as debt, and shares and debts linked to a royalty"]:::proven
+  n472["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n473["R87 · The student loan interest credit"]:::proven
+  n474["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n475["R35 · An individual's year, to taxable income and tax"]:::proven
+  n476["R48 · The minimum tax"]:::proven
+  n477["R11 · The principal residence exemption"]:::proven
+  n478["R2 · Cost of the substituted property"]:::proven
+  n479["N1 · Inputs decided by other provisions"]:::notFormalized
+  n480["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n481["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1261,59 +1262,61 @@ graph TD
   n468 --> n469
   n53 --> n470
   n328 --> n470
-  n44 --> n471
-  n45 --> n471
-  n57 --> n471
-  n60 --> n471
-  n77 --> n471
-  n78 --> n471
-  n80 --> n471
-  n101 --> n471
-  n102 --> n471
-  n103 --> n471
-  n44 --> n474
-  n45 --> n474
-  n53 --> n474
-  n55 --> n474
-  n56 --> n474
-  n58 --> n474
-  n73 --> n474
-  n74 --> n474
-  n75 --> n474
-  n76 --> n474
-  n81 --> n474
-  n82 --> n474
-  n83 --> n474
-  n84 --> n474
-  n85 --> n474
-  n87 --> n474
-  n88 --> n474
-  n89 --> n474
-  n90 --> n474
-  n91 --> n474
-  n92 --> n474
-  n93 --> n474
-  n94 --> n474
-  n97 --> n474
-  n100 --> n474
-  n472 --> n474
-  n473 --> n474
+  n313 --> n471
+  n470 --> n471
+  n44 --> n472
+  n45 --> n472
+  n57 --> n472
+  n60 --> n472
+  n77 --> n472
+  n78 --> n472
+  n80 --> n472
+  n101 --> n472
+  n102 --> n472
+  n103 --> n472
+  n44 --> n475
+  n45 --> n475
+  n53 --> n475
+  n55 --> n475
+  n56 --> n475
+  n58 --> n475
+  n73 --> n475
+  n74 --> n475
+  n75 --> n475
+  n76 --> n475
+  n81 --> n475
+  n82 --> n475
+  n83 --> n475
+  n84 --> n475
+  n85 --> n475
+  n87 --> n475
+  n88 --> n475
+  n89 --> n475
+  n90 --> n475
+  n91 --> n475
+  n92 --> n475
+  n93 --> n475
+  n94 --> n475
+  n97 --> n475
+  n100 --> n475
+  n473 --> n475
   n474 --> n475
-  n44 --> n476
-  n50 --> n476
-  n11 --> n477
-  n1 --> n478
-  n5 --> n478
-  n6 --> n478
-  n8 --> n478
-  n37 --> n478
-  n477 --> n478
-  n38 --> n478
-  n30 --> n479
-  n32 --> n480
-  n34 --> n480
-  n39 --> n480
-  n42 --> n480
+  n475 --> n476
+  n44 --> n477
+  n50 --> n477
+  n11 --> n478
+  n1 --> n479
+  n5 --> n479
+  n6 --> n479
+  n8 --> n479
+  n37 --> n479
+  n478 --> n479
+  n38 --> n479
+  n30 --> n480
+  n32 --> n481
+  n34 --> n481
+  n39 --> n481
+  n42 --> n481
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1801,16 +1804,17 @@ graph TD
   n468["R439"]:::proven
   n469["R440"]:::proven
   n470["R441"]:::proven
-  n471["R70"]:::proven
-  n472["R87"]:::proven
-  n473["R94"]:::proven
-  n474["R35"]:::proven
-  n475["R48"]:::proven
-  n476["R11"]:::proven
-  n477["R2"]:::proven
-  n478["N1"]:::notFormalized
-  n479["N2"]:::notFormalized
-  n480["N4"]:::notFormalized
+  n471["R442"]:::proven
+  n472["R70"]:::proven
+  n473["R87"]:::proven
+  n474["R94"]:::proven
+  n475["R35"]:::proven
+  n476["R48"]:::proven
+  n477["R11"]:::proven
+  n478["R2"]:::proven
+  n479["N1"]:::notFormalized
+  n480["N2"]:::notFormalized
+  n481["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2668,68 +2672,70 @@ graph TD
   n468 -.-> n469
   n53 -.-> n470
   n328 -.-> n470
-  n44 --> n471
-  n57 --> n471
-  n45 --> n471
-  n101 --> n471
-  n102 --> n471
-  n103 --> n471
-  n78 --> n471
-  n77 --> n471
-  n80 --> n471
-  n60 -.-> n471
-  n93 --> n474
-  n55 --> n474
-  n94 --> n474
-  n81 --> n474
-  n91 --> n474
-  n84 --> n474
-  n58 --> n474
-  n87 --> n474
-  n97 --> n474
-  n473 --> n474
-  n44 --> n474
-  n73 --> n474
-  n56 --> n474
-  n100 --> n474
-  n92 --> n474
-  n85 --> n474
-  n53 --> n474
-  n45 --> n474
-  n89 --> n474
-  n90 --> n474
-  n472 --> n474
-  n82 --> n474
-  n74 --> n474
-  n83 --> n474
-  n76 --> n474
-  n75 --> n474
-  n88 -.-> n474
+  n313 -.-> n471
+  n470 -.-> n471
+  n44 --> n472
+  n57 --> n472
+  n45 --> n472
+  n101 --> n472
+  n102 --> n472
+  n103 --> n472
+  n78 --> n472
+  n77 --> n472
+  n80 --> n472
+  n60 -.-> n472
+  n93 --> n475
   n55 --> n475
-  n474 --> n475
+  n94 --> n475
   n81 --> n475
   n91 --> n475
   n84 --> n475
   n58 --> n475
   n87 --> n475
+  n97 --> n475
+  n474 --> n475
+  n44 --> n475
   n73 --> n475
-  n45 --> n475
+  n56 --> n475
   n100 --> n475
-  n44 -.-> n476
-  n50 -.-> n476
-  n11 -.-> n477
-  n1 -.-> n478
-  n5 -.-> n478
-  n6 -.-> n478
-  n8 -.-> n478
-  n37 -.-> n478
-  n477 -.-> n478
-  n38 -.-> n478
-  n30 -.-> n479
-  n32 -.-> n480
-  n34 -.-> n480
-  n39 -.-> n480
-  n42 -.-> n480
+  n92 --> n475
+  n85 --> n475
+  n53 --> n475
+  n45 --> n475
+  n89 --> n475
+  n90 --> n475
+  n473 --> n475
+  n82 --> n475
+  n74 --> n475
+  n83 --> n475
+  n76 --> n475
+  n75 --> n475
+  n88 -.-> n475
+  n55 --> n476
+  n475 --> n476
+  n81 --> n476
+  n91 --> n476
+  n84 --> n476
+  n58 --> n476
+  n87 --> n476
+  n73 --> n476
+  n45 --> n476
+  n100 --> n476
+  n44 -.-> n477
+  n50 -.-> n477
+  n11 -.-> n478
+  n1 -.-> n479
+  n5 -.-> n479
+  n6 -.-> n479
+  n8 -.-> n479
+  n37 -.-> n479
+  n478 -.-> n479
+  n38 -.-> n479
+  n30 -.-> n480
+  n32 -.-> n481
+  n34 -.-> n481
+  n39 -.-> n481
+  n42 -.-> n481
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6516,6 +6522,14 @@ Property that may revert to a resident is restricted property transferred at non
 An individual's 2025 taxable capital gains from qualified small business corporation shares or qualified farm or fishing property disposed of before June 25, 2024 by a partnership or trust whose year straddles 2024 get no capital gains deduction for their excess over the 110.6(2)(a) room computed at $522,145.
 
 **Lean:** [`Canteen.ITA.FlowThroughGains2025.Facts`](../../Canteen/ITA/S110_6/FlowThroughGains2025.lean#L23), [`Canteen.ITA.FlowThroughGains2025.Facts.oldRoom`](../../Canteen/ITA/S110_6/FlowThroughGains2025.lean#L31), [`Canteen.ITA.FlowThroughGains2025.Facts.deniedExcess`](../../Canteen/ITA/S110_6/FlowThroughGains2025.lean#L34), [`Canteen.ITA.FlowThroughGains2025.Facts.allowed`](../../Canteen/ITA/S110_6/FlowThroughGains2025.lean#L37), [`Canteen.ITA.FlowThroughGains2025.allowed_le`](../../Canteen/ITA/S110_6/FlowThroughGains2025.lean#L40), [`Canteen.ITA.FlowThroughGains2025.allowed_le_old`](../../Canteen/ITA/S110_6/FlowThroughGains2025.lean#L42), [`Canteen.ITA.FlowThroughGains2025.explain`](../../Canteen/ITA/S110_6/FlowThroughGains2025.lean#L49)
+
+### R442. Back-to-back arrangements under Part XIII: relevant and ultimate funders and licensors, redeemable shares as debt, and shares and debts linked to a royalty
+
+**Status:** proven · **Citation:** ITA 212(3.8), (3.81), (3.92) to (3.94) · **Uses:** R284, R441
+
+An ultimate funder is a relevant funder other than the immediate funder that is not itself a debtor under the arrangements, or has a positive 212(3.2) C; a relevant funder's retractable, redeemable or convertible shares are a debt at their value; a licensor's shares or debt whose return tracks the royalty or the licensed property, or that the royalty arrangement depends on, held at non-arm's length or for a tax purpose, are a relevant royalty arrangement; and an ultimate licensor is a relevant licensor that is not itself a licensee.
+
+**Lean:** [`Canteen.ITA.BackToBackLinks.FunderRole.relevant`](../../Canteen/ITA/S212/BackToBackLinks.lean#L44), [`Canteen.ITA.BackToBackLinks.Funder.ultimate`](../../Canteen/ITA/S212/BackToBackLinks.lean#L57), [`Canteen.ITA.BackToBackLinks.specifiedShare`](../../Canteen/ITA/S212/BackToBackLinks.lean#L60), [`Canteen.ITA.BackToBackLinks.shareDebt`](../../Canteen/ITA/S212/BackToBackLinks.lean#L64), [`Canteen.ITA.BackToBackLinks.LinkedInstrument.isRoyaltyArrangement`](../../Canteen/ITA/S212/BackToBackLinks.lean#L78), [`Canteen.ITA.BackToBackLinks.ultimateLicensor`](../../Canteen/ITA/S212/BackToBackLinks.lean#L82), [`Canteen.ITA.BackToBackLinks.royaltyPayment`](../../Canteen/ITA/S212/BackToBackLinks.lean#L85), [`Canteen.ITA.BackToBackLinks.immediate_not_ultimate`](../../Canteen/ITA/S212/BackToBackLinks.lean#L88), [`Canteen.ITA.BackToBackLinks.arms_length_needs_purpose`](../../Canteen/ITA/S212/BackToBackLinks.lean#L91), [`Canteen.ITA.BackToBackLinks.plain_share`](../../Canteen/ITA/S212/BackToBackLinks.lean#L95), [`Canteen.ITA.BackToBackLinks.explain`](../../Canteen/ITA/S212/BackToBackLinks.lean#L97)
 
 ### R70. A corporation's year, to taxable income and tax
 

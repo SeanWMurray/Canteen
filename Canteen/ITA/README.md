@@ -438,6 +438,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S94/DeemedContributions.lean`: 94(2): deemed contributions
 - `S94/ElectingContributors.lean`: 94(8.1) to (13), (16), (17): electing contributors
 - `S110_6/FlowThroughGains2025.lean`: 110.6(32), (33): flow-through gains 2025
+- `S212/BackToBackLinks.lean`: 212(3.8), (3.81), (3.92) to (3.94): back-to-back links
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
