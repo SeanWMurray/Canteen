@@ -483,6 +483,7 @@ import Canteen.ITA.S66.ForeignExplorationDeduction
 import Canteen.ITA.S190.InsurerAndForeignBankCapital
 import Canteen.ITA.S95.ParticipatingPercentage
 import Canteen.ITA.Reg5900.AffiliateBusinessLocation
+import Canteen.ITA.Reg5900.SurplusEntitlement
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -7076,6 +7077,24 @@ def blueprint : Blueprint where
             ``AffiliateBusinessLocation.deemed_le_production, ``AffiliateBusinessLocation.no_pe_abroad,
             ``AffiliateBusinessLocation.subsidiary_alone, ``AffiliateBusinessLocation.no_agreement],
           uses := ["R232"] },
+        { id := "R485", kind := .law, title := "Surplus entitlement percentage, surplus adjustments on share trades and acquisitions of control, and the tax-free surplus balance: Regulation 5905", citation := "ITR 5905(1), (5.2) to (5.7), (10) to (14)"
+          statement := "A Canadian corporation's surplus entitlement percentage in an affiliate is its equity percentage (not " ++
+            "through Canadian corporations) where there is one class everywhere and no cross-holding, and otherwise " ++
+            "the share of the affiliate's net surplus its shares would receive; a change in it rescales the opening " ++
+            "surplus accounts; the tax-free surplus balance is exempt surplus, qualifying hybrid surplus and the " ++
+            "sheltered part of taxable surplus, net of deficits; and on an acquisition of control exempt surplus is " ++
+            "reduced by the amount by which that balance and the shares' cost exceed their value."
+          lean := [``SurplusEntitlement.Facts, ``SurplusEntitlement.Facts.simple,
+            ``SurplusEntitlement.Facts.owned, ``SurplusEntitlement.Facts.direct,
+            ``SurplusEntitlement.Facts.sep, ``SurplusEntitlement.scale, ``SurplusEntitlement.scaleNat,
+            ``SurplusEntitlement.reprorate, ``SurplusEntitlement.surplus, ``SurplusEntitlement.deficit,
+            ``SurplusEntitlement.amount57, ``SurplusEntitlement.exemptPart, ``SurplusEntitlement.hybridPart,
+            ``SurplusEntitlement.taxableOffset, ``SurplusEntitlement.taxablePart,
+            ``SurplusEntitlement.taxFreeSurplus, ``SurplusEntitlement.controlReduction,
+            ``SurplusEntitlement.afterControl, ``SurplusEntitlement.bumpAmount, ``SurplusEntitlement.explain,
+            ``SurplusEntitlement.same_percentage, ``SurplusEntitlement.no_deficits_exempt,
+            ``SurplusEntitlement.taxable_le_uft, ``SurplusEntitlement.value_covers],
+          uses := ["R232", "R292", "R483"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

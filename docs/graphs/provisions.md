@@ -498,8 +498,9 @@ flowchart BT
   v489["Part VI life insurers, foreign banks"]:::prov
   v490["Participating percentage"]:::prov
   v491["Affiliate business location"]:::prov
-  v492["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v493["50(2) bad personal-use debts"]:::prov
+  v492["Surplus entitlement, tax-free surplus"]:::prov
+  v493["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v494["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -672,13 +673,15 @@ flowchart BT
   v299 --> v490
   v180 --> v490
   v239 --> v491
-  v19 --> v492
-  v20 --> v492
-  v32 --> v492
-  v80 --> v492
-  v71 --> v492
-  v81 --> v492
-  v73 --> v492
-  v35 --> v492
+  v490 --> v492
+  v239 --> v492
+  v19 --> v493
+  v20 --> v493
+  v32 --> v493
+  v80 --> v493
+  v71 --> v493
+  v81 --> v493
+  v73 --> v493
+  v35 --> v493
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

@@ -45,8 +45,8 @@ Income "otherwise determined" and the amounts in (b) and (c) are given. Which pa
 income could reasonably be considered to contribute to the capital gain on the share, and the share
 of it that belongs to that share, are given, the first a fact or a judgment call (income paid out
 or spent on taxes, say, is the caller's to take out). Halves and thirds are rounded down to the cent.
-For (d), a negative tax-free surplus balance is taken as nil. Specified shareholders and acquisitions
-of control under (e) are left to the caller.
+For (d), a negative tax-free surplus balance is taken as nil (`SurplusEntitlement.taxFreeSurplus` computes
+it). Specified shareholders and acquisitions of control under (e) are left to the caller.
 -/
 
 namespace Canteen.ITA.SafeIncome

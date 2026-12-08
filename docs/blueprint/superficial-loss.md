@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 524 statements:** 505 proven, 16 encoded, 3 not formalized.
+**Status of the 525 statements:** 506 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -524,16 +524,17 @@ graph TD
   n511["R482 · Part VI capital tax on life insurers and authorized foreign banks, with Regulations 8600 and 8605"]:::proven
   n512["R483 · The participating percentage of a share in a controlled foreign affiliate: 95(1) and Regulation 5904"]:::proven
   n513["R484 · Where a foreign affiliate carries on its active business, designated treaty countries, and deemed foreign oil and gas taxes"]:::proven
-  n514["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n515["R87 · The student loan interest credit"]:::proven
-  n516["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n517["R35 · An individual's year, to taxable income and tax"]:::proven
-  n518["R48 · The minimum tax"]:::proven
-  n519["R11 · The principal residence exemption"]:::proven
-  n520["R2 · Cost of the substituted property"]:::proven
-  n521["N1 · Inputs decided by other provisions"]:::notFormalized
-  n522["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n523["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n514["R485 · Surplus entitlement percentage, surplus adjustments on share trades and acquisitions of control, and the tax-free surplus balance: Regulation 5905"]:::proven
+  n515["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n516["R87 · The student loan interest credit"]:::proven
+  n517["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n518["R35 · An individual's year, to taxable income and tax"]:::proven
+  n519["R48 · The minimum tax"]:::proven
+  n520["R11 · The principal residence exemption"]:::proven
+  n521["R2 · Cost of the substituted property"]:::proven
+  n522["N1 · Inputs decided by other provisions"]:::notFormalized
+  n523["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n524["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1453,59 +1454,62 @@ graph TD
   n202 --> n512
   n321 --> n512
   n261 --> n513
-  n44 --> n514
-  n45 --> n514
-  n57 --> n514
-  n60 --> n514
-  n77 --> n514
-  n78 --> n514
-  n80 --> n514
-  n101 --> n514
-  n102 --> n514
-  n103 --> n514
-  n44 --> n517
-  n45 --> n517
-  n53 --> n517
-  n55 --> n517
-  n56 --> n517
-  n58 --> n517
-  n73 --> n517
-  n74 --> n517
-  n75 --> n517
-  n76 --> n517
-  n81 --> n517
-  n82 --> n517
-  n83 --> n517
-  n84 --> n517
-  n85 --> n517
-  n87 --> n517
-  n88 --> n517
-  n89 --> n517
-  n90 --> n517
-  n91 --> n517
-  n92 --> n517
-  n93 --> n517
-  n94 --> n517
-  n97 --> n517
-  n100 --> n517
-  n515 --> n517
-  n516 --> n517
+  n261 --> n514
+  n321 --> n514
+  n512 --> n514
+  n44 --> n515
+  n45 --> n515
+  n57 --> n515
+  n60 --> n515
+  n77 --> n515
+  n78 --> n515
+  n80 --> n515
+  n101 --> n515
+  n102 --> n515
+  n103 --> n515
+  n44 --> n518
+  n45 --> n518
+  n53 --> n518
+  n55 --> n518
+  n56 --> n518
+  n58 --> n518
+  n73 --> n518
+  n74 --> n518
+  n75 --> n518
+  n76 --> n518
+  n81 --> n518
+  n82 --> n518
+  n83 --> n518
+  n84 --> n518
+  n85 --> n518
+  n87 --> n518
+  n88 --> n518
+  n89 --> n518
+  n90 --> n518
+  n91 --> n518
+  n92 --> n518
+  n93 --> n518
+  n94 --> n518
+  n97 --> n518
+  n100 --> n518
+  n516 --> n518
   n517 --> n518
-  n44 --> n519
-  n50 --> n519
-  n11 --> n520
-  n1 --> n521
-  n5 --> n521
-  n6 --> n521
-  n8 --> n521
-  n37 --> n521
-  n520 --> n521
-  n38 --> n521
-  n30 --> n522
-  n32 --> n523
-  n34 --> n523
-  n39 --> n523
-  n42 --> n523
+  n518 --> n519
+  n44 --> n520
+  n50 --> n520
+  n11 --> n521
+  n1 --> n522
+  n5 --> n522
+  n6 --> n522
+  n8 --> n522
+  n37 --> n522
+  n521 --> n522
+  n38 --> n522
+  n30 --> n523
+  n32 --> n524
+  n34 --> n524
+  n39 --> n524
+  n42 --> n524
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2036,16 +2040,17 @@ graph TD
   n511["R482"]:::proven
   n512["R483"]:::proven
   n513["R484"]:::proven
-  n514["R70"]:::proven
-  n515["R87"]:::proven
-  n516["R94"]:::proven
-  n517["R35"]:::proven
-  n518["R48"]:::proven
-  n519["R11"]:::proven
-  n520["R2"]:::proven
-  n521["N1"]:::notFormalized
-  n522["N2"]:::notFormalized
-  n523["N4"]:::notFormalized
+  n514["R485"]:::proven
+  n515["R70"]:::proven
+  n516["R87"]:::proven
+  n517["R94"]:::proven
+  n518["R35"]:::proven
+  n519["R48"]:::proven
+  n520["R11"]:::proven
+  n521["R2"]:::proven
+  n522["N1"]:::notFormalized
+  n523["N2"]:::notFormalized
+  n524["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3052,68 +3057,71 @@ graph TD
   n321 --> n512
   n202 -.-> n512
   n261 -.-> n513
-  n44 --> n514
-  n57 --> n514
-  n45 --> n514
-  n101 --> n514
-  n102 --> n514
-  n103 --> n514
-  n78 --> n514
-  n77 --> n514
-  n80 --> n514
-  n60 -.-> n514
-  n93 --> n517
-  n55 --> n517
-  n94 --> n517
-  n81 --> n517
-  n91 --> n517
-  n84 --> n517
-  n58 --> n517
-  n87 --> n517
-  n97 --> n517
-  n516 --> n517
-  n44 --> n517
-  n73 --> n517
-  n56 --> n517
-  n100 --> n517
-  n92 --> n517
-  n85 --> n517
-  n53 --> n517
-  n45 --> n517
-  n89 --> n517
-  n90 --> n517
-  n515 --> n517
-  n82 --> n517
-  n74 --> n517
-  n83 --> n517
-  n76 --> n517
-  n75 --> n517
-  n88 -.-> n517
+  n512 --> n514
+  n321 --> n514
+  n261 -.-> n514
+  n44 --> n515
+  n57 --> n515
+  n45 --> n515
+  n101 --> n515
+  n102 --> n515
+  n103 --> n515
+  n78 --> n515
+  n77 --> n515
+  n80 --> n515
+  n60 -.-> n515
+  n93 --> n518
   n55 --> n518
-  n517 --> n518
+  n94 --> n518
   n81 --> n518
   n91 --> n518
   n84 --> n518
   n58 --> n518
   n87 --> n518
+  n97 --> n518
+  n517 --> n518
+  n44 --> n518
   n73 --> n518
-  n45 --> n518
+  n56 --> n518
   n100 --> n518
-  n44 -.-> n519
-  n50 -.-> n519
-  n11 -.-> n520
-  n1 -.-> n521
-  n5 -.-> n521
-  n6 -.-> n521
-  n8 -.-> n521
-  n37 -.-> n521
-  n520 -.-> n521
-  n38 -.-> n521
-  n30 -.-> n522
-  n32 -.-> n523
-  n34 -.-> n523
-  n39 -.-> n523
-  n42 -.-> n523
+  n92 --> n518
+  n85 --> n518
+  n53 --> n518
+  n45 --> n518
+  n89 --> n518
+  n90 --> n518
+  n516 --> n518
+  n82 --> n518
+  n74 --> n518
+  n83 --> n518
+  n76 --> n518
+  n75 --> n518
+  n88 -.-> n518
+  n55 --> n519
+  n518 --> n519
+  n81 --> n519
+  n91 --> n519
+  n84 --> n519
+  n58 --> n519
+  n87 --> n519
+  n73 --> n519
+  n45 --> n519
+  n100 --> n519
+  n44 -.-> n520
+  n50 -.-> n520
+  n11 -.-> n521
+  n1 -.-> n522
+  n5 -.-> n522
+  n6 -.-> n522
+  n8 -.-> n522
+  n37 -.-> n522
+  n521 -.-> n522
+  n38 -.-> n522
+  n30 -.-> n523
+  n32 -.-> n524
+  n34 -.-> n524
+  n39 -.-> n524
+  n42 -.-> n524
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -7244,6 +7252,14 @@ A share's participating percentage in a controlled foreign affiliate with more t
 A foreign affiliate carries on an active business in a foreign country only through a permanent establishment there (the treaty's meaning, or a fixed place of business, a dependent agent, a licence or substantial equipment), and in Canada only so far as Part I taxes it; its earnings are exempt only if it is resident in a designated treaty country; and on a foreign oil and gas business it is deemed to have paid the lesser of 25% of its earnings less its tax and its production tax amount.
 
 **Lean:** [`Canteen.ITA.AffiliateBusinessLocation.AgreementKind`](../../Canteen/ITA/Reg5900/AffiliateBusinessLocation.lean#L48), [`Canteen.ITA.AffiliateBusinessLocation.Agreement`](../../Canteen/ITA/Reg5900/AffiliateBusinessLocation.lean#L53), [`Canteen.ITA.AffiliateBusinessLocation.Agreement.designates`](../../Canteen/ITA/Reg5900/AffiliateBusinessLocation.lean#L62), [`Canteen.ITA.AffiliateBusinessLocation.Residence`](../../Canteen/ITA/Reg5900/AffiliateBusinessLocation.lean#L70), [`Canteen.ITA.AffiliateBusinessLocation.Residence.resident`](../../Canteen/ITA/Reg5900/AffiliateBusinessLocation.lean#L81), [`Canteen.ITA.AffiliateBusinessLocation.Place`](../../Canteen/ITA/Reg5900/AffiliateBusinessLocation.lean#L86), [`Canteen.ITA.AffiliateBusinessLocation.Place.permanentEstablishment`](../../Canteen/ITA/Reg5900/AffiliateBusinessLocation.lean#L103), [`Canteen.ITA.AffiliateBusinessLocation.Activity`](../../Canteen/ITA/Reg5900/AffiliateBusinessLocation.lean#L113), [`Canteen.ITA.AffiliateBusinessLocation.Activity.inTreatyCountry`](../../Canteen/ITA/Reg5900/AffiliateBusinessLocation.lean#L129), [`Canteen.ITA.AffiliateBusinessLocation.deemedRateBp`](../../Canteen/ITA/Reg5900/AffiliateBusinessLocation.lean#L133), [`Canteen.ITA.AffiliateBusinessLocation.Activity.deemedTax`](../../Canteen/ITA/Reg5900/AffiliateBusinessLocation.lean#L136), [`Canteen.ITA.AffiliateBusinessLocation.Activity.totalTax`](../../Canteen/ITA/Reg5900/AffiliateBusinessLocation.lean#L140), [`Canteen.ITA.AffiliateBusinessLocation.Facts`](../../Canteen/ITA/Reg5900/AffiliateBusinessLocation.lean#L142), [`Canteen.ITA.AffiliateBusinessLocation.Facts.residentInTreatyCountry`](../../Canteen/ITA/Reg5900/AffiliateBusinessLocation.lean#L151), [`Canteen.ITA.AffiliateBusinessLocation.Facts.toYear`](../../Canteen/ITA/Reg5900/AffiliateBusinessLocation.lean#L157), [`Canteen.ITA.AffiliateBusinessLocation.explain`](../../Canteen/ITA/Reg5900/AffiliateBusinessLocation.lean#L186), [`Canteen.ITA.AffiliateBusinessLocation.deemed_le_production`](../../Canteen/ITA/Reg5900/AffiliateBusinessLocation.lean#L172), [`Canteen.ITA.AffiliateBusinessLocation.no_pe_abroad`](../../Canteen/ITA/Reg5900/AffiliateBusinessLocation.lean#L177), [`Canteen.ITA.AffiliateBusinessLocation.subsidiary_alone`](../../Canteen/ITA/Reg5900/AffiliateBusinessLocation.lean#L181), [`Canteen.ITA.AffiliateBusinessLocation.no_agreement`](../../Canteen/ITA/Reg5900/AffiliateBusinessLocation.lean#L183)
+
+### R485. Surplus entitlement percentage, surplus adjustments on share trades and acquisitions of control, and the tax-free surplus balance: Regulation 5905
+
+**Status:** proven · **Citation:** ITR 5905(1), (5.2) to (5.7), (10) to (14) · **Uses:** R232, R292, R483
+
+A Canadian corporation's surplus entitlement percentage in an affiliate is its equity percentage (not through Canadian corporations) where there is one class everywhere and no cross-holding, and otherwise the share of the affiliate's net surplus its shares would receive; a change in it rescales the opening surplus accounts; the tax-free surplus balance is exempt surplus, qualifying hybrid surplus and the sheltered part of taxable surplus, net of deficits; and on an acquisition of control exempt surplus is reduced by the amount by which that balance and the shares' cost exceed their value.
+
+**Lean:** [`Canteen.ITA.SurplusEntitlement.Facts`](../../Canteen/ITA/Reg5900/SurplusEntitlement.lean#L57), [`Canteen.ITA.SurplusEntitlement.Facts.simple`](../../Canteen/ITA/Reg5900/SurplusEntitlement.lean#L70), [`Canteen.ITA.SurplusEntitlement.Facts.owned`](../../Canteen/ITA/Reg5900/SurplusEntitlement.lean#L72), [`Canteen.ITA.SurplusEntitlement.Facts.direct`](../../Canteen/ITA/Reg5900/SurplusEntitlement.lean#L76), [`Canteen.ITA.SurplusEntitlement.Facts.sep`](../../Canteen/ITA/Reg5900/SurplusEntitlement.lean#L85), [`Canteen.ITA.SurplusEntitlement.scale`](../../Canteen/ITA/Reg5900/SurplusEntitlement.lean#L91), [`Canteen.ITA.SurplusEntitlement.scaleNat`](../../Canteen/ITA/Reg5900/SurplusEntitlement.lean#L94), [`Canteen.ITA.SurplusEntitlement.reprorate`](../../Canteen/ITA/Reg5900/SurplusEntitlement.lean#L96), [`Canteen.ITA.SurplusEntitlement.surplus`](../../Canteen/ITA/Reg5900/SurplusEntitlement.lean#L104), [`Canteen.ITA.SurplusEntitlement.deficit`](../../Canteen/ITA/Reg5900/SurplusEntitlement.lean#L105), [`Canteen.ITA.SurplusEntitlement.amount57`](../../Canteen/ITA/Reg5900/SurplusEntitlement.lean#L107), [`Canteen.ITA.SurplusEntitlement.exemptPart`](../../Canteen/ITA/Reg5900/SurplusEntitlement.lean#L114), [`Canteen.ITA.SurplusEntitlement.hybridPart`](../../Canteen/ITA/Reg5900/SurplusEntitlement.lean#L117), [`Canteen.ITA.SurplusEntitlement.taxableOffset`](../../Canteen/ITA/Reg5900/SurplusEntitlement.lean#L121), [`Canteen.ITA.SurplusEntitlement.taxablePart`](../../Canteen/ITA/Reg5900/SurplusEntitlement.lean#L128), [`Canteen.ITA.SurplusEntitlement.taxFreeSurplus`](../../Canteen/ITA/Reg5900/SurplusEntitlement.lean#L132), [`Canteen.ITA.SurplusEntitlement.controlReduction`](../../Canteen/ITA/Reg5900/SurplusEntitlement.lean#L138), [`Canteen.ITA.SurplusEntitlement.afterControl`](../../Canteen/ITA/Reg5900/SurplusEntitlement.lean#L142), [`Canteen.ITA.SurplusEntitlement.bumpAmount`](../../Canteen/ITA/Reg5900/SurplusEntitlement.lean#L147), [`Canteen.ITA.SurplusEntitlement.explain`](../../Canteen/ITA/Reg5900/SurplusEntitlement.lean#L168), [`Canteen.ITA.SurplusEntitlement.same_percentage`](../../Canteen/ITA/Reg5900/SurplusEntitlement.lean#L152), [`Canteen.ITA.SurplusEntitlement.no_deficits_exempt`](../../Canteen/ITA/Reg5900/SurplusEntitlement.lean#L156), [`Canteen.ITA.SurplusEntitlement.taxable_le_uft`](../../Canteen/ITA/Reg5900/SurplusEntitlement.lean#L160), [`Canteen.ITA.SurplusEntitlement.value_covers`](../../Canteen/ITA/Reg5900/SurplusEntitlement.lean#L162)
 
 ### R70. A corporation's year, to taxable income and tax
 

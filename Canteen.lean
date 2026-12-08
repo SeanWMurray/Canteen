@@ -512,6 +512,7 @@ import Canteen.ITA.S66.ForeignExplorationDeduction
 import Canteen.ITA.S190.InsurerAndForeignBankCapital
 import Canteen.ITA.S95.ParticipatingPercentage
 import Canteen.ITA.Reg5900.AffiliateBusinessLocation
+import Canteen.ITA.Reg5900.SurplusEntitlement
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1069,3 +1070,4 @@ import Canteen.Tests.ForeignExplorationDeduction
 import Canteen.Tests.InsurerAndForeignBankCapital
 import Canteen.Tests.ParticipatingPercentage
 import Canteen.Tests.AffiliateBusinessLocation
+import Canteen.Tests.SurplusEntitlement
