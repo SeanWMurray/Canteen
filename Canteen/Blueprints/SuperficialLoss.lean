@@ -467,6 +467,7 @@ import Canteen.ITA.S216.CorporateRentalElection
 import Canteen.ITA.S68.ConsiderationAllocation
 import Canteen.ITA.S34_2.StubShortfall
 import Canteen.ITA.S67.JointVehiclesAndFines
+import Canteen.ITA.S101.PartnershipFarmland
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6832,6 +6833,15 @@ def blueprint : Blueprint where
             ``JointVehiclesAndFines.share_le, ``JointVehiclesAndFines.share_sole,
             ``JointVehiclesAndFines.joint_le, ``JointVehiclesAndFines.fines_le],
           uses := ["R97", "R467"] },
+        { id := "R469", kind := .law, title := "Restricted farm losses on farmland a partnership disposes of", citation := "ITA 101"
+          statement := "A member of a partnership that disposes of farmland deducts half of its restricted farm losses, not yet " ++
+            "deducted, to the extent they came from the land's property taxes and interest, up to twice its taxable " ++
+            "capital gain on the land, so never more than the gain."
+          lean := [``PartnershipFarmland.Year, ``PartnershipFarmland.Year.eligible,
+            ``PartnershipFarmland.capped, ``PartnershipFarmland.counted, ``PartnershipFarmland.deduction,
+            ``PartnershipFarmland.explain, ``PartnershipFarmland.capped_le,
+            ``PartnershipFarmland.deduction_le, ``PartnershipFarmland.deducted_nil],
+          uses := ["R145", "R468"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -454,6 +454,7 @@ import Canteen.ITA.S216.CorporateRentalElection
 import Canteen.ITA.S68.ConsiderationAllocation
 import Canteen.ITA.S34_2.StubShortfall
 import Canteen.ITA.S67.JointVehiclesAndFines
+import Canteen.ITA.S101.PartnershipFarmland
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1023,6 +1024,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S68.ConsiderationAllocation, "68 allocation of consideration"),
    (`Canteen.ITA.S34_2.StubShortfall, "34.3 income shortfall adjustment"),
    (`Canteen.ITA.S67.JointVehiclesAndFines, "67.4, 67.6 joint vehicles and fines"),
+   (`Canteen.ITA.S101.PartnershipFarmland, "101 partnership farmland"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

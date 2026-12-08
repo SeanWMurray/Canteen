@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 508 statements:** 489 proven, 16 encoded, 3 not formalized.
+**Status of the 509 statements:** 490 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -508,16 +508,17 @@ graph TD
   n495["R466 · Allocating a lump sum among property, services and a restrictive covenant"]:::proven
   n496["R467 · The income shortfall adjustment for a designated stub period accrual"]:::proven
   n497["R468 · Jointly owned or leased passenger vehicles, and fines and penalties"]:::proven
-  n498["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n499["R87 · The student loan interest credit"]:::proven
-  n500["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n501["R35 · An individual's year, to taxable income and tax"]:::proven
-  n502["R48 · The minimum tax"]:::proven
-  n503["R11 · The principal residence exemption"]:::proven
-  n504["R2 · Cost of the substituted property"]:::proven
-  n505["N1 · Inputs decided by other provisions"]:::notFormalized
-  n506["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n507["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n498["R469 · Restricted farm losses on farmland a partnership disposes of"]:::proven
+  n499["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n500["R87 · The student loan interest credit"]:::proven
+  n501["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n502["R35 · An individual's year, to taxable income and tax"]:::proven
+  n503["R48 · The minimum tax"]:::proven
+  n504["R11 · The principal residence exemption"]:::proven
+  n505["R2 · Cost of the substituted property"]:::proven
+  n506["N1 · Inputs decided by other provisions"]:::notFormalized
+  n507["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n508["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1388,59 +1389,61 @@ graph TD
   n495 --> n496
   n126 --> n497
   n496 --> n497
-  n44 --> n498
-  n45 --> n498
-  n57 --> n498
-  n60 --> n498
-  n77 --> n498
-  n78 --> n498
-  n80 --> n498
-  n101 --> n498
-  n102 --> n498
-  n103 --> n498
-  n44 --> n501
-  n45 --> n501
-  n53 --> n501
-  n55 --> n501
-  n56 --> n501
-  n58 --> n501
-  n73 --> n501
-  n74 --> n501
-  n75 --> n501
-  n76 --> n501
-  n81 --> n501
-  n82 --> n501
-  n83 --> n501
-  n84 --> n501
-  n85 --> n501
-  n87 --> n501
-  n88 --> n501
-  n89 --> n501
-  n90 --> n501
-  n91 --> n501
-  n92 --> n501
-  n93 --> n501
-  n94 --> n501
-  n97 --> n501
-  n100 --> n501
-  n499 --> n501
-  n500 --> n501
+  n174 --> n498
+  n497 --> n498
+  n44 --> n499
+  n45 --> n499
+  n57 --> n499
+  n60 --> n499
+  n77 --> n499
+  n78 --> n499
+  n80 --> n499
+  n101 --> n499
+  n102 --> n499
+  n103 --> n499
+  n44 --> n502
+  n45 --> n502
+  n53 --> n502
+  n55 --> n502
+  n56 --> n502
+  n58 --> n502
+  n73 --> n502
+  n74 --> n502
+  n75 --> n502
+  n76 --> n502
+  n81 --> n502
+  n82 --> n502
+  n83 --> n502
+  n84 --> n502
+  n85 --> n502
+  n87 --> n502
+  n88 --> n502
+  n89 --> n502
+  n90 --> n502
+  n91 --> n502
+  n92 --> n502
+  n93 --> n502
+  n94 --> n502
+  n97 --> n502
+  n100 --> n502
+  n500 --> n502
   n501 --> n502
-  n44 --> n503
-  n50 --> n503
-  n11 --> n504
-  n1 --> n505
-  n5 --> n505
-  n6 --> n505
-  n8 --> n505
-  n37 --> n505
-  n504 --> n505
-  n38 --> n505
-  n30 --> n506
-  n32 --> n507
-  n34 --> n507
-  n39 --> n507
-  n42 --> n507
+  n502 --> n503
+  n44 --> n504
+  n50 --> n504
+  n11 --> n505
+  n1 --> n506
+  n5 --> n506
+  n6 --> n506
+  n8 --> n506
+  n37 --> n506
+  n505 --> n506
+  n38 --> n506
+  n30 --> n507
+  n32 --> n508
+  n34 --> n508
+  n39 --> n508
+  n42 --> n508
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1955,16 +1958,17 @@ graph TD
   n495["R466"]:::proven
   n496["R467"]:::proven
   n497["R468"]:::proven
-  n498["R70"]:::proven
-  n499["R87"]:::proven
-  n500["R94"]:::proven
-  n501["R35"]:::proven
-  n502["R48"]:::proven
-  n503["R11"]:::proven
-  n504["R2"]:::proven
-  n505["N1"]:::notFormalized
-  n506["N2"]:::notFormalized
-  n507["N4"]:::notFormalized
+  n498["R469"]:::proven
+  n499["R70"]:::proven
+  n500["R87"]:::proven
+  n501["R94"]:::proven
+  n502["R35"]:::proven
+  n503["R48"]:::proven
+  n504["R11"]:::proven
+  n505["R2"]:::proven
+  n506["N1"]:::notFormalized
+  n507["N2"]:::notFormalized
+  n508["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2922,68 +2926,70 @@ graph TD
   n495 -.-> n496
   n126 --> n497
   n496 -.-> n497
-  n44 --> n498
-  n57 --> n498
-  n45 --> n498
-  n101 --> n498
-  n102 --> n498
-  n103 --> n498
-  n78 --> n498
-  n77 --> n498
-  n80 --> n498
-  n60 -.-> n498
-  n93 --> n501
-  n55 --> n501
-  n94 --> n501
-  n81 --> n501
-  n91 --> n501
-  n84 --> n501
-  n58 --> n501
-  n87 --> n501
-  n97 --> n501
-  n500 --> n501
-  n44 --> n501
-  n73 --> n501
-  n56 --> n501
-  n100 --> n501
-  n92 --> n501
-  n85 --> n501
-  n53 --> n501
-  n45 --> n501
-  n89 --> n501
-  n90 --> n501
-  n499 --> n501
-  n82 --> n501
-  n74 --> n501
-  n83 --> n501
-  n76 --> n501
-  n75 --> n501
-  n88 -.-> n501
+  n174 -.-> n498
+  n497 -.-> n498
+  n44 --> n499
+  n57 --> n499
+  n45 --> n499
+  n101 --> n499
+  n102 --> n499
+  n103 --> n499
+  n78 --> n499
+  n77 --> n499
+  n80 --> n499
+  n60 -.-> n499
+  n93 --> n502
   n55 --> n502
-  n501 --> n502
+  n94 --> n502
   n81 --> n502
   n91 --> n502
   n84 --> n502
   n58 --> n502
   n87 --> n502
+  n97 --> n502
+  n501 --> n502
+  n44 --> n502
   n73 --> n502
-  n45 --> n502
+  n56 --> n502
   n100 --> n502
-  n44 -.-> n503
-  n50 -.-> n503
-  n11 -.-> n504
-  n1 -.-> n505
-  n5 -.-> n505
-  n6 -.-> n505
-  n8 -.-> n505
-  n37 -.-> n505
-  n504 -.-> n505
-  n38 -.-> n505
-  n30 -.-> n506
-  n32 -.-> n507
-  n34 -.-> n507
-  n39 -.-> n507
-  n42 -.-> n507
+  n92 --> n502
+  n85 --> n502
+  n53 --> n502
+  n45 --> n502
+  n89 --> n502
+  n90 --> n502
+  n500 --> n502
+  n82 --> n502
+  n74 --> n502
+  n83 --> n502
+  n76 --> n502
+  n75 --> n502
+  n88 -.-> n502
+  n55 --> n503
+  n502 --> n503
+  n81 --> n503
+  n91 --> n503
+  n84 --> n503
+  n58 --> n503
+  n87 --> n503
+  n73 --> n503
+  n45 --> n503
+  n100 --> n503
+  n44 -.-> n504
+  n50 -.-> n504
+  n11 -.-> n505
+  n1 -.-> n506
+  n5 -.-> n506
+  n6 -.-> n506
+  n8 -.-> n506
+  n37 -.-> n506
+  n505 -.-> n506
+  n38 -.-> n506
+  n30 -.-> n507
+  n32 -.-> n508
+  n34 -.-> n508
+  n39 -.-> n508
+  n42 -.-> n508
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6986,6 +6992,14 @@ A corporation that designated an amount to reduce its stub period accrual of par
 A joint owner or lessee of a passenger vehicle has the capital cost, interest and lease limits prorated by the value of its interest; and no deduction is made for a fine or penalty imposed under law, other than a prescribed one.
 
 **Lean:** [`Canteen.ITA.JointVehiclesAndFines.share`](../../Canteen/ITA/S67/JointVehiclesAndFines.lean#L25), [`Canteen.ITA.JointVehiclesAndFines.capitalCost`](../../Canteen/ITA/S67/JointVehiclesAndFines.lean#L28), [`Canteen.ITA.JointVehiclesAndFines.interest`](../../Canteen/ITA/S67/JointVehiclesAndFines.lean#L32), [`Canteen.ITA.JointVehiclesAndFines.leaseDeductible`](../../Canteen/ITA/S67/JointVehiclesAndFines.lean#L36), [`Canteen.ITA.JointVehiclesAndFines.Expense`](../../Canteen/ITA/S67/JointVehiclesAndFines.lean#L45), [`Canteen.ITA.JointVehiclesAndFines.Expense.deductible`](../../Canteen/ITA/S67/JointVehiclesAndFines.lean#L55), [`Canteen.ITA.JointVehiclesAndFines.deductible`](../../Canteen/ITA/S67/JointVehiclesAndFines.lean#L59), [`Canteen.ITA.JointVehiclesAndFines.explain`](../../Canteen/ITA/S67/JointVehiclesAndFines.lean#L61), [`Canteen.ITA.JointVehiclesAndFines.share_le`](../../Canteen/ITA/S67/JointVehiclesAndFines.lean#L70), [`Canteen.ITA.JointVehiclesAndFines.share_sole`](../../Canteen/ITA/S67/JointVehiclesAndFines.lean#L75), [`Canteen.ITA.JointVehiclesAndFines.joint_le`](../../Canteen/ITA/S67/JointVehiclesAndFines.lean#L79), [`Canteen.ITA.JointVehiclesAndFines.fines_le`](../../Canteen/ITA/S67/JointVehiclesAndFines.lean#L85)
+
+### R469. Restricted farm losses on farmland a partnership disposes of
+
+**Status:** proven · **Citation:** ITA 101 · **Uses:** R145, R468
+
+A member of a partnership that disposes of farmland deducts half of its restricted farm losses, not yet deducted, to the extent they came from the land's property taxes and interest, up to twice its taxable capital gain on the land, so never more than the gain.
+
+**Lean:** [`Canteen.ITA.PartnershipFarmland.Year`](../../Canteen/ITA/S101/PartnershipFarmland.lean#L27), [`Canteen.ITA.PartnershipFarmland.Year.eligible`](../../Canteen/ITA/S101/PartnershipFarmland.lean#L39), [`Canteen.ITA.PartnershipFarmland.capped`](../../Canteen/ITA/S101/PartnershipFarmland.lean#L45), [`Canteen.ITA.PartnershipFarmland.counted`](../../Canteen/ITA/S101/PartnershipFarmland.lean#L50), [`Canteen.ITA.PartnershipFarmland.deduction`](../../Canteen/ITA/S101/PartnershipFarmland.lean#L54), [`Canteen.ITA.PartnershipFarmland.explain`](../../Canteen/ITA/S101/PartnershipFarmland.lean#L57), [`Canteen.ITA.PartnershipFarmland.capped_le`](../../Canteen/ITA/S101/PartnershipFarmland.lean#L67), [`Canteen.ITA.PartnershipFarmland.deduction_le`](../../Canteen/ITA/S101/PartnershipFarmland.lean#L78), [`Canteen.ITA.PartnershipFarmland.deducted_nil`](../../Canteen/ITA/S101/PartnershipFarmland.lean#L84)
 
 ### R70. A corporation's year, to taxable income and tax
 

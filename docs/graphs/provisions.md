@@ -482,8 +482,9 @@ flowchart BT
   v473["68 allocation of consideration"]:::prov
   v474["34.3 income shortfall adjustment"]:::prov
   v475["67.4, 67.6 joint vehicles and fines"]:::prov
-  v476["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v477["50(2) bad personal-use debts"]:::prov
+  v476["101 partnership farmland"]:::prov
+  v477["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v478["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -642,13 +643,13 @@ flowchart BT
   v70 --> v472
   v185 --> v472
   v104 --> v475
-  v19 --> v476
-  v20 --> v476
-  v32 --> v476
-  v80 --> v476
-  v71 --> v476
-  v81 --> v476
-  v73 --> v476
-  v35 --> v476
+  v19 --> v477
+  v20 --> v477
+  v32 --> v477
+  v80 --> v477
+  v71 --> v477
+  v81 --> v477
+  v73 --> v477
+  v35 --> v477
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
