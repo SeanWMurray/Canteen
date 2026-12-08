@@ -21,8 +21,9 @@ tax; hybrid surplus (gains on shares of other foreign affiliates that are exclud
 dividend's taxable surplus part is of the taxable surplus, plus (b) any additional amount claimed, up to the lesser of
 the taxable surplus part and the underlying foreign tax, each less (a).
 
-Each year's earnings are given by category, with the tax on each. The taxable half of a gain, and proportions, are
-rounded down.
+Each year's earnings are given by category, with the tax on each (`AffiliateBusinessLocation` sorts active business
+earnings by where they are carried on, under Regulations 5906, 5907(11) to (11.2) and 5910). The taxable half of a gain,
+and proportions, are rounded down.
 -/
 
 namespace Canteen.ITA.SurplusAccounts

@@ -497,8 +497,9 @@ flowchart BT
   v488["66(4) FEDE"]:::prov
   v489["Part VI life insurers, foreign banks"]:::prov
   v490["Participating percentage"]:::prov
-  v491["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v492["50(2) bad personal-use debts"]:::prov
+  v491["Affiliate business location"]:::prov
+  v492["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v493["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -670,13 +671,14 @@ flowchart BT
   v238 --> v489
   v299 --> v490
   v180 --> v490
-  v19 --> v491
-  v20 --> v491
-  v32 --> v491
-  v80 --> v491
-  v71 --> v491
-  v81 --> v491
-  v73 --> v491
-  v35 --> v491
+  v239 --> v491
+  v19 --> v492
+  v20 --> v492
+  v32 --> v492
+  v80 --> v492
+  v71 --> v492
+  v81 --> v492
+  v73 --> v492
+  v35 --> v492
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

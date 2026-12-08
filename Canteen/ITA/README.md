@@ -480,6 +480,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S66/ForeignExplorationDeduction.lean`: 66(4): the deduction for foreign exploration and development expenses incurred before 2001
 - `S190/InsurerAndForeignBankCapital.lean`: 190.11(b), (c), 190.13(b) to (d), 190.14, 190.15(5), (6) and Regulations 8600, 8605: Part VI capital tax on life insurers and authorized foreign banks
 - `S95/ParticipatingPercentage.lean`: 95(1) "participating percentage" and Regulation 5904: the participating percentage of a share in a controlled foreign affiliate
+- `Reg5900/AffiliateBusinessLocation.lean`: Regulations 5906, 5907(11) to (11.2) and 5910: where a foreign affiliate carries on its active business, designated treaty countries, and deemed foreign oil and gas taxes
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

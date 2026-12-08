@@ -482,6 +482,7 @@ import Canteen.ITA.S66.ResourceControlTiming
 import Canteen.ITA.S66.ForeignExplorationDeduction
 import Canteen.ITA.S190.InsurerAndForeignBankCapital
 import Canteen.ITA.S95.ParticipatingPercentage
+import Canteen.ITA.Reg5900.AffiliateBusinessLocation
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -7058,6 +7059,23 @@ def blueprint : Blueprint where
             ``ParticipatingPercentage.fallback_quarter, ``ParticipatingPercentage.no_arrears,
             ``ParticipatingPercentage.self_nil],
           uses := ["R173", "R292"] },
+        { id := "R484", kind := .law, title := "Where a foreign affiliate carries on its active business, designated treaty countries, and deemed foreign oil and gas taxes", citation := "ITR 5906, 5907(11) to (11.2), 5910"
+          statement := "A foreign affiliate carries on an active business in a foreign country only through a permanent " ++
+            "establishment there (the treaty's meaning, or a fixed place of business, a dependent agent, a licence or " ++
+            "substantial equipment), and in Canada only so far as Part I taxes it; its earnings are exempt only if it " ++
+            "is resident in a designated treaty country; and on a foreign oil and gas business it is deemed to have " ++
+            "paid the lesser of 25% of its earnings less its tax and its production tax amount."
+          lean := [``AffiliateBusinessLocation.AgreementKind, ``AffiliateBusinessLocation.Agreement,
+            ``AffiliateBusinessLocation.Agreement.designates, ``AffiliateBusinessLocation.Residence,
+            ``AffiliateBusinessLocation.Residence.resident, ``AffiliateBusinessLocation.Place,
+            ``AffiliateBusinessLocation.Place.permanentEstablishment, ``AffiliateBusinessLocation.Activity,
+            ``AffiliateBusinessLocation.Activity.inTreatyCountry, ``AffiliateBusinessLocation.deemedRateBp,
+            ``AffiliateBusinessLocation.Activity.deemedTax, ``AffiliateBusinessLocation.Activity.totalTax,
+            ``AffiliateBusinessLocation.Facts, ``AffiliateBusinessLocation.Facts.residentInTreatyCountry,
+            ``AffiliateBusinessLocation.Facts.toYear, ``AffiliateBusinessLocation.explain,
+            ``AffiliateBusinessLocation.deemed_le_production, ``AffiliateBusinessLocation.no_pe_abroad,
+            ``AffiliateBusinessLocation.subsidiary_alone, ``AffiliateBusinessLocation.no_agreement],
+          uses := ["R232"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
