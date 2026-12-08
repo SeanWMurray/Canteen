@@ -479,8 +479,9 @@ flowchart BT
   v470["7(1)(b)-(e) option dispositions"]:::prov
   v471["82(1)(e), 185.1(4) dividend adjustments"]:::prov
   v472["216(1) corporate rental election"]:::prov
-  v473["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v474["50(2) bad personal-use debts"]:::prov
+  v473["68 allocation of consideration"]:::prov
+  v474["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v475["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -638,13 +639,13 @@ flowchart BT
   v385 --> v424
   v70 --> v472
   v185 --> v472
-  v19 --> v473
-  v20 --> v473
-  v32 --> v473
-  v80 --> v473
-  v71 --> v473
-  v81 --> v473
-  v73 --> v473
-  v35 --> v473
+  v19 --> v474
+  v20 --> v474
+  v32 --> v474
+  v80 --> v474
+  v71 --> v474
+  v81 --> v474
+  v73 --> v474
+  v35 --> v474
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

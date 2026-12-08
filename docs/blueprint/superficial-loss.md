@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 505 statements:** 486 proven, 16 encoded, 3 not formalized.
+**Status of the 506 statements:** 487 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -505,16 +505,17 @@ graph TD
   n492["R463 · Employee stock options disposed of, passed to non-arm's length persons, or held at death"]:::proven
   n493["R464 · Dividend gross-up adjustments for securities lending and non-resident trust beneficiaries, and excessive designation elections for exempt shareholders"]:::proven
   n494["R465 · A non-resident corporation's rent: Part XIII or the 216 election, with branch tax"]:::proven
-  n495["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n496["R87 · The student loan interest credit"]:::proven
-  n497["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n498["R35 · An individual's year, to taxable income and tax"]:::proven
-  n499["R48 · The minimum tax"]:::proven
-  n500["R11 · The principal residence exemption"]:::proven
-  n501["R2 · Cost of the substituted property"]:::proven
-  n502["N1 · Inputs decided by other provisions"]:::notFormalized
-  n503["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n504["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n495["R466 · Allocating a lump sum among property, services and a restrictive covenant"]:::proven
+  n496["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n497["R87 · The student loan interest credit"]:::proven
+  n498["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n499["R35 · An individual's year, to taxable income and tax"]:::proven
+  n500["R48 · The minimum tax"]:::proven
+  n501["R11 · The principal residence exemption"]:::proven
+  n502["R2 · Cost of the substituted property"]:::proven
+  n503["N1 · Inputs decided by other provisions"]:::notFormalized
+  n504["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n505["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1378,59 +1379,62 @@ graph TD
   n114 --> n494
   n207 --> n494
   n493 --> n494
-  n44 --> n495
-  n45 --> n495
-  n57 --> n495
-  n60 --> n495
-  n77 --> n495
-  n78 --> n495
-  n80 --> n495
-  n101 --> n495
-  n102 --> n495
-  n103 --> n495
-  n44 --> n498
-  n45 --> n498
-  n53 --> n498
-  n55 --> n498
-  n56 --> n498
-  n58 --> n498
-  n73 --> n498
-  n74 --> n498
-  n75 --> n498
-  n76 --> n498
-  n81 --> n498
-  n82 --> n498
-  n83 --> n498
-  n84 --> n498
-  n85 --> n498
-  n87 --> n498
-  n88 --> n498
-  n89 --> n498
-  n90 --> n498
-  n91 --> n498
-  n92 --> n498
-  n93 --> n498
-  n94 --> n498
-  n97 --> n498
-  n100 --> n498
-  n496 --> n498
-  n497 --> n498
+  n125 --> n495
+  n179 --> n495
+  n494 --> n495
+  n44 --> n496
+  n45 --> n496
+  n57 --> n496
+  n60 --> n496
+  n77 --> n496
+  n78 --> n496
+  n80 --> n496
+  n101 --> n496
+  n102 --> n496
+  n103 --> n496
+  n44 --> n499
+  n45 --> n499
+  n53 --> n499
+  n55 --> n499
+  n56 --> n499
+  n58 --> n499
+  n73 --> n499
+  n74 --> n499
+  n75 --> n499
+  n76 --> n499
+  n81 --> n499
+  n82 --> n499
+  n83 --> n499
+  n84 --> n499
+  n85 --> n499
+  n87 --> n499
+  n88 --> n499
+  n89 --> n499
+  n90 --> n499
+  n91 --> n499
+  n92 --> n499
+  n93 --> n499
+  n94 --> n499
+  n97 --> n499
+  n100 --> n499
+  n497 --> n499
   n498 --> n499
-  n44 --> n500
-  n50 --> n500
-  n11 --> n501
-  n1 --> n502
-  n5 --> n502
-  n6 --> n502
-  n8 --> n502
-  n37 --> n502
-  n501 --> n502
-  n38 --> n502
-  n30 --> n503
-  n32 --> n504
-  n34 --> n504
-  n39 --> n504
-  n42 --> n504
+  n499 --> n500
+  n44 --> n501
+  n50 --> n501
+  n11 --> n502
+  n1 --> n503
+  n5 --> n503
+  n6 --> n503
+  n8 --> n503
+  n37 --> n503
+  n502 --> n503
+  n38 --> n503
+  n30 --> n504
+  n32 --> n505
+  n34 --> n505
+  n39 --> n505
+  n42 --> n505
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1942,16 +1946,17 @@ graph TD
   n492["R463"]:::proven
   n493["R464"]:::proven
   n494["R465"]:::proven
-  n495["R70"]:::proven
-  n496["R87"]:::proven
-  n497["R94"]:::proven
-  n498["R35"]:::proven
-  n499["R48"]:::proven
-  n500["R11"]:::proven
-  n501["R2"]:::proven
-  n502["N1"]:::notFormalized
-  n503["N2"]:::notFormalized
-  n504["N4"]:::notFormalized
+  n495["R466"]:::proven
+  n496["R70"]:::proven
+  n497["R87"]:::proven
+  n498["R94"]:::proven
+  n499["R35"]:::proven
+  n500["R48"]:::proven
+  n501["R11"]:::proven
+  n502["R2"]:::proven
+  n503["N1"]:::notFormalized
+  n504["N2"]:::notFormalized
+  n505["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2902,68 +2907,71 @@ graph TD
   n207 --> n494
   n114 -.-> n494
   n493 -.-> n494
-  n44 --> n495
-  n57 --> n495
-  n45 --> n495
-  n101 --> n495
-  n102 --> n495
-  n103 --> n495
-  n78 --> n495
-  n77 --> n495
-  n80 --> n495
-  n60 -.-> n495
-  n93 --> n498
-  n55 --> n498
-  n94 --> n498
-  n81 --> n498
-  n91 --> n498
-  n84 --> n498
-  n58 --> n498
-  n87 --> n498
-  n97 --> n498
-  n497 --> n498
-  n44 --> n498
-  n73 --> n498
-  n56 --> n498
-  n100 --> n498
-  n92 --> n498
-  n85 --> n498
-  n53 --> n498
-  n45 --> n498
-  n89 --> n498
-  n90 --> n498
-  n496 --> n498
-  n82 --> n498
-  n74 --> n498
-  n83 --> n498
-  n76 --> n498
-  n75 --> n498
-  n88 -.-> n498
+  n125 -.-> n495
+  n179 -.-> n495
+  n494 -.-> n495
+  n44 --> n496
+  n57 --> n496
+  n45 --> n496
+  n101 --> n496
+  n102 --> n496
+  n103 --> n496
+  n78 --> n496
+  n77 --> n496
+  n80 --> n496
+  n60 -.-> n496
+  n93 --> n499
   n55 --> n499
-  n498 --> n499
+  n94 --> n499
   n81 --> n499
   n91 --> n499
   n84 --> n499
   n58 --> n499
   n87 --> n499
+  n97 --> n499
+  n498 --> n499
+  n44 --> n499
   n73 --> n499
-  n45 --> n499
+  n56 --> n499
   n100 --> n499
-  n44 -.-> n500
-  n50 -.-> n500
-  n11 -.-> n501
-  n1 -.-> n502
-  n5 -.-> n502
-  n6 -.-> n502
-  n8 -.-> n502
-  n37 -.-> n502
-  n501 -.-> n502
-  n38 -.-> n502
-  n30 -.-> n503
-  n32 -.-> n504
-  n34 -.-> n504
-  n39 -.-> n504
-  n42 -.-> n504
+  n92 --> n499
+  n85 --> n499
+  n53 --> n499
+  n45 --> n499
+  n89 --> n499
+  n90 --> n499
+  n497 --> n499
+  n82 --> n499
+  n74 --> n499
+  n83 --> n499
+  n76 --> n499
+  n75 --> n499
+  n88 -.-> n499
+  n55 --> n500
+  n499 --> n500
+  n81 --> n500
+  n91 --> n500
+  n84 --> n500
+  n58 --> n500
+  n87 --> n500
+  n73 --> n500
+  n45 --> n500
+  n100 --> n500
+  n44 -.-> n501
+  n50 -.-> n501
+  n11 -.-> n502
+  n1 -.-> n503
+  n5 -.-> n503
+  n6 -.-> n503
+  n8 -.-> n503
+  n37 -.-> n503
+  n502 -.-> n503
+  n38 -.-> n503
+  n30 -.-> n504
+  n32 -.-> n505
+  n34 -.-> n505
+  n39 -.-> n505
+  n42 -.-> n505
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6942,6 +6950,14 @@ An individual's dividends to be grossed up are net of the securities lending com
 A non-resident corporation paid rent on Canadian real property pays Part XIII tax of 25% of the gross rent unless it files a Part I return in time (two years, or six months after a 216(4) undertaking); it then pays Part I tax at 25% (38% less the general rate reduction, with no abatement) on the net income, with no deductions from income, and branch tax on that income less the Part I tax.
 
 **Lean:** [`Canteen.ITA.CorporateRentalElection.Facts`](../../Canteen/ITA/S216/CorporateRentalElection.lean#L30), [`Canteen.ITA.CorporateRentalElection.partXIII`](../../Canteen/ITA/S216/CorporateRentalElection.lean#L44), [`Canteen.ITA.CorporateRentalElection.timely`](../../Canteen/ITA/S216/CorporateRentalElection.lean#L47), [`Canteen.ITA.CorporateRentalElection.partI`](../../Canteen/ITA/S216/CorporateRentalElection.lean#L50), [`Canteen.ITA.CorporateRentalElection.branch`](../../Canteen/ITA/S216/CorporateRentalElection.lean#L54), [`Canteen.ITA.CorporateRentalElection.electedTax`](../../Canteen/ITA/S216/CorporateRentalElection.lean#L59), [`Canteen.ITA.CorporateRentalElection.tax`](../../Canteen/ITA/S216/CorporateRentalElection.lean#L62), [`Canteen.ITA.CorporateRentalElection.saving`](../../Canteen/ITA/S216/CorporateRentalElection.lean#L65), [`Canteen.ITA.CorporateRentalElection.explain`](../../Canteen/ITA/S216/CorporateRentalElection.lean#L68), [`Canteen.ITA.CorporateRentalElection.late_partXIII`](../../Canteen/ITA/S216/CorporateRentalElection.lean#L82), [`Canteen.ITA.CorporateRentalElection.partI_quarter`](../../Canteen/ITA/S216/CorporateRentalElection.lean#L85), [`Canteen.ITA.CorporateRentalElection.no_net_income`](../../Canteen/ITA/S216/CorporateRentalElection.lean#L89), [`Canteen.ITA.CorporateRentalElection.branch_le`](../../Canteen/ITA/S216/CorporateRentalElection.lean#L95)
+
+### R466. Allocating a lump sum among property, services and a restrictive covenant
+
+**Status:** proven · **Citation:** ITA 68 · **Uses:** R96, R150, R465
+
+Where an amount is in part consideration for property, services or a restrictive covenant, the part reasonably regarded as for each is, whatever the contract says, the vendor's proceeds or receipts and the purchaser's cost or payment; a lump sum is split in proportion to fair market value and the parts add up to the price.
+
+**Lean:** [`Canteen.ITA.ConsiderationAllocation.Parts`](../../Canteen/ITA/S68/ConsiderationAllocation.lean#L29), [`Canteen.ITA.ConsiderationAllocation.Parts.total`](../../Canteen/ITA/S68/ConsiderationAllocation.lean#L38), [`Canteen.ITA.ConsiderationAllocation.allocate`](../../Canteen/ITA/S68/ConsiderationAllocation.lean#L40), [`Canteen.ITA.ConsiderationAllocation.vendorProceeds`](../../Canteen/ITA/S68/ConsiderationAllocation.lean#L50), [`Canteen.ITA.ConsiderationAllocation.purchaserCost`](../../Canteen/ITA/S68/ConsiderationAllocation.lean#L55), [`Canteen.ITA.ConsiderationAllocation.buildingShift`](../../Canteen/ITA/S68/ConsiderationAllocation.lean#L59), [`Canteen.ITA.ConsiderationAllocation.allocate_total`](../../Canteen/ITA/S68/ConsiderationAllocation.lean#L87), [`Canteen.ITA.ConsiderationAllocation.symmetric`](../../Canteen/ITA/S68/ConsiderationAllocation.lean#L96), [`Canteen.ITA.ConsiderationAllocation.contract_irrelevant`](../../Canteen/ITA/S68/ConsiderationAllocation.lean#L99), [`Canteen.ITA.ConsiderationAllocation.explain`](../../Canteen/ITA/S68/ConsiderationAllocation.lean#L104)
 
 ### R70. A corporation's year, to taxable income and tax
 

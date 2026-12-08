@@ -464,6 +464,7 @@ import Canteen.ITA.S18.PrepaidResearch
 import Canteen.ITA.S7.OptionDispositions
 import Canteen.ITA.S82.DividendAdjustments
 import Canteen.ITA.S216.CorporateRentalElection
+import Canteen.ITA.S68.ConsiderationAllocation
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6796,6 +6797,17 @@ def blueprint : Blueprint where
             ``CorporateRentalElection.partI_quarter, ``CorporateRentalElection.no_net_income,
             ``CorporateRentalElection.branch_le],
           uses := ["R44", "R83", "R178", "R464"] },
+        { id := "R466", kind := .law, title := "Allocating a lump sum among property, services and a restrictive covenant", citation := "ITA 68"
+          statement := "Where an amount is in part consideration for property, services or a restrictive covenant, the part " ++
+            "reasonably regarded as for each is, whatever the contract says, the vendor's proceeds or receipts and " ++
+            "the purchaser's cost or payment; a lump sum is split in proportion to fair market value and the parts " ++
+            "add up to the price."
+          lean := [``ConsiderationAllocation.Parts, ``ConsiderationAllocation.Parts.total,
+            ``ConsiderationAllocation.allocate, ``ConsiderationAllocation.vendorProceeds,
+            ``ConsiderationAllocation.purchaserCost, ``ConsiderationAllocation.buildingShift,
+            ``ConsiderationAllocation.allocate_total, ``ConsiderationAllocation.symmetric,
+            ``ConsiderationAllocation.contract_irrelevant, ``ConsiderationAllocation.explain],
+          uses := ["R96", "R150", "R465"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

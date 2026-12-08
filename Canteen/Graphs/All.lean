@@ -451,6 +451,7 @@ import Canteen.ITA.S18.PrepaidResearch
 import Canteen.ITA.S7.OptionDispositions
 import Canteen.ITA.S82.DividendAdjustments
 import Canteen.ITA.S216.CorporateRentalElection
+import Canteen.ITA.S68.ConsiderationAllocation
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1017,6 +1018,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S7.OptionDispositions, "7(1)(b)-(e) option dispositions"),
    (`Canteen.ITA.S82.DividendAdjustments, "82(1)(e), 185.1(4) dividend adjustments"),
    (`Canteen.ITA.S216.CorporateRentalElection, "216(1) corporate rental election"),
+   (`Canteen.ITA.S68.ConsiderationAllocation, "68 allocation of consideration"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
