@@ -40,8 +40,10 @@ import Canteen.ITA.S38.CapitalGains
 Whether each property is eligible for the bump (a capital property held since the parent last
 acquired control, not ineligible under (c)(iii) to (vi)) is a fact, as are the amounts the parent
 designates; designations are capped by (d)(ii) for each property and then by (d)(iii) in the order
-given. The prescribed amount C is nil. Not encoded: resource properties and partnership interests
-((a)(i), (a.2), (c)(i), (d)(ii.1)), section 80, (a.1), (a.3), (e) (the partnership rule); (e.1) to (f) are in `WindingUpContinuity`; (d.1) to (d.3) are in `ControlTime`. Ineligible property ((c)(iii) to (vi), (c.2) to (c.9)) is decided in `BumpDenial`.
+given. The prescribed amount C is nil. Resource properties, partnership
+interests, financial institutions' debts, the section 80 reduction and the partnership bump ((a)(i), (a.1) to (a.3),
+(c)(i), (d)(ii.1), (e)) are in `WindUpPartnerships`; (e.1) to (f) are in `WindingUpContinuity`; (d.1) to (d.3) are in
+`ControlTime`. Ineligible property ((c)(iii) to (vi), (c.2) to (c.9)) is decided in `BumpDenial`.
 -/
 
 namespace Canteen.ITA.WindingUp

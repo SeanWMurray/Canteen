@@ -27,7 +27,7 @@ forgiven or paid, C 61.3 deductions and certain exempt or non-resident inclusion
 **(11)** Foreign exchange gains and losses on the settlement are left to the general rules.
 
 The facts (holdings, percentages, cost amounts, elections, the limitation period) are given; each deemed settlement
-gives the payment section 80 starts from (`DebtForgiveness`). (5.1) is not encoded.
+gives the payment section 80 starts from (`DebtForgiveness`). (5.1) is in `ForgivenessRemnants`.
 -/
 
 namespace Canteen.ITA.DeemedSettlements

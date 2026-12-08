@@ -16,7 +16,7 @@ substantially all of the individual's income is taxable income earned in Canada.
 For an individual. The net income (rent less expenses and capital cost allowance) is given, and is all
 not earned in a province, so the 120(1) proportion is 1. The federal rates are the year's (`YearAmounts`).
 Credits other than those 118.94 removes (such as 118.1 donations) are not encoded. A corporation's 216
-election, which also brings in branch tax (219), is not encoded; neither are 216(4) and (5).
+election, which also brings in branch tax (219), is not encoded; 216(4) to (6) are in `PartXIIIRemittance`.
 -/
 
 namespace Canteen.ITA.RentalElection
