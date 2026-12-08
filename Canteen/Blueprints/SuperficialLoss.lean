@@ -458,6 +458,7 @@ import Canteen.ITA.S127.RefundAssociation
 import Canteen.ITA.S88.WindUpPartnerships
 import Canteen.ITA.S212.RoyaltyWithholding
 import Canteen.ITA.S20.WarrantyReserves
+import Canteen.ITA.S125.BusinessLimitAllocation
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6724,6 +6725,16 @@ def blueprint : Blueprint where
             ``WarrantyReserves.reserve_le_premium, ``WarrantyReserves.no_warranty_reserve,
             ``WarrantyReserves.food_le, ``WarrantyReserves.explain],
           uses := ["R78", "R167", "R249", "R458"] },
+        { id := "R460", kind := .law, title := "The business limit of associated corporations: the Minister's allocation, and two years ending in one calendar year", citation := "ITA 125(4), (5)(a)"
+          statement := "If associated CCPCs do not file the business limit agreement within 30 days of the Minister's notice, " ++
+            "the Minister allocates among them the least of their stand-alone business limits; and a CCPC with two or " ++
+            "more years ending in a calendar year, associated in them, is limited in each later one to its limit for " ++
+            "the first."
+          lean := [``BusinessLimitAllocation.allocationTotal, ``BusinessLimitAllocation.ministerAllocates,
+            ``BusinessLimitAllocation.validAllocation, ``BusinessLimitAllocation.laterYearLimit,
+            ``BusinessLimitAllocation.total_le_head, ``BusinessLimitAllocation.later_le,
+            ``BusinessLimitAllocation.explain],
+          uses := ["R72", "R73", "R459"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

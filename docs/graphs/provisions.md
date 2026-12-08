@@ -473,8 +473,9 @@ flowchart BT
   v464["88(1)(d)(ii.1) partnership bump"]:::prov
   v465["212(1)(d) royalty withholding"]:::prov
   v466["20(1)(m.1), (6), (7) warranty reserves"]:::prov
-  v467["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v468["50(2) bad personal-use debts"]:::prov
+  v467["125(4), (5)(a) business limit allocation"]:::prov
+  v468["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v469["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -630,13 +631,13 @@ flowchart BT
   v385 --> v416
   v385 --> v417
   v385 --> v424
-  v19 --> v467
-  v20 --> v467
-  v32 --> v467
-  v80 --> v467
-  v71 --> v467
-  v81 --> v467
-  v73 --> v467
-  v35 --> v467
+  v19 --> v468
+  v20 --> v468
+  v32 --> v468
+  v80 --> v468
+  v71 --> v468
+  v81 --> v468
+  v73 --> v468
+  v35 --> v468
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
