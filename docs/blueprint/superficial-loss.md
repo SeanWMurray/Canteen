@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 509 statements:** 490 proven, 16 encoded, 3 not formalized.
+**Status of the 510 statements:** 491 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -509,16 +509,17 @@ graph TD
   n496["R467 · The income shortfall adjustment for a designated stub period accrual"]:::proven
   n497["R468 · Jointly owned or leased passenger vehicles, and fines and penalties"]:::proven
   n498["R469 · Restricted farm losses on farmland a partnership disposes of"]:::proven
-  n499["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n500["R87 · The student loan interest credit"]:::proven
-  n501["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n502["R35 · An individual's year, to taxable income and tax"]:::proven
-  n503["R48 · The minimum tax"]:::proven
-  n504["R11 · The principal residence exemption"]:::proven
-  n505["R2 · Cost of the substituted property"]:::proven
-  n506["N1 · Inputs decided by other provisions"]:::notFormalized
-  n507["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n508["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n499["R470 · Acquisitions of control deemed and denied: amalgamations, share exchanges, conversions, new holding corporations, trusts and rights"]:::proven
+  n500["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n501["R87 · The student loan interest credit"]:::proven
+  n502["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n503["R35 · An individual's year, to taxable income and tax"]:::proven
+  n504["R48 · The minimum tax"]:::proven
+  n505["R11 · The principal residence exemption"]:::proven
+  n506["R2 · Cost of the substituted property"]:::proven
+  n507["N1 · Inputs decided by other provisions"]:::notFormalized
+  n508["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n509["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1391,59 +1392,63 @@ graph TD
   n496 --> n497
   n174 --> n498
   n497 --> n498
-  n44 --> n499
-  n45 --> n499
-  n57 --> n499
-  n60 --> n499
-  n77 --> n499
-  n78 --> n499
-  n80 --> n499
-  n101 --> n499
-  n102 --> n499
-  n103 --> n499
-  n44 --> n502
-  n45 --> n502
-  n53 --> n502
-  n55 --> n502
-  n56 --> n502
-  n58 --> n502
-  n73 --> n502
-  n74 --> n502
-  n75 --> n502
-  n76 --> n502
-  n81 --> n502
-  n82 --> n502
-  n83 --> n502
-  n84 --> n502
-  n85 --> n502
-  n87 --> n502
-  n88 --> n502
-  n89 --> n502
-  n90 --> n502
-  n91 --> n502
-  n92 --> n502
-  n93 --> n502
-  n94 --> n502
-  n97 --> n502
-  n100 --> n502
-  n500 --> n502
-  n501 --> n502
+  n54 --> n499
+  n444 --> n499
+  n466 --> n499
+  n498 --> n499
+  n44 --> n500
+  n45 --> n500
+  n57 --> n500
+  n60 --> n500
+  n77 --> n500
+  n78 --> n500
+  n80 --> n500
+  n101 --> n500
+  n102 --> n500
+  n103 --> n500
+  n44 --> n503
+  n45 --> n503
+  n53 --> n503
+  n55 --> n503
+  n56 --> n503
+  n58 --> n503
+  n73 --> n503
+  n74 --> n503
+  n75 --> n503
+  n76 --> n503
+  n81 --> n503
+  n82 --> n503
+  n83 --> n503
+  n84 --> n503
+  n85 --> n503
+  n87 --> n503
+  n88 --> n503
+  n89 --> n503
+  n90 --> n503
+  n91 --> n503
+  n92 --> n503
+  n93 --> n503
+  n94 --> n503
+  n97 --> n503
+  n100 --> n503
+  n501 --> n503
   n502 --> n503
-  n44 --> n504
-  n50 --> n504
-  n11 --> n505
-  n1 --> n506
-  n5 --> n506
-  n6 --> n506
-  n8 --> n506
-  n37 --> n506
-  n505 --> n506
-  n38 --> n506
-  n30 --> n507
-  n32 --> n508
-  n34 --> n508
-  n39 --> n508
-  n42 --> n508
+  n503 --> n504
+  n44 --> n505
+  n50 --> n505
+  n11 --> n506
+  n1 --> n507
+  n5 --> n507
+  n6 --> n507
+  n8 --> n507
+  n37 --> n507
+  n506 --> n507
+  n38 --> n507
+  n30 --> n508
+  n32 --> n509
+  n34 --> n509
+  n39 --> n509
+  n42 --> n509
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1959,16 +1964,17 @@ graph TD
   n496["R467"]:::proven
   n497["R468"]:::proven
   n498["R469"]:::proven
-  n499["R70"]:::proven
-  n500["R87"]:::proven
-  n501["R94"]:::proven
-  n502["R35"]:::proven
-  n503["R48"]:::proven
-  n504["R11"]:::proven
-  n505["R2"]:::proven
-  n506["N1"]:::notFormalized
-  n507["N2"]:::notFormalized
-  n508["N4"]:::notFormalized
+  n499["R470"]:::proven
+  n500["R70"]:::proven
+  n501["R87"]:::proven
+  n502["R94"]:::proven
+  n503["R35"]:::proven
+  n504["R48"]:::proven
+  n505["R11"]:::proven
+  n506["R2"]:::proven
+  n507["N1"]:::notFormalized
+  n508["N2"]:::notFormalized
+  n509["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2928,68 +2934,72 @@ graph TD
   n496 -.-> n497
   n174 -.-> n498
   n497 -.-> n498
-  n44 --> n499
-  n57 --> n499
-  n45 --> n499
-  n101 --> n499
-  n102 --> n499
-  n103 --> n499
-  n78 --> n499
-  n77 --> n499
-  n80 --> n499
-  n60 -.-> n499
-  n93 --> n502
-  n55 --> n502
-  n94 --> n502
-  n81 --> n502
-  n91 --> n502
-  n84 --> n502
-  n58 --> n502
-  n87 --> n502
-  n97 --> n502
-  n501 --> n502
-  n44 --> n502
-  n73 --> n502
-  n56 --> n502
-  n100 --> n502
-  n92 --> n502
-  n85 --> n502
-  n53 --> n502
-  n45 --> n502
-  n89 --> n502
-  n90 --> n502
-  n500 --> n502
-  n82 --> n502
-  n74 --> n502
-  n83 --> n502
-  n76 --> n502
-  n75 --> n502
-  n88 -.-> n502
+  n54 -.-> n499
+  n444 -.-> n499
+  n466 -.-> n499
+  n498 -.-> n499
+  n44 --> n500
+  n57 --> n500
+  n45 --> n500
+  n101 --> n500
+  n102 --> n500
+  n103 --> n500
+  n78 --> n500
+  n77 --> n500
+  n80 --> n500
+  n60 -.-> n500
+  n93 --> n503
   n55 --> n503
-  n502 --> n503
+  n94 --> n503
   n81 --> n503
   n91 --> n503
   n84 --> n503
   n58 --> n503
   n87 --> n503
+  n97 --> n503
+  n502 --> n503
+  n44 --> n503
   n73 --> n503
-  n45 --> n503
+  n56 --> n503
   n100 --> n503
-  n44 -.-> n504
-  n50 -.-> n504
-  n11 -.-> n505
-  n1 -.-> n506
-  n5 -.-> n506
-  n6 -.-> n506
-  n8 -.-> n506
-  n37 -.-> n506
-  n505 -.-> n506
-  n38 -.-> n506
-  n30 -.-> n507
-  n32 -.-> n508
-  n34 -.-> n508
-  n39 -.-> n508
-  n42 -.-> n508
+  n92 --> n503
+  n85 --> n503
+  n53 --> n503
+  n45 --> n503
+  n89 --> n503
+  n90 --> n503
+  n501 --> n503
+  n82 --> n503
+  n74 --> n503
+  n83 --> n503
+  n76 --> n503
+  n75 --> n503
+  n88 -.-> n503
+  n55 --> n504
+  n503 --> n504
+  n81 --> n504
+  n91 --> n504
+  n84 --> n504
+  n58 --> n504
+  n87 --> n504
+  n73 --> n504
+  n45 --> n504
+  n100 --> n504
+  n44 -.-> n505
+  n50 -.-> n505
+  n11 -.-> n506
+  n1 -.-> n507
+  n5 -.-> n507
+  n6 -.-> n507
+  n8 -.-> n507
+  n37 -.-> n507
+  n506 -.-> n507
+  n38 -.-> n507
+  n30 -.-> n508
+  n32 -.-> n509
+  n34 -.-> n509
+  n39 -.-> n509
+  n42 -.-> n509
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -7000,6 +7010,14 @@ A joint owner or lessee of a passenger vehicle has the capital cost, interest an
 A member of a partnership that disposes of farmland deducts half of its restricted farm losses, not yet deducted, to the extent they came from the land's property taxes and interest, up to twice its taxable capital gain on the land, so never more than the gain.
 
 **Lean:** [`Canteen.ITA.PartnershipFarmland.Year`](../../Canteen/ITA/S101/PartnershipFarmland.lean#L27), [`Canteen.ITA.PartnershipFarmland.Year.eligible`](../../Canteen/ITA/S101/PartnershipFarmland.lean#L39), [`Canteen.ITA.PartnershipFarmland.capped`](../../Canteen/ITA/S101/PartnershipFarmland.lean#L45), [`Canteen.ITA.PartnershipFarmland.counted`](../../Canteen/ITA/S101/PartnershipFarmland.lean#L50), [`Canteen.ITA.PartnershipFarmland.deduction`](../../Canteen/ITA/S101/PartnershipFarmland.lean#L54), [`Canteen.ITA.PartnershipFarmland.explain`](../../Canteen/ITA/S101/PartnershipFarmland.lean#L57), [`Canteen.ITA.PartnershipFarmland.capped_le`](../../Canteen/ITA/S101/PartnershipFarmland.lean#L67), [`Canteen.ITA.PartnershipFarmland.deduction_le`](../../Canteen/ITA/S101/PartnershipFarmland.lean#L78), [`Canteen.ITA.PartnershipFarmland.deducted_nil`](../../Canteen/ITA/S101/PartnershipFarmland.lean#L84)
+
+### R470. Acquisitions of control deemed and denied: amalgamations, share exchanges, conversions, new holding corporations, trusts and rights
+
+**Status:** proven · **Citation:** ITA 256(7)(a)(i)(E), (a)(ii)(B), (b) to (j), 256(8) · **Uses:** R20, R415, R437, R469
+
+Control of a predecessor is deemed acquired on an amalgamation by new controllers, and of each predecessor unless related, its shareholders would control the new corporation, or it is a merger of two; a share-for-share exchange, SIFT, partnership or trust conversion by two or more persons is an acquisition of control of the acquirer unless related, an affiliated majority holder exists, or one person would not control it; inserting a holding corporation under the same control, or a widely held one holding at least 95% of its value in the shares, is not; trusts' loss restriction events are, and changes of trustee are not; and a right acquired to avoid the loss rules is treated as exercised.
+
+**Lean:** [`Canteen.ITA.ControlAcquisition.butterflyException`](../../Canteen/ITA/S256/ControlAcquisition.lean#L60), [`Canteen.ITA.ControlAcquisition.estateRedemptionException`](../../Canteen/ITA/S256/ControlAcquisition.lean#L63), [`Canteen.ITA.ControlAcquisition.Predecessor`](../../Canteen/ITA/S256/ControlAcquisition.lean#L70), [`Canteen.ITA.ControlAcquisition.Predecessor.iiiRaw`](../../Canteen/ITA/S256/ControlAcquisition.lean#L83), [`Canteen.ITA.ControlAcquisition.mergerOfEquals`](../../Canteen/ITA/S256/ControlAcquisition.lean#L86), [`Canteen.ITA.ControlAcquisition.amalgamation`](../../Canteen/ITA/S256/ControlAcquisition.lean#L90), [`Canteen.ITA.ControlAcquisition.shareExchange`](../../Canteen/ITA/S256/ControlAcquisition.lean#L96), [`Canteen.ITA.ControlAcquisition.Conversion`](../../Canteen/ITA/S256/ControlAcquisition.lean#L100), [`Canteen.ITA.ControlAcquisition.Conversion.small`](../../Canteen/ITA/S256/ControlAcquisition.lean#L115), [`Canteen.ITA.ControlAcquisition.conversion`](../../Canteen/ITA/S256/ControlAcquisition.lean#L118), [`Canteen.ITA.ControlAcquisition.holdingInsertion`](../../Canteen/ITA/S256/ControlAcquisition.lean#L124), [`Canteen.ITA.ControlAcquisition.PublicInsertion`](../../Canteen/ITA/S256/ControlAcquisition.lean#L128), [`Canteen.ITA.ControlAcquisition.PublicInsertion.protected`](../../Canteen/ITA/S256/ControlAcquisition.lean#L138), [`Canteen.ITA.ControlAcquisition.trustOfTrust`](../../Canteen/ITA/S256/ControlAcquisition.lean#L144), [`Canteen.ITA.ControlAcquisition.siftWindUp`](../../Canteen/ITA/S256/ControlAcquisition.lean#L148), [`Canteen.ITA.ControlAcquisition.trustEvent`](../../Canteen/ITA/S256/ControlAcquisition.lean#L155), [`Canteen.ITA.ControlAcquisition.trusteeChange`](../../Canteen/ITA/S256/ControlAcquisition.lean#L158), [`Canteen.ITA.ControlAcquisition.controlAcquired`](../../Canteen/ITA/S256/ControlAcquisition.lean#L164), [`Canteen.ITA.ControlAcquisition.explain`](../../Canteen/ITA/S256/ControlAcquisition.lean#L168), [`Canteen.ITA.ControlAcquisition.merger_of_two`](../../Canteen/ITA/S256/ControlAcquisition.lean#L176), [`Canteen.ITA.ControlAcquisition.related_exchange`](../../Canteen/ITA/S256/ControlAcquisition.lean#L183), [`Canteen.ITA.ControlAcquisition.rights_only_add`](../../Canteen/ITA/S256/ControlAcquisition.lean#L186), [`Canteen.ITA.ControlAcquisition.public_needs_value`](../../Canteen/ITA/S256/ControlAcquisition.lean#L190)
 
 ### R70. A corporation's year, to taxable income and tax
 

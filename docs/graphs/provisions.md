@@ -483,8 +483,9 @@ flowchart BT
   v474["34.3 income shortfall adjustment"]:::prov
   v475["67.4, 67.6 joint vehicles and fines"]:::prov
   v476["101 partnership farmland"]:::prov
-  v477["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v478["50(2) bad personal-use debts"]:::prov
+  v477["256(7), (8) acquisition of control"]:::prov
+  v478["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v479["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -643,13 +644,13 @@ flowchart BT
   v70 --> v472
   v185 --> v472
   v104 --> v475
-  v19 --> v477
-  v20 --> v477
-  v32 --> v477
-  v80 --> v477
-  v71 --> v477
-  v81 --> v477
-  v73 --> v477
-  v35 --> v477
+  v19 --> v478
+  v20 --> v478
+  v32 --> v478
+  v80 --> v478
+  v71 --> v478
+  v81 --> v478
+  v73 --> v478
+  v35 --> v478
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

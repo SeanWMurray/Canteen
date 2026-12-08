@@ -468,6 +468,7 @@ import Canteen.ITA.S68.ConsiderationAllocation
 import Canteen.ITA.S34_2.StubShortfall
 import Canteen.ITA.S67.JointVehiclesAndFines
 import Canteen.ITA.S101.PartnershipFarmland
+import Canteen.ITA.S256.ControlAcquisition
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6842,6 +6843,27 @@ def blueprint : Blueprint where
             ``PartnershipFarmland.explain, ``PartnershipFarmland.capped_le,
             ``PartnershipFarmland.deduction_le, ``PartnershipFarmland.deducted_nil],
           uses := ["R145", "R468"] },
+        { id := "R470", kind := .law, title := "Acquisitions of control deemed and denied: amalgamations, share exchanges, conversions, new holding corporations, trusts and rights", citation := "ITA 256(7)(a)(i)(E), (a)(ii)(B), (b) to (j), 256(8)"
+          statement := "Control of a predecessor is deemed acquired on an amalgamation by new controllers, and of each " ++
+            "predecessor unless related, its shareholders would control the new corporation, or it is a merger of " ++
+            "two; a share-for-share exchange, SIFT, partnership or trust conversion by two or more persons is an " ++
+            "acquisition of control of the acquirer unless related, an affiliated majority holder exists, or one " ++
+            "person would not control it; inserting a holding corporation under the same control, or a widely held " ++
+            "one holding at least 95% of its value in the shares, is not; trusts' loss restriction events are, and " ++
+            "changes of trustee are not; and a right acquired to avoid the loss rules is treated as exercised."
+          lean := [``ControlAcquisition.butterflyException, ``ControlAcquisition.estateRedemptionException,
+            ``ControlAcquisition.Predecessor, ``ControlAcquisition.Predecessor.iiiRaw,
+            ``ControlAcquisition.mergerOfEquals, ``ControlAcquisition.amalgamation,
+            ``ControlAcquisition.shareExchange, ``ControlAcquisition.Conversion,
+            ``ControlAcquisition.Conversion.small, ``ControlAcquisition.conversion,
+            ``ControlAcquisition.holdingInsertion, ``ControlAcquisition.PublicInsertion,
+            ``ControlAcquisition.PublicInsertion.protected, ``ControlAcquisition.trustOfTrust,
+            ``ControlAcquisition.siftWindUp, ``ControlAcquisition.trustEvent,
+            ``ControlAcquisition.trusteeChange, ``ControlAcquisition.controlAcquired,
+            ``ControlAcquisition.explain, ``ControlAcquisition.merger_of_two,
+            ``ControlAcquisition.related_exchange, ``ControlAcquisition.rights_only_add,
+            ``ControlAcquisition.public_needs_value],
+          uses := ["R20", "R415", "R437", "R469"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
