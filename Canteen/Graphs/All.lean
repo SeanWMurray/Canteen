@@ -430,6 +430,7 @@ import Canteen.ITA.S110_6.FlowThroughGains2025
 import Canteen.ITA.S212.BackToBackLinks
 import Canteen.ITA.S218.ParentLendingSubsidiary
 import Canteen.ITA.S212.StrippingConduits
+import Canteen.ITA.S80.ForgivenessRemnants
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -975,6 +976,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S212.BackToBackLinks, "212(3.8)-(3.94) back-to-back links"),
    (`Canteen.ITA.S218.ParentLendingSubsidiary, "218 parent lending subsidiary"),
    (`Canteen.ITA.S212.StrippingConduits, "212.1 conduits, 214(18)"),
+   (`Canteen.ITA.S80.ForgivenessRemnants, "80 forgiveness remnants"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

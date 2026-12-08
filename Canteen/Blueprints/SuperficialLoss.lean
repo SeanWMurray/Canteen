@@ -443,6 +443,7 @@ import Canteen.ITA.S110_6.FlowThroughGains2025
 import Canteen.ITA.S212.BackToBackLinks
 import Canteen.ITA.S218.ParentLendingSubsidiary
 import Canteen.ITA.S212.StrippingConduits
+import Canteen.ITA.S80.ForgivenessRemnants
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6504,6 +6505,20 @@ def blueprint : Blueprint where
             ``StrippingConduits.discretionary_whole, ``StrippingConduits.hybrid_adds,
             ``StrippingConduits.explain],
           uses := ["R82", "R115", "R186", "R443"] },
+        { id := "R445", kind := .law, title := "Debt forgiveness: the residual balance and directed persons' attributes, partnership members' deduction, the Minister's designations, partnership capital property, SIFT subsidiary trust debts, and assessing transfers", citation := "ITA 80(14), (14.1), (15), (16), (18), 80.01(5.1), 80.04(12) to (14)"
+          statement := "The residual balance is the directed persons' gross tax attributes (what their losses and pools would " ++
+            "absorb of the year's forgiven amounts) less what has been used; a partnership member may deduct up to " ++
+            "its 80(13) share, taking that as its own forgiven amount; the Minister designates to the maximum for a " ++
+            "debtor claiming 61.2 or 61.3; a partnership's ACB grind is capped at the property's accrued loss; a SIFT " ++
+            "wind-up entity's debt from its subsidiary trust is, on election, settled at its cost with unpaid " ++
+            "interest; and 80.04 transfers can be assessed at any time."
+          lean := [``ForgivenessRemnants.grossTaxAttributes, ``ForgivenessRemnants.residualBalance,
+            ``ForgivenessRemnants.memberDeduction, ``ForgivenessRemnants.partnershipCapitalDesignation,
+            ``ForgivenessRemnants.designations, ``ForgivenessRemnants.siftDebtPayment,
+            ``ForgivenessRemnants.memberAssessable, ``ForgivenessRemnants.gross_le,
+            ``ForgivenessRemnants.member_le, ``ForgivenessRemnants.capital_le,
+            ``ForgivenessRemnants.minister_max, ``ForgivenessRemnants.explain],
+          uses := ["R137", "R138", "R139", "R140", "R437", "R444"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
