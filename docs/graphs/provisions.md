@@ -493,8 +493,9 @@ flowchart BT
   v484["Class 10.1 disposals"]:::prov
   v485["13(7)(e)(iii), (f); 20(16.1)"]:::prov
   v486["191.3 agreements"]:::prov
-  v487["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v488["50(2) bad personal-use debts"]:::prov
+  v487["66(11.4) timing"]:::prov
+  v488["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v489["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -662,13 +663,13 @@ flowchart BT
   v128 --> v485
   v116 --> v485
   v289 --> v486
-  v19 --> v487
-  v20 --> v487
-  v32 --> v487
-  v80 --> v487
-  v71 --> v487
-  v81 --> v487
-  v73 --> v487
-  v35 --> v487
+  v19 --> v488
+  v20 --> v488
+  v32 --> v488
+  v80 --> v488
+  v71 --> v488
+  v81 --> v488
+  v73 --> v488
+  v35 --> v488
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

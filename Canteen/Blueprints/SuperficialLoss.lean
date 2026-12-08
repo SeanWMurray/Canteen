@@ -478,6 +478,7 @@ import Canteen.ITA.S13.ReacceleratedIncentive
 import Canteen.ITA.S13.VehicleDisposition
 import Canteen.ITA.S13.CostStepAndTerminalLoss
 import Canteen.ITA.S191.LiabilityTransfer
+import Canteen.ITA.S66.ResourceControlTiming
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6989,6 +6990,18 @@ def blueprint : Blueprint where
             ``LiabilityTransfer.transferred_le, ``LiabilityTransfer.purpose_nil,
             ``LiabilityTransfer.owing_le],
           uses := ["R282", "R156", "R478"] },
+        { id := "R480", kind := .law, title := "Resource property bought shortly before a loss restriction event", citation := "ITA 66(11.4), (11.5)"
+          statement := "Canadian or foreign resource property that a taxpayer (other than a principal-business corporation), or " ++
+            "its majority-interest partnership or trust, bought in the 12 months before a loss restriction event from " ++
+            "outside its affiliated group is deemed, for the resource deductions, not acquired until the event, or, " ++
+            "if sold before it, acquired just before the sale."
+          lean := [``ResourceControlTiming.Property, ``ResourceControlTiming.Facts,
+            ``ResourceControlTiming.periodStart, ``ResourceControlTiming.inPeriod,
+            ``ResourceControlTiming.caught, ``ResourceControlTiming.Timing, ``ResourceControlTiming.timing,
+            ``ResourceControlTiming.deferredCost, ``ResourceControlTiming.preEventCost,
+            ``ResourceControlTiming.explain, ``ResourceControlTiming.principal_business_exempt,
+            ``ResourceControlTiming.affiliate_exempt],
+          uses := ["R208", "R169", "R20", "R479"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

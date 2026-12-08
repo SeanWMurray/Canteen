@@ -507,6 +507,7 @@ import Canteen.ITA.S13.ReacceleratedIncentive
 import Canteen.ITA.S13.VehicleDisposition
 import Canteen.ITA.S13.CostStepAndTerminalLoss
 import Canteen.ITA.S191.LiabilityTransfer
+import Canteen.ITA.S66.ResourceControlTiming
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1059,3 +1060,4 @@ import Canteen.Tests.ReacceleratedIncentive
 import Canteen.Tests.VehicleDisposition
 import Canteen.Tests.CostStepAndTerminalLoss
 import Canteen.Tests.LiabilityTransfer
+import Canteen.Tests.ResourceControlTiming

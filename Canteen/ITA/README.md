@@ -476,6 +476,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S13/VehicleDisposition.lean`: 13(2), 13(7)(h), (i)(ii), 20(4), 20(16.1)(a), 85(1)(e.4), ITR 1100(2.5): passenger vehicles over the limit on disposal and transfer
 - `S13/CostStepAndTerminalLoss.lean`: 13(7)(e)(iii), 13(7)(f), 20(16), (16.1): the transferor's cost kept, the control bump, and terminal losses denied
 - `S191/LiabilityTransfer.lean`: 191.3(1)(a), (b), (1.1), (2), (4), (6): transferring Part VI.1 tax to a related corporation
+- `S66/ResourceControlTiming.lean`: 66(11.4), (11.5): resource property bought shortly before a loss restriction event
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

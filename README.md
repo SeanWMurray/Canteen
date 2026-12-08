@@ -545,6 +545,7 @@ Canteen/
     S13/VehicleDisposition.lean   13(2), 20(16.1)(a), 85(1)(e.4), ITR 1100(2.5): vehicles over the limit on disposal
     S13/CostStepAndTerminalLoss.lean13(7)(e)(iii), (f), 20(16.1): step-downs, the control bump and terminal losses
     S191/LiabilityTransfer.lean   191.3: Part VI.1 transfer agreements
+    S66/ResourceControlTiming.lean66(11.4), (11.5): resource property before a loss restriction event
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not
