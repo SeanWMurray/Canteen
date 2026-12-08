@@ -479,6 +479,7 @@ import Canteen.ITA.S13.VehicleDisposition
 import Canteen.ITA.S13.CostStepAndTerminalLoss
 import Canteen.ITA.S191.LiabilityTransfer
 import Canteen.ITA.S66.ResourceControlTiming
+import Canteen.ITA.S66.ForeignExplorationDeduction
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -7002,6 +7003,16 @@ def blueprint : Blueprint where
             ``ResourceControlTiming.explain, ``ResourceControlTiming.principal_business_exempt,
             ``ResourceControlTiming.affiliate_exempt],
           uses := ["R208", "R169", "R20", "R479"] },
+        { id := "R481", kind := .law, title := "Foreign exploration and development expenses incurred before 2001: the 66(4) deduction", citation := "ITA 66(4)"
+          statement := "A taxpayer resident throughout the year deducts its undeducted pre-2001 foreign exploration and " ++
+            "development expenses up to the greater of 10% of them, as claimed, and its foreign production and " ++
+            "royalty income plus the net income from disposing of foreign resource property."
+          lean := [``ForeignExplorationDeduction.Disposition, ``ForeignExplorationDeduction.Facts,
+            ``ForeignExplorationDeduction.balance, ``ForeignExplorationDeduction.incomeBase,
+            ``ForeignExplorationDeduction.limit, ``ForeignExplorationDeduction.deduction,
+            ``ForeignExplorationDeduction.explain, ``ForeignExplorationDeduction.deduction_le,
+            ``ForeignExplorationDeduction.no_income_tenth],
+          uses := ["R207", "R335", "R480"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

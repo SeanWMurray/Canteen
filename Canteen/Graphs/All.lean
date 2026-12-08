@@ -466,6 +466,7 @@ import Canteen.ITA.S13.VehicleDisposition
 import Canteen.ITA.S13.CostStepAndTerminalLoss
 import Canteen.ITA.S191.LiabilityTransfer
 import Canteen.ITA.S66.ResourceControlTiming
+import Canteen.ITA.S66.ForeignExplorationDeduction
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1047,6 +1048,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S13.CostStepAndTerminalLoss, "13(7)(e)(iii), (f); 20(16.1)"),
    (`Canteen.ITA.S191.LiabilityTransfer, "191.3 agreements"),
    (`Canteen.ITA.S66.ResourceControlTiming, "66(11.4) timing"),
+   (`Canteen.ITA.S66.ForeignExplorationDeduction, "66(4) FEDE"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

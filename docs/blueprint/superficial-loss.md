@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 520 statements:** 501 proven, 16 encoded, 3 not formalized.
+**Status of the 521 statements:** 502 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -520,16 +520,17 @@ graph TD
   n507["R478 · The transferor's cost kept on a related purchase below it, the acquisition-of-control bump, and terminal losses denied"]:::proven
   n508["R479 · Transferring Part VI.1 tax to a related corporation: filing, the purpose rule, consideration and joint liability"]:::proven
   n509["R480 · Resource property bought shortly before a loss restriction event"]:::proven
-  n510["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n511["R87 · The student loan interest credit"]:::proven
-  n512["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n513["R35 · An individual's year, to taxable income and tax"]:::proven
-  n514["R48 · The minimum tax"]:::proven
-  n515["R11 · The principal residence exemption"]:::proven
-  n516["R2 · Cost of the substituted property"]:::proven
-  n517["N1 · Inputs decided by other provisions"]:::notFormalized
-  n518["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n519["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n510["R481 · Foreign exploration and development expenses incurred before 2001: the 66(4) deduction"]:::proven
+  n511["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n512["R87 · The student loan interest credit"]:::proven
+  n513["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n514["R35 · An individual's year, to taxable income and tax"]:::proven
+  n515["R48 · The minimum tax"]:::proven
+  n516["R11 · The principal residence exemption"]:::proven
+  n517["R2 · Cost of the substituted property"]:::proven
+  n518["N1 · Inputs decided by other provisions"]:::notFormalized
+  n519["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n520["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1441,59 +1442,62 @@ graph TD
   n198 --> n509
   n54 --> n509
   n508 --> n509
-  n44 --> n510
-  n45 --> n510
-  n57 --> n510
-  n60 --> n510
-  n77 --> n510
-  n78 --> n510
-  n80 --> n510
-  n101 --> n510
-  n102 --> n510
-  n103 --> n510
-  n44 --> n513
-  n45 --> n513
-  n53 --> n513
-  n55 --> n513
-  n56 --> n513
-  n58 --> n513
-  n73 --> n513
-  n74 --> n513
-  n75 --> n513
-  n76 --> n513
-  n81 --> n513
-  n82 --> n513
-  n83 --> n513
-  n84 --> n513
-  n85 --> n513
-  n87 --> n513
-  n88 --> n513
-  n89 --> n513
-  n90 --> n513
-  n91 --> n513
-  n92 --> n513
-  n93 --> n513
-  n94 --> n513
-  n97 --> n513
-  n100 --> n513
-  n511 --> n513
-  n512 --> n513
+  n236 --> n510
+  n364 --> n510
+  n509 --> n510
+  n44 --> n511
+  n45 --> n511
+  n57 --> n511
+  n60 --> n511
+  n77 --> n511
+  n78 --> n511
+  n80 --> n511
+  n101 --> n511
+  n102 --> n511
+  n103 --> n511
+  n44 --> n514
+  n45 --> n514
+  n53 --> n514
+  n55 --> n514
+  n56 --> n514
+  n58 --> n514
+  n73 --> n514
+  n74 --> n514
+  n75 --> n514
+  n76 --> n514
+  n81 --> n514
+  n82 --> n514
+  n83 --> n514
+  n84 --> n514
+  n85 --> n514
+  n87 --> n514
+  n88 --> n514
+  n89 --> n514
+  n90 --> n514
+  n91 --> n514
+  n92 --> n514
+  n93 --> n514
+  n94 --> n514
+  n97 --> n514
+  n100 --> n514
+  n512 --> n514
   n513 --> n514
-  n44 --> n515
-  n50 --> n515
-  n11 --> n516
-  n1 --> n517
-  n5 --> n517
-  n6 --> n517
-  n8 --> n517
-  n37 --> n517
-  n516 --> n517
-  n38 --> n517
-  n30 --> n518
-  n32 --> n519
-  n34 --> n519
-  n39 --> n519
-  n42 --> n519
+  n514 --> n515
+  n44 --> n516
+  n50 --> n516
+  n11 --> n517
+  n1 --> n518
+  n5 --> n518
+  n6 --> n518
+  n8 --> n518
+  n37 --> n518
+  n517 --> n518
+  n38 --> n518
+  n30 --> n519
+  n32 --> n520
+  n34 --> n520
+  n39 --> n520
+  n42 --> n520
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2020,16 +2024,17 @@ graph TD
   n507["R478"]:::proven
   n508["R479"]:::proven
   n509["R480"]:::proven
-  n510["R70"]:::proven
-  n511["R87"]:::proven
-  n512["R94"]:::proven
-  n513["R35"]:::proven
-  n514["R48"]:::proven
-  n515["R11"]:::proven
-  n516["R2"]:::proven
-  n517["N1"]:::notFormalized
-  n518["N2"]:::notFormalized
-  n519["N4"]:::notFormalized
+  n510["R481"]:::proven
+  n511["R70"]:::proven
+  n512["R87"]:::proven
+  n513["R94"]:::proven
+  n514["R35"]:::proven
+  n515["R48"]:::proven
+  n516["R11"]:::proven
+  n517["R2"]:::proven
+  n518["N1"]:::notFormalized
+  n519["N2"]:::notFormalized
+  n520["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3028,68 +3033,71 @@ graph TD
   n198 -.-> n509
   n54 -.-> n509
   n508 -.-> n509
-  n44 --> n510
-  n57 --> n510
-  n45 --> n510
-  n101 --> n510
-  n102 --> n510
-  n103 --> n510
-  n78 --> n510
-  n77 --> n510
-  n80 --> n510
-  n60 -.-> n510
-  n93 --> n513
-  n55 --> n513
-  n94 --> n513
-  n81 --> n513
-  n91 --> n513
-  n84 --> n513
-  n58 --> n513
-  n87 --> n513
-  n97 --> n513
-  n512 --> n513
-  n44 --> n513
-  n73 --> n513
-  n56 --> n513
-  n100 --> n513
-  n92 --> n513
-  n85 --> n513
-  n53 --> n513
-  n45 --> n513
-  n89 --> n513
-  n90 --> n513
-  n511 --> n513
-  n82 --> n513
-  n74 --> n513
-  n83 --> n513
-  n76 --> n513
-  n75 --> n513
-  n88 -.-> n513
+  n236 -.-> n510
+  n364 -.-> n510
+  n509 -.-> n510
+  n44 --> n511
+  n57 --> n511
+  n45 --> n511
+  n101 --> n511
+  n102 --> n511
+  n103 --> n511
+  n78 --> n511
+  n77 --> n511
+  n80 --> n511
+  n60 -.-> n511
+  n93 --> n514
   n55 --> n514
-  n513 --> n514
+  n94 --> n514
   n81 --> n514
   n91 --> n514
   n84 --> n514
   n58 --> n514
   n87 --> n514
+  n97 --> n514
+  n513 --> n514
+  n44 --> n514
   n73 --> n514
-  n45 --> n514
+  n56 --> n514
   n100 --> n514
-  n44 -.-> n515
-  n50 -.-> n515
-  n11 -.-> n516
-  n1 -.-> n517
-  n5 -.-> n517
-  n6 -.-> n517
-  n8 -.-> n517
-  n37 -.-> n517
-  n516 -.-> n517
-  n38 -.-> n517
-  n30 -.-> n518
-  n32 -.-> n519
-  n34 -.-> n519
-  n39 -.-> n519
-  n42 -.-> n519
+  n92 --> n514
+  n85 --> n514
+  n53 --> n514
+  n45 --> n514
+  n89 --> n514
+  n90 --> n514
+  n512 --> n514
+  n82 --> n514
+  n74 --> n514
+  n83 --> n514
+  n76 --> n514
+  n75 --> n514
+  n88 -.-> n514
+  n55 --> n515
+  n514 --> n515
+  n81 --> n515
+  n91 --> n515
+  n84 --> n515
+  n58 --> n515
+  n87 --> n515
+  n73 --> n515
+  n45 --> n515
+  n100 --> n515
+  n44 -.-> n516
+  n50 -.-> n516
+  n11 -.-> n517
+  n1 -.-> n518
+  n5 -.-> n518
+  n6 -.-> n518
+  n8 -.-> n518
+  n37 -.-> n518
+  n517 -.-> n518
+  n38 -.-> n518
+  n30 -.-> n519
+  n32 -.-> n520
+  n34 -.-> n520
+  n39 -.-> n520
+  n42 -.-> n520
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -7188,6 +7196,14 @@ A corporation related throughout both years may take on another's Part VI.1 tax,
 Canadian or foreign resource property that a taxpayer (other than a principal-business corporation), or its majority-interest partnership or trust, bought in the 12 months before a loss restriction event from outside its affiliated group is deemed, for the resource deductions, not acquired until the event, or, if sold before it, acquired just before the sale.
 
 **Lean:** [`Canteen.ITA.ResourceControlTiming.Property`](../../Canteen/ITA/S66/ResourceControlTiming.lean#L30), [`Canteen.ITA.ResourceControlTiming.Facts`](../../Canteen/ITA/S66/ResourceControlTiming.lean#L41), [`Canteen.ITA.ResourceControlTiming.periodStart`](../../Canteen/ITA/S66/ResourceControlTiming.lean#L49), [`Canteen.ITA.ResourceControlTiming.inPeriod`](../../Canteen/ITA/S66/ResourceControlTiming.lean#L52), [`Canteen.ITA.ResourceControlTiming.caught`](../../Canteen/ITA/S66/ResourceControlTiming.lean#L56), [`Canteen.ITA.ResourceControlTiming.Timing`](../../Canteen/ITA/S66/ResourceControlTiming.lean#L59), [`Canteen.ITA.ResourceControlTiming.timing`](../../Canteen/ITA/S66/ResourceControlTiming.lean#L68), [`Canteen.ITA.ResourceControlTiming.deferredCost`](../../Canteen/ITA/S66/ResourceControlTiming.lean#L76), [`Canteen.ITA.ResourceControlTiming.preEventCost`](../../Canteen/ITA/S66/ResourceControlTiming.lean#L79), [`Canteen.ITA.ResourceControlTiming.explain`](../../Canteen/ITA/S66/ResourceControlTiming.lean#L82), [`Canteen.ITA.ResourceControlTiming.principal_business_exempt`](../../Canteen/ITA/S66/ResourceControlTiming.lean#L92), [`Canteen.ITA.ResourceControlTiming.affiliate_exempt`](../../Canteen/ITA/S66/ResourceControlTiming.lean#L97)
+
+### R481. Foreign exploration and development expenses incurred before 2001: the 66(4) deduction
+
+**Status:** proven · **Citation:** ITA 66(4) · **Uses:** R207, R335, R480
+
+A taxpayer resident throughout the year deducts its undeducted pre-2001 foreign exploration and development expenses up to the greater of 10% of them, as claimed, and its foreign production and royalty income plus the net income from disposing of foreign resource property.
+
+**Lean:** [`Canteen.ITA.ForeignExplorationDeduction.Disposition`](../../Canteen/ITA/S66/ForeignExplorationDeduction.lean#L25), [`Canteen.ITA.ForeignExplorationDeduction.Facts`](../../Canteen/ITA/S66/ForeignExplorationDeduction.lean#L32), [`Canteen.ITA.ForeignExplorationDeduction.balance`](../../Canteen/ITA/S66/ForeignExplorationDeduction.lean#L47), [`Canteen.ITA.ForeignExplorationDeduction.incomeBase`](../../Canteen/ITA/S66/ForeignExplorationDeduction.lean#L50), [`Canteen.ITA.ForeignExplorationDeduction.limit`](../../Canteen/ITA/S66/ForeignExplorationDeduction.lean#L54), [`Canteen.ITA.ForeignExplorationDeduction.deduction`](../../Canteen/ITA/S66/ForeignExplorationDeduction.lean#L57), [`Canteen.ITA.ForeignExplorationDeduction.explain`](../../Canteen/ITA/S66/ForeignExplorationDeduction.lean#L59), [`Canteen.ITA.ForeignExplorationDeduction.deduction_le`](../../Canteen/ITA/S66/ForeignExplorationDeduction.lean#L67), [`Canteen.ITA.ForeignExplorationDeduction.no_income_tenth`](../../Canteen/ITA/S66/ForeignExplorationDeduction.lean#L72)
 
 ### R70. A corporation's year, to taxable income and tax
 
