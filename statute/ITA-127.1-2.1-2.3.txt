@@ -1,0 +1,11 @@
+Income Tax Act, subsections 127.1(2.1) to (2.3)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+127.1(2.1) The definitions in subsection 127(9) apply to this section.
+
+127.1(2.2) If a particular Canadian-controlled private corporation is associated with another corporation in circumstances where those corporations would not be associated if the Act were read without reference to paragraph 256(1.2)(a), the particular corporation has issued shares to one or more persons who have been issued shares by the other corporation and there is at least one shareholder of the particular corporation who is not a shareholder of the other corporation or one shareholder of the other corporation who is not a shareholder of the particular corporation, the particular corporation is not associated with the other corporation for the purpose of calculating that portion of the particular corporation’s refundable investment tax credit that is in respect of qualified expenditures.
+
+127.1(2.3) Subsection (2.2) applies to the particular corporation and the other corporation referred to in that subsection only if the Minister is satisfied that(a)the particular corporation and the other corporation are not otherwise associated under this Act; and(b)the existence of one or more shareholders of the particular corporation who is not a shareholder of the other corporation, or the existence of one or more shareholders of the other corporation who is not a shareholder of the particular corporation, is not for the purpose of satisfying the requirements of subsection (2.2) or 127(10.22).

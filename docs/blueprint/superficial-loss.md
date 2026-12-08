@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 495 statements:** 476 proven, 16 encoded, 3 not formalized.
+**Status of the 496 statements:** 477 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -495,16 +495,17 @@ graph TD
   n482["R453 · Crystallizing small business corporation shares when the corporation goes public"]:::proven
   n483["R454 · Farm property passing within the family: depreciable cost, NISA funds, family farm users, and a minor child's farm gains"]:::proven
   n484["R455 · Short-term rentals: 2024 compliance relief and reassessment"]:::proven
-  n485["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n486["R87 · The student loan interest credit"]:::proven
-  n487["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n488["R35 · An individual's year, to taxable income and tax"]:::proven
-  n489["R48 · The minimum tax"]:::proven
-  n490["R11 · The principal residence exemption"]:::proven
-  n491["R2 · Cost of the substituted property"]:::proven
-  n492["N1 · Inputs decided by other provisions"]:::notFormalized
-  n493["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n494["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n485["R456 · The refundable research credit for corporations associated only through rights to shares"]:::proven
+  n486["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n487["R87 · The student loan interest credit"]:::proven
+  n488["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n489["R35 · An individual's year, to taxable income and tax"]:::proven
+  n490["R48 · The minimum tax"]:::proven
+  n491["R11 · The principal residence exemption"]:::proven
+  n492["R2 · Cost of the substituted property"]:::proven
+  n493["N1 · Inputs decided by other provisions"]:::notFormalized
+  n494["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n495["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1325,59 +1326,63 @@ graph TD
   n482 --> n483
   n381 --> n484
   n483 --> n484
-  n44 --> n485
-  n45 --> n485
-  n57 --> n485
-  n60 --> n485
-  n77 --> n485
-  n78 --> n485
-  n80 --> n485
-  n101 --> n485
-  n102 --> n485
-  n103 --> n485
-  n44 --> n488
-  n45 --> n488
-  n53 --> n488
-  n55 --> n488
-  n56 --> n488
-  n58 --> n488
-  n73 --> n488
-  n74 --> n488
-  n75 --> n488
-  n76 --> n488
-  n81 --> n488
-  n82 --> n488
-  n83 --> n488
-  n84 --> n488
-  n85 --> n488
-  n87 --> n488
-  n88 --> n488
-  n89 --> n488
-  n90 --> n488
-  n91 --> n488
-  n92 --> n488
-  n93 --> n488
-  n94 --> n488
-  n97 --> n488
-  n100 --> n488
-  n486 --> n488
-  n487 --> n488
+  n104 --> n485
+  n195 --> n485
+  n340 --> n485
+  n484 --> n485
+  n44 --> n486
+  n45 --> n486
+  n57 --> n486
+  n60 --> n486
+  n77 --> n486
+  n78 --> n486
+  n80 --> n486
+  n101 --> n486
+  n102 --> n486
+  n103 --> n486
+  n44 --> n489
+  n45 --> n489
+  n53 --> n489
+  n55 --> n489
+  n56 --> n489
+  n58 --> n489
+  n73 --> n489
+  n74 --> n489
+  n75 --> n489
+  n76 --> n489
+  n81 --> n489
+  n82 --> n489
+  n83 --> n489
+  n84 --> n489
+  n85 --> n489
+  n87 --> n489
+  n88 --> n489
+  n89 --> n489
+  n90 --> n489
+  n91 --> n489
+  n92 --> n489
+  n93 --> n489
+  n94 --> n489
+  n97 --> n489
+  n100 --> n489
+  n487 --> n489
   n488 --> n489
-  n44 --> n490
-  n50 --> n490
-  n11 --> n491
-  n1 --> n492
-  n5 --> n492
-  n6 --> n492
-  n8 --> n492
-  n37 --> n492
-  n491 --> n492
-  n38 --> n492
-  n30 --> n493
-  n32 --> n494
-  n34 --> n494
-  n39 --> n494
-  n42 --> n494
+  n489 --> n490
+  n44 --> n491
+  n50 --> n491
+  n11 --> n492
+  n1 --> n493
+  n5 --> n493
+  n6 --> n493
+  n8 --> n493
+  n37 --> n493
+  n492 --> n493
+  n38 --> n493
+  n30 --> n494
+  n32 --> n495
+  n34 --> n495
+  n39 --> n495
+  n42 --> n495
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1879,16 +1884,17 @@ graph TD
   n482["R453"]:::proven
   n483["R454"]:::proven
   n484["R455"]:::proven
-  n485["R70"]:::proven
-  n486["R87"]:::proven
-  n487["R94"]:::proven
-  n488["R35"]:::proven
-  n489["R48"]:::proven
-  n490["R11"]:::proven
-  n491["R2"]:::proven
-  n492["N1"]:::notFormalized
-  n493["N2"]:::notFormalized
-  n494["N4"]:::notFormalized
+  n485["R456"]:::proven
+  n486["R70"]:::proven
+  n487["R87"]:::proven
+  n488["R94"]:::proven
+  n489["R35"]:::proven
+  n490["R48"]:::proven
+  n491["R11"]:::proven
+  n492["R2"]:::proven
+  n493["N1"]:::notFormalized
+  n494["N2"]:::notFormalized
+  n495["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2796,68 +2802,72 @@ graph TD
   n482 -.-> n483
   n381 -.-> n484
   n483 -.-> n484
-  n44 --> n485
-  n57 --> n485
-  n45 --> n485
-  n101 --> n485
-  n102 --> n485
-  n103 --> n485
-  n78 --> n485
-  n77 --> n485
-  n80 --> n485
-  n60 -.-> n485
-  n93 --> n488
-  n55 --> n488
-  n94 --> n488
-  n81 --> n488
-  n91 --> n488
-  n84 --> n488
-  n58 --> n488
-  n87 --> n488
-  n97 --> n488
-  n487 --> n488
-  n44 --> n488
-  n73 --> n488
-  n56 --> n488
-  n100 --> n488
-  n92 --> n488
-  n85 --> n488
-  n53 --> n488
-  n45 --> n488
-  n89 --> n488
-  n90 --> n488
-  n486 --> n488
-  n82 --> n488
-  n74 --> n488
-  n83 --> n488
-  n76 --> n488
-  n75 --> n488
-  n88 -.-> n488
+  n104 -.-> n485
+  n195 -.-> n485
+  n340 -.-> n485
+  n484 -.-> n485
+  n44 --> n486
+  n57 --> n486
+  n45 --> n486
+  n101 --> n486
+  n102 --> n486
+  n103 --> n486
+  n78 --> n486
+  n77 --> n486
+  n80 --> n486
+  n60 -.-> n486
+  n93 --> n489
   n55 --> n489
-  n488 --> n489
+  n94 --> n489
   n81 --> n489
   n91 --> n489
   n84 --> n489
   n58 --> n489
   n87 --> n489
+  n97 --> n489
+  n488 --> n489
+  n44 --> n489
   n73 --> n489
-  n45 --> n489
+  n56 --> n489
   n100 --> n489
-  n44 -.-> n490
-  n50 -.-> n490
-  n11 -.-> n491
-  n1 -.-> n492
-  n5 -.-> n492
-  n6 -.-> n492
-  n8 -.-> n492
-  n37 -.-> n492
-  n491 -.-> n492
-  n38 -.-> n492
-  n30 -.-> n493
-  n32 -.-> n494
-  n34 -.-> n494
-  n39 -.-> n494
-  n42 -.-> n494
+  n92 --> n489
+  n85 --> n489
+  n53 --> n489
+  n45 --> n489
+  n89 --> n489
+  n90 --> n489
+  n487 --> n489
+  n82 --> n489
+  n74 --> n489
+  n83 --> n489
+  n76 --> n489
+  n75 --> n489
+  n88 -.-> n489
+  n55 --> n490
+  n489 --> n490
+  n81 --> n490
+  n91 --> n490
+  n84 --> n490
+  n58 --> n490
+  n87 --> n490
+  n73 --> n490
+  n45 --> n490
+  n100 --> n490
+  n44 -.-> n491
+  n50 -.-> n491
+  n11 -.-> n492
+  n1 -.-> n493
+  n5 -.-> n493
+  n6 -.-> n493
+  n8 -.-> n493
+  n37 -.-> n493
+  n492 -.-> n493
+  n38 -.-> n493
+  n30 -.-> n494
+  n32 -.-> n495
+  n34 -.-> n495
+  n39 -.-> n495
+  n42 -.-> n495
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6756,6 +6766,14 @@ Depreciable property rolled to a spouse or child below the transferor's capital 
 A short-term rental in a province or municipality requiring registration, a licence or a permit that complies with all of them by December 31, 2024 is not non-compliant for 2024, so none of its 2024 expenses is denied; and the Minister may reassess any year to deny non-compliant amounts.
 
 **Lean:** [`Canteen.ITA.RentalRelief2024.Rental`](../../Canteen/ITA/S67_7/RentalRelief2024.lean#L22), [`Canteen.ITA.RentalRelief2024.Rental.relieved`](../../Canteen/ITA/S67_7/RentalRelief2024.lean#L32), [`Canteen.ITA.RentalRelief2024.Rental.days2024`](../../Canteen/ITA/S67_7/RentalRelief2024.lean#L35), [`Canteen.ITA.RentalRelief2024.Rental.denied`](../../Canteen/ITA/S67_7/RentalRelief2024.lean#L38), [`Canteen.ITA.RentalRelief2024.reassessable`](../../Canteen/ITA/S67_7/RentalRelief2024.lean#L42), [`Canteen.ITA.RentalRelief2024.relieved_nil`](../../Canteen/ITA/S67_7/RentalRelief2024.lean#L45), [`Canteen.ITA.RentalRelief2024.denied_le`](../../Canteen/ITA/S67_7/RentalRelief2024.lean#L48), [`Canteen.ITA.RentalRelief2024.explain`](../../Canteen/ITA/S67_7/RentalRelief2024.lean#L55)
+
+### R456. The refundable research credit for corporations associated only through rights to shares
+
+**Status:** proven · **Citation:** ITA 127.1(2.1), (2.2), (2.3) · **Uses:** R73, R166, R311, R455
+
+A CCPC associated with another corporation only through 256(1.2)(a), sharing shareholders with it but with at least one shareholder of either not a shareholder of the other, is not associated with it for the part of its refundable investment tax credit in respect of qualified expenditures, if the Minister is satisfied they are not otherwise associated and the differing shareholders are not there to meet this rule or 127(10.22).
+
+**Lean:** [`Canteen.ITA.RefundAssociation.Pair`](../../Canteen/ITA/S127/RefundAssociation.lean#L23), [`Canteen.ITA.RefundAssociation.Pair.dissociated`](../../Canteen/ITA/S127/RefundAssociation.lean#L38), [`Canteen.ITA.RefundAssociation.Pair.associatedForRefund`](../../Canteen/ITA/S127/RefundAssociation.lean#L43), [`Canteen.ITA.RefundAssociation.Pair.countedCapital`](../../Canteen/ITA/S127/RefundAssociation.lean#L46), [`Canteen.ITA.RefundAssociation.needs_minister`](../../Canteen/ITA/S127/RefundAssociation.lean#L50), [`Canteen.ITA.RefundAssociation.counted_ge`](../../Canteen/ITA/S127/RefundAssociation.lean#L53), [`Canteen.ITA.RefundAssociation.explain`](../../Canteen/ITA/S127/RefundAssociation.lean#L59)
 
 ### R70. A corporation's year, to taxable income and tax
 

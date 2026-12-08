@@ -441,6 +441,7 @@ import Canteen.ITA.S218_3.PropertyFundInvestors
 import Canteen.ITA.S48_1.GoingPublicElection
 import Canteen.ITA.S73.FamilyFarmRules
 import Canteen.ITA.S67_7.RentalRelief2024
+import Canteen.ITA.S127.RefundAssociation
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -997,6 +998,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S48_1.GoingPublicElection, "48.1 going-public election"),
    (`Canteen.ITA.S73.FamilyFarmRules, "73(2), 70(9.8), 75.1 family farm rules"),
    (`Canteen.ITA.S67_7.RentalRelief2024, "67.7(3), (4) 2024 rental relief"),
+   (`Canteen.ITA.S127.RefundAssociation, "127.1(2.2), (2.3) refund association"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

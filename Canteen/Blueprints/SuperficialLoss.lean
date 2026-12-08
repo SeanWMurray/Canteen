@@ -454,6 +454,7 @@ import Canteen.ITA.S218_3.PropertyFundInvestors
 import Canteen.ITA.S48_1.GoingPublicElection
 import Canteen.ITA.S73.FamilyFarmRules
 import Canteen.ITA.S67_7.RentalRelief2024
+import Canteen.ITA.S127.RefundAssociation
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6671,6 +6672,16 @@ def blueprint : Blueprint where
             ``RentalRelief2024.reassessable, ``RentalRelief2024.relieved_nil, ``RentalRelief2024.denied_le,
             ``RentalRelief2024.explain],
           uses := ["R352", "R454"] },
+        { id := "R456", kind := .law, title := "The refundable research credit for corporations associated only through rights to shares", citation := "ITA 127.1(2.1), (2.2), (2.3)"
+          statement := "A CCPC associated with another corporation only through 256(1.2)(a), sharing shareholders with it but " ++
+            "with at least one shareholder of either not a shareholder of the other, is not associated with it for " ++
+            "the part of its refundable investment tax credit in respect of qualified expenditures, if the Minister " ++
+            "is satisfied they are not otherwise associated and the differing shareholders are not there to meet this " ++
+            "rule or 127(10.22)."
+          lean := [``RefundAssociation.Pair, ``RefundAssociation.Pair.dissociated,
+            ``RefundAssociation.Pair.associatedForRefund, ``RefundAssociation.Pair.countedCapital,
+            ``RefundAssociation.needs_minister, ``RefundAssociation.counted_ge, ``RefundAssociation.explain],
+          uses := ["R73", "R166", "R311", "R455"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -452,6 +452,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S48_1/GoingPublicElection.lean`: 48.1: crystallizing small business corporation shares on a listing
 - `S73/FamilyFarmRules.lean`: 73(2), (5), 70(5.4), (9.8), 75.1: depreciable cost, NISA funds, family farm users and a minor child's farm gains
 - `S67_7/RentalRelief2024.lean`: 67.7(3), (4): 2024 short-term rental compliance relief and reassessment
+- `S127/RefundAssociation.lean`: 127.1(2.1) to (2.3): the refundable research credit for corporations associated only through rights to shares
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

@@ -469,8 +469,9 @@ flowchart BT
   v460["48.1 going-public election"]:::prov
   v461["73(2), 70(9.8), 75.1 family farm rules"]:::prov
   v462["67.7(3), (4) 2024 rental relief"]:::prov
-  v463["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v464["50(2) bad personal-use debts"]:::prov
+  v463["127.1(2.2), (2.3) refund association"]:::prov
+  v464["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v465["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -626,13 +627,13 @@ flowchart BT
   v385 --> v416
   v385 --> v417
   v385 --> v424
-  v19 --> v463
-  v20 --> v463
-  v32 --> v463
-  v80 --> v463
-  v71 --> v463
-  v81 --> v463
-  v73 --> v463
-  v35 --> v463
+  v19 --> v464
+  v20 --> v464
+  v32 --> v464
+  v80 --> v464
+  v71 --> v464
+  v81 --> v464
+  v73 --> v464
+  v35 --> v464
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
