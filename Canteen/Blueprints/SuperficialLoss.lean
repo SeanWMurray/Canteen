@@ -476,6 +476,7 @@ import Canteen.ITA.S214.InterestDividendDesignation
 import Canteen.ITA.S12.BadDebtRecovery
 import Canteen.ITA.S13.ReacceleratedIncentive
 import Canteen.ITA.S13.VehicleDisposition
+import Canteen.ITA.S13.CostStepAndTerminalLoss
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6961,6 +6962,19 @@ def blueprint : Blueprint where
             ``VehicleDisposition.class10_1_neutral, ``VehicleDisposition.credited_le,
             ``VehicleDisposition.related_le_value, ``VehicleDisposition.transferee_le],
           uses := ["R97", "R24", "R17", "R476"] },
+        { id := "R478", kind := .law, title := "The transferor's cost kept on a related purchase below it, the acquisition-of-control bump, and terminal losses denied", citation := "ITA 13(7)(e)(iii), 13(7)(f), 20(16), (16.1)"
+          statement := "Depreciable property bought from a related person for less than that person's cost keeps that cost, the " ++
+            "difference deemed already allowed, so recapture follows it; property designated on an acquisition of " ++
+            "control is reacquired at its cost plus half the gain; and a terminal loss is denied for vehicles over " ++
+            "the limit, for a franchise replaced at the same place within 24 months, and for Class 14.1 while the " ++
+            "business goes on."
+          lean := [``CostStepAndTerminalLoss.capitalCost, ``CostStepAndTerminalLoss.deemedAllowed,
+            ``CostStepAndTerminalLoss.uccAddition, ``CostStepAndTerminalLoss.laterRecapture,
+            ``CostStepAndTerminalLoss.bumpedCapitalCost, ``CostStepAndTerminalLoss.ClassEnd,
+            ``CostStepAndTerminalLoss.ClassEnd.denied, ``CostStepAndTerminalLoss.ClassEnd.terminalLoss,
+            ``CostStepAndTerminalLoss.explain, ``CostStepAndTerminalLoss.step_down_ucc,
+            ``CostStepAndTerminalLoss.goodwill_waits, ``CostStepAndTerminalLoss.bumped_ge],
+          uses := ["R121", "R109", "R294", "R196", "R477"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

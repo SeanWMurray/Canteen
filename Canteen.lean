@@ -505,6 +505,7 @@ import Canteen.ITA.S214.InterestDividendDesignation
 import Canteen.ITA.S12.BadDebtRecovery
 import Canteen.ITA.S13.ReacceleratedIncentive
 import Canteen.ITA.S13.VehicleDisposition
+import Canteen.ITA.S13.CostStepAndTerminalLoss
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1055,3 +1056,4 @@ import Canteen.Tests.InterestDividendDesignation
 import Canteen.Tests.BadDebtRecovery
 import Canteen.Tests.ReacceleratedIncentive
 import Canteen.Tests.VehicleDisposition
+import Canteen.Tests.CostStepAndTerminalLoss

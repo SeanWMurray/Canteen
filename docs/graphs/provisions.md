@@ -491,8 +491,9 @@ flowchart BT
   v482["12(1)(i.1) recoveries"]:::prov
   v483["ITR 1100(2) A.1, B.1"]:::prov
   v484["Class 10.1 disposals"]:::prov
-  v485["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v486["50(2) bad personal-use debts"]:::prov
+  v485["13(7)(e)(iii), (f); 20(16.1)"]:::prov
+  v486["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v487["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -657,13 +658,15 @@ flowchart BT
   v437 --> v482
   v103 --> v483
   v104 --> v484
-  v19 --> v485
-  v20 --> v485
-  v32 --> v485
-  v80 --> v485
-  v71 --> v485
-  v81 --> v485
-  v73 --> v485
-  v35 --> v485
+  v128 --> v485
+  v116 --> v485
+  v19 --> v486
+  v20 --> v486
+  v32 --> v486
+  v80 --> v486
+  v71 --> v486
+  v81 --> v486
+  v73 --> v486
+  v35 --> v486
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
