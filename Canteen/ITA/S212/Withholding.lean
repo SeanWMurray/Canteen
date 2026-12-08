@@ -18,9 +18,9 @@ definition lists) and "participating debt interest" (contingent on use or produc
 reference to revenue, profit, cash flow, commodity prices or dividends) are facts here, as is arm's
 length (from `RelatedPersons` where the facts allow).
 
-A treaty may reduce the rate (given as a percentage). The payer withholds and remits under 215(1); 215
-and 227 are not encoded. Rents and royalties (212(1)(d)) are in `RoyaltyWithholding` and `RentalElection`; (h)
-and the other payments are not encoded.
+A treaty may reduce the rate (given as a percentage). The payer withholds and remits under 215(1); 215 is in
+`PartXIIIRemittance` and 227 in `WithholdingTrust`. Rents and royalties (212(1)(d)) are in `RoyaltyWithholding` and
+`RentalElection`; (e), (g) and (i) are in `OtherBusinessWithholding`; (h) and the other payments are not encoded.
 
 **212(1)(a)** 25% on a management or administration fee or charge; **212(4)** which does not include, to
 the extent reasonable, an amount for (a) a service performed in the ordinary course of the non-resident's

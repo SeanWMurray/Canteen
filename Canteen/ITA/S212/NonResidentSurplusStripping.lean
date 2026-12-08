@@ -33,7 +33,7 @@ holds its shares at the time or in the series.
 
 Being at arm's length (apart from (3)(a)), connection, control, and the facts of (4) are given; so are the
 paid-up capital increases by class. 212.1(2) (the later add-back), (3)(b) to (d) (whose shares count for (3)(a)),
-(5) and (6) (trusts and partnerships) are not encoded. Proportions are rounded down to the cent.
+(5) and (6) (trusts and partnerships) are in `StrippingConduits`. Proportions are rounded down to the cent.
 -/
 
 namespace Canteen.ITA.NonResidentSurplusStripping

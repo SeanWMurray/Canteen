@@ -32,12 +32,12 @@ import Canteen.Core.Money
 * **20(3)** borrowed money used to repay money previously borrowed is deemed to be used for the purpose
   for which the previous borrowing was used.
 
-The use is the current, direct use of the borrowed money, traced to it (Bronfman Trust, Singleton);
-the purpose of earning income is a judgment call (Ludco: a reasonable expectation of income, gross
-not net). Where only part of a borrowing is traced to an eligible use, interest is apportioned.
-20(1)(e), (e.1) and (f) are in `FinancingExpenses`. The amounts 20(2.01) and (2.1) take out of "interest" are given.
-Not encoded:
-18(9) and 18(3.1) (prepaid and construction interest), and the thin capitalization rules. 20.1 (lost sources) is in `LostSource`.
+The use is the current, direct use of the borrowed money, traced to it (Bronfman Trust, Singleton); the purpose of
+earning income is a judgment call (Ludco: a reasonable expectation of income, gross not net). Where only part of a
+borrowing is traced to an eligible use, interest is apportioned. 20(1)(e), (e.1) and (f) are in `FinancingExpenses`. The
+amounts 20(2.01) and (2.1) take out of "interest" are given. 18(9) (prepaid interest) is in `PrepaidExpenses`, 18(3.1)
+(construction interest) in `LandAndSoftCosts`, and the thin capitalization rules in `ThinCapitalization`. 20.1 (lost
+sources) is in `LostSource`.
 -/
 
 namespace Canteen.ITA.InterestDeductibility

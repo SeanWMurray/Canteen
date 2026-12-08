@@ -39,17 +39,16 @@ From these, Part I tax (123 to 125 with 123.3), Part IV tax (186(1)), the refund
 accounts and the dividend refund (129), the general rate income pool and Part III.1 tax (89(1),
 185.1), and the capital dividend account (89(1)).
 
-What counts as active business income, and what is income from property (129(4) "income or loss",
-including property incident to an active business and specified investment businesses, 125(7)), is
-the caller's classification. Every taxable capital gain and allowable capital loss is taken as an
-"eligible portion" (the property did not accrue its gain outside a CCPC). A 55(2) dividend received
-on a redemption is added to the redeemed share's proceeds (55(2)(b)): the caller includes it in the
-disposition; the explanation gives the amount. Not encoded: 113 (dividends from foreign affiliates),
-126 (foreign tax credits), and farm losses (in 186(1)(c), (d) as in 111). Non-capital losses claimed
-against Part IV tax (186(1)(c), (d)) are limited to the year's own loss and to what is left of other
-years' after 111(1)(a), and are taken off the losses carried forward (111(3)(a)(ii)). Section 3 and
-taxable income are in half-cents; the amounts handed to the corporate rate modules are in cents,
-rounded down.
+What counts as active business income, and what is income from property (129(4) "income or loss", including property
+incident to an active business and specified investment businesses, 125(7)), is the caller's classification. Every
+taxable capital gain and allowable capital loss is taken as an "eligible portion" (the property did not accrue its gain
+outside a CCPC). A 55(2) dividend received on a redemption is added to the redeemed share's proceeds (55(2)(b)): the
+caller includes it in the disposition; the explanation gives the amount. Not applied here: 113 (dividends from foreign
+affiliates, in `ForeignAccrualPropertyIncome` and `HybridExtensions`), 126 (foreign tax credits, in `ForeignTaxCredit`),
+and farm losses (in 186(1)(c), (d) as in 111). Non-capital losses claimed against Part IV tax (186(1)(c), (d)) are
+limited to the year's own loss and to what is left of other years' after 111(1)(a), and are taken off the losses carried
+forward (111(3)(a)(ii)). Section 3 and taxable income are in half-cents; the amounts handed to the corporate rate
+modules are in cents, rounded down.
 -/
 
 namespace Canteen.ITA.CorporateYear

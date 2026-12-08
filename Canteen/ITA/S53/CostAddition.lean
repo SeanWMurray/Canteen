@@ -22,7 +22,7 @@ import Canteen.ITA.S54.SuperficialLoss
 
 "The amount, if any, by which (i) exceeds (ii)" is the truncated difference `(i) - (ii)`
 on natural numbers. The amount in (ii) is taken as a fact: subsections 112(3) to (3.2)
-are not encoded.
+are in `StopLoss`.
 -/
 
 namespace Canteen.ITA.CostAddition

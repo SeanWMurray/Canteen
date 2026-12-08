@@ -16,9 +16,10 @@ dispositions (the half-year rule); B (= D − E) the AIIP that became available 
 any excess of dispositions over the other additions; A, for property of the general classes, 1/2 if it
 became available for use before 2024 and nil after 2023.
 
-The rates are for the classes listed here; A for the classes with their own factor (43.1, 43.2, 44, 46, 50
-after April 15, 2024, 53, 54 to 56, the 1100(1)(v) and Class 43 cases) is given, not computed; A.1 and B.1, the excluded classes in C(b), and the 13(7) rules for automobiles and change of use are not encoded. Whether property is AIIP
-(1104(4)) and the year it became available for use (13(26) to (32)) are facts.
+The rates are for the classes listed here; A for the classes with their own factor (43.1, 43.2, 44, 46, 50 after April
+15, 2024, 53, 54 to 56, the 1100(1)(v) and Class 43 cases) is given, not computed; A.1 and B.1 and the excluded classes
+in C(b) are not encoded; the 13(7) rules for automobiles and change of use are in `PassengerVehicles` and `ChangeOfUse`.
+Whether property is AIIP (1104(4)) and the year it became available for use (13(26) to (32)) are facts.
 -/
 
 namespace Canteen.ITA.CapitalCostAllowance

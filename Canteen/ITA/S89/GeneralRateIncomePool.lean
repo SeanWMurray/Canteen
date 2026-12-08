@@ -22,10 +22,10 @@ import Canteen.Core.Answer
   shareholders who received the dividend, to treat an amount up to the excessive designation as a
   separate non-eligible dividend paid just before; the eligible dividend is reduced by it.
 
-Foreign affiliate dividends (E (b)), F (amalgamations and the like, 89(4) to (6), in `GripAdditions`), and the specified
-future tax consequences (B) are not encoded; the 185.1(2) election to treat the excess as an ordinary
-dividend is taken to be made on time (its 90-day and 30-month limits are not checked), and 185.1(4)
-is not encoded. Amounts are rounded down to the cent.
+Foreign affiliate dividends (E (b)) and the specified future tax consequences (B) are in `GripRemnants`, and F
+(amalgamations and the like, 89(4) to (6)) in `GripAdditions`; the 185.1(2) election to treat the excess as an ordinary
+dividend is taken to be made on time (its 90-day limit is not checked; its 30-month limit and 185.1(4) are in
+`DividendAdjustments`). Amounts are rounded down to the cent.
 -/
 
 namespace Canteen.ITA.GeneralRateIncomePool

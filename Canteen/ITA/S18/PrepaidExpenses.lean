@@ -15,10 +15,10 @@ employee benefit to be provided after the end of the year. **(b)** The part that
 been deductible is deductible in the later year to which it can reasonably be considered to relate,
 except interest prepaid by a corporation, partnership or trust.
 
-An outlay is allocated to the days of the period it covers, and each taxation year deducts the share of
-its days, rounded down. The exceptions within (a)(ii) and (iii) for insurers and group term life
-insurance, (iv)'s designated employee benefits, and (c) to (e) are not encoded; neither is 20(1)(c)
-for interest that (b) does not carry.
+An outlay is allocated to the days of the period it covers, and each taxation year deducts the share of its days,
+rounded down. The exceptions within (a)(ii) and (iii) for insurers and group term life insurance, (iv)'s designated
+employee benefits, and (c) are not encoded ((d) and (e) are in `PrepaidResearch`); neither is 20(1)(c) for interest that
+(b) does not carry.
 -/
 
 namespace Canteen.ITA.PrepaidExpenses

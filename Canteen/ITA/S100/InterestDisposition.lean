@@ -25,8 +25,8 @@ an amount it is legally obliged to pay that would have been a contribution of ca
 it still a member, has a capital loss of that amount.
 
 The adjusted cost base under 54 is never negative: the 40(1) gain is computed on a nil base, and the
-negative part is added by 100(2). The 100(4) reduction (from 112(3.1), whose partnership rules are not
-encoded) is given. A capital loss is never reduced below nil.
+negative part is added by 100(2). The 100(4) reduction (from 112(3.1), in `StopLoss`) is
+given. A capital loss is never reduced below nil.
 -/
 
 namespace Canteen.ITA.InterestDisposition

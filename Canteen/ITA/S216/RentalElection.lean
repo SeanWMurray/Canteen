@@ -13,10 +13,10 @@ tax on the rent, as though resident, on the net income from the property. **120(
 non-resident's personal credits (118 to 118.07, 118.2, 118.8, 118.9) do not apply unless all or
 substantially all of the individual's income is taxable income earned in Canada.
 
-For an individual. The net income (rent less expenses and capital cost allowance) is given, and is all
-not earned in a province, so the 120(1) proportion is 1. The federal rates are the year's (`YearAmounts`).
-Credits other than those 118.94 removes (such as 118.1 donations) are not encoded. A corporation's 216
-election, which also brings in branch tax (219), is not encoded; 216(4) to (6) are in `PartXIIIRemittance`.
+For an individual. The net income (rent less expenses and capital cost allowance) is given, and is all not earned in a
+province, so the 120(1) proportion is 1. The federal rates are the year's (`YearAmounts`). Credits other than those
+118.94 removes (such as 118.1 donations) are not encoded. A corporation's 216 election, which also brings in branch tax
+(219), is in `CorporateRentalElection`; 216(4) to (6) are in `PartXIIIRemittance`.
 -/
 
 namespace Canteen.ITA.RentalElection

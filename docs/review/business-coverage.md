@@ -1,17 +1,20 @@
 # Business coverage pass: provisions left unencoded
 
 A section-by-section pass over the *Income Tax Act* (consolidated to 2026-10-29) looked for business provisions (sole
-proprietors, partnerships and corporations) that no module covers. It started from every subsection cited in the
-statute files and module headers, with ranges expanded, and compared them against the Act. Each remaining subsection
-was then read. A second pass read every module header's list of what it leaves out, because a subsection can be cited
-while some of its paragraphs are not encoded. The gaps the two passes found are encoded in R449 to R462, and the stale
-"not encoded" notes were corrected. What follows is what the passes left out, and why.
+proprietors, partnerships and corporations) that no module covers. It started from every subsection cited in the statute
+files and module headers, with ranges expanded, and compared them against the Act. Each remaining subsection was then
+read. A second pass read every module header's list of what it leaves out, because a subsection can be cited while some
+of its paragraphs are not encoded. A third pass looked for sections with no subsections that no module header sets out,
+since a passing mention ("section 68 does not apply") had hidden them from the first. The gaps the three passes found
+are encoded in R449 to R472, and the stale "not encoded" notes were corrected. What follows is what the passes left out,
+and why.
 
 ## Obsolete or transitional
 
 | Provision | Reason |
 |---|---|
 | 12.5 | 2006 insurer reserve transition, fully amortized |
+| 18(9)(c) | Prepaid expenditures under section 37.1, repealed for years after 1994 |
 | 18(3.4) to (3.7) | Soft costs before 1992, construction begun in 1981 |
 | 40(3.16) | 1994 and 1995 grandfathering for the negative-ACB rule |
 | 47.1(26.1) to (28) | Indexed security investment plans ended before 1986 |
@@ -24,6 +27,7 @@ while some of its paragraphs are not encoded. The gaps the two passes found are 
 | 212(6) to (8) | Provincial bonds issued before December 21, 1960 |
 | 213 | Foreign business corporations under the pre-1972 Act |
 | 249.1(9.1) to (11) | The 2011 partnership fiscal period alignment |
+| 111(1)(a) before 2006 | Non-capital losses of years ending before 2006, whose 7- and 10-year carry-forwards ran out by 2015 |
 
 ## Personal, estate, trust, charity or registered plan rules
 
@@ -41,6 +45,7 @@ while some of its paragraphs are not encoded. The gaps the two passes found are 
 | Provision | Area |
 |---|---|
 | 130(2), 132.1 | Investment corporations and the old mutual fund trust designation |
+| 88(2)(a)(i.1), (ii), 131(1), 133(7.1) | Capital gains dividend accounts of mutual fund and non-resident-owned investment corporations on a winding-up |
 | 212(11), 212(18) | Trust distributions to non-residents; securities dealers' information returns |
 
 ## Definitional cross-references only
@@ -57,14 +62,40 @@ while some of its paragraphs are not encoded. The gaps the two passes found are 
 - 66(5) excludes dealers in resource rights from the resource deductions, and 66(2) covers salt and potash
   exploration before May 7, 1974.
 
-## Left out by module headers, still open
+## Left out by module headers, now encoded
 
-These are named in the "not encoded" lists of existing modules and were judged peripheral or mainly personal:
+The second pass found these named in the "not encoded" lists of existing modules. R463 to R465 and R470 to R472
+encode them, and the module headers now point to them:
 
-- 7(1)(b) to (e) and 7(1.4): employee stock option dispositions and exchanges.
-- 185.1(4): the 30-month window for a 185.1(2) election when every shareholder is tax-exempt.
-- 216 elections by corporations, which also bring in the 219 branch tax.
-- 18(9)(c): prepaid expenditures under the repealed section 37.1.
-- 82(1)(a)(ii), (a.1)(ii) and (e): securities lending adjustments to the gross-up.
-- 88(2)(a)(i.1), (ii), 131(1) and 133(7.1): capital gains dividend accounts on a Canadian winding-up.
-- Losses of years ending before 2006.
+- 7(1)(b) to (e): employee stock option dispositions, transfers to non-arm's length persons and options held at death
+  (`OptionDispositions`). 7(1.4) and 110(1.1) were already in `OptionRules`.
+- 82(1)(a)(ii), (a.1)(ii) and (e): securities lending adjustments to the gross-up and dividends of trusts with
+  non-resident beneficiaries; 185.1(3), (4): late and exempt-shareholder elections for excessive designations
+  (`DividendAdjustments`).
+- 216(1), (8) for corporations, with the 219 branch tax (`CorporateRentalElection`).
+- 256(7)(a)(i)(E), (a)(ii)(B), (b) to (j) and 256(8): acquisitions of control deemed on amalgamations, share
+  exchanges and conversions, and denied on new holding corporations and trustee changes, and rights treated as
+  exercised (`ControlAcquisition`, R470).
+- 96(2.1)(b)(ii) to (iv), (f), 96(2.3) and 111(1)(e)(ii): a limited partner's at-risk room after credits, farm losses
+  and resource expenses, and a purchaser's cost (`AtRiskReductions`, R471).
+- 212(1)(e), (g) and (i): Part XIII on timber royalties, patronage dividends and restrictive covenant amounts
+  (`OtherBusinessWithholding`, R472). The 212(1) payments still not encoded are trust income and pension, annuity,
+  registered plan and other personal payments.
+
+A later read of the same lists found more notes that had gone stale as other modules were added (the business limit
+allocation, the GRIP remnants, thin capitalization, the stop-loss rules, change of use, partnership allocations,
+non-resident surplus stripping, lenders' reserves, Part VI.1 transfers and prepaid research); they now point to the
+modules that encode them.
+
+## Sections without subsections, now encoded
+
+The third pass found these business sections set out in no module header. R466 to R469 encode them:
+
+- 68: allocating a lump sum among property, services and a restrictive covenant (`ConsiderationAllocation`).
+- 34.3: the income shortfall adjustment where a corporation designated its stub period accrual down (`StubShortfall`).
+- 67.4, 67.41 and 67.6: prorated vehicle limits for joint owners and lessees, and fines and penalties
+  (`JointVehiclesAndFines`).
+- 101: restricted farm losses on farmland a partnership disposes of (`PartnershipFarmland`).
+
+The other sections that pass turned up are repealed, are the 1987 bank reserve transition (26), or are personal,
+registered plan, charity or administrative provisions.

@@ -45,11 +45,10 @@ relation is paragraph (c). The deemed disposition is of the proportion of the pr
 change in use is of the whole use, at that proportion of its fair market value and (by 45(1)(b))
 of its adjusted cost base; both are rounded down to the cent.
 
-A deemed disposition under 45(1) is excepted from the superficial loss definition by its
-paragraph (c), and an election under 45(2) or (3) feeds paragraph (b) of the principal residence
-definition (`covers45_2`, `covers45_3`). Not encoded: section 13 (depreciable property: 13(7));
-45(1)(d) (non-residents); the timing rules of 45(3)(a), (b) for the election; and rescission of
-a 45(2) election under 45(2)(c), beyond ending its coverage.
+A deemed disposition under 45(1) is excepted from the superficial loss definition by its paragraph (c), and an election
+under 45(2) or (3) feeds paragraph (b) of the principal residence definition (`covers45_2`, `covers45_3`). Section 13
+(depreciable property: 13(7)) is in `ChangeOfUse`. Not encoded: 45(1)(d) (non-residents); the timing rules of 45(3)(a),
+(b) for the election; and rescission of a 45(2) election under 45(2)(c), beyond ending its coverage.
 -/
 
 namespace Canteen.ITA.ChangeInUse

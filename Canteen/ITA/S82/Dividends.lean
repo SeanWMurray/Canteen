@@ -20,12 +20,12 @@ dividends included in a non-resident beneficiary's income].
 by 8/11 for 2018 and 9/13 after 2018, and (b) the 82(1)(b)(ii) gross-up multiplied by 11/18 for
 2009, 10/17 for 2010, 13/23 for 2011 and 6/11 after 2011.
 
-Each gross-up and credit is rounded down to the cent. Where the consolidated text gives no rate
-for the year (a non-eligible dividend before 2018, an eligible dividend before 2006, or an eligible
-dividend credit before 2009), the gross-up or credit is nil here, and the explanation says so.
-Dividends from non-resident corporations are not taxable dividends under 82(1) and are left out.
-Not encoded: the securities lending deductions in (a)(ii) and (a.1)(ii) (subsection 260(5.1)),
-paragraph (e), and the eligible dividend designation itself (89(14)), taken as a fact.
+Each gross-up and credit is rounded down to the cent. Where the consolidated text gives no rate for the year (a
+non-eligible dividend before 2018, an eligible dividend before 2006, or an eligible dividend credit before 2009), the
+gross-up or credit is nil here, and the explanation says so. Dividends from non-resident corporations are not taxable
+dividends under 82(1) and are left out. The securities lending deductions in (a)(ii) and (a.1)(ii) (subsection 260(5.1))
+and paragraph (e) are in `DividendAdjustments`. Not encoded: the eligible dividend designation itself (89(14)), taken as
+a fact.
 -/
 
 namespace Canteen.ITA.Dividends

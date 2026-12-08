@@ -26,10 +26,11 @@ corporations (not every deductible dividend), and counting a specified investmen
 from outside Canada and life insurance policy amounts. Computed for a corporation's year in
 `CorporateYear.adjustedAggregateInvestmentIncome`.
 
-Whether the corporation is associated (256), C (taxable capital employed in Canada, 181.2 to 181.4,
-chosen by the 125(5.1)(a)(i) to (iii) cases) and E (the group's adjusted aggregate investment income)
-are given. A third corporation that elects under 256(2)(b)(ii) has a nil limit. The Minister's allocation (125(4)) and 125(5)(a) (more than one year ending in a calendar
-year) are not encoded. Each formula is computed in cents with a single rounding down.
+Whether the corporation is associated (256), C (taxable capital employed in Canada, 181.2 to 181.4, chosen by the
+125(5.1)(a)(i) to (iii) cases) and E (the group's adjusted aggregate investment income) are given. A third corporation
+that elects under 256(2)(b)(ii) has a nil limit. The Minister's allocation (125(4)) and 125(5)(a) (more than one year
+ending in a calendar year) are in `BusinessLimitAllocation`. Each formula is computed in cents with a single rounding
+down.
 -/
 
 namespace Canteen.ITA.BusinessLimit

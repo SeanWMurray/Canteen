@@ -32,14 +32,13 @@ import Canteen.ITA.S251.RelatedPersons
 > at that time was related (otherwise than because of [such] a right …) to the particular
 > corporation immediately before that time; …
 
-One event is described by the world immediately before and immediately after it. Control here is
-de jure: a control given as `deFactoOnly` does not count. Control is acquired when a person or
-group controls the corporation after and did not before. Related persons are decided by section
-251 in the world before; rights under 251(5)(b) are reflected in the controls given, so "otherwise
-than because of a right referred to in paragraph 251(5)(b)" is read as relatedness on the controls
-given. Not encoded: 251.2(2)(b) and (3) (trusts), 256(7)(a)(i)(E) (55(3)(b) reorganizations),
-256(7)(a)(ii)(B), 256(7)(b) to (g) (amalgamations, share exchanges and the rest), 256(8), and the
-consequences, which `LossRestriction` (111(4) to (5.5)), `SuperficialLoss` and `SuspendedLoss` take.
+One event is described by the world immediately before and immediately after it. Control here is de jure: a control
+given as `deFactoOnly` does not count. Control is acquired when a person or group controls the corporation after and did
+not before. Related persons are decided by section 251 in the world before; rights under 251(5)(b) are reflected in the
+controls given, so "otherwise than because of a right referred to in paragraph 251(5)(b)" is read as relatedness on the
+controls given. 251.2(2)(b) and (3) (trusts) are in `TrustLossRestriction`; 256(7)(a)(i)(E) (55(3)(b) reorganizations),
+(a)(ii)(B), (b) to (j) (amalgamations, share exchanges and the rest) and 256(8) are in `ControlAcquisition`. The
+consequences are in `LossRestriction` (111(4) to (5.5)), `SuperficialLoss` and `SuspendedLoss`.
 -/
 
 namespace Canteen.ITA.LossRestrictionEvent

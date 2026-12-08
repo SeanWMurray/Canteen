@@ -22,7 +22,7 @@ terms require it, so that (ii) at 40% applies instead of (iii) at 25% (and the h
 2010 or 2011, 3 earlier), so that the tax is in effect a prepayment of its corporate tax on that much income.
 
 Excluded dividends (191(1): paid to holders with a substantial interest, and others) are left out by the caller;
-191.3 (agreements to transfer liability to a related corporation) is not encoded.
+191.3 (agreements to transfer liability to a related corporation) is in `ExcludedDividends`.
 -/
 
 namespace Canteen.ITA.PreferredShareTax

@@ -36,11 +36,11 @@ the cost, for a professional partnership too (53(1)(e)(i), 53(2)(c)(i), without 
 **98.1(1)(c)** The same for a residual interest (a former member's interest until its rights are satisfied,
 `ResidualInterest`).
 
-The partnership's incomes and losses by kind, and each member's share (by the agreement; 103 is not
-encoded) are given; so are contributions, drawings, and whether the member is a limited or specified
-member. The 1994 excluded-interest exception, 96(1.1), (1.3) to (9), 96(2.3) (cost from a transferor), (2.4) to
-(2.7), and the investment tax
-credit and resource expense terms of 96(2.1)(b) are not encoded.
+The partnership's incomes and losses by kind, and each member's share (by the agreement; 103 is in
+`PartnershipAllocations`) are given; so are contributions, drawings, and whether the member is a limited or specified
+member. 96(1.1), (2.4) and (2.5) are in `PartnershipAllocations`, and the rest of 96(1.01) to (9) in `PartnershipRules`.
+96(2.3) (cost from a transferor) and the investment tax credit and resource expense terms of 96(2.1)(b) are in
+`AtRiskReductions`. The 1994 excluded-interest exception is not encoded.
 -/
 
 namespace Canteen.ITA.Partnership

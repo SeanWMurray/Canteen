@@ -18,10 +18,10 @@ import Canteen.Core.Finding
 * **110(1)(d.1)** for a benefit deferred by 7(1.1), half the benefit if the share was kept at least two
   years after it was acquired and 110(1)(d) is not claimed.
 
-The 110(1)(d) conditions are facts, as is whether the security is a non-qualified security (the $200,000
-vesting limit of 110(1.31) and the employer's designation). The 53(1)(j) addition of the benefit to the
-share's cost is computed. Not encoded: 7(1)(b) to (e), 7(1.4) (exchanges), 110(1)(d.01) (donated shares),
-110(1.1) (cash-out elections), and the security option rules for mutual fund units.
+The 110(1)(d) conditions are facts, as is whether the security is a non-qualified security (the $200,000 vesting limit
+of 110(1.31) and the employer's designation). The 53(1)(j) addition of the benefit to the share's cost is computed.
+7(1)(b) to (e) are in `OptionDispositions`, and 7(1.4) (exchanges) and 110(1.1) (cash-out elections) in `OptionRules`.
+Not encoded: 110(1)(d.01) (donated shares) and the security option rules for mutual fund units.
 -/
 
 namespace Canteen.ITA.StockOptions
