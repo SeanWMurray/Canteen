@@ -487,8 +487,9 @@ flowchart BT
   v478["96(2.1), (2.3) at-risk reductions"]:::prov
   v479["212(1)(e), (g), (i) withholding"]:::prov
   v480["97(2) with 85(1)(e.2)"]:::prov
-  v481["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v482["50(2) bad personal-use debts"]:::prov
+  v481["214(16)(b) designation"]:::prov
+  v482["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v483["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -648,13 +649,14 @@ flowchart BT
   v185 --> v472
   v104 --> v475
   v109 --> v480
-  v19 --> v481
-  v20 --> v481
-  v32 --> v481
-  v80 --> v481
-  v71 --> v481
-  v81 --> v481
-  v73 --> v481
-  v35 --> v481
+  v90 --> v481
+  v19 --> v482
+  v20 --> v482
+  v32 --> v482
+  v80 --> v482
+  v71 --> v482
+  v81 --> v482
+  v73 --> v482
+  v35 --> v482
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

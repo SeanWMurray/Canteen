@@ -472,6 +472,7 @@ import Canteen.ITA.S256.ControlAcquisition
 import Canteen.ITA.S96.AtRiskReductions
 import Canteen.ITA.S212.OtherBusinessWithholding
 import Canteen.ITA.S97.PartnershipTransferBenefit
+import Canteen.ITA.S214.InterestDividendDesignation
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6901,6 +6902,20 @@ def blueprint : Blueprint where
             ``PartnershipTransferBenefit.proceeds_le, ``PartnershipTransferBenefit.derivative_at_value,
             ``PartnershipTransferBenefit.no_benefit],
           uses := ["R102", "R17", "R472"] },
+        { id := "R474", kind := .law, title := "Designating which interest payments are thin capitalization dividends", citation := "ITA 214(16)(b), 214(17)(b)"
+          statement := "A corporation whose interest to a non-resident is partly deemed a dividend by 214(16)(a) may designate " ++
+            "which of the year's interest payments to that person are the dividends; interest payable when the " ++
+            "non-resident assigns the debt is deemed paid to it just before."
+          lean := [``InterestDividendDesignation.Status, ``InterestDividendDesignation.Payment,
+            ``InterestDividendDesignation.Payment.counts, ``InterestDividendDesignation.Facts,
+            ``InterestDividendDesignation.counted, ``InterestDividendDesignation.totalInterest,
+            ``InterestDividendDesignation.dividend, ``InterestDividendDesignation.validDesignation,
+            ``InterestDividendDesignation.parts, ``InterestDividendDesignation.tax,
+            ``InterestDividendDesignation.ofThinCap, ``InterestDividendDesignation.explain,
+            ``InterestDividendDesignation.dividend_le_deemed,
+            ``InterestDividendDesignation.dividend_le_interest, ``InterestDividendDesignation.prorated_le,
+            ``InterestDividendDesignation.on_interest_excluded],
+          uses := ["R81", "R82", "R473"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
