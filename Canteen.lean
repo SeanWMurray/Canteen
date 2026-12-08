@@ -466,6 +466,7 @@ import Canteen.ITA.S107.TrustInterestLosses
 import Canteen.ITA.S107.DistributionExceptions
 import Canteen.ITA.S107.SiftWindUps
 import Canteen.ITA.S94.NonResidentTrusts
+import Canteen.ITA.S94.DeemedContributions
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -977,3 +978,4 @@ import Canteen.Tests.TrustInterestLosses
 import Canteen.Tests.DistributionExceptions
 import Canteen.Tests.SiftWindUps
 import Canteen.Tests.NonResidentTrusts
+import Canteen.Tests.DeemedContributions

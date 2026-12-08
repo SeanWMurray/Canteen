@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 478 statements:** 459 proven, 16 encoded, 3 not formalized.
+**Status of the 479 statements:** 460 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -478,16 +478,17 @@ graph TD
   n465["R436 · Trust distributions: depreciable property's capital cost, elections out of the rollover, spousal and alter ego trusts, non-resident beneficiaries, and the trust's income election"]:::proven
   n466["R437 · SIFT trust wind-ups: distributions of a single class of shares, and wind-ups into a corporate beneficiary as a subsidiary"]:::proven
   n467["R438 · Non-resident trusts deemed resident: contributors and beneficiaries, entry, electing trusts, ceasing to be deemed resident, and the recovery limit"]:::proven
-  n468["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n469["R87 · The student loan interest credit"]:::proven
-  n470["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n471["R35 · An individual's year, to taxable income and tax"]:::proven
-  n472["R48 · The minimum tax"]:::proven
-  n473["R11 · The principal residence exemption"]:::proven
-  n474["R2 · Cost of the substituted property"]:::proven
-  n475["N1 · Inputs decided by other provisions"]:::notFormalized
-  n476["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n477["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n468["R439 · Non-resident trusts: what counts as a contribution, by whom, and for how much"]:::proven
+  n469["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n470["R87 · The student loan interest credit"]:::proven
+  n471["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n472["R35 · An individual's year, to taxable income and tax"]:::proven
+  n473["R48 · The minimum tax"]:::proven
+  n474["R11 · The principal residence exemption"]:::proven
+  n475["R2 · Cost of the substituted property"]:::proven
+  n476["N1 · Inputs decided by other provisions"]:::notFormalized
+  n477["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n478["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1252,59 +1253,60 @@ graph TD
   n117 --> n467
   n400 --> n467
   n465 --> n467
-  n44 --> n468
-  n45 --> n468
-  n57 --> n468
-  n60 --> n468
-  n77 --> n468
-  n78 --> n468
-  n80 --> n468
-  n101 --> n468
-  n102 --> n468
-  n103 --> n468
-  n44 --> n471
-  n45 --> n471
-  n53 --> n471
-  n55 --> n471
-  n56 --> n471
-  n58 --> n471
-  n73 --> n471
-  n74 --> n471
-  n75 --> n471
-  n76 --> n471
-  n81 --> n471
-  n82 --> n471
-  n83 --> n471
-  n84 --> n471
-  n85 --> n471
-  n87 --> n471
-  n88 --> n471
-  n89 --> n471
-  n90 --> n471
-  n91 --> n471
-  n92 --> n471
-  n93 --> n471
-  n94 --> n471
-  n97 --> n471
-  n100 --> n471
-  n469 --> n471
-  n470 --> n471
+  n467 --> n468
+  n44 --> n469
+  n45 --> n469
+  n57 --> n469
+  n60 --> n469
+  n77 --> n469
+  n78 --> n469
+  n80 --> n469
+  n101 --> n469
+  n102 --> n469
+  n103 --> n469
+  n44 --> n472
+  n45 --> n472
+  n53 --> n472
+  n55 --> n472
+  n56 --> n472
+  n58 --> n472
+  n73 --> n472
+  n74 --> n472
+  n75 --> n472
+  n76 --> n472
+  n81 --> n472
+  n82 --> n472
+  n83 --> n472
+  n84 --> n472
+  n85 --> n472
+  n87 --> n472
+  n88 --> n472
+  n89 --> n472
+  n90 --> n472
+  n91 --> n472
+  n92 --> n472
+  n93 --> n472
+  n94 --> n472
+  n97 --> n472
+  n100 --> n472
+  n470 --> n472
   n471 --> n472
-  n44 --> n473
-  n50 --> n473
-  n11 --> n474
-  n1 --> n475
-  n5 --> n475
-  n6 --> n475
-  n8 --> n475
-  n37 --> n475
-  n474 --> n475
-  n38 --> n475
-  n30 --> n476
-  n32 --> n477
-  n34 --> n477
-  n39 --> n477
-  n42 --> n477
+  n472 --> n473
+  n44 --> n474
+  n50 --> n474
+  n11 --> n475
+  n1 --> n476
+  n5 --> n476
+  n6 --> n476
+  n8 --> n476
+  n37 --> n476
+  n475 --> n476
+  n38 --> n476
+  n30 --> n477
+  n32 --> n478
+  n34 --> n478
+  n39 --> n478
+  n42 --> n478
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1789,16 +1791,17 @@ graph TD
   n465["R436"]:::proven
   n466["R437"]:::proven
   n467["R438"]:::proven
-  n468["R70"]:::proven
-  n469["R87"]:::proven
-  n470["R94"]:::proven
-  n471["R35"]:::proven
-  n472["R48"]:::proven
-  n473["R11"]:::proven
-  n474["R2"]:::proven
-  n475["N1"]:::notFormalized
-  n476["N2"]:::notFormalized
-  n477["N4"]:::notFormalized
+  n468["R439"]:::proven
+  n469["R70"]:::proven
+  n470["R87"]:::proven
+  n471["R94"]:::proven
+  n472["R35"]:::proven
+  n473["R48"]:::proven
+  n474["R11"]:::proven
+  n475["R2"]:::proven
+  n476["N1"]:::notFormalized
+  n477["N2"]:::notFormalized
+  n478["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2650,68 +2653,69 @@ graph TD
   n117 -.-> n467
   n400 -.-> n467
   n465 -.-> n467
-  n44 --> n468
-  n57 --> n468
-  n45 --> n468
-  n101 --> n468
-  n102 --> n468
-  n103 --> n468
-  n78 --> n468
-  n77 --> n468
-  n80 --> n468
-  n60 -.-> n468
-  n93 --> n471
-  n55 --> n471
-  n94 --> n471
-  n81 --> n471
-  n91 --> n471
-  n84 --> n471
-  n58 --> n471
-  n87 --> n471
-  n97 --> n471
-  n470 --> n471
-  n44 --> n471
-  n73 --> n471
-  n56 --> n471
-  n100 --> n471
-  n92 --> n471
-  n85 --> n471
-  n53 --> n471
-  n45 --> n471
-  n89 --> n471
-  n90 --> n471
-  n469 --> n471
-  n82 --> n471
-  n74 --> n471
-  n83 --> n471
-  n76 --> n471
-  n75 --> n471
-  n88 -.-> n471
+  n467 -.-> n468
+  n44 --> n469
+  n57 --> n469
+  n45 --> n469
+  n101 --> n469
+  n102 --> n469
+  n103 --> n469
+  n78 --> n469
+  n77 --> n469
+  n80 --> n469
+  n60 -.-> n469
+  n93 --> n472
   n55 --> n472
-  n471 --> n472
+  n94 --> n472
   n81 --> n472
   n91 --> n472
   n84 --> n472
   n58 --> n472
   n87 --> n472
+  n97 --> n472
+  n471 --> n472
+  n44 --> n472
   n73 --> n472
-  n45 --> n472
+  n56 --> n472
   n100 --> n472
-  n44 -.-> n473
-  n50 -.-> n473
-  n11 -.-> n474
-  n1 -.-> n475
-  n5 -.-> n475
-  n6 -.-> n475
-  n8 -.-> n475
-  n37 -.-> n475
-  n474 -.-> n475
-  n38 -.-> n475
-  n30 -.-> n476
-  n32 -.-> n477
-  n34 -.-> n477
-  n39 -.-> n477
-  n42 -.-> n477
+  n92 --> n472
+  n85 --> n472
+  n53 --> n472
+  n45 --> n472
+  n89 --> n472
+  n90 --> n472
+  n470 --> n472
+  n82 --> n472
+  n74 --> n472
+  n83 --> n472
+  n76 --> n472
+  n75 --> n472
+  n88 -.-> n472
+  n55 --> n473
+  n472 --> n473
+  n81 --> n473
+  n91 --> n473
+  n84 --> n473
+  n58 --> n473
+  n87 --> n473
+  n73 --> n473
+  n45 --> n473
+  n100 --> n473
+  n44 -.-> n474
+  n50 -.-> n474
+  n11 -.-> n475
+  n1 -.-> n476
+  n5 -.-> n476
+  n6 -.-> n476
+  n8 -.-> n476
+  n37 -.-> n476
+  n475 -.-> n476
+  n38 -.-> n476
+  n30 -.-> n477
+  n32 -.-> n478
+  n34 -.-> n478
+  n39 -.-> n478
+  n42 -.-> n478
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6474,6 +6478,14 @@ A SIFT trust wind-up event distributing one class of a taxable Canadian corporat
 A non-resident trust (not an exempt foreign trust) with a resident contributor, or a resident beneficiary while there is a connected contributor, is deemed resident for the year: on entry after a non-resident year it is deemed to dispose of its non-excluded property at value; its resident contributors (other than electing ones) and beneficiaries share its liability, capped for small contributors and beneficiaries at what they received or contributed less amounts recovered; an electing trust is taxed only on its resident portion; and it ceases to be resident when it loses them or becomes an exempt foreign trust.
 
 **Lean:** [`Canteen.ITA.NonResidentTrusts.Contribution.atNonResidentTime`](../../Canteen/ITA/S94/NonResidentTrusts.lean#L54), [`Canteen.ITA.NonResidentTrusts.Contributor.residentContributor`](../../Canteen/ITA/S94/NonResidentTrusts.lean#L65), [`Canteen.ITA.NonResidentTrusts.Contributor.connected`](../../Canteen/ITA/S94/NonResidentTrusts.lean#L66), [`Canteen.ITA.NonResidentTrusts.Trust.hasResidentBeneficiary`](../../Canteen/ITA/S94/NonResidentTrusts.lean#L80), [`Canteen.ITA.NonResidentTrusts.Trust.deemedResident`](../../Canteen/ITA/S94/NonResidentTrusts.lean#L83), [`Canteen.ITA.NonResidentTrusts.Trust.jointlyLiable`](../../Canteen/ITA/S94/NonResidentTrusts.lean#L87), [`Canteen.ITA.NonResidentTrusts.entryGain`](../../Canteen/ITA/S94/NonResidentTrusts.lean#L100), [`Canteen.ITA.NonResidentTrusts.residentIncome`](../../Canteen/ITA/S94/NonResidentTrusts.lean#L108), [`Canteen.ITA.NonResidentTrusts.ceasesToBeResident`](../../Canteen/ITA/S94/NonResidentTrusts.lean#L114), [`Canteen.ITA.NonResidentTrusts.newYear`](../../Canteen/ITA/S94/NonResidentTrusts.lean#L121), [`Canteen.ITA.NonResidentTrusts.Person.recoveryLimit`](../../Canteen/ITA/S94/NonResidentTrusts.lean#L144), [`Canteen.ITA.NonResidentTrusts.Person.capped`](../../Canteen/ITA/S94/NonResidentTrusts.lean#L147), [`Canteen.ITA.NonResidentTrusts.Person.recoverable`](../../Canteen/ITA/S94/NonResidentTrusts.lean#L152), [`Canteen.ITA.NonResidentTrusts.exempt_not_deemed`](../../Canteen/ITA/S94/NonResidentTrusts.lean#L156), [`Canteen.ITA.NonResidentTrusts.resident_not_deemed`](../../Canteen/ITA/S94/NonResidentTrusts.lean#L159), [`Canteen.ITA.NonResidentTrusts.recoverable_le`](../../Canteen/ITA/S94/NonResidentTrusts.lean#L162), [`Canteen.ITA.NonResidentTrusts.electing_le`](../../Canteen/ITA/S94/NonResidentTrusts.lean#L167), [`Canteen.ITA.NonResidentTrusts.explain`](../../Canteen/ITA/S94/NonResidentTrusts.lean#L169)
+
+### R439. Non-resident trusts: what counts as a contribution, by whom, and for how much
+
+**Status:** proven · **Citation:** ITA 94(2) · **Uses:** R438
+
+Value shifts, transfers through intermediaries for tax reasons, guarantees, non-exempt services, issuances and purchases of fixed interests are contributions to a non-resident trust at their values; a transfer made at another's direction to avoid 94, to provide employee benefits, or by a controlled foreign affiliate at a resident's direction, or by a trust or partnership, is made jointly with that person or its contributors or members; and arm's length sales, ordinary-course financial institution loans and promoters' required units are not contributions.
+
+**Lean:** [`Canteen.ITA.DeemedContributions.Transaction`](../../Canteen/ITA/S94/DeemedContributions.lean#L38), [`Canteen.ITA.DeemedContributions.Transaction.amount`](../../Canteen/ITA/S94/DeemedContributions.lean#L58), [`Canteen.ITA.DeemedContributions.Joint`](../../Canteen/ITA/S94/DeemedContributions.lean#L68), [`Canteen.ITA.DeemedContributions.Joint.applies`](../../Canteen/ITA/S94/DeemedContributions.lean#L81), [`Canteen.ITA.DeemedContributions.contributors`](../../Canteen/ITA/S94/DeemedContributions.lean#L86), [`Canteen.ITA.DeemedContributions.stillContribution`](../../Canteen/ITA/S94/DeemedContributions.lean#L92), [`Canteen.ITA.DeemedContributions.total`](../../Canteen/ITA/S94/DeemedContributions.lean#L96), [`Canteen.ITA.DeemedContributions.exempt_service`](../../Canteen/ITA/S94/DeemedContributions.lean#L99), [`Canteen.ITA.DeemedContributions.sfi_loan`](../../Canteen/ITA/S94/DeemedContributions.lean#L100), [`Canteen.ITA.DeemedContributions.transferor_first`](../../Canteen/ITA/S94/DeemedContributions.lean#L101), [`Canteen.ITA.DeemedContributions.undirected`](../../Canteen/ITA/S94/DeemedContributions.lean#L102), [`Canteen.ITA.DeemedContributions.explain`](../../Canteen/ITA/S94/DeemedContributions.lean#L104)
 
 ### R70. A corporation's year, to taxable income and tax
 

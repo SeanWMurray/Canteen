@@ -437,6 +437,7 @@ import Canteen.ITA.S107.TrustInterestLosses
 import Canteen.ITA.S107.DistributionExceptions
 import Canteen.ITA.S107.SiftWindUps
 import Canteen.ITA.S94.NonResidentTrusts
+import Canteen.ITA.S94.DeemedContributions
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6419,6 +6420,20 @@ def blueprint : Blueprint where
             ``NonResidentTrusts.exempt_not_deemed, ``NonResidentTrusts.resident_not_deemed,
             ``NonResidentTrusts.recoverable_le, ``NonResidentTrusts.electing_le, ``NonResidentTrusts.explain],
           uses := ["R86", "R371", "R436"] },
+        { id := "R439", kind := .law, title := "Non-resident trusts: what counts as a contribution, by whom, and for how much", citation := "ITA 94(2)"
+          statement := "Value shifts, transfers through intermediaries for tax reasons, guarantees, non-exempt services, " ++
+            "issuances and purchases of fixed interests are contributions to a non-resident trust at their values; a " ++
+            "transfer made at another's direction to avoid 94, to provide employee benefits, or by a controlled " ++
+            "foreign affiliate at a resident's direction, or by a trust or partnership, is made jointly with that " ++
+            "person or its contributors or members; and arm's length sales, ordinary-course financial institution " ++
+            "loans and promoters' required units are not contributions."
+          lean := [``DeemedContributions.Transaction, ``DeemedContributions.Transaction.amount,
+            ``DeemedContributions.Joint, ``DeemedContributions.Joint.applies,
+            ``DeemedContributions.contributors, ``DeemedContributions.stillContribution,
+            ``DeemedContributions.total, ``DeemedContributions.exempt_service, ``DeemedContributions.sfi_loan,
+            ``DeemedContributions.transferor_first, ``DeemedContributions.undirected,
+            ``DeemedContributions.explain],
+          uses := ["R438"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
