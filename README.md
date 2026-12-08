@@ -541,6 +541,7 @@ Canteen/
     S97/PartnershipTransferBenefit.lean97(2), 85(1)(e.2): partnership transfer benefits and eligible derivatives
     S214/InterestDividendDesignation.lean214(16)(b), (17)(b): designating thin capitalization dividends
     S12/BadDebtRecovery.lean      12(1)(i.1), 39(11): bad debt recoveries on class 14.1 property
+    S13/ReacceleratedIncentive.leanITR 1100(2), 1104(4), (4.01): A.1 and B.1, and A by class and year
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

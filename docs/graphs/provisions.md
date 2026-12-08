@@ -489,8 +489,9 @@ flowchart BT
   v480["97(2) with 85(1)(e.2)"]:::prov
   v481["214(16)(b) designation"]:::prov
   v482["12(1)(i.1) recoveries"]:::prov
-  v483["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v484["50(2) bad personal-use debts"]:::prov
+  v483["ITR 1100(2) A.1, B.1"]:::prov
+  v484["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v485["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -653,13 +654,14 @@ flowchart BT
   v90 --> v481
   v432 --> v482
   v437 --> v482
-  v19 --> v483
-  v20 --> v483
-  v32 --> v483
-  v80 --> v483
-  v71 --> v483
-  v81 --> v483
-  v73 --> v483
-  v35 --> v483
+  v103 --> v483
+  v19 --> v484
+  v20 --> v484
+  v32 --> v484
+  v80 --> v484
+  v71 --> v484
+  v81 --> v484
+  v73 --> v484
+  v35 --> v484
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

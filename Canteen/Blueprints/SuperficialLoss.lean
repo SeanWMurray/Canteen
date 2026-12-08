@@ -474,6 +474,7 @@ import Canteen.ITA.S212.OtherBusinessWithholding
 import Canteen.ITA.S97.PartnershipTransferBenefit
 import Canteen.ITA.S214.InterestDividendDesignation
 import Canteen.ITA.S12.BadDebtRecovery
+import Canteen.ITA.S13.ReacceleratedIncentive
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6926,6 +6927,24 @@ def blueprint : Blueprint where
             ``BadDebtRecovery.explain, ``BadDebtRecovery.income_le_half, ``BadDebtRecovery.income_add_gain,
             ``BadDebtRecovery.no_loss_all_income],
           uses := ["R430", "R425", "R77", "R474"] },
+        { id := "R476", kind := .law, title := "The first-year CCA adjustment in full: A and A.1 by class and year, B.1, and the half-year exempt classes", citation := "ITR 1100(2), 1104(4), (4.01)"
+          statement := "The UCC on which the year's capital cost allowance is computed is adjusted by A(B) + A.1(B.1) − 0.5(C): " ++
+            "accelerated and reaccelerated investment incentive property and zero-emission property are enhanced by " ++
+            "factors set by class and year, other additions bear the half-year rule unless their class is exempt, and " ++
+            "dispositions over other additions reduce both enhanced amounts."
+          lean := [``ReacceleratedIncentive.Property, ``ReacceleratedIncentive.Facts,
+            ``ReacceleratedIncentive.zev, ``ReacceleratedIncentive.Property.conditions,
+            ``ReacceleratedIncentive.aiip, ``ReacceleratedIncentive.riip, ``ReacceleratedIncentive.inD,
+            ``ReacceleratedIncentive.inD1, ``ReacceleratedIncentive.halfYearExemptClass,
+            ``ReacceleratedIncentive.inF, ``ReacceleratedIncentive.d, ``ReacceleratedIncentive.d1,
+            ``ReacceleratedIncentive.fF, ``ReacceleratedIncentive.e, ``ReacceleratedIncentive.b,
+            ``ReacceleratedIncentive.b1, ``ReacceleratedIncentive.c, ``ReacceleratedIncentive.aFactor,
+            ``ReacceleratedIncentive.a1Factor, ``ReacceleratedIncentive.a, ``ReacceleratedIncentive.a1,
+            ``ReacceleratedIncentive.adjusted, ``ReacceleratedIncentive.rate,
+            ``ReacceleratedIncentive.maximum, ``ReacceleratedIncentive.explain, ``ReacceleratedIncentive.b_le,
+            ``ReacceleratedIncentive.b1_le, ``ReacceleratedIncentive.maximum_le,
+            ``ReacceleratedIncentive.general_half, ``ReacceleratedIncentive.related_used_not_riip],
+          uses := ["R96", "R209", "R217", "R475"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
