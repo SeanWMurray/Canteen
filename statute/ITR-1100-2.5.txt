@@ -1,0 +1,7 @@
+Income Tax Regulations, C.R.C., c. 945, subsection 1100(2.5)
+
+Source: Justice Canada consolidated regulations (XML), https://github.com/justicecanada/laws-lois-xml, file eng/regulations/C.R.C.,_c._945.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+ITR 1100(2.5) Where in a particular taxation year a taxpayer disposes of a property included in Class 10.1 in Schedule II that was owned by the taxpayer at the end of the immediately preceding taxation year,(a)the deduction allowed under subsection (1) in respect of the property in computing the taxpayer’s income for the year shall be determined as if the property had not been disposed of in the particular year and the number of days in the particular year were one-half of the number of days in the particular year otherwise determined; and(b)no amount shall be deducted under subsection (1) in respect of the property in computing the taxpayer’s income for any subsequent taxation year.

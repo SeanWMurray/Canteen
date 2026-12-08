@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 516 statements:** 497 proven, 16 encoded, 3 not formalized.
+**Status of the 517 statements:** 498 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -516,16 +516,17 @@ graph TD
   n503["R474 · Designating which interest payments are thin capitalization dividends"]:::proven
   n504["R475 · Recovering a bad debt on class 14.1 property"]:::proven
   n505["R476 · The first-year CCA adjustment in full: A and A.1 by class and year, B.1, and the half-year exempt classes"]:::proven
-  n506["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n507["R87 · The student loan interest credit"]:::proven
-  n508["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n509["R35 · An individual's year, to taxable income and tax"]:::proven
-  n510["R48 · The minimum tax"]:::proven
-  n511["R11 · The principal residence exemption"]:::proven
-  n512["R2 · Cost of the substituted property"]:::proven
-  n513["N1 · Inputs decided by other provisions"]:::notFormalized
-  n514["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n515["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n506["R477 · Passenger vehicles over the cost limit on acquisition from a related person, disposal and transfer"]:::proven
+  n507["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n508["R87 · The student loan interest credit"]:::proven
+  n509["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n510["R35 · An individual's year, to taxable income and tax"]:::proven
+  n511["R48 · The minimum tax"]:::proven
+  n512["R11 · The principal residence exemption"]:::proven
+  n513["R2 · Cost of the substituted property"]:::proven
+  n514["N1 · Inputs decided by other provisions"]:::notFormalized
+  n515["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n516["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1421,59 +1422,63 @@ graph TD
   n238 --> n505
   n246 --> n505
   n504 --> n505
-  n44 --> n506
-  n45 --> n506
-  n57 --> n506
-  n60 --> n506
-  n77 --> n506
-  n78 --> n506
-  n80 --> n506
-  n101 --> n506
-  n102 --> n506
-  n103 --> n506
-  n44 --> n509
-  n45 --> n509
-  n53 --> n509
-  n55 --> n509
-  n56 --> n509
-  n58 --> n509
-  n73 --> n509
-  n74 --> n509
-  n75 --> n509
-  n76 --> n509
-  n81 --> n509
-  n82 --> n509
-  n83 --> n509
-  n84 --> n509
-  n85 --> n509
-  n87 --> n509
-  n88 --> n509
-  n89 --> n509
-  n90 --> n509
-  n91 --> n509
-  n92 --> n509
-  n93 --> n509
-  n94 --> n509
-  n97 --> n509
-  n100 --> n509
-  n507 --> n509
-  n508 --> n509
+  n126 --> n506
+  n58 --> n506
+  n51 --> n506
+  n505 --> n506
+  n44 --> n507
+  n45 --> n507
+  n57 --> n507
+  n60 --> n507
+  n77 --> n507
+  n78 --> n507
+  n80 --> n507
+  n101 --> n507
+  n102 --> n507
+  n103 --> n507
+  n44 --> n510
+  n45 --> n510
+  n53 --> n510
+  n55 --> n510
+  n56 --> n510
+  n58 --> n510
+  n73 --> n510
+  n74 --> n510
+  n75 --> n510
+  n76 --> n510
+  n81 --> n510
+  n82 --> n510
+  n83 --> n510
+  n84 --> n510
+  n85 --> n510
+  n87 --> n510
+  n88 --> n510
+  n89 --> n510
+  n90 --> n510
+  n91 --> n510
+  n92 --> n510
+  n93 --> n510
+  n94 --> n510
+  n97 --> n510
+  n100 --> n510
+  n508 --> n510
   n509 --> n510
-  n44 --> n511
-  n50 --> n511
-  n11 --> n512
-  n1 --> n513
-  n5 --> n513
-  n6 --> n513
-  n8 --> n513
-  n37 --> n513
-  n512 --> n513
-  n38 --> n513
-  n30 --> n514
-  n32 --> n515
-  n34 --> n515
-  n39 --> n515
-  n42 --> n515
+  n510 --> n511
+  n44 --> n512
+  n50 --> n512
+  n11 --> n513
+  n1 --> n514
+  n5 --> n514
+  n6 --> n514
+  n8 --> n514
+  n37 --> n514
+  n513 --> n514
+  n38 --> n514
+  n30 --> n515
+  n32 --> n516
+  n34 --> n516
+  n39 --> n516
+  n42 --> n516
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1996,16 +2001,17 @@ graph TD
   n503["R474"]:::proven
   n504["R475"]:::proven
   n505["R476"]:::proven
-  n506["R70"]:::proven
-  n507["R87"]:::proven
-  n508["R94"]:::proven
-  n509["R35"]:::proven
-  n510["R48"]:::proven
-  n511["R11"]:::proven
-  n512["R2"]:::proven
-  n513["N1"]:::notFormalized
-  n514["N2"]:::notFormalized
-  n515["N4"]:::notFormalized
+  n506["R477"]:::proven
+  n507["R70"]:::proven
+  n508["R87"]:::proven
+  n509["R94"]:::proven
+  n510["R35"]:::proven
+  n511["R48"]:::proven
+  n512["R11"]:::proven
+  n513["R2"]:::proven
+  n514["N1"]:::notFormalized
+  n515["N2"]:::notFormalized
+  n516["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2988,68 +2994,72 @@ graph TD
   n238 -.-> n505
   n246 -.-> n505
   n504 -.-> n505
-  n44 --> n506
-  n57 --> n506
-  n45 --> n506
-  n101 --> n506
-  n102 --> n506
-  n103 --> n506
-  n78 --> n506
-  n77 --> n506
-  n80 --> n506
-  n60 -.-> n506
-  n93 --> n509
-  n55 --> n509
-  n94 --> n509
-  n81 --> n509
-  n91 --> n509
-  n84 --> n509
-  n58 --> n509
-  n87 --> n509
-  n97 --> n509
-  n508 --> n509
-  n44 --> n509
-  n73 --> n509
-  n56 --> n509
-  n100 --> n509
-  n92 --> n509
-  n85 --> n509
-  n53 --> n509
-  n45 --> n509
-  n89 --> n509
-  n90 --> n509
-  n507 --> n509
-  n82 --> n509
-  n74 --> n509
-  n83 --> n509
-  n76 --> n509
-  n75 --> n509
-  n88 -.-> n509
+  n126 --> n506
+  n58 -.-> n506
+  n51 -.-> n506
+  n505 -.-> n506
+  n44 --> n507
+  n57 --> n507
+  n45 --> n507
+  n101 --> n507
+  n102 --> n507
+  n103 --> n507
+  n78 --> n507
+  n77 --> n507
+  n80 --> n507
+  n60 -.-> n507
+  n93 --> n510
   n55 --> n510
-  n509 --> n510
+  n94 --> n510
   n81 --> n510
   n91 --> n510
   n84 --> n510
   n58 --> n510
   n87 --> n510
+  n97 --> n510
+  n509 --> n510
+  n44 --> n510
   n73 --> n510
-  n45 --> n510
+  n56 --> n510
   n100 --> n510
-  n44 -.-> n511
-  n50 -.-> n511
-  n11 -.-> n512
-  n1 -.-> n513
-  n5 -.-> n513
-  n6 -.-> n513
-  n8 -.-> n513
-  n37 -.-> n513
-  n512 -.-> n513
-  n38 -.-> n513
-  n30 -.-> n514
-  n32 -.-> n515
-  n34 -.-> n515
-  n39 -.-> n515
-  n42 -.-> n515
+  n92 --> n510
+  n85 --> n510
+  n53 --> n510
+  n45 --> n510
+  n89 --> n510
+  n90 --> n510
+  n508 --> n510
+  n82 --> n510
+  n74 --> n510
+  n83 --> n510
+  n76 --> n510
+  n75 --> n510
+  n88 -.-> n510
+  n55 --> n511
+  n510 --> n511
+  n81 --> n511
+  n91 --> n511
+  n84 --> n511
+  n58 --> n511
+  n87 --> n511
+  n73 --> n511
+  n45 --> n511
+  n100 --> n511
+  n44 -.-> n512
+  n50 -.-> n512
+  n11 -.-> n513
+  n1 -.-> n514
+  n5 -.-> n514
+  n6 -.-> n514
+  n8 -.-> n514
+  n37 -.-> n514
+  n513 -.-> n514
+  n38 -.-> n514
+  n30 -.-> n515
+  n32 -.-> n516
+  n34 -.-> n516
+  n39 -.-> n516
+  n42 -.-> n516
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -7116,6 +7126,14 @@ Half of an amount recovered on a debt deducted under 20(4.2) is split: the share
 The UCC on which the year's capital cost allowance is computed is adjusted by A(B) + A.1(B.1) − 0.5(C): accelerated and reaccelerated investment incentive property and zero-emission property are enhanced by factors set by class and year, other additions bear the half-year rule unless their class is exempt, and dispositions over other additions reduce both enhanced amounts.
 
 **Lean:** [`Canteen.ITA.ReacceleratedIncentive.Property`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L50), [`Canteen.ITA.ReacceleratedIncentive.Facts`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L69), [`Canteen.ITA.ReacceleratedIncentive.zev`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L82), [`Canteen.ITA.ReacceleratedIncentive.Property.conditions`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L84), [`Canteen.ITA.ReacceleratedIncentive.aiip`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L87), [`Canteen.ITA.ReacceleratedIncentive.riip`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L91), [`Canteen.ITA.ReacceleratedIncentive.inD`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L95), [`Canteen.ITA.ReacceleratedIncentive.inD1`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L98), [`Canteen.ITA.ReacceleratedIncentive.halfYearExemptClass`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L101), [`Canteen.ITA.ReacceleratedIncentive.inF`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L105), [`Canteen.ITA.ReacceleratedIncentive.d`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L111), [`Canteen.ITA.ReacceleratedIncentive.d1`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L112), [`Canteen.ITA.ReacceleratedIncentive.fF`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L113), [`Canteen.ITA.ReacceleratedIncentive.e`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L114), [`Canteen.ITA.ReacceleratedIncentive.b`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L116), [`Canteen.ITA.ReacceleratedIncentive.b1`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L117), [`Canteen.ITA.ReacceleratedIncentive.c`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L118), [`Canteen.ITA.ReacceleratedIncentive.aFactor`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L123), [`Canteen.ITA.ReacceleratedIncentive.a1Factor`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L137), [`Canteen.ITA.ReacceleratedIncentive.a`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L149), [`Canteen.ITA.ReacceleratedIncentive.a1`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L151), [`Canteen.ITA.ReacceleratedIncentive.adjusted`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L155), [`Canteen.ITA.ReacceleratedIncentive.rate`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L158), [`Canteen.ITA.ReacceleratedIncentive.maximum`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L165), [`Canteen.ITA.ReacceleratedIncentive.explain`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L168), [`Canteen.ITA.ReacceleratedIncentive.b_le`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L178), [`Canteen.ITA.ReacceleratedIncentive.b1_le`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L179), [`Canteen.ITA.ReacceleratedIncentive.maximum_le`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L181), [`Canteen.ITA.ReacceleratedIncentive.general_half`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L183), [`Canteen.ITA.ReacceleratedIncentive.related_used_not_riip`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L188)
+
+### R477. Passenger vehicles over the cost limit on acquisition from a related person, disposal and transfer
+
+**Status:** proven · **Citation:** ITA 13(2), 13(7)(h), (i)(ii), 20(4), 20(16.1)(a), 85(1)(e.4); ITR 1100(2.5) · **Uses:** R97, R24, R17, R476
+
+A Class 10.1 vehicle gives neither recapture nor a terminal loss, half a year's allowance in the year it is sold, no bad debt deduction on unpaid proceeds, and rolls into a related corporation only at its UCC; one bought from a related person costs at most that person's cost amount; and a zero-emission or immediately expensed vehicle over the limit credits its class with only the limited share of its proceeds.
+
+**Lean:** [`Canteen.ITA.VehicleDisposition.Facts`](../../Canteen/ITA/S13/VehicleDisposition.lean#L37), [`Canteen.ITA.VehicleDisposition.limit`](../../Canteen/ITA/S13/VehicleDisposition.lean#L59), [`Canteen.ITA.VehicleDisposition.class10_1`](../../Canteen/ITA/S13/VehicleDisposition.lean#L62), [`Canteen.ITA.VehicleDisposition.prorated`](../../Canteen/ITA/S13/VehicleDisposition.lean#L65), [`Canteen.ITA.VehicleDisposition.capitalCost`](../../Canteen/ITA/S13/VehicleDisposition.lean#L70), [`Canteen.ITA.VehicleDisposition.cTerm`](../../Canteen/ITA/S13/VehicleDisposition.lean#L78), [`Canteen.ITA.VehicleDisposition.credited`](../../Canteen/ITA/S13/VehicleDisposition.lean#L81), [`Canteen.ITA.VehicleDisposition.excess`](../../Canteen/ITA/S13/VehicleDisposition.lean#L88), [`Canteen.ITA.VehicleDisposition.recapture`](../../Canteen/ITA/S13/VehicleDisposition.lean#L91), [`Canteen.ITA.VehicleDisposition.terminalLoss`](../../Canteen/ITA/S13/VehicleDisposition.lean#L94), [`Canteen.ITA.VehicleDisposition.disposalYearCca`](../../Canteen/ITA/S13/VehicleDisposition.lean#L97), [`Canteen.ITA.VehicleDisposition.badDebtAllowed`](../../Canteen/ITA/S13/VehicleDisposition.lean#L100), [`Canteen.ITA.VehicleDisposition.transferElectedAmount`](../../Canteen/ITA/S13/VehicleDisposition.lean#L103), [`Canteen.ITA.VehicleDisposition.transfereeCapitalCost`](../../Canteen/ITA/S13/VehicleDisposition.lean#L107), [`Canteen.ITA.VehicleDisposition.explain`](../../Canteen/ITA/S13/VehicleDisposition.lean#L111), [`Canteen.ITA.VehicleDisposition.class10_1_neutral`](../../Canteen/ITA/S13/VehicleDisposition.lean#L123), [`Canteen.ITA.VehicleDisposition.credited_le`](../../Canteen/ITA/S13/VehicleDisposition.lean#L127), [`Canteen.ITA.VehicleDisposition.related_le_value`](../../Canteen/ITA/S13/VehicleDisposition.lean#L129), [`Canteen.ITA.VehicleDisposition.transferee_le`](../../Canteen/ITA/S13/VehicleDisposition.lean#L136)
 
 ### R70. A corporation's year, to taxable income and tax
 

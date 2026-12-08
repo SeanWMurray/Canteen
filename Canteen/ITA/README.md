@@ -473,6 +473,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S214/InterestDividendDesignation.lean`: 214(16)(b), (17)(b): designating which interest payments are thin capitalization dividends
 - `S12/BadDebtRecovery.lean`: 12(1)(i.1), 20(4.2), 39(11): recovering a bad debt on class 14.1 property
 - `S13/ReacceleratedIncentive.lean`: ITR 1100(2), 1104(4), (4.01): the first-year CCA adjustment in full, with A.1 and B.1
+- `S13/VehicleDisposition.lean`: 13(2), 13(7)(h), (i)(ii), 20(4), 20(16.1)(a), 85(1)(e.4), ITR 1100(2.5): passenger vehicles over the limit on disposal and transfer
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

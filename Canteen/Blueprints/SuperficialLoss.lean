@@ -475,6 +475,7 @@ import Canteen.ITA.S97.PartnershipTransferBenefit
 import Canteen.ITA.S214.InterestDividendDesignation
 import Canteen.ITA.S12.BadDebtRecovery
 import Canteen.ITA.S13.ReacceleratedIncentive
+import Canteen.ITA.S13.VehicleDisposition
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6945,6 +6946,21 @@ def blueprint : Blueprint where
             ``ReacceleratedIncentive.b1_le, ``ReacceleratedIncentive.maximum_le,
             ``ReacceleratedIncentive.general_half, ``ReacceleratedIncentive.related_used_not_riip],
           uses := ["R96", "R209", "R217", "R475"] },
+        { id := "R477", kind := .law, title := "Passenger vehicles over the cost limit on acquisition from a related person, disposal and transfer", citation := "ITA 13(2), 13(7)(h), (i)(ii), 20(4), 20(16.1)(a), 85(1)(e.4); ITR 1100(2.5)"
+          statement := "A Class 10.1 vehicle gives neither recapture nor a terminal loss, half a year's allowance in the year it " ++
+            "is sold, no bad debt deduction on unpaid proceeds, and rolls into a related corporation only at its UCC; " ++
+            "one bought from a related person costs at most that person's cost amount; and a zero-emission or " ++
+            "immediately expensed vehicle over the limit credits its class with only the limited share of its " ++
+            "proceeds."
+          lean := [``VehicleDisposition.Facts, ``VehicleDisposition.limit, ``VehicleDisposition.class10_1,
+            ``VehicleDisposition.prorated, ``VehicleDisposition.capitalCost, ``VehicleDisposition.cTerm,
+            ``VehicleDisposition.credited, ``VehicleDisposition.excess, ``VehicleDisposition.recapture,
+            ``VehicleDisposition.terminalLoss, ``VehicleDisposition.disposalYearCca,
+            ``VehicleDisposition.badDebtAllowed, ``VehicleDisposition.transferElectedAmount,
+            ``VehicleDisposition.transfereeCapitalCost, ``VehicleDisposition.explain,
+            ``VehicleDisposition.class10_1_neutral, ``VehicleDisposition.credited_le,
+            ``VehicleDisposition.related_le_value, ``VehicleDisposition.transferee_le],
+          uses := ["R97", "R24", "R17", "R476"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
