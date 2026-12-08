@@ -456,8 +456,9 @@ flowchart BT
   v447["94(8.1)-(17) electing contributors"]:::prov
   v448["110.6(32), (33) 2025 flow-through gains"]:::prov
   v449["212(3.8)-(3.94) back-to-back links"]:::prov
-  v450["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v451["50(2) bad personal-use debts"]:::prov
+  v450["218 parent lending subsidiary"]:::prov
+  v451["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v452["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -613,13 +614,13 @@ flowchart BT
   v385 --> v416
   v385 --> v417
   v385 --> v424
-  v19 --> v450
-  v20 --> v450
-  v32 --> v450
-  v80 --> v450
-  v71 --> v450
-  v81 --> v450
-  v73 --> v450
-  v35 --> v450
+  v19 --> v451
+  v20 --> v451
+  v32 --> v451
+  v80 --> v451
+  v71 --> v451
+  v81 --> v451
+  v73 --> v451
+  v35 --> v451
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

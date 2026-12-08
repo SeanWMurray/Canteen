@@ -470,6 +470,7 @@ import Canteen.ITA.S94.DeemedContributions
 import Canteen.ITA.S94.ElectingContributors
 import Canteen.ITA.S110_6.FlowThroughGains2025
 import Canteen.ITA.S212.BackToBackLinks
+import Canteen.ITA.S218.ParentLendingSubsidiary
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -985,3 +986,4 @@ import Canteen.Tests.DeemedContributions
 import Canteen.Tests.ElectingContributors
 import Canteen.Tests.FlowThroughGains2025
 import Canteen.Tests.BackToBackLinks
+import Canteen.Tests.ParentLendingSubsidiary

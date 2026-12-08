@@ -441,6 +441,7 @@ import Canteen.ITA.S94.DeemedContributions
 import Canteen.ITA.S94.ElectingContributors
 import Canteen.ITA.S110_6.FlowThroughGains2025
 import Canteen.ITA.S212.BackToBackLinks
+import Canteen.ITA.S218.ParentLendingSubsidiary
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6477,6 +6478,17 @@ def blueprint : Blueprint where
             ``BackToBackLinks.arms_length_needs_purpose, ``BackToBackLinks.plain_share,
             ``BackToBackLinks.explain],
           uses := ["R284", "R441"] },
+        { id := "R443", kind := .law, title := "A non-resident parent's Canadian-dollar borrowing on-lent to its Canadian lending subsidiary", citation := "ITA 218"
+          statement := "Where a non-resident parent borrows in Canadian dollars from a Canadian resident (or a non-resident " ++
+            "insurer in Canada) and on-lends at the same rate to its wholly owned Canadian lending subsidiary, " ++
+            "directly or through a wholly owned Canadian holding company, the parent is the subsidiary's agent and " ++
+            "the interest is paid by the subsidiary straight to the creditor, if the parent and creditor elect, for " ++
+            "interest paid no more than 12 months before the election."
+          lean := [``ParentLendingSubsidiary.Route, ``ParentLendingSubsidiary.Arrangement,
+            ``ParentLendingSubsidiary.Arrangement.elected, ``ParentLendingSubsidiary.Arrangement.applies,
+            ``ParentLendingSubsidiary.Arrangement.paidToNonResident, ``ParentLendingSubsidiary.needs_election,
+            ``ParentLendingSubsidiary.other_route, ``ParentLendingSubsidiary.explain],
+          uses := ["R82", "R442"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
