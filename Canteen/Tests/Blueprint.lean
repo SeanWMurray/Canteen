@@ -579,6 +579,7 @@ R478: proven
 R479: proven
 R480: proven
 R481: proven
+R482: proven
 R70: proven
 R87: proven
 R94: proven

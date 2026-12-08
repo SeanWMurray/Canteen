@@ -23,8 +23,8 @@ and the 3 after, **(4)** claimed oldest first, each only to the extent not alrea
 acquisition of control, a credit crosses it only in the proportion that the Part I tax was on income of a business
 carried on throughout.
 
-Balance sheet amounts are given. The life insurer formulas (190.13(b), (c); 190.11(b), (c)) and the authorized foreign
-bank rules are not encoded. Proportions are rounded down to the cent.
+Balance sheet amounts are given. The life insurer formulas (190.13(b), (c); 190.11(b), (c)), the authorized foreign
+bank rules and 190.15(5), (6) are in `InsurerAndForeignBankCapital`. Proportions are rounded down to the cent.
 -/
 
 namespace Canteen.ITA.FinancialInstitutionsCapitalTax

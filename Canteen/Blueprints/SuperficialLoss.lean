@@ -480,6 +480,7 @@ import Canteen.ITA.S13.CostStepAndTerminalLoss
 import Canteen.ITA.S191.LiabilityTransfer
 import Canteen.ITA.S66.ResourceControlTiming
 import Canteen.ITA.S66.ForeignExplorationDeduction
+import Canteen.ITA.S190.InsurerAndForeignBankCapital
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -7013,6 +7014,30 @@ def blueprint : Blueprint where
             ``ForeignExplorationDeduction.explain, ``ForeignExplorationDeduction.deduction_le,
             ``ForeignExplorationDeduction.no_income_tenth],
           uses := ["R207", "R335", "R480"] },
+        { id := "R482", kind := .law, title := "Part VI capital tax on life insurers and authorized foreign banks, with Regulations 8600 and 8605", citation := "ITA 190.11(b), (c), 190.13(b)-(d), 190.14, 190.15(5), (6); ITR 8600, 8605"
+          statement := "A resident life insurer's capital is A + B + 0.9C - 0.9D - E, and its taxable capital employed in Canada " ++
+            "is its taxable capital, adjusted for its foreign insurance subsidiaries, in the proportion of its " ++
+            "Canadian reserve liabilities to its total reserve liabilities plus theirs; a non-resident life insurer's " ++
+            "is all of its branch capital, without reserves; an authorized foreign bank's capital is 10% of its " ++
+            "risk-weighted assets plus its capital deductions."
+          lean := [``InsurerAndForeignBankCapital.ReserveLiabilities,
+            ``InsurerAndForeignBankCapital.ReserveLiabilities.total,
+            ``InsurerAndForeignBankCapital.ForeignSubsidiary,
+            ``InsurerAndForeignBankCapital.ForeignSubsidiary.qualifies,
+            ``InsurerAndForeignBankCapital.ForeignSubsidiary.capital,
+            ``InsurerAndForeignBankCapital.ForeignSubsidiary.invested, ``InsurerAndForeignBankCapital.added,
+            ``InsurerAndForeignBankCapital.subtracted, ``InsurerAndForeignBankCapital.reserveAddition,
+            ``InsurerAndForeignBankCapital.lifeProportion, ``InsurerAndForeignBankCapital.Kind,
+            ``InsurerAndForeignBankCapital.Branch.partVICapital, ``InsurerAndForeignBankCapital.Kind.capital,
+            ``InsurerAndForeignBankCapital.eligible, ``InsurerAndForeignBankCapital.investment,
+            ``InsurerAndForeignBankCapital.taxableCapital, ``InsurerAndForeignBankCapital.Facts,
+            ``InsurerAndForeignBankCapital.Facts.employedInCanada, ``InsurerAndForeignBankCapital.Facts.gross,
+            ``InsurerAndForeignBankCapital.sameCalendarYear, ``InsurerAndForeignBankCapital.RelatedBy,
+            ``InsurerAndForeignBankCapital.RelatedBy.related, ``InsurerAndForeignBankCapital.explain,
+            ``InsurerAndForeignBankCapital.partVI_le_partI3, ``InsurerAndForeignBankCapital.added_subtracted,
+            ``InsurerAndForeignBankCapital.nonqualifying_ignored, ``InsurerAndForeignBankCapital.taxable_le,
+            ``InsurerAndForeignBankCapital.crown_not_related],
+          uses := ["R231", "R375"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
