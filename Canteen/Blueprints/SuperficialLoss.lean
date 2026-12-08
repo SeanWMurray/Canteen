@@ -436,6 +436,7 @@ import Canteen.ITA.S70.FarmTrustRollovers
 import Canteen.ITA.S107.TrustInterestLosses
 import Canteen.ITA.S107.DistributionExceptions
 import Canteen.ITA.S107.SiftWindUps
+import Canteen.ITA.S94.NonResidentTrusts
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6400,6 +6401,24 @@ def blueprint : Blueprint where
             ``SiftWindUps.not_both, ``SiftWindUps.cost_from, ``SiftWindUps.bump_le, ``SiftWindUps.late,
             ``SiftWindUps.explain],
           uses := ["R32", "R89", "R436"] },
+        { id := "R438", kind := .law, title := "Non-resident trusts deemed resident: contributors and beneficiaries, entry, electing trusts, ceasing to be deemed resident, and the recovery limit", citation := "ITA 94(1), (3), (5) to (8)"
+          statement := "A non-resident trust (not an exempt foreign trust) with a resident contributor, or a resident " ++
+            "beneficiary while there is a connected contributor, is deemed resident for the year: on entry after a " ++
+            "non-resident year it is deemed to dispose of its non-excluded property at value; its resident " ++
+            "contributors (other than electing ones) and beneficiaries share its liability, capped for small " ++
+            "contributors and beneficiaries at what they received or contributed less amounts recovered; an electing " ++
+            "trust is taxed only on its resident portion; and it ceases to be resident when it loses them or becomes " ++
+            "an exempt foreign trust."
+          lean := [``NonResidentTrusts.Contribution.atNonResidentTime,
+            ``NonResidentTrusts.Contributor.residentContributor, ``NonResidentTrusts.Contributor.connected,
+            ``NonResidentTrusts.Trust.hasResidentBeneficiary, ``NonResidentTrusts.Trust.deemedResident,
+            ``NonResidentTrusts.Trust.jointlyLiable, ``NonResidentTrusts.entryGain,
+            ``NonResidentTrusts.residentIncome, ``NonResidentTrusts.ceasesToBeResident,
+            ``NonResidentTrusts.newYear, ``NonResidentTrusts.Person.recoveryLimit,
+            ``NonResidentTrusts.Person.capped, ``NonResidentTrusts.Person.recoverable,
+            ``NonResidentTrusts.exempt_not_deemed, ``NonResidentTrusts.resident_not_deemed,
+            ``NonResidentTrusts.recoverable_le, ``NonResidentTrusts.electing_le, ``NonResidentTrusts.explain],
+          uses := ["R86", "R371", "R436"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
