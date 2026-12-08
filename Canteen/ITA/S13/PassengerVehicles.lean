@@ -23,8 +23,9 @@ amount plus taxes: $800 from 2001 to 2021, $900 in 2022, $950 in 2023, $1,050 in
 manufacturer's list price); D the interest at the prescribed rate on refundable amounts over $1,000, E
 reimbursements.
 
-The sales tax rate (for the B elements of 7307) and D are given. Acquisitions and leases before 2001,
-designated immediate expensing property, and 13(2), 20(4), (16.1) and 85(1)(e.4) are not encoded.
+The sales tax rate (for the B elements of 7307) and D are given. Acquisitions and leases before 2001 are not encoded;
+13(2), 13(7)(h), 20(4), 20(16.1)(a), 85(1)(e.4) and the proceeds of zero-emission and designated immediate expensing
+vehicles over the limit are in `VehicleDisposition`.
 -/
 
 namespace Canteen.ITA.PassengerVehicles

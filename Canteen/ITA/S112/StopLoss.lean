@@ -46,8 +46,11 @@ import Canteen.ITA.S38.CapitalGains
   applies; **(5.6)** and the 365-day conditions are read out where the disposition is under 142.5(2) or 142.6(1)(b), or
   the share was mark-to-market property of a financial institution.
 * **112(6.1)** a dividend is qualified unless received under 84(3), in which case only if received by an
-  individual, or by a private corporation from another private corporation (the trust and partnership
-  cases are not encoded).
+  individual, or by a private corporation from another private corporation; for a share a trust holds, if the trust
+  keeps it ((iii)(A), which I read as not designating it under 104(19)) or designates it to an individual, to a
+  private corporation (from a private corporation), to a trust that does not designate it further or to a
+  partnership of such persons, or establishes that it reaches one ((B), (C)); for a share a partnership holds, if the
+  member is such an individual or corporation, or a trust member designates it to such a beneficiary ((iv)).
 
 The reduction is applied as a lower adjusted cost base, which reduces the loss by the same amount and
 leaves a gain unchanged. For 112(3.1), the loss given is the partner's share. For (3.3), the dividends
@@ -83,6 +86,9 @@ structure Dividend where
   onRedemption : Bool := false
   /-- 112(6.1)(b)(ii): received by a private corporation from another private corporation. -/
   privateToPrivate : Bool := false
+  /-- 112(6.1)(b)(iii)(B), (C), (iv): for a share a trust or partnership holds, the dividend designated to (or
+  included in the income of) a beneficiary or member described there, or established to reach one. -/
+  recipientQualifies : Bool := false
   /-- 112(3.01)(a): the holder and non-arm's length persons held no more than 5% of any class. -/
   smallHolding : Bool := false
   /-- 112(3.1)(c): designated by a trust partner under 104(19) or (20) to a corporation, partnership or trust. -/
@@ -127,9 +133,15 @@ structure Facts where
 /-- The 365-day condition, met or read out by 112(5.6). -/
 def held (f : Facts) : Bool := f.held365 || f.noHoldingPeriod
 
+/-- 112(6.1)(b)(iii): for a share a trust holds. -/
+def trustQualified (d : Dividend) : Bool :=
+  !d.onRedemption || d.privateToPrivate || d.recipientQualifies ||
+    (d.designatedUnder != some .s104_19 && !d.designatedToNonIndividual)
+
 /-- 112(6.1). -/
 def qualified (f : Facts) (d : Dividend) : Bool :=
-  !d.onRedemption || f.individual || d.privateToPrivate
+  if f.trustHolder then trustQualified d
+  else !d.onRedemption || f.individual || d.privateToPrivate || d.recipientQualifies
 
 /-- 112(3.01): excluded from the reduction (for 112(3) only). -/
 def excluded (f : Facts) (d : Dividend) : Bool :=
@@ -170,11 +182,11 @@ def taxableReceived (f : Facts) : Cents :=
   ((f.dividends.filter fun d => match d.kind with | .taxable _ => true | _ => false).map (·.amount)).sum
 
 /-- 112(3.31), (3.32): a qualified dividend on a small holding owned 365 days, left out for a trust. -/
-def trustExcluded (f : Facts) (d : Dividend) : Bool := (!d.onRedemption || d.privateToPrivate) && d.smallHolding && held f
+def trustExcluded (f : Facts) (d : Dividend) : Bool := trustQualified d && d.smallHolding && held f
 
 /-- 112(4.2), (4.21), (4.22): what a dividend counts for against a trust's loss on a share that is not capital property. -/
 def trustInventory (f : Facts) (d : Dividend) : Cents :=
-  let q := (!d.onRedemption || d.privateToPrivate) && held f
+  let q := trustQualified d && held f
   let a := if d.designatedUnder == some .s104_20 || (q && d.smallHolding) then 0 else d.amount
   let b := if d.designatedUnder.isNone || (q && d.beneficiarySmallHolding) then 0 else d.amount
   a + b

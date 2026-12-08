@@ -35,8 +35,9 @@ the transferor's Part VI.1 tax: (c) the transferor deducts it, (d) the transfere
 **(1.1)** Property given for the agreement is disposed of and acquired at fair market value, with no other inclusion,
 deduction or benefit.
 
-Relatedness, the class and type of each share, and the main-purpose tests are facts or judgment calls; 191(1)(c) and
-the financial intermediary and private holding corporation definitions are given; 191.3(2) to (6) are not modelled.
+Relatedness, the class and type of each share, and the main-purpose tests are facts or judgment calls; 191(1)(c) and the
+financial intermediary and private holding corporation definitions are given; 191.3(2), (4) and (6) are in
+`LiabilityTransfer`.
 -/
 
 namespace Canteen.ITA.ExcludedDividends

@@ -17,8 +17,8 @@ deducted as bad in an earlier year are included.
 For each receivable: whether it has been included in income (a trade receivable from sales, as opposed to a loan, say),
 and whether it is doubtful (with the reasonable reserve for it) or has been established to be bad (a fact or a judgment
 call). A reserve is never more than the debt. The lenders' and financial institutions' parts, 20(1)(l)(ii) and
-20(1)(p)(ii), are in `LendingReserves`; 12(1)(i.1) is not encoded. A debt not included in income that goes bad is a
-capital loss, if anything (50(1), `BadDebtOrShare`).
+20(1)(p)(ii), are in `LendingReserves`; 12(1)(i.1) is in `BadDebtRecovery`. A debt not included in income that goes bad
+is a capital loss, if anything (50(1), `BadDebtOrShare`).
 -/
 
 namespace Canteen.ITA.DoubtfulDebts

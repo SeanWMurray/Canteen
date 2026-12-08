@@ -1537,6 +1537,8 @@ It cannot prove that the definitions match the Act. That is what this review is 
 
 550. **Resource property before a loss restriction event, 66(11.4), (11.5).** The holding history with (11.5) applied and the principal-business status are given; the 12 months run back to the same day of the previous year.
 
+551. **Redemption dividends on shares held by trusts and partnerships, 112(6.1)(b)(iii), (iv).** (iii)(A) ("the dividend is received by the trust") is read as a dividend the trust keeps, not designated under 104(19); read literally it would cover every dividend on a trust's share and leave (B) and (C) with nothing to do. The beneficiary's or member's description is given as one fact.
+
 ## Reviewer checklist
 
 - [ ] Each row of the table matches the statute text.

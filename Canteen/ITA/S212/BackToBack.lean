@@ -33,7 +33,7 @@ where tax would be higher paid to the *ultimate licensor*: the taxpayer is deeme
 E the rate on the immediate licensor.
 
 The (3.1)(c) and (3.9)(b) linkage and purpose tests are facts or judgment calls; amounts at each time of the period are
-given, one entry per time. (3.8), (3.81) and (3.92) to (3.94) are not modelled.
+given, one entry per time. (3.8), (3.81) and (3.92) to (3.94) are in `BackToBackLinks`.
 -/
 
 namespace Canteen.ITA.BackToBack

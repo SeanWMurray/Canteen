@@ -30,6 +30,20 @@ example : cda newco = 5000000 := by decide
 example : eligibleRDTOH newco = 600000 ∧ nonEligibleRDTOH newco = 2000000 := by decide
 -- A public Newco: none.
 example : eligibleRDTOH { newco with privateAfter := false } = 0 := by decide
+-- (aa)(ii): Bco was a public corporation at the end of its last year, or 129(1.2) would have reached its dividend:
+-- its refundable dividend tax on hand stays behind.
+def bcoPublic : Predecessor := { bco with privateAtEnd := false, nonEligibleRefund := 0 }
+example : nonEligibleRDTOH { newco with predecessors := [aco, bcoPublic] } = 2000000 := by decide
+def bco1292 : Predecessor := { bco with section129_1_2 := true, nonEligibleRefund := 0 }
+def bcoPrivate : Predecessor := { bco with nonEligibleRefund := 0 }
+example : nonEligibleRDTOH { newco with predecessors := [aco, bco1292] } = 2000000 := by decide
+example : nonEligibleRDTOH { newco with predecessors := [aco, bcoPrivate] } = 2500000 := by decide
+-- (b): Aco farmed on the cash method, including $12,000 under 28(1)(b) and (c) for its last year: Newco's inventory
+-- cost rises by that, and Newco, also on the cash method, is deemed to have paid it in its first year.
+def farmco : Facts :=
+  { newco with predecessors := [{ aco with cashFarmAmounts := 1200000 }, bco], cashMethodAfter := true }
+example : inventoryCost farmco = 6200000 ∧ cashFarmPurchase farmco = 1200000 := by decide
+example : cashFarmPurchase { farmco with cashMethodAfter := false } = 0 := by decide
 -- (2.1): losses continue.
 example : nonCapitalLosses newco = 7000000 ∧ netCapitalLosses newco = 2500000 := by decide
 -- (2.11): a vertical amalgamation carries back to the parent.

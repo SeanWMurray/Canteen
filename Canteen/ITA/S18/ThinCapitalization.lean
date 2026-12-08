@@ -21,7 +21,7 @@ month, excluding shares of classes owned by others than specified non-resident s
 Which debts are "outstanding debts to specified non-residents" (to non-resident specified shareholders, owning 25% or
 more of votes or value, and persons not at arm's length with them) and which shareholders are specified non-resident
 shareholders are given, month by month, as amounts. Trusts (18(5)(b)), non-resident corporations ((c)) and 18(5) to (8)
-are in `ThinCapExtensions`; 214(16)(b) (the designation among payments) is not encoded.
+are in `ThinCapExtensions`; 214(16)(b) (the designation among payments) is in `InterestDividendDesignation`.
 
 **214(16)(a)** Interest paid or credited by a corporation resident in Canada to a non-resident is deemed, for Part XIII,
 a dividend to the extent it is not deductible because of 18(4); **214(17)(a)** interest payable for the year and not

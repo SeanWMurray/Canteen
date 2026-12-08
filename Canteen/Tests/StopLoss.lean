@@ -97,4 +97,21 @@ example : reduction { trustInv with held365 := true, dividends := trustInv.divid
 example : reduction { corporation with stopLossOff := true } sale.loss = 0 ∧ reduction { trustInv with stopLossOff := true } sale.loss = 0 := by
   decide
 
+-- 112(6.1)(b)(iii): a trust's small holding, owned a year, redeemed: the 84(3) dividend designated under 104(19) to a
+-- public corporation is not qualified, so it reduces the loss; designated to a private corporation (from a private
+-- corporation) or kept by the trust, it is qualified and left out.
+def trustRedemption : Dividend := { amount := 5000000, kind := .taxable, onRedemption := true, smallHolding := true,
+                                    designatedToNonIndividual := true, designatedUnder := some .s104_19 }
+def trustRedeems : Facts :=
+  { individual := false, trustHolder := true, held365 := true, dividends := [trustRedemption] }
+def toPrivate : Dividend := { trustRedemption with recipientQualifies := true }
+def kept : Dividend := { trustRedemption with designatedUnder := none, designatedToNonIndividual := false }
+example : reduction trustRedeems sale.loss = 5000000 := by decide
+example : reduction { trustRedeems with dividends := [toPrivate] } sale.loss = 0 := by decide
+example : trustQualified kept = true := by decide
+-- (iv): a partnership's redemption dividend, the corporate member public: not qualified.
+def member : Facts := { individual := false, partnershipMember := true, dividends := [] }
+example : qualified member publicRedemption = false := by decide
+example : qualified member { publicRedemption with recipientQualifies := true } = true := by decide
+
 end Canteen.Tests.StopLoss

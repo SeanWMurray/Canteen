@@ -6,7 +6,7 @@ files and module headers, with ranges expanded, and compared them against the Ac
 read. A second pass read every module header's list of what it leaves out, because a subsection can be cited while some
 of its paragraphs are not encoded. A third pass looked for sections with no subsections that no module header sets out,
 since a passing mention ("section 68 does not apply") had hidden them from the first. The gaps the three passes found
-are encoded in R449 to R472, and the stale "not encoded" notes were corrected. What follows is what the passes left out,
+are encoded in R449 to R480, and the stale "not encoded" notes were corrected. What follows is what the passes left out,
 and why.
 
 ## Obsolete or transitional
@@ -64,7 +64,7 @@ and why.
 
 ## Left out by module headers, now encoded
 
-The second pass found these named in the "not encoded" lists of existing modules. R463 to R465 and R470 to R472
+The second pass found these named in the "not encoded" lists of existing modules. R463 to R465 and R470 to R480
 encode them, and the module headers now point to them:
 
 - 7(1)(b) to (e): employee stock option dispositions, transfers to non-arm's length persons and options held at death
@@ -81,11 +81,32 @@ encode them, and the module headers now point to them:
 - 212(1)(e), (g) and (i): Part XIII on timber royalties, patronage dividends and restrictive covenant amounts
   (`OtherBusinessWithholding`, R472). The 212(1) payments still not encoded are trust income and pension, annuity,
   registered plan and other personal payments.
+- 97(2) with 85(1)(e.2) and 10.1(5), (6): the benefit rule on transfers to a partnership, and eligible derivatives
+  (`PartnershipTransferBenefit`, R473).
+- 214(16)(b) and (17)(b): designating which interest payments are thin capitalization dividends, and interest payable
+  when a debt is assigned (`InterestDividendDesignation`, R474).
+- 12(1)(i.1) with 39(11): recovering a bad debt on class 14.1 property (`BadDebtRecovery`, R475).
+- Regulation 1100(2) A.1 and B.1 (reaccelerated investment incentive property and the newer zero-emission property), A
+  computed by class and year rather than given, the classes exempt from the half-year rule, and the 1104(4) and (4.01)
+  definitions (`ReacceleratedIncentive`, R476).
+- 13(2), 13(7)(h), (i)(ii), 20(4), 20(16.1)(a), 85(1)(e.4) and Regulation 1100(2.5): passenger vehicles over the cost
+  limit on acquisition from a related person, disposal and transfer (`VehicleDisposition`, R477).
+- 13(7)(e)(iii), 13(7)(f) and 20(16.1)(b), (c): the transferor's cost kept on a related purchase below it, the
+  acquisition-of-control bump, and terminal losses on replaced franchises and Class 14.1 (`CostStepAndTerminalLoss`,
+  R478).
+- 191.3(1)(a), (b), (1.1), (2), (4) and (6): Part VI.1 transfer agreements, their filing, the purpose rule, consideration
+  and joint liability (`LiabilityTransfer`, R479).
+- 66(11.4), (11.5): resource property bought in the 12 months before a loss restriction event
+  (`ResourceControlTiming`, R480).
+- 87(2)(aa)(ii) (predecessors whose refundable dividend tax on hand stays behind) and the cash-method farming rule of
+  87(2)(b), added to `AmalgamationContinuity`.
+- 112(6.1)(b)(iii), (iv): when a redemption dividend on a share a trust or partnership holds is a qualified dividend,
+  added to `StopLoss`.
 
 A later read of the same lists found more notes that had gone stale as other modules were added (the business limit
 allocation, the GRIP remnants, thin capitalization, the stop-loss rules, change of use, partnership allocations,
-non-resident surplus stripping, lenders' reserves, Part VI.1 transfers and prepaid research); they now point to the
-modules that encode them.
+non-resident surplus stripping, lenders' reserves, Part VI.1 transfers, prepaid research and the back-to-back funder
+and licensor definitions); they now point to the modules that encode them.
 
 ## Sections without subsections, now encoded
 

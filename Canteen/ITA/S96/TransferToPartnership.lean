@@ -16,8 +16,8 @@ consideration other than an interest, and down by any such consideration over th
 (c) if the property was taxable Canadian property, the interest is taxable Canadian property for 60 months.
 
 Unlike 85(1), no partnership interest need be received. 13(21.2) is in `DepreciableLossTransfer`. 97(3) is in
-`PartnershipTransfers`. The (e.2) benefit rule and the eligible derivative exclusion are not encoded; whether the
-partnership is a Canadian partnership (102(1)) and the election are facts.
+`PartnershipTransfers`. The (e.2) benefit rule and the eligible derivative exclusion are in
+`PartnershipTransferBenefit`; whether the partnership is a Canadian partnership (102(1)) and the election are facts.
 -/
 
 namespace Canteen.ITA.TransferToPartnership

@@ -7,7 +7,9 @@ import Canteen.ITA.S88.WindingUp
 
 **87(2)(b)** Inventory of a predecessor at the end of its last taxation year is acquired by the new
 corporation at the beginning of its first year at its section 10 value for the predecessor's last
-year (the cash-method farming rule is not encoded). **(d)** For depreciable property of a prescribed class,
+year; where the predecessor computed its farming income by the cash method, that business's inventory is acquired
+instead at the 28(1)(b) and (c) amounts included for that year, and a new corporation also on the cash method is deemed
+to have paid and purchased for that total in its first year. **(d)** For depreciable property of a prescribed class,
 (i) the capital cost is the predecessor's, and (ii) in the undepreciated capital cost, (A) the
 predecessors' cost amounts are added and (B) the capital cost of the property acquired on the
 amalgamation subtracted: the class continues at its undepreciated capital cost. **(e)** Capital
@@ -18,7 +20,8 @@ the new corporation in a year before its first (so come back into its income, un
 one to which 83(2.1) would apply on a full capital dividend paid immediately before. **(aa)** If the new
 corporation is a private corporation immediately after, each predecessor's eligible and non-eligible
 refundable dividend tax on hand at the end of its last year, less its dividend refund from each for that
-year, is added to the new corporation's ((ii)'s exceptions are not encoded).
+year, is added to the new corporation's; (ii) nothing is added for a predecessor that was not a private corporation at
+the end of its last year, or one whose dividend paid immediately before would have been denied a refund by 129(1.2).
 
 **87(2.1)** For determining and restricting its non-capital, net capital, farm, restricted farm and limited
 partnership losses, the new corporation continues each predecessor (111(3) to (5.4) applying as to it);
@@ -49,6 +52,9 @@ structure Predecessor where
   name : String
   /-- (b): the section 10 value of its inventory for its last taxation year. -/
   inventory : Cents := 0
+  /-- (b): for inventory of a farming business computed by the cash method, the 28(1)(b) and (c) amounts included for
+  its last year (that inventory is not in `inventory`). -/
+  cashFarmAmounts : Cents := 0
   classes : List DepreciableClass := []
   /-- (e): the adjusted cost bases of its non-depreciable capital property. -/
   capitalPropertyACB : Cents := 0
@@ -63,6 +69,10 @@ structure Predecessor where
   eligibleRefund : Cents := 0
   nonEligibleRDTOH : Cents := 0
   nonEligibleRefund : Cents := 0
+  /-- (aa)(ii)(A): a private corporation at the end of its last year. -/
+  privateAtEnd : Bool := true
+  /-- (aa)(ii)(B): 129(1.2) would have applied to a dividend paid immediately before the amalgamation. -/
+  section129_1_2 : Bool := false
   /-- (2.1): its unused non-capital and net capital losses. -/
   nonCapitalLosses : Cents := 0
   netCapitalLosses : Cents := 0
@@ -72,10 +82,21 @@ structure Facts where
   predecessors : List Predecessor
   /-- (aa): the new corporation is a private corporation immediately after. -/
   privateAfter : Bool := true
+  /-- (b): the new corporation computes its farming income by the cash method. -/
+  cashMethodAfter : Bool := false
   deriving Repr, DecidableEq, Inhabited
 
 /-- (b). -/
-def inventoryCost (f : Facts) : Cents := (f.predecessors.map (·.inventory)).sum
+def inventoryCost (f : Facts) : Cents := (f.predecessors.map fun p => p.inventory + p.cashFarmAmounts).sum
+
+/-- (b)(i), (ii): for a cash-method new corporation, the amount deemed paid (and the purchase price) in its first year,
+for section 28. -/
+def cashFarmPurchase (f : Facts) : Cents :=
+  if f.cashMethodAfter then (f.predecessors.map (·.cashFarmAmounts)).sum else 0
+
+/-- (aa)(ii): the predecessors whose refundable dividend tax on hand carries over. -/
+def rdtohPredecessors (f : Facts) : List Predecessor :=
+  f.predecessors.filter fun p => p.privateAtEnd && !p.section129_1_2
 
 def allClasses (f : Facts) : List DepreciableClass := f.predecessors.flatMap (·.classes)
 
@@ -99,9 +120,9 @@ def cda (f : Facts) : Cents := ((f.predecessors.filter (!·.cdaTainted)).map (·
 
 /-- (aa)(i)(A), (B). -/
 def eligibleRDTOH (f : Facts) : Cents :=
-  if f.privateAfter then (f.predecessors.map fun p => p.eligibleRDTOH - p.eligibleRefund).sum else 0
+  if f.privateAfter then ((rdtohPredecessors f).map fun p => p.eligibleRDTOH - p.eligibleRefund).sum else 0
 def nonEligibleRDTOH (f : Facts) : Cents :=
-  if f.privateAfter then (f.predecessors.map fun p => p.nonEligibleRDTOH - p.nonEligibleRefund).sum else 0
+  if f.privateAfter then ((rdtohPredecessors f).map fun p => p.nonEligibleRDTOH - p.nonEligibleRefund).sum else 0
 
 /-- (2.1): the losses the new corporation continues. -/
 def nonCapitalLosses (f : Facts) : Cents := (f.predecessors.map (·.nonCapitalLosses)).sum
@@ -143,6 +164,11 @@ theorem tainted_excluded (f : Facts) (p : Predecessor) (h : p.cdaTainted = true)
 /-- (aa): a public new corporation inherits no refundable dividend tax on hand. -/
 theorem public_no_rdtoh (f : Facts) (h : f.privateAfter = false) : eligibleRDTOH f = 0 ∧ nonEligibleRDTOH f = 0 := by
   simp [eligibleRDTOH, nonEligibleRDTOH, h]
+
+/-- (aa)(ii)(A): a predecessor that was public at the end of its last year brings no refundable dividend tax on hand. -/
+theorem public_predecessor_excluded (f : Facts) (p : Predecessor) (h : p.privateAtEnd = false) :
+    eligibleRDTOH { f with predecessors := p :: f.predecessors } = eligibleRDTOH f := by
+  simp [eligibleRDTOH, rdtohPredecessors, h]
 
 /-- 87(11): the parent's proceeds for the subsidiary's shares are never below its adjusted cost base: no loss. -/
 theorem vertical_no_loss (w : WindingUp.Facts) : w.adjustedCostBase ≤ verticalShareProceeds w := Nat.le_max_right _ _

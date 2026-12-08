@@ -20,8 +20,9 @@ transferor's cost or capital cost, is acquired at (i), for a resident individual
 transferor, the transferor's cost plus 1/2 of its proceeds over the total of its cost, twice any capital gains
 deduction claimed, and any 110.6(21) reduction, or (ii), otherwise, its cost plus 1/2 of its proceeds over its cost.
 
-Use proportions are fractions. The 45(1)(c)(ii) proceeds, the capital gains deductions claimed and the 110.6(21)
-amount are given. The 1/2 is applied in cents, rounded down. 13(7)(e)(iii) and (iv), (f) to (i) are not encoded.
+Use proportions are fractions. The 45(1)(c)(ii) proceeds, the capital gains deductions claimed and the 110.6(21) amount
+are given. The 1/2 is applied in cents, rounded down. 13(7)(e)(iii) and (f) are in `CostStepAndTerminalLoss`, (g) and
+(i)(i) in `PassengerVehicles`, and (h) and (i)(ii) in `VehicleDisposition`.
 -/
 
 namespace Canteen.ITA.ChangeOfUse
