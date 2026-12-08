@@ -495,6 +495,7 @@ import Canteen.ITA.S82.DividendAdjustments
 import Canteen.ITA.S216.CorporateRentalElection
 import Canteen.ITA.S68.ConsiderationAllocation
 import Canteen.ITA.S34_2.StubShortfall
+import Canteen.ITA.S67.JointVehiclesAndFines
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1035,3 +1036,4 @@ import Canteen.Tests.DividendAdjustments
 import Canteen.Tests.CorporateRentalElection
 import Canteen.Tests.ConsiderationAllocation
 import Canteen.Tests.StubShortfall
+import Canteen.Tests.JointVehiclesAndFines

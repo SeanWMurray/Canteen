@@ -481,8 +481,9 @@ flowchart BT
   v472["216(1) corporate rental election"]:::prov
   v473["68 allocation of consideration"]:::prov
   v474["34.3 income shortfall adjustment"]:::prov
-  v475["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v476["50(2) bad personal-use debts"]:::prov
+  v475["67.4, 67.6 joint vehicles and fines"]:::prov
+  v476["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v477["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -640,13 +641,14 @@ flowchart BT
   v385 --> v424
   v70 --> v472
   v185 --> v472
-  v19 --> v475
-  v20 --> v475
-  v32 --> v475
-  v80 --> v475
-  v71 --> v475
-  v81 --> v475
-  v73 --> v475
-  v35 --> v475
+  v104 --> v475
+  v19 --> v476
+  v20 --> v476
+  v32 --> v476
+  v80 --> v476
+  v71 --> v476
+  v81 --> v476
+  v73 --> v476
+  v35 --> v476
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

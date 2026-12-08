@@ -1,0 +1,11 @@
+Income Tax Act, sections 67.4, 67.41 and 67.6
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+67.4 Where a person owns or leases a motor vehicle jointly with one or more other persons, the reference in paragraph 13(7)(g) to the amount of $20,000, in section 67.2 to the amount of $250 and in section 67.3 to the amounts of $600, $20,000 and $23,529 shall be read as a reference to that proportion of each of those amounts or such other amounts as may be prescribed for the purposes thereof that the fair market value of the first-mentioned person’s interest in the vehicle is of the fair market value of the interests in the vehicle of all those persons.
+
+67.41 If a person owns a zero-emission passenger vehicle jointly with one or more other persons, any reference in paragraph 13(7)(i) to the prescribed amount and in section 67.2 to the amount of $250 or such other amount as may be prescribed is to be read as a reference to that proportion of each of those amounts that the fair market value of the first-mentioned person’s interest in the vehicle is of the fair market value of the interests in the vehicle of all those persons.
+
+67.6 In computing income, no deduction shall be made in respect of any amount that is a fine or penalty (other than a prescribed fine or penalty) imposed under a law of a country or of a political subdivision of a country (including a state, province or territory) by any person or public body that has authority to impose the fine or penalty.

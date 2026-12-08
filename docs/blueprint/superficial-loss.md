@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 507 statements:** 488 proven, 16 encoded, 3 not formalized.
+**Status of the 508 statements:** 489 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -507,16 +507,17 @@ graph TD
   n494["R465 · A non-resident corporation's rent: Part XIII or the 216 election, with branch tax"]:::proven
   n495["R466 · Allocating a lump sum among property, services and a restrictive covenant"]:::proven
   n496["R467 · The income shortfall adjustment for a designated stub period accrual"]:::proven
-  n497["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n498["R87 · The student loan interest credit"]:::proven
-  n499["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n500["R35 · An individual's year, to taxable income and tax"]:::proven
-  n501["R48 · The minimum tax"]:::proven
-  n502["R11 · The principal residence exemption"]:::proven
-  n503["R2 · Cost of the substituted property"]:::proven
-  n504["N1 · Inputs decided by other provisions"]:::notFormalized
-  n505["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n506["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n497["R468 · Jointly owned or leased passenger vehicles, and fines and penalties"]:::proven
+  n498["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n499["R87 · The student loan interest credit"]:::proven
+  n500["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n501["R35 · An individual's year, to taxable income and tax"]:::proven
+  n502["R48 · The minimum tax"]:::proven
+  n503["R11 · The principal residence exemption"]:::proven
+  n504["R2 · Cost of the substituted property"]:::proven
+  n505["N1 · Inputs decided by other provisions"]:::notFormalized
+  n506["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n507["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1385,59 +1386,61 @@ graph TD
   n494 --> n495
   n175 --> n496
   n495 --> n496
-  n44 --> n497
-  n45 --> n497
-  n57 --> n497
-  n60 --> n497
-  n77 --> n497
-  n78 --> n497
-  n80 --> n497
-  n101 --> n497
-  n102 --> n497
-  n103 --> n497
-  n44 --> n500
-  n45 --> n500
-  n53 --> n500
-  n55 --> n500
-  n56 --> n500
-  n58 --> n500
-  n73 --> n500
-  n74 --> n500
-  n75 --> n500
-  n76 --> n500
-  n81 --> n500
-  n82 --> n500
-  n83 --> n500
-  n84 --> n500
-  n85 --> n500
-  n87 --> n500
-  n88 --> n500
-  n89 --> n500
-  n90 --> n500
-  n91 --> n500
-  n92 --> n500
-  n93 --> n500
-  n94 --> n500
-  n97 --> n500
-  n100 --> n500
-  n498 --> n500
-  n499 --> n500
+  n126 --> n497
+  n496 --> n497
+  n44 --> n498
+  n45 --> n498
+  n57 --> n498
+  n60 --> n498
+  n77 --> n498
+  n78 --> n498
+  n80 --> n498
+  n101 --> n498
+  n102 --> n498
+  n103 --> n498
+  n44 --> n501
+  n45 --> n501
+  n53 --> n501
+  n55 --> n501
+  n56 --> n501
+  n58 --> n501
+  n73 --> n501
+  n74 --> n501
+  n75 --> n501
+  n76 --> n501
+  n81 --> n501
+  n82 --> n501
+  n83 --> n501
+  n84 --> n501
+  n85 --> n501
+  n87 --> n501
+  n88 --> n501
+  n89 --> n501
+  n90 --> n501
+  n91 --> n501
+  n92 --> n501
+  n93 --> n501
+  n94 --> n501
+  n97 --> n501
+  n100 --> n501
+  n499 --> n501
   n500 --> n501
-  n44 --> n502
-  n50 --> n502
-  n11 --> n503
-  n1 --> n504
-  n5 --> n504
-  n6 --> n504
-  n8 --> n504
-  n37 --> n504
-  n503 --> n504
-  n38 --> n504
-  n30 --> n505
-  n32 --> n506
-  n34 --> n506
-  n39 --> n506
-  n42 --> n506
+  n501 --> n502
+  n44 --> n503
+  n50 --> n503
+  n11 --> n504
+  n1 --> n505
+  n5 --> n505
+  n6 --> n505
+  n8 --> n505
+  n37 --> n505
+  n504 --> n505
+  n38 --> n505
+  n30 --> n506
+  n32 --> n507
+  n34 --> n507
+  n39 --> n507
+  n42 --> n507
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1951,16 +1954,17 @@ graph TD
   n494["R465"]:::proven
   n495["R466"]:::proven
   n496["R467"]:::proven
-  n497["R70"]:::proven
-  n498["R87"]:::proven
-  n499["R94"]:::proven
-  n500["R35"]:::proven
-  n501["R48"]:::proven
-  n502["R11"]:::proven
-  n503["R2"]:::proven
-  n504["N1"]:::notFormalized
-  n505["N2"]:::notFormalized
-  n506["N4"]:::notFormalized
+  n497["R468"]:::proven
+  n498["R70"]:::proven
+  n499["R87"]:::proven
+  n500["R94"]:::proven
+  n501["R35"]:::proven
+  n502["R48"]:::proven
+  n503["R11"]:::proven
+  n504["R2"]:::proven
+  n505["N1"]:::notFormalized
+  n506["N2"]:::notFormalized
+  n507["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2916,68 +2920,70 @@ graph TD
   n494 -.-> n495
   n175 -.-> n496
   n495 -.-> n496
-  n44 --> n497
-  n57 --> n497
-  n45 --> n497
-  n101 --> n497
-  n102 --> n497
-  n103 --> n497
-  n78 --> n497
-  n77 --> n497
-  n80 --> n497
-  n60 -.-> n497
-  n93 --> n500
-  n55 --> n500
-  n94 --> n500
-  n81 --> n500
-  n91 --> n500
-  n84 --> n500
-  n58 --> n500
-  n87 --> n500
-  n97 --> n500
-  n499 --> n500
-  n44 --> n500
-  n73 --> n500
-  n56 --> n500
-  n100 --> n500
-  n92 --> n500
-  n85 --> n500
-  n53 --> n500
-  n45 --> n500
-  n89 --> n500
-  n90 --> n500
-  n498 --> n500
-  n82 --> n500
-  n74 --> n500
-  n83 --> n500
-  n76 --> n500
-  n75 --> n500
-  n88 -.-> n500
+  n126 --> n497
+  n496 -.-> n497
+  n44 --> n498
+  n57 --> n498
+  n45 --> n498
+  n101 --> n498
+  n102 --> n498
+  n103 --> n498
+  n78 --> n498
+  n77 --> n498
+  n80 --> n498
+  n60 -.-> n498
+  n93 --> n501
   n55 --> n501
-  n500 --> n501
+  n94 --> n501
   n81 --> n501
   n91 --> n501
   n84 --> n501
   n58 --> n501
   n87 --> n501
+  n97 --> n501
+  n500 --> n501
+  n44 --> n501
   n73 --> n501
-  n45 --> n501
+  n56 --> n501
   n100 --> n501
-  n44 -.-> n502
-  n50 -.-> n502
-  n11 -.-> n503
-  n1 -.-> n504
-  n5 -.-> n504
-  n6 -.-> n504
-  n8 -.-> n504
-  n37 -.-> n504
-  n503 -.-> n504
-  n38 -.-> n504
-  n30 -.-> n505
-  n32 -.-> n506
-  n34 -.-> n506
-  n39 -.-> n506
-  n42 -.-> n506
+  n92 --> n501
+  n85 --> n501
+  n53 --> n501
+  n45 --> n501
+  n89 --> n501
+  n90 --> n501
+  n499 --> n501
+  n82 --> n501
+  n74 --> n501
+  n83 --> n501
+  n76 --> n501
+  n75 --> n501
+  n88 -.-> n501
+  n55 --> n502
+  n501 --> n502
+  n81 --> n502
+  n91 --> n502
+  n84 --> n502
+  n58 --> n502
+  n87 --> n502
+  n73 --> n502
+  n45 --> n502
+  n100 --> n502
+  n44 -.-> n503
+  n50 -.-> n503
+  n11 -.-> n504
+  n1 -.-> n505
+  n5 -.-> n505
+  n6 -.-> n505
+  n8 -.-> n505
+  n37 -.-> n505
+  n504 -.-> n505
+  n38 -.-> n505
+  n30 -.-> n506
+  n32 -.-> n507
+  n34 -.-> n507
+  n39 -.-> n507
+  n42 -.-> n507
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6972,6 +6978,14 @@ Where an amount is in part consideration for property, services or a restrictive
 A corporation that designated an amount to reduce its stub period accrual of partnership income includes interest at the prescribed rate on the shortfall between the accrual it should have included (the lesser of the actual and the undesignated accrual) and what it did include, plus half of that interest beyond a safe band of 25% of the interest on the full accrual.
 
 **Lean:** [`Canteen.ITA.StubShortfall.Partnership`](../../Canteen/ITA/S34_2/StubShortfall.lean#L35), [`Canteen.ITA.StubShortfall.Partnership.actual`](../../Canteen/ITA/S34_2/StubShortfall.lean#L53), [`Canteen.ITA.StubShortfall.Partnership.adjustment`](../../Canteen/ITA/S34_2/StubShortfall.lean#L63), [`Canteen.ITA.StubShortfall.Partnership.safe`](../../Canteen/ITA/S34_2/StubShortfall.lean#L66), [`Canteen.ITA.StubShortfall.applies`](../../Canteen/ITA/S34_2/StubShortfall.lean#L69), [`Canteen.ITA.StubShortfall.totalA`](../../Canteen/ITA/S34_2/StubShortfall.lean#L73), [`Canteen.ITA.StubShortfall.totalB`](../../Canteen/ITA/S34_2/StubShortfall.lean#L74), [`Canteen.ITA.StubShortfall.inclusion`](../../Canteen/ITA/S34_2/StubShortfall.lean#L76), [`Canteen.ITA.StubShortfall.penalty`](../../Canteen/ITA/S34_2/StubShortfall.lean#L80), [`Canteen.ITA.StubShortfall.explain`](../../Canteen/ITA/S34_2/StubShortfall.lean#L83), [`Canteen.ITA.StubShortfall.no_designation`](../../Canteen/ITA/S34_2/StubShortfall.lean#L94), [`Canteen.ITA.StubShortfall.penalty_nonneg`](../../Canteen/ITA/S34_2/StubShortfall.lean#L102), [`Canteen.ITA.StubShortfall.inclusion_ge`](../../Canteen/ITA/S34_2/StubShortfall.lean#L108)
+
+### R468. Jointly owned or leased passenger vehicles, and fines and penalties
+
+**Status:** proven · **Citation:** ITA 67.4, 67.41, 67.6 · **Uses:** R97, R467
+
+A joint owner or lessee of a passenger vehicle has the capital cost, interest and lease limits prorated by the value of its interest; and no deduction is made for a fine or penalty imposed under law, other than a prescribed one.
+
+**Lean:** [`Canteen.ITA.JointVehiclesAndFines.share`](../../Canteen/ITA/S67/JointVehiclesAndFines.lean#L25), [`Canteen.ITA.JointVehiclesAndFines.capitalCost`](../../Canteen/ITA/S67/JointVehiclesAndFines.lean#L28), [`Canteen.ITA.JointVehiclesAndFines.interest`](../../Canteen/ITA/S67/JointVehiclesAndFines.lean#L32), [`Canteen.ITA.JointVehiclesAndFines.leaseDeductible`](../../Canteen/ITA/S67/JointVehiclesAndFines.lean#L36), [`Canteen.ITA.JointVehiclesAndFines.Expense`](../../Canteen/ITA/S67/JointVehiclesAndFines.lean#L45), [`Canteen.ITA.JointVehiclesAndFines.Expense.deductible`](../../Canteen/ITA/S67/JointVehiclesAndFines.lean#L55), [`Canteen.ITA.JointVehiclesAndFines.deductible`](../../Canteen/ITA/S67/JointVehiclesAndFines.lean#L59), [`Canteen.ITA.JointVehiclesAndFines.explain`](../../Canteen/ITA/S67/JointVehiclesAndFines.lean#L61), [`Canteen.ITA.JointVehiclesAndFines.share_le`](../../Canteen/ITA/S67/JointVehiclesAndFines.lean#L70), [`Canteen.ITA.JointVehiclesAndFines.share_sole`](../../Canteen/ITA/S67/JointVehiclesAndFines.lean#L75), [`Canteen.ITA.JointVehiclesAndFines.joint_le`](../../Canteen/ITA/S67/JointVehiclesAndFines.lean#L79), [`Canteen.ITA.JointVehiclesAndFines.fines_le`](../../Canteen/ITA/S67/JointVehiclesAndFines.lean#L85)
 
 ### R70. A corporation's year, to taxable income and tax
 

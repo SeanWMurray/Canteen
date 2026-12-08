@@ -464,6 +464,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S216/CorporateRentalElection.lean`: 216(1), (8), 219(1): a non-resident corporation's 216 election, with branch tax
 - `S68/ConsiderationAllocation.lean`: 68: allocating a lump sum among property, services and a covenant
 - `S34_2/StubShortfall.lean`: 34.3: the income shortfall adjustment for a designated stub period accrual
+- `S67/JointVehiclesAndFines.lean`: 67.4, 67.41, 67.6: jointly owned vehicles, and fines and penalties
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
