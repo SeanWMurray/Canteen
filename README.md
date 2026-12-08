@@ -502,6 +502,7 @@ Canteen/
     S70/FarmTrustRollovers.lean   70(9.1) to (9.31), (9.6), (12), (14): farm trust rollovers
     S107/TrustInterestLosses.lean 107(1), (1.1), (6): trust interest losses
     S107/DistributionExceptions.lean107(2)(d) to (5.1): distribution exceptions
+    S107/SiftWindUps.lean         107(3), (3.1), 88.1: SIFT wind-ups
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

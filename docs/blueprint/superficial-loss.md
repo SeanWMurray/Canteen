@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 476 statements:** 457 proven, 16 encoded, 3 not formalized.
+**Status of the 477 statements:** 458 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -476,16 +476,17 @@ graph TD
   n463["R434 · Farm and fishing property passing from a spousal trust to the settlor's child or back to a parent, NISA accounts, and designated order of depreciable dispositions on death"]:::proven
   n464["R435 · Capital interests in trusts: adjusted cost base and cost, losses reduced by designated dividends, and losses that accrued in a trust"]:::proven
   n465["R436 · Trust distributions: depreciable property's capital cost, elections out of the rollover, spousal and alter ego trusts, non-resident beneficiaries, and the trust's income election"]:::proven
-  n466["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n467["R87 · The student loan interest credit"]:::proven
-  n468["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n469["R35 · An individual's year, to taxable income and tax"]:::proven
-  n470["R48 · The minimum tax"]:::proven
-  n471["R11 · The principal residence exemption"]:::proven
-  n472["R2 · Cost of the substituted property"]:::proven
-  n473["N1 · Inputs decided by other provisions"]:::notFormalized
-  n474["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n475["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n466["R437 · SIFT trust wind-ups: distributions of a single class of shares, and wind-ups into a corporate beneficiary as a subsidiary"]:::proven
+  n467["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n468["R87 · The student loan interest credit"]:::proven
+  n469["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n470["R35 · An individual's year, to taxable income and tax"]:::proven
+  n471["R48 · The minimum tax"]:::proven
+  n472["R11 · The principal residence exemption"]:::proven
+  n473["R2 · Cost of the substituted property"]:::proven
+  n474["N1 · Inputs decided by other provisions"]:::notFormalized
+  n475["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n476["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1244,59 +1245,62 @@ graph TD
   n463 --> n464
   n119 --> n465
   n464 --> n465
-  n44 --> n466
-  n45 --> n466
-  n57 --> n466
-  n60 --> n466
-  n77 --> n466
-  n78 --> n466
-  n80 --> n466
-  n101 --> n466
-  n102 --> n466
-  n103 --> n466
-  n44 --> n469
-  n45 --> n469
-  n53 --> n469
-  n55 --> n469
-  n56 --> n469
-  n58 --> n469
-  n73 --> n469
-  n74 --> n469
-  n75 --> n469
-  n76 --> n469
-  n81 --> n469
-  n82 --> n469
-  n83 --> n469
-  n84 --> n469
-  n85 --> n469
-  n87 --> n469
-  n88 --> n469
-  n89 --> n469
-  n90 --> n469
-  n91 --> n469
-  n92 --> n469
-  n93 --> n469
-  n94 --> n469
-  n97 --> n469
-  n100 --> n469
-  n467 --> n469
-  n468 --> n469
+  n66 --> n466
+  n119 --> n466
+  n465 --> n466
+  n44 --> n467
+  n45 --> n467
+  n57 --> n467
+  n60 --> n467
+  n77 --> n467
+  n78 --> n467
+  n80 --> n467
+  n101 --> n467
+  n102 --> n467
+  n103 --> n467
+  n44 --> n470
+  n45 --> n470
+  n53 --> n470
+  n55 --> n470
+  n56 --> n470
+  n58 --> n470
+  n73 --> n470
+  n74 --> n470
+  n75 --> n470
+  n76 --> n470
+  n81 --> n470
+  n82 --> n470
+  n83 --> n470
+  n84 --> n470
+  n85 --> n470
+  n87 --> n470
+  n88 --> n470
+  n89 --> n470
+  n90 --> n470
+  n91 --> n470
+  n92 --> n470
+  n93 --> n470
+  n94 --> n470
+  n97 --> n470
+  n100 --> n470
+  n468 --> n470
   n469 --> n470
-  n44 --> n471
-  n50 --> n471
-  n11 --> n472
-  n1 --> n473
-  n5 --> n473
-  n6 --> n473
-  n8 --> n473
-  n37 --> n473
-  n472 --> n473
-  n38 --> n473
-  n30 --> n474
-  n32 --> n475
-  n34 --> n475
-  n39 --> n475
-  n42 --> n475
+  n470 --> n471
+  n44 --> n472
+  n50 --> n472
+  n11 --> n473
+  n1 --> n474
+  n5 --> n474
+  n6 --> n474
+  n8 --> n474
+  n37 --> n474
+  n473 --> n474
+  n38 --> n474
+  n30 --> n475
+  n32 --> n476
+  n34 --> n476
+  n39 --> n476
+  n42 --> n476
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1779,16 +1783,17 @@ graph TD
   n463["R434"]:::proven
   n464["R435"]:::proven
   n465["R436"]:::proven
-  n466["R70"]:::proven
-  n467["R87"]:::proven
-  n468["R94"]:::proven
-  n469["R35"]:::proven
-  n470["R48"]:::proven
-  n471["R11"]:::proven
-  n472["R2"]:::proven
-  n473["N1"]:::notFormalized
-  n474["N2"]:::notFormalized
-  n475["N4"]:::notFormalized
+  n466["R437"]:::proven
+  n467["R70"]:::proven
+  n468["R87"]:::proven
+  n469["R94"]:::proven
+  n470["R35"]:::proven
+  n471["R48"]:::proven
+  n472["R11"]:::proven
+  n473["R2"]:::proven
+  n474["N1"]:::notFormalized
+  n475["N2"]:::notFormalized
+  n476["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2634,68 +2639,71 @@ graph TD
   n463 -.-> n464
   n119 -.-> n465
   n464 -.-> n465
-  n44 --> n466
-  n57 --> n466
-  n45 --> n466
-  n101 --> n466
-  n102 --> n466
-  n103 --> n466
-  n78 --> n466
-  n77 --> n466
-  n80 --> n466
-  n60 -.-> n466
-  n93 --> n469
-  n55 --> n469
-  n94 --> n469
-  n81 --> n469
-  n91 --> n469
-  n84 --> n469
-  n58 --> n469
-  n87 --> n469
-  n97 --> n469
-  n468 --> n469
-  n44 --> n469
-  n73 --> n469
-  n56 --> n469
-  n100 --> n469
-  n92 --> n469
-  n85 --> n469
-  n53 --> n469
-  n45 --> n469
-  n89 --> n469
-  n90 --> n469
-  n467 --> n469
-  n82 --> n469
-  n74 --> n469
-  n83 --> n469
-  n76 --> n469
-  n75 --> n469
-  n88 -.-> n469
+  n66 -.-> n466
+  n119 -.-> n466
+  n465 -.-> n466
+  n44 --> n467
+  n57 --> n467
+  n45 --> n467
+  n101 --> n467
+  n102 --> n467
+  n103 --> n467
+  n78 --> n467
+  n77 --> n467
+  n80 --> n467
+  n60 -.-> n467
+  n93 --> n470
   n55 --> n470
-  n469 --> n470
+  n94 --> n470
   n81 --> n470
   n91 --> n470
   n84 --> n470
   n58 --> n470
   n87 --> n470
+  n97 --> n470
+  n469 --> n470
+  n44 --> n470
   n73 --> n470
-  n45 --> n470
+  n56 --> n470
   n100 --> n470
-  n44 -.-> n471
-  n50 -.-> n471
-  n11 -.-> n472
-  n1 -.-> n473
-  n5 -.-> n473
-  n6 -.-> n473
-  n8 -.-> n473
-  n37 -.-> n473
-  n472 -.-> n473
-  n38 -.-> n473
-  n30 -.-> n474
-  n32 -.-> n475
-  n34 -.-> n475
-  n39 -.-> n475
-  n42 -.-> n475
+  n92 --> n470
+  n85 --> n470
+  n53 --> n470
+  n45 --> n470
+  n89 --> n470
+  n90 --> n470
+  n468 --> n470
+  n82 --> n470
+  n74 --> n470
+  n83 --> n470
+  n76 --> n470
+  n75 --> n470
+  n88 -.-> n470
+  n55 --> n471
+  n470 --> n471
+  n81 --> n471
+  n91 --> n471
+  n84 --> n471
+  n58 --> n471
+  n87 --> n471
+  n73 --> n471
+  n45 --> n471
+  n100 --> n471
+  n44 -.-> n472
+  n50 -.-> n472
+  n11 -.-> n473
+  n1 -.-> n474
+  n5 -.-> n474
+  n6 -.-> n474
+  n8 -.-> n474
+  n37 -.-> n474
+  n473 -.-> n474
+  n38 -.-> n474
+  n30 -.-> n475
+  n32 -.-> n476
+  n34 -.-> n476
+  n39 -.-> n476
+  n42 -.-> n476
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6442,6 +6450,14 @@ A capital interest in a personal trust has an adjusted cost base for a gain of a
 Depreciable property rolled out of a trust keeps the trust's capital cost, the excess deemed allowed; a resident trust (or one distributing taxable Canadian or Canadian business property) may elect out of the rollover, and a beneficiary of a non-resident trust may for other property, its interest then costing nil; distributions by life-interest trusts to others and to non-residents are at value; a resident trust may keep the gains on those distributions out of its allocable income; and its instalment base ignores the non-resident rule.
 
 **Lean:** [`Canteen.ITA.DistributionExceptions.Distribution`](../../Canteen/ITA/S107/DistributionExceptions.lean#L46), [`Canteen.ITA.DistributionExceptions.Distribution.trustOptsOut`](../../Canteen/ITA/S107/DistributionExceptions.lean#L62), [`Canteen.ITA.DistributionExceptions.Distribution.beneficiaryOptsOut`](../../Canteen/ITA/S107/DistributionExceptions.lean#L65), [`Canteen.ITA.DistributionExceptions.Distribution.lifeTrustRule`](../../Canteen/ITA/S107/DistributionExceptions.lean#L69), [`Canteen.ITA.DistributionExceptions.Distribution.nonResidentRule`](../../Canteen/ITA/S107/DistributionExceptions.lean#L75), [`Canteen.ITA.DistributionExceptions.Distribution.atValue`](../../Canteen/ITA/S107/DistributionExceptions.lean#L78), [`Canteen.ITA.DistributionExceptions.depreciableCost`](../../Canteen/ITA/S107/DistributionExceptions.lean#L88), [`Canteen.ITA.DistributionExceptions.allocableIncome`](../../Canteen/ITA/S107/DistributionExceptions.lean#L114), [`Canteen.ITA.DistributionExceptions.instalmentTax`](../../Canteen/ITA/S107/DistributionExceptions.lean#L120), [`Canteen.ITA.DistributionExceptions.rollover_default`](../../Canteen/ITA/S107/DistributionExceptions.lean#L122), [`Canteen.ITA.DistributionExceptions.nonresident_at_value`](../../Canteen/ITA/S107/DistributionExceptions.lean#L124), [`Canteen.ITA.DistributionExceptions.depreciable_keeps`](../../Canteen/ITA/S107/DistributionExceptions.lean#L128), [`Canteen.ITA.DistributionExceptions.allocable_le`](../../Canteen/ITA/S107/DistributionExceptions.lean#L133), [`Canteen.ITA.DistributionExceptions.explain`](../../Canteen/ITA/S107/DistributionExceptions.lean#L136)
+
+### R437. SIFT trust wind-ups: distributions of a single class of shares, and wind-ups into a corporate beneficiary as a subsidiary
+
+**Status:** proven · **Citation:** ITA 107(3), (3.1), 88.1 · **Uses:** R32, R89, R436
+
+A SIFT trust wind-up event distributing one class of a taxable Canadian corporation's shares within 60 days rolls out: the trust disposes at adjusted cost base, the unitholder at its interest's cost amount, taking the shares at that cost (or the trust's cost, for a sole qualifying beneficiary); and a trust whose only beneficiary is a taxable Canadian corporation may instead be wound up into it under 88(1) as a public subsidiary, with no gain on the interest and a bump.
+
+**Lean:** [`Canteen.ITA.SiftWindUps.Distribution`](../../Canteen/ITA/S107/SiftWindUps.lean#L37), [`Canteen.ITA.SiftWindUps.Distribution.inTime`](../../Canteen/ITA/S107/SiftWindUps.lean#L53), [`Canteen.ITA.SiftWindUps.Distribution.windsUpLikeSubsidiary`](../../Canteen/ITA/S107/SiftWindUps.lean#L55), [`Canteen.ITA.SiftWindUps.Distribution.shareRollover`](../../Canteen/ITA/S107/SiftWindUps.lean#L60), [`Canteen.ITA.SiftWindUps.Amounts.shareCost`](../../Canteen/ITA/S107/SiftWindUps.lean#L76), [`Canteen.ITA.SiftWindUps.tcpMonths`](../../Canteen/ITA/S107/SiftWindUps.lean#L78), [`Canteen.ITA.SiftWindUps.CorporateWindUp.bump`](../../Canteen/ITA/S107/SiftWindUps.lean#L94), [`Canteen.ITA.SiftWindUps.not_both`](../../Canteen/ITA/S107/SiftWindUps.lean#L98), [`Canteen.ITA.SiftWindUps.cost_from`](../../Canteen/ITA/S107/SiftWindUps.lean#L101), [`Canteen.ITA.SiftWindUps.bump_le`](../../Canteen/ITA/S107/SiftWindUps.lean#L106), [`Canteen.ITA.SiftWindUps.late`](../../Canteen/ITA/S107/SiftWindUps.lean#L108), [`Canteen.ITA.SiftWindUps.explain`](../../Canteen/ITA/S107/SiftWindUps.lean#L111)
 
 ### R70. A corporation's year, to taxable income and tax
 

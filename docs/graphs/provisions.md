@@ -450,8 +450,9 @@ flowchart BT
   v441["70(9.1)-(14) farm trust rollovers"]:::prov
   v442["107(1), (1.1), (6) trust interest losses"]:::prov
   v443["107 distribution exceptions"]:::prov
-  v444["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v445["50(2) bad personal-use debts"]:::prov
+  v444["107(3), 88.1 SIFT wind-ups"]:::prov
+  v445["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v446["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -607,13 +608,13 @@ flowchart BT
   v385 --> v416
   v385 --> v417
   v385 --> v424
-  v19 --> v444
-  v20 --> v444
-  v32 --> v444
-  v80 --> v444
-  v71 --> v444
-  v81 --> v444
-  v73 --> v444
-  v35 --> v444
+  v19 --> v445
+  v20 --> v445
+  v32 --> v445
+  v80 --> v445
+  v71 --> v445
+  v81 --> v445
+  v73 --> v445
+  v35 --> v445
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

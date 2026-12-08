@@ -433,6 +433,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S70/FarmTrustRollovers.lean`: 70(9.1) to (9.31), (9.6), (12), (14): farm trust rollovers
 - `S107/TrustInterestLosses.lean`: 107(1), (1.1), (6): trust interest losses
 - `S107/DistributionExceptions.lean`: 107(2)(d), (2.001), (2.002), (2.11), (4), (5), (5.1): distribution exceptions
+- `S107/SiftWindUps.lean`: 107(3), (3.1), 88.1: SIFT wind-ups
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

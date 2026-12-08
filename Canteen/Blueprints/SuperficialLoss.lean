@@ -435,6 +435,7 @@ import Canteen.ITA.S253_1.LimitedPartnerRules
 import Canteen.ITA.S70.FarmTrustRollovers
 import Canteen.ITA.S107.TrustInterestLosses
 import Canteen.ITA.S107.DistributionExceptions
+import Canteen.ITA.S107.SiftWindUps
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6387,6 +6388,18 @@ def blueprint : Blueprint where
             ``DistributionExceptions.depreciable_keeps, ``DistributionExceptions.allocable_le,
             ``DistributionExceptions.explain],
           uses := ["R89", "R435"] },
+        { id := "R437", kind := .law, title := "SIFT trust wind-ups: distributions of a single class of shares, and wind-ups into a corporate beneficiary as a subsidiary", citation := "ITA 107(3), (3.1), 88.1"
+          statement := "A SIFT trust wind-up event distributing one class of a taxable Canadian corporation's shares within 60 " ++
+            "days rolls out: the trust disposes at adjusted cost base, the unitholder at its interest's cost amount, " ++
+            "taking the shares at that cost (or the trust's cost, for a sole qualifying beneficiary); and a trust " ++
+            "whose only beneficiary is a taxable Canadian corporation may instead be wound up into it under 88(1) as " ++
+            "a public subsidiary, with no gain on the interest and a bump."
+          lean := [``SiftWindUps.Distribution, ``SiftWindUps.Distribution.inTime,
+            ``SiftWindUps.Distribution.windsUpLikeSubsidiary, ``SiftWindUps.Distribution.shareRollover,
+            ``SiftWindUps.Amounts.shareCost, ``SiftWindUps.tcpMonths, ``SiftWindUps.CorporateWindUp.bump,
+            ``SiftWindUps.not_both, ``SiftWindUps.cost_from, ``SiftWindUps.bump_le, ``SiftWindUps.late,
+            ``SiftWindUps.explain],
+          uses := ["R32", "R89", "R436"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
