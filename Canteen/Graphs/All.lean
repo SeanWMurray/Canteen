@@ -426,6 +426,7 @@ import Canteen.ITA.S107.SiftWindUps
 import Canteen.ITA.S94.NonResidentTrusts
 import Canteen.ITA.S94.DeemedContributions
 import Canteen.ITA.S94.ElectingContributors
+import Canteen.ITA.S110_6.FlowThroughGains2025
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -967,6 +968,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S94.NonResidentTrusts, "94 non-resident trusts"),
    (`Canteen.ITA.S94.DeemedContributions, "94(2) deemed contributions"),
    (`Canteen.ITA.S94.ElectingContributors, "94(8.1)-(17) electing contributors"),
+   (`Canteen.ITA.S110_6.FlowThroughGains2025, "110.6(32), (33) 2025 flow-through gains"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

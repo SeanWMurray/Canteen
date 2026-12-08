@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 480 statements:** 461 proven, 16 encoded, 3 not formalized.
+**Status of the 481 statements:** 462 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -480,16 +480,17 @@ graph TD
   n467["R438 · Non-resident trusts deemed resident: contributors and beneficiaries, entry, electing trusts, ceasing to be deemed resident, and the recovery limit"]:::proven
   n468["R439 · Non-resident trusts: what counts as a contribution, by whom, and for how much"]:::proven
   n469["R440 · Non-resident trusts: reversionary and restricted property, contributors who arrive within 60 months, trust-to-trust transfers, electing contributors and joint contributors"]:::proven
-  n470["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n471["R87 · The student loan interest credit"]:::proven
-  n472["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n473["R35 · An individual's year, to taxable income and tax"]:::proven
-  n474["R48 · The minimum tax"]:::proven
-  n475["R11 · The principal residence exemption"]:::proven
-  n476["R2 · Cost of the substituted property"]:::proven
-  n477["N1 · Inputs decided by other provisions"]:::notFormalized
-  n478["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n479["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n470["R441 · The 2025 denial for qualified small business and farm or fishing gains realized before June 25, 2024 through straddling partnerships and trusts"]:::proven
+  n471["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n472["R87 · The student loan interest credit"]:::proven
+  n473["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n474["R35 · An individual's year, to taxable income and tax"]:::proven
+  n475["R48 · The minimum tax"]:::proven
+  n476["R11 · The principal residence exemption"]:::proven
+  n477["R2 · Cost of the substituted property"]:::proven
+  n478["N1 · Inputs decided by other provisions"]:::notFormalized
+  n479["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n480["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1258,59 +1259,61 @@ graph TD
   n203 --> n469
   n467 --> n469
   n468 --> n469
-  n44 --> n470
-  n45 --> n470
-  n57 --> n470
-  n60 --> n470
-  n77 --> n470
-  n78 --> n470
-  n80 --> n470
-  n101 --> n470
-  n102 --> n470
-  n103 --> n470
-  n44 --> n473
-  n45 --> n473
-  n53 --> n473
-  n55 --> n473
-  n56 --> n473
-  n58 --> n473
-  n73 --> n473
-  n74 --> n473
-  n75 --> n473
-  n76 --> n473
-  n81 --> n473
-  n82 --> n473
-  n83 --> n473
-  n84 --> n473
-  n85 --> n473
-  n87 --> n473
-  n88 --> n473
-  n89 --> n473
-  n90 --> n473
-  n91 --> n473
-  n92 --> n473
-  n93 --> n473
-  n94 --> n473
-  n97 --> n473
-  n100 --> n473
-  n471 --> n473
-  n472 --> n473
+  n53 --> n470
+  n328 --> n470
+  n44 --> n471
+  n45 --> n471
+  n57 --> n471
+  n60 --> n471
+  n77 --> n471
+  n78 --> n471
+  n80 --> n471
+  n101 --> n471
+  n102 --> n471
+  n103 --> n471
+  n44 --> n474
+  n45 --> n474
+  n53 --> n474
+  n55 --> n474
+  n56 --> n474
+  n58 --> n474
+  n73 --> n474
+  n74 --> n474
+  n75 --> n474
+  n76 --> n474
+  n81 --> n474
+  n82 --> n474
+  n83 --> n474
+  n84 --> n474
+  n85 --> n474
+  n87 --> n474
+  n88 --> n474
+  n89 --> n474
+  n90 --> n474
+  n91 --> n474
+  n92 --> n474
+  n93 --> n474
+  n94 --> n474
+  n97 --> n474
+  n100 --> n474
+  n472 --> n474
   n473 --> n474
-  n44 --> n475
-  n50 --> n475
-  n11 --> n476
-  n1 --> n477
-  n5 --> n477
-  n6 --> n477
-  n8 --> n477
-  n37 --> n477
-  n476 --> n477
-  n38 --> n477
-  n30 --> n478
-  n32 --> n479
-  n34 --> n479
-  n39 --> n479
-  n42 --> n479
+  n474 --> n475
+  n44 --> n476
+  n50 --> n476
+  n11 --> n477
+  n1 --> n478
+  n5 --> n478
+  n6 --> n478
+  n8 --> n478
+  n37 --> n478
+  n477 --> n478
+  n38 --> n478
+  n30 --> n479
+  n32 --> n480
+  n34 --> n480
+  n39 --> n480
+  n42 --> n480
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1797,16 +1800,17 @@ graph TD
   n467["R438"]:::proven
   n468["R439"]:::proven
   n469["R440"]:::proven
-  n470["R70"]:::proven
-  n471["R87"]:::proven
-  n472["R94"]:::proven
-  n473["R35"]:::proven
-  n474["R48"]:::proven
-  n475["R11"]:::proven
-  n476["R2"]:::proven
-  n477["N1"]:::notFormalized
-  n478["N2"]:::notFormalized
-  n479["N4"]:::notFormalized
+  n470["R441"]:::proven
+  n471["R70"]:::proven
+  n472["R87"]:::proven
+  n473["R94"]:::proven
+  n474["R35"]:::proven
+  n475["R48"]:::proven
+  n476["R11"]:::proven
+  n477["R2"]:::proven
+  n478["N1"]:::notFormalized
+  n479["N2"]:::notFormalized
+  n480["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2662,68 +2666,70 @@ graph TD
   n203 -.-> n469
   n467 -.-> n469
   n468 -.-> n469
-  n44 --> n470
-  n57 --> n470
-  n45 --> n470
-  n101 --> n470
-  n102 --> n470
-  n103 --> n470
-  n78 --> n470
-  n77 --> n470
-  n80 --> n470
-  n60 -.-> n470
-  n93 --> n473
-  n55 --> n473
-  n94 --> n473
-  n81 --> n473
-  n91 --> n473
-  n84 --> n473
-  n58 --> n473
-  n87 --> n473
-  n97 --> n473
-  n472 --> n473
-  n44 --> n473
-  n73 --> n473
-  n56 --> n473
-  n100 --> n473
-  n92 --> n473
-  n85 --> n473
-  n53 --> n473
-  n45 --> n473
-  n89 --> n473
-  n90 --> n473
-  n471 --> n473
-  n82 --> n473
-  n74 --> n473
-  n83 --> n473
-  n76 --> n473
-  n75 --> n473
-  n88 -.-> n473
+  n53 -.-> n470
+  n328 -.-> n470
+  n44 --> n471
+  n57 --> n471
+  n45 --> n471
+  n101 --> n471
+  n102 --> n471
+  n103 --> n471
+  n78 --> n471
+  n77 --> n471
+  n80 --> n471
+  n60 -.-> n471
+  n93 --> n474
   n55 --> n474
-  n473 --> n474
+  n94 --> n474
   n81 --> n474
   n91 --> n474
   n84 --> n474
   n58 --> n474
   n87 --> n474
+  n97 --> n474
+  n473 --> n474
+  n44 --> n474
   n73 --> n474
-  n45 --> n474
+  n56 --> n474
   n100 --> n474
-  n44 -.-> n475
-  n50 -.-> n475
-  n11 -.-> n476
-  n1 -.-> n477
-  n5 -.-> n477
-  n6 -.-> n477
-  n8 -.-> n477
-  n37 -.-> n477
-  n476 -.-> n477
-  n38 -.-> n477
-  n30 -.-> n478
-  n32 -.-> n479
-  n34 -.-> n479
-  n39 -.-> n479
-  n42 -.-> n479
+  n92 --> n474
+  n85 --> n474
+  n53 --> n474
+  n45 --> n474
+  n89 --> n474
+  n90 --> n474
+  n472 --> n474
+  n82 --> n474
+  n74 --> n474
+  n83 --> n474
+  n76 --> n474
+  n75 --> n474
+  n88 -.-> n474
+  n55 --> n475
+  n474 --> n475
+  n81 --> n475
+  n91 --> n475
+  n84 --> n475
+  n58 --> n475
+  n87 --> n475
+  n73 --> n475
+  n45 --> n475
+  n100 --> n475
+  n44 -.-> n476
+  n50 -.-> n476
+  n11 -.-> n477
+  n1 -.-> n478
+  n5 -.-> n478
+  n6 -.-> n478
+  n8 -.-> n478
+  n37 -.-> n478
+  n477 -.-> n478
+  n38 -.-> n478
+  n30 -.-> n479
+  n32 -.-> n480
+  n34 -.-> n480
+  n39 -.-> n480
+  n42 -.-> n480
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6502,6 +6508,14 @@ Value shifts, transfers through intermediaries for tax reasons, guarantees, non-
 Property that may revert to a resident is restricted property transferred at non-arm's length; restricted property is contributed at its highest value through the third calendar year after; a contributor arriving within 60 months is connected for the earlier years; a deemed-resident trust's transfer to another trust to avoid 94 makes it and its contributors contributors to the new trust; an electing contributor includes its share of the trust's income net of loss deductions, with designated foreign-source income and tax passing in proportion; and joint contributors answer for each other's tax on the contribution.
 
 **Lean:** [`Canteen.ITA.ElectingContributors.HeldProperty.reversionary`](../../Canteen/ITA/S94/ElectingContributors.lean#L49), [`Canteen.ITA.ElectingContributors.restrictedContribution`](../../Canteen/ITA/S94/ElectingContributors.lean#L52), [`Canteen.ITA.ElectingContributors.nonResidentTimeAt`](../../Canteen/ITA/S94/ElectingContributors.lean#L58), [`Canteen.ITA.ElectingContributors.Transfer.applies`](../../Canteen/ITA/S94/ElectingContributors.lean#L71), [`Canteen.ITA.ElectingContributors.Transfer.inherited`](../../Canteen/ITA/S94/ElectingContributors.lean#L73), [`Canteen.ITA.ElectingContributors.Contribution.share`](../../Canteen/ITA/S94/ElectingContributors.lean#L85), [`Canteen.ITA.ElectingContributors.electingIncome`](../../Canteen/ITA/S94/ElectingContributors.lean#L87), [`Canteen.ITA.ElectingContributors.foreignSource`](../../Canteen/ITA/S94/ElectingContributors.lean#L94), [`Canteen.ITA.ElectingContributors.foreignTaxPassed`](../../Canteen/ITA/S94/ElectingContributors.lean#L97), [`Canteen.ITA.ElectingContributors.jointRecoverable`](../../Canteen/ITA/S94/ElectingContributors.lean#L103), [`Canteen.ITA.ElectingContributors.restricted_ge`](../../Canteen/ITA/S94/ElectingContributors.lean#L106), [`Canteen.ITA.ElectingContributors.foreignTax_le`](../../Canteen/ITA/S94/ElectingContributors.lean#L112), [`Canteen.ITA.ElectingContributors.arrival_connects`](../../Canteen/ITA/S94/ElectingContributors.lean#L117), [`Canteen.ITA.ElectingContributors.joint_le`](../../Canteen/ITA/S94/ElectingContributors.lean#L119), [`Canteen.ITA.ElectingContributors.explain`](../../Canteen/ITA/S94/ElectingContributors.lean#L121)
+
+### R441. The 2025 denial for qualified small business and farm or fishing gains realized before June 25, 2024 through straddling partnerships and trusts
+
+**Status:** proven · **Citation:** ITA 110.6(32), (33) · **Uses:** R19, R299
+
+An individual's 2025 taxable capital gains from qualified small business corporation shares or qualified farm or fishing property disposed of before June 25, 2024 by a partnership or trust whose year straddles 2024 get no capital gains deduction for their excess over the 110.6(2)(a) room computed at $522,145.
+
+**Lean:** [`Canteen.ITA.FlowThroughGains2025.Facts`](../../Canteen/ITA/S110_6/FlowThroughGains2025.lean#L23), [`Canteen.ITA.FlowThroughGains2025.Facts.oldRoom`](../../Canteen/ITA/S110_6/FlowThroughGains2025.lean#L31), [`Canteen.ITA.FlowThroughGains2025.Facts.deniedExcess`](../../Canteen/ITA/S110_6/FlowThroughGains2025.lean#L34), [`Canteen.ITA.FlowThroughGains2025.Facts.allowed`](../../Canteen/ITA/S110_6/FlowThroughGains2025.lean#L37), [`Canteen.ITA.FlowThroughGains2025.allowed_le`](../../Canteen/ITA/S110_6/FlowThroughGains2025.lean#L40), [`Canteen.ITA.FlowThroughGains2025.allowed_le_old`](../../Canteen/ITA/S110_6/FlowThroughGains2025.lean#L42), [`Canteen.ITA.FlowThroughGains2025.explain`](../../Canteen/ITA/S110_6/FlowThroughGains2025.lean#L49)
 
 ### R70. A corporation's year, to taxable income and tax
 

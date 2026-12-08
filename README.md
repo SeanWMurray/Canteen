@@ -506,6 +506,7 @@ Canteen/
     S94/NonResidentTrusts.lean    94(1), (3), (5) to (8): non-resident trusts
     S94/DeemedContributions.lean  94(2): deemed contributions
     S94/ElectingContributors.lean 94(8.1) to (17): electing contributors
+    S110_6/FlowThroughGains2025.lean110.6(32), (33): flow-through gains 2025
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

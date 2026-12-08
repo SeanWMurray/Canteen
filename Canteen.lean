@@ -468,6 +468,7 @@ import Canteen.ITA.S107.SiftWindUps
 import Canteen.ITA.S94.NonResidentTrusts
 import Canteen.ITA.S94.DeemedContributions
 import Canteen.ITA.S94.ElectingContributors
+import Canteen.ITA.S110_6.FlowThroughGains2025
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -981,3 +982,4 @@ import Canteen.Tests.SiftWindUps
 import Canteen.Tests.NonResidentTrusts
 import Canteen.Tests.DeemedContributions
 import Canteen.Tests.ElectingContributors
+import Canteen.Tests.FlowThroughGains2025

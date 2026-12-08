@@ -1,0 +1,9 @@
+Income Tax Act, subsections 110.6(32), (33)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+110.6(32) Subsection (33) applies to an individual for the 2025 taxation year, if(a)in the taxation year the individual has a taxable capital gain from the disposition, before June 25, 2024, by a partnership with a fiscal period that begins before June 25, 2024 and ends after 2024 or a trust with a taxation year that begins before June 25, 2024 and ends after 2024, of a qualified small business corporation share of the individual or a qualified farm or fishing property of the individual; and(b)the total of all amounts each of which is an amount of a taxable capital gain of the individual described in paragraph (a) exceeds the amount that would be determined under paragraph (2)(a) in respect of the individual for the taxation year if the reference to “$625,000” in that paragraph read as “$522,145” (the amount of which excess is referred to in subsection (33) as the “denied excess”).
+
+110.6(33) Despite subsections (2) to (2.2), if this subsection applies to an individual for a taxation year, no amount may be deducted under this section for the taxation year by the individual in respect of the individual’s taxable capital gains for the year described in paragraph (32)(a) to the extent of the denied excess.

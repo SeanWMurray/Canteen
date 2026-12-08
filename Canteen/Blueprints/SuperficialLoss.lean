@@ -439,6 +439,7 @@ import Canteen.ITA.S107.SiftWindUps
 import Canteen.ITA.S94.NonResidentTrusts
 import Canteen.ITA.S94.DeemedContributions
 import Canteen.ITA.S94.ElectingContributors
+import Canteen.ITA.S110_6.FlowThroughGains2025
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6452,6 +6453,15 @@ def blueprint : Blueprint where
             ``ElectingContributors.foreignTax_le, ``ElectingContributors.arrival_connects,
             ``ElectingContributors.joint_le, ``ElectingContributors.explain],
           uses := ["R174", "R438", "R439"] },
+        { id := "R441", kind := .law, title := "The 2025 denial for qualified small business and farm or fishing gains realized before June 25, 2024 through straddling partnerships and trusts", citation := "ITA 110.6(32), (33)"
+          statement := "An individual's 2025 taxable capital gains from qualified small business corporation shares or qualified " ++
+            "farm or fishing property disposed of before June 25, 2024 by a partnership or trust whose year straddles " ++
+            "2024 get no capital gains deduction for their excess over the 110.6(2)(a) room computed at $522,145."
+          lean := [``FlowThroughGains2025.Facts, ``FlowThroughGains2025.Facts.oldRoom,
+            ``FlowThroughGains2025.Facts.deniedExcess, ``FlowThroughGains2025.Facts.allowed,
+            ``FlowThroughGains2025.allowed_le, ``FlowThroughGains2025.allowed_le_old,
+            ``FlowThroughGains2025.explain],
+          uses := ["R19", "R299"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
