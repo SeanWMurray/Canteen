@@ -30,7 +30,8 @@ the directors' resolutions. **(8)** If the corporations became related mainly to
 specified amount.
 
 The facts (whether the property was surrendered, the (g.1) deductions, the gain, the designation; the agreement's
-filing and the transferee's eligibility) are given. 80.01 is in `DeemedSettlements`; 80.02 is in `DistressPreferredShares`.
+filing and the transferee's eligibility) are given. 80.01 is in `DeemedSettlements`; 80.02 is in
+`DistressPreferredShares`.
 -/
 
 namespace Canteen.ITA.ForgivenAmountTransfers
