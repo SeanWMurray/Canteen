@@ -478,8 +478,9 @@ flowchart BT
   v469["18(9)(d), (e) prepaid research"]:::prov
   v470["7(1)(b)-(e) option dispositions"]:::prov
   v471["82(1)(e), 185.1(4) dividend adjustments"]:::prov
-  v472["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v473["50(2) bad personal-use debts"]:::prov
+  v472["216(1) corporate rental election"]:::prov
+  v473["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v474["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -635,13 +636,15 @@ flowchart BT
   v385 --> v416
   v385 --> v417
   v385 --> v424
-  v19 --> v472
-  v20 --> v472
-  v32 --> v472
-  v80 --> v472
-  v71 --> v472
-  v81 --> v472
-  v73 --> v472
-  v35 --> v472
+  v70 --> v472
+  v185 --> v472
+  v19 --> v473
+  v20 --> v473
+  v32 --> v473
+  v80 --> v473
+  v71 --> v473
+  v81 --> v473
+  v73 --> v473
+  v35 --> v473
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

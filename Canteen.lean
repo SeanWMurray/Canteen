@@ -492,6 +492,7 @@ import Canteen.ITA.S89.GripRemnants
 import Canteen.ITA.S18.PrepaidResearch
 import Canteen.ITA.S7.OptionDispositions
 import Canteen.ITA.S82.DividendAdjustments
+import Canteen.ITA.S216.CorporateRentalElection
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1029,3 +1030,4 @@ import Canteen.Tests.GripRemnants
 import Canteen.Tests.PrepaidResearch
 import Canteen.Tests.OptionDispositions
 import Canteen.Tests.DividendAdjustments
+import Canteen.Tests.CorporateRentalElection

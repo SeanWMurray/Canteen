@@ -463,6 +463,7 @@ import Canteen.ITA.S89.GripRemnants
 import Canteen.ITA.S18.PrepaidResearch
 import Canteen.ITA.S7.OptionDispositions
 import Canteen.ITA.S82.DividendAdjustments
+import Canteen.ITA.S216.CorporateRentalElection
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6782,6 +6783,19 @@ def blueprint : Blueprint where
             ``DividendAdjustments.split_sum, ``DividendAdjustments.exempt_late,
             ``DividendAdjustments.explain],
           uses := ["R22", "R47", "R91", "R255", "R463"] },
+        { id := "R465", kind := .law, title := "A non-resident corporation's rent: Part XIII or the 216 election, with branch tax", citation := "ITA 216(1), (4), (8); 123(1); 123.4(2); 124(1); 219(1)"
+          statement := "A non-resident corporation paid rent on Canadian real property pays Part XIII tax of 25% of the gross " ++
+            "rent unless it files a Part I return in time (two years, or six months after a 216(4) undertaking); it " ++
+            "then pays Part I tax at 25% (38% less the general rate reduction, with no abatement) on the net income, " ++
+            "with no deductions from income, and branch tax on that income less the Part I tax."
+          lean := [``CorporateRentalElection.Facts, ``CorporateRentalElection.partXIII,
+            ``CorporateRentalElection.timely, ``CorporateRentalElection.partI,
+            ``CorporateRentalElection.branch, ``CorporateRentalElection.electedTax,
+            ``CorporateRentalElection.tax, ``CorporateRentalElection.saving,
+            ``CorporateRentalElection.explain, ``CorporateRentalElection.late_partXIII,
+            ``CorporateRentalElection.partI_quarter, ``CorporateRentalElection.no_net_income,
+            ``CorporateRentalElection.branch_le],
+          uses := ["R44", "R83", "R178", "R464"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
