@@ -458,6 +458,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S20/WarrantyReserves.lean`: 20(1)(m.1), 20(6), (7): extended warranty, food and transportation reserves, and reserves not allowed
 - `S125/BusinessLimitAllocation.lean`: 125(4), (5)(a): the Minister's business limit allocation and two years ending in one calendar year
 - `S89/GripRemnants.lean`: 89(1) "general rate income pool" E (b), B: foreign affiliate dividends and the carryback grind
+- `S18/PrepaidResearch.lean`: 18(9)(d), (e): prepaid scientific research expenditures
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

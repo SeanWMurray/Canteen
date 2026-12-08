@@ -460,6 +460,7 @@ import Canteen.ITA.S212.RoyaltyWithholding
 import Canteen.ITA.S20.WarrantyReserves
 import Canteen.ITA.S125.BusinessLimitAllocation
 import Canteen.ITA.S89.GripRemnants
+import Canteen.ITA.S18.PrepaidResearch
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6747,6 +6748,16 @@ def blueprint : Blueprint where
             ``GripRemnants.carrybackGrind, ``GripRemnants.grip, ``GripRemnants.grind_le,
             ``GripRemnants.no_election, ``GripRemnants.explain],
           uses := ["R47", "R159", "R297", "R343", "R460"] },
+        { id := "R462", kind := .law, title := "Prepaid scientific research: arm's length contract payments, and deferral to the year the work relates to", citation := "ITA 18(9)(d), (e)"
+          statement := "An arm's length payment to a corporation, association or university for scientific research under " ++
+            "37(1)(a)(ii) or (iii) is not a prepaid expense, so it counts in the year paid; any other research " ++
+            "expenditure that 18(9)(a) defers is made, for section 37 and the investment tax credit, in the later " ++
+            "year to which it relates."
+          lean := [``PrepaidResearch.Payee, ``PrepaidResearch.Payment, ``PrepaidResearch.Payment.deferred,
+            ``PrepaidResearch.Payment.madeNow, ``PrepaidResearch.Payment.madeLater,
+            ``PrepaidResearch.arms_length_contract_now, ``PrepaidResearch.total_kept,
+            ``PrepaidResearch.explain],
+          uses := ["R80", "R166", "R461"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

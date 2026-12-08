@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 501 statements:** 482 proven, 16 encoded, 3 not formalized.
+**Status of the 502 statements:** 483 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -501,16 +501,17 @@ graph TD
   n488["R459 · Reserves for extended warranties, food, drink and transportation, and reserves not allowed"]:::proven
   n489["R460 · The business limit of associated corporations: the Minister's allocation, and two years ending in one calendar year"]:::proven
   n490["R461 · The general rate income pool: foreign affiliate dividends, and the grind for losses carried back"]:::proven
-  n491["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n492["R87 · The student loan interest credit"]:::proven
-  n493["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n494["R35 · An individual's year, to taxable income and tax"]:::proven
-  n495["R48 · The minimum tax"]:::proven
-  n496["R11 · The principal residence exemption"]:::proven
-  n497["R2 · Cost of the substituted property"]:::proven
-  n498["N1 · Inputs decided by other provisions"]:::notFormalized
-  n499["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n500["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n491["R462 · Prepaid scientific research: arm's length contract payments, and deferral to the year the work relates to"]:::proven
+  n492["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n493["R87 · The student loan interest credit"]:::proven
+  n494["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n495["R35 · An individual's year, to taxable income and tax"]:::proven
+  n496["R48 · The minimum tax"]:::proven
+  n497["R11 · The principal residence exemption"]:::proven
+  n498["R2 · Cost of the substituted property"]:::proven
+  n499["N1 · Inputs decided by other provisions"]:::notFormalized
+  n500["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n501["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1359,59 +1360,62 @@ graph TD
   n326 --> n490
   n372 --> n490
   n489 --> n490
-  n44 --> n491
-  n45 --> n491
-  n57 --> n491
-  n60 --> n491
-  n77 --> n491
-  n78 --> n491
-  n80 --> n491
-  n101 --> n491
-  n102 --> n491
-  n103 --> n491
-  n44 --> n494
-  n45 --> n494
-  n53 --> n494
-  n55 --> n494
-  n56 --> n494
-  n58 --> n494
-  n73 --> n494
-  n74 --> n494
-  n75 --> n494
-  n76 --> n494
-  n81 --> n494
-  n82 --> n494
-  n83 --> n494
-  n84 --> n494
-  n85 --> n494
-  n87 --> n494
-  n88 --> n494
-  n89 --> n494
-  n90 --> n494
-  n91 --> n494
-  n92 --> n494
-  n93 --> n494
-  n94 --> n494
-  n97 --> n494
-  n100 --> n494
-  n492 --> n494
-  n493 --> n494
+  n111 --> n491
+  n195 --> n491
+  n490 --> n491
+  n44 --> n492
+  n45 --> n492
+  n57 --> n492
+  n60 --> n492
+  n77 --> n492
+  n78 --> n492
+  n80 --> n492
+  n101 --> n492
+  n102 --> n492
+  n103 --> n492
+  n44 --> n495
+  n45 --> n495
+  n53 --> n495
+  n55 --> n495
+  n56 --> n495
+  n58 --> n495
+  n73 --> n495
+  n74 --> n495
+  n75 --> n495
+  n76 --> n495
+  n81 --> n495
+  n82 --> n495
+  n83 --> n495
+  n84 --> n495
+  n85 --> n495
+  n87 --> n495
+  n88 --> n495
+  n89 --> n495
+  n90 --> n495
+  n91 --> n495
+  n92 --> n495
+  n93 --> n495
+  n94 --> n495
+  n97 --> n495
+  n100 --> n495
+  n493 --> n495
   n494 --> n495
-  n44 --> n496
-  n50 --> n496
-  n11 --> n497
-  n1 --> n498
-  n5 --> n498
-  n6 --> n498
-  n8 --> n498
-  n37 --> n498
-  n497 --> n498
-  n38 --> n498
-  n30 --> n499
-  n32 --> n500
-  n34 --> n500
-  n39 --> n500
-  n42 --> n500
+  n495 --> n496
+  n44 --> n497
+  n50 --> n497
+  n11 --> n498
+  n1 --> n499
+  n5 --> n499
+  n6 --> n499
+  n8 --> n499
+  n37 --> n499
+  n498 --> n499
+  n38 --> n499
+  n30 --> n500
+  n32 --> n501
+  n34 --> n501
+  n39 --> n501
+  n42 --> n501
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1919,16 +1923,17 @@ graph TD
   n488["R459"]:::proven
   n489["R460"]:::proven
   n490["R461"]:::proven
-  n491["R70"]:::proven
-  n492["R87"]:::proven
-  n493["R94"]:::proven
-  n494["R35"]:::proven
-  n495["R48"]:::proven
-  n496["R11"]:::proven
-  n497["R2"]:::proven
-  n498["N1"]:::notFormalized
-  n499["N2"]:::notFormalized
-  n500["N4"]:::notFormalized
+  n491["R462"]:::proven
+  n492["R70"]:::proven
+  n493["R87"]:::proven
+  n494["R94"]:::proven
+  n495["R35"]:::proven
+  n496["R48"]:::proven
+  n497["R11"]:::proven
+  n498["R2"]:::proven
+  n499["N1"]:::notFormalized
+  n500["N2"]:::notFormalized
+  n501["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2864,68 +2869,71 @@ graph TD
   n326 -.-> n490
   n372 -.-> n490
   n489 -.-> n490
-  n44 --> n491
-  n57 --> n491
-  n45 --> n491
-  n101 --> n491
-  n102 --> n491
-  n103 --> n491
-  n78 --> n491
-  n77 --> n491
-  n80 --> n491
-  n60 -.-> n491
-  n93 --> n494
-  n55 --> n494
-  n94 --> n494
-  n81 --> n494
-  n91 --> n494
-  n84 --> n494
-  n58 --> n494
-  n87 --> n494
-  n97 --> n494
-  n493 --> n494
-  n44 --> n494
-  n73 --> n494
-  n56 --> n494
-  n100 --> n494
-  n92 --> n494
-  n85 --> n494
-  n53 --> n494
-  n45 --> n494
-  n89 --> n494
-  n90 --> n494
-  n492 --> n494
-  n82 --> n494
-  n74 --> n494
-  n83 --> n494
-  n76 --> n494
-  n75 --> n494
-  n88 -.-> n494
+  n111 -.-> n491
+  n195 -.-> n491
+  n490 -.-> n491
+  n44 --> n492
+  n57 --> n492
+  n45 --> n492
+  n101 --> n492
+  n102 --> n492
+  n103 --> n492
+  n78 --> n492
+  n77 --> n492
+  n80 --> n492
+  n60 -.-> n492
+  n93 --> n495
   n55 --> n495
-  n494 --> n495
+  n94 --> n495
   n81 --> n495
   n91 --> n495
   n84 --> n495
   n58 --> n495
   n87 --> n495
+  n97 --> n495
+  n494 --> n495
+  n44 --> n495
   n73 --> n495
-  n45 --> n495
+  n56 --> n495
   n100 --> n495
-  n44 -.-> n496
-  n50 -.-> n496
-  n11 -.-> n497
-  n1 -.-> n498
-  n5 -.-> n498
-  n6 -.-> n498
-  n8 -.-> n498
-  n37 -.-> n498
-  n497 -.-> n498
-  n38 -.-> n498
-  n30 -.-> n499
-  n32 -.-> n500
-  n34 -.-> n500
-  n39 -.-> n500
-  n42 -.-> n500
+  n92 --> n495
+  n85 --> n495
+  n53 --> n495
+  n45 --> n495
+  n89 --> n495
+  n90 --> n495
+  n493 --> n495
+  n82 --> n495
+  n74 --> n495
+  n83 --> n495
+  n76 --> n495
+  n75 --> n495
+  n88 -.-> n495
+  n55 --> n496
+  n495 --> n496
+  n81 --> n496
+  n91 --> n496
+  n84 --> n496
+  n58 --> n496
+  n87 --> n496
+  n73 --> n496
+  n45 --> n496
+  n100 --> n496
+  n44 -.-> n497
+  n50 -.-> n497
+  n11 -.-> n498
+  n1 -.-> n499
+  n5 -.-> n499
+  n6 -.-> n499
+  n8 -.-> n499
+  n37 -.-> n499
+  n498 -.-> n499
+  n38 -.-> n499
+  n30 -.-> n500
+  n32 -.-> n501
+  n34 -.-> n501
+  n39 -.-> n501
+  n42 -.-> n501
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6872,6 +6880,14 @@ If associated CCPCs do not file the business limit agreement within 30 days of t
 A CCPC's general rate income pool grows by its 113(1)(a) deductions for foreign affiliate dividends less the foreign non-business-income tax on them, and, under a 93.4(3) election, its 113(1)(b) and (c) deductions on the high relevant tax factor amount less the 113(1)(c)(i)(A) amount; and it is ground by the general rate factor times the full rate taxable income of the three preceding years that the year's losses carried back eliminate.
 
 **Lean:** [`Canteen.ITA.GripRemnants.AffiliateDividend`](../../Canteen/ITA/S89/GripRemnants.lean#L27), [`Canteen.ITA.GripRemnants.AffiliateDividend.addition`](../../Canteen/ITA/S89/GripRemnants.lean#L38), [`Canteen.ITA.GripRemnants.foreignAddition`](../../Canteen/ITA/S89/GripRemnants.lean#L43), [`Canteen.ITA.GripRemnants.generalRateFactorPercent`](../../Canteen/ITA/S89/GripRemnants.lean#L47), [`Canteen.ITA.GripRemnants.carrybackGrind`](../../Canteen/ITA/S89/GripRemnants.lean#L50), [`Canteen.ITA.GripRemnants.grip`](../../Canteen/ITA/S89/GripRemnants.lean#L54), [`Canteen.ITA.GripRemnants.grind_le`](../../Canteen/ITA/S89/GripRemnants.lean#L57), [`Canteen.ITA.GripRemnants.no_election`](../../Canteen/ITA/S89/GripRemnants.lean#L60), [`Canteen.ITA.GripRemnants.explain`](../../Canteen/ITA/S89/GripRemnants.lean#L63)
+
+### R462. Prepaid scientific research: arm's length contract payments, and deferral to the year the work relates to
+
+**Status:** proven · **Citation:** ITA 18(9)(d), (e) · **Uses:** R80, R166, R461
+
+An arm's length payment to a corporation, association or university for scientific research under 37(1)(a)(ii) or (iii) is not a prepaid expense, so it counts in the year paid; any other research expenditure that 18(9)(a) defers is made, for section 37 and the investment tax credit, in the later year to which it relates.
+
+**Lean:** [`Canteen.ITA.PrepaidResearch.Payee`](../../Canteen/ITA/S18/PrepaidResearch.lean#L24), [`Canteen.ITA.PrepaidResearch.Payment`](../../Canteen/ITA/S18/PrepaidResearch.lean#L29), [`Canteen.ITA.PrepaidResearch.Payment.deferred`](../../Canteen/ITA/S18/PrepaidResearch.lean#L40), [`Canteen.ITA.PrepaidResearch.Payment.madeNow`](../../Canteen/ITA/S18/PrepaidResearch.lean#L44), [`Canteen.ITA.PrepaidResearch.Payment.madeLater`](../../Canteen/ITA/S18/PrepaidResearch.lean#L47), [`Canteen.ITA.PrepaidResearch.arms_length_contract_now`](../../Canteen/ITA/S18/PrepaidResearch.lean#L50), [`Canteen.ITA.PrepaidResearch.total_kept`](../../Canteen/ITA/S18/PrepaidResearch.lean#L54), [`Canteen.ITA.PrepaidResearch.explain`](../../Canteen/ITA/S18/PrepaidResearch.lean#L64)
 
 ### R70. A corporation's year, to taxable income and tax
 

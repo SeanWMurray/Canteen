@@ -1,0 +1,9 @@
+Income Tax Act, paragraphs 18(9)(d), (e)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+18(9)(d) for the purpose of paragraph 18(9)(a), an outlay or expense of a taxpayer is deemed not to include any payment referred to in subparagraph 37(1)(a)(ii) or 37(1)(a)(iii) that(i)is made by the taxpayer to a person or partnership with which the taxpayer deals at arm’s length, and(ii)is not an expenditure described in subparagraph 37(1)(a)(i); and
+
+18(9)(e) for the purposes of section 37 and the definition qualified expenditure in subsection 127(9), the portion of an expenditure that is made or incurred by a taxpayer in a taxation year and that would, but for paragraph 18(9)(a), have been deductible under section 37 in computing the taxpayer’s income for the year, is deemed(i)not to be made or incurred by the taxpayer in the year, and(ii)to be made or incurred by the taxpayer in the subsequent taxation year to which the expenditure can reasonably be considered to relate.

@@ -489,6 +489,7 @@ import Canteen.ITA.S212.RoyaltyWithholding
 import Canteen.ITA.S20.WarrantyReserves
 import Canteen.ITA.S125.BusinessLimitAllocation
 import Canteen.ITA.S89.GripRemnants
+import Canteen.ITA.S18.PrepaidResearch
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1023,3 +1024,4 @@ import Canteen.Tests.RoyaltyWithholding
 import Canteen.Tests.WarrantyReserves
 import Canteen.Tests.BusinessLimitAllocation
 import Canteen.Tests.GripRemnants
+import Canteen.Tests.PrepaidResearch
