@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 483 statements:** 464 proven, 16 encoded, 3 not formalized.
+**Status of the 484 statements:** 465 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -483,16 +483,17 @@ graph TD
   n470["R441 · The 2025 denial for qualified small business and farm or fishing gains realized before June 25, 2024 through straddling partnerships and trusts"]:::proven
   n471["R442 · Back-to-back arrangements under Part XIII: relevant and ultimate funders and licensors, redeemable shares as debt, and shares and debts linked to a royalty"]:::proven
   n472["R443 · A non-resident parent's Canadian-dollar borrowing on-lent to its Canadian lending subsidiary"]:::proven
-  n473["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n474["R87 · The student loan interest credit"]:::proven
-  n475["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n476["R35 · An individual's year, to taxable income and tax"]:::proven
-  n477["R48 · The minimum tax"]:::proven
-  n478["R11 · The principal residence exemption"]:::proven
-  n479["R2 · Cost of the substituted property"]:::proven
-  n480["N1 · Inputs decided by other provisions"]:::notFormalized
-  n481["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n482["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n473["R444 · Non-resident surplus stripping through trusts and partnerships, the paid-up capital add-back, deemed ownership for group control, and hybrid interest as a dividend"]:::proven
+  n474["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n475["R87 · The student loan interest credit"]:::proven
+  n476["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n477["R35 · An individual's year, to taxable income and tax"]:::proven
+  n478["R48 · The minimum tax"]:::proven
+  n479["R11 · The principal residence exemption"]:::proven
+  n480["R2 · Cost of the substituted property"]:::proven
+  n481["N1 · Inputs decided by other provisions"]:::notFormalized
+  n482["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n483["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1267,59 +1268,63 @@ graph TD
   n470 --> n471
   n113 --> n472
   n471 --> n472
-  n44 --> n473
-  n45 --> n473
-  n57 --> n473
-  n60 --> n473
-  n77 --> n473
-  n78 --> n473
-  n80 --> n473
-  n101 --> n473
-  n102 --> n473
-  n103 --> n473
-  n44 --> n476
-  n45 --> n476
-  n53 --> n476
-  n55 --> n476
-  n56 --> n476
-  n58 --> n476
-  n73 --> n476
-  n74 --> n476
-  n75 --> n476
-  n76 --> n476
-  n81 --> n476
-  n82 --> n476
-  n83 --> n476
-  n84 --> n476
-  n85 --> n476
-  n87 --> n476
-  n88 --> n476
-  n89 --> n476
-  n90 --> n476
-  n91 --> n476
-  n92 --> n476
-  n93 --> n476
-  n94 --> n476
-  n97 --> n476
-  n100 --> n476
-  n474 --> n476
-  n475 --> n476
+  n113 --> n473
+  n144 --> n473
+  n215 --> n473
+  n472 --> n473
+  n44 --> n474
+  n45 --> n474
+  n57 --> n474
+  n60 --> n474
+  n77 --> n474
+  n78 --> n474
+  n80 --> n474
+  n101 --> n474
+  n102 --> n474
+  n103 --> n474
+  n44 --> n477
+  n45 --> n477
+  n53 --> n477
+  n55 --> n477
+  n56 --> n477
+  n58 --> n477
+  n73 --> n477
+  n74 --> n477
+  n75 --> n477
+  n76 --> n477
+  n81 --> n477
+  n82 --> n477
+  n83 --> n477
+  n84 --> n477
+  n85 --> n477
+  n87 --> n477
+  n88 --> n477
+  n89 --> n477
+  n90 --> n477
+  n91 --> n477
+  n92 --> n477
+  n93 --> n477
+  n94 --> n477
+  n97 --> n477
+  n100 --> n477
+  n475 --> n477
   n476 --> n477
-  n44 --> n478
-  n50 --> n478
-  n11 --> n479
-  n1 --> n480
-  n5 --> n480
-  n6 --> n480
-  n8 --> n480
-  n37 --> n480
-  n479 --> n480
-  n38 --> n480
-  n30 --> n481
-  n32 --> n482
-  n34 --> n482
-  n39 --> n482
-  n42 --> n482
+  n477 --> n478
+  n44 --> n479
+  n50 --> n479
+  n11 --> n480
+  n1 --> n481
+  n5 --> n481
+  n6 --> n481
+  n8 --> n481
+  n37 --> n481
+  n480 --> n481
+  n38 --> n481
+  n30 --> n482
+  n32 --> n483
+  n34 --> n483
+  n39 --> n483
+  n42 --> n483
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1809,16 +1814,17 @@ graph TD
   n470["R441"]:::proven
   n471["R442"]:::proven
   n472["R443"]:::proven
-  n473["R70"]:::proven
-  n474["R87"]:::proven
-  n475["R94"]:::proven
-  n476["R35"]:::proven
-  n477["R48"]:::proven
-  n478["R11"]:::proven
-  n479["R2"]:::proven
-  n480["N1"]:::notFormalized
-  n481["N2"]:::notFormalized
-  n482["N4"]:::notFormalized
+  n473["R444"]:::proven
+  n474["R70"]:::proven
+  n475["R87"]:::proven
+  n476["R94"]:::proven
+  n477["R35"]:::proven
+  n478["R48"]:::proven
+  n479["R11"]:::proven
+  n480["R2"]:::proven
+  n481["N1"]:::notFormalized
+  n482["N2"]:::notFormalized
+  n483["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2680,68 +2686,72 @@ graph TD
   n470 -.-> n471
   n113 -.-> n472
   n471 -.-> n472
-  n44 --> n473
-  n57 --> n473
-  n45 --> n473
-  n101 --> n473
-  n102 --> n473
-  n103 --> n473
-  n78 --> n473
-  n77 --> n473
-  n80 --> n473
-  n60 -.-> n473
-  n93 --> n476
-  n55 --> n476
-  n94 --> n476
-  n81 --> n476
-  n91 --> n476
-  n84 --> n476
-  n58 --> n476
-  n87 --> n476
-  n97 --> n476
-  n475 --> n476
-  n44 --> n476
-  n73 --> n476
-  n56 --> n476
-  n100 --> n476
-  n92 --> n476
-  n85 --> n476
-  n53 --> n476
-  n45 --> n476
-  n89 --> n476
-  n90 --> n476
-  n474 --> n476
-  n82 --> n476
-  n74 --> n476
-  n83 --> n476
-  n76 --> n476
-  n75 --> n476
-  n88 -.-> n476
+  n113 -.-> n473
+  n144 -.-> n473
+  n215 -.-> n473
+  n472 -.-> n473
+  n44 --> n474
+  n57 --> n474
+  n45 --> n474
+  n101 --> n474
+  n102 --> n474
+  n103 --> n474
+  n78 --> n474
+  n77 --> n474
+  n80 --> n474
+  n60 -.-> n474
+  n93 --> n477
   n55 --> n477
-  n476 --> n477
+  n94 --> n477
   n81 --> n477
   n91 --> n477
   n84 --> n477
   n58 --> n477
   n87 --> n477
+  n97 --> n477
+  n476 --> n477
+  n44 --> n477
   n73 --> n477
-  n45 --> n477
+  n56 --> n477
   n100 --> n477
-  n44 -.-> n478
-  n50 -.-> n478
-  n11 -.-> n479
-  n1 -.-> n480
-  n5 -.-> n480
-  n6 -.-> n480
-  n8 -.-> n480
-  n37 -.-> n480
-  n479 -.-> n480
-  n38 -.-> n480
-  n30 -.-> n481
-  n32 -.-> n482
-  n34 -.-> n482
-  n39 -.-> n482
-  n42 -.-> n482
+  n92 --> n477
+  n85 --> n477
+  n53 --> n477
+  n45 --> n477
+  n89 --> n477
+  n90 --> n477
+  n475 --> n477
+  n82 --> n477
+  n74 --> n477
+  n83 --> n477
+  n76 --> n477
+  n75 --> n477
+  n88 -.-> n477
+  n55 --> n478
+  n477 --> n478
+  n81 --> n478
+  n91 --> n478
+  n84 --> n478
+  n58 --> n478
+  n87 --> n478
+  n73 --> n478
+  n45 --> n478
+  n100 --> n478
+  n44 -.-> n479
+  n50 -.-> n479
+  n11 -.-> n480
+  n1 -.-> n481
+  n5 -.-> n481
+  n6 -.-> n481
+  n8 -.-> n481
+  n37 -.-> n481
+  n480 -.-> n481
+  n38 -.-> n481
+  n30 -.-> n482
+  n32 -.-> n483
+  n34 -.-> n483
+  n39 -.-> n483
+  n42 -.-> n483
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6544,6 +6554,14 @@ An ultimate funder is a relevant funder other than the immediate funder that is 
 Where a non-resident parent borrows in Canadian dollars from a Canadian resident (or a non-resident insurer in Canada) and on-lends at the same rate to its wholly owned Canadian lending subsidiary, directly or through a wholly owned Canadian holding company, the parent is the subsidiary's agent and the interest is paid by the subsidiary straight to the creditor, if the parent and creditor elect, for interest paid no more than 12 months before the election.
 
 **Lean:** [`Canteen.ITA.ParentLendingSubsidiary.Route`](../../Canteen/ITA/S218/ParentLendingSubsidiary.lean#L24), [`Canteen.ITA.ParentLendingSubsidiary.Arrangement`](../../Canteen/ITA/S218/ParentLendingSubsidiary.lean#L32), [`Canteen.ITA.ParentLendingSubsidiary.Arrangement.elected`](../../Canteen/ITA/S218/ParentLendingSubsidiary.lean#L42), [`Canteen.ITA.ParentLendingSubsidiary.Arrangement.applies`](../../Canteen/ITA/S218/ParentLendingSubsidiary.lean#L47), [`Canteen.ITA.ParentLendingSubsidiary.Arrangement.paidToNonResident`](../../Canteen/ITA/S218/ParentLendingSubsidiary.lean#L53), [`Canteen.ITA.ParentLendingSubsidiary.needs_election`](../../Canteen/ITA/S218/ParentLendingSubsidiary.lean#L56), [`Canteen.ITA.ParentLendingSubsidiary.other_route`](../../Canteen/ITA/S218/ParentLendingSubsidiary.lean#L59), [`Canteen.ITA.ParentLendingSubsidiary.explain`](../../Canteen/ITA/S218/ParentLendingSubsidiary.lean#L62)
+
+### R444. Non-resident surplus stripping through trusts and partnerships, the paid-up capital add-back, deemed ownership for group control, and hybrid interest as a dividend
+
+**Status:** proven · **Citation:** ITA 212.1(2), (3)(b) to (d), (5) to (7), 214(18) · **Uses:** R82, R115, R186, R443
+
+Paid-up capital ground under 212.1(1.1)(b) is restored by the extra deemed dividends later paid to non-residents; a non-resident's family, trusts, controlled corporations and partnerships' shares are its for group control; holders of trusts and partnerships are treated as selling, buying and owning their proportionate share of the conduit's Canadian shares and consideration, a discretionary interest set up to avoid the rule counting as the whole; and interest denied by 18.4(4) is a dividend for Part XIII.
+
+**Lean:** [`Canteen.ITA.StrippingConduits.pucAddBack`](../../Canteen/ITA/S212/StrippingConduits.lean#L37), [`Canteen.ITA.StrippingConduits.Holder`](../../Canteen/ITA/S212/StrippingConduits.lean#L43), [`Canteen.ITA.StrippingConduits.attributedShares`](../../Canteen/ITA/S212/StrippingConduits.lean#L55), [`Canteen.ITA.StrippingConduits.groupControl`](../../Canteen/ITA/S212/StrippingConduits.lean#L59), [`Canteen.ITA.StrippingConduits.Interest.portion`](../../Canteen/ITA/S212/StrippingConduits.lean#L73), [`Canteen.ITA.StrippingConduits.Interest.sharesTraded`](../../Canteen/ITA/S212/StrippingConduits.lean#L76), [`Canteen.ITA.StrippingConduits.Interest.sharesOwned`](../../Canteen/ITA/S212/StrippingConduits.lean#L80), [`Canteen.ITA.StrippingConduits.saleThroughInterest`](../../Canteen/ITA/S212/StrippingConduits.lean#L84), [`Canteen.ITA.StrippingConduits.hybridSplit`](../../Canteen/ITA/S212/StrippingConduits.lean#L91), [`Canteen.ITA.StrippingConduits.addBack_le`](../../Canteen/ITA/S212/StrippingConduits.lean#L94), [`Canteen.ITA.StrippingConduits.portion_le`](../../Canteen/ITA/S212/StrippingConduits.lean#L96), [`Canteen.ITA.StrippingConduits.discretionary_whole`](../../Canteen/ITA/S212/StrippingConduits.lean#L104), [`Canteen.ITA.StrippingConduits.hybrid_adds`](../../Canteen/ITA/S212/StrippingConduits.lean#L106), [`Canteen.ITA.StrippingConduits.explain`](../../Canteen/ITA/S212/StrippingConduits.lean#L113)
 
 ### R70. A corporation's year, to taxable income and tax
 

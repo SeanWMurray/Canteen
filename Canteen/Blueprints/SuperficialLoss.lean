@@ -442,6 +442,7 @@ import Canteen.ITA.S94.ElectingContributors
 import Canteen.ITA.S110_6.FlowThroughGains2025
 import Canteen.ITA.S212.BackToBackLinks
 import Canteen.ITA.S218.ParentLendingSubsidiary
+import Canteen.ITA.S212.StrippingConduits
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6489,6 +6490,20 @@ def blueprint : Blueprint where
             ``ParentLendingSubsidiary.Arrangement.paidToNonResident, ``ParentLendingSubsidiary.needs_election,
             ``ParentLendingSubsidiary.other_route, ``ParentLendingSubsidiary.explain],
           uses := ["R82", "R442"] },
+        { id := "R444", kind := .law, title := "Non-resident surplus stripping through trusts and partnerships, the paid-up capital add-back, deemed ownership for group control, and hybrid interest as a dividend", citation := "ITA 212.1(2), (3)(b) to (d), (5) to (7), 214(18)"
+          statement := "Paid-up capital ground under 212.1(1.1)(b) is restored by the extra deemed dividends later paid to " ++
+            "non-residents; a non-resident's family, trusts, controlled corporations and partnerships' shares are its " ++
+            "for group control; holders of trusts and partnerships are treated as selling, buying and owning their " ++
+            "proportionate share of the conduit's Canadian shares and consideration, a discretionary interest set up " ++
+            "to avoid the rule counting as the whole; and interest denied by 18.4(4) is a dividend for Part XIII."
+          lean := [``StrippingConduits.pucAddBack, ``StrippingConduits.Holder,
+            ``StrippingConduits.attributedShares, ``StrippingConduits.groupControl,
+            ``StrippingConduits.Interest.portion, ``StrippingConduits.Interest.sharesTraded,
+            ``StrippingConduits.Interest.sharesOwned, ``StrippingConduits.saleThroughInterest,
+            ``StrippingConduits.hybridSplit, ``StrippingConduits.addBack_le, ``StrippingConduits.portion_le,
+            ``StrippingConduits.discretionary_whole, ``StrippingConduits.hybrid_adds,
+            ``StrippingConduits.explain],
+          uses := ["R82", "R115", "R186", "R443"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
