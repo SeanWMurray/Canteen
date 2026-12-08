@@ -477,6 +477,7 @@ import Canteen.ITA.S12.BadDebtRecovery
 import Canteen.ITA.S13.ReacceleratedIncentive
 import Canteen.ITA.S13.VehicleDisposition
 import Canteen.ITA.S13.CostStepAndTerminalLoss
+import Canteen.ITA.S191.LiabilityTransfer
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6975,6 +6976,19 @@ def blueprint : Blueprint where
             ``CostStepAndTerminalLoss.explain, ``CostStepAndTerminalLoss.step_down_ucc,
             ``CostStepAndTerminalLoss.goodwill_waits, ``CostStepAndTerminalLoss.bumped_ge],
           uses := ["R121", "R109", "R294", "R196", "R477"] },
+        { id := "R479", kind := .law, title := "Transferring Part VI.1 tax to a related corporation: filing, the purpose rule, consideration and joint liability", citation := "ITA 191.3(1)(a), (b), (1.1), (2), (4), (6)"
+          statement := "A corporation related throughout both years may take on another's Part VI.1 tax, earning the 110(1)(k) " ++
+            "deduction, if the agreement is filed in form, on time, with both boards' resolutions and not later " ++
+            "amended; none moves if they became related mainly for that; consideration passes at fair market value; " ++
+            "and the transferee's payments discharge the transferor only once its own liability falls below the " ++
+            "amount moved."
+          lean := [``LiabilityTransfer.Facts, ``LiabilityTransfer.filed, ``LiabilityTransfer.transferred,
+            ``LiabilityTransfer.transferorTaxAfter, ``LiabilityTransfer.transfereeDeduction,
+            ``LiabilityTransfer.considerationGain, ``LiabilityTransfer.considerationCost,
+            ``LiabilityTransfer.transferorOwing, ``LiabilityTransfer.explain,
+            ``LiabilityTransfer.transferred_le, ``LiabilityTransfer.purpose_nil,
+            ``LiabilityTransfer.owing_le],
+          uses := ["R282", "R156", "R478"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

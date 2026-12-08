@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 518 statements:** 499 proven, 16 encoded, 3 not formalized.
+**Status of the 519 statements:** 500 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -518,16 +518,17 @@ graph TD
   n505["R476 · The first-year CCA adjustment in full: A and A.1 by class and year, B.1, and the half-year exempt classes"]:::proven
   n506["R477 · Passenger vehicles over the cost limit on acquisition from a related person, disposal and transfer"]:::proven
   n507["R478 · The transferor's cost kept on a related purchase below it, the acquisition-of-control bump, and terminal losses denied"]:::proven
-  n508["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n509["R87 · The student loan interest credit"]:::proven
-  n510["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n511["R35 · An individual's year, to taxable income and tax"]:::proven
-  n512["R48 · The minimum tax"]:::proven
-  n513["R11 · The principal residence exemption"]:::proven
-  n514["R2 · Cost of the substituted property"]:::proven
-  n515["N1 · Inputs decided by other provisions"]:::notFormalized
-  n516["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n517["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n508["R479 · Transferring Part VI.1 tax to a related corporation: filing, the purpose rule, consideration and joint liability"]:::proven
+  n509["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n510["R87 · The student loan interest credit"]:::proven
+  n511["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n512["R35 · An individual's year, to taxable income and tax"]:::proven
+  n513["R48 · The minimum tax"]:::proven
+  n514["R11 · The principal residence exemption"]:::proven
+  n515["R2 · Cost of the substituted property"]:::proven
+  n516["N1 · Inputs decided by other provisions"]:::notFormalized
+  n517["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n518["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1432,59 +1433,62 @@ graph TD
   n323 --> n507
   n225 --> n507
   n506 --> n507
-  n44 --> n508
-  n45 --> n508
-  n57 --> n508
-  n60 --> n508
-  n77 --> n508
-  n78 --> n508
-  n80 --> n508
-  n101 --> n508
-  n102 --> n508
-  n103 --> n508
-  n44 --> n511
-  n45 --> n511
-  n53 --> n511
-  n55 --> n511
-  n56 --> n511
-  n58 --> n511
-  n73 --> n511
-  n74 --> n511
-  n75 --> n511
-  n76 --> n511
-  n81 --> n511
-  n82 --> n511
-  n83 --> n511
-  n84 --> n511
-  n85 --> n511
-  n87 --> n511
-  n88 --> n511
-  n89 --> n511
-  n90 --> n511
-  n91 --> n511
-  n92 --> n511
-  n93 --> n511
-  n94 --> n511
-  n97 --> n511
-  n100 --> n511
-  n509 --> n511
-  n510 --> n511
+  n311 --> n508
+  n185 --> n508
+  n507 --> n508
+  n44 --> n509
+  n45 --> n509
+  n57 --> n509
+  n60 --> n509
+  n77 --> n509
+  n78 --> n509
+  n80 --> n509
+  n101 --> n509
+  n102 --> n509
+  n103 --> n509
+  n44 --> n512
+  n45 --> n512
+  n53 --> n512
+  n55 --> n512
+  n56 --> n512
+  n58 --> n512
+  n73 --> n512
+  n74 --> n512
+  n75 --> n512
+  n76 --> n512
+  n81 --> n512
+  n82 --> n512
+  n83 --> n512
+  n84 --> n512
+  n85 --> n512
+  n87 --> n512
+  n88 --> n512
+  n89 --> n512
+  n90 --> n512
+  n91 --> n512
+  n92 --> n512
+  n93 --> n512
+  n94 --> n512
+  n97 --> n512
+  n100 --> n512
+  n510 --> n512
   n511 --> n512
-  n44 --> n513
-  n50 --> n513
-  n11 --> n514
-  n1 --> n515
-  n5 --> n515
-  n6 --> n515
-  n8 --> n515
-  n37 --> n515
-  n514 --> n515
-  n38 --> n515
-  n30 --> n516
-  n32 --> n517
-  n34 --> n517
-  n39 --> n517
-  n42 --> n517
+  n512 --> n513
+  n44 --> n514
+  n50 --> n514
+  n11 --> n515
+  n1 --> n516
+  n5 --> n516
+  n6 --> n516
+  n8 --> n516
+  n37 --> n516
+  n515 --> n516
+  n38 --> n516
+  n30 --> n517
+  n32 --> n518
+  n34 --> n518
+  n39 --> n518
+  n42 --> n518
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2009,16 +2013,17 @@ graph TD
   n505["R476"]:::proven
   n506["R477"]:::proven
   n507["R478"]:::proven
-  n508["R70"]:::proven
-  n509["R87"]:::proven
-  n510["R94"]:::proven
-  n511["R35"]:::proven
-  n512["R48"]:::proven
-  n513["R11"]:::proven
-  n514["R2"]:::proven
-  n515["N1"]:::notFormalized
-  n516["N2"]:::notFormalized
-  n517["N4"]:::notFormalized
+  n508["R479"]:::proven
+  n509["R70"]:::proven
+  n510["R87"]:::proven
+  n511["R94"]:::proven
+  n512["R35"]:::proven
+  n513["R48"]:::proven
+  n514["R11"]:::proven
+  n515["R2"]:::proven
+  n516["N1"]:::notFormalized
+  n517["N2"]:::notFormalized
+  n518["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3010,68 +3015,71 @@ graph TD
   n323 -.-> n507
   n225 -.-> n507
   n506 -.-> n507
-  n44 --> n508
-  n57 --> n508
-  n45 --> n508
-  n101 --> n508
-  n102 --> n508
-  n103 --> n508
-  n78 --> n508
-  n77 --> n508
-  n80 --> n508
-  n60 -.-> n508
-  n93 --> n511
-  n55 --> n511
-  n94 --> n511
-  n81 --> n511
-  n91 --> n511
-  n84 --> n511
-  n58 --> n511
-  n87 --> n511
-  n97 --> n511
-  n510 --> n511
-  n44 --> n511
-  n73 --> n511
-  n56 --> n511
-  n100 --> n511
-  n92 --> n511
-  n85 --> n511
-  n53 --> n511
-  n45 --> n511
-  n89 --> n511
-  n90 --> n511
-  n509 --> n511
-  n82 --> n511
-  n74 --> n511
-  n83 --> n511
-  n76 --> n511
-  n75 --> n511
-  n88 -.-> n511
+  n311 --> n508
+  n185 --> n508
+  n507 -.-> n508
+  n44 --> n509
+  n57 --> n509
+  n45 --> n509
+  n101 --> n509
+  n102 --> n509
+  n103 --> n509
+  n78 --> n509
+  n77 --> n509
+  n80 --> n509
+  n60 -.-> n509
+  n93 --> n512
   n55 --> n512
-  n511 --> n512
+  n94 --> n512
   n81 --> n512
   n91 --> n512
   n84 --> n512
   n58 --> n512
   n87 --> n512
+  n97 --> n512
+  n511 --> n512
+  n44 --> n512
   n73 --> n512
-  n45 --> n512
+  n56 --> n512
   n100 --> n512
-  n44 -.-> n513
-  n50 -.-> n513
-  n11 -.-> n514
-  n1 -.-> n515
-  n5 -.-> n515
-  n6 -.-> n515
-  n8 -.-> n515
-  n37 -.-> n515
-  n514 -.-> n515
-  n38 -.-> n515
-  n30 -.-> n516
-  n32 -.-> n517
-  n34 -.-> n517
-  n39 -.-> n517
-  n42 -.-> n517
+  n92 --> n512
+  n85 --> n512
+  n53 --> n512
+  n45 --> n512
+  n89 --> n512
+  n90 --> n512
+  n510 --> n512
+  n82 --> n512
+  n74 --> n512
+  n83 --> n512
+  n76 --> n512
+  n75 --> n512
+  n88 -.-> n512
+  n55 --> n513
+  n512 --> n513
+  n81 --> n513
+  n91 --> n513
+  n84 --> n513
+  n58 --> n513
+  n87 --> n513
+  n73 --> n513
+  n45 --> n513
+  n100 --> n513
+  n44 -.-> n514
+  n50 -.-> n514
+  n11 -.-> n515
+  n1 -.-> n516
+  n5 -.-> n516
+  n6 -.-> n516
+  n8 -.-> n516
+  n37 -.-> n516
+  n515 -.-> n516
+  n38 -.-> n516
+  n30 -.-> n517
+  n32 -.-> n518
+  n34 -.-> n518
+  n39 -.-> n518
+  n42 -.-> n518
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -7154,6 +7162,14 @@ A Class 10.1 vehicle gives neither recapture nor a terminal loss, half a year's 
 Depreciable property bought from a related person for less than that person's cost keeps that cost, the difference deemed already allowed, so recapture follows it; property designated on an acquisition of control is reacquired at its cost plus half the gain; and a terminal loss is denied for vehicles over the limit, for a franchise replaced at the same place within 24 months, and for Class 14.1 while the business goes on.
 
 **Lean:** [`Canteen.ITA.CostStepAndTerminalLoss.capitalCost`](../../Canteen/ITA/S13/CostStepAndTerminalLoss.lean#L35), [`Canteen.ITA.CostStepAndTerminalLoss.deemedAllowed`](../../Canteen/ITA/S13/CostStepAndTerminalLoss.lean#L39), [`Canteen.ITA.CostStepAndTerminalLoss.uccAddition`](../../Canteen/ITA/S13/CostStepAndTerminalLoss.lean#L42), [`Canteen.ITA.CostStepAndTerminalLoss.laterRecapture`](../../Canteen/ITA/S13/CostStepAndTerminalLoss.lean#L45), [`Canteen.ITA.CostStepAndTerminalLoss.bumpedCapitalCost`](../../Canteen/ITA/S13/CostStepAndTerminalLoss.lean#L52), [`Canteen.ITA.CostStepAndTerminalLoss.ClassEnd`](../../Canteen/ITA/S13/CostStepAndTerminalLoss.lean#L58), [`Canteen.ITA.CostStepAndTerminalLoss.ClassEnd.denied`](../../Canteen/ITA/S13/CostStepAndTerminalLoss.lean#L76), [`Canteen.ITA.CostStepAndTerminalLoss.ClassEnd.terminalLoss`](../../Canteen/ITA/S13/CostStepAndTerminalLoss.lean#L81), [`Canteen.ITA.CostStepAndTerminalLoss.explain`](../../Canteen/ITA/S13/CostStepAndTerminalLoss.lean#L84), [`Canteen.ITA.CostStepAndTerminalLoss.step_down_ucc`](../../Canteen/ITA/S13/CostStepAndTerminalLoss.lean#L94), [`Canteen.ITA.CostStepAndTerminalLoss.goodwill_waits`](../../Canteen/ITA/S13/CostStepAndTerminalLoss.lean#L101), [`Canteen.ITA.CostStepAndTerminalLoss.bumped_ge`](../../Canteen/ITA/S13/CostStepAndTerminalLoss.lean#L106)
+
+### R479. Transferring Part VI.1 tax to a related corporation: filing, the purpose rule, consideration and joint liability
+
+**Status:** proven · **Citation:** ITA 191.3(1)(a), (b), (1.1), (2), (4), (6) · **Uses:** R282, R156, R478
+
+A corporation related throughout both years may take on another's Part VI.1 tax, earning the 110(1)(k) deduction, if the agreement is filed in form, on time, with both boards' resolutions and not later amended; none moves if they became related mainly for that; consideration passes at fair market value; and the transferee's payments discharge the transferor only once its own liability falls below the amount moved.
+
+**Lean:** [`Canteen.ITA.LiabilityTransfer.Facts`](../../Canteen/ITA/S191/LiabilityTransfer.lean#L35), [`Canteen.ITA.LiabilityTransfer.filed`](../../Canteen/ITA/S191/LiabilityTransfer.lean#L56), [`Canteen.ITA.LiabilityTransfer.transferred`](../../Canteen/ITA/S191/LiabilityTransfer.lean#L59), [`Canteen.ITA.LiabilityTransfer.transferorTaxAfter`](../../Canteen/ITA/S191/LiabilityTransfer.lean#L63), [`Canteen.ITA.LiabilityTransfer.transfereeDeduction`](../../Canteen/ITA/S191/LiabilityTransfer.lean#L65), [`Canteen.ITA.LiabilityTransfer.considerationGain`](../../Canteen/ITA/S191/LiabilityTransfer.lean#L69), [`Canteen.ITA.LiabilityTransfer.considerationCost`](../../Canteen/ITA/S191/LiabilityTransfer.lean#L75), [`Canteen.ITA.LiabilityTransfer.transferorOwing`](../../Canteen/ITA/S191/LiabilityTransfer.lean#L81), [`Canteen.ITA.LiabilityTransfer.explain`](../../Canteen/ITA/S191/LiabilityTransfer.lean#L86), [`Canteen.ITA.LiabilityTransfer.transferred_le`](../../Canteen/ITA/S191/LiabilityTransfer.lean#L98), [`Canteen.ITA.LiabilityTransfer.purpose_nil`](../../Canteen/ITA/S191/LiabilityTransfer.lean#L103), [`Canteen.ITA.LiabilityTransfer.owing_le`](../../Canteen/ITA/S191/LiabilityTransfer.lean#L107)
 
 ### R70. A corporation's year, to taxable income and tax
 

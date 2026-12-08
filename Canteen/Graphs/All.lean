@@ -464,6 +464,7 @@ import Canteen.ITA.S12.BadDebtRecovery
 import Canteen.ITA.S13.ReacceleratedIncentive
 import Canteen.ITA.S13.VehicleDisposition
 import Canteen.ITA.S13.CostStepAndTerminalLoss
+import Canteen.ITA.S191.LiabilityTransfer
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1043,6 +1044,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S13.ReacceleratedIncentive, "ITR 1100(2) A.1, B.1"),
    (`Canteen.ITA.S13.VehicleDisposition, "Class 10.1 disposals"),
    (`Canteen.ITA.S13.CostStepAndTerminalLoss, "13(7)(e)(iii), (f); 20(16.1)"),
+   (`Canteen.ITA.S191.LiabilityTransfer, "191.3 agreements"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
