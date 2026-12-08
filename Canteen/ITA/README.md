@@ -460,6 +460,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S89/GripRemnants.lean`: 89(1) "general rate income pool" E (b), B: foreign affiliate dividends and the carryback grind
 - `S18/PrepaidResearch.lean`: 18(9)(d), (e): prepaid scientific research expenditures
 - `S7/OptionDispositions.lean`: 7(1)(b) to (e): employee stock options disposed of, passed on, or held at death
+- `S82/DividendAdjustments.lean`: 82(1)(a)(ii), (a.1)(ii), (e), 185.1(3), (4): dividend gross-up adjustments and excessive designation elections
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

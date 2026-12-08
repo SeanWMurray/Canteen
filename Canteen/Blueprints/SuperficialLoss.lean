@@ -462,6 +462,7 @@ import Canteen.ITA.S125.BusinessLimitAllocation
 import Canteen.ITA.S89.GripRemnants
 import Canteen.ITA.S18.PrepaidResearch
 import Canteen.ITA.S7.OptionDispositions
+import Canteen.ITA.S82.DividendAdjustments
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6769,6 +6770,18 @@ def blueprint : Blueprint where
             ``OptionDispositions.recipient, ``OptionDispositions.benefit_le_value,
             ``OptionDispositions.death_employee, ``OptionDispositions.explain],
           uses := ["R68", "R391", "R462"] },
+        { id := "R464", kind := .law, title := "Dividend gross-up adjustments for securities lending and non-resident trust beneficiaries, and excessive designation elections for exempt shareholders", citation := "ITA 82(1)(a)(ii), (a.1)(ii), (e), 185.1(3), (4)"
+          statement := "An individual's dividends to be grossed up are net of the securities lending compensation it paid that " ++
+            "is deemed a dividend to the lender; a trust includes, without gross-up, dividends reasonably included in " ++
+            "a non-resident beneficiary's income; and an election to treat an excessive eligible dividend designation " ++
+            "as a separate dividend needs every recipient shareholder's concurrence (reopening their years if late), " ++
+            "or, where all are tax-exempt, must be made within 30 months."
+          lean := [``DividendAdjustments.netDividends, ``DividendAdjustments.trustSplit,
+            ``DividendAdjustments.Election, ``DividendAdjustments.Election.valid,
+            ``DividendAdjustments.Election.reassessShareholders, ``DividendAdjustments.net_le,
+            ``DividendAdjustments.split_sum, ``DividendAdjustments.exempt_late,
+            ``DividendAdjustments.explain],
+          uses := ["R22", "R47", "R91", "R255", "R463"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

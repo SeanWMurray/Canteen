@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 503 statements:** 484 proven, 16 encoded, 3 not formalized.
+**Status of the 504 statements:** 485 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -503,16 +503,17 @@ graph TD
   n490["R461 · The general rate income pool: foreign affiliate dividends, and the grind for losses carried back"]:::proven
   n491["R462 · Prepaid scientific research: arm's length contract payments, and deferral to the year the work relates to"]:::proven
   n492["R463 · Employee stock options disposed of, passed to non-arm's length persons, or held at death"]:::proven
-  n493["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n494["R87 · The student loan interest credit"]:::proven
-  n495["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n496["R35 · An individual's year, to taxable income and tax"]:::proven
-  n497["R48 · The minimum tax"]:::proven
-  n498["R11 · The principal residence exemption"]:::proven
-  n499["R2 · Cost of the substituted property"]:::proven
-  n500["N1 · Inputs decided by other provisions"]:::notFormalized
-  n501["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n502["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n493["R464 · Dividend gross-up adjustments for securities lending and non-resident trust beneficiaries, and excessive designation elections for exempt shareholders"]:::proven
+  n494["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n495["R87 · The student loan interest credit"]:::proven
+  n496["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n497["R35 · An individual's year, to taxable income and tax"]:::proven
+  n498["R48 · The minimum tax"]:::proven
+  n499["R11 · The principal residence exemption"]:::proven
+  n500["R2 · Cost of the substituted property"]:::proven
+  n501["N1 · Inputs decided by other provisions"]:::notFormalized
+  n502["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n503["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1367,59 +1368,64 @@ graph TD
   n100 --> n492
   n420 --> n492
   n491 --> n492
-  n44 --> n493
-  n45 --> n493
-  n57 --> n493
-  n60 --> n493
-  n77 --> n493
-  n78 --> n493
+  n56 --> n493
   n80 --> n493
-  n101 --> n493
-  n102 --> n493
-  n103 --> n493
-  n44 --> n496
-  n45 --> n496
-  n53 --> n496
-  n55 --> n496
-  n56 --> n496
-  n58 --> n496
-  n73 --> n496
-  n74 --> n496
-  n75 --> n496
-  n76 --> n496
-  n81 --> n496
-  n82 --> n496
-  n83 --> n496
-  n84 --> n496
-  n85 --> n496
-  n87 --> n496
-  n88 --> n496
-  n89 --> n496
-  n90 --> n496
-  n91 --> n496
-  n92 --> n496
-  n93 --> n496
-  n94 --> n496
-  n97 --> n496
-  n100 --> n496
-  n494 --> n496
-  n495 --> n496
+  n121 --> n493
+  n284 --> n493
+  n492 --> n493
+  n44 --> n494
+  n45 --> n494
+  n57 --> n494
+  n60 --> n494
+  n77 --> n494
+  n78 --> n494
+  n80 --> n494
+  n101 --> n494
+  n102 --> n494
+  n103 --> n494
+  n44 --> n497
+  n45 --> n497
+  n53 --> n497
+  n55 --> n497
+  n56 --> n497
+  n58 --> n497
+  n73 --> n497
+  n74 --> n497
+  n75 --> n497
+  n76 --> n497
+  n81 --> n497
+  n82 --> n497
+  n83 --> n497
+  n84 --> n497
+  n85 --> n497
+  n87 --> n497
+  n88 --> n497
+  n89 --> n497
+  n90 --> n497
+  n91 --> n497
+  n92 --> n497
+  n93 --> n497
+  n94 --> n497
+  n97 --> n497
+  n100 --> n497
+  n495 --> n497
   n496 --> n497
-  n44 --> n498
-  n50 --> n498
-  n11 --> n499
-  n1 --> n500
-  n5 --> n500
-  n6 --> n500
-  n8 --> n500
-  n37 --> n500
-  n499 --> n500
-  n38 --> n500
-  n30 --> n501
-  n32 --> n502
-  n34 --> n502
-  n39 --> n502
-  n42 --> n502
+  n497 --> n498
+  n44 --> n499
+  n50 --> n499
+  n11 --> n500
+  n1 --> n501
+  n5 --> n501
+  n6 --> n501
+  n8 --> n501
+  n37 --> n501
+  n500 --> n501
+  n38 --> n501
+  n30 --> n502
+  n32 --> n503
+  n34 --> n503
+  n39 --> n503
+  n42 --> n503
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1929,16 +1935,17 @@ graph TD
   n490["R461"]:::proven
   n491["R462"]:::proven
   n492["R463"]:::proven
-  n493["R70"]:::proven
-  n494["R87"]:::proven
-  n495["R94"]:::proven
-  n496["R35"]:::proven
-  n497["R48"]:::proven
-  n498["R11"]:::proven
-  n499["R2"]:::proven
-  n500["N1"]:::notFormalized
-  n501["N2"]:::notFormalized
-  n502["N4"]:::notFormalized
+  n493["R464"]:::proven
+  n494["R70"]:::proven
+  n495["R87"]:::proven
+  n496["R94"]:::proven
+  n497["R35"]:::proven
+  n498["R48"]:::proven
+  n499["R11"]:::proven
+  n500["R2"]:::proven
+  n501["N1"]:::notFormalized
+  n502["N2"]:::notFormalized
+  n503["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2880,68 +2887,73 @@ graph TD
   n100 -.-> n492
   n420 -.-> n492
   n491 -.-> n492
-  n44 --> n493
-  n57 --> n493
-  n45 --> n493
-  n101 --> n493
-  n102 --> n493
-  n103 --> n493
-  n78 --> n493
-  n77 --> n493
-  n80 --> n493
-  n60 -.-> n493
-  n93 --> n496
-  n55 --> n496
-  n94 --> n496
-  n81 --> n496
-  n91 --> n496
-  n84 --> n496
-  n58 --> n496
-  n87 --> n496
-  n97 --> n496
-  n495 --> n496
-  n44 --> n496
-  n73 --> n496
-  n56 --> n496
-  n100 --> n496
-  n92 --> n496
-  n85 --> n496
-  n53 --> n496
-  n45 --> n496
-  n89 --> n496
-  n90 --> n496
-  n494 --> n496
-  n82 --> n496
-  n74 --> n496
-  n83 --> n496
-  n76 --> n496
-  n75 --> n496
-  n88 -.-> n496
+  n56 -.-> n493
+  n80 -.-> n493
+  n121 -.-> n493
+  n284 -.-> n493
+  n492 -.-> n493
+  n44 --> n494
+  n57 --> n494
+  n45 --> n494
+  n101 --> n494
+  n102 --> n494
+  n103 --> n494
+  n78 --> n494
+  n77 --> n494
+  n80 --> n494
+  n60 -.-> n494
+  n93 --> n497
   n55 --> n497
-  n496 --> n497
+  n94 --> n497
   n81 --> n497
   n91 --> n497
   n84 --> n497
   n58 --> n497
   n87 --> n497
+  n97 --> n497
+  n496 --> n497
+  n44 --> n497
   n73 --> n497
-  n45 --> n497
+  n56 --> n497
   n100 --> n497
-  n44 -.-> n498
-  n50 -.-> n498
-  n11 -.-> n499
-  n1 -.-> n500
-  n5 -.-> n500
-  n6 -.-> n500
-  n8 -.-> n500
-  n37 -.-> n500
-  n499 -.-> n500
-  n38 -.-> n500
-  n30 -.-> n501
-  n32 -.-> n502
-  n34 -.-> n502
-  n39 -.-> n502
-  n42 -.-> n502
+  n92 --> n497
+  n85 --> n497
+  n53 --> n497
+  n45 --> n497
+  n89 --> n497
+  n90 --> n497
+  n495 --> n497
+  n82 --> n497
+  n74 --> n497
+  n83 --> n497
+  n76 --> n497
+  n75 --> n497
+  n88 -.-> n497
+  n55 --> n498
+  n497 --> n498
+  n81 --> n498
+  n91 --> n498
+  n84 --> n498
+  n58 --> n498
+  n87 --> n498
+  n73 --> n498
+  n45 --> n498
+  n100 --> n498
+  n44 -.-> n499
+  n50 -.-> n499
+  n11 -.-> n500
+  n1 -.-> n501
+  n5 -.-> n501
+  n6 -.-> n501
+  n8 -.-> n501
+  n37 -.-> n501
+  n500 -.-> n501
+  n38 -.-> n501
+  n30 -.-> n502
+  n32 -.-> n503
+  n34 -.-> n503
+  n39 -.-> n503
+  n42 -.-> n503
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6904,6 +6916,14 @@ An arm's length payment to a corporation, association or university for scientif
 An employee selling option rights to an arm's length person has an employment benefit of the consideration less what it paid for them; where the rights pass to a non-arm's length person, the employee is taxed when that person acquires the securities (on their value less what was paid) or sells the rights at arm's length (on the consideration), or the successor is if the employee has died; and on death the employee is taxed on the rights' value then.
 
 **Lean:** [`Canteen.ITA.OptionDispositions.Recipient`](../../Canteen/ITA/S7/OptionDispositions.lean#L27), [`Canteen.ITA.OptionDispositions.Event`](../../Canteen/ITA/S7/OptionDispositions.lean#L33), [`Canteen.ITA.OptionDispositions.benefit`](../../Canteen/ITA/S7/OptionDispositions.lean#L44), [`Canteen.ITA.OptionDispositions.recipient`](../../Canteen/ITA/S7/OptionDispositions.lean#L51), [`Canteen.ITA.OptionDispositions.benefit_le_value`](../../Canteen/ITA/S7/OptionDispositions.lean#L57), [`Canteen.ITA.OptionDispositions.death_employee`](../../Canteen/ITA/S7/OptionDispositions.lean#L59), [`Canteen.ITA.OptionDispositions.explain`](../../Canteen/ITA/S7/OptionDispositions.lean#L61)
+
+### R464. Dividend gross-up adjustments for securities lending and non-resident trust beneficiaries, and excessive designation elections for exempt shareholders
+
+**Status:** proven · **Citation:** ITA 82(1)(a)(ii), (a.1)(ii), (e), 185.1(3), (4) · **Uses:** R22, R47, R91, R255, R463
+
+An individual's dividends to be grossed up are net of the securities lending compensation it paid that is deemed a dividend to the lender; a trust includes, without gross-up, dividends reasonably included in a non-resident beneficiary's income; and an election to treat an excessive eligible dividend designation as a separate dividend needs every recipient shareholder's concurrence (reopening their years if late), or, where all are tax-exempt, must be made within 30 months.
+
+**Lean:** [`Canteen.ITA.DividendAdjustments.netDividends`](../../Canteen/ITA/S82/DividendAdjustments.lean#L31), [`Canteen.ITA.DividendAdjustments.trustSplit`](../../Canteen/ITA/S82/DividendAdjustments.lean#L38), [`Canteen.ITA.DividendAdjustments.Election`](../../Canteen/ITA/S82/DividendAdjustments.lean#L44), [`Canteen.ITA.DividendAdjustments.Election.valid`](../../Canteen/ITA/S82/DividendAdjustments.lean#L52), [`Canteen.ITA.DividendAdjustments.Election.reassessShareholders`](../../Canteen/ITA/S82/DividendAdjustments.lean#L57), [`Canteen.ITA.DividendAdjustments.net_le`](../../Canteen/ITA/S82/DividendAdjustments.lean#L60), [`Canteen.ITA.DividendAdjustments.split_sum`](../../Canteen/ITA/S82/DividendAdjustments.lean#L65), [`Canteen.ITA.DividendAdjustments.exempt_late`](../../Canteen/ITA/S82/DividendAdjustments.lean#L72), [`Canteen.ITA.DividendAdjustments.explain`](../../Canteen/ITA/S82/DividendAdjustments.lean#L75)
 
 ### R70. A corporation's year, to taxable income and tax
 
