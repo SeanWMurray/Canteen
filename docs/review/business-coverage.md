@@ -45,7 +45,7 @@ and why.
 | Provision | Area |
 |---|---|
 | 130(2), 132.1 | Investment corporations and the old mutual fund trust designation |
-| 88(2)(a)(i.1), (ii), 131(1), 133(7.1) | Capital gains dividend accounts of mutual fund and non-resident-owned investment corporations on a winding-up |
+| 88(2)(a)(i.1), (ii), 133(7.1) | Capital gains dividend accounts carried over on a Canadian winding-up (131(1) itself is in `MutualFundCorporations`) |
 | 212(11), 212(18) | Trust distributions to non-residents; securities dealers' information returns |
 
 ## Definitional cross-references only

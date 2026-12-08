@@ -16,11 +16,11 @@ lesser of its pre-1972 capital surplus on hand and the excess of the dividend ov
 not a dividend; (iii) the rest is a separate taxable dividend; and (iv) each holder receives its proportion
 of each separate dividend, by shares held.
 
-**88(2.1)** "pre-1972 capital surplus on hand" (gains accrued before 1972 on property held then, and the like) is
-given. The 84(2) dividend is given (`WindingUpDividend.dividendPaid`). The capital dividend account is computed
-with the distributed properties' deemed dispositions at fair market value added ((a)(v)). Amounts are in
-half-cents, as in `CapitalDividendAccount`. The capital gains dividend accounts of (a)(i.1), (ii), 131(1) and
-133(7.1), and (c), are not encoded.
+**88(2.1)** "pre-1972 capital surplus on hand" (gains accrued before 1972 on property held then, and the like) is given.
+The 84(2) dividend is given (`WindingUpDividend.dividendPaid`). The capital dividend account is computed with the
+distributed properties' deemed dispositions at fair market value added ((a)(v)). Amounts are in half-cents, as in
+`CapitalDividendAccount`. The capital gains dividend accounts of (a)(i.1), (ii) and 133(7.1), and (c), are not encoded
+(131(1) itself is in `MutualFundCorporations`).
 -/
 
 namespace Canteen.ITA.WindingUpCanadian

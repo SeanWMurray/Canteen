@@ -21,8 +21,8 @@ beneficiary to acquire it at that value.
 received the property nor that person's spouse (to whom 73(1) would apply), and (d) that person is in
 existence.
 
-The cost amounts, values and the 75(2) history are given; 107(2.001), (2.002), (2.2), (4), (5) and
-the depreciable property rules in 107(2)(d) to (f) are not encoded.
+The cost amounts, values and the 75(2) history are given; 107(2)(d), (2.001), (2.002), (4) and (5) are in
+`DistributionExceptions`; 107(2.2) and the depreciable property rules in 107(2)(e) and (f) are not encoded.
 -/
 
 namespace Canteen.ITA.TrustDistribution

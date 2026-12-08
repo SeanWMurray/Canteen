@@ -21,10 +21,10 @@ months after the dividend became payable, or with every such shareholder concurr
 years then reassessed). **184(5)** If every shareholder deemed to receive a dividend is exempt from Part I
 tax, (4) does not apply, and the election is valid only within 30 months.
 
-Amounts are in half-cents, as in `CapitalDividendAccount`; the tax is rounded down to the cent. The 90-day
-deadline, the concurrences and the 30 months are facts. The identified part is treated as a capital
-dividend to the extent of the account remaining after (a), if the corporation elects on it; the 130.1(4)
-and 131(1) elections are not encoded.
+Amounts are in half-cents, as in `CapitalDividendAccount`; the tax is rounded down to the cent. The 90-day deadline, the
+concurrences and the 30 months are facts. The identified part is treated as a capital dividend to the extent of the
+account remaining after (a), if the corporation elects on it; the 130.1(4) election is not encoded, and the 131(1)
+election is in `MutualFundCorporations`.
 -/
 
 namespace Canteen.ITA.ExcessiveElection

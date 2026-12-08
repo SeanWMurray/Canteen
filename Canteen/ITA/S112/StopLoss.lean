@@ -54,7 +54,7 @@ leaves a gain unchanged. For 112(3.1), the loss given is the partner's share. Fo
 given are those after the 104(4) time. The (3.32) alternative "received by an individual" is not
 encoded. For (4.2), a dividend designated under 104(19) counts under both (a) and (b), as the words say (my reading:
 the reduction is still capped at the loss). For (4.1), whether the share was held 365 days before the valuation is
-given. Whether (5.5) or (5.6) applies is a fact; 112(5.2) itself is not encoded.
+given. Whether (5.5) or (5.6) applies is a fact; 112(5.2) itself is in `FinancialInstitutionShares`.
 -/
 
 namespace Canteen.ITA.StopLoss
