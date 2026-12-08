@@ -500,6 +500,7 @@ import Canteen.ITA.S101.PartnershipFarmland
 import Canteen.ITA.S256.ControlAcquisition
 import Canteen.ITA.S96.AtRiskReductions
 import Canteen.ITA.S212.OtherBusinessWithholding
+import Canteen.ITA.S97.PartnershipTransferBenefit
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1045,3 +1046,4 @@ import Canteen.Tests.PartnershipFarmland
 import Canteen.Tests.ControlAcquisition
 import Canteen.Tests.AtRiskReductions
 import Canteen.Tests.OtherBusinessWithholding
+import Canteen.Tests.PartnershipTransferBenefit

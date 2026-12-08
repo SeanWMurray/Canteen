@@ -458,6 +458,7 @@ import Canteen.ITA.S101.PartnershipFarmland
 import Canteen.ITA.S256.ControlAcquisition
 import Canteen.ITA.S96.AtRiskReductions
 import Canteen.ITA.S212.OtherBusinessWithholding
+import Canteen.ITA.S97.PartnershipTransferBenefit
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1031,6 +1032,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S256.ControlAcquisition, "256(7), (8) acquisition of control"),
    (`Canteen.ITA.S96.AtRiskReductions, "96(2.1), (2.3) at-risk reductions"),
    (`Canteen.ITA.S212.OtherBusinessWithholding, "212(1)(e), (g), (i) withholding"),
+   (`Canteen.ITA.S97.PartnershipTransferBenefit, "97(2) with 85(1)(e.2)"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

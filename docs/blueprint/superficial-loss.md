@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 512 statements:** 493 proven, 16 encoded, 3 not formalized.
+**Status of the 513 statements:** 494 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -512,16 +512,17 @@ graph TD
   n499["R470 · Acquisitions of control deemed and denied: amalgamations, share exchanges, conversions, new holding corporations, trusts and rights"]:::proven
   n500["R471 · A limited partner's at-risk room after credits, farm losses and resource expenses, and a transferee's cost"]:::proven
   n501["R472 · Part XIII on timber royalties, patronage dividends and restrictive covenant amounts"]:::proven
-  n502["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n503["R87 · The student loan interest credit"]:::proven
-  n504["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n505["R35 · An individual's year, to taxable income and tax"]:::proven
-  n506["R48 · The minimum tax"]:::proven
-  n507["R11 · The principal residence exemption"]:::proven
-  n508["R2 · Cost of the substituted property"]:::proven
-  n509["N1 · Inputs decided by other provisions"]:::notFormalized
-  n510["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n511["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n502["R473 · Transfers to a partnership that benefit a related person, and eligible derivatives"]:::proven
+  n503["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n504["R87 · The student loan interest credit"]:::proven
+  n505["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n506["R35 · An individual's year, to taxable income and tax"]:::proven
+  n507["R48 · The minimum tax"]:::proven
+  n508["R11 · The principal residence exemption"]:::proven
+  n509["R2 · Cost of the substituted property"]:::proven
+  n510["N1 · Inputs decided by other provisions"]:::notFormalized
+  n511["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n512["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1403,59 +1404,62 @@ graph TD
   n113 --> n501
   n179 --> n501
   n500 --> n501
-  n44 --> n502
-  n45 --> n502
-  n57 --> n502
-  n60 --> n502
-  n77 --> n502
-  n78 --> n502
-  n80 --> n502
-  n101 --> n502
-  n102 --> n502
-  n103 --> n502
-  n44 --> n505
-  n45 --> n505
-  n53 --> n505
-  n55 --> n505
-  n56 --> n505
-  n58 --> n505
-  n73 --> n505
-  n74 --> n505
-  n75 --> n505
-  n76 --> n505
-  n81 --> n505
-  n82 --> n505
-  n83 --> n505
-  n84 --> n505
-  n85 --> n505
-  n87 --> n505
-  n88 --> n505
-  n89 --> n505
-  n90 --> n505
-  n91 --> n505
-  n92 --> n505
-  n93 --> n505
-  n94 --> n505
-  n97 --> n505
-  n100 --> n505
-  n503 --> n505
-  n504 --> n505
+  n131 --> n502
+  n51 --> n502
+  n501 --> n502
+  n44 --> n503
+  n45 --> n503
+  n57 --> n503
+  n60 --> n503
+  n77 --> n503
+  n78 --> n503
+  n80 --> n503
+  n101 --> n503
+  n102 --> n503
+  n103 --> n503
+  n44 --> n506
+  n45 --> n506
+  n53 --> n506
+  n55 --> n506
+  n56 --> n506
+  n58 --> n506
+  n73 --> n506
+  n74 --> n506
+  n75 --> n506
+  n76 --> n506
+  n81 --> n506
+  n82 --> n506
+  n83 --> n506
+  n84 --> n506
+  n85 --> n506
+  n87 --> n506
+  n88 --> n506
+  n89 --> n506
+  n90 --> n506
+  n91 --> n506
+  n92 --> n506
+  n93 --> n506
+  n94 --> n506
+  n97 --> n506
+  n100 --> n506
+  n504 --> n506
   n505 --> n506
-  n44 --> n507
-  n50 --> n507
-  n11 --> n508
-  n1 --> n509
-  n5 --> n509
-  n6 --> n509
-  n8 --> n509
-  n37 --> n509
-  n508 --> n509
-  n38 --> n509
-  n30 --> n510
-  n32 --> n511
-  n34 --> n511
-  n39 --> n511
-  n42 --> n511
+  n506 --> n507
+  n44 --> n508
+  n50 --> n508
+  n11 --> n509
+  n1 --> n510
+  n5 --> n510
+  n6 --> n510
+  n8 --> n510
+  n37 --> n510
+  n509 --> n510
+  n38 --> n510
+  n30 --> n511
+  n32 --> n512
+  n34 --> n512
+  n39 --> n512
+  n42 --> n512
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1974,16 +1978,17 @@ graph TD
   n499["R470"]:::proven
   n500["R471"]:::proven
   n501["R472"]:::proven
-  n502["R70"]:::proven
-  n503["R87"]:::proven
-  n504["R94"]:::proven
-  n505["R35"]:::proven
-  n506["R48"]:::proven
-  n507["R11"]:::proven
-  n508["R2"]:::proven
-  n509["N1"]:::notFormalized
-  n510["N2"]:::notFormalized
-  n511["N4"]:::notFormalized
+  n502["R473"]:::proven
+  n503["R70"]:::proven
+  n504["R87"]:::proven
+  n505["R94"]:::proven
+  n506["R35"]:::proven
+  n507["R48"]:::proven
+  n508["R11"]:::proven
+  n509["R2"]:::proven
+  n510["N1"]:::notFormalized
+  n511["N2"]:::notFormalized
+  n512["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2952,68 +2957,71 @@ graph TD
   n113 -.-> n501
   n179 -.-> n501
   n500 -.-> n501
-  n44 --> n502
-  n57 --> n502
-  n45 --> n502
-  n101 --> n502
-  n102 --> n502
-  n103 --> n502
-  n78 --> n502
-  n77 --> n502
-  n80 --> n502
-  n60 -.-> n502
-  n93 --> n505
-  n55 --> n505
-  n94 --> n505
-  n81 --> n505
-  n91 --> n505
-  n84 --> n505
-  n58 --> n505
-  n87 --> n505
-  n97 --> n505
-  n504 --> n505
-  n44 --> n505
-  n73 --> n505
-  n56 --> n505
-  n100 --> n505
-  n92 --> n505
-  n85 --> n505
-  n53 --> n505
-  n45 --> n505
-  n89 --> n505
-  n90 --> n505
-  n503 --> n505
-  n82 --> n505
-  n74 --> n505
-  n83 --> n505
-  n76 --> n505
-  n75 --> n505
-  n88 -.-> n505
+  n131 --> n502
+  n51 -.-> n502
+  n501 -.-> n502
+  n44 --> n503
+  n57 --> n503
+  n45 --> n503
+  n101 --> n503
+  n102 --> n503
+  n103 --> n503
+  n78 --> n503
+  n77 --> n503
+  n80 --> n503
+  n60 -.-> n503
+  n93 --> n506
   n55 --> n506
-  n505 --> n506
+  n94 --> n506
   n81 --> n506
   n91 --> n506
   n84 --> n506
   n58 --> n506
   n87 --> n506
+  n97 --> n506
+  n505 --> n506
+  n44 --> n506
   n73 --> n506
-  n45 --> n506
+  n56 --> n506
   n100 --> n506
-  n44 -.-> n507
-  n50 -.-> n507
-  n11 -.-> n508
-  n1 -.-> n509
-  n5 -.-> n509
-  n6 -.-> n509
-  n8 -.-> n509
-  n37 -.-> n509
-  n508 -.-> n509
-  n38 -.-> n509
-  n30 -.-> n510
-  n32 -.-> n511
-  n34 -.-> n511
-  n39 -.-> n511
-  n42 -.-> n511
+  n92 --> n506
+  n85 --> n506
+  n53 --> n506
+  n45 --> n506
+  n89 --> n506
+  n90 --> n506
+  n504 --> n506
+  n82 --> n506
+  n74 --> n506
+  n83 --> n506
+  n76 --> n506
+  n75 --> n506
+  n88 -.-> n506
+  n55 --> n507
+  n506 --> n507
+  n81 --> n507
+  n91 --> n507
+  n84 --> n507
+  n58 --> n507
+  n87 --> n507
+  n73 --> n507
+  n45 --> n507
+  n100 --> n507
+  n44 -.-> n508
+  n50 -.-> n508
+  n11 -.-> n509
+  n1 -.-> n510
+  n5 -.-> n510
+  n6 -.-> n510
+  n8 -.-> n510
+  n37 -.-> n510
+  n509 -.-> n510
+  n38 -.-> n510
+  n30 -.-> n511
+  n32 -.-> n512
+  n34 -.-> n512
+  n39 -.-> n512
+  n42 -.-> n512
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -7048,6 +7056,14 @@ A limited partner's losses from business or property are deductible only up to i
 A non-resident pays 25% (or a lower treaty rate) on timber royalties computed by the timber cut, on patronage dividends, and on restrictive covenant amounts that would be income if it were resident, other than amounts 214(15) deems interest.
 
 **Lean:** [`Canteen.ITA.OtherBusinessWithholding.Payment`](../../Canteen/ITA/S212/OtherBusinessWithholding.lean#L26), [`Canteen.ITA.OtherBusinessWithholding.Payment.amount`](../../Canteen/ITA/S212/OtherBusinessWithholding.lean#L35), [`Canteen.ITA.OtherBusinessWithholding.Payment.taxable`](../../Canteen/ITA/S212/OtherBusinessWithholding.lean#L40), [`Canteen.ITA.OtherBusinessWithholding.Payment.tax`](../../Canteen/ITA/S212/OtherBusinessWithholding.lean#L46), [`Canteen.ITA.OtherBusinessWithholding.explain`](../../Canteen/ITA/S212/OtherBusinessWithholding.lean#L49), [`Canteen.ITA.OtherBusinessWithholding.tax_le`](../../Canteen/ITA/S212/OtherBusinessWithholding.lean#L63), [`Canteen.ITA.OtherBusinessWithholding.lump_sum_timber`](../../Canteen/ITA/S212/OtherBusinessWithholding.lean#L68), [`Canteen.ITA.OtherBusinessWithholding.deemed_interest`](../../Canteen/ITA/S212/OtherBusinessWithholding.lean#L72)
+
+### R473. Transfers to a partnership that benefit a related person, and eligible derivatives
+
+**Status:** proven · **Citation:** ITA 97(2), 85(1)(e.2), 10.1(5), (6) · **Uses:** R102, R17, R472
+
+Where property rolled into a partnership is worth more than both the consideration and the elected amount, and part of the excess is a benefit the transferor meant to confer on a related person, that part is added to the proceeds and, through 97(2)(b), to the cost of the partnership interest; a taxpayer that marks its derivatives to market cannot roll an eligible derivative in at all.
+
+**Lean:** [`Canteen.ITA.PartnershipTransferBenefit.Facts`](../../Canteen/ITA/S97/PartnershipTransferBenefit.lean#L27), [`Canteen.ITA.PartnershipTransferBenefit.available`](../../Canteen/ITA/S97/PartnershipTransferBenefit.lean#L39), [`Canteen.ITA.PartnershipTransferBenefit.before`](../../Canteen/ITA/S97/PartnershipTransferBenefit.lean#L42), [`Canteen.ITA.PartnershipTransferBenefit.excess`](../../Canteen/ITA/S97/PartnershipTransferBenefit.lean#L46), [`Canteen.ITA.PartnershipTransferBenefit.addition`](../../Canteen/ITA/S97/PartnershipTransferBenefit.lean#L49), [`Canteen.ITA.PartnershipTransferBenefit.proceeds`](../../Canteen/ITA/S97/PartnershipTransferBenefit.lean#L53), [`Canteen.ITA.PartnershipTransferBenefit.interestCostChange`](../../Canteen/ITA/S97/PartnershipTransferBenefit.lean#L56), [`Canteen.ITA.PartnershipTransferBenefit.explain`](../../Canteen/ITA/S97/PartnershipTransferBenefit.lean#L62), [`Canteen.ITA.PartnershipTransferBenefit.proceeds_le`](../../Canteen/ITA/S97/PartnershipTransferBenefit.lean#L75), [`Canteen.ITA.PartnershipTransferBenefit.derivative_at_value`](../../Canteen/ITA/S97/PartnershipTransferBenefit.lean#L92), [`Canteen.ITA.PartnershipTransferBenefit.no_benefit`](../../Canteen/ITA/S97/PartnershipTransferBenefit.lean#L97)
 
 ### R70. A corporation's year, to taxable income and tax
 

@@ -471,6 +471,7 @@ import Canteen.ITA.S101.PartnershipFarmland
 import Canteen.ITA.S256.ControlAcquisition
 import Canteen.ITA.S96.AtRiskReductions
 import Canteen.ITA.S212.OtherBusinessWithholding
+import Canteen.ITA.S97.PartnershipTransferBenefit
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6888,6 +6889,18 @@ def blueprint : Blueprint where
             ``OtherBusinessWithholding.explain, ``OtherBusinessWithholding.tax_le,
             ``OtherBusinessWithholding.lump_sum_timber, ``OtherBusinessWithholding.deemed_interest],
           uses := ["R82", "R150", "R471"] },
+        { id := "R473", kind := .law, title := "Transfers to a partnership that benefit a related person, and eligible derivatives", citation := "ITA 97(2), 85(1)(e.2), 10.1(5), (6)"
+          statement := "Where property rolled into a partnership is worth more than both the consideration and the elected " ++
+            "amount, and part of the excess is a benefit the transferor meant to confer on a related person, that " ++
+            "part is added to the proceeds and, through 97(2)(b), to the cost of the partnership interest; a taxpayer " ++
+            "that marks its derivatives to market cannot roll an eligible derivative in at all."
+          lean := [``PartnershipTransferBenefit.Facts, ``PartnershipTransferBenefit.available,
+            ``PartnershipTransferBenefit.before, ``PartnershipTransferBenefit.excess,
+            ``PartnershipTransferBenefit.addition, ``PartnershipTransferBenefit.proceeds,
+            ``PartnershipTransferBenefit.interestCostChange, ``PartnershipTransferBenefit.explain,
+            ``PartnershipTransferBenefit.proceeds_le, ``PartnershipTransferBenefit.derivative_at_value,
+            ``PartnershipTransferBenefit.no_benefit],
+          uses := ["R102", "R17", "R472"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
