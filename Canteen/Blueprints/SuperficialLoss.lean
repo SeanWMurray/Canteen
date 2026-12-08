@@ -445,6 +445,7 @@ import Canteen.ITA.S218.ParentLendingSubsidiary
 import Canteen.ITA.S212.StrippingConduits
 import Canteen.ITA.S80.ForgivenessRemnants
 import Canteen.ITA.S142.InsurerTransition
+import Canteen.ITA.S85.RolloverElections
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6534,6 +6535,18 @@ def blueprint : Blueprint where
             ``InsurerTransition.full_reversal, ``InsurerTransition.no_days, ``InsurerTransition.none_stops,
             ``InsurerTransition.explain],
           uses := ["R241", "R445"] },
+        { id := "R447", kind := .law, title := "Section 85 elections: the deadline, late and amended elections and their penalty; and non-residents stripping demutualization shares", citation := "ITA 85(6) to (9), 212.2"
+          statement := "An 85(1) or (2) election is due by the electors' earliest filing-due date, may be filed up to 3 years " ++
+            "late (or later, or amended, if just and equitable) with a penalty of the lesser of 1/4% of the value " ++
+            "over the elected amount per month late and $100 a month up to $8,000; and a non-resident's sale of " ++
+            "shares in an expected series involving demutualization shares to a Canadian buyer is a deemed dividend " ++
+            "of the proceeds over the shares' paid-up capital."
+          lean := [``RolloverElections.Status, ``RolloverElections.Status.valid, ``RolloverElections.penalty,
+            ``RolloverElections.balanceOwing, ``RolloverElections.Disposition,
+            ``RolloverElections.Disposition.applies, ``RolloverElections.Disposition.dividend,
+            ``RolloverElections.penalty_cap, ``RolloverElections.on_time_penalty,
+            ``RolloverElections.dividend_le, ``RolloverElections.explain],
+          uses := ["R17", "R115", "R446"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

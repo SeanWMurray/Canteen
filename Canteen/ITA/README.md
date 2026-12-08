@@ -443,6 +443,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S212/StrippingConduits.lean`: 212.1(2), (3)(b) to (d), (5) to (7), 214(18): stripping conduits
 - `S80/ForgivenessRemnants.lean`: 80(14), (14.1), (15), (16), (18), 80.01(5.1), 80.04(12) to (14): forgiveness remnants
 - `S142/InsurerTransition.lean`: 142.5(8.1), (8.2), 142.51: insurer transition
+- `S85/RolloverElections.lean`: 85(6) to (9), 212.2: rollover elections
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
