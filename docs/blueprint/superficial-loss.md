@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 490 statements:** 471 proven, 16 encoded, 3 not formalized.
+**Status of the 491 statements:** 472 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -490,16 +490,17 @@ graph TD
   n477["R448 · Non-resident trusts: where deemed residence does not reach, the year of ceasing, widely held listed property, and the anti-avoidance rules"]:::proven
   n478["R449 · Foreign divisions of non-resident corporations, and late pertinent loan or indebtedness elections"]:::proven
   n479["R450 · Continuity on rollovers and amalgamations: depreciable cost, employees' tools, the interest-limit loss add-back, and subject corporations"]:::proven
-  n480["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n481["R87 · The student loan interest credit"]:::proven
-  n482["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n483["R35 · An individual's year, to taxable income and tax"]:::proven
-  n484["R48 · The minimum tax"]:::proven
-  n485["R11 · The principal residence exemption"]:::proven
-  n486["R2 · Cost of the substituted property"]:::proven
-  n487["N1 · Inputs decided by other provisions"]:::notFormalized
-  n488["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n489["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n480["R451 · Synthetic dispositions, and who is a limited partner for a partner's negative cost"]:::proven
+  n481["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n482["R87 · The student loan interest credit"]:::proven
+  n483["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n484["R35 · An individual's year, to taxable income and tax"]:::proven
+  n485["R48 · The minimum tax"]:::proven
+  n486["R11 · The principal residence exemption"]:::proven
+  n487["R2 · Cost of the substituted property"]:::proven
+  n488["N1 · Inputs decided by other provisions"]:::notFormalized
+  n489["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n490["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1303,59 +1304,63 @@ graph TD
   n173 --> n479
   n450 --> n479
   n478 --> n479
-  n44 --> n480
-  n45 --> n480
-  n57 --> n480
-  n60 --> n480
-  n77 --> n480
-  n78 --> n480
-  n80 --> n480
-  n101 --> n480
-  n102 --> n480
-  n103 --> n480
-  n44 --> n483
-  n45 --> n483
-  n53 --> n483
-  n55 --> n483
-  n56 --> n483
-  n58 --> n483
-  n73 --> n483
-  n74 --> n483
-  n75 --> n483
-  n76 --> n483
-  n81 --> n483
-  n82 --> n483
-  n83 --> n483
-  n84 --> n483
-  n85 --> n483
-  n87 --> n483
-  n88 --> n483
-  n89 --> n483
-  n90 --> n483
-  n91 --> n483
-  n92 --> n483
-  n93 --> n483
-  n94 --> n483
-  n97 --> n483
-  n100 --> n483
-  n481 --> n483
-  n482 --> n483
+  n130 --> n480
+  n448 --> n480
+  n455 --> n480
+  n479 --> n480
+  n44 --> n481
+  n45 --> n481
+  n57 --> n481
+  n60 --> n481
+  n77 --> n481
+  n78 --> n481
+  n80 --> n481
+  n101 --> n481
+  n102 --> n481
+  n103 --> n481
+  n44 --> n484
+  n45 --> n484
+  n53 --> n484
+  n55 --> n484
+  n56 --> n484
+  n58 --> n484
+  n73 --> n484
+  n74 --> n484
+  n75 --> n484
+  n76 --> n484
+  n81 --> n484
+  n82 --> n484
+  n83 --> n484
+  n84 --> n484
+  n85 --> n484
+  n87 --> n484
+  n88 --> n484
+  n89 --> n484
+  n90 --> n484
+  n91 --> n484
+  n92 --> n484
+  n93 --> n484
+  n94 --> n484
+  n97 --> n484
+  n100 --> n484
+  n482 --> n484
   n483 --> n484
-  n44 --> n485
-  n50 --> n485
-  n11 --> n486
-  n1 --> n487
-  n5 --> n487
-  n6 --> n487
-  n8 --> n487
-  n37 --> n487
-  n486 --> n487
-  n38 --> n487
-  n30 --> n488
-  n32 --> n489
-  n34 --> n489
-  n39 --> n489
-  n42 --> n489
+  n484 --> n485
+  n44 --> n486
+  n50 --> n486
+  n11 --> n487
+  n1 --> n488
+  n5 --> n488
+  n6 --> n488
+  n8 --> n488
+  n37 --> n488
+  n487 --> n488
+  n38 --> n488
+  n30 --> n489
+  n32 --> n490
+  n34 --> n490
+  n39 --> n490
+  n42 --> n490
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -1852,16 +1857,17 @@ graph TD
   n477["R448"]:::proven
   n478["R449"]:::proven
   n479["R450"]:::proven
-  n480["R70"]:::proven
-  n481["R87"]:::proven
-  n482["R94"]:::proven
-  n483["R35"]:::proven
-  n484["R48"]:::proven
-  n485["R11"]:::proven
-  n486["R2"]:::proven
-  n487["N1"]:::notFormalized
-  n488["N2"]:::notFormalized
-  n489["N4"]:::notFormalized
+  n480["R451"]:::proven
+  n481["R70"]:::proven
+  n482["R87"]:::proven
+  n483["R94"]:::proven
+  n484["R35"]:::proven
+  n485["R48"]:::proven
+  n486["R11"]:::proven
+  n487["R2"]:::proven
+  n488["N1"]:::notFormalized
+  n489["N2"]:::notFormalized
+  n490["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -2752,68 +2758,72 @@ graph TD
   n173 -.-> n479
   n450 -.-> n479
   n478 -.-> n479
-  n44 --> n480
-  n57 --> n480
-  n45 --> n480
-  n101 --> n480
-  n102 --> n480
-  n103 --> n480
-  n78 --> n480
-  n77 --> n480
-  n80 --> n480
-  n60 -.-> n480
-  n93 --> n483
-  n55 --> n483
-  n94 --> n483
-  n81 --> n483
-  n91 --> n483
-  n84 --> n483
-  n58 --> n483
-  n87 --> n483
-  n97 --> n483
-  n482 --> n483
-  n44 --> n483
-  n73 --> n483
-  n56 --> n483
-  n100 --> n483
-  n92 --> n483
-  n85 --> n483
-  n53 --> n483
-  n45 --> n483
-  n89 --> n483
-  n90 --> n483
-  n481 --> n483
-  n82 --> n483
-  n74 --> n483
-  n83 --> n483
-  n76 --> n483
-  n75 --> n483
-  n88 -.-> n483
+  n130 -.-> n480
+  n448 -.-> n480
+  n455 -.-> n480
+  n479 -.-> n480
+  n44 --> n481
+  n57 --> n481
+  n45 --> n481
+  n101 --> n481
+  n102 --> n481
+  n103 --> n481
+  n78 --> n481
+  n77 --> n481
+  n80 --> n481
+  n60 -.-> n481
+  n93 --> n484
   n55 --> n484
-  n483 --> n484
+  n94 --> n484
   n81 --> n484
   n91 --> n484
   n84 --> n484
   n58 --> n484
   n87 --> n484
+  n97 --> n484
+  n483 --> n484
+  n44 --> n484
   n73 --> n484
-  n45 --> n484
+  n56 --> n484
   n100 --> n484
-  n44 -.-> n485
-  n50 -.-> n485
-  n11 -.-> n486
-  n1 -.-> n487
-  n5 -.-> n487
-  n6 -.-> n487
-  n8 -.-> n487
-  n37 -.-> n487
-  n486 -.-> n487
-  n38 -.-> n487
-  n30 -.-> n488
-  n32 -.-> n489
-  n34 -.-> n489
-  n39 -.-> n489
-  n42 -.-> n489
+  n92 --> n484
+  n85 --> n484
+  n53 --> n484
+  n45 --> n484
+  n89 --> n484
+  n90 --> n484
+  n482 --> n484
+  n82 --> n484
+  n74 --> n484
+  n83 --> n484
+  n76 --> n484
+  n75 --> n484
+  n88 -.-> n484
+  n55 --> n485
+  n484 --> n485
+  n81 --> n485
+  n91 --> n485
+  n84 --> n485
+  n58 --> n485
+  n87 --> n485
+  n73 --> n485
+  n45 --> n485
+  n100 --> n485
+  n44 -.-> n486
+  n50 -.-> n486
+  n11 -.-> n487
+  n1 -.-> n488
+  n5 -.-> n488
+  n6 -.-> n488
+  n8 -.-> n488
+  n37 -.-> n488
+  n487 -.-> n488
+  n38 -.-> n488
+  n30 -.-> n489
+  n32 -.-> n490
+  n34 -.-> n490
+  n39 -.-> n490
+  n42 -.-> n490
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -6672,6 +6682,14 @@ When a non-resident corporation divides under foreign law, a shareholder receivi
 Depreciable property rolled into a corporation for less than its capital cost keeps the transferor's capital cost, the shortfall deemed allowance already claimed (an employee's tools likewise at their original cost); an amalgamated corporation deducting a predecessor's loss computes the 18.2 add-back with that predecessor's loss year; and a subject corporation is private for 87(2)(aa) and 129, its non-eligible refundable dividend tax on hand leaving out the Part I refundable portion.
 
 **Lean:** [`Canteen.ITA.CostContinuity.Transfer`](../../Canteen/ITA/S85/CostContinuity.lean#L37), [`Canteen.ITA.CostContinuity.Transfer.capitalCost`](../../Canteen/ITA/S85/CostContinuity.lean#L44), [`Canteen.ITA.CostContinuity.Transfer.deemedAllowance`](../../Canteen/ITA/S85/CostContinuity.lean#L48), [`Canteen.ITA.CostContinuity.Transfer.undepreciated`](../../Canteen/ITA/S85/CostContinuity.lean#L51), [`Canteen.ITA.CostContinuity.LossYear`](../../Canteen/ITA/S85/CostContinuity.lean#L56), [`Canteen.ITA.CostContinuity.addBack`](../../Canteen/ITA/S85/CostContinuity.lean#L63), [`Canteen.ITA.CostContinuity.amalgamatedAddBack`](../../Canteen/ITA/S85/CostContinuity.lean#L67), [`Canteen.ITA.CostContinuity.Purpose`](../../Canteen/ITA/S85/CostContinuity.lean#L74), [`Canteen.ITA.CostContinuity.deemedPrivate`](../../Canteen/ITA/S85/CostContinuity.lean#L80), [`Canteen.ITA.CostContinuity.subjectNerdtoh`](../../Canteen/ITA/S85/CostContinuity.lean#L85), [`Canteen.ITA.CostContinuity.no_double`](../../Canteen/ITA/S85/CostContinuity.lean#L89), [`Canteen.ITA.CostContinuity.addBack_le`](../../Canteen/ITA/S85/CostContinuity.lean#L93), [`Canteen.ITA.CostContinuity.subject_le`](../../Canteen/ITA/S85/CostContinuity.lean#L100), [`Canteen.ITA.CostContinuity.explain`](../../Canteen/ITA/S85/CostContinuity.lean#L105)
+
+### R451. Synthetic dispositions, and who is a limited partner for a partner's negative cost
+
+**Status:** proven · **Citation:** ITA 80.6, 248(1) "synthetic disposition arrangement", "synthetic disposition period", 40(3.14) · **Uses:** R101, R419, R426, R450
+
+An arrangement by the taxpayer (or a non-arm's length party, for that purpose) eliminating substantially all its risk of loss and opportunity for gain on a property for a year or more deems the property disposed of and reacquired at fair market value, unless no gain or income would result, it is mark-to-market property, a lease of tangible property, a 51(1) exchange, or the property is disposed of under the arrangement within the year; and a member is a limited partner for 40(3.1) if, then or within three years, its liability is limited by law (beyond limited liability partnership protection), it is protected from loss, it exists to limit liability, or it avoids the rule by a disposition.
+
+**Lean:** [`Canteen.ITA.SyntheticDispositions.Arrangement`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L39), [`Canteen.ITA.SyntheticDispositions.Arrangement.isSynthetic`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L51), [`Canteen.ITA.SyntheticDispositions.Exception`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L57), [`Canteen.ITA.SyntheticDispositions.deemedDisposition`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L65), [`Canteen.ITA.SyntheticDispositions.deemedGain`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L69), [`Canteen.ITA.SyntheticDispositions.newCost`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L73), [`Canteen.ITA.SyntheticDispositions.Member`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L79), [`Canteen.ITA.SyntheticDispositions.Member.isLimitedPartner`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L90), [`Canteen.ITA.SyntheticDispositions.short_period`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L94), [`Canteen.ITA.SyntheticDispositions.excepted`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L98), [`Canteen.ITA.SyntheticDispositions.cost_bumped`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L101), [`Canteen.ITA.SyntheticDispositions.llp_general`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L105), [`Canteen.ITA.SyntheticDispositions.explain`](../../Canteen/ITA/S80/SyntheticDispositions.lean#L108)
 
 ### R70. A corporation's year, to taxable income and tax
 

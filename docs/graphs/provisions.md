@@ -464,8 +464,9 @@ flowchart BT
   v455["94(4)-(15) non-resident trust limits"]:::prov
   v456["15(1.5), (2.12)-(2.15) foreign divisions"]:::prov
   v457["85(5), 87(2.12), 186(5) continuity"]:::prov
-  v458["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v459["50(2) bad personal-use debts"]:::prov
+  v458["80.6, 40(3.14) synthetic dispositions"]:::prov
+  v459["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v460["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -621,13 +622,13 @@ flowchart BT
   v385 --> v416
   v385 --> v417
   v385 --> v424
-  v19 --> v458
-  v20 --> v458
-  v32 --> v458
-  v80 --> v458
-  v71 --> v458
-  v81 --> v458
-  v73 --> v458
-  v35 --> v458
+  v19 --> v459
+  v20 --> v459
+  v32 --> v459
+  v80 --> v459
+  v71 --> v459
+  v81 --> v459
+  v73 --> v459
+  v35 --> v459
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

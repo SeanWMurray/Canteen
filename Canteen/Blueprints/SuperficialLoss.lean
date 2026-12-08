@@ -449,6 +449,7 @@ import Canteen.ITA.S85.RolloverElections
 import Canteen.ITA.S94.NonResidentTrustLimits
 import Canteen.ITA.S15.ForeignDivisions
 import Canteen.ITA.S85.CostContinuity
+import Canteen.ITA.S80.SyntheticDispositions
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6593,6 +6594,22 @@ def blueprint : Blueprint where
             ``CostContinuity.no_double, ``CostContinuity.addBack_le, ``CostContinuity.subject_le,
             ``CostContinuity.explain],
           uses := ["R17", "R24", "R45", "R111", "R144", "R421", "R449"] },
+        { id := "R451", kind := .law, title := "Synthetic dispositions, and who is a limited partner for a partner's negative cost", citation := "ITA 80.6, 248(1) \"synthetic disposition arrangement\", \"synthetic disposition period\", 40(3.14)"
+          statement := "An arrangement by the taxpayer (or a non-arm's length party, for that purpose) eliminating substantially " ++
+            "all its risk of loss and opportunity for gain on a property for a year or more deems the property " ++
+            "disposed of and reacquired at fair market value, unless no gain or income would result, it is " ++
+            "mark-to-market property, a lease of tangible property, a 51(1) exchange, or the property is disposed of " ++
+            "under the arrangement within the year; and a member is a limited partner for 40(3.1) if, then or within " ++
+            "three years, its liability is limited by law (beyond limited liability partnership protection), it is " ++
+            "protected from loss, it exists to limit liability, or it avoids the rule by a disposition."
+          lean := [``SyntheticDispositions.Arrangement, ``SyntheticDispositions.Arrangement.isSynthetic,
+            ``SyntheticDispositions.Exception, ``SyntheticDispositions.deemedDisposition,
+            ``SyntheticDispositions.deemedGain, ``SyntheticDispositions.newCost,
+            ``SyntheticDispositions.Member, ``SyntheticDispositions.Member.isLimitedPartner,
+            ``SyntheticDispositions.short_period, ``SyntheticDispositions.excepted,
+            ``SyntheticDispositions.cost_bumped, ``SyntheticDispositions.llp_general,
+            ``SyntheticDispositions.explain],
+          uses := ["R101", "R419", "R426", "R450"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
