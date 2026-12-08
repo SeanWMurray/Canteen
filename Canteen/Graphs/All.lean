@@ -446,6 +446,7 @@ import Canteen.ITA.S88.WindUpPartnerships
 import Canteen.ITA.S212.RoyaltyWithholding
 import Canteen.ITA.S20.WarrantyReserves
 import Canteen.ITA.S125.BusinessLimitAllocation
+import Canteen.ITA.S89.GripRemnants
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1007,6 +1008,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S212.RoyaltyWithholding, "212(1)(d) royalty withholding"),
    (`Canteen.ITA.S20.WarrantyReserves, "20(1)(m.1), (6), (7) warranty reserves"),
    (`Canteen.ITA.S125.BusinessLimitAllocation, "125(4), (5)(a) business limit allocation"),
+   (`Canteen.ITA.S89.GripRemnants, "89(1) GRIP E (b), B"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

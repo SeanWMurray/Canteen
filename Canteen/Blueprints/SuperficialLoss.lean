@@ -459,6 +459,7 @@ import Canteen.ITA.S88.WindUpPartnerships
 import Canteen.ITA.S212.RoyaltyWithholding
 import Canteen.ITA.S20.WarrantyReserves
 import Canteen.ITA.S125.BusinessLimitAllocation
+import Canteen.ITA.S89.GripRemnants
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6735,6 +6736,17 @@ def blueprint : Blueprint where
             ``BusinessLimitAllocation.total_le_head, ``BusinessLimitAllocation.later_le,
             ``BusinessLimitAllocation.explain],
           uses := ["R72", "R73", "R459"] },
+        { id := "R461", kind := .law, title := "The general rate income pool: foreign affiliate dividends, and the grind for losses carried back", citation := "ITA 89(1) \"general rate income pool\" E (b), B"
+          statement := "A CCPC's general rate income pool grows by its 113(1)(a) deductions for foreign affiliate dividends less " ++
+            "the foreign non-business-income tax on them, and, under a 93.4(3) election, its 113(1)(b) and (c) " ++
+            "deductions on the high relevant tax factor amount less the 113(1)(c)(i)(A) amount; and it is ground by " ++
+            "the general rate factor times the full rate taxable income of the three preceding years that the year's " ++
+            "losses carried back eliminate."
+          lean := [``GripRemnants.AffiliateDividend, ``GripRemnants.AffiliateDividend.addition,
+            ``GripRemnants.foreignAddition, ``GripRemnants.generalRateFactorPercent,
+            ``GripRemnants.carrybackGrind, ``GripRemnants.grip, ``GripRemnants.grind_le,
+            ``GripRemnants.no_election, ``GripRemnants.explain],
+          uses := ["R47", "R159", "R297", "R343", "R460"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

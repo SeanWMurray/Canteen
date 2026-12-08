@@ -474,8 +474,9 @@ flowchart BT
   v465["212(1)(d) royalty withholding"]:::prov
   v466["20(1)(m.1), (6), (7) warranty reserves"]:::prov
   v467["125(4), (5)(a) business limit allocation"]:::prov
-  v468["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v469["50(2) bad personal-use debts"]:::prov
+  v468["89(1) GRIP E (b), B"]:::prov
+  v469["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v470["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -631,13 +632,13 @@ flowchart BT
   v385 --> v416
   v385 --> v417
   v385 --> v424
-  v19 --> v468
-  v20 --> v468
-  v32 --> v468
-  v80 --> v468
-  v71 --> v468
-  v81 --> v468
-  v73 --> v468
-  v35 --> v468
+  v19 --> v469
+  v20 --> v469
+  v32 --> v469
+  v80 --> v469
+  v71 --> v469
+  v81 --> v469
+  v73 --> v469
+  v35 --> v469
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
