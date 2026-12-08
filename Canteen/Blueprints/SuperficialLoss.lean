@@ -434,6 +434,7 @@ import Canteen.ITA.S13.VesselClasses
 import Canteen.ITA.S253_1.LimitedPartnerRules
 import Canteen.ITA.S70.FarmTrustRollovers
 import Canteen.ITA.S107.TrustInterestLosses
+import Canteen.ITA.S107.DistributionExceptions
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -6369,6 +6370,23 @@ def blueprint : Blueprint where
             ``TrustInterestLosses.reduced_le, ``TrustInterestLosses.mft_untouched,
             ``TrustInterestLosses.vendor_le, ``TrustInterestLosses.acb_ge, ``TrustInterestLosses.explain],
           uses := ["R63", "R89", "R91", "R434"] },
+        { id := "R436", kind := .law, title := "Trust distributions: depreciable property's capital cost, elections out of the rollover, spousal and alter ego trusts, non-resident beneficiaries, and the trust's income election", citation := "ITA 107(2)(d), (2.001), (2.002), (2.11), (4), (5), (5.1)"
+          statement := "Depreciable property rolled out of a trust keeps the trust's capital cost, the excess deemed allowed; a " ++
+            "resident trust (or one distributing taxable Canadian or Canadian business property) may elect out of the " ++
+            "rollover, and a beneficiary of a non-resident trust may for other property, its interest then costing " ++
+            "nil; distributions by life-interest trusts to others and to non-residents are at value; a resident trust " ++
+            "may keep the gains on those distributions out of its allocable income; and its instalment base ignores " ++
+            "the non-resident rule."
+          lean := [``DistributionExceptions.Distribution, ``DistributionExceptions.Distribution.trustOptsOut,
+            ``DistributionExceptions.Distribution.beneficiaryOptsOut,
+            ``DistributionExceptions.Distribution.lifeTrustRule,
+            ``DistributionExceptions.Distribution.nonResidentRule,
+            ``DistributionExceptions.Distribution.atValue, ``DistributionExceptions.depreciableCost,
+            ``DistributionExceptions.allocableIncome, ``DistributionExceptions.instalmentTax,
+            ``DistributionExceptions.rollover_default, ``DistributionExceptions.nonresident_at_value,
+            ``DistributionExceptions.depreciable_keeps, ``DistributionExceptions.allocable_le,
+            ``DistributionExceptions.explain],
+          uses := ["R89", "R435"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
