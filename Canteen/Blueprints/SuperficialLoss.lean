@@ -488,6 +488,7 @@ import Canteen.ITA.S95.QualifyingParticipants
 import Canteen.ITA.S95.IntraGroupCurrency
 import Canteen.ITA.S95.AffiliateRegulatedBusiness
 import Canteen.ITA.Reg5900.ElectedDividend
+import Canteen.ITA.Reg5900.SurplusReorganizations
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -7165,6 +7166,27 @@ def blueprint : Blueprint where
             ``ElectedDividend.explain, ``ElectedDividend.whole_ge, ``ElectedDividend.full_factor,
             ``ElectedDividend.deemed_le_gain],
           uses := ["R181", "R221", "R232"] },
+        { id := "R490", kind := .law, title := "Surplus on transfers within a Canadian group, designated liquidations, and exempt deficits pushed down: Regulation 5905(5), (7) to (7.4)", citation := "ITR 5905(5), (7) to (7.4)"
+          statement := "When a Canadian corporation transfers shares of a foreign affiliate to a non-arm's length taxable " ++
+            "Canadian corporation, the acquirer's opening surplus accounts are the disposer's and its own, each " ++
+            "rescaled by the ratio of the surplus entitlement percentage it was computed at to the acquirer's " ++
+            "percentage after; on a designated liquidation each shareholder affiliate is deemed to receive its share " ++
+            "of the net surplus as dividends; and when shares of an affiliate pass out from under an affiliate with " ++
+            "an exempt deficit, the acquired affiliate's exempt surplus is reduced by the deficit grossed up by the " ++
+            "deficit affiliate's percentage (capped at its tax-free surplus balance and, with several acquired " ++
+            "affiliates, the designation or the Minister's amount), the deficit is reduced accordingly, and " ++
+            "subordinate affiliates holding the acquired affiliate add their share."
+          lean := [``SurplusReorganizations.ppm, ``SurplusReorganizations.Accounts.add,
+            ``SurplusReorganizations.Transfer, ``SurplusReorganizations.Transfer.opening,
+            ``SurplusReorganizations.liquidationDividend, ``SurplusReorganizations.Acquired,
+            ``SurplusReorganizations.Acquired.caught, ``SurplusReorganizations.Acquired.reduction,
+            ``SurplusReorganizations.Facts, ``SurplusReorganizations.Facts.shortfall,
+            ``SurplusReorganizations.Facts.effective, ``SurplusReorganizations.Facts.reductions,
+            ``SurplusReorganizations.Facts.deficitRelief, ``SurplusReorganizations.Facts.subordinateAdditions,
+            ``SurplusReorganizations.Facts.deficitAfter, ``SurplusReorganizations.explain,
+            ``SurplusReorganizations.uncaught_nil, ``SurplusReorganizations.reduction_le_tfsb,
+            ``SurplusReorganizations.liquidation_le],
+          uses := ["R232", "R485"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

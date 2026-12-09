@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 529 statements:** 510 proven, 16 encoded, 3 not formalized.
+**Status of the 530 statements:** 511 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -529,16 +529,17 @@ graph TD
   n516["R487 · Currency gains and losses within a foreign affiliate group, their hedges, and debts through partnerships: 95(2)(g), (g.01), (g.03)"]:::proven
   n517["R488 · Debt trading income of a foreign affiliate, and regulated foreign businesses deemed carried on in Canada: 95(2)(j.1) to (l)"]:::proven
   n518["R489 · The surplus a 93(1) elected dividend comes from, and the accounts it reduces: Regulation 5902"]:::proven
-  n519["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n520["R87 · The student loan interest credit"]:::proven
-  n521["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n522["R35 · An individual's year, to taxable income and tax"]:::proven
-  n523["R48 · The minimum tax"]:::proven
-  n524["R11 · The principal residence exemption"]:::proven
-  n525["R2 · Cost of the substituted property"]:::proven
-  n526["N1 · Inputs decided by other provisions"]:::notFormalized
-  n527["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n528["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n519["R490 · Surplus on transfers within a Canadian group, designated liquidations, and exempt deficits pushed down: Regulation 5905(5), (7) to (7.4)"]:::proven
+  n520["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n521["R87 · The student loan interest credit"]:::proven
+  n522["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n523["R35 · An individual's year, to taxable income and tax"]:::proven
+  n524["R48 · The minimum tax"]:::proven
+  n525["R11 · The principal residence exemption"]:::proven
+  n526["R2 · Cost of the substituted property"]:::proven
+  n527["N1 · Inputs decided by other provisions"]:::notFormalized
+  n528["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n529["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1469,59 +1470,61 @@ graph TD
   n210 --> n518
   n250 --> n518
   n261 --> n518
-  n44 --> n519
-  n45 --> n519
-  n57 --> n519
-  n60 --> n519
-  n77 --> n519
-  n78 --> n519
-  n80 --> n519
-  n101 --> n519
-  n102 --> n519
-  n103 --> n519
-  n44 --> n522
-  n45 --> n522
-  n53 --> n522
-  n55 --> n522
-  n56 --> n522
-  n58 --> n522
-  n73 --> n522
-  n74 --> n522
-  n75 --> n522
-  n76 --> n522
-  n81 --> n522
-  n82 --> n522
-  n83 --> n522
-  n84 --> n522
-  n85 --> n522
-  n87 --> n522
-  n88 --> n522
-  n89 --> n522
-  n90 --> n522
-  n91 --> n522
-  n92 --> n522
-  n93 --> n522
-  n94 --> n522
-  n97 --> n522
-  n100 --> n522
-  n520 --> n522
-  n521 --> n522
+  n261 --> n519
+  n514 --> n519
+  n44 --> n520
+  n45 --> n520
+  n57 --> n520
+  n60 --> n520
+  n77 --> n520
+  n78 --> n520
+  n80 --> n520
+  n101 --> n520
+  n102 --> n520
+  n103 --> n520
+  n44 --> n523
+  n45 --> n523
+  n53 --> n523
+  n55 --> n523
+  n56 --> n523
+  n58 --> n523
+  n73 --> n523
+  n74 --> n523
+  n75 --> n523
+  n76 --> n523
+  n81 --> n523
+  n82 --> n523
+  n83 --> n523
+  n84 --> n523
+  n85 --> n523
+  n87 --> n523
+  n88 --> n523
+  n89 --> n523
+  n90 --> n523
+  n91 --> n523
+  n92 --> n523
+  n93 --> n523
+  n94 --> n523
+  n97 --> n523
+  n100 --> n523
+  n521 --> n523
   n522 --> n523
-  n44 --> n524
-  n50 --> n524
-  n11 --> n525
-  n1 --> n526
-  n5 --> n526
-  n6 --> n526
-  n8 --> n526
-  n37 --> n526
-  n525 --> n526
-  n38 --> n526
-  n30 --> n527
-  n32 --> n528
-  n34 --> n528
-  n39 --> n528
-  n42 --> n528
+  n523 --> n524
+  n44 --> n525
+  n50 --> n525
+  n11 --> n526
+  n1 --> n527
+  n5 --> n527
+  n6 --> n527
+  n8 --> n527
+  n37 --> n527
+  n526 --> n527
+  n38 --> n527
+  n30 --> n528
+  n32 --> n529
+  n34 --> n529
+  n39 --> n529
+  n42 --> n529
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2057,16 +2060,17 @@ graph TD
   n516["R487"]:::proven
   n517["R488"]:::proven
   n518["R489"]:::proven
-  n519["R70"]:::proven
-  n520["R87"]:::proven
-  n521["R94"]:::proven
-  n522["R35"]:::proven
-  n523["R48"]:::proven
-  n524["R11"]:::proven
-  n525["R2"]:::proven
-  n526["N1"]:::notFormalized
-  n527["N2"]:::notFormalized
-  n528["N4"]:::notFormalized
+  n519["R490"]:::proven
+  n520["R70"]:::proven
+  n521["R87"]:::proven
+  n522["R94"]:::proven
+  n523["R35"]:::proven
+  n524["R48"]:::proven
+  n525["R11"]:::proven
+  n526["R2"]:::proven
+  n527["N1"]:::notFormalized
+  n528["N2"]:::notFormalized
+  n529["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3084,68 +3088,70 @@ graph TD
   n250 --> n518
   n261 --> n518
   n210 -.-> n518
-  n44 --> n519
-  n57 --> n519
-  n45 --> n519
-  n101 --> n519
-  n102 --> n519
-  n103 --> n519
-  n78 --> n519
-  n77 --> n519
-  n80 --> n519
-  n60 -.-> n519
-  n93 --> n522
-  n55 --> n522
-  n94 --> n522
-  n81 --> n522
-  n91 --> n522
-  n84 --> n522
-  n58 --> n522
-  n87 --> n522
-  n97 --> n522
-  n521 --> n522
-  n44 --> n522
-  n73 --> n522
-  n56 --> n522
-  n100 --> n522
-  n92 --> n522
-  n85 --> n522
-  n53 --> n522
-  n45 --> n522
-  n89 --> n522
-  n90 --> n522
-  n520 --> n522
-  n82 --> n522
-  n74 --> n522
-  n83 --> n522
-  n76 --> n522
-  n75 --> n522
-  n88 -.-> n522
+  n514 --> n519
+  n261 -.-> n519
+  n44 --> n520
+  n57 --> n520
+  n45 --> n520
+  n101 --> n520
+  n102 --> n520
+  n103 --> n520
+  n78 --> n520
+  n77 --> n520
+  n80 --> n520
+  n60 -.-> n520
+  n93 --> n523
   n55 --> n523
-  n522 --> n523
+  n94 --> n523
   n81 --> n523
   n91 --> n523
   n84 --> n523
   n58 --> n523
   n87 --> n523
+  n97 --> n523
+  n522 --> n523
+  n44 --> n523
   n73 --> n523
-  n45 --> n523
+  n56 --> n523
   n100 --> n523
-  n44 -.-> n524
-  n50 -.-> n524
-  n11 -.-> n525
-  n1 -.-> n526
-  n5 -.-> n526
-  n6 -.-> n526
-  n8 -.-> n526
-  n37 -.-> n526
-  n525 -.-> n526
-  n38 -.-> n526
-  n30 -.-> n527
-  n32 -.-> n528
-  n34 -.-> n528
-  n39 -.-> n528
-  n42 -.-> n528
+  n92 --> n523
+  n85 --> n523
+  n53 --> n523
+  n45 --> n523
+  n89 --> n523
+  n90 --> n523
+  n521 --> n523
+  n82 --> n523
+  n74 --> n523
+  n83 --> n523
+  n76 --> n523
+  n75 --> n523
+  n88 -.-> n523
+  n55 --> n524
+  n523 --> n524
+  n81 --> n524
+  n91 --> n524
+  n84 --> n524
+  n58 --> n524
+  n87 --> n524
+  n73 --> n524
+  n45 --> n524
+  n100 --> n524
+  n44 -.-> n525
+  n50 -.-> n525
+  n11 -.-> n526
+  n1 -.-> n527
+  n5 -.-> n527
+  n6 -.-> n527
+  n8 -.-> n527
+  n37 -.-> n527
+  n526 -.-> n527
+  n38 -.-> n527
+  n30 -.-> n528
+  n32 -.-> n529
+  n34 -.-> n529
+  n39 -.-> n529
+  n42 -.-> n529
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -7316,6 +7322,14 @@ A foreign affiliate's income from a business whose principal purpose is trading 
 A 93(1) elected dividend is treated as part of a whole dividend grossed up to the affiliate's net surplus (after lower-tier affiliates pay theirs up), ordered through exempt, hybrid and taxable surplus like any other; each account and underlying tax is then reduced by the elected dividend's part of it times the ratio of the receiver's surplus entitlement percentage to the affiliate's; the election is due with the return; and a deemed election's amount is the lesser of the gain and the shares' entitlement to net surplus.
 
 **Lean:** [`Canteen.ITA.ElectedDividend.ppm`](../../Canteen/ITA/Reg5900/ElectedDividend.lean#L38), [`Canteen.ITA.ElectedDividend.Facts`](../../Canteen/ITA/Reg5900/ElectedDividend.lean#L40), [`Canteen.ITA.ElectedDividend.Facts.denominator`](../../Canteen/ITA/Reg5900/ElectedDividend.lean#L57), [`Canteen.ITA.ElectedDividend.Facts.whole`](../../Canteen/ITA/Reg5900/ElectedDividend.lean#L60), [`Canteen.ITA.ElectedDividend.Facts.balances`](../../Canteen/ITA/Reg5900/ElectedDividend.lean#L63), [`Canteen.ITA.ElectedDividend.Facts.electedParts`](../../Canteen/ITA/Reg5900/ElectedDividend.lean#L65), [`Canteen.ITA.ElectedDividend.Facts.factor`](../../Canteen/ITA/Reg5900/ElectedDividend.lean#L68), [`Canteen.ITA.ElectedDividend.adjust`](../../Canteen/ITA/Reg5900/ElectedDividend.lean#L73), [`Canteen.ITA.ElectedDividend.Facts.hybridTax`](../../Canteen/ITA/Reg5900/ElectedDividend.lean#L75), [`Canteen.ITA.ElectedDividend.Facts.taxableTax`](../../Canteen/ITA/Reg5900/ElectedDividend.lean#L80), [`Canteen.ITA.ElectedDividend.Facts.after`](../../Canteen/ITA/Reg5900/ElectedDividend.lean#L83), [`Canteen.ITA.ElectedDividend.deadline`](../../Canteen/ITA/Reg5900/ElectedDividend.lean#L95), [`Canteen.ITA.ElectedDividend.deemedAmount`](../../Canteen/ITA/Reg5900/ElectedDividend.lean#L99), [`Canteen.ITA.ElectedDividend.explain`](../../Canteen/ITA/Reg5900/ElectedDividend.lean#L117), [`Canteen.ITA.ElectedDividend.whole_ge`](../../Canteen/ITA/Reg5900/ElectedDividend.lean#L104), [`Canteen.ITA.ElectedDividend.full_factor`](../../Canteen/ITA/Reg5900/ElectedDividend.lean#L111), [`Canteen.ITA.ElectedDividend.deemed_le_gain`](../../Canteen/ITA/Reg5900/ElectedDividend.lean#L115)
+
+### R490. Surplus on transfers within a Canadian group, designated liquidations, and exempt deficits pushed down: Regulation 5905(5), (7) to (7.4)
+
+**Status:** proven · **Citation:** ITR 5905(5), (7) to (7.4) · **Uses:** R232, R485
+
+When a Canadian corporation transfers shares of a foreign affiliate to a non-arm's length taxable Canadian corporation, the acquirer's opening surplus accounts are the disposer's and its own, each rescaled by the ratio of the surplus entitlement percentage it was computed at to the acquirer's percentage after; on a designated liquidation each shareholder affiliate is deemed to receive its share of the net surplus as dividends; and when shares of an affiliate pass out from under an affiliate with an exempt deficit, the acquired affiliate's exempt surplus is reduced by the deficit grossed up by the deficit affiliate's percentage (capped at its tax-free surplus balance and, with several acquired affiliates, the designation or the Minister's amount), the deficit is reduced accordingly, and subordinate affiliates holding the acquired affiliate add their share.
+
+**Lean:** [`Canteen.ITA.SurplusReorganizations.ppm`](../../Canteen/ITA/Reg5900/SurplusReorganizations.lean#L45), [`Canteen.ITA.SurplusReorganizations.Accounts.add`](../../Canteen/ITA/Reg5900/SurplusReorganizations.lean#L47), [`Canteen.ITA.SurplusReorganizations.Transfer`](../../Canteen/ITA/Reg5900/SurplusReorganizations.lean#L53), [`Canteen.ITA.SurplusReorganizations.Transfer.opening`](../../Canteen/ITA/Reg5900/SurplusReorganizations.lean#L64), [`Canteen.ITA.SurplusReorganizations.liquidationDividend`](../../Canteen/ITA/Reg5900/SurplusReorganizations.lean#L71), [`Canteen.ITA.SurplusReorganizations.Acquired`](../../Canteen/ITA/Reg5900/SurplusReorganizations.lean#L76), [`Canteen.ITA.SurplusReorganizations.Acquired.caught`](../../Canteen/ITA/Reg5900/SurplusReorganizations.lean#L92), [`Canteen.ITA.SurplusReorganizations.Acquired.reduction`](../../Canteen/ITA/Reg5900/SurplusReorganizations.lean#L95), [`Canteen.ITA.SurplusReorganizations.Facts`](../../Canteen/ITA/Reg5900/SurplusReorganizations.lean#L102), [`Canteen.ITA.SurplusReorganizations.Facts.shortfall`](../../Canteen/ITA/Reg5900/SurplusReorganizations.lean#L110), [`Canteen.ITA.SurplusReorganizations.Facts.effective`](../../Canteen/ITA/Reg5900/SurplusReorganizations.lean#L116), [`Canteen.ITA.SurplusReorganizations.Facts.reductions`](../../Canteen/ITA/Reg5900/SurplusReorganizations.lean#L123), [`Canteen.ITA.SurplusReorganizations.Facts.deficitRelief`](../../Canteen/ITA/Reg5900/SurplusReorganizations.lean#L128), [`Canteen.ITA.SurplusReorganizations.Facts.subordinateAdditions`](../../Canteen/ITA/Reg5900/SurplusReorganizations.lean#L132), [`Canteen.ITA.SurplusReorganizations.Facts.deficitAfter`](../../Canteen/ITA/Reg5900/SurplusReorganizations.lean#L136), [`Canteen.ITA.SurplusReorganizations.explain`](../../Canteen/ITA/Reg5900/SurplusReorganizations.lean#L155), [`Canteen.ITA.SurplusReorganizations.uncaught_nil`](../../Canteen/ITA/Reg5900/SurplusReorganizations.lean#L141), [`Canteen.ITA.SurplusReorganizations.reduction_le_tfsb`](../../Canteen/ITA/Reg5900/SurplusReorganizations.lean#L144), [`Canteen.ITA.SurplusReorganizations.liquidation_le`](../../Canteen/ITA/Reg5900/SurplusReorganizations.lean#L151)
 
 ### R70. A corporation's year, to taxable income and tax
 

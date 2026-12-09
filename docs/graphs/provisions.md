@@ -503,8 +503,9 @@ flowchart BT
   v494["Intra-group currency"]:::prov
   v495["Debt trading, regulated businesses"]:::prov
   v496["93(1) elected dividend"]:::prov
-  v497["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v498["50(2) bad personal-use debts"]:::prov
+  v497["Surplus reorganizations"]:::prov
+  v498["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v499["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -681,13 +682,14 @@ flowchart BT
   v239 --> v492
   v228 --> v496
   v239 --> v496
-  v19 --> v497
-  v20 --> v497
-  v32 --> v497
-  v80 --> v497
-  v71 --> v497
-  v81 --> v497
-  v73 --> v497
-  v35 --> v497
+  v492 --> v497
+  v19 --> v498
+  v20 --> v498
+  v32 --> v498
+  v80 --> v498
+  v71 --> v498
+  v81 --> v498
+  v73 --> v498
+  v35 --> v498
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
