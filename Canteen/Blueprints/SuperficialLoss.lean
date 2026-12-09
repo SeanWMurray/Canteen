@@ -485,6 +485,7 @@ import Canteen.ITA.S95.ParticipatingPercentage
 import Canteen.ITA.Reg5900.AffiliateBusinessLocation
 import Canteen.ITA.Reg5900.SurplusEntitlement
 import Canteen.ITA.S95.QualifyingParticipants
+import Canteen.ITA.S95.IntraGroupCurrency
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -7116,6 +7117,18 @@ def blueprint : Blueprint where
             ``QualifyingParticipants.right_only, ``QualifyingParticipants.through_le,
             ``QualifyingParticipants.lookThrough_le],
           uses := ["R183", "R292"] },
+        { id := "R487", kind := .law, title := "Currency gains and losses within a foreign affiliate group, their hedges, and debts through partnerships: 95(2)(g), (g.01), (g.03)", citation := "ITA 95(2)(g), (g.01), (g.03)"
+          statement := "For an affiliate with a qualifying interest (or control) throughout the year, currency gains and losses " ++
+            "on debts with other qualifying-interest affiliates, on their redemptions and returns of capital, and on " ++
+            "sales of their shares among them are nil, as are hedges of those sources up to the amount made nil, and " ++
+            "the same applies to the affiliate's share of a partnership's debts."
+          lean := [``IntraGroupCurrency.Source, ``IntraGroupCurrency.Source.intraGroup,
+            ``IntraGroupCurrency.Item, ``IntraGroupCurrency.share, ``IntraGroupCurrency.Item.nilled,
+            ``IntraGroupCurrency.Item.counted, ``IntraGroupCurrency.Item.hedgeCounted,
+            ``IntraGroupCurrency.Facts, ``IntraGroupCurrency.Facts.net, ``IntraGroupCurrency.explain,
+            ``IntraGroupCurrency.other_counts, ``IntraGroupCurrency.not_qualifying_counts,
+            ``IntraGroupCurrency.intraGroup_nil],
+          uses := ["R292"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

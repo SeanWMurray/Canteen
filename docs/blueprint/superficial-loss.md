@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 526 statements:** 507 proven, 16 encoded, 3 not formalized.
+**Status of the 527 statements:** 508 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -526,16 +526,17 @@ graph TD
   n513["R484 · Where a foreign affiliate carries on its active business, designated treaty countries, and deemed foreign oil and gas taxes"]:::proven
   n514["R485 · Surplus entitlement percentage, surplus adjustments on share trades and acquisitions of control, and the tax-free surplus balance: Regulation 5905"]:::proven
   n515["R486 · Qualifying members and shareholders, designated corporations and partnerships, and related-group extensions: 95(2)(n) to (t), (v), (y), (z)"]:::proven
-  n516["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n517["R87 · The student loan interest credit"]:::proven
-  n518["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n519["R35 · An individual's year, to taxable income and tax"]:::proven
-  n520["R48 · The minimum tax"]:::proven
-  n521["R11 · The principal residence exemption"]:::proven
-  n522["R2 · Cost of the substituted property"]:::proven
-  n523["N1 · Inputs decided by other provisions"]:::notFormalized
-  n524["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n525["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n516["R487 · Currency gains and losses within a foreign affiliate group, their hedges, and debts through partnerships: 95(2)(g), (g.01), (g.03)"]:::proven
+  n517["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n518["R87 · The student loan interest credit"]:::proven
+  n519["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n520["R35 · An individual's year, to taxable income and tax"]:::proven
+  n521["R48 · The minimum tax"]:::proven
+  n522["R11 · The principal residence exemption"]:::proven
+  n523["R2 · Cost of the substituted property"]:::proven
+  n524["N1 · Inputs decided by other provisions"]:::notFormalized
+  n525["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n526["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1460,59 +1461,60 @@ graph TD
   n512 --> n514
   n212 --> n515
   n321 --> n515
-  n44 --> n516
-  n45 --> n516
-  n57 --> n516
-  n60 --> n516
-  n77 --> n516
-  n78 --> n516
-  n80 --> n516
-  n101 --> n516
-  n102 --> n516
-  n103 --> n516
-  n44 --> n519
-  n45 --> n519
-  n53 --> n519
-  n55 --> n519
-  n56 --> n519
-  n58 --> n519
-  n73 --> n519
-  n74 --> n519
-  n75 --> n519
-  n76 --> n519
-  n81 --> n519
-  n82 --> n519
-  n83 --> n519
-  n84 --> n519
-  n85 --> n519
-  n87 --> n519
-  n88 --> n519
-  n89 --> n519
-  n90 --> n519
-  n91 --> n519
-  n92 --> n519
-  n93 --> n519
-  n94 --> n519
-  n97 --> n519
-  n100 --> n519
-  n517 --> n519
-  n518 --> n519
+  n321 --> n516
+  n44 --> n517
+  n45 --> n517
+  n57 --> n517
+  n60 --> n517
+  n77 --> n517
+  n78 --> n517
+  n80 --> n517
+  n101 --> n517
+  n102 --> n517
+  n103 --> n517
+  n44 --> n520
+  n45 --> n520
+  n53 --> n520
+  n55 --> n520
+  n56 --> n520
+  n58 --> n520
+  n73 --> n520
+  n74 --> n520
+  n75 --> n520
+  n76 --> n520
+  n81 --> n520
+  n82 --> n520
+  n83 --> n520
+  n84 --> n520
+  n85 --> n520
+  n87 --> n520
+  n88 --> n520
+  n89 --> n520
+  n90 --> n520
+  n91 --> n520
+  n92 --> n520
+  n93 --> n520
+  n94 --> n520
+  n97 --> n520
+  n100 --> n520
+  n518 --> n520
   n519 --> n520
-  n44 --> n521
-  n50 --> n521
-  n11 --> n522
-  n1 --> n523
-  n5 --> n523
-  n6 --> n523
-  n8 --> n523
-  n37 --> n523
-  n522 --> n523
-  n38 --> n523
-  n30 --> n524
-  n32 --> n525
-  n34 --> n525
-  n39 --> n525
-  n42 --> n525
+  n520 --> n521
+  n44 --> n522
+  n50 --> n522
+  n11 --> n523
+  n1 --> n524
+  n5 --> n524
+  n6 --> n524
+  n8 --> n524
+  n37 --> n524
+  n523 --> n524
+  n38 --> n524
+  n30 --> n525
+  n32 --> n526
+  n34 --> n526
+  n39 --> n526
+  n42 --> n526
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2045,16 +2047,17 @@ graph TD
   n513["R484"]:::proven
   n514["R485"]:::proven
   n515["R486"]:::proven
-  n516["R70"]:::proven
-  n517["R87"]:::proven
-  n518["R94"]:::proven
-  n519["R35"]:::proven
-  n520["R48"]:::proven
-  n521["R11"]:::proven
-  n522["R2"]:::proven
-  n523["N1"]:::notFormalized
-  n524["N2"]:::notFormalized
-  n525["N4"]:::notFormalized
+  n516["R487"]:::proven
+  n517["R70"]:::proven
+  n518["R87"]:::proven
+  n519["R94"]:::proven
+  n520["R35"]:::proven
+  n521["R48"]:::proven
+  n522["R11"]:::proven
+  n523["R2"]:::proven
+  n524["N1"]:::notFormalized
+  n525["N2"]:::notFormalized
+  n526["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3066,68 +3069,69 @@ graph TD
   n261 -.-> n514
   n212 -.-> n515
   n321 -.-> n515
-  n44 --> n516
-  n57 --> n516
-  n45 --> n516
-  n101 --> n516
-  n102 --> n516
-  n103 --> n516
-  n78 --> n516
-  n77 --> n516
-  n80 --> n516
-  n60 -.-> n516
-  n93 --> n519
-  n55 --> n519
-  n94 --> n519
-  n81 --> n519
-  n91 --> n519
-  n84 --> n519
-  n58 --> n519
-  n87 --> n519
-  n97 --> n519
-  n518 --> n519
-  n44 --> n519
-  n73 --> n519
-  n56 --> n519
-  n100 --> n519
-  n92 --> n519
-  n85 --> n519
-  n53 --> n519
-  n45 --> n519
-  n89 --> n519
-  n90 --> n519
-  n517 --> n519
-  n82 --> n519
-  n74 --> n519
-  n83 --> n519
-  n76 --> n519
-  n75 --> n519
-  n88 -.-> n519
+  n321 -.-> n516
+  n44 --> n517
+  n57 --> n517
+  n45 --> n517
+  n101 --> n517
+  n102 --> n517
+  n103 --> n517
+  n78 --> n517
+  n77 --> n517
+  n80 --> n517
+  n60 -.-> n517
+  n93 --> n520
   n55 --> n520
-  n519 --> n520
+  n94 --> n520
   n81 --> n520
   n91 --> n520
   n84 --> n520
   n58 --> n520
   n87 --> n520
+  n97 --> n520
+  n519 --> n520
+  n44 --> n520
   n73 --> n520
-  n45 --> n520
+  n56 --> n520
   n100 --> n520
-  n44 -.-> n521
-  n50 -.-> n521
-  n11 -.-> n522
-  n1 -.-> n523
-  n5 -.-> n523
-  n6 -.-> n523
-  n8 -.-> n523
-  n37 -.-> n523
-  n522 -.-> n523
-  n38 -.-> n523
-  n30 -.-> n524
-  n32 -.-> n525
-  n34 -.-> n525
-  n39 -.-> n525
-  n42 -.-> n525
+  n92 --> n520
+  n85 --> n520
+  n53 --> n520
+  n45 --> n520
+  n89 --> n520
+  n90 --> n520
+  n518 --> n520
+  n82 --> n520
+  n74 --> n520
+  n83 --> n520
+  n76 --> n520
+  n75 --> n520
+  n88 -.-> n520
+  n55 --> n521
+  n520 --> n521
+  n81 --> n521
+  n91 --> n521
+  n84 --> n521
+  n58 --> n521
+  n87 --> n521
+  n73 --> n521
+  n45 --> n521
+  n100 --> n521
+  n44 -.-> n522
+  n50 -.-> n522
+  n11 -.-> n523
+  n1 -.-> n524
+  n5 -.-> n524
+  n6 -.-> n524
+  n8 -.-> n524
+  n37 -.-> n524
+  n523 -.-> n524
+  n38 -.-> n524
+  n30 -.-> n525
+  n32 -.-> n526
+  n34 -.-> n526
+  n39 -.-> n526
+  n42 -.-> n526
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -7274,6 +7278,14 @@ A Canadian corporation's surplus entitlement percentage in an affiliate is its e
 A partnership member qualifies if it works in the business or holds 1% of the interests by value (10% with related persons); a shareholder qualifies with 1% and 10% of both the votes and the value; equity held through partnerships, non-discretionary trusts and holding corporations is looked through by value; a corporation or partnership more than half owned and controlled by the affiliate's group is designated; a related Canadian corporation's qualifying-interest affiliates and their partnerships count; and partnership FAPI already made active business income of another affiliate is excluded.
 
 **Lean:** [`Canteen.ITA.QualifyingParticipants.lookThrough`](../../Canteen/ITA/S95/QualifyingParticipants.lean#L49), [`Canteen.ITA.QualifyingParticipants.lookThroughChain`](../../Canteen/ITA/S95/QualifyingParticipants.lean#L54), [`Canteen.ITA.QualifyingParticipants.Membership`](../../Canteen/ITA/S95/QualifyingParticipants.lean#L61), [`Canteen.ITA.QualifyingParticipants.Membership.qualifying`](../../Canteen/ITA/S95/QualifyingParticipants.lean#L71), [`Canteen.ITA.QualifyingParticipants.Shareholding`](../../Canteen/ITA/S95/QualifyingParticipants.lean#L76), [`Canteen.ITA.QualifyingParticipants.Shareholding.qualifying`](../../Canteen/ITA/S95/QualifyingParticipants.lean#L87), [`Canteen.ITA.QualifyingParticipants.Corporation`](../../Canteen/ITA/S95/QualifyingParticipants.lean#L93), [`Canteen.ITA.QualifyingParticipants.Corporation.designated`](../../Canteen/ITA/S95/QualifyingParticipants.lean#L105), [`Canteen.ITA.QualifyingParticipants.Partnership`](../../Canteen/ITA/S95/QualifyingParticipants.lean#L109), [`Canteen.ITA.QualifyingParticipants.Partnership.designated`](../../Canteen/ITA/S95/QualifyingParticipants.lean#L121), [`Canteen.ITA.QualifyingParticipants.Relation`](../../Canteen/ITA/S95/QualifyingParticipants.lean#L127), [`Canteen.ITA.QualifyingParticipants.Relation.counts`](../../Canteen/ITA/S95/QualifyingParticipants.lean#L135), [`Canteen.ITA.QualifyingParticipants.deemedQualifyingAffiliate`](../../Canteen/ITA/S95/QualifyingParticipants.lean#L139), [`Canteen.ITA.QualifyingParticipants.deemedQualifyingPartnership`](../../Canteen/ITA/S95/QualifyingParticipants.lean#L144), [`Canteen.ITA.QualifyingParticipants.fapiThroughPartnership`](../../Canteen/ITA/S95/QualifyingParticipants.lean#L151), [`Canteen.ITA.QualifyingParticipants.explain`](../../Canteen/ITA/S95/QualifyingParticipants.lean#L174), [`Canteen.ITA.QualifyingParticipants.engaged_qualifies`](../../Canteen/ITA/S95/QualifyingParticipants.lean#L158), [`Canteen.ITA.QualifyingParticipants.majority_needed`](../../Canteen/ITA/S95/QualifyingParticipants.lean#L161), [`Canteen.ITA.QualifyingParticipants.right_only`](../../Canteen/ITA/S95/QualifyingParticipants.lean#L164), [`Canteen.ITA.QualifyingParticipants.through_le`](../../Canteen/ITA/S95/QualifyingParticipants.lean#L167), [`Canteen.ITA.QualifyingParticipants.lookThrough_le`](../../Canteen/ITA/S95/QualifyingParticipants.lean#L169)
+
+### R487. Currency gains and losses within a foreign affiliate group, their hedges, and debts through partnerships: 95(2)(g), (g.01), (g.03)
+
+**Status:** proven · **Citation:** ITA 95(2)(g), (g.01), (g.03) · **Uses:** R292
+
+For an affiliate with a qualifying interest (or control) throughout the year, currency gains and losses on debts with other qualifying-interest affiliates, on their redemptions and returns of capital, and on sales of their shares among them are nil, as are hedges of those sources up to the amount made nil, and the same applies to the affiliate's share of a partnership's debts.
+
+**Lean:** [`Canteen.ITA.IntraGroupCurrency.Source`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L30), [`Canteen.ITA.IntraGroupCurrency.Source.intraGroup`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L42), [`Canteen.ITA.IntraGroupCurrency.Item`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L48), [`Canteen.ITA.IntraGroupCurrency.share`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L58), [`Canteen.ITA.IntraGroupCurrency.Item.nilled`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L64), [`Canteen.ITA.IntraGroupCurrency.Item.counted`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L67), [`Canteen.ITA.IntraGroupCurrency.Item.hedgeCounted`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L71), [`Canteen.ITA.IntraGroupCurrency.Facts`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L79), [`Canteen.ITA.IntraGroupCurrency.Facts.net`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L85), [`Canteen.ITA.IntraGroupCurrency.explain`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L101), [`Canteen.ITA.IntraGroupCurrency.other_counts`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L91), [`Canteen.ITA.IntraGroupCurrency.not_qualifying_counts`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L95), [`Canteen.ITA.IntraGroupCurrency.intraGroup_nil`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L98)
 
 ### R70. A corporation's year, to taxable income and tax
 
