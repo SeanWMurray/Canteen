@@ -485,6 +485,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S95/QualifyingParticipants.lean`: 95(2)(n) to (t), (v), (y) and (z): qualifying members and shareholders, designated corporations and partnerships, related-group extensions and partnership FAPI
 - `S95/IntraGroupCurrency.lean`: 95(2)(g), (g.01) and (g.03): currency gains and losses on debts, redemptions and share sales within a foreign affiliate group, their hedges, and partnership debts
 - `S95/AffiliateRegulatedBusiness.lean`: 95(2)(j.1) to (l): a foreign affiliate's debt trading income, and regulated foreign businesses deemed carried on in Canada
+- `Reg5900/ElectedDividend.lean`: Regulation 5902(1), (2)(b), (5) and (6): the surplus a 93(1) elected dividend comes from, the accounts it reduces, the filing deadline and deemed elections
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

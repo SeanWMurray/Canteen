@@ -19,7 +19,8 @@ share (or one it was substituted for) by the corporation, related corporations a
 reductions for them; and (b) the lesser of the part due to currency fluctuations and the vendor's offsetting hedge
 gains within 30 days.
 
-The gain, the elected amount, the dividend's surplus parts (Reg. 5900, 5902) and the exempt dividends are given.
+The gain, the elected amount, the dividend's surplus parts (Reg. 5900, 5902; `ElectedDividend` computes them) and the
+exempt dividends are given.
 -/
 
 namespace Canteen.ITA.AffiliateShareDisposition

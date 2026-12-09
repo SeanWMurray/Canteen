@@ -487,6 +487,7 @@ import Canteen.ITA.Reg5900.SurplusEntitlement
 import Canteen.ITA.S95.QualifyingParticipants
 import Canteen.ITA.S95.IntraGroupCurrency
 import Canteen.ITA.S95.AffiliateRegulatedBusiness
+import Canteen.ITA.Reg5900.ElectedDividend
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -7149,6 +7150,21 @@ def blueprint : Blueprint where
             ``AffiliateRegulatedBusiness.investment_not_caught, ``AffiliateRegulatedBusiness.active_stays,
             ``AffiliateRegulatedBusiness.new_business_not_k],
           uses := ["R183", "R226"] },
+        { id := "R489", kind := .law, title := "The surplus a 93(1) elected dividend comes from, and the accounts it reduces: Regulation 5902", citation := "ITR 5902(1), (2)(b), (5), (6)"
+          statement := "A 93(1) elected dividend is treated as part of a whole dividend grossed up to the affiliate's net " ++
+            "surplus (after lower-tier affiliates pay theirs up), ordered through exempt, hybrid and taxable surplus " ++
+            "like any other; each account and underlying tax is then reduced by the elected dividend's part of it " ++
+            "times the ratio of the receiver's surplus entitlement percentage to the affiliate's; the election is due " ++
+            "with the return; and a deemed election's amount is the lesser of the gain and the shares' entitlement to " ++
+            "net surplus."
+          lean := [``ElectedDividend.ppm, ``ElectedDividend.Facts, ``ElectedDividend.Facts.denominator,
+            ``ElectedDividend.Facts.whole, ``ElectedDividend.Facts.balances,
+            ``ElectedDividend.Facts.electedParts, ``ElectedDividend.Facts.factor, ``ElectedDividend.adjust,
+            ``ElectedDividend.Facts.hybridTax, ``ElectedDividend.Facts.taxableTax,
+            ``ElectedDividend.Facts.after, ``ElectedDividend.deadline, ``ElectedDividend.deemedAmount,
+            ``ElectedDividend.explain, ``ElectedDividend.whole_ge, ``ElectedDividend.full_factor,
+            ``ElectedDividend.deemed_le_gain],
+          uses := ["R181", "R221", "R232"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

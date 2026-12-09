@@ -474,6 +474,7 @@ import Canteen.ITA.Reg5900.SurplusEntitlement
 import Canteen.ITA.S95.QualifyingParticipants
 import Canteen.ITA.S95.IntraGroupCurrency
 import Canteen.ITA.S95.AffiliateRegulatedBusiness
+import Canteen.ITA.Reg5900.ElectedDividend
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1063,6 +1064,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S95.QualifyingParticipants, "Qualifying members, shareholders"),
    (`Canteen.ITA.S95.IntraGroupCurrency, "Intra-group currency"),
    (`Canteen.ITA.S95.AffiliateRegulatedBusiness, "Debt trading, regulated businesses"),
+   (`Canteen.ITA.Reg5900.ElectedDividend, "93(1) elected dividend"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
