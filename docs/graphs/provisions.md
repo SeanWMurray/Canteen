@@ -505,8 +505,9 @@ flowchart BT
   v496["93(1) elected dividend"]:::prov
   v497["Surplus reorganizations"]:::prov
   v498["Surplus on mergers"]:::prov
-  v499["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v500["50(2) bad personal-use debts"]:::prov
+  v499["Affiliates through partnerships"]:::prov
+  v500["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v501["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -685,13 +686,13 @@ flowchart BT
   v239 --> v496
   v492 --> v497
   v492 --> v498
-  v19 --> v499
-  v20 --> v499
-  v32 --> v499
-  v80 --> v499
-  v71 --> v499
-  v81 --> v499
-  v73 --> v499
-  v35 --> v499
+  v19 --> v500
+  v20 --> v500
+  v32 --> v500
+  v80 --> v500
+  v71 --> v500
+  v81 --> v500
+  v73 --> v500
+  v35 --> v500
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

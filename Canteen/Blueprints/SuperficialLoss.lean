@@ -490,6 +490,7 @@ import Canteen.ITA.S95.AffiliateRegulatedBusiness
 import Canteen.ITA.Reg5900.ElectedDividend
 import Canteen.ITA.Reg5900.SurplusReorganizations
 import Canteen.ITA.Reg5900.SurplusMergers
+import Canteen.ITA.Reg5900.AffiliatesThroughPartnerships
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -7206,6 +7207,30 @@ def blueprint : Blueprint where
             ``SurplusMergers.single_same_percentage, ``SurplusMergers.addition_le,
             ``SurplusMergers.not_applies_nil, ``SurplusMergers.prescribed_a],
           uses := ["R232", "R485", "R490", "R329"] },
+        { id := "R492", kind := .law, title := "Foreign affiliate shares held through partnerships: Regulation 5908", citation := "ITR 5908(1) to (14)"
+          statement := "For the surplus rules, each member of a partnership (including through tiers) is deemed to own the " ++
+            "partnership's affiliate shares in proportion to the fair market value of its interest, with changes in " ++
+            "that number deemed dispositions and acquisitions; the partnership's cost amounts, tax-free surplus " ++
+            "balances and pushed-down deficits are shared the same way; a partnership's disposition of affiliate " ++
+            "shares can be elected under 93(1.2) with a prescribed amount capped at the taxable capital gain; and an " ++
+            "affiliate's cost base of a partnership interest is its cost adjusted for its share of the partnership's " ++
+            "earnings, losses, contributions, distributions and taxes."
+          lean := [``AffiliatesThroughPartnerships.ppm, ``AffiliatesThroughPartnerships.share,
+            ``AffiliatesThroughPartnerships.Tier, ``AffiliatesThroughPartnerships.deemedShares,
+            ``AffiliatesThroughPartnerships.Change, ``AffiliatesThroughPartnerships.Change.disposed,
+            ``AffiliatesThroughPartnerships.Change.acquired,
+            ``AffiliatesThroughPartnerships.disposedToRelated, ``AffiliatesThroughPartnerships.costAmount,
+            ``AffiliatesThroughPartnerships.tfsbPart, ``AffiliatesThroughPartnerships.Disposition,
+            ``AffiliatesThroughPartnerships.Disposition.prescribed, ``AffiliatesThroughPartnerships.Interest,
+            ``AffiliatesThroughPartnerships.Interest.acb, ``AffiliatesThroughPartnerships.PushDown,
+            ``AffiliatesThroughPartnerships.PushDown.partnershipAddition,
+            ``AffiliatesThroughPartnerships.PushDown.memberAmount,
+            ``AffiliatesThroughPartnerships.PushDown.directAddition,
+            ``AffiliatesThroughPartnerships.adjustmentShare, ``AffiliatesThroughPartnerships.incomeShare,
+            ``AffiliatesThroughPartnerships.explain, ``AffiliatesThroughPartnerships.share_le,
+            ``AffiliatesThroughPartnerships.prescribed_le_gain, ``AffiliatesThroughPartnerships.no_change,
+            ``AffiliatesThroughPartnerships.whole_partnership],
+          uses := ["R181", "R485", "R491"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
