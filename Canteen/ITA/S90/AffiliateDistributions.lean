@@ -30,7 +30,8 @@ partnership dividends less related foreign tax; B earlier (4) additions and (5) 
 of; D the cost of the whole interest. **(5), (6)** When a partnership disposes of a share, each corporate member has a
 gain of its 113(1)(d) deductions on dividends on that share less related foreign tax, less earlier (4) additions.
 
-Amounts and the facts are given; deposits and indebtedness are monthly peaks.
+Amounts and the facts are given (`SurplusMergers` computes the Regulation 5905(7.6) additions under 92(1.1)(a));
+deposits and indebtedness are monthly peaks.
 -/
 
 namespace Canteen.ITA.AffiliateDistributions

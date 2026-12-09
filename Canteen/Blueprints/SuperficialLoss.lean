@@ -489,6 +489,7 @@ import Canteen.ITA.S95.IntraGroupCurrency
 import Canteen.ITA.S95.AffiliateRegulatedBusiness
 import Canteen.ITA.Reg5900.ElectedDividend
 import Canteen.ITA.Reg5900.SurplusReorganizations
+import Canteen.ITA.Reg5900.SurplusMergers
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -7187,6 +7188,24 @@ def blueprint : Blueprint where
             ``SurplusReorganizations.uncaught_nil, ``SurplusReorganizations.reduction_le_tfsb,
             ``SurplusReorganizations.liquidation_le],
           uses := ["R232", "R485"] },
+        { id := "R491", kind := .law, title := "Surplus on foreign mergers and Canadian amalgamations, and cost base added when an exempt deficit is pushed down: Regulation 5905(3), (5.1), (7.5) to (7.7)", citation := "ITR 5905(3), (5.1), (7.5) to (7.7)"
+          statement := "An affiliate formed by a foreign merger opens with its predecessors' surpluses net of their deficits and " ++
+            "their underlying taxes totalled, each predecessor's amounts rescaled by the ratio of the corporation's " ++
+            "surplus entitlement percentage in it to its percentage in the merged affiliate, with a deemed share " ++
+            "trade for lower-tier affiliates; on an 87(1) amalgamation an affiliate's accounts in respect of the " ++
+            "predecessors are combined the same way for the new corporation; and when an exempt deficit is pushed " ++
+            "down under 5905(7.2), the direct holder and subordinate affiliates add the reduction times their surplus " ++
+            "entitlement percentage to the cost base of each share, the 92(1.1)(a) amount being the prescribed amount " ++
+            "for 93(3)(c)."
+          lean := [``SurplusMergers.ppm, ``SurplusMergers.Part, ``SurplusMergers.Part.rescaled,
+            ``SurplusMergers.Accounts.add, ``SurplusMergers.opening, ``SurplusMergers.deemedTrade,
+            ``SurplusMergers.Share, ``SurplusMergers.Facts, ``SurplusMergers.Facts.applies,
+            ``SurplusMergers.addition, ``SurplusMergers.Facts.directAdditions,
+            ``SurplusMergers.Facts.subordinateAdditions, ``SurplusMergers.Paragraph,
+            ``SurplusMergers.prescribedAmount, ``SurplusMergers.explain,
+            ``SurplusMergers.single_same_percentage, ``SurplusMergers.addition_le,
+            ``SurplusMergers.not_applies_nil, ``SurplusMergers.prescribed_a],
+          uses := ["R232", "R485", "R490", "R329"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
