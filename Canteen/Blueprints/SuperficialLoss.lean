@@ -486,6 +486,7 @@ import Canteen.ITA.Reg5900.AffiliateBusinessLocation
 import Canteen.ITA.Reg5900.SurplusEntitlement
 import Canteen.ITA.S95.QualifyingParticipants
 import Canteen.ITA.S95.IntraGroupCurrency
+import Canteen.ITA.S95.AffiliateRegulatedBusiness
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -7129,6 +7130,25 @@ def blueprint : Blueprint where
             ``IntraGroupCurrency.other_counts, ``IntraGroupCurrency.not_qualifying_counts,
             ``IntraGroupCurrency.intraGroup_nil],
           uses := ["R292"] },
+        { id := "R488", kind := .law, title := "Debt trading income of a foreign affiliate, and regulated foreign businesses deemed carried on in Canada: 95(2)(j.1) to (l)", citation := "ITA 95(2)(j.1) to (l)"
+          statement := "A foreign affiliate's income from a business whose principal purpose is trading or dealing in debts " ++
+            "(other than local arm's length debts and trade receivables) is income from property unless it is a " ++
+            "regulated financial business not conducted principally with non-arm's length persons; and an affiliate's " ++
+            "foreign insurance business that a Canadian regulator would supervise, or a business that becomes an " ++
+            "investment, non-qualifying, separate or debt trading business, is deemed carried on in Canada from that " ++
+            "year."
+          lean := [``AffiliateRegulatedBusiness.DebtBusiness,
+            ``AffiliateRegulatedBusiness.DebtBusiness.regulated,
+            ``AffiliateRegulatedBusiness.DebtBusiness.caught,
+            ``AffiliateRegulatedBusiness.DebtBusiness.propertyIncome, ``AffiliateRegulatedBusiness.Status,
+            ``AffiliateRegulatedBusiness.Status.j1Kind, ``AffiliateRegulatedBusiness.Status.kKind,
+            ``AffiliateRegulatedBusiness.Business, ``AffiliateRegulatedBusiness.Business.j1,
+            ``AffiliateRegulatedBusiness.Business.k, ``AffiliateRegulatedBusiness.Deemed,
+            ``AffiliateRegulatedBusiness.Business.deemed, ``AffiliateRegulatedBusiness.explain,
+            ``AffiliateRegulatedBusiness.regulated_not_caught,
+            ``AffiliateRegulatedBusiness.investment_not_caught, ``AffiliateRegulatedBusiness.active_stays,
+            ``AffiliateRegulatedBusiness.new_business_not_k],
+          uses := ["R183", "R226"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

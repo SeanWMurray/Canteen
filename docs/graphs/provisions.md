@@ -501,8 +501,9 @@ flowchart BT
   v492["Surplus entitlement, tax-free surplus"]:::prov
   v493["Qualifying members, shareholders"]:::prov
   v494["Intra-group currency"]:::prov
-  v495["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v496["50(2) bad personal-use debts"]:::prov
+  v495["Debt trading, regulated businesses"]:::prov
+  v496["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v497["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -677,13 +678,13 @@ flowchart BT
   v239 --> v491
   v490 --> v492
   v239 --> v492
-  v19 --> v495
-  v20 --> v495
-  v32 --> v495
-  v80 --> v495
-  v71 --> v495
-  v81 --> v495
-  v73 --> v495
-  v35 --> v495
+  v19 --> v496
+  v20 --> v496
+  v32 --> v496
+  v80 --> v496
+  v71 --> v496
+  v81 --> v496
+  v73 --> v496
+  v35 --> v496
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

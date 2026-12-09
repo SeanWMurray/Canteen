@@ -553,6 +553,7 @@ Canteen/
     Reg5900/SurplusEntitlement.leanRegulation 5905(1), (5.2) to (5.7), (10) to (14): surplus entitlement percentage and tax-free surplus balance
     S95/QualifyingParticipants.lean95(2)(n) to (t), (v), (y), (z): qualifying members and shareholders
     S95/IntraGroupCurrency.lean   95(2)(g), (g.01), (g.03): currency gains within a foreign affiliate group
+    S95/AffiliateRegulatedBusiness.lean95(2)(j.1) to (l): debt trading income and regulated foreign businesses
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

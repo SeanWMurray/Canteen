@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 527 statements:** 508 proven, 16 encoded, 3 not formalized.
+**Status of the 528 statements:** 509 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -527,16 +527,17 @@ graph TD
   n514["R485 · Surplus entitlement percentage, surplus adjustments on share trades and acquisitions of control, and the tax-free surplus balance: Regulation 5905"]:::proven
   n515["R486 · Qualifying members and shareholders, designated corporations and partnerships, and related-group extensions: 95(2)(n) to (t), (v), (y), (z)"]:::proven
   n516["R487 · Currency gains and losses within a foreign affiliate group, their hedges, and debts through partnerships: 95(2)(g), (g.01), (g.03)"]:::proven
-  n517["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n518["R87 · The student loan interest credit"]:::proven
-  n519["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n520["R35 · An individual's year, to taxable income and tax"]:::proven
-  n521["R48 · The minimum tax"]:::proven
-  n522["R11 · The principal residence exemption"]:::proven
-  n523["R2 · Cost of the substituted property"]:::proven
-  n524["N1 · Inputs decided by other provisions"]:::notFormalized
-  n525["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n526["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n517["R488 · Debt trading income of a foreign affiliate, and regulated foreign businesses deemed carried on in Canada: 95(2)(j.1) to (l)"]:::proven
+  n518["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n519["R87 · The student loan interest credit"]:::proven
+  n520["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n521["R35 · An individual's year, to taxable income and tax"]:::proven
+  n522["R48 · The minimum tax"]:::proven
+  n523["R11 · The principal residence exemption"]:::proven
+  n524["R2 · Cost of the substituted property"]:::proven
+  n525["N1 · Inputs decided by other provisions"]:::notFormalized
+  n526["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n527["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1462,59 +1463,61 @@ graph TD
   n212 --> n515
   n321 --> n515
   n321 --> n516
-  n44 --> n517
-  n45 --> n517
-  n57 --> n517
-  n60 --> n517
-  n77 --> n517
-  n78 --> n517
-  n80 --> n517
-  n101 --> n517
-  n102 --> n517
-  n103 --> n517
-  n44 --> n520
-  n45 --> n520
-  n53 --> n520
-  n55 --> n520
-  n56 --> n520
-  n58 --> n520
-  n73 --> n520
-  n74 --> n520
-  n75 --> n520
-  n76 --> n520
-  n81 --> n520
-  n82 --> n520
-  n83 --> n520
-  n84 --> n520
-  n85 --> n520
-  n87 --> n520
-  n88 --> n520
-  n89 --> n520
-  n90 --> n520
-  n91 --> n520
-  n92 --> n520
-  n93 --> n520
-  n94 --> n520
-  n97 --> n520
-  n100 --> n520
-  n518 --> n520
-  n519 --> n520
+  n212 --> n517
+  n255 --> n517
+  n44 --> n518
+  n45 --> n518
+  n57 --> n518
+  n60 --> n518
+  n77 --> n518
+  n78 --> n518
+  n80 --> n518
+  n101 --> n518
+  n102 --> n518
+  n103 --> n518
+  n44 --> n521
+  n45 --> n521
+  n53 --> n521
+  n55 --> n521
+  n56 --> n521
+  n58 --> n521
+  n73 --> n521
+  n74 --> n521
+  n75 --> n521
+  n76 --> n521
+  n81 --> n521
+  n82 --> n521
+  n83 --> n521
+  n84 --> n521
+  n85 --> n521
+  n87 --> n521
+  n88 --> n521
+  n89 --> n521
+  n90 --> n521
+  n91 --> n521
+  n92 --> n521
+  n93 --> n521
+  n94 --> n521
+  n97 --> n521
+  n100 --> n521
+  n519 --> n521
   n520 --> n521
-  n44 --> n522
-  n50 --> n522
-  n11 --> n523
-  n1 --> n524
-  n5 --> n524
-  n6 --> n524
-  n8 --> n524
-  n37 --> n524
-  n523 --> n524
-  n38 --> n524
-  n30 --> n525
-  n32 --> n526
-  n34 --> n526
-  n39 --> n526
-  n42 --> n526
+  n521 --> n522
+  n44 --> n523
+  n50 --> n523
+  n11 --> n524
+  n1 --> n525
+  n5 --> n525
+  n6 --> n525
+  n8 --> n525
+  n37 --> n525
+  n524 --> n525
+  n38 --> n525
+  n30 --> n526
+  n32 --> n527
+  n34 --> n527
+  n39 --> n527
+  n42 --> n527
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2048,16 +2051,17 @@ graph TD
   n514["R485"]:::proven
   n515["R486"]:::proven
   n516["R487"]:::proven
-  n517["R70"]:::proven
-  n518["R87"]:::proven
-  n519["R94"]:::proven
-  n520["R35"]:::proven
-  n521["R48"]:::proven
-  n522["R11"]:::proven
-  n523["R2"]:::proven
-  n524["N1"]:::notFormalized
-  n525["N2"]:::notFormalized
-  n526["N4"]:::notFormalized
+  n517["R488"]:::proven
+  n518["R70"]:::proven
+  n519["R87"]:::proven
+  n520["R94"]:::proven
+  n521["R35"]:::proven
+  n522["R48"]:::proven
+  n523["R11"]:::proven
+  n524["R2"]:::proven
+  n525["N1"]:::notFormalized
+  n526["N2"]:::notFormalized
+  n527["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3070,68 +3074,70 @@ graph TD
   n212 -.-> n515
   n321 -.-> n515
   n321 -.-> n516
-  n44 --> n517
-  n57 --> n517
-  n45 --> n517
-  n101 --> n517
-  n102 --> n517
-  n103 --> n517
-  n78 --> n517
-  n77 --> n517
-  n80 --> n517
-  n60 -.-> n517
-  n93 --> n520
-  n55 --> n520
-  n94 --> n520
-  n81 --> n520
-  n91 --> n520
-  n84 --> n520
-  n58 --> n520
-  n87 --> n520
-  n97 --> n520
-  n519 --> n520
-  n44 --> n520
-  n73 --> n520
-  n56 --> n520
-  n100 --> n520
-  n92 --> n520
-  n85 --> n520
-  n53 --> n520
-  n45 --> n520
-  n89 --> n520
-  n90 --> n520
-  n518 --> n520
-  n82 --> n520
-  n74 --> n520
-  n83 --> n520
-  n76 --> n520
-  n75 --> n520
-  n88 -.-> n520
+  n212 -.-> n517
+  n255 -.-> n517
+  n44 --> n518
+  n57 --> n518
+  n45 --> n518
+  n101 --> n518
+  n102 --> n518
+  n103 --> n518
+  n78 --> n518
+  n77 --> n518
+  n80 --> n518
+  n60 -.-> n518
+  n93 --> n521
   n55 --> n521
-  n520 --> n521
+  n94 --> n521
   n81 --> n521
   n91 --> n521
   n84 --> n521
   n58 --> n521
   n87 --> n521
+  n97 --> n521
+  n520 --> n521
+  n44 --> n521
   n73 --> n521
-  n45 --> n521
+  n56 --> n521
   n100 --> n521
-  n44 -.-> n522
-  n50 -.-> n522
-  n11 -.-> n523
-  n1 -.-> n524
-  n5 -.-> n524
-  n6 -.-> n524
-  n8 -.-> n524
-  n37 -.-> n524
-  n523 -.-> n524
-  n38 -.-> n524
-  n30 -.-> n525
-  n32 -.-> n526
-  n34 -.-> n526
-  n39 -.-> n526
-  n42 -.-> n526
+  n92 --> n521
+  n85 --> n521
+  n53 --> n521
+  n45 --> n521
+  n89 --> n521
+  n90 --> n521
+  n519 --> n521
+  n82 --> n521
+  n74 --> n521
+  n83 --> n521
+  n76 --> n521
+  n75 --> n521
+  n88 -.-> n521
+  n55 --> n522
+  n521 --> n522
+  n81 --> n522
+  n91 --> n522
+  n84 --> n522
+  n58 --> n522
+  n87 --> n522
+  n73 --> n522
+  n45 --> n522
+  n100 --> n522
+  n44 -.-> n523
+  n50 -.-> n523
+  n11 -.-> n524
+  n1 -.-> n525
+  n5 -.-> n525
+  n6 -.-> n525
+  n8 -.-> n525
+  n37 -.-> n525
+  n524 -.-> n525
+  n38 -.-> n525
+  n30 -.-> n526
+  n32 -.-> n527
+  n34 -.-> n527
+  n39 -.-> n527
+  n42 -.-> n527
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -7286,6 +7292,14 @@ A partnership member qualifies if it works in the business or holds 1% of the in
 For an affiliate with a qualifying interest (or control) throughout the year, currency gains and losses on debts with other qualifying-interest affiliates, on their redemptions and returns of capital, and on sales of their shares among them are nil, as are hedges of those sources up to the amount made nil, and the same applies to the affiliate's share of a partnership's debts.
 
 **Lean:** [`Canteen.ITA.IntraGroupCurrency.Source`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L30), [`Canteen.ITA.IntraGroupCurrency.Source.intraGroup`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L42), [`Canteen.ITA.IntraGroupCurrency.Item`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L48), [`Canteen.ITA.IntraGroupCurrency.share`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L58), [`Canteen.ITA.IntraGroupCurrency.Item.nilled`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L64), [`Canteen.ITA.IntraGroupCurrency.Item.counted`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L67), [`Canteen.ITA.IntraGroupCurrency.Item.hedgeCounted`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L71), [`Canteen.ITA.IntraGroupCurrency.Facts`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L79), [`Canteen.ITA.IntraGroupCurrency.Facts.net`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L85), [`Canteen.ITA.IntraGroupCurrency.explain`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L101), [`Canteen.ITA.IntraGroupCurrency.other_counts`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L91), [`Canteen.ITA.IntraGroupCurrency.not_qualifying_counts`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L95), [`Canteen.ITA.IntraGroupCurrency.intraGroup_nil`](../../Canteen/ITA/S95/IntraGroupCurrency.lean#L98)
+
+### R488. Debt trading income of a foreign affiliate, and regulated foreign businesses deemed carried on in Canada: 95(2)(j.1) to (l)
+
+**Status:** proven · **Citation:** ITA 95(2)(j.1) to (l) · **Uses:** R183, R226
+
+A foreign affiliate's income from a business whose principal purpose is trading or dealing in debts (other than local arm's length debts and trade receivables) is income from property unless it is a regulated financial business not conducted principally with non-arm's length persons; and an affiliate's foreign insurance business that a Canadian regulator would supervise, or a business that becomes an investment, non-qualifying, separate or debt trading business, is deemed carried on in Canada from that year.
+
+**Lean:** [`Canteen.ITA.AffiliateRegulatedBusiness.DebtBusiness`](../../Canteen/ITA/S95/AffiliateRegulatedBusiness.lean#L41), [`Canteen.ITA.AffiliateRegulatedBusiness.DebtBusiness.regulated`](../../Canteen/ITA/S95/AffiliateRegulatedBusiness.lean#L58), [`Canteen.ITA.AffiliateRegulatedBusiness.DebtBusiness.caught`](../../Canteen/ITA/S95/AffiliateRegulatedBusiness.lean#L63), [`Canteen.ITA.AffiliateRegulatedBusiness.DebtBusiness.propertyIncome`](../../Canteen/ITA/S95/AffiliateRegulatedBusiness.lean#L66), [`Canteen.ITA.AffiliateRegulatedBusiness.Status`](../../Canteen/ITA/S95/AffiliateRegulatedBusiness.lean#L70), [`Canteen.ITA.AffiliateRegulatedBusiness.Status.j1Kind`](../../Canteen/ITA/S95/AffiliateRegulatedBusiness.lean#L82), [`Canteen.ITA.AffiliateRegulatedBusiness.Status.kKind`](../../Canteen/ITA/S95/AffiliateRegulatedBusiness.lean#L88), [`Canteen.ITA.AffiliateRegulatedBusiness.Business`](../../Canteen/ITA/S95/AffiliateRegulatedBusiness.lean#L93), [`Canteen.ITA.AffiliateRegulatedBusiness.Business.j1`](../../Canteen/ITA/S95/AffiliateRegulatedBusiness.lean#L108), [`Canteen.ITA.AffiliateRegulatedBusiness.Business.k`](../../Canteen/ITA/S95/AffiliateRegulatedBusiness.lean#L112), [`Canteen.ITA.AffiliateRegulatedBusiness.Deemed`](../../Canteen/ITA/S95/AffiliateRegulatedBusiness.lean#L119), [`Canteen.ITA.AffiliateRegulatedBusiness.Business.deemed`](../../Canteen/ITA/S95/AffiliateRegulatedBusiness.lean#L132), [`Canteen.ITA.AffiliateRegulatedBusiness.explain`](../../Canteen/ITA/S95/AffiliateRegulatedBusiness.lean#L153), [`Canteen.ITA.AffiliateRegulatedBusiness.regulated_not_caught`](../../Canteen/ITA/S95/AffiliateRegulatedBusiness.lean#L141), [`Canteen.ITA.AffiliateRegulatedBusiness.investment_not_caught`](../../Canteen/ITA/S95/AffiliateRegulatedBusiness.lean#L144), [`Canteen.ITA.AffiliateRegulatedBusiness.active_stays`](../../Canteen/ITA/S95/AffiliateRegulatedBusiness.lean#L147), [`Canteen.ITA.AffiliateRegulatedBusiness.new_business_not_k`](../../Canteen/ITA/S95/AffiliateRegulatedBusiness.lean#L150)
 
 ### R70. A corporation's year, to taxable income and tax
 

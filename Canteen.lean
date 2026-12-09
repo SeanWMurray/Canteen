@@ -515,6 +515,7 @@ import Canteen.ITA.Reg5900.AffiliateBusinessLocation
 import Canteen.ITA.Reg5900.SurplusEntitlement
 import Canteen.ITA.S95.QualifyingParticipants
 import Canteen.ITA.S95.IntraGroupCurrency
+import Canteen.ITA.S95.AffiliateRegulatedBusiness
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1075,3 +1076,4 @@ import Canteen.Tests.AffiliateBusinessLocation
 import Canteen.Tests.SurplusEntitlement
 import Canteen.Tests.QualifyingParticipants
 import Canteen.Tests.IntraGroupCurrency
+import Canteen.Tests.AffiliateRegulatedBusiness
