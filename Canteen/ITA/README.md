@@ -489,6 +489,7 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `Reg5900/SurplusReorganizations.lean`: Regulation 5905(5) and (7) to (7.4): surplus on transfers of affiliate shares within a Canadian group, designated liquidations, and exempt deficits pushed down
 - `Reg5900/SurplusMergers.lean`: Regulation 5905(3), (5.1) and (7.5) to (7.7): surplus on foreign mergers and Canadian amalgamations, and cost base added when an exempt deficit is pushed down
 - `Reg5900/AffiliatesThroughPartnerships.lean`: Regulation 5908: foreign affiliate shares held through partnerships, deemed ownership and trades, 93(1.2) elections and the cost base of partnership interests
+- `S127/PrescribedInvestmentProperty.lean`: Regulation 4600: prescribed buildings, machinery and equipment, and energy generation and conservation property for the investment tax credit (4601 and 4602 saved, obsolete)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

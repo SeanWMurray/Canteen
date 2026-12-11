@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 532 statements:** 513 proven, 16 encoded, 3 not formalized.
+**Status of the 533 statements:** 514 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -532,16 +532,17 @@ graph TD
   n519["R490 · Surplus on transfers within a Canadian group, designated liquidations, and exempt deficits pushed down: Regulation 5905(5), (7) to (7.4)"]:::proven
   n520["R491 · Surplus on foreign mergers and Canadian amalgamations, and cost base added when an exempt deficit is pushed down: Regulation 5905(3), (5.1), (7.5) to (7.7)"]:::proven
   n521["R492 · Foreign affiliate shares held through partnerships: Regulation 5908"]:::proven
-  n522["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n523["R87 · The student loan interest credit"]:::proven
-  n524["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n525["R35 · An individual's year, to taxable income and tax"]:::proven
-  n526["R48 · The minimum tax"]:::proven
-  n527["R11 · The principal residence exemption"]:::proven
-  n528["R2 · Cost of the substituted property"]:::proven
-  n529["N1 · Inputs decided by other provisions"]:::notFormalized
-  n530["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n531["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n522["R493 · Prescribed buildings, machinery and equipment, and energy property for the investment tax credit: Regulation 4600"]:::proven
+  n523["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n524["R87 · The student loan interest credit"]:::proven
+  n525["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n526["R35 · An individual's year, to taxable income and tax"]:::proven
+  n527["R48 · The minimum tax"]:::proven
+  n528["R11 · The principal residence exemption"]:::proven
+  n529["R2 · Cost of the substituted property"]:::proven
+  n530["N1 · Inputs decided by other provisions"]:::notFormalized
+  n531["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n532["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1481,59 +1482,60 @@ graph TD
   n210 --> n521
   n514 --> n521
   n520 --> n521
-  n44 --> n522
-  n45 --> n522
-  n57 --> n522
-  n60 --> n522
-  n77 --> n522
-  n78 --> n522
-  n80 --> n522
-  n101 --> n522
-  n102 --> n522
-  n103 --> n522
-  n44 --> n525
-  n45 --> n525
-  n53 --> n525
-  n55 --> n525
-  n56 --> n525
-  n58 --> n525
-  n73 --> n525
-  n74 --> n525
-  n75 --> n525
-  n76 --> n525
-  n81 --> n525
-  n82 --> n525
-  n83 --> n525
-  n84 --> n525
-  n85 --> n525
-  n87 --> n525
-  n88 --> n525
-  n89 --> n525
-  n90 --> n525
-  n91 --> n525
-  n92 --> n525
-  n93 --> n525
-  n94 --> n525
-  n97 --> n525
-  n100 --> n525
-  n523 --> n525
-  n524 --> n525
+  n235 --> n522
+  n44 --> n523
+  n45 --> n523
+  n57 --> n523
+  n60 --> n523
+  n77 --> n523
+  n78 --> n523
+  n80 --> n523
+  n101 --> n523
+  n102 --> n523
+  n103 --> n523
+  n44 --> n526
+  n45 --> n526
+  n53 --> n526
+  n55 --> n526
+  n56 --> n526
+  n58 --> n526
+  n73 --> n526
+  n74 --> n526
+  n75 --> n526
+  n76 --> n526
+  n81 --> n526
+  n82 --> n526
+  n83 --> n526
+  n84 --> n526
+  n85 --> n526
+  n87 --> n526
+  n88 --> n526
+  n89 --> n526
+  n90 --> n526
+  n91 --> n526
+  n92 --> n526
+  n93 --> n526
+  n94 --> n526
+  n97 --> n526
+  n100 --> n526
+  n524 --> n526
   n525 --> n526
-  n44 --> n527
-  n50 --> n527
-  n11 --> n528
-  n1 --> n529
-  n5 --> n529
-  n6 --> n529
-  n8 --> n529
-  n37 --> n529
-  n528 --> n529
-  n38 --> n529
-  n30 --> n530
-  n32 --> n531
-  n34 --> n531
-  n39 --> n531
-  n42 --> n531
+  n526 --> n527
+  n44 --> n528
+  n50 --> n528
+  n11 --> n529
+  n1 --> n530
+  n5 --> n530
+  n6 --> n530
+  n8 --> n530
+  n37 --> n530
+  n529 --> n530
+  n38 --> n530
+  n30 --> n531
+  n32 --> n532
+  n34 --> n532
+  n39 --> n532
+  n42 --> n532
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2072,16 +2074,17 @@ graph TD
   n519["R490"]:::proven
   n520["R491"]:::proven
   n521["R492"]:::proven
-  n522["R70"]:::proven
-  n523["R87"]:::proven
-  n524["R94"]:::proven
-  n525["R35"]:::proven
-  n526["R48"]:::proven
-  n527["R11"]:::proven
-  n528["R2"]:::proven
-  n529["N1"]:::notFormalized
-  n530["N2"]:::notFormalized
-  n531["N4"]:::notFormalized
+  n522["R493"]:::proven
+  n523["R70"]:::proven
+  n524["R87"]:::proven
+  n525["R94"]:::proven
+  n526["R35"]:::proven
+  n527["R48"]:::proven
+  n528["R11"]:::proven
+  n529["R2"]:::proven
+  n530["N1"]:::notFormalized
+  n531["N2"]:::notFormalized
+  n532["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3108,68 +3111,69 @@ graph TD
   n210 -.-> n521
   n514 -.-> n521
   n520 -.-> n521
-  n44 --> n522
-  n57 --> n522
-  n45 --> n522
-  n101 --> n522
-  n102 --> n522
-  n103 --> n522
-  n78 --> n522
-  n77 --> n522
-  n80 --> n522
-  n60 -.-> n522
-  n93 --> n525
-  n55 --> n525
-  n94 --> n525
-  n81 --> n525
-  n91 --> n525
-  n84 --> n525
-  n58 --> n525
-  n87 --> n525
-  n97 --> n525
-  n524 --> n525
-  n44 --> n525
-  n73 --> n525
-  n56 --> n525
-  n100 --> n525
-  n92 --> n525
-  n85 --> n525
-  n53 --> n525
-  n45 --> n525
-  n89 --> n525
-  n90 --> n525
-  n523 --> n525
-  n82 --> n525
-  n74 --> n525
-  n83 --> n525
-  n76 --> n525
-  n75 --> n525
-  n88 -.-> n525
+  n235 --> n522
+  n44 --> n523
+  n57 --> n523
+  n45 --> n523
+  n101 --> n523
+  n102 --> n523
+  n103 --> n523
+  n78 --> n523
+  n77 --> n523
+  n80 --> n523
+  n60 -.-> n523
+  n93 --> n526
   n55 --> n526
-  n525 --> n526
+  n94 --> n526
   n81 --> n526
   n91 --> n526
   n84 --> n526
   n58 --> n526
   n87 --> n526
+  n97 --> n526
+  n525 --> n526
+  n44 --> n526
   n73 --> n526
-  n45 --> n526
+  n56 --> n526
   n100 --> n526
-  n44 -.-> n527
-  n50 -.-> n527
-  n11 -.-> n528
-  n1 -.-> n529
-  n5 -.-> n529
-  n6 -.-> n529
-  n8 -.-> n529
-  n37 -.-> n529
-  n528 -.-> n529
-  n38 -.-> n529
-  n30 -.-> n530
-  n32 -.-> n531
-  n34 -.-> n531
-  n39 -.-> n531
-  n42 -.-> n531
+  n92 --> n526
+  n85 --> n526
+  n53 --> n526
+  n45 --> n526
+  n89 --> n526
+  n90 --> n526
+  n524 --> n526
+  n82 --> n526
+  n74 --> n526
+  n83 --> n526
+  n76 --> n526
+  n75 --> n526
+  n88 -.-> n526
+  n55 --> n527
+  n526 --> n527
+  n81 --> n527
+  n91 --> n527
+  n84 --> n527
+  n58 --> n527
+  n87 --> n527
+  n73 --> n527
+  n45 --> n527
+  n100 --> n527
+  n44 -.-> n528
+  n50 -.-> n528
+  n11 -.-> n529
+  n1 -.-> n530
+  n5 -.-> n530
+  n6 -.-> n530
+  n8 -.-> n530
+  n37 -.-> n530
+  n529 -.-> n530
+  n38 -.-> n530
+  n30 -.-> n531
+  n32 -.-> n532
+  n34 -.-> n532
+  n39 -.-> n532
+  n42 -.-> n532
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5075,7 +5079,7 @@ Investment tax credits are deducted from tax otherwise payable: first those of t
 
 New buildings, machinery and equipment for manufacturing, farming, fishing, logging and the like in the Atlantic provinces, the Gaspé and the offshore region earn a 10% credit (resource property: 10% to 2013, 5% in 2014 and 2015, then nil unless grandfathered, nil from 2017); each apprentice in the first two years earns the lesser of $2,000 and 10% of eligible wages. Proven: the $2,000 cap and when it is reached, no credit outside the region, and resource property earns nothing from 2017.
 
-**Lean:** [`Canteen.ITA.InvestmentCredits.atlanticCredit`](../../Canteen/ITA/S127/InvestmentCredits.lean#L28), [`Canteen.ITA.InvestmentCredits.resourceRate`](../../Canteen/ITA/S127/InvestmentCredits.lean#L31), [`Canteen.ITA.InvestmentCredits.resourceCredit`](../../Canteen/ITA/S127/InvestmentCredits.lean#L37), [`Canteen.ITA.InvestmentCredits.apprenticeship`](../../Canteen/ITA/S127/InvestmentCredits.lean#L40), [`Canteen.ITA.InvestmentCredits.apprenticeships`](../../Canteen/ITA/S127/InvestmentCredits.lean#L43), [`Canteen.ITA.InvestmentCredits.apprentice_cap`](../../Canteen/ITA/S127/InvestmentCredits.lean#L52), [`Canteen.ITA.InvestmentCredits.full_cap`](../../Canteen/ITA/S127/InvestmentCredits.lean#L55), [`Canteen.ITA.InvestmentCredits.elsewhere`](../../Canteen/ITA/S127/InvestmentCredits.lean#L61), [`Canteen.ITA.InvestmentCredits.resource_ended`](../../Canteen/ITA/S127/InvestmentCredits.lean#L64)
+**Lean:** [`Canteen.ITA.InvestmentCredits.atlanticCredit`](../../Canteen/ITA/S127/InvestmentCredits.lean#L29), [`Canteen.ITA.InvestmentCredits.resourceRate`](../../Canteen/ITA/S127/InvestmentCredits.lean#L32), [`Canteen.ITA.InvestmentCredits.resourceCredit`](../../Canteen/ITA/S127/InvestmentCredits.lean#L38), [`Canteen.ITA.InvestmentCredits.apprenticeship`](../../Canteen/ITA/S127/InvestmentCredits.lean#L41), [`Canteen.ITA.InvestmentCredits.apprenticeships`](../../Canteen/ITA/S127/InvestmentCredits.lean#L44), [`Canteen.ITA.InvestmentCredits.apprentice_cap`](../../Canteen/ITA/S127/InvestmentCredits.lean#L53), [`Canteen.ITA.InvestmentCredits.full_cap`](../../Canteen/ITA/S127/InvestmentCredits.lean#L56), [`Canteen.ITA.InvestmentCredits.elsewhere`](../../Canteen/ITA/S127/InvestmentCredits.lean#L62), [`Canteen.ITA.InvestmentCredits.resource_ended`](../../Canteen/ITA/S127/InvestmentCredits.lean#L65)
 
 ### R207. Foreign resource expenses
 
@@ -7364,6 +7368,14 @@ An affiliate formed by a foreign merger opens with its predecessors' surpluses n
 For the surplus rules, each member of a partnership (including through tiers) is deemed to own the partnership's affiliate shares in proportion to the fair market value of its interest, with changes in that number deemed dispositions and acquisitions; the partnership's cost amounts, tax-free surplus balances and pushed-down deficits are shared the same way; a partnership's disposition of affiliate shares can be elected under 93(1.2) with a prescribed amount capped at the taxable capital gain; and an affiliate's cost base of a partnership interest is its cost adjusted for its share of the partnership's earnings, losses, contributions, distributions and taxes.
 
 **Lean:** [`Canteen.ITA.AffiliatesThroughPartnerships.ppm`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L53), [`Canteen.ITA.AffiliatesThroughPartnerships.share`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L55), [`Canteen.ITA.AffiliatesThroughPartnerships.Tier`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L59), [`Canteen.ITA.AffiliatesThroughPartnerships.deemedShares`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L65), [`Canteen.ITA.AffiliatesThroughPartnerships.Change`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L70), [`Canteen.ITA.AffiliatesThroughPartnerships.Change.disposed`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L77), [`Canteen.ITA.AffiliatesThroughPartnerships.Change.acquired`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L78), [`Canteen.ITA.AffiliatesThroughPartnerships.disposedToRelated`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L80), [`Canteen.ITA.AffiliatesThroughPartnerships.costAmount`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L88), [`Canteen.ITA.AffiliatesThroughPartnerships.tfsbPart`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L91), [`Canteen.ITA.AffiliatesThroughPartnerships.Disposition`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L96), [`Canteen.ITA.AffiliatesThroughPartnerships.Disposition.prescribed`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L109), [`Canteen.ITA.AffiliatesThroughPartnerships.Interest`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L115), [`Canteen.ITA.AffiliatesThroughPartnerships.Interest.acb`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L125), [`Canteen.ITA.AffiliatesThroughPartnerships.PushDown`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L130), [`Canteen.ITA.AffiliatesThroughPartnerships.PushDown.partnershipAddition`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L139), [`Canteen.ITA.AffiliatesThroughPartnerships.PushDown.memberAmount`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L142), [`Canteen.ITA.AffiliatesThroughPartnerships.PushDown.directAddition`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L145), [`Canteen.ITA.AffiliatesThroughPartnerships.adjustmentShare`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L150), [`Canteen.ITA.AffiliatesThroughPartnerships.incomeShare`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L153), [`Canteen.ITA.AffiliatesThroughPartnerships.explain`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L175), [`Canteen.ITA.AffiliatesThroughPartnerships.share_le`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L161), [`Canteen.ITA.AffiliatesThroughPartnerships.prescribed_le_gain`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L166), [`Canteen.ITA.AffiliatesThroughPartnerships.no_change`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L168), [`Canteen.ITA.AffiliatesThroughPartnerships.whole_partnership`](../../Canteen/ITA/Reg5900/AffiliatesThroughPartnerships.lean#L171)
+
+### R493. Prescribed buildings, machinery and equipment, and energy property for the investment tax credit: Regulation 4600
+
+**Status:** proven · **Citation:** ITR 4600(1) to (3) · **Uses:** R206
+
+A prescribed building is a building or grain elevator on owned or leased land in Class 1, 3, 6, 20, 24 or 27, Class 8(c) to (e) or Class 10(g); prescribed machinery and equipment is other property in the listed classes and paragraphs (Class 8 other than rolling stock, Class 10(a) other than highway vehicles unless a heavy logging truck, Classes 21 to 53 as listed, Class 43.1(c) and 43.2(a), and property that would be in Class 10 but for Classes 28, 41, 41.1 and 41.2); and prescribed energy property is other property in Class 17(a.1)(i), 43.1, 43.2 or 48. Only prescribed property can be qualified property earning the Atlantic investment tax credit.
+
+**Lean:** [`Canteen.ITA.PrescribedInvestmentProperty.Placement`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L37), [`Canteen.ITA.PrescribedInvestmentProperty.Placement.inClass`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L43), [`Canteen.ITA.PrescribedInvestmentProperty.Placement.is`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L44), [`Canteen.ITA.PrescribedInvestmentProperty.Property`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L46), [`Canteen.ITA.PrescribedInvestmentProperty.Property.butForIs`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L62), [`Canteen.ITA.PrescribedInvestmentProperty.Property.prescribedBuilding`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L67), [`Canteen.ITA.PrescribedInvestmentProperty.Property.machinery`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L74), [`Canteen.ITA.PrescribedInvestmentProperty.Property.energy`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L95), [`Canteen.ITA.PrescribedInvestmentProperty.Property.prescribed`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L100), [`Canteen.ITA.PrescribedInvestmentProperty.credit`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L102), [`Canteen.ITA.PrescribedInvestmentProperty.explain`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L120), [`Canteen.ITA.PrescribedInvestmentProperty.car_not_machinery`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L108), [`Canteen.ITA.PrescribedInvestmentProperty.not_prescribed_nil`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L113), [`Canteen.ITA.PrescribedInvestmentProperty.building_excludes_energy`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L117)
 
 ### R70. A corporation's year, to taxable income and tax
 

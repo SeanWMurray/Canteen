@@ -520,6 +520,7 @@ import Canteen.ITA.Reg5900.ElectedDividend
 import Canteen.ITA.Reg5900.SurplusReorganizations
 import Canteen.ITA.Reg5900.SurplusMergers
 import Canteen.ITA.Reg5900.AffiliatesThroughPartnerships
+import Canteen.ITA.S127.PrescribedInvestmentProperty
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1085,3 +1086,4 @@ import Canteen.Tests.ElectedDividend
 import Canteen.Tests.SurplusReorganizations
 import Canteen.Tests.SurplusMergers
 import Canteen.Tests.AffiliatesThroughPartnerships
+import Canteen.Tests.PrescribedInvestmentProperty

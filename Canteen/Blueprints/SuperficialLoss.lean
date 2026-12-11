@@ -491,6 +491,7 @@ import Canteen.ITA.Reg5900.ElectedDividend
 import Canteen.ITA.Reg5900.SurplusReorganizations
 import Canteen.ITA.Reg5900.SurplusMergers
 import Canteen.ITA.Reg5900.AffiliatesThroughPartnerships
+import Canteen.ITA.S127.PrescribedInvestmentProperty
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -7231,6 +7232,24 @@ def blueprint : Blueprint where
             ``AffiliatesThroughPartnerships.prescribed_le_gain, ``AffiliatesThroughPartnerships.no_change,
             ``AffiliatesThroughPartnerships.whole_partnership],
           uses := ["R181", "R485", "R491"] },
+        { id := "R493", kind := .law, title := "Prescribed buildings, machinery and equipment, and energy property for the investment tax credit: Regulation 4600", citation := "ITR 4600(1) to (3)"
+          statement := "A prescribed building is a building or grain elevator on owned or leased land in Class 1, 3, 6, 20, 24 " ++
+            "or 27, Class 8(c) to (e) or Class 10(g); prescribed machinery and equipment is other property in the " ++
+            "listed classes and paragraphs (Class 8 other than rolling stock, Class 10(a) other than highway vehicles " ++
+            "unless a heavy logging truck, Classes 21 to 53 as listed, Class 43.1(c) and 43.2(a), and property that " ++
+            "would be in Class 10 but for Classes 28, 41, 41.1 and 41.2); and prescribed energy property is other " ++
+            "property in Class 17(a.1)(i), 43.1, 43.2 or 48. Only prescribed property can be qualified property " ++
+            "earning the Atlantic investment tax credit."
+          lean := [``PrescribedInvestmentProperty.Placement, ``PrescribedInvestmentProperty.Placement.inClass,
+            ``PrescribedInvestmentProperty.Placement.is, ``PrescribedInvestmentProperty.Property,
+            ``PrescribedInvestmentProperty.Property.butForIs,
+            ``PrescribedInvestmentProperty.Property.prescribedBuilding,
+            ``PrescribedInvestmentProperty.Property.machinery, ``PrescribedInvestmentProperty.Property.energy,
+            ``PrescribedInvestmentProperty.Property.prescribed, ``PrescribedInvestmentProperty.credit,
+            ``PrescribedInvestmentProperty.explain, ``PrescribedInvestmentProperty.car_not_machinery,
+            ``PrescribedInvestmentProperty.not_prescribed_nil,
+            ``PrescribedInvestmentProperty.building_excludes_energy],
+          uses := ["R206"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -590,6 +590,7 @@ R489: proven
 R490: proven
 R491: proven
 R492: proven
+R493: proven
 R70: proven
 R87: proven
 R94: proven

@@ -506,8 +506,9 @@ flowchart BT
   v497["Surplus reorganizations"]:::prov
   v498["Surplus on mergers"]:::prov
   v499["Affiliates through partnerships"]:::prov
-  v500["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v501["50(2) bad personal-use debts"]:::prov
+  v500["Prescribed ITC property"]:::prov
+  v501["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v502["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -686,13 +687,14 @@ flowchart BT
   v239 --> v496
   v492 --> v497
   v492 --> v498
-  v19 --> v500
-  v20 --> v500
-  v32 --> v500
-  v80 --> v500
-  v71 --> v500
-  v81 --> v500
-  v73 --> v500
-  v35 --> v500
+  v213 --> v500
+  v19 --> v501
+  v20 --> v501
+  v32 --> v501
+  v80 --> v501
+  v71 --> v501
+  v81 --> v501
+  v73 --> v501
+  v35 --> v501
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

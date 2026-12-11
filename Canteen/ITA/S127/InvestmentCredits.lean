@@ -20,7 +20,8 @@ in a business in Canada; **"eligible salary and wages"** those of the first 24 m
 bonuses, stock options and benefits.
 
 The investment tax credit (a) and (a.4) are these amounts; the carryover and use against tax are in `CreditCarryover`.
-Costs and wages are given. Percentages are rounded down to the cent.
+Costs and wages are given (`PrescribedInvestmentProperty` says which property is prescribed). Percentages are rounded
+down to the cent.
 -/
 
 namespace Canteen.ITA.InvestmentCredits
