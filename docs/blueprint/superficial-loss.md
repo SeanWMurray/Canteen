@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 533 statements:** 514 proven, 16 encoded, 3 not formalized.
+**Status of the 534 statements:** 515 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -533,16 +533,17 @@ graph TD
   n520["R491 · Surplus on foreign mergers and Canadian amalgamations, and cost base added when an exempt deficit is pushed down: Regulation 5905(3), (5.1), (7.5) to (7.7)"]:::proven
   n521["R492 · Foreign affiliate shares held through partnerships: Regulation 5908"]:::proven
   n522["R493 · Prescribed buildings, machinery and equipment, and energy property for the investment tax credit: Regulation 4600"]:::proven
-  n523["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n524["R87 · The student loan interest credit"]:::proven
-  n525["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n526["R35 · An individual's year, to taxable income and tax"]:::proven
-  n527["R48 · The minimum tax"]:::proven
-  n528["R11 · The principal residence exemption"]:::proven
-  n529["R2 · Cost of the substituted property"]:::proven
-  n530["N1 · Inputs decided by other provisions"]:::notFormalized
-  n531["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n532["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n523["R542 · A trust's gains that keep the capital gains deduction: 104(21.2)"]:::proven
+  n524["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n525["R87 · The student loan interest credit"]:::proven
+  n526["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n527["R35 · An individual's year, to taxable income and tax"]:::proven
+  n528["R48 · The minimum tax"]:::proven
+  n529["R11 · The principal residence exemption"]:::proven
+  n530["R2 · Cost of the substituted property"]:::proven
+  n531["N1 · Inputs decided by other provisions"]:::notFormalized
+  n532["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n533["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1483,59 +1484,61 @@ graph TD
   n514 --> n521
   n520 --> n521
   n235 --> n522
-  n44 --> n523
-  n45 --> n523
-  n57 --> n523
-  n60 --> n523
-  n77 --> n523
-  n78 --> n523
-  n80 --> n523
-  n101 --> n523
-  n102 --> n523
-  n103 --> n523
-  n44 --> n526
-  n45 --> n526
-  n53 --> n526
-  n55 --> n526
-  n56 --> n526
-  n58 --> n526
-  n73 --> n526
-  n74 --> n526
-  n75 --> n526
-  n76 --> n526
-  n81 --> n526
-  n82 --> n526
-  n83 --> n526
-  n84 --> n526
-  n85 --> n526
-  n87 --> n526
-  n88 --> n526
-  n89 --> n526
-  n90 --> n526
-  n91 --> n526
-  n92 --> n526
-  n93 --> n526
-  n94 --> n526
-  n97 --> n526
-  n100 --> n526
-  n524 --> n526
-  n525 --> n526
+  n121 --> n523
+  n53 --> n523
+  n44 --> n524
+  n45 --> n524
+  n57 --> n524
+  n60 --> n524
+  n77 --> n524
+  n78 --> n524
+  n80 --> n524
+  n101 --> n524
+  n102 --> n524
+  n103 --> n524
+  n44 --> n527
+  n45 --> n527
+  n53 --> n527
+  n55 --> n527
+  n56 --> n527
+  n58 --> n527
+  n73 --> n527
+  n74 --> n527
+  n75 --> n527
+  n76 --> n527
+  n81 --> n527
+  n82 --> n527
+  n83 --> n527
+  n84 --> n527
+  n85 --> n527
+  n87 --> n527
+  n88 --> n527
+  n89 --> n527
+  n90 --> n527
+  n91 --> n527
+  n92 --> n527
+  n93 --> n527
+  n94 --> n527
+  n97 --> n527
+  n100 --> n527
+  n525 --> n527
   n526 --> n527
-  n44 --> n528
-  n50 --> n528
-  n11 --> n529
-  n1 --> n530
-  n5 --> n530
-  n6 --> n530
-  n8 --> n530
-  n37 --> n530
-  n529 --> n530
-  n38 --> n530
-  n30 --> n531
-  n32 --> n532
-  n34 --> n532
-  n39 --> n532
-  n42 --> n532
+  n527 --> n528
+  n44 --> n529
+  n50 --> n529
+  n11 --> n530
+  n1 --> n531
+  n5 --> n531
+  n6 --> n531
+  n8 --> n531
+  n37 --> n531
+  n530 --> n531
+  n38 --> n531
+  n30 --> n532
+  n32 --> n533
+  n34 --> n533
+  n39 --> n533
+  n42 --> n533
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2075,16 +2078,17 @@ graph TD
   n520["R491"]:::proven
   n521["R492"]:::proven
   n522["R493"]:::proven
-  n523["R70"]:::proven
-  n524["R87"]:::proven
-  n525["R94"]:::proven
-  n526["R35"]:::proven
-  n527["R48"]:::proven
-  n528["R11"]:::proven
-  n529["R2"]:::proven
-  n530["N1"]:::notFormalized
-  n531["N2"]:::notFormalized
-  n532["N4"]:::notFormalized
+  n523["R542"]:::proven
+  n524["R70"]:::proven
+  n525["R87"]:::proven
+  n526["R94"]:::proven
+  n527["R35"]:::proven
+  n528["R48"]:::proven
+  n529["R11"]:::proven
+  n530["R2"]:::proven
+  n531["N1"]:::notFormalized
+  n532["N2"]:::notFormalized
+  n533["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3112,68 +3116,70 @@ graph TD
   n514 -.-> n521
   n520 -.-> n521
   n235 --> n522
-  n44 --> n523
-  n57 --> n523
-  n45 --> n523
-  n101 --> n523
-  n102 --> n523
-  n103 --> n523
-  n78 --> n523
-  n77 --> n523
-  n80 --> n523
-  n60 -.-> n523
-  n93 --> n526
-  n55 --> n526
-  n94 --> n526
-  n81 --> n526
-  n91 --> n526
-  n84 --> n526
-  n58 --> n526
-  n87 --> n526
-  n97 --> n526
-  n525 --> n526
-  n44 --> n526
-  n73 --> n526
-  n56 --> n526
-  n100 --> n526
-  n92 --> n526
-  n85 --> n526
-  n53 --> n526
-  n45 --> n526
-  n89 --> n526
-  n90 --> n526
-  n524 --> n526
-  n82 --> n526
-  n74 --> n526
-  n83 --> n526
-  n76 --> n526
-  n75 --> n526
-  n88 -.-> n526
+  n121 -.-> n523
+  n53 -.-> n523
+  n44 --> n524
+  n57 --> n524
+  n45 --> n524
+  n101 --> n524
+  n102 --> n524
+  n103 --> n524
+  n78 --> n524
+  n77 --> n524
+  n80 --> n524
+  n60 -.-> n524
+  n93 --> n527
   n55 --> n527
-  n526 --> n527
+  n94 --> n527
   n81 --> n527
   n91 --> n527
   n84 --> n527
   n58 --> n527
   n87 --> n527
+  n97 --> n527
+  n526 --> n527
+  n44 --> n527
   n73 --> n527
-  n45 --> n527
+  n56 --> n527
   n100 --> n527
-  n44 -.-> n528
-  n50 -.-> n528
-  n11 -.-> n529
-  n1 -.-> n530
-  n5 -.-> n530
-  n6 -.-> n530
-  n8 -.-> n530
-  n37 -.-> n530
-  n529 -.-> n530
-  n38 -.-> n530
-  n30 -.-> n531
-  n32 -.-> n532
-  n34 -.-> n532
-  n39 -.-> n532
-  n42 -.-> n532
+  n92 --> n527
+  n85 --> n527
+  n53 --> n527
+  n45 --> n527
+  n89 --> n527
+  n90 --> n527
+  n525 --> n527
+  n82 --> n527
+  n74 --> n527
+  n83 --> n527
+  n76 --> n527
+  n75 --> n527
+  n88 -.-> n527
+  n55 --> n528
+  n527 --> n528
+  n81 --> n528
+  n91 --> n528
+  n84 --> n528
+  n58 --> n528
+  n87 --> n528
+  n73 --> n528
+  n45 --> n528
+  n100 --> n528
+  n44 -.-> n529
+  n50 -.-> n529
+  n11 -.-> n530
+  n1 -.-> n531
+  n5 -.-> n531
+  n6 -.-> n531
+  n8 -.-> n531
+  n37 -.-> n531
+  n530 -.-> n531
+  n38 -.-> n531
+  n30 -.-> n532
+  n32 -.-> n533
+  n34 -.-> n533
+  n39 -.-> n533
+  n42 -.-> n533
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -7376,6 +7382,14 @@ For the surplus rules, each member of a partnership (including through tiers) is
 A prescribed building is a building or grain elevator on owned or leased land in Class 1, 3, 6, 20, 24 or 27, Class 8(c) to (e) or Class 10(g); prescribed machinery and equipment is other property in the listed classes and paragraphs (Class 8 other than rolling stock, Class 10(a) other than highway vehicles unless a heavy logging truck, Classes 21 to 53 as listed, Class 43.1(c) and 43.2(a), and property that would be in Class 10 but for Classes 28, 41, 41.1 and 41.2); and prescribed energy property is other property in Class 17(a.1)(i), 43.1, 43.2 or 48. Only prescribed property can be qualified property earning the Atlantic investment tax credit.
 
 **Lean:** [`Canteen.ITA.PrescribedInvestmentProperty.Placement`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L37), [`Canteen.ITA.PrescribedInvestmentProperty.Placement.inClass`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L43), [`Canteen.ITA.PrescribedInvestmentProperty.Placement.is`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L44), [`Canteen.ITA.PrescribedInvestmentProperty.Property`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L46), [`Canteen.ITA.PrescribedInvestmentProperty.Property.butForIs`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L62), [`Canteen.ITA.PrescribedInvestmentProperty.Property.prescribedBuilding`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L67), [`Canteen.ITA.PrescribedInvestmentProperty.Property.machinery`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L74), [`Canteen.ITA.PrescribedInvestmentProperty.Property.energy`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L95), [`Canteen.ITA.PrescribedInvestmentProperty.Property.prescribed`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L100), [`Canteen.ITA.PrescribedInvestmentProperty.credit`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L102), [`Canteen.ITA.PrescribedInvestmentProperty.explain`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L120), [`Canteen.ITA.PrescribedInvestmentProperty.car_not_machinery`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L108), [`Canteen.ITA.PrescribedInvestmentProperty.not_prescribed_nil`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L113), [`Canteen.ITA.PrescribedInvestmentProperty.building_excludes_energy`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L117)
+
+### R542. A trust's gains that keep the capital gains deduction: 104(21.2)
+
+**Status:** proven · **Citation:** ITA 104(21.2) · **Uses:** R91, R19
+
+Where a personal trust designates its net taxable capital gains for a beneficiary under 104(21), the beneficiary is deemed, for 110.6 (and 3, 74.3, 111 and 120.4 as they apply for it), to have disposed of qualified small business corporation shares or qualified farm or fishing property, with taxable capital gains of A x B x F / (D x E) and A x B x C / (D x E): A the lesser of the trust's net 104(21) designations and its eligible taxable capital gains, B the beneficiary's designation, D the beneficiaries' total, and C and F the trust's 3(b) amounts from each kind of property, E their sum. Proven: nothing for a trust that is not a personal or 7(2) trust, no share gain without share dispositions, and, where A is within D, never more than was designated for the beneficiary.
+
+**Lean:** [`Canteen.ITA.EligibleGains.Beneficiary`](../../Canteen/ITA/S104/EligibleGains.lean#L35), [`Canteen.ITA.EligibleGains.Facts`](../../Canteen/ITA/S104/EligibleGains.lean#L43), [`Canteen.ITA.EligibleGains.amountA`](../../Canteen/ITA/S104/EligibleGains.lean#L60), [`Canteen.ITA.EligibleGains.amountB`](../../Canteen/ITA/S104/EligibleGains.lean#L62), [`Canteen.ITA.EligibleGains.amountD`](../../Canteen/ITA/S104/EligibleGains.lean#L64), [`Canteen.ITA.EligibleGains.amountE`](../../Canteen/ITA/S104/EligibleGains.lean#L66), [`Canteen.ITA.EligibleGains.portion`](../../Canteen/ITA/S104/EligibleGains.lean#L69), [`Canteen.ITA.EligibleGains.farmGain`](../../Canteen/ITA/S104/EligibleGains.lean#L73), [`Canteen.ITA.EligibleGains.sharesGain`](../../Canteen/ITA/S104/EligibleGains.lean#L76), [`Canteen.ITA.EligibleGains.designatedEligible`](../../Canteen/ITA/S104/EligibleGains.lean#L79), [`Canteen.ITA.EligibleGains.explain`](../../Canteen/ITA/S104/EligibleGains.lean#L82), [`Canteen.ITA.EligibleGains.not_personal`](../../Canteen/ITA/S104/EligibleGains.lean#L98), [`Canteen.ITA.EligibleGains.no_shares`](../../Canteen/ITA/S104/EligibleGains.lean#L102), [`Canteen.ITA.EligibleGains.shares_le`](../../Canteen/ITA/S104/EligibleGains.lean#L106)
 
 ### R70. A corporation's year, to taxable income and tax
 

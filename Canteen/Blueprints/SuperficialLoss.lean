@@ -492,6 +492,7 @@ import Canteen.ITA.Reg5900.SurplusReorganizations
 import Canteen.ITA.Reg5900.SurplusMergers
 import Canteen.ITA.Reg5900.AffiliatesThroughPartnerships
 import Canteen.ITA.S127.PrescribedInvestmentProperty
+import Canteen.ITA.S104.EligibleGains
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -7250,6 +7251,21 @@ def blueprint : Blueprint where
             ``PrescribedInvestmentProperty.not_prescribed_nil,
             ``PrescribedInvestmentProperty.building_excludes_energy],
           uses := ["R206"] },
+        { id := "R542", kind := .law, title := "A trust's gains that keep the capital gains deduction: 104(21.2)", citation := "ITA 104(21.2)"
+          statement := "Where a personal trust designates its net taxable capital gains for a beneficiary under 104(21), the " ++
+            "beneficiary is deemed, for 110.6 (and 3, 74.3, 111 and 120.4 as they apply for it), to have disposed of " ++
+            "qualified small business corporation shares or qualified farm or fishing property, with taxable capital " ++
+            "gains of A x B x F / (D x E) and A x B x C / (D x E): A the lesser of the trust's net 104(21) " ++
+            "designations and its eligible taxable capital gains, B the beneficiary's designation, D the " ++
+            "beneficiaries' total, and C and F the trust's 3(b) amounts from each kind of property, E their sum. " ++
+            "Proven: nothing for a trust that is not a personal or 7(2) trust, no share gain without share " ++
+            "dispositions, and, where A is within D, never more than was designated for the beneficiary."
+          lean := [``EligibleGains.Beneficiary, ``EligibleGains.Facts, ``EligibleGains.amountA,
+            ``EligibleGains.amountB, ``EligibleGains.amountD, ``EligibleGains.amountE,
+            ``EligibleGains.portion, ``EligibleGains.farmGain, ``EligibleGains.sharesGain,
+            ``EligibleGains.designatedEligible, ``EligibleGains.explain, ``EligibleGains.not_personal,
+            ``EligibleGains.no_shares, ``EligibleGains.shares_le],
+          uses := ["R91", "R19"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
