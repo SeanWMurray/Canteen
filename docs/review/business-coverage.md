@@ -6,8 +6,8 @@ files and module headers, with ranges expanded, and compared them against the Ac
 read. A second pass read every module header's list of what it leaves out, because a subsection can be cited while some
 of its paragraphs are not encoded. A third pass looked for sections with no subsections that no module header sets out,
 since a passing mention ("section 68 does not apply") had hidden them from the first. The gaps the three passes found
-are encoded in R449 to R481, and the stale "not encoded" notes were corrected. What follows is what the passes left out,
-and why.
+are encoded in R449 to R482, a fourth pass (below) added R483 to R493, and the stale "not encoded" notes were
+corrected. What follows is what the passes left out, and why.
 
 ## Obsolete or transitional
 
@@ -20,6 +20,7 @@ and why.
 | 47.1(26.1) to (28) | Indexed security investment plans ended before 1986 |
 | 83(5) to (7), 84.2 | Tax-deferred preferred series and paid-up capital from before 1977 |
 | 87(2.3) | The 2001 Desjardins credit union amalgamation |
+| Regulations 4601, 4602 | Equipment for "qualified transportation equipment" (repealed in 1996) and areas for "certified property" (acquired before 1995 or grandfathered from February 22, 1994); saved with `PrescribedInvestmentProperty` |
 | 125.3 | Part I.3 credits for years ending before 1992 |
 | 134.1, 134.2, 212(9) | Non-resident-owned investment corporations (abolished) |
 | 140(2), 138(11.2), 142.6(4) to (10) | Life insurers' property bought before 1969; insurer and financial institution transitions of 1988 and 1994 |
@@ -65,7 +66,7 @@ and why.
 
 ## Left out by module headers, now encoded
 
-The second pass found these named in the "not encoded" lists of existing modules. R463 to R465 and R470 to R481
+The second pass found these named in the "not encoded" lists of existing modules. R463 to R465 and R470 to R482
 encode them, and the module headers now point to them:
 
 - 7(1)(b) to (e): employee stock option dispositions, transfers to non-arm's length persons and options held at death
@@ -109,11 +110,15 @@ encode them, and the module headers now point to them:
   trusts, added to `PrepaidExpenses`.
 - 40(3.5)(c)(iii): a foreign affiliate's suspended loss on a share of a corporation liquidated into a Canadian
   taxpayer, added to `SuspendedLoss`.
+- 190.11(b), (c), 190.13(b) to (d), 190.14(1)(b), (c), 190.15(5), (6) and Regulations 8600 and 8605: Part VI capital
+  tax on life insurers and authorized foreign banks, with the foreign insurance subsidiary amounts
+  (`InsurerAndForeignBankCapital`, R482).
 
 A later read of the same lists found more notes that had gone stale as other modules were added (the business limit
 allocation, the GRIP remnants, thin capitalization, the stop-loss rules, change of use, partnership allocations,
-non-resident surplus stripping, lenders' reserves, Part VI.1 transfers, prepaid research and the back-to-back funder
-and licensor definitions); they now point to the modules that encode them.
+non-resident surplus stripping, lenders' reserves, Part VI.1 transfers, prepaid research, the back-to-back funder
+and licensor definitions, a corporation's emigration and the fixed-place franchise election); they now point to the
+modules that encode them.
 
 ## Sections without subsections, now encoded
 
@@ -127,3 +132,42 @@ The third pass found these business sections set out in no module header. R466 t
 
 The other sections that pass turned up are repealed, are the 1987 bank reserve transition (26), or are personal,
 registered plan, charity or administrative provisions.
+
+## Regulations and paragraphs, now encoded
+
+The first three passes worked by subsection, so a subsection with many paragraphs (95(2) has more than forty) counted as
+covered once any of it was cited, and the regulations that business provisions defer to ("prescribed") were checked only
+where a module cited them. A fourth pass read the 95(2) paragraphs one by one and the foreign affiliate regulations in
+Part LIX. R483 to R493 encode what it found:
+
+- 95(1) "participating percentage" and Regulation 5904: the share of FAPI each share carries, by distribution
+  entitlement where there is more than one class (`ParticipatingPercentage`, R483).
+- Regulations 5906, 5907(11) to (11.2) and 5910: where an affiliate carries on its active business, designated treaty
+  countries and treaty residence, and deemed foreign oil and gas taxes (`AffiliateBusinessLocation`, R484). 95(2)(w)
+  says the same as 5906(1).
+- Regulation 5905(1), (5.2) to (5.7) and (10) to (14): the surplus entitlement percentage, opening surplus on share
+  trades, the tax-free surplus balance and the reduction on an acquisition of control (`SurplusEntitlement`, R485).
+- 95(2)(n) to (t), (v), (y) and (z): qualifying members and shareholders, designated corporations and partnerships,
+  related-group extensions and partnership FAPI (`QualifyingParticipants`, R486).
+- 95(2)(g), (g.01) and (g.03): currency gains within an affiliate group, their hedges and partnership debts
+  (`IntraGroupCurrency`, R487).
+- 95(2)(j.1) to (l): debt trading income, and regulated foreign businesses deemed carried on in Canada
+  (`AffiliateRegulatedBusiness`, R488).
+- Regulation 5902(1), (2)(b), (5) and (6): the surplus a 93(1) elected dividend comes from and the accounts it reduces
+  (`ElectedDividend`, R489).
+- Regulation 5905(5) and (7) to (7.4): surplus on transfers of affiliate shares within a Canadian group, designated
+  liquidations, and exempt deficits pushed down on internal transfers (`SurplusReorganizations`, R490).
+- Regulation 5905(3), (5.1) and (7.5) to (7.7): surplus on foreign mergers and Canadian amalgamations, and the cost base
+  added when an exempt deficit is pushed down (`SurplusMergers`, R491).
+- Regulation 5908: affiliate shares held through partnerships, the 93(1.2) election and the cost base of an affiliate's
+  partnership interest (`AffiliatesThroughPartnerships`, R492).
+- Regulation 4600: the prescribed buildings, machinery and equipment, and energy property that can be qualified
+  property for the investment tax credit (`PrescribedInvestmentProperty`, R493).
+
+The same pass found these trivial: 95(2)(g.1) (FAPI reads section 80 with FAPI in place of income), (g.2) (who files
+an affiliate's 86.1 election), (j) (a partnership interest's cost base as prescribed), (x) (losses computed like income)
+and 88(2)(c) (12(1)(t) read more widely on a Canadian winding-up).
+
+## Still open
+
+Nothing the fourth pass found remains open.
