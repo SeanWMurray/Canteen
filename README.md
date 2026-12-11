@@ -581,6 +581,7 @@ Canteen/
     SaleThroughHoldco.lean   a sale through Holdco: capital dividends, and a dividend caught by 55(2)
     PostMortemPipeline.lean  the gain at death taxed once, through a pipeline under 84.1
     EstateFreeze.lean        a freeze for minor children: 86, and corporate attribution
+    FamilyTrustFreeze.lean   the demo: a freeze to a family trust, through to a sale ten years on
     DonatingShares.lean      donating shares in kind or selling first, with federal tax for the year
     InvestmentIncomeIntegration.lean   interest earned personally or through Holdco: integration, federally
     EligibleDesignation.lean   how much to designate eligible: the pool, and Part III.1 tax

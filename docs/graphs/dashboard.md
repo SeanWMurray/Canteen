@@ -9,12 +9,12 @@ An overview of the project, drawn from the Lean.
 Every statement in every blueprint, by the status Lean computes for it.
 
 ```mermaid
-pie showData title All 774 statements in the memos and blueprints, by status
-    "encoded" : 62
-    "proven" : 655
+pie showData title All 808 statements in the memos and blueprints, by status
+    "encoded" : 71
+    "proven" : 674
     "not formalized" : 3
-    "fact" : 44
-    "judgment call" : 10
+    "fact" : 49
+    "judgment call" : 11
 ```
 
 ## Judgment calls by risk
@@ -39,8 +39,9 @@ quadrantChart
     J-SBC in crystallization: [0.19, 0.89]
     J-55 in sale through Holdco: [0.23, 0.89]
     J-SBC in estate freeze: [0.15, 0.93]
-    J-INC in debt swap: [0.19, 0.93]
-    J-ID in debt swap what-if: [0.23, 0.93]
+    J-SBC in family trust freeze: [0.19, 0.93]
+    J-INC in debt swap: [0.23, 0.93]
+    J-ID in debt swap what-if: [0.15, 0.97]
     J-PURPOSE in debt example: [0.58, 0.50]
     J-ARM in debt example: [0.50, 0.15]
     J-B in Rule X: [0.54, 0.15]

@@ -11,6 +11,7 @@ Concrete fact patterns, with each step of the analysis proven as a theorem.
 - `SaleThroughHoldco.lean`: a capital dividend and a pre-sale dividend caught by 55(2), then a capital dividend out of Holdco
 - `PostMortemPipeline.lean`: the gain taxed at death, and the estate's sale to its own corporation, with no dividend under 84.1
 - `EstateFreeze.lean`: a freeze under 86 in favour of minor children, and corporate attribution under 74.4(2)
+- `FamilyTrustFreeze.lean`: John Smith freezes Opco under 86 in favour of a family trust that resubscribes for common shares (74.4(2), 75(2), 104(4)), and ten years on the trust's gain flows out under 104(21) and (21.2) to three beneficiaries' capital gains exemptions, with federal and minimum tax compared against no freeze; the product demo
 - `DonatingShares.lean`: donating shares in kind or selling them first, with federal tax computed for the year
 - `InvestmentIncomeIntegration.lean`: interest earned personally or through a holding company, federal tax on each route
 - `EligibleDesignation.lean`: how much of a dividend to designate eligible, against the general rate income pool and Part III.1 tax

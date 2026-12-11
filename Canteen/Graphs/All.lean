@@ -490,6 +490,7 @@ import Canteen.Transactions.SisterCompanyRepurchase
 import Canteen.Transactions.Crystallization
 import Canteen.Transactions.SaleThroughHoldco
 import Canteen.Transactions.EstateFreeze
+import Canteen.Transactions.FamilyTrustFreeze
 
 /-!
 # Every graph page, and what is on it
@@ -1089,6 +1090,7 @@ def allJudgmentCalls : List (String × JudgmentCall) :=
   (Transactions.Crystallization.calls.map ("crystallization", ·)) ++
   (Transactions.SaleThroughHoldco.calls.map ("sale through Holdco", ·)) ++
   (Transactions.EstateFreeze.calls.map ("estate freeze", ·)) ++
+  (Transactions.FamilyTrustFreeze.calls.map ("family trust freeze", ·)) ++
   (Transactions.DebtSwap.calls.map ("debt swap", ·)) ++ (Transactions.DebtSwap.lossCalls.map ("debt swap what-if", ·)) ++
   (debtCalls.map ("debt example", ·)) ++ (ruleXCalls.map ("Rule X", ·))
 

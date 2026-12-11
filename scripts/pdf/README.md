@@ -9,6 +9,11 @@ memo, `axioms.txt` (the output of `#print axioms` for the theorems it quotes):
     python3 scripts/pdf/build_onepager.py DIR    # DIR/onepager3.html
     node scripts/pdf/render.js DIR/memo.html docs/pdf/crystallization-memo.pdf
 
+The demo deck `docs/pdf/family-trust-freeze-demo.pdf` is built from `docs/blueprint/family-trust-freeze.md`:
+
+    python3 scripts/pdf/build_freeze_deck.py DIR     # DIR/freeze-deck.html
+    node scripts/pdf/render.js DIR/freeze-deck.html docs/pdf/family-trust-freeze-demo.pdf
+
 Rendering uses Playwright's Chromium. The one-pager is written for tax professionals; its reasoning map is a
 simplified, hand-laid-out version of the crystallization memo's dependency graph, and its counts were taken
 from the repository when it was built.

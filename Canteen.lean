@@ -548,6 +548,7 @@ import Canteen.Transactions.Crystallization
 import Canteen.Transactions.SaleThroughHoldco
 import Canteen.Transactions.PostMortemPipeline
 import Canteen.Transactions.EstateFreeze
+import Canteen.Transactions.FamilyTrustFreeze
 import Canteen.Transactions.DonatingShares
 import Canteen.Transactions.InvestmentIncomeIntegration
 import Canteen.Transactions.EligibleDesignation
@@ -569,6 +570,7 @@ import Canteen.Blueprints.Crystallization
 import Canteen.Blueprints.SaleThroughHoldco
 import Canteen.Blueprints.PostMortemPipeline
 import Canteen.Blueprints.EstateFreeze
+import Canteen.Blueprints.FamilyTrustFreeze
 import Canteen.Blueprints.DonatingShares
 import Canteen.Blueprints.InvestmentIncomeIntegration
 import Canteen.Blueprints.EligibleDesignation

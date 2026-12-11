@@ -8,6 +8,7 @@ import Canteen.Blueprints.Crystallization
 import Canteen.Blueprints.SaleThroughHoldco
 import Canteen.Blueprints.PostMortemPipeline
 import Canteen.Blueprints.EstateFreeze
+import Canteen.Blueprints.FamilyTrustFreeze
 import Canteen.Blueprints.DonatingShares
 import Canteen.Blueprints.InvestmentIncomeIntegration
 import Canteen.Blueprints.EligibleDesignation
@@ -37,6 +38,7 @@ def all : List (String × Blueprint.Blueprint) :=
    ("sale-through-holdco", SaleThroughHoldco.memo),
    ("post-mortem-pipeline", PostMortemPipeline.memo),
    ("estate-freeze", EstateFreeze.memo),
+   ("family-trust-freeze", FamilyTrustFreeze.memo),
    ("donating-shares", DonatingShares.memo),
    ("investment-income-integration", InvestmentIncomeIntegration.memo),
    ("eligible-designation", EligibleDesignation.memo),
