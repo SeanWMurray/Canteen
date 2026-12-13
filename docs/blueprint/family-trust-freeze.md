@@ -50,25 +50,29 @@ graph TD
   n33["W5 · If John died instead"]:::proven
   n6 --> n8
   n7 --> n8
+  n10 --> n12
   n10 --> n16
   n12 --> n16
   n0 --> n16
   n12 --> n17
   n0 --> n17
+  n12 --> n18
   n13 --> n18
   n15 --> n18
   n1 --> n18
   n11 --> n19
   n13 --> n19
-  n14 --> n19
   n2 --> n19
   n11 --> n20
   n3 --> n20
+  n12 --> n21
+  n13 --> n21
   n14 --> n21
   n15 --> n21
   n6 --> n21
   n21 --> n22
   n4 --> n22
+  n21 --> n23
   n22 --> n23
   n5 --> n23
   n23 --> n24
@@ -77,6 +81,7 @@ graph TD
   n8 --> n24
   n23 --> n25
   n7 --> n25
+  n10 --> n26
   n14 --> n26
   n15 --> n26
   n6 --> n26
@@ -98,15 +103,19 @@ graph TD
   n27 --> n28
   n12 --> n29
   n0 --> n29
+  n12 --> n30
   n13 --> n30
   n15 --> n30
   n1 --> n30
   n11 --> n31
+  n12 --> n31
   n13 --> n31
   n14 --> n31
   n2 --> n31
   n23 --> n32
   n7 --> n32
+  n10 --> n33
+  n14 --> n33
   n16 --> n33
   n9 --> n33
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
@@ -161,72 +170,332 @@ graph TD
   n33["W5"]:::proven
   n7 --> n8
   n6 --> n8
+  n10 --> n12
   n12 --> n16
   n0 --> n16
   n10 -.-> n16
   n12 --> n17
   n0 --> n17
+  n12 --> n18
   n15 --> n18
   n1 --> n18
-  n13 --> n18
+  n13 -.-> n18
   n2 --> n19
-  n14 --> n19
-  n11 --> n19
   n13 --> n19
+  n11 -.-> n19
   n3 --> n20
   n11 --> n20
-  n15 --> n21
   n14 --> n21
+  n13 --> n21
+  n15 --> n21
   n6 --> n21
-  n4 --> n22
+  n12 --> n21
+  n21 --> n22
   n14 --> n22
-  n21 -.-> n22
+  n13 --> n22
+  n15 --> n22
+  n4 --> n22
+  n6 --> n22
+  n12 --> n22
+  n22 --> n23
+  n21 --> n23
   n14 --> n23
+  n13 --> n23
+  n15 --> n23
   n5 --> n23
-  n22 -.-> n23
+  n4 --> n23
+  n6 --> n23
+  n12 --> n23
   n8 --> n24
   n14 --> n24
+  n13 --> n24
+  n23 --> n24
   n5 --> n24
   n7 --> n24
   n6 --> n24
-  n23 -.-> n24
+  n4 --> n24
+  n12 --> n24
   n7 --> n25
   n23 -.-> n25
   n8 --> n26
-  n7 --> n26
+  n10 --> n26
   n14 --> n26
+  n7 --> n26
   n6 --> n26
   n15 -.-> n26
-  n14 --> n27
   n8 --> n27
+  n12 --> n27
+  n16 --> n27
+  n0 --> n27
   n7 --> n27
   n6 --> n27
-  n16 -.-> n27
+  n14 -.-> n27
   n15 -.-> n27
-  n14 --> n28
-  n5 --> n28
   n8 --> n28
+  n12 --> n28
+  n10 --> n28
+  n14 --> n28
+  n13 --> n28
+  n5 --> n28
+  n0 --> n28
+  n24 --> n28
+  n7 --> n28
+  n26 --> n28
+  n27 --> n28
+  n6 --> n28
+  n4 --> n28
   n16 -.-> n28
   n17 -.-> n28
   n18 -.-> n28
   n19 -.-> n28
-  n24 -.-> n28
   n25 -.-> n28
-  n26 -.-> n28
-  n27 -.-> n28
   n12 --> n29
   n0 --> n29
+  n12 --> n30
   n1 --> n30
-  n13 --> n30
   n15 --> n30
-  n2 --> n31
+  n13 -.-> n30
   n14 --> n31
-  n11 --> n31
+  n2 --> n31
   n13 --> n31
+  n12 --> n31
+  n11 -.-> n31
   n7 --> n32
   n23 -.-> n32
+  n12 --> n33
+  n16 --> n33
+  n10 --> n33
+  n14 --> n33
   n9 --> n33
-  n16 -.-> n33
+  n0 --> n33
+  classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
+  classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
+  classDef fact fill:#eeeeee,stroke:#616161,color:#212121
+  classDef judgment fill:#ffe0b2,stroke:#ef6c00,color:#e65100
+  classDef notFormalized fill:#ffffff,stroke:#c62828,color:#b71c1c,stroke-dasharray:5 5
+```
+
+## The argument, step by step
+
+Each step's statements, with what they use: solid where the Lean proof itself uses it, dotted where only the memo's reasoning does. Only the nearest inputs are drawn: an input that another input already rests on is left out.
+
+### Step 1: the trust is settled
+
+Settling the trust (F2) starts its 21-year clock under 104(4): the first deemed disposition is June 29, 2047 (A5).
+
+```mermaid
+graph LR
+  n3["<b>L4</b> · The 21-year rule<br/>ITA 104(4)"]:::encoded
+  n11["<b>F2</b> · Step 1: the trust"]:::fact
+  n20["<b>A5</b> · The trust's 21-year date<br/>ITA 104(4)"]:::proven
+  n3 --> n20
+  n11 --> n20
+  classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
+  classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
+  classDef fact fill:#eeeeee,stroke:#616161,color:#212121
+  classDef judgment fill:#ffe0b2,stroke:#ef6c00,color:#e65100
+  classDef notFormalized fill:#ffffff,stroke:#c62828,color:#b71c1c,stroke-dasharray:5 5
+```
+
+### Step 2: the section 86 exchange
+
+John's $100 cost and $5,000,000 value (F1) go into the exchange (F3); 86(1) carries the cost over to the preferred shares (A1) and 86(2) finds no benefit (A2).
+
+```mermaid
+graph LR
+  n0["<b>L1</b> · Share exchanges<br/>ITA 86(1), (2), (2.1)"]:::encoded
+  n12["<b>F3</b> · Step 2: the exchange"]:::fact
+  n16["<b>A1</b> · No gain on the exchange<br/>ITA 86(1), (2.1)"]:::proven
+  n17["<b>A2</b> · No benefit<br/>ITA 86(2)"]:::proven
+  n12 --> n16
+  n0 --> n16
+  n12 --> n17
+  n0 --> n17
+  classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
+  classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
+  classDef fact fill:#eeeeee,stroke:#616161,color:#212121
+  classDef judgment fill:#ffe0b2,stroke:#ef6c00,color:#e65100
+  classDef notFormalized fill:#ffffff,stroke:#c62828,color:#b71c1c,stroke-dasharray:5 5
+```
+
+### Step 3: the trust subscribes for new common shares
+
+The trust (F2) subscribes with borrowed money (F4) after the exchange (F3): no corporate attribution while Opco is a small business corporation (A3), and no reversionary trust (A4).
+
+```mermaid
+graph LR
+  n1["<b>L2</b> · Corporate attribution<br/>ITA 74.4(2)"]:::encoded
+  n2["<b>L3</b> · Reversionary trusts<br/>ITA 75(2)"]:::encoded
+  n11["<b>F2</b> · Step 1: the trust"]:::fact
+  n12["<b>F3</b> · Step 2: the exchange"]:::fact
+  n13["<b>F4</b> · Step 3: the subscription"]:::fact
+  n15["<b>J-SBC</b> · Opco is a small business corporation"]:::judgment
+  n18["<b>A3</b> · No corporate attribution<br/>ITA 74.4(2)(c)"]:::proven
+  n19["<b>A4</b> · No reversionary trust<br/>ITA 75(2)"]:::proven
+  n12 --> n18
+  n15 --> n18
+  n1 --> n18
+  n13 -.-> n18
+  n2 --> n19
+  n13 --> n19
+  n11 -.-> n19
+  classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
+  classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
+  classDef fact fill:#eeeeee,stroke:#616161,color:#212121
+  classDef judgment fill:#ffe0b2,stroke:#ef6c00,color:#e65100
+  classDef notFormalized fill:#ffffff,stroke:#c62828,color:#b71c1c,stroke-dasharray:5 5
+```
+
+### Ten years on: the trust's gain flows out
+
+The buyer's price (F5) less the frozen value (F3) and the subscription (F4) is the trust's gain (S1); paid out (S2), it keeps the exemption in each beneficiary's hands (S3), leaving only minimum tax (S4) and no split income (S5).
+
+```mermaid
+graph LR
+  n4["<b>L5</b> · Trust income paid out<br/>ITA 104(6)(b), (13), (21)"]:::encoded
+  n5["<b>L6</b> · Gains that keep the exemption<br/>ITA 104(21.2)"]:::proven
+  n6["<b>L7</b> · The capital gains exemption<br/>ITA 110.6(1), (2.1)"]:::encoded
+  n7["<b>L8</b> · Tax on split income<br/>ITA 120.4"]:::encoded
+  n8["<b>L9</b> · Federal tax and the minimum tax<br/>ITA 117(2), 118(1), 127.5 to 127.531"]:::encoded
+  n12["<b>F3</b> · Step 2: the exchange"]:::fact
+  n13["<b>F4</b> · Step 3: the subscription"]:::fact
+  n14["<b>F5</b> · Ten years on: the sale"]:::fact
+  n15["<b>J-SBC</b> · Opco is a small business corporation"]:::judgment
+  n21["<b>S1</b> · The trust's gain<br/>ITA 110.6(1)"]:::proven
+  n22["<b>S2</b> · Paid out, the trust owes nothing<br/>ITA 104(6)(b), (13), (21)"]:::proven
+  n23["<b>S3</b> · Each keeps the exemption<br/>ITA 104(21.2)"]:::proven
+  n24["<b>S4</b> · Each beneficiary: $37,614.72<br/>ITA 110.6(2.1); 127.5"]:::proven
+  n25["<b>S5</b> · No tax on split income<br/>ITA 120.4(1) #quot;excluded amount#quot;"]:::proven
+  n14 --> n21
+  n13 --> n21
+  n15 --> n21
+  n6 --> n21
+  n12 --> n21
+  n21 --> n22
+  n4 --> n22
+  n22 --> n23
+  n5 --> n23
+  n8 --> n24
+  n23 --> n24
+  n7 --> n25
+  n23 -.-> n25
+  classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
+  classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
+  classDef fact fill:#eeeeee,stroke:#616161,color:#212121
+  classDef judgment fill:#ffe0b2,stroke:#ef6c00,color:#e65100
+  classDef notFormalized fill:#ffffff,stroke:#c62828,color:#b71c1c,stroke-dasharray:5 5
+```
+
+### Ten years on: John's tax, with and without the freeze
+
+Without the freeze John sells the common shares at his $100 cost (F1, S6). With it, he sells the preferred shares at their frozen value with the $100 cost the exchange gave them: the proof of S7 uses A1.
+
+```mermaid
+graph LR
+  n8["<b>L9</b> · Federal tax and the minimum tax<br/>ITA 117(2), 118(1), 127.5 to 127.531"]:::encoded
+  n10["<b>F1</b> · Before"]:::fact
+  n14["<b>F5</b> · Ten years on: the sale"]:::fact
+  n15["<b>J-SBC</b> · Opco is a small business corporation"]:::judgment
+  n16["<b>A1</b> · No gain on the exchange<br/>ITA 86(1), (2.1)"]:::proven
+  n26["<b>S6</b> · John, with no freeze: $1,562,283.77<br/>ITA 110.6(2.1); 127.5"]:::proven
+  n27["<b>S7</b> · John, frozen: $803,783.77<br/>ITA 110.6(2.1); 127.5"]:::proven
+  n8 --> n26
+  n10 --> n26
+  n14 --> n26
+  n15 -.-> n26
+  n8 --> n27
+  n16 --> n27
+  n14 -.-> n27
+  n15 -.-> n27
+  classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
+  classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
+  classDef fact fill:#eeeeee,stroke:#616161,color:#212121
+  classDef judgment fill:#ffe0b2,stroke:#ef6c00,color:#e65100
+  classDef notFormalized fill:#ffffff,stroke:#c62828,color:#b71c1c,stroke-dasharray:5 5
+```
+
+### The saving
+
+K is proved from the three tax computations (S4, S6, S7); the freeze's other steps (A2 to A4, S5) are why nothing else is payable.
+
+```mermaid
+graph LR
+  n17["<b>A2</b> · No benefit<br/>ITA 86(2)"]:::proven
+  n18["<b>A3</b> · No corporate attribution<br/>ITA 74.4(2)(c)"]:::proven
+  n19["<b>A4</b> · No reversionary trust<br/>ITA 75(2)"]:::proven
+  n24["<b>S4</b> · Each beneficiary: $37,614.72<br/>ITA 110.6(2.1); 127.5"]:::proven
+  n25["<b>S5</b> · No tax on split income<br/>ITA 120.4(1) #quot;excluded amount#quot;"]:::proven
+  n26["<b>S6</b> · John, with no freeze: $1,562,283.77<br/>ITA 110.6(2.1); 127.5"]:::proven
+  n27["<b>S7</b> · John, frozen: $803,783.77<br/>ITA 110.6(2.1); 127.5"]:::proven
+  n28["<b>K</b> · $645,655.84 saved"]:::proven
+  n24 --> n28
+  n26 --> n28
+  n27 --> n28
+  n17 -.-> n28
+  n18 -.-> n28
+  n19 -.-> n28
+  n25 -.-> n28
+  classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
+  classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
+  classDef fact fill:#eeeeee,stroke:#616161,color:#212121
+  classDef judgment fill:#ffe0b2,stroke:#ef6c00,color:#e65100
+  classDef notFormalized fill:#ffffff,stroke:#c62828,color:#b71c1c,stroke-dasharray:5 5
+```
+
+### What could go wrong: the exchange and the attribution rules
+
+Each what-if changes one fact and re-runs the same rules.
+
+```mermaid
+graph LR
+  n0["<b>L1</b> · Share exchanges<br/>ITA 86(1), (2), (2.1)"]:::encoded
+  n1["<b>L2</b> · Corporate attribution<br/>ITA 74.4(2)"]:::encoded
+  n12["<b>F3</b> · Step 2: the exchange"]:::fact
+  n13["<b>F4</b> · Step 3: the subscription"]:::fact
+  n15["<b>J-SBC</b> · Opco is a small business corporation"]:::judgment
+  n29["<b>W1</b> · No price adjustment clause<br/>ITA 86(2)"]:::proven
+  n30["<b>W2</b> · Opco is not a small business corporation<br/>ITA 74.4(2)"]:::proven
+  n12 --> n29
+  n0 --> n29
+  n12 --> n30
+  n1 --> n30
+  n15 --> n30
+  n13 -.-> n30
+  classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
+  classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
+  classDef fact fill:#eeeeee,stroke:#616161,color:#212121
+  classDef judgment fill:#ffe0b2,stroke:#ef6c00,color:#e65100
+  classDef notFormalized fill:#ffffff,stroke:#c62828,color:#b71c1c,stroke-dasharray:5 5
+```
+
+### What could go wrong: the trust, split income and death
+
+Each what-if changes one fact and re-runs the same rules.
+
+```mermaid
+graph LR
+  n2["<b>L3</b> · Reversionary trusts<br/>ITA 75(2)"]:::encoded
+  n7["<b>L8</b> · Tax on split income<br/>ITA 120.4"]:::encoded
+  n9["<b>L10</b> · Death<br/>ITA 70(5)"]:::encoded
+  n11["<b>F2</b> · Step 1: the trust"]:::fact
+  n12["<b>F3</b> · Step 2: the exchange"]:::fact
+  n13["<b>F4</b> · Step 3: the subscription"]:::fact
+  n14["<b>F5</b> · Ten years on: the sale"]:::fact
+  n16["<b>A1</b> · No gain on the exchange<br/>ITA 86(1), (2.1)"]:::proven
+  n23["<b>S3</b> · Each keeps the exemption<br/>ITA 104(21.2)"]:::proven
+  n31["<b>W3</b> · John funds the trust<br/>ITA 75(2)"]:::proven
+  n32["<b>W4</b> · A sale to family while Liam is a minor<br/>ITA 120.4(4)"]:::proven
+  n33["<b>W5</b> · If John died instead<br/>ITA 70(5)"]:::proven
+  n14 --> n31
+  n2 --> n31
+  n13 --> n31
+  n12 --> n31
+  n11 -.-> n31
+  n7 --> n32
+  n23 -.-> n32
+  n16 --> n33
+  n14 --> n33
+  n9 --> n33
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -423,21 +692,25 @@ At death, capital property is deemed sold at its value.
 
 John owns all 100 common shares of Opco, a manufacturing CCPC: cost and paid-up capital $100, worth $5,000,000.
 
+**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.johnCost`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L62), [`Canteen.Transactions.FamilyTrustFreeze.opcoValue`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L64)
+
 ### F2. Step 1: the trust
 
 **Status:** fact
 
 June 29, 2026: John's mother settles the Smith Family Trust for Mary, Emma and Liam. John is not a beneficiary; the trustees decide by majority.
 
-**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.trustKind`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L89), [`Canteen.Transactions.FamilyTrustFreeze.reversion`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L78)
+**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.trustKind`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L105)
 
 ### F3. Step 2: the exchange
 
-**Status:** fact
+**Status:** fact · **Uses:** F1
 
 June 30: John exchanges his common shares for 5,000,000 voting preferred shares redeemable at $1, with a price adjustment clause; $100 of stated capital.
 
-**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.prefs`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L59), [`Canteen.Transactions.FamilyTrustFreeze.exchange`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L62)
+**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.prefs`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L74), [`Canteen.Transactions.FamilyTrustFreeze.exchange`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L78)
+
+**Rests on:** facts F1.
 
 ### F4. Step 3: the subscription
 
@@ -445,7 +718,7 @@ June 30: John exchanges his common shares for 5,000,000 voting preferred shares 
 
 June 30: the trust borrows $100 from a bank and subscribes for 100 new common shares.
 
-**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.reversion`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L78), [`Canteen.Transactions.FamilyTrustFreeze.attribution`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L72)
+**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.subscription`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L66), [`Canteen.Transactions.FamilyTrustFreeze.reversion`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L94)
 
 ### F5. Ten years on: the sale
 
@@ -453,7 +726,7 @@ June 30: the trust borrows $100 from a bank and subscribes for 100 new common sh
 
 A buyer pays $8,700,000: $5,000,000 to John, $3,700,000 to the trust, which pays its gain out to Mary, Emma and Liam equally. Compared with John selling everything himself.
 
-**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.johnPrefSale`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L95), [`Canteen.Transactions.FamilyTrustFreeze.trustSale`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L97), [`Canteen.Transactions.FamilyTrustFreeze.johnCommonSale`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L93), [`Canteen.Transactions.FamilyTrustFreeze.trustYear`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L111)
+**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.salePrice`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L69)
 
 ## Judgment call
 
@@ -473,7 +746,7 @@ All or substantially all of Opco's assets' value is in its active business in Ca
 
 The preferred shares take over John's $100 cost and $100 of paid-up capital.
 
-**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.freeze_no_gain`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L155)
+**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.freeze_no_gain`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L181)
 
 **Rests on:** facts F1, F3.
 
@@ -483,29 +756,29 @@ The preferred shares take over John's $100 cost and $100 of paid-up capital.
 
 With the price adjustment clause, the preferred shares are worth what the common shares were.
 
-**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.no_benefit`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L160)
+**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.no_benefit`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L186)
 
-**Rests on:** facts F3.
+**Rests on:** facts F3, F1.
 
 ### A3. No corporate attribution
 
-**Status:** proven · **Citation:** ITA 74.4(2)(c) · **Uses:** F4, J-SBC, L2
+**Status:** proven · **Citation:** ITA 74.4(2)(c) · **Uses:** F3, F4, J-SBC, L2
 
 Opco is a small business corporation, so 74.4(2) deems nothing each year.
 
-**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.no_attribution`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L169), [`Canteen.Transactions.FamilyTrustFreeze.relies_on_sbc`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L246)
+**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.no_attribution`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L195), [`Canteen.Transactions.FamilyTrustFreeze.relies_on_sbc`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L282)
 
-**Rests on:** judgment calls J-SBC; facts F4.
+**Rests on:** judgment calls J-SBC; facts F3, F1, F4.
 
 ### A4. No reversionary trust
 
-**Status:** proven · **Citation:** ITA 75(2) · **Uses:** F2, F4, F5, L3
+**Status:** proven · **Citation:** ITA 75(2) · **Uses:** F2, F4, L3
 
 The trust's shares were bought with borrowed money; John cannot get them back or decide alone.
 
-**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.no_reversion`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L175)
+**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.no_reversion`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L201)
 
-**Rests on:** facts F2, F4, F5.
+**Rests on:** facts F2, F4.
 
 ### A5. The trust's 21-year date
 
@@ -513,7 +786,7 @@ The trust's shares were bought with borrowed money; John cannot get them back or
 
 June 29, 2047: the trust must distribute or sell before then.
 
-**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.twenty_one_years`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L185)
+**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.twenty_one_years`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L212)
 
 **Rests on:** facts F2.
 
@@ -521,13 +794,13 @@ June 29, 2047: the trust must distribute or sell before then.
 
 ### S1. The trust's gain
 
-**Status:** proven · **Citation:** ITA 110.6(1) · **Uses:** F5, J-SBC, L7
+**Status:** proven · **Citation:** ITA 110.6(1) · **Uses:** F3, F4, F5, J-SBC, L7
 
 $3,699,900, a $1,849,950 taxable gain, on qualified small business corporation shares.
 
-**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.trust_gain`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L191)
+**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.trust_gain`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L218)
 
-**Rests on:** judgment calls J-SBC; facts F5.
+**Rests on:** judgment calls J-SBC; facts F3, F1, F4, F5.
 
 ### S2. Paid out, the trust owes nothing
 
@@ -535,19 +808,19 @@ $3,699,900, a $1,849,950 taxable gain, on qualified small business corporation s
 
 $616,650 to each beneficiary; kept, it would cost the trust $610,483.50.
 
-**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.trust_pays_nothing`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L196)
+**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.trust_pays_nothing`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L223)
 
-**Rests on:** judgment calls J-SBC; facts F5.
+**Rests on:** judgment calls J-SBC; facts F3, F1, F4, F5.
 
 ### S3. Each keeps the exemption
 
-**Status:** proven · **Citation:** ITA 104(21.2) · **Uses:** S2, L6
+**Status:** proven · **Citation:** ITA 104(21.2) · **Uses:** S1, S2, L6
 
 Each beneficiary's $616,650 is a gain on qualified small business corporation shares.
 
-**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.eligible_each`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L202)
+**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.eligible_each`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L230)
 
-**Rests on:** judgment calls J-SBC; facts F5.
+**Rests on:** judgment calls J-SBC; facts F3, F1, F4, F5.
 
 ### S4. Each beneficiary: $37,614.72
 
@@ -555,9 +828,9 @@ Each beneficiary's $616,650 is a gain on qualified small business corporation sh
 
 The exemption covers the gain, so no regular tax; the minimum tax is $37,614.72, recoverable later.
 
-**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.beneficiary_tax`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L206)
+**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.beneficiary_tax`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L235)
 
-**Rests on:** judgment calls J-SBC; facts F5.
+**Rests on:** judgment calls J-SBC; facts F3, F1, F4, F5.
 
 ### S5. No tax on split income
 
@@ -565,19 +838,19 @@ The exemption covers the gain, so no regular tax; the minimum tax is $37,614.72,
 
 A gain on exempt shares sold at arm's length is an excluded amount.
 
-**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.no_tosi`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L212)
+**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.no_tosi`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L242)
 
-**Rests on:** judgment calls J-SBC; facts F5.
+**Rests on:** judgment calls J-SBC; facts F3, F1, F4, F5.
 
 ### S6. John, with no freeze: $1,562,283.77
 
-**Status:** proven · **Citation:** ITA 110.6(2.1); 127.5 · **Uses:** F5, J-SBC, L7, L8, L9
+**Status:** proven · **Citation:** ITA 110.6(2.1); 127.5 · **Uses:** F1, F5, J-SBC, L7, L8, L9
 
 An $8,699,900 gain, one exemption, and the minimum tax governs.
 
-**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.john_alone`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L219)
+**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.john_alone`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L249)
 
-**Rests on:** judgment calls J-SBC; facts F5.
+**Rests on:** judgment calls J-SBC; facts F1, F5.
 
 ### S7. John, frozen: $803,783.77
 
@@ -585,7 +858,7 @@ An $8,699,900 gain, one exemption, and the minimum tax governs.
 
 His gain is capped at $4,999,900.
 
-**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.john_frozen`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L225)
+**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.john_frozen`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L255)
 
 **Rests on:** judgment calls J-SBC; facts F1, F3, F5.
 
@@ -597,7 +870,7 @@ His gain is capped at $4,999,900.
 
 The freeze costs nothing now or each year, and on the sale the family's federal tax falls from $1,562,283.77 to $916,627.93.
 
-**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.family_saving`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L230), [`Canteen.Transactions.FamilyTrustFreeze.regular_saving`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L235)
+**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.family_saving`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L262), [`Canteen.Transactions.FamilyTrustFreeze.regular_saving`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L268)
 
 **Rests on:** judgment calls J-SBC; facts F1, F3, F4, F2, F5.
 
@@ -609,29 +882,29 @@ The freeze costs nothing now or each year, and on the sale the family's federal 
 
 If the preferred shares were worth only $4,500,000, John would have a $499,900 gain now and preferred shares costing nil.
 
-**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.benefit_without_clause`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L163)
+**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.benefit_without_clause`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L189)
 
-**Rests on:** facts F3.
+**Rests on:** facts F3, F1.
 
 ### W2. Opco is not a small business corporation
 
-**Status:** proven · **Citation:** ITA 74.4(2) · **Uses:** F4, J-SBC, L2
+**Status:** proven · **Citation:** ITA 74.4(2) · **Uses:** F3, F4, J-SBC, L2
 
 John would be deemed to receive $150,000 of interest every year.
 
-**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.attribution_if_not_sbc`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L172)
+**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.attribution_if_not_sbc`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L198)
 
-**Rests on:** judgment calls J-SBC; facts F4.
+**Rests on:** judgment calls J-SBC; facts F3, F1, F4.
 
 ### W3. John funds the trust
 
-**Status:** proven · **Citation:** ITA 75(2) · **Uses:** F2, F4, F5, L3
+**Status:** proven · **Citation:** ITA 75(2) · **Uses:** F2, F3, F4, F5, L3
 
 Had John given the $100 and been sole trustee, the whole $1,849,950 taxable gain would be his.
 
-**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.reversion_if_john_funded`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L180)
+**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.reversion_if_john_funded`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L207)
 
-**Rests on:** facts F2, F4, F5.
+**Rests on:** facts F2, F3, F1, F4, F5.
 
 ### W4. A sale to family while Liam is a minor
 
@@ -639,19 +912,19 @@ Had John given the $100 and been sole trustee, the whole $1,849,950 taxable gain
 
 His whole $616,650 would be split income, taxed at the top rate.
 
-**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.tosi_if_minor_related`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L215)
+**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.tosi_if_minor_related`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L245)
 
-**Rests on:** judgment calls J-SBC; facts F5.
+**Rests on:** judgment calls J-SBC; facts F3, F1, F4, F5.
 
 ### W5. If John died instead
 
-**Status:** proven · **Citation:** ITA 70(5) · **Uses:** A1, L10
+**Status:** proven · **Citation:** ITA 70(5) · **Uses:** F1, F5, A1, L10
 
 His deemed gain would be $4,999,900 rather than $8,699,900: the growth is the trust's.
 
-**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.death_capped`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L241)
+**Lean:** [`Canteen.Transactions.FamilyTrustFreeze.death_capped`](../../Canteen/Transactions/FamilyTrustFreeze.lean#L275)
 
-**Rests on:** facts F1, F3.
+**Rests on:** facts F1, F5, F3.
 
 ## Appendix: the argument as Lean renders it
 

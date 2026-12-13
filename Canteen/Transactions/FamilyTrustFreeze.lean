@@ -54,14 +54,30 @@ def calls : List JudgmentCall :=
 def position : List Judgment := [(calls.head!).assume true]
 def notSbc : List Judgment := [(calls.head!).assume false]
 
+/-! ## The facts, as numbers
+
+Everything later is computed from these: the sale ten years on takes John's cost from the section 86
+exchange, not from a number typed in again. -/
+
+/-- Before: the cost (and paid-up capital) of John's common shares, and what Opco is worth. -/
+def johnCost : Cents := 10000
+def opcoValue : Cents := 500000000
+
+/-- Step 3: what the trust pays for its 100 common shares. -/
+def subscription : Cents := 10000
+
+/-- Ten years on: what the buyer pays for all of Opco. -/
+def salePrice : Cents := 870000000
+
 /-! ## Step 2: the section 86 exchange -/
 
+/-- With the price adjustment clause, the preferred shares are worth what the common shares were. -/
 def prefs : TransferToCorporation.ShareClass :=
-  { name := "5,000,000 Class A preferred shares", fairMarketValue := 500000000, paidUpCapitalIncrease := 10000 }
+  { name := "5,000,000 Class A preferred shares", fairMarketValue := opcoValue, paidUpCapitalIncrease := johnCost }
 
 def exchange : ShareExchange.Facts :=
-  { description := "John's 100 common shares of Opco", adjustedCostBase := 10000, paidUpCapital := 10000,
-    fairMarketValue := 500000000, newShares := [prefs] }
+  { description := "John's 100 common shares of Opco", adjustedCostBase := johnCost, paidUpCapital := johnCost,
+    fairMarketValue := opcoValue, newShares := [prefs] }
 
 /-- What if there were no price adjustment clause and the preferred shares were really worth $4,500,000? -/
 def weakPrefs : TransferToCorporation.ShareClass := { prefs with fairMarketValue := 450000000 }
@@ -71,7 +87,7 @@ def weakExchange : ShareExchange.Facts := { exchange with newShares := [weakPref
 
 def attribution (branch : List Judgment) : CorporateAttribution.Facts :=
   { taxationYear := 2026, mainPurpose := .fact true, smallBusinessCorporation := Answer.ofBranch "J-SBC" branch,
-    outstanding := 500000000, prescribedRate := 300 }
+    outstanding := exchange.fairMarketValue, prescribedRate := 300 }
 
 /-! ## Step 3: the trust's subscription, 75(2) -/
 
@@ -90,12 +106,19 @@ def trustKind : TwentyOneYear.Kind := .ordinary ⟨2026, 6, 29⟩
 
 /-! ## Ten years on: the sale -/
 
+/-- No freeze: John sells all the common shares, at his original cost. -/
 def johnCommonSale : CapitalGains.Disposition :=
-  { description := "100 common shares of Opco", proceeds := 870000000, adjustedCostBase := 10000 }
+  { description := "100 common shares of Opco", proceeds := salePrice, adjustedCostBase := johnCost }
+
+/-- The freeze: the preferred shares are bought at their fixed value, and their cost is what 86(1)(b) gave them. -/
 def johnPrefSale : CapitalGains.Disposition :=
-  { description := "5,000,000 Class A preferred shares of Opco", proceeds := 500000000, adjustedCostBase := 10000 }
+  { description := "5,000,000 Class A preferred shares of Opco", proceeds := prefs.fairMarketValue,
+    adjustedCostBase := ShareExchange.newCost exchange prefs }
+
+/-- The trust's common shares take the rest of the price; their cost is the subscription. -/
 def trustSale : CapitalGains.Disposition :=
-  { description := "the trust's 100 common shares of Opco", proceeds := 370000000, adjustedCostBase := 10000 }
+  { description := "the trust's 100 common shares of Opco", proceeds := salePrice - prefs.fairMarketValue,
+    adjustedCostBase := subscription }
 
 /-- The trust's common shares at the sale: qualified small business corporation shares. Shares issued from
 treasury start their 24 months at issue (110.6(14)(f)); the trust held them for ten years. -/
@@ -116,11 +139,14 @@ def trustYear : TrustIncome.Facts :=
 /-- The same trust keeping its gain. -/
 def trustKeeps : TrustIncome.Facts := { trustYear with beneficiaries := [] }
 
+/-- What the trust designates under 104(21) for each beneficiary: what 104(21) allows it. -/
+def designations : List Cents := TrustIncome.gainsTo trustYear
+
 def eligible : EligibleGains.Facts :=
-  { beneficiaries := beneficiaryNames.map fun n => { name := n, designated := trustGain / 3 },
+  { beneficiaries := (beneficiaryNames.zip designations).map fun (n, g) => { name := n, designated := g },
     eligibleTaxableCapitalGains := trustGain, smallBusinessShares := trustGain }
 
-def emmaB : EligibleGains.Beneficiary := { name := "Emma", designated := trustGain / 3 }
+def emmaB : EligibleGains.Beneficiary := { name := "Emma", designated := designations.getD 1 0 }
 
 /-- A beneficiary's year: the 104(21.2)(b) deemed disposition of qualified small business corporation shares,
 with a taxable capital gain equal to the designated amount. -/
@@ -128,8 +154,8 @@ def deemedShares (taxableGain : Cents) : CapitalGains.Disposition :=
   { description := "qualified small business corporation shares (104(21.2)(b))", proceeds := 2 * taxableGain, adjustedCostBase := 0 }
 
 def beneficiaryYear : IndividualYear.Facts :=
-  let d := deemedShares (EligibleGains.sharesGain eligible emmaB)
-  { taxationYear := 2026, capital := ⟨[d], 0, {}⟩, claimsPersonal := true, deduction110_6 := some { qualifying := [d] } }
+  { taxationYear := 2026, capital := ⟨[deemedShares (EligibleGains.sharesGain eligible emmaB)], 0, {}⟩, claimsPersonal := true,
+    deduction110_6 := some { qualifying := [deemedShares (EligibleGains.sharesGain eligible emmaB)] } }
 
 def sellerYear (d : CapitalGains.Disposition) : IndividualYear.Facts :=
   { taxationYear := 2026, capital := ⟨[d], 0, {}⟩, claimsPersonal := true, deduction110_6 := some { qualifying := [d] } }
@@ -146,9 +172,9 @@ def tosi (name : String) (age : Nat) (src : SplitIncome.Source) : SplitIncome.Fa
 
 /-! ## If John died instead -/
 
-def atDeath (description : String) (value : Cents) : Death.Query :=
+def atDeath (description : String) (value cost : Cents) : Death.Query :=
   { residentBeforeDeath := true,
-    property := { description := description, fairMarketValue := value, adjustedCostBase := 10000, recipient := .other "the children" } }
+    property := { description := description, fairMarketValue := value, adjustedCostBase := cost, recipient := .other "the children" } }
 
 /-! ## Analysis: the freeze itself -/
 
@@ -174,8 +200,9 @@ theorem attribution_if_not_sbc : CorporateAttribution.deemedInterest (attributio
 
 /-- 75(2) does not apply: the trust bought its shares with borrowed money, John cannot get them back, and he
 cannot decide alone who gets them. -/
-theorem no_reversion : ReversionaryTrust.applies (reversion (2 * trustGain)) = false ∧
-    ReversionaryTrust.toContributor (reversion (2 * trustGain)) (2 * trustGain) = 0 := by decide
+theorem no_reversion (gains : CapitalGains.HalfCents) (x : Nat) :
+    ReversionaryTrust.applies (reversion gains) = false ∧ ReversionaryTrust.toContributor (reversion gains) x = 0 :=
+  ⟨rfl, rfl⟩
 
 /-- Had John given the trust its $100 and acted as sole trustee, 75(2) would send the trust's whole
 $1,849,950 taxable gain back to him. -/
@@ -197,17 +224,20 @@ theorem trust_gain : trustGain = 184995000 ∧ CapitalGainsDeduction.qualifiedSh
 kept the gain it would owe $610,483.50 at the top rate. -/
 theorem trust_pays_nothing :
     TrustIncome.gainsTo trustYear = [61665000, 61665000, 61665000] ∧ TrustIncome.tax trustYear = 0 ∧
-    TrustIncome.tax trustKeeps = 61048350 := by decide
+    TrustIncome.tax trustKeeps = 61048350 := by
+  unfold trustKeeps trustYear; rw [trust_gain.1]; decide
 
 /-- 104(21.2): each beneficiary's $616,650 is a taxable capital gain from qualified small business corporation
 shares, for 110.6. -/
-theorem eligible_each : EligibleGains.sharesGain eligible emmaB = 61665000 := by decide
+theorem eligible_each : EligibleGains.sharesGain eligible emmaB = 61665000 := by
+  unfold eligible emmaB designations; rw [trust_pays_nothing.1, trust_gain.1]; decide
 
 /-- Each beneficiary's capital gains deduction covers the whole gain: no regular tax. But the minimum tax counts
 the gain in full and only 7/5 of the deduction: $37,614.72 each, recoverable over the next seven years. -/
 theorem beneficiary_tax :
     IndividualYear.capitalGainsDeduction beneficiaryYear = 123330000 ∧ IndividualYear.taxableIncome beneficiaryYear = 0 ∧
-    IndividualYear.federalTax beneficiaryYear = 0 ∧ MinimumTax.taxPayable beneficiaryYear = 3761472 := by decide
+    IndividualYear.federalTax beneficiaryYear = 0 ∧ MinimumTax.taxPayable beneficiaryYear = 3761472 := by
+  unfold beneficiaryYear; rw [eligible_each]; decide
 
 /-- 120.4: no tax on split income for Liam, now 25; the gain is from shares eligible for 110.6, sold at arm's length. -/
 theorem no_tosi : SplitIncome.splitIncome (tosi "Liam" 25 (.otherIncluded 61665000)) = 0 := by decide
@@ -222,26 +252,32 @@ theorem john_alone :
     IndividualYear.taxableIncome johnAlone = 2 * 371245000 ∧ IndividualYear.federalTax johnAlone = 119700849 ∧
     MinimumTax.taxPayable johnAlone = 156228377 := by decide
 
-/-- The freeze: John's gain is capped at $4,999,900; tax **$803,783.77**. -/
+/-- The freeze: John sells his preferred shares at their frozen $5,000,000, with the $100 cost the exchange gave
+them (A1), so his gain is capped at $4,999,900; tax **$803,783.77**. -/
 theorem john_frozen :
     IndividualYear.taxableIncome johnFrozen = 2 * 186245000 ∧ IndividualYear.federalTax johnFrozen = 58650849 ∧
-    MinimumTax.taxPayable johnFrozen = 80378377 := by decide
+    MinimumTax.taxPayable johnFrozen = 80378377 := by
+  unfold johnFrozen johnPrefSale; rw [freeze_no_gain.2.2.1]; decide
 
 /-- **The family saves $645,655.84 of federal tax**: $1,562,283.77 against $803,783.77 plus three times $37,614.72. -/
 theorem family_saving :
     MinimumTax.taxPayable johnAlone - (MinimumTax.taxPayable johnFrozen + 3 * MinimumTax.taxPayable beneficiaryYear) =
-      64565584 := by decide
+      64565584 := by
+  rw [john_alone.2.2, john_frozen.2.2, beneficiary_tax.2.2.2]
 
 /-- Even ignoring the minimum tax (much of which comes back in later years, 120.2), regular tax falls by $610,500:
 33% of the $1,850,000 of taxable income that moves out of John's hands and under the beneficiaries' exemptions. -/
 theorem regular_saving :
     IndividualYear.federalTax johnAlone - (IndividualYear.federalTax johnFrozen + 3 * IndividualYear.federalTax beneficiaryYear) =
-      61050000 := by decide
+      61050000 := by
+  rw [john_alone.2.1, john_frozen.2.1, beneficiary_tax.2.2.1]
 
 /-- 70(5): had John died instead, his deemed gain would be $4,999,900 instead of $8,699,900. -/
 theorem death_capped :
-    (Death.disposition (atDeath "the common shares" 870000000)).gain = 869990000 ∧
-    (Death.disposition (atDeath "the preferred shares" 500000000)).gain = 499990000 := by decide
+    (Death.disposition (atDeath "the common shares" salePrice johnCost)).gain = 869990000 ∧
+    (Death.disposition (atDeath "the preferred shares" prefs.fairMarketValue (ShareExchange.newCost exchange prefs))).gain =
+      499990000 := by
+  rw [freeze_no_gain.2.2.1]; decide
 
 /-- The whole analysis rests on one judgment call. -/
 theorem relies_on_sbc :

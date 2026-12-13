@@ -13,6 +13,7 @@ md = open(sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, 'docs/bluepri
 # citation and the what-ifs left out. Every node it shows must be a node of the memo.
 GRAPH = """flowchart LR
   subgraph facts [The facts]
+    F1["<b>F1</b> · before: cost $100<br/>worth $5,000,000"]:::fact
     F2["<b>F2</b> · trust settled<br/>June 29, 2026"]:::fact
     F3["<b>F3</b> · section 86 exchange<br/>commons → $5M preferred"]:::fact
     F4["<b>F4</b> · trust subscribes<br/>$100, borrowed"]:::fact
@@ -36,13 +37,18 @@ GRAPH = """flowchart LR
     S7["<b>S7</b> · John, frozen<br/>$803,783.77"]:::step
   end
   K["<b>K</b> · $645,655.84<br/>saved"]:::concl
+  F1 --> F3
+  F1 --> S6
   F3 --> A1
   F3 --> A2
+  F3 --> A3
   F4 --> A3
   J --> A3
   F2 --> A4
   F4 --> A4
   F2 --> A5
+  F3 --> S1
+  F4 --> S1
   F5 --> S1
   J --> S1
   S1 --> S2
@@ -72,6 +78,27 @@ GRAPH = """flowchart LR
 for nid in re.findall(r'<b>([A-Z][A-Z0-9-]*)</b>', GRAPH):
     assert f'"{nid}"' in md or f'["{nid}' in md or f'**{nid}' in md, nid
 graph = GRAPH
+
+# The step-by-step graphs, as the memo renders them from the Lean proofs.
+_steps = md.split('## The argument, step by step', 1)[1]
+STEPS = [st for st in re.findall(r'### (.+?)\n\n(.+?)\n\n```mermaid\n(graph LR\n.*?)```', _steps, re.S)
+         if not st[0].startswith('What could go wrong')][:6]
+assert len(STEPS) == 6, len(STEPS)
+
+def layout(src):
+    """Left to right for a chain; top down when many inputs feed a shallow graph (it fits a wide slide better)."""
+    edges = re.findall(r'^  (n\d+) -\.?-> (n\d+)$', src, re.M)
+    nodes = set(re.findall(r'^  (n\d+)\[', src, re.M))
+    depth = {}
+    def d(n):
+        if n not in depth:
+            depth[n] = 0
+            depth[n] = max([d(u) + 1 for u, v in edges if v == n], default=0)
+        return depth[n]
+    longest = max((d(n) for n in nodes), default=0)
+    targets = {v for _, v in edges}
+    wide = longest <= 1 and len(targets) == 1 and len(nodes) >= 6
+    return src.replace('graph LR', 'graph TB', 1) if wide else src
 
 T1, T2, GRID = '#191919', '#5f5f5f', '#e3e3e3'
 BLUE, GREEN, ORANGE, GREY = '#257de0', '#2e7d32', '#e8590c', '#8a8a8a'
@@ -339,8 +366,21 @@ slide('What could go wrong · each one computed', f'''
     <p>His deemed gain is <b>$4,999,900</b>, not $8,699,900. The growth is already the trust's.</p>{proof('death_capped')}</div>
 </div>''')
 
-# 11. The graph
-slide('The graph of what happened · every step traced', f'''
+# 11-15. The graph, step by step
+LEGEND = ('''<div class="legend2"><span><i style="background:#c8e6c9;border-color:#2e7d32"></i>Proven in Lean</span>
+<span><i style="background:#bbdefb;border-color:#1565c0"></i>Statute, encoded</span>
+<span><i style="background:#eeeeee;border-color:#616161"></i>Fact</span>
+<span><i style="background:#ffe0b2;border-color:#ef6c00"></i>Judgment call</span>
+<span>━ the Lean proof uses it</span><span>┅ the memo's reasoning uses it</span></div>''')
+for i, (t, cap, src) in enumerate(STEPS, 1):
+    slide(f'The graph, step by step · {i} of {len(STEPS)}', f'''
+<div class="steph">{html.escape(t)}</div>
+<div class="stepc">{html.escape(cap)}</div>
+<div class="gwrap step fit">{mer(layout(src), 'mer dep')}</div>
+{LEGEND}''')
+
+# 16. The whole graph
+slide('The whole graph · every step traced', f'''
 <div class="gwrap fit">{mer(graph, 'mer dep')}</div>
 <div class="legend2"><span><i style="background:#d9f2dc;border-color:#2e7d32"></i>Proven in Lean, with its citation</span>
 <span><i style="background:#f0f0f0;border-color:#8a8a8a"></i>Fact</span>
@@ -439,7 +479,7 @@ table.wide {{ margin-top:10pt; font-size:11pt }}
 .legend i, .legend2 i {{ display:inline-block; width:11px; height:11px; border-radius:2px; margin-right:5px; vertical-align:-1px; border:1.5px solid transparent }}
 .legend2 .t {{ margin-left:auto }}
 .bar {{ display:flex; align-items:center; margin:8pt 0 }}
-.bl {{ width:1.5in; font-size:12pt; font-weight:600 }}
+.bl {{ flex:0 0 1.75in; font-size:12pt; font-weight:600; white-space:nowrap }}
 .bt {{ display:flex; gap:2px }}
 .seg {{ height:34px; border-radius:0 }}
 .seg:last-child {{ border-radius:0 4px 4px 0 }}
@@ -451,6 +491,9 @@ table.wide {{ margin-top:10pt; font-size:11pt }}
 .grid5 {{ display:grid; grid-template-columns:repeat(3, 1fr); gap:.2in }}
 .grid5 .card {{ margin:0 }}
 .gwrap {{ height:5.3in; width:100% }}
+.gwrap.step {{ height:4.35in }}
+.steph {{ font-size:15pt; font-weight:600; color:#257de0; margin:-6pt 0 3pt }}
+.stepc {{ font-size:11.5pt; color:#3a3a3a; margin-bottom:6pt; max-width:11.5in; line-height:1.4 }}
 .gwrap svg {{ max-height:5.25in; max-width:11.9in }}
 pre.code {{ background:#1e1e1e; color:#e6e6e6; border-radius:8px; padding:12pt 14pt; font-size:10.5pt; line-height:1.45;
   font-family:Menlo, Consolas, monospace; margin:0 }}
@@ -474,6 +517,11 @@ mermaid.initialize({{ startOnLoad:false, theme:'base', flowchart:{{ htmlLabels:t
 mermaid.run({{ querySelector:'.mermaid' }}).then(() => {{
   document.querySelectorAll('.fit svg').forEach(svg => {{ svg.style.maxWidth = 'none'; svg.setAttribute('width', '100%');
     svg.setAttribute('height', '100%'); svg.setAttribute('preserveAspectRatio', 'xMidYMid meet'); }});
+  // A small graph is not blown up past 1.5 times its drawn size.
+  document.querySelectorAll('.step svg').forEach(svg => {{ const vb = svg.viewBox.baseVal;
+    svg.setAttribute('width', Math.min(svg.parentElement.clientWidth, vb.width * 1.5));
+    svg.setAttribute('height', Math.min(svg.parentElement.parentElement.clientHeight, vb.height * 1.5));
+    svg.style.display = 'block'; svg.style.margin = '0 auto'; }});
   window.__ready = true; }});
 </script></body></html>'''
 open(os.path.join(DIR, 'freeze-deck.html'), 'w').write(doc)

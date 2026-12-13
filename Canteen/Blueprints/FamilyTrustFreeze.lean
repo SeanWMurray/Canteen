@@ -112,22 +112,23 @@ def memo : Blueprint where
     { heading := "Facts"
       nodes := [
         { id := "F1", kind := .fact, title := "Before"
-          statement := "John owns all 100 common shares of Opco, a manufacturing CCPC: cost and paid-up capital $100, worth $5,000,000." },
+          statement := "John owns all 100 common shares of Opco, a manufacturing CCPC: cost and paid-up capital $100, worth $5,000,000."
+          lean := [``johnCost, ``opcoValue] },
         { id := "F2", kind := .fact, title := "Step 1: the trust"
           statement := "June 29, 2026: John's mother settles the Smith Family Trust for Mary, Emma and Liam. John is not a " ++
             "beneficiary; the trustees decide by majority."
-          lean := [``trustKind, ``reversion] },
+          lean := [``trustKind] },
         { id := "F3", kind := .fact, title := "Step 2: the exchange"
           statement := "June 30: John exchanges his common shares for 5,000,000 voting preferred shares redeemable at $1, with " ++
             "a price adjustment clause; $100 of stated capital."
-          lean := [``prefs, ``exchange] },
+          lean := [``prefs, ``exchange], uses := ["F1"] },
         { id := "F4", kind := .fact, title := "Step 3: the subscription"
           statement := "June 30: the trust borrows $100 from a bank and subscribes for 100 new common shares."
-          lean := [``reversion, ``attribution] },
+          lean := [``subscription, ``reversion] },
         { id := "F5", kind := .fact, title := "Ten years on: the sale"
           statement := "A buyer pays $8,700,000: $5,000,000 to John, $3,700,000 to the trust, which pays its gain out to " ++
             "Mary, Emma and Liam equally. Compared with John selling everything himself."
-          lean := [``johnPrefSale, ``trustSale, ``johnCommonSale, ``trustYear] } ] },
+          lean := [``salePrice] } ] },
     { heading := "Judgment call"
       nodes := [
         { id := "J-SBC", kind := .judgment, title := "Opco is a small business corporation"
@@ -143,10 +144,10 @@ def memo : Blueprint where
           lean := [``no_benefit], uses := ["F3", "L1"] },
         { id := "A3", kind := .step, title := "No corporate attribution", citation := "ITA 74.4(2)(c)"
           statement := "Opco is a small business corporation, so 74.4(2) deems nothing each year."
-          lean := [``no_attribution, ``relies_on_sbc], uses := ["F4", "J-SBC", "L2"] },
+          lean := [``no_attribution, ``relies_on_sbc], uses := ["F3", "F4", "J-SBC", "L2"] },
         { id := "A4", kind := .step, title := "No reversionary trust", citation := "ITA 75(2)"
           statement := "The trust's shares were bought with borrowed money; John cannot get them back or decide alone."
-          lean := [``no_reversion], uses := ["F2", "F4", "F5", "L3"] },
+          lean := [``no_reversion], uses := ["F2", "F4", "L3"] },
         { id := "A5", kind := .step, title := "The trust's 21-year date", citation := "ITA 104(4)"
           statement := "June 29, 2047: the trust must distribute or sell before then."
           lean := [``twenty_one_years], uses := ["F2", "L4"] } ] },
@@ -154,13 +155,13 @@ def memo : Blueprint where
       nodes := [
         { id := "S1", kind := .step, title := "The trust's gain", citation := "ITA 110.6(1)"
           statement := "$3,699,900, a $1,849,950 taxable gain, on qualified small business corporation shares."
-          lean := [``trust_gain], uses := ["F5", "J-SBC", "L7"] },
+          lean := [``trust_gain], uses := ["F3", "F4", "F5", "J-SBC", "L7"] },
         { id := "S2", kind := .step, title := "Paid out, the trust owes nothing", citation := "ITA 104(6)(b), (13), (21)"
           statement := "$616,650 to each beneficiary; kept, it would cost the trust $610,483.50."
           lean := [``trust_pays_nothing], uses := ["S1", "L5"] },
         { id := "S3", kind := .step, title := "Each keeps the exemption", citation := "ITA 104(21.2)"
           statement := "Each beneficiary's $616,650 is a gain on qualified small business corporation shares."
-          lean := [``eligible_each], uses := ["S2", "L6"] },
+          lean := [``eligible_each], uses := ["S1", "S2", "L6"] },
         { id := "S4", kind := .step, title := "Each beneficiary: $37,614.72", citation := "ITA 110.6(2.1); 127.5"
           statement := "The exemption covers the gain, so no regular tax; the minimum tax is $37,614.72, recoverable later."
           lean := [``beneficiary_tax], uses := ["S3", "L7", "L8", "L9"] },
@@ -169,7 +170,7 @@ def memo : Blueprint where
           lean := [``no_tosi], uses := ["S3", "L8"] },
         { id := "S6", kind := .step, title := "John, with no freeze: $1,562,283.77", citation := "ITA 110.6(2.1); 127.5"
           statement := "An $8,699,900 gain, one exemption, and the minimum tax governs."
-          lean := [``john_alone], uses := ["F5", "J-SBC", "L7", "L8", "L9"] },
+          lean := [``john_alone], uses := ["F1", "F5", "J-SBC", "L7", "L8", "L9"] },
         { id := "S7", kind := .step, title := "John, frozen: $803,783.77", citation := "ITA 110.6(2.1); 127.5"
           statement := "His gain is capped at $4,999,900."
           lean := [``john_frozen], uses := ["A1", "F5", "J-SBC", "L7", "L8", "L9"] } ] },
@@ -187,16 +188,47 @@ def memo : Blueprint where
           lean := [``benefit_without_clause], uses := ["F3", "L1"] },
         { id := "W2", kind := .step, title := "Opco is not a small business corporation", citation := "ITA 74.4(2)"
           statement := "John would be deemed to receive $150,000 of interest every year."
-          lean := [``attribution_if_not_sbc], uses := ["F4", "J-SBC", "L2"] },
+          lean := [``attribution_if_not_sbc], uses := ["F3", "F4", "J-SBC", "L2"] },
         { id := "W3", kind := .step, title := "John funds the trust", citation := "ITA 75(2)"
           statement := "Had John given the $100 and been sole trustee, the whole $1,849,950 taxable gain would be his."
-          lean := [``reversion_if_john_funded], uses := ["F2", "F4", "F5", "L3"] },
+          lean := [``reversion_if_john_funded], uses := ["F2", "F3", "F4", "F5", "L3"] },
         { id := "W4", kind := .step, title := "A sale to family while Liam is a minor", citation := "ITA 120.4(4)"
           statement := "His whole $616,650 would be split income, taxed at the top rate."
           lean := [``tosi_if_minor_related], uses := ["S3", "L8"] },
         { id := "W5", kind := .step, title := "If John died instead", citation := "ITA 70(5)"
           statement := "His deemed gain would be $4,999,900 rather than $8,699,900: the growth is the trust's."
-          lean := [``death_capped], uses := ["A1", "L10"] } ] } ]
+          lean := [``death_capped], uses := ["F1", "F5", "A1", "L10"] } ] } ]
+  steps := [
+    ("Step 1: the trust is settled",
+      "Settling the trust (F2) starts its 21-year clock under 104(4): the first deemed disposition is June 29, 2047 (A5).",
+      ["A5"]),
+    ("Step 2: the section 86 exchange",
+      "John's $100 cost and $5,000,000 value (F1) go into the exchange (F3); 86(1) carries the cost over to the " ++
+      "preferred shares (A1) and 86(2) finds no benefit (A2).",
+      ["A1", "A2"]),
+    ("Step 3: the trust subscribes for new common shares",
+      "The trust (F2) subscribes with borrowed money (F4) after the exchange (F3): no corporate attribution while Opco " ++
+      "is a small business corporation (A3), and no reversionary trust (A4).",
+      ["A3", "A4"]),
+    ("Ten years on: the trust's gain flows out",
+      "The buyer's price (F5) less the frozen value (F3) and the subscription (F4) is the trust's gain (S1); paid out " ++
+      "(S2), it keeps the exemption in each beneficiary's hands (S3), leaving only minimum tax (S4) and no split " ++
+      "income (S5).",
+      ["S1", "S2", "S3", "S4", "S5"]),
+    ("Ten years on: John's tax, with and without the freeze",
+      "Without the freeze John sells the common shares at his $100 cost (F1, S6). With it, he sells the preferred " ++
+      "shares at their frozen value with the $100 cost the exchange gave them: the proof of S7 uses A1.",
+      ["S6", "S7"]),
+    ("The saving",
+      "K is proved from the three tax computations (S4, S6, S7); the freeze's other steps (A2 to A4, S5) are why " ++
+      "nothing else is payable.",
+      ["K"]),
+    ("What could go wrong: the exchange and the attribution rules",
+      "Each what-if changes one fact and re-runs the same rules.",
+      ["W1", "W2"]),
+    ("What could go wrong: the trust, split income and death",
+      "Each what-if changes one fact and re-runs the same rules.",
+      ["W3", "W4", "W5"])]
   diagrams := [
     ("Before the freeze", before),
     ("After the freeze", after),

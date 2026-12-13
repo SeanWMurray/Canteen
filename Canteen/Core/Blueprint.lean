@@ -74,6 +74,9 @@ structure Blueprint where
   appendix : List (String × String) := []
   /-- Further diagrams (title, Mermaid source), shown after the dependency graph. -/
   diagrams : List (String × String) := []
+  /-- The argument broken into steps (title, caption, node ids): each is drawn as its own graph of those
+  statements and what they use, solid where the Lean proofs use it. -/
+  steps : List (String × String × List String) := []
   deriving Inhabited
 
 /-! ## Structure (pure, checkable with `#guard`) -/
@@ -316,6 +319,36 @@ def render (bp : Blueprint) (root : String := "../../") : CoreM String := do
   out := out ++ "  classDef judgment fill:#ffe0b2,stroke:#ef6c00,color:#e65100\n"
   out := out ++ "  classDef notFormalized fill:#ffffff,stroke:#c62828,color:#b71c1c,stroke-dasharray:5 5\n"
   out := out ++ "```\n\n"
+  -- Step by step
+  unless bp.steps.isEmpty do
+    out := out ++ "## The argument, step by step\n\n" ++
+      "Each step's statements, with what they use: solid where the Lean proof itself uses it, dotted where " ++
+      "only the memo's reasoning does. Only the nearest inputs are drawn: an input that another input already " ++
+      "rests on is left out.\n\n"
+    for (t, caption, ids) in bp.steps do
+      let viaLean (id : String) : List String := ((edges.find? (·.1 == id)).map (·.2)).getD []
+      let usesOf (id : String) : List String := ((bp.nodes.find? (·.id == id)).map (·.uses)).getD []
+      -- The nearest inputs: drop one that another input already rests on.
+      let nearest (id : String) : List String :=
+        let all := mergeIds (viaLean id) (usesOf id)
+        all.filter fun u => !(all.any fun v => v != u && (bp.restsOn v).contains u)
+      let inputs := ids.foldl (fun acc id => mergeIds acc (nearest id)) []
+      let shown := bp.nodes.filter fun n => ids.contains n.id || inputs.contains n.id
+      out := out ++ s!"### {t}\n\n{caption}\n\n```mermaid\ngraph LR\n"
+      for n in shown do
+        let cite := if n.citation.isEmpty then "" else s!"<br/>{mermaidLabel n.citation}"
+        out := out ++ s!"  {mid n.id}[\"<b>{n.id}</b> · {mermaidLabel n.title}{cite}\"]:::{(statusOf n.id).cls}\n"
+      for n in shown do
+        if ids.contains n.id then
+          for u in nearest n.id do
+            if (viaLean n.id).contains u then out := out ++ s!"  {mid u} --> {mid n.id}\n"
+            else out := out ++ s!"  {mid u} -.-> {mid n.id}\n"
+      out := out ++ "  classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20\n"
+      out := out ++ "  classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1\n"
+      out := out ++ "  classDef fact fill:#eeeeee,stroke:#616161,color:#212121\n"
+      out := out ++ "  classDef judgment fill:#ffe0b2,stroke:#ef6c00,color:#e65100\n"
+      out := out ++ "  classDef notFormalized fill:#ffffff,stroke:#c62828,color:#b71c1c,stroke-dasharray:5 5\n"
+      out := out ++ "```\n\n"
   -- Further diagrams
   for (t, src) in bp.diagrams do
     out := out ++ s!"### {t}\n\n```mermaid\n{src}\n```\n\n"
