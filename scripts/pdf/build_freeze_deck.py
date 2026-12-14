@@ -1,14 +1,19 @@
 #!/usr/bin/env python3
 """Build the family-trust freeze demo deck: DIR/freeze-deck.html, from docs/blueprint/family-trust-freeze.md.
 
-usage: python3 scripts/pdf/build_freeze_deck.py DIR   (DIR holds mermaid.min.js)
+usage: python3 scripts/pdf/build_freeze_deck.py DIR [md] [--proofs]   (DIR holds mermaid.min.js)
 then:  node scripts/pdf/render.js DIR/freeze-deck.html docs/pdf/family-trust-freeze-demo.pdf
+
+With --proofs it writes DIR/freeze-deck-proofs.html instead, whose step slides carry each step's Lean proofs,
+every name in them coloured by the fact, provision, judgment call or earlier step it comes from.
 """
 import html, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-DIR = sys.argv[1]
-md = open(sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, 'docs/blueprint/family-trust-freeze.md')).read()
+ARGS = [a for a in sys.argv[1:] if not a.startswith('--')]
+PROOFS = '--proofs' in sys.argv
+DIR = ARGS[0]
+md = open(ARGS[1] if len(ARGS) > 1 else os.path.join(ROOT, 'docs/blueprint/family-trust-freeze.md')).read()
 # The slide's graph: the memo's dependency graph simplified, with the law nodes folded into each step's
 # citation and the what-ifs left out. Every node it shows must be a node of the memo.
 GRAPH = """flowchart LR
@@ -372,7 +377,12 @@ LEGEND = ('''<div class="legend2"><span><i style="background:#c8e6c9;border-colo
 <span><i style="background:#eeeeee;border-color:#616161"></i>Fact</span>
 <span><i style="background:#ffe0b2;border-color:#ef6c00"></i>Judgment call</span>
 <span>━ the Lean proof uses it</span><span>┅ the memo's reasoning uses it</span></div>''')
-for i, (t, cap, src) in enumerate(STEPS, 1):
+if PROOFS:
+    sys.dont_write_bytecode = True
+    import proofcards
+    for title, body in proofcards.slides(md, open(os.path.join(ROOT, 'Canteen/Transactions/FamilyTrustFreeze.lean')).read(), STEPS):
+        slide(title, body)
+for i, (t, cap, src) in enumerate([] if PROOFS else STEPS, 1):
     slide(f'The graph, step by step · {i} of {len(STEPS)}', f'''
 <div class="steph">{html.escape(t)}</div>
 <div class="stepc">{html.escape(cap)}</div>
@@ -423,7 +433,7 @@ theorem eligible_each :
   </div>
 </div>''')
 
-CSS = f'''
+CSS = (__import__('proofcards').CSS if PROOFS else '') + f'''
 @page {{ size: 13.333in 7.5in; margin: 0 }}
 * {{ box-sizing: border-box }}
 body {{ margin:0; font-family:"Helvetica Neue", Helvetica, Arial, sans-serif; color:{T1}; -webkit-print-color-adjust:exact }}
@@ -524,5 +534,6 @@ mermaid.run({{ querySelector:'.mermaid' }}).then(() => {{
     svg.style.display = 'block'; svg.style.margin = '0 auto'; }});
   window.__ready = true; }});
 </script></body></html>'''
-open(os.path.join(DIR, 'freeze-deck.html'), 'w').write(doc)
-print('wrote', os.path.join(DIR, 'freeze-deck.html'))
+OUT = os.path.join(DIR, 'freeze-deck-proofs.html' if PROOFS else 'freeze-deck.html')
+open(OUT, 'w').write(doc)
+print('wrote', OUT)

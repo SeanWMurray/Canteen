@@ -14,6 +14,19 @@ The demo deck `docs/pdf/family-trust-freeze-demo.pdf` is built from `docs/bluepr
     python3 scripts/pdf/build_freeze_deck.py DIR     # DIR/freeze-deck.html
     node scripts/pdf/render.js DIR/freeze-deck.html docs/pdf/family-trust-freeze-demo.pdf
 
+Its second version, `docs/pdf/family-trust-freeze-demo-proofs.pdf`, replaces the step-by-step graphs with the
+step's Lean proofs (`proofcards.py`): each slide lists what the step uses, then each statement's theorem and proof,
+verbatim from `Canteen/Transactions/FamilyTrustFreeze.lean`, every name coloured by the fact, provision, judgment
+call or earlier step it comes from:
+
+    python3 scripts/pdf/build_freeze_deck.py DIR --proofs     # DIR/freeze-deck-proofs.html
+    node scripts/pdf/render.js DIR/freeze-deck-proofs.html docs/pdf/family-trust-freeze-demo-proofs.pdf
+
+The one-pager told through the same example, `docs/pdf/canteen-one-pager-freeze.pdf`:
+
+    python3 scripts/pdf/build_onepager_freeze.py DIR     # DIR/onepager-freeze.html
+    node scripts/pdf/render.js DIR/onepager-freeze.html docs/pdf/canteen-one-pager-freeze.pdf
+
 Rendering uses Playwright's Chromium. The one-pager is written for tax professionals; its reasoning map is a
 simplified, hand-laid-out version of the crystallization memo's dependency graph, and its counts were taken
 from the repository when it was built.
