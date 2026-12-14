@@ -22,6 +22,12 @@ call or earlier step it comes from:
     python3 scripts/pdf/build_freeze_deck.py DIR --proofs     # DIR/freeze-deck-proofs.html
     node scripts/pdf/render.js DIR/freeze-deck-proofs.html docs/pdf/family-trust-freeze-demo-proofs.pdf
 
+A plain-language one-pager on what Canteen does, for tax professionals without a technical background,
+`docs/pdf/canteen-explained.pdf` (its memo excerpt is quoted from the freeze memo):
+
+    python3 scripts/pdf/build_explainer.py DIR     # DIR/explainer.html
+    node scripts/pdf/render.js DIR/explainer.html docs/pdf/canteen-explained.pdf
+
 The one-pager told through the same example, `docs/pdf/canteen-one-pager-freeze.pdf`:
 
     python3 scripts/pdf/build_onepager_freeze.py DIR     # DIR/onepager-freeze.html
