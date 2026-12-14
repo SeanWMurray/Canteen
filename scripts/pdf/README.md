@@ -22,8 +22,9 @@ call or earlier step it comes from:
     python3 scripts/pdf/build_freeze_deck.py DIR --proofs     # DIR/freeze-deck-proofs.html
     node scripts/pdf/render.js DIR/freeze-deck-proofs.html docs/pdf/family-trust-freeze-demo-proofs.pdf
 
-A plain-language one-pager on what Canteen does, for tax professionals without a technical background,
-`docs/pdf/canteen-explained.pdf` (its memo excerpt is quoted from the freeze memo):
+A one-pager on how Canteen works, for tax professionals without a technical background,
+`docs/pdf/canteen-explained.pdf`: the mechanics through section 86 (the encoded rule, the reasons it writes, a judgment
+call, and the broken examples the checks must refuse), each quoted from the repository:
 
     python3 scripts/pdf/build_explainer.py DIR     # DIR/explainer.html
     node scripts/pdf/render.js DIR/explainer.html docs/pdf/canteen-explained.pdf
