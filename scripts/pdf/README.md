@@ -23,8 +23,10 @@ call or earlier step it comes from:
     node scripts/pdf/render.js DIR/freeze-deck-proofs.html docs/pdf/family-trust-freeze-demo-proofs.pdf
 
 A one-pager on how Canteen works, for tax professionals without a technical background,
-`docs/pdf/canteen-explained.pdf`: the mechanics through section 86 (the encoded rule, the reasons it writes, a judgment
-call, and the broken examples the checks must refuse), each quoted from the repository:
+`docs/pdf/canteen-explained.pdf`: why it exists (a bounded environment for AI to work on tax reorganizations), and the
+mechanics through section 86 (the encoded rule, the reasons it writes, a judgment call, the John Smith freeze's dependency
+graph and the broken examples the checks must refuse), each quoted from the repository; the graph's edges are checked
+against the freeze memo:
 
     python3 scripts/pdf/build_explainer.py DIR     # DIR/explainer.html
     node scripts/pdf/render.js DIR/explainer.html docs/pdf/canteen-explained.pdf
