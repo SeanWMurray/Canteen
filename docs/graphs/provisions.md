@@ -509,8 +509,9 @@ flowchart BT
   v500["Prescribed ITC property"]:::prov
   v501["Eligible trust gains"]:::prov
   v502["Derivative forward agreements"]:::prov
-  v503["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v504["50(2) bad personal-use debts"]:::prov
+  v503["Remaining business items"]:::prov
+  v504["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v505["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -690,13 +691,14 @@ flowchart BT
   v492 --> v497
   v492 --> v498
   v213 --> v500
-  v19 --> v503
-  v20 --> v503
-  v32 --> v503
-  v80 --> v503
-  v71 --> v503
-  v81 --> v503
-  v73 --> v503
-  v35 --> v503
+  v173 --> v503
+  v19 --> v504
+  v20 --> v504
+  v32 --> v504
+  v80 --> v504
+  v71 --> v504
+  v81 --> v504
+  v73 --> v504
+  v35 --> v504
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

@@ -493,6 +493,7 @@ import Canteen.ITA.Reg5900.SurplusMergers
 import Canteen.ITA.Reg5900.AffiliatesThroughPartnerships
 import Canteen.ITA.S127.PrescribedInvestmentProperty
 import Canteen.ITA.S12.DerivativeForwards
+import Canteen.ITA.S20.IncomeAndDeductionItems
 import Canteen.ITA.S104.EligibleGains
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
@@ -7284,6 +7285,26 @@ def blueprint : Blueprint where
             ``DerivativeForwards.sale_needs_risk, ``DerivativeForwards.gain_le,
             ``DerivativeForwards.a_le_losses],
           uses := ["R8"] },
+        { id := "R495", kind := .law, title := "Remaining business inclusions and deductions: 12(1)(d.2), (f), (r), (v), (x.1), (x.2); 20(1)(e.2), (g), (ii), (kk), (ll), (m.2), (m.3), (bb), (dd), (ee), (vv)", citation := "ITA 12(1)(d.2), (f), (r), (v), (x.1), (x.2); 20(1)(e.2), (g), (m.2), (m.3), (bb), (dd), (ee), (ii), (kk), (ll), (vv)"
+          statement := "Business income includes insurance proceeds spent on repairing depreciable property, depreciation built " ++
+            "into inventory cost (deducted the next year), an SR&ED pool whose reductions exceed its additions, fuel " ++
+            "tax rebates grossed up tenfold less what reduced losses, and refunds of Crown charges; a reserve may be " ++
+            "claimed for the unamortized premium on a re-opened bond issue (and brought back the next year); " ++
+            "collateral life insurance premiums are deductible up to the net cost of pure insurance and the share " ++
+            "relating to the debt; and a corporation's transfer and listing fees, investment counsel, site " ++
+            "investigations, utility hook-ups, duties on non-depreciable property and repayments of included amounts " ++
+            "are deductible."
+          lean := [``IncomeAndDeductionItems.insuranceSpent, ``IncomeAndDeductionItems.negativePool,
+            ``IncomeAndDeductionItems.FuelRebates, ``IncomeAndDeductionItems.FuelRebates.inclusion,
+            ``IncomeAndDeductionItems.crownRebates, ``IncomeAndDeductionItems.Reopening,
+            ``IncomeAndDeductionItems.Reopening.qualifies, ``IncomeAndDeductionItems.Reopening.reserve,
+            ``IncomeAndDeductionItems.reserveNet, ``IncomeAndDeductionItems.Collateral,
+            ``IncomeAndDeductionItems.Collateral.deduction, ``IncomeAndDeductionItems.Item,
+            ``IncomeAndDeductionItems.Item.deductible, ``IncomeAndDeductionItems.deductions,
+            ``IncomeAndDeductionItems.explain, ``IncomeAndDeductionItems.negative_pool_zero,
+            ``IncomeAndDeductionItems.collateral_le_premiums, ``IncomeAndDeductionItems.reserve_le_premium,
+            ``IncomeAndDeductionItems.duty_on_depreciable],
+          uses := ["R166"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

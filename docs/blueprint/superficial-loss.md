@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 535 statements:** 516 proven, 16 encoded, 3 not formalized.
+**Status of the 536 statements:** 517 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -535,16 +535,17 @@ graph TD
   n522["R493 · Prescribed buildings, machinery and equipment, and energy property for the investment tax credit: Regulation 4600"]:::proven
   n523["R542 · A trust's gains that keep the capital gains deduction: 104(21.2)"]:::proven
   n524["R494 · Derivative forward agreements: 248(1), 12(1)(z.7), 20(1)(xx), 53(1)(s), (t), 53(2)(w), (x)"]:::proven
-  n525["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n526["R87 · The student loan interest credit"]:::proven
-  n527["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n528["R35 · An individual's year, to taxable income and tax"]:::proven
-  n529["R48 · The minimum tax"]:::proven
-  n530["R11 · The principal residence exemption"]:::proven
-  n531["R2 · Cost of the substituted property"]:::proven
-  n532["N1 · Inputs decided by other provisions"]:::notFormalized
-  n533["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n534["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n525["R495 · Remaining business inclusions and deductions: 12(1)(d.2), (f), (r), (v), (x.1), (x.2); 20(1)(e.2), (g), (ii), (kk), (ll), (m.2), (m.3), (bb), (dd), (ee), (vv)"]:::proven
+  n526["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n527["R87 · The student loan interest credit"]:::proven
+  n528["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n529["R35 · An individual's year, to taxable income and tax"]:::proven
+  n530["R48 · The minimum tax"]:::proven
+  n531["R11 · The principal residence exemption"]:::proven
+  n532["R2 · Cost of the substituted property"]:::proven
+  n533["N1 · Inputs decided by other provisions"]:::notFormalized
+  n534["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n535["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1488,59 +1489,60 @@ graph TD
   n121 --> n523
   n53 --> n523
   n44 --> n524
-  n44 --> n525
-  n45 --> n525
-  n57 --> n525
-  n60 --> n525
-  n77 --> n525
-  n78 --> n525
-  n80 --> n525
-  n101 --> n525
-  n102 --> n525
-  n103 --> n525
-  n44 --> n528
-  n45 --> n528
-  n53 --> n528
-  n55 --> n528
-  n56 --> n528
-  n58 --> n528
-  n73 --> n528
-  n74 --> n528
-  n75 --> n528
-  n76 --> n528
-  n81 --> n528
-  n82 --> n528
-  n83 --> n528
-  n84 --> n528
-  n85 --> n528
-  n87 --> n528
-  n88 --> n528
-  n89 --> n528
-  n90 --> n528
-  n91 --> n528
-  n92 --> n528
-  n93 --> n528
-  n94 --> n528
-  n97 --> n528
-  n100 --> n528
-  n526 --> n528
-  n527 --> n528
+  n195 --> n525
+  n44 --> n526
+  n45 --> n526
+  n57 --> n526
+  n60 --> n526
+  n77 --> n526
+  n78 --> n526
+  n80 --> n526
+  n101 --> n526
+  n102 --> n526
+  n103 --> n526
+  n44 --> n529
+  n45 --> n529
+  n53 --> n529
+  n55 --> n529
+  n56 --> n529
+  n58 --> n529
+  n73 --> n529
+  n74 --> n529
+  n75 --> n529
+  n76 --> n529
+  n81 --> n529
+  n82 --> n529
+  n83 --> n529
+  n84 --> n529
+  n85 --> n529
+  n87 --> n529
+  n88 --> n529
+  n89 --> n529
+  n90 --> n529
+  n91 --> n529
+  n92 --> n529
+  n93 --> n529
+  n94 --> n529
+  n97 --> n529
+  n100 --> n529
+  n527 --> n529
   n528 --> n529
-  n44 --> n530
-  n50 --> n530
-  n11 --> n531
-  n1 --> n532
-  n5 --> n532
-  n6 --> n532
-  n8 --> n532
-  n37 --> n532
-  n531 --> n532
-  n38 --> n532
-  n30 --> n533
-  n32 --> n534
-  n34 --> n534
-  n39 --> n534
-  n42 --> n534
+  n529 --> n530
+  n44 --> n531
+  n50 --> n531
+  n11 --> n532
+  n1 --> n533
+  n5 --> n533
+  n6 --> n533
+  n8 --> n533
+  n37 --> n533
+  n532 --> n533
+  n38 --> n533
+  n30 --> n534
+  n32 --> n535
+  n34 --> n535
+  n39 --> n535
+  n42 --> n535
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2082,16 +2084,17 @@ graph TD
   n522["R493"]:::proven
   n523["R542"]:::proven
   n524["R494"]:::proven
-  n525["R70"]:::proven
-  n526["R87"]:::proven
-  n527["R94"]:::proven
-  n528["R35"]:::proven
-  n529["R48"]:::proven
-  n530["R11"]:::proven
-  n531["R2"]:::proven
-  n532["N1"]:::notFormalized
-  n533["N2"]:::notFormalized
-  n534["N4"]:::notFormalized
+  n525["R495"]:::proven
+  n526["R70"]:::proven
+  n527["R87"]:::proven
+  n528["R94"]:::proven
+  n529["R35"]:::proven
+  n530["R48"]:::proven
+  n531["R11"]:::proven
+  n532["R2"]:::proven
+  n533["N1"]:::notFormalized
+  n534["N2"]:::notFormalized
+  n535["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3122,68 +3125,69 @@ graph TD
   n121 -.-> n523
   n53 -.-> n523
   n44 -.-> n524
-  n44 --> n525
-  n57 --> n525
-  n45 --> n525
-  n101 --> n525
-  n102 --> n525
-  n103 --> n525
-  n78 --> n525
-  n77 --> n525
-  n80 --> n525
-  n60 -.-> n525
-  n93 --> n528
-  n55 --> n528
-  n94 --> n528
-  n81 --> n528
-  n91 --> n528
-  n84 --> n528
-  n58 --> n528
-  n87 --> n528
-  n97 --> n528
-  n527 --> n528
-  n44 --> n528
-  n73 --> n528
-  n56 --> n528
-  n100 --> n528
-  n92 --> n528
-  n85 --> n528
-  n53 --> n528
-  n45 --> n528
-  n89 --> n528
-  n90 --> n528
-  n526 --> n528
-  n82 --> n528
-  n74 --> n528
-  n83 --> n528
-  n76 --> n528
-  n75 --> n528
-  n88 -.-> n528
+  n195 --> n525
+  n44 --> n526
+  n57 --> n526
+  n45 --> n526
+  n101 --> n526
+  n102 --> n526
+  n103 --> n526
+  n78 --> n526
+  n77 --> n526
+  n80 --> n526
+  n60 -.-> n526
+  n93 --> n529
   n55 --> n529
-  n528 --> n529
+  n94 --> n529
   n81 --> n529
   n91 --> n529
   n84 --> n529
   n58 --> n529
   n87 --> n529
+  n97 --> n529
+  n528 --> n529
+  n44 --> n529
   n73 --> n529
-  n45 --> n529
+  n56 --> n529
   n100 --> n529
-  n44 -.-> n530
-  n50 -.-> n530
-  n11 -.-> n531
-  n1 -.-> n532
-  n5 -.-> n532
-  n6 -.-> n532
-  n8 -.-> n532
-  n37 -.-> n532
-  n531 -.-> n532
-  n38 -.-> n532
-  n30 -.-> n533
-  n32 -.-> n534
-  n34 -.-> n534
-  n39 -.-> n534
-  n42 -.-> n534
+  n92 --> n529
+  n85 --> n529
+  n53 --> n529
+  n45 --> n529
+  n89 --> n529
+  n90 --> n529
+  n527 --> n529
+  n82 --> n529
+  n74 --> n529
+  n83 --> n529
+  n76 --> n529
+  n75 --> n529
+  n88 -.-> n529
+  n55 --> n530
+  n529 --> n530
+  n81 --> n530
+  n91 --> n530
+  n84 --> n530
+  n58 --> n530
+  n87 --> n530
+  n73 --> n530
+  n45 --> n530
+  n100 --> n530
+  n44 -.-> n531
+  n50 -.-> n531
+  n11 -.-> n532
+  n1 -.-> n533
+  n5 -.-> n533
+  n6 -.-> n533
+  n8 -.-> n533
+  n37 -.-> n533
+  n532 -.-> n533
+  n38 -.-> n533
+  n30 -.-> n534
+  n32 -.-> n535
+  n34 -.-> n535
+  n39 -.-> n535
+  n42 -.-> n535
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -7402,6 +7406,14 @@ Where a personal trust designates its net taxable capital gains for a beneficiar
 An agreement over 180 days to buy or sell capital property at a price driven by something other than the property's own returns or a currency hedge (for a sale, as part of an arrangement removing most of the risk and reward) is a derivative forward agreement; the part of the gain on settlement attributable to that other underlying interest is income, the matching part of a loss is deductible but capped at the gains included until final settlement (and permanently if the deduction was a main reason for the agreement), and both adjust the property's adjusted cost base.
 
 **Lean:** [`Canteen.ITA.DerivativeForwards.Agreement`](../../Canteen/ITA/S12/DerivativeForwards.lean#L42), [`Canteen.ITA.DerivativeForwards.Agreement.longTerm`](../../Canteen/ITA/S12/DerivativeForwards.lean#L62), [`Canteen.ITA.DerivativeForwards.Agreement.conversion`](../../Canteen/ITA/S12/DerivativeForwards.lean#L64), [`Canteen.ITA.DerivativeForwards.Agreement.isDfa`](../../Canteen/ITA/S12/DerivativeForwards.lean#L67), [`Canteen.ITA.DerivativeForwards.Settlement`](../../Canteen/ITA/S12/DerivativeForwards.lean#L73), [`Canteen.ITA.DerivativeForwards.Settlement.gain`](../../Canteen/ITA/S12/DerivativeForwards.lean#L85), [`Canteen.ITA.DerivativeForwards.Settlement.loss`](../../Canteen/ITA/S12/DerivativeForwards.lean#L89), [`Canteen.ITA.DerivativeForwards.Facts`](../../Canteen/ITA/S12/DerivativeForwards.lean#L93), [`Canteen.ITA.DerivativeForwards.Facts.upTo`](../../Canteen/ITA/S12/DerivativeForwards.lean#L102), [`Canteen.ITA.DerivativeForwards.Facts.inclusion`](../../Canteen/ITA/S12/DerivativeForwards.lean#L104), [`Canteen.ITA.DerivativeForwards.Facts.a`](../../Canteen/ITA/S12/DerivativeForwards.lean#L108), [`Canteen.ITA.DerivativeForwards.Facts.b`](../../Canteen/ITA/S12/DerivativeForwards.lean#L117), [`Canteen.ITA.DerivativeForwards.Facts.deduction`](../../Canteen/ITA/S12/DerivativeForwards.lean#L121), [`Canteen.ITA.DerivativeForwards.Facts.acbAdjustment`](../../Canteen/ITA/S12/DerivativeForwards.lean#L124), [`Canteen.ITA.DerivativeForwards.explain`](../../Canteen/ITA/S12/DerivativeForwards.lean#L147), [`Canteen.ITA.DerivativeForwards.short_not_dfa`](../../Canteen/ITA/S12/DerivativeForwards.lean#L132), [`Canteen.ITA.DerivativeForwards.sale_needs_risk`](../../Canteen/ITA/S12/DerivativeForwards.lean#L135), [`Canteen.ITA.DerivativeForwards.gain_le`](../../Canteen/ITA/S12/DerivativeForwards.lean#L139), [`Canteen.ITA.DerivativeForwards.a_le_losses`](../../Canteen/ITA/S12/DerivativeForwards.lean#L142)
+
+### R495. Remaining business inclusions and deductions: 12(1)(d.2), (f), (r), (v), (x.1), (x.2); 20(1)(e.2), (g), (ii), (kk), (ll), (m.2), (m.3), (bb), (dd), (ee), (vv)
+
+**Status:** proven · **Citation:** ITA 12(1)(d.2), (f), (r), (v), (x.1), (x.2); 20(1)(e.2), (g), (m.2), (m.3), (bb), (dd), (ee), (ii), (kk), (ll), (vv) · **Uses:** R166
+
+Business income includes insurance proceeds spent on repairing depreciable property, depreciation built into inventory cost (deducted the next year), an SR&ED pool whose reductions exceed its additions, fuel tax rebates grossed up tenfold less what reduced losses, and refunds of Crown charges; a reserve may be claimed for the unamortized premium on a re-opened bond issue (and brought back the next year); collateral life insurance premiums are deductible up to the net cost of pure insurance and the share relating to the debt; and a corporation's transfer and listing fees, investment counsel, site investigations, utility hook-ups, duties on non-depreciable property and repayments of included amounts are deductible.
+
+**Lean:** [`Canteen.ITA.IncomeAndDeductionItems.insuranceSpent`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L45), [`Canteen.ITA.IncomeAndDeductionItems.negativePool`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L49), [`Canteen.ITA.IncomeAndDeductionItems.FuelRebates`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L54), [`Canteen.ITA.IncomeAndDeductionItems.FuelRebates.inclusion`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L63), [`Canteen.ITA.IncomeAndDeductionItems.crownRebates`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L66), [`Canteen.ITA.IncomeAndDeductionItems.Reopening`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L71), [`Canteen.ITA.IncomeAndDeductionItems.Reopening.qualifies`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L84), [`Canteen.ITA.IncomeAndDeductionItems.Reopening.reserve`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L87), [`Canteen.ITA.IncomeAndDeductionItems.reserveNet`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L91), [`Canteen.ITA.IncomeAndDeductionItems.Collateral`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L96), [`Canteen.ITA.IncomeAndDeductionItems.Collateral.deduction`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L110), [`Canteen.ITA.IncomeAndDeductionItems.Item`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L118), [`Canteen.ITA.IncomeAndDeductionItems.Item.deductible`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L139), [`Canteen.ITA.IncomeAndDeductionItems.deductions`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L150), [`Canteen.ITA.IncomeAndDeductionItems.explain`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L174), [`Canteen.ITA.IncomeAndDeductionItems.negative_pool_zero`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L154), [`Canteen.ITA.IncomeAndDeductionItems.collateral_le_premiums`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L158), [`Canteen.ITA.IncomeAndDeductionItems.reserve_le_premium`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L163), [`Canteen.ITA.IncomeAndDeductionItems.duty_on_depreciable`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L171)
 
 ### R70. A corporation's year, to taxable income and tax
 
