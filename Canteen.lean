@@ -539,6 +539,11 @@ import Canteen.ITA.S18.ExcludedInterest
 import Canteen.ITA.S95.SpecifiedPersons
 import Canteen.ITA.S66.AcceleratedExpenses
 import Canteen.ITA.S125_1.ManufacturingAdjustments
+import Canteen.ITA.S13.PropertyInClasses
+import Canteen.ITA.S13.ClassElections
+import Canteen.ITA.S127.QualifiedProperty
+import Canteen.ITA.S66.FlowThroughShareDefinition
+import Canteen.ITA.S125_4.CanadianProduction
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1124,4 +1129,9 @@ import Canteen.Tests.ExcludedInterest
 import Canteen.Tests.SpecifiedPersons
 import Canteen.Tests.AcceleratedExpenses
 import Canteen.Tests.ManufacturingAdjustments
+import Canteen.Tests.PropertyInClasses
+import Canteen.Tests.ClassElections
+import Canteen.Tests.QualifiedProperty
+import Canteen.Tests.FlowThroughShareDefinition
+import Canteen.Tests.CanadianProduction
 import Canteen.Tests.EligibleGains

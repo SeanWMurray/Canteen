@@ -577,6 +577,11 @@ Canteen/
     S95/SpecifiedPersons.lean     95(1): specified persons or partnerships and specified purchasers
     S66/AcceleratedExpenses.lean  66.2(5), 66.4(5): accelerated and reaccelerated resource expenses
     S125_1/ManufacturingAdjustments.leanReg. 5203, 5204: resource activities and partnerships in M&P profits
+    S13/PropertyInClasses.lean    Reg. 1102: what the CCA classes leave out; 1100(1)(a.1), (a.2): non-residential buildings
+    S13/ClassElections.lean       Reg. 1103: capital cost allowance class elections
+    S127/QualifiedProperty.lean   127(9): qualified property for the Atlantic investment tax credit
+    S66/FlowThroughShareDefinition.lean66(15), Reg. 6202.1: what is a flow-through share
+    S125_4/CanadianProduction.leanReg. 1106: Canadian film or video production
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

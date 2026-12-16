@@ -19,6 +19,8 @@ not for computing the credit itself.
 assistance, less earlier years' qualified amounts (and a parent's amounts assigned to its subsidiary).
 
 The expenditures, costs and assistance are given. Percentages are rounded down to the cent.
+
+Whether a production is a Canadian film or video production (Regulation 1106) is decided in `CanadianProduction`.
 -/
 
 namespace Canteen.ITA.FilmCredits

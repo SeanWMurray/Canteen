@@ -508,6 +508,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S95/SpecifiedPersons.lean`: 95(1) "specified person or partnership", "specified purchaser", "antecedent corporation", "designated acquired corporation", "exempt trust"; 95(2.6)
 - `S66/AcceleratedExpenses.lean`: 66.2(5) and 66.4(5) "accelerated" and "reaccelerated" Canadian development and oil and gas property expenses
 - `S125_1/ManufacturingAdjustments.lean`: Regulations 5203 and 5204: resource activities and partnership members in manufacturing and processing profits
+- `S13/PropertyInClasses.lean`: Regulations 1102(1) to (5.1), (19) to (20.1), (23) to (25), 1100(1)(a.1), (a.2) and 1104(2)
+- `S13/ClassElections.lean`: Regulation 1103: class elections and replacement transfers
+- `S127/QualifiedProperty.lean`: 127(9) "qualified property" with Regulations 4609 and 4610
+- `S66/FlowThroughShareDefinition.lean`: 66(15) "flow-through share" with Regulation 6202.1's prescribed shares and rights
+- `S125_4/CanadianProduction.lean`: Regulation 1106: what is a Canadian film or video production
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

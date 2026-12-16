@@ -32,6 +32,9 @@ payment before March of the next year.
 The expenses, assistance and other reductions, and each month's spending and rate, are given; whether a share is a
 flow-through share (66(15)) and whether an expense is of the listed kinds are the caller's. The tax is computed exactly
 for each month and rounded down to the cent.
+
+Whether a share is a flow-through share at all (66(15), Regulation 6202.1) is decided in
+`FlowThroughShareDefinition`.
 -/
 
 namespace Canteen.ITA.FlowThroughShares

@@ -28,6 +28,7 @@ encoded.
 The property's class and paragraph in Schedule II, the class it would be in but for Class 28, 41, 41.1 or 41.2, and its
 description are given. Whether property is new, acquired for a qualifying use and in the Atlantic region is given, as in
 `InvestmentCredits`.
+Whether property that is prescribed is also qualified property (its age, use, lessor and region) is `QualifiedProperty`.
 -/
 
 namespace Canteen.ITA.PrescribedInvestmentProperty

@@ -6,7 +6,7 @@ files and module headers, with ranges expanded, and compared them against the Ac
 read. A second pass read every module header's list of what it leaves out, because a subsection can be cited while some
 of its paragraphs are not encoded. A third pass looked for sections with no subsections that no module header sets out,
 since a passing mention ("section 68 does not apply") had hidden them from the first. The gaps the three passes found
-are encoded in R449 to R482, a fourth and a fifth pass (below) added R483 to R510, and the stale "not encoded" notes
+are encoded in R449 to R482, a fourth and a fifth pass (below) added R483 to R515, and the stale "not encoded" notes
 were corrected. What follows is what the passes left out, and why.
 
 ## Obsolete or transitional
@@ -226,6 +226,22 @@ of a long list (12(1), 18(1), 20(1), 53(1), 53(2)) counts only if it is saved or
 - Regulations 5203 and 5204: the resource activities adjustment to manufacturing and processing profits (net resource
   income, the net resource adjustment, refund interest, resource costs) and a partnership member's costs of capital and
   labour with its share of the partnership's (`ManufacturingAdjustments`, R510).
+- Regulations 1102(1) to (5.1), (19) to (20.1), (23) to (25), 1100(1)(a.1), (a.2) and 1104(2): what the capital cost
+  allowance classes leave out (inventory, land, art, partnership interests), leaseholds, additions and alterations, the
+  arm's length deeming rules, and the additional allowance for non-residential buildings (`PropertyInClasses`, R511).
+- Regulation 1103: the class elections (Class 1 for a business, Classes 19, 21 and 20, out of Classes 44 and 54 to 56,
+  Class 7 into 35), the replacement transfer that lets a disposed property leave from its replacement's class, and the
+  return of pooled office equipment to Class 8 (`ClassElections`, R512).
+- 127(9) "qualified property" with Regulations 4609 and 4610: which prescribed property, acquired when, used how and
+  leased by whom, earns the Atlantic investment tax credit, which `InvestmentCredits` had taken as given
+  (`QualifiedProperty`, R513).
+- 66(15) "flow-through share" with Regulation 6202.1: the prescribed share and right tests (fixed entitlements,
+  conversions, guarantees, expected returns of capital, late pricing, financing) that decide whether a share can carry
+  renounced expenses at all (`FlowThroughShareDefinition`, R514).
+- Regulation 1106: what is a Canadian film or video production (the points for Canadian key creative positions, the
+  live-action and animation key-position rules, the documentary exception, the 75% cost tests, excluded productions and
+  prescribed taxable Canadian corporations), which the film credit modules had taken as certified (`CanadianProduction`,
+  R515).
 
 The rest of what it listed is employee and personal plans (12(1)(n) to (n.3), 18(1)(h) to (k), (o.1) to (o.3), 20(1)(r),
 (s), (w) to (y), (oo), (pp), (rr), 56(1)), cross-references to modules that encode the rule under its own section

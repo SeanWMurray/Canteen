@@ -525,8 +525,13 @@ flowchart BT
   v516["Specified persons"]:::prov
   v517["Accelerated expenses"]:::prov
   v518["M&P adjustments"]:::prov
-  v519["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v520["50(2) bad personal-use debts"]:::prov
+  v519["Property in classes"]:::prov
+  v520["Class elections"]:::prov
+  v521["Qualified property"]:::prov
+  v522["Flow-through share definition"]:::prov
+  v523["Canadian production"]:::prov
+  v524["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v525["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -710,13 +715,14 @@ flowchart BT
   v71 --> v514
   v176 --> v517
   v175 --> v518
-  v19 --> v519
-  v20 --> v519
-  v32 --> v519
-  v80 --> v519
-  v71 --> v519
-  v81 --> v519
-  v73 --> v519
-  v35 --> v519
+  v500 --> v521
+  v19 --> v524
+  v20 --> v524
+  v32 --> v524
+  v80 --> v524
+  v71 --> v524
+  v81 --> v524
+  v73 --> v524
+  v35 --> v524
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

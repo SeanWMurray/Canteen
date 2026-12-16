@@ -509,6 +509,11 @@ import Canteen.ITA.S18.ExcludedInterest
 import Canteen.ITA.S95.SpecifiedPersons
 import Canteen.ITA.S66.AcceleratedExpenses
 import Canteen.ITA.S125_1.ManufacturingAdjustments
+import Canteen.ITA.S13.PropertyInClasses
+import Canteen.ITA.S13.ClassElections
+import Canteen.ITA.S127.QualifiedProperty
+import Canteen.ITA.S66.FlowThroughShareDefinition
+import Canteen.ITA.S125_4.CanadianProduction
 import Canteen.ITA.S104.EligibleGains
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
@@ -7653,6 +7658,102 @@ def blueprint : Blueprint where
             ``ManufacturingAdjustments.mp_capital_le, ``ManufacturingAdjustments.member_capital_same,
             ``ManufacturingAdjustments.explain],
           uses := ["R168"] },
+        { id := "R511", kind := .law, title := "What the capital cost allowance classes leave out, leaseholds, additions, and non-residential buildings", citation := "Income Tax Regulations 1100(1)(a.1), (a.2), 1102(1) to (5.1), (19) to (20.1), (23) to (25), 1104(2)"
+          statement := "No class includes property whose cost is otherwise deductible, inventory, property not acquired to earn " ++
+            "income, section 37 property, art and antiques above set costs (other than Canadian works or rollovers), " ++
+            "18(1)(l) property, linefill, a partner's interest in partnership property, or land. A leasehold interest " ++
+            "is a building if the tenant built, added to or substantially altered it, or bought it after 1975 from a " ++
+            "tenant who did; otherwise it is a leasehold interest. An addition to property that would now be in " ++
+            "another class joins that class. A new non-residential building in its own class earns an extra 6% if 90% " ++
+            "of its floor space is manufacturing, or 2% if 90% is non-residential; an addition to a building not in " ++
+            "its own class counts as a separate building, tested with the building."
+          lean := [``PropertyInClasses.Art, ``PropertyInClasses.Art.caught, ``PropertyInClasses.Reason,
+            ``PropertyInClasses.Property, ``PropertyInClasses.Property.reasons,
+            ``PropertyInClasses.Property.inClass, ``PropertyInClasses.LeaseholdOrigin,
+            ``PropertyInClasses.LeaseholdTreatment, ``PropertyInClasses.leasehold,
+            ``PropertyInClasses.additionClass, ``PropertyInClasses.nonArmsLengthFor1102_14,
+            ``PropertyInClasses.nonArmsLengthForIncentives, ``PropertyInClasses.Building,
+            ``PropertyInClasses.Building.eligible, ``PropertyInClasses.ratePct,
+            ``PropertyInClasses.Building.additionalAllowance, ``PropertyInClasses.Addition,
+            ``PropertyInClasses.Addition.separateBuilding, ``PropertyInClasses.Addition.additionalAllowance,
+            ``PropertyInClasses.costDate, ``PropertyInClasses.land_out, ``PropertyInClasses.canadian_work_in,
+            ``PropertyInClasses.built_is_building, ``PropertyInClasses.no_allowance_shared,
+            ``PropertyInClasses.rate_le, ``PropertyInClasses.explain],
+          uses := ["R96", "R236"] },
+        { id := "R512", kind := .law, title := "Elections to change a property's capital cost allowance class", citation := "Income Tax Regulations 1103"
+          statement := "A taxpayer may elect to put all its Classes 2 to 12 property of a business into Class 1, Classes 19 and " ++
+            "21 into Class 8, Class 20 into Class 1, 3 or 6, Class 7 property into Class 35, and a property out of " ++
+            "Class 44 or Classes 54 to 56; on replacing a property with one of another class in the same year, where " ++
+            "each would have been in the other's class, it may elect to dispose of the old property from the new " ++
+            "class. Pooled office equipment returns to its class at the start of the fifth year after the first year " ++
+            "of use. An election must be made by the return's deadline, and applies from that year on."
+          lean := [``ClassElections.Election, ``ClassElections.class1Eligible,
+            ``ClassElections.Election.apply, ``ClassElections.Made, ``ClassElections.Made.valid,
+            ``ClassElections.Made.effective, ``ClassElections.classIn, ``ClassElections.Replacement,
+            ``ClassElections.Replacement.applies, ``ClassElections.Replacement.disposedFrom,
+            ``ClassElections.officePoolTransferred, ``ClassElections.class1_from_8,
+            ``ClassElections.late_not_effective, ``ClassElections.not_elected_same, ``ClassElections.explain],
+          uses := ["R96", "R236", "R511"] },
+        { id := "R513", kind := .law, title := "Qualified property for the Atlantic investment tax credit", citation := "ITA 127(9) \"qualified property\"; Income Tax Regulations 4609, 4610"
+          statement := "Qualified property is a new prescribed building, machinery and equipment, or (after March 28, 2012) " ++
+            "energy generation and conservation property, to be used in Canada (with the offshore region) primarily " ++
+            "in manufacturing or processing, farming or fishing, logging, storing grain or harvesting peat, or to " ++
+            "produce electricity or steam for such use by the taxpayer or a related person in the Atlantic region, or " ++
+            "leased for such use by a leasing, manufacturing or dealing corporation (any lessor for a building). In " ++
+            "the Atlantic provinces, the Gaspé Peninsula and the offshore region it earns a 10% credit."
+          lean := [``QualifiedProperty.Purpose, ``QualifiedProperty.Purpose.qualifying,
+            ``QualifiedProperty.Lessor, ``QualifiedProperty.Use, ``QualifiedProperty.Acquisition,
+            ``QualifiedProperty.after, ``QualifiedProperty.Acquisition.prescribed,
+            ``QualifiedProperty.Acquisition.useOk, ``QualifiedProperty.Acquisition.qualified,
+            ``QualifiedProperty.Acquisition.credit, ``QualifiedProperty.used_not_qualified,
+            ``QualifiedProperty.credit_le, ``QualifiedProperty.unprescribed_not_qualified,
+            ``QualifiedProperty.explain],
+          uses := ["R206", "R493"] },
+        { id := "R514", kind := .law, title := "What is a flow-through share: the prescribed share and right tests", citation := "ITA 66(15) \"flow-through share\"; Income Tax Regulations 6202.1"
+          statement := "A flow-through share is a share, or a right to acquire one, of a principal-business corporation issued " ++
+            "under a written agreement to incur and renounce, within 24 months, exploration or development expenses " ++
+            "at least equal to the consideration (not paid in rolled-over property), unless it is prescribed: a share " ++
+            "with a fixed, capped or floored preferred dividend or liquidation entitlement, convertible into anything " ++
+            "but unprescribed shares or rights, with an obligation to reduce its capital or return the consideration, " ++
+            "a guarantee against loss, an expected redemption, return or change within five years, a price set more " ++
+            "than 60 days after the agreement, financing from the issuer, or a planned exchange for a prescribed " ++
+            "share; a right also if it leads to a prescribed share. Excluded obligations and fair market value resale " ++
+            "agreements do not count."
+          lean := [``FlowThroughShareDefinition.Entitlement, ``FlowThroughShareDefinition.Entitlement.caught,
+            ``FlowThroughShareDefinition.Conversion, ``FlowThroughShareDefinition.Terms,
+            ``FlowThroughShareDefinition.Issue, ``FlowThroughShareDefinition.Issue.caught,
+            ``FlowThroughShareDefinition.Terms.conversionCaught, ``FlowThroughShareDefinition.prescribedShare,
+            ``FlowThroughShareDefinition.prescribedRight, ``FlowThroughShareDefinition.Security,
+            ``FlowThroughShareDefinition.Agreement, ``FlowThroughShareDefinition.Agreement.prescribed,
+            ``FlowThroughShareDefinition.Agreement.flowThrough,
+            ``FlowThroughShareDefinition.prescribed_not_flow_through,
+            ``FlowThroughShareDefinition.multiple_not_caught,
+            ``FlowThroughShareDefinition.financed_prescribed, ``FlowThroughShareDefinition.explain],
+          uses := ["R170", "R308", "R502"] },
+        { id := "R515", kind := .law, title := "What is a Canadian film or video production", citation := "Income Tax Regulations 1106"
+          statement := "A Canadian film or video production is a certified production, not excluded, of a prescribed taxable " ++
+            "Canadian corporation that is a treaty co-production or has a Canadian producer, at least six points for " ++
+            "Canadian key creative personnel (two each for director and screenwriter, one each for two lead " ++
+            "performers and four other positions; for animation, one each for six positions, the writer and " ++
+            "storyboard together, and three kinds of animation work in Canada), the director or screenwriter and a " ++
+            "lead (for animation, the director, lead voice and key animation), and at least 75% of service and " ++
+            "post-production costs paid to Canadians or in Canada; a documentary short of points only for unoccupied " ++
+            "positions qualifies if every occupied one is Canadian. News, sports, reality, advertising and similar " ++
+            "productions, and those without Canadian copyright or showing, are excluded."
+          lean := [``CanadianProduction.Position, ``CanadianProduction.pts, ``CanadianProduction.screenwriter,
+            ``CanadianProduction.LiveAction, ``CanadianProduction.LiveAction.points,
+            ``CanadianProduction.LiveAction.keyPositions, ``CanadianProduction.LiveAction.allOccupiedCanadian,
+            ``CanadianProduction.Animation, ``CanadianProduction.b2n, ``CanadianProduction.Animation.points,
+            ``CanadianProduction.Animation.keyPositions, ``CanadianProduction.Kind,
+            ``CanadianProduction.Kind.points, ``CanadianProduction.Kind.keyPositions,
+            ``CanadianProduction.Kind.enoughPoints, ``CanadianProduction.Genre,
+            ``CanadianProduction.Genre.excluded, ``CanadianProduction.Corporation,
+            ``CanadianProduction.Corporation.prescribed, ``CanadianProduction.Production,
+            ``CanadianProduction.Production.excluded, ``CanadianProduction.Production.costTests,
+            ``CanadianProduction.Production.canadian, ``CanadianProduction.excluded_not_canadian,
+            ``CanadianProduction.live_points_le, ``CanadianProduction.sports_excluded,
+            ``CanadianProduction.explain],
+          uses := ["R199", "R394"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

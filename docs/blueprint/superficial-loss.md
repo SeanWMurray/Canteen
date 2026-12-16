@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 551 statements:** 532 proven, 16 encoded, 3 not formalized.
+**Status of the 556 statements:** 537 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -551,16 +551,21 @@ graph TD
   n538["R508 · Specified persons or partnerships, specified purchasers, and antecedent and designated acquired corporations"]:::proven
   n539["R509 · Accelerated and reaccelerated Canadian development and oil and gas property expenses"]:::proven
   n540["R510 · Resource activities and partnerships in manufacturing and processing profits"]:::proven
-  n541["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n542["R87 · The student loan interest credit"]:::proven
-  n543["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n544["R35 · An individual's year, to taxable income and tax"]:::proven
-  n545["R48 · The minimum tax"]:::proven
-  n546["R11 · The principal residence exemption"]:::proven
-  n547["R2 · Cost of the substituted property"]:::proven
-  n548["N1 · Inputs decided by other provisions"]:::notFormalized
-  n549["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n550["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n541["R511 · What the capital cost allowance classes leave out, leaseholds, additions, and non-residential buildings"]:::proven
+  n542["R512 · Elections to change a property's capital cost allowance class"]:::proven
+  n543["R513 · Qualified property for the Atlantic investment tax credit"]:::proven
+  n544["R514 · What is a flow-through share: the prescribed share and right tests"]:::proven
+  n545["R515 · What is a Canadian film or video production"]:::proven
+  n546["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n547["R87 · The student loan interest credit"]:::proven
+  n548["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n549["R35 · An individual's year, to taxable income and tax"]:::proven
+  n550["R48 · The minimum tax"]:::proven
+  n551["R11 · The principal residence exemption"]:::proven
+  n552["R2 · Cost of the substituted property"]:::proven
+  n553["N1 · Inputs decided by other provisions"]:::notFormalized
+  n554["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n555["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1542,59 +1547,71 @@ graph TD
   n198 --> n539
   n532 --> n539
   n197 --> n540
-  n44 --> n541
-  n45 --> n541
-  n57 --> n541
-  n60 --> n541
-  n77 --> n541
-  n78 --> n541
-  n80 --> n541
-  n101 --> n541
-  n102 --> n541
-  n103 --> n541
-  n44 --> n544
-  n45 --> n544
-  n53 --> n544
-  n55 --> n544
-  n56 --> n544
-  n58 --> n544
-  n73 --> n544
-  n74 --> n544
-  n75 --> n544
-  n76 --> n544
-  n81 --> n544
-  n82 --> n544
-  n83 --> n544
-  n84 --> n544
-  n85 --> n544
-  n87 --> n544
-  n88 --> n544
-  n89 --> n544
-  n90 --> n544
-  n91 --> n544
-  n92 --> n544
-  n93 --> n544
-  n94 --> n544
-  n97 --> n544
-  n100 --> n544
-  n542 --> n544
-  n543 --> n544
-  n544 --> n545
+  n125 --> n541
+  n265 --> n541
+  n125 --> n542
+  n265 --> n542
+  n541 --> n542
+  n235 --> n543
+  n522 --> n543
+  n199 --> n544
+  n337 --> n544
+  n532 --> n544
+  n228 --> n545
+  n423 --> n545
   n44 --> n546
-  n50 --> n546
-  n11 --> n547
-  n1 --> n548
-  n5 --> n548
-  n6 --> n548
-  n8 --> n548
-  n37 --> n548
-  n547 --> n548
-  n38 --> n548
-  n30 --> n549
-  n32 --> n550
-  n34 --> n550
-  n39 --> n550
-  n42 --> n550
+  n45 --> n546
+  n57 --> n546
+  n60 --> n546
+  n77 --> n546
+  n78 --> n546
+  n80 --> n546
+  n101 --> n546
+  n102 --> n546
+  n103 --> n546
+  n44 --> n549
+  n45 --> n549
+  n53 --> n549
+  n55 --> n549
+  n56 --> n549
+  n58 --> n549
+  n73 --> n549
+  n74 --> n549
+  n75 --> n549
+  n76 --> n549
+  n81 --> n549
+  n82 --> n549
+  n83 --> n549
+  n84 --> n549
+  n85 --> n549
+  n87 --> n549
+  n88 --> n549
+  n89 --> n549
+  n90 --> n549
+  n91 --> n549
+  n92 --> n549
+  n93 --> n549
+  n94 --> n549
+  n97 --> n549
+  n100 --> n549
+  n547 --> n549
+  n548 --> n549
+  n549 --> n550
+  n44 --> n551
+  n50 --> n551
+  n11 --> n552
+  n1 --> n553
+  n5 --> n553
+  n6 --> n553
+  n8 --> n553
+  n37 --> n553
+  n552 --> n553
+  n38 --> n553
+  n30 --> n554
+  n32 --> n555
+  n34 --> n555
+  n39 --> n555
+  n42 --> n555
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2152,16 +2169,21 @@ graph TD
   n538["R508"]:::proven
   n539["R509"]:::proven
   n540["R510"]:::proven
-  n541["R70"]:::proven
-  n542["R87"]:::proven
-  n543["R94"]:::proven
-  n544["R35"]:::proven
-  n545["R48"]:::proven
-  n546["R11"]:::proven
-  n547["R2"]:::proven
-  n548["N1"]:::notFormalized
-  n549["N2"]:::notFormalized
-  n550["N4"]:::notFormalized
+  n541["R511"]:::proven
+  n542["R512"]:::proven
+  n543["R513"]:::proven
+  n544["R514"]:::proven
+  n545["R515"]:::proven
+  n546["R70"]:::proven
+  n547["R87"]:::proven
+  n548["R94"]:::proven
+  n549["R35"]:::proven
+  n550["R48"]:::proven
+  n551["R11"]:::proven
+  n552["R2"]:::proven
+  n553["N1"]:::notFormalized
+  n554["N2"]:::notFormalized
+  n555["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3230,68 +3252,80 @@ graph TD
   n198 -.-> n539
   n532 -.-> n539
   n197 --> n540
-  n44 --> n541
-  n57 --> n541
-  n45 --> n541
-  n101 --> n541
-  n102 --> n541
-  n103 --> n541
-  n78 --> n541
-  n77 --> n541
-  n80 --> n541
-  n60 -.-> n541
-  n93 --> n544
-  n55 --> n544
-  n94 --> n544
-  n81 --> n544
-  n91 --> n544
-  n84 --> n544
-  n58 --> n544
-  n87 --> n544
-  n97 --> n544
-  n543 --> n544
-  n44 --> n544
-  n73 --> n544
-  n56 --> n544
-  n100 --> n544
-  n92 --> n544
-  n85 --> n544
-  n53 --> n544
-  n45 --> n544
-  n89 --> n544
-  n90 --> n544
-  n542 --> n544
-  n82 --> n544
-  n74 --> n544
-  n83 --> n544
-  n76 --> n544
-  n75 --> n544
-  n88 -.-> n544
-  n55 --> n545
-  n544 --> n545
-  n81 --> n545
-  n91 --> n545
-  n84 --> n545
-  n58 --> n545
-  n87 --> n545
-  n73 --> n545
-  n45 --> n545
-  n100 --> n545
-  n44 -.-> n546
-  n50 -.-> n546
-  n11 -.-> n547
-  n1 -.-> n548
-  n5 -.-> n548
-  n6 -.-> n548
-  n8 -.-> n548
-  n37 -.-> n548
-  n547 -.-> n548
-  n38 -.-> n548
-  n30 -.-> n549
-  n32 -.-> n550
-  n34 -.-> n550
-  n39 -.-> n550
-  n42 -.-> n550
+  n125 -.-> n541
+  n265 -.-> n541
+  n125 -.-> n542
+  n265 -.-> n542
+  n541 -.-> n542
+  n522 --> n543
+  n235 --> n543
+  n199 -.-> n544
+  n337 -.-> n544
+  n532 -.-> n544
+  n228 -.-> n545
+  n423 -.-> n545
+  n44 --> n546
+  n57 --> n546
+  n45 --> n546
+  n101 --> n546
+  n102 --> n546
+  n103 --> n546
+  n78 --> n546
+  n77 --> n546
+  n80 --> n546
+  n60 -.-> n546
+  n93 --> n549
+  n55 --> n549
+  n94 --> n549
+  n81 --> n549
+  n91 --> n549
+  n84 --> n549
+  n58 --> n549
+  n87 --> n549
+  n97 --> n549
+  n548 --> n549
+  n44 --> n549
+  n73 --> n549
+  n56 --> n549
+  n100 --> n549
+  n92 --> n549
+  n85 --> n549
+  n53 --> n549
+  n45 --> n549
+  n89 --> n549
+  n90 --> n549
+  n547 --> n549
+  n82 --> n549
+  n74 --> n549
+  n83 --> n549
+  n76 --> n549
+  n75 --> n549
+  n88 -.-> n549
+  n55 --> n550
+  n549 --> n550
+  n81 --> n550
+  n91 --> n550
+  n84 --> n550
+  n58 --> n550
+  n87 --> n550
+  n73 --> n550
+  n45 --> n550
+  n100 --> n550
+  n44 -.-> n551
+  n50 -.-> n551
+  n11 -.-> n552
+  n1 -.-> n553
+  n5 -.-> n553
+  n6 -.-> n553
+  n8 -.-> n553
+  n37 -.-> n553
+  n552 -.-> n553
+  n38 -.-> n553
+  n30 -.-> n554
+  n32 -.-> n555
+  n34 -.-> n555
+  n39 -.-> n555
+  n42 -.-> n555
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4909,7 +4943,7 @@ Exploration, development and oil and gas property expenses are pooled, less assi
 
 A corporation may renounce to a flow-through share investor its exploration (or development) expenses of the 24 months after the agreement, less assistance and excluded expenses, up to the consideration for the share and its pool; the investor incurs them and the corporation never did; an excess is reduced. Under the look-back, expenses of the next year are deemed incurred at the end of this one, and Part XII.6 charges monthly interest (and 10% in December) on what is not yet spent. Proven: never more than the consideration, the pool moves from the corporation to the investor, the reduced and excess amounts add up, and once spent there is no tax.
 
-**Lean:** [`Canteen.ITA.FlowThroughShares.Renunciation.cap`](../../Canteen/ITA/S66/FlowThroughShares.lean#L62), [`Canteen.ITA.FlowThroughShares.Renunciation.renounced`](../../Canteen/ITA/S66/FlowThroughShares.lean#L67), [`Canteen.ITA.FlowThroughShares.Renunciation.excess`](../../Canteen/ITA/S66/FlowThroughShares.lean#L70), [`Canteen.ITA.FlowThroughShares.Renunciation.poolAfter`](../../Canteen/ITA/S66/FlowThroughShares.lean#L76), [`Canteen.ITA.FlowThroughShares.LookBack.applies`](../../Canteen/ITA/S66/FlowThroughShares.lean#L94), [`Canteen.ITA.FlowThroughShares.monthTax`](../../Canteen/ITA/S66/FlowThroughShares.lean#L109), [`Canteen.ITA.FlowThroughShares.tax`](../../Canteen/ITA/S66/FlowThroughShares.lean#L114), [`Canteen.ITA.FlowThroughShares.renounced_le_consideration`](../../Canteen/ITA/S66/FlowThroughShares.lean#L127), [`Canteen.ITA.FlowThroughShares.conserved`](../../Canteen/ITA/S66/FlowThroughShares.lean#L135), [`Canteen.ITA.FlowThroughShares.excess_add`](../../Canteen/ITA/S66/FlowThroughShares.lean#L145), [`Canteen.ITA.FlowThroughShares.spent_no_tax`](../../Canteen/ITA/S66/FlowThroughShares.lean#L152)
+**Lean:** [`Canteen.ITA.FlowThroughShares.Renunciation.cap`](../../Canteen/ITA/S66/FlowThroughShares.lean#L65), [`Canteen.ITA.FlowThroughShares.Renunciation.renounced`](../../Canteen/ITA/S66/FlowThroughShares.lean#L70), [`Canteen.ITA.FlowThroughShares.Renunciation.excess`](../../Canteen/ITA/S66/FlowThroughShares.lean#L73), [`Canteen.ITA.FlowThroughShares.Renunciation.poolAfter`](../../Canteen/ITA/S66/FlowThroughShares.lean#L79), [`Canteen.ITA.FlowThroughShares.LookBack.applies`](../../Canteen/ITA/S66/FlowThroughShares.lean#L97), [`Canteen.ITA.FlowThroughShares.monthTax`](../../Canteen/ITA/S66/FlowThroughShares.lean#L112), [`Canteen.ITA.FlowThroughShares.tax`](../../Canteen/ITA/S66/FlowThroughShares.lean#L117), [`Canteen.ITA.FlowThroughShares.renounced_le_consideration`](../../Canteen/ITA/S66/FlowThroughShares.lean#L130), [`Canteen.ITA.FlowThroughShares.conserved`](../../Canteen/ITA/S66/FlowThroughShares.lean#L138), [`Canteen.ITA.FlowThroughShares.excess_add`](../../Canteen/ITA/S66/FlowThroughShares.lean#L148), [`Canteen.ITA.FlowThroughShares.spent_no_tax`](../../Canteen/ITA/S66/FlowThroughShares.lean#L155)
 
 ### R171. Amounts owed by non-residents
 
@@ -5141,7 +5175,7 @@ Aggregate investment income is net taxable capital gains (less net capital losse
 
 A certified Canadian film or video production earns a refundable credit of 25% of its labour expenditure, capped at 60% of the production's cost net of assistance (so at most 15% of it), which then reduces the production's cost; an accredited production services company earns 16% of its Canadian labour expenditure net of assistance. Proven: the 15% cap, no credit without the certificate, and the 16% cap.
 
-**Lean:** [`Canteen.ITA.FilmCredits.Production.paraA`](../../Canteen/ITA/S125_4/FilmCredits.lean#L42), [`Canteen.ITA.FilmCredits.Production.paraB`](../../Canteen/ITA/S125_4/FilmCredits.lean#L46), [`Canteen.ITA.FilmCredits.Production.qualified`](../../Canteen/ITA/S125_4/FilmCredits.lean#L49), [`Canteen.ITA.FilmCredits.Production.credit`](../../Canteen/ITA/S125_4/FilmCredits.lean#L52), [`Canteen.ITA.FilmCredits.Production.costAfterCredit`](../../Canteen/ITA/S125_4/FilmCredits.lean#L55), [`Canteen.ITA.FilmCredits.Services.qualified`](../../Canteen/ITA/S125_4/FilmCredits.lean#L71), [`Canteen.ITA.FilmCredits.Services.credit`](../../Canteen/ITA/S125_4/FilmCredits.lean#L75), [`Canteen.ITA.FilmCredits.fifteen_percent`](../../Canteen/ITA/S125_4/FilmCredits.lean#L87), [`Canteen.ITA.FilmCredits.uncertified`](../../Canteen/ITA/S125_4/FilmCredits.lean#L95), [`Canteen.ITA.FilmCredits.services_le`](../../Canteen/ITA/S125_4/FilmCredits.lean#L98)
+**Lean:** [`Canteen.ITA.FilmCredits.Production.paraA`](../../Canteen/ITA/S125_4/FilmCredits.lean#L44), [`Canteen.ITA.FilmCredits.Production.paraB`](../../Canteen/ITA/S125_4/FilmCredits.lean#L48), [`Canteen.ITA.FilmCredits.Production.qualified`](../../Canteen/ITA/S125_4/FilmCredits.lean#L51), [`Canteen.ITA.FilmCredits.Production.credit`](../../Canteen/ITA/S125_4/FilmCredits.lean#L54), [`Canteen.ITA.FilmCredits.Production.costAfterCredit`](../../Canteen/ITA/S125_4/FilmCredits.lean#L57), [`Canteen.ITA.FilmCredits.Services.qualified`](../../Canteen/ITA/S125_4/FilmCredits.lean#L73), [`Canteen.ITA.FilmCredits.Services.credit`](../../Canteen/ITA/S125_4/FilmCredits.lean#L77), [`Canteen.ITA.FilmCredits.fifteen_percent`](../../Canteen/ITA/S125_4/FilmCredits.lean#L89), [`Canteen.ITA.FilmCredits.uncertified`](../../Canteen/ITA/S125_4/FilmCredits.lean#L97), [`Canteen.ITA.FilmCredits.services_le`](../../Canteen/ITA/S125_4/FilmCredits.lean#L100)
 
 ### R200. The clean technology investment tax credit
 
@@ -7493,7 +7527,7 @@ For the surplus rules, each member of a partnership (including through tiers) is
 
 A prescribed building is a building or grain elevator on owned or leased land in Class 1, 3, 6, 20, 24 or 27, Class 8(c) to (e) or Class 10(g); prescribed machinery and equipment is other property in the listed classes and paragraphs (Class 8 other than rolling stock, Class 10(a) other than highway vehicles unless a heavy logging truck, Classes 21 to 53 as listed, Class 43.1(c) and 43.2(a), and property that would be in Class 10 but for Classes 28, 41, 41.1 and 41.2); and prescribed energy property is other property in Class 17(a.1)(i), 43.1, 43.2 or 48. Only prescribed property can be qualified property earning the Atlantic investment tax credit.
 
-**Lean:** [`Canteen.ITA.PrescribedInvestmentProperty.Placement`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L37), [`Canteen.ITA.PrescribedInvestmentProperty.Placement.inClass`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L43), [`Canteen.ITA.PrescribedInvestmentProperty.Placement.is`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L44), [`Canteen.ITA.PrescribedInvestmentProperty.Property`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L46), [`Canteen.ITA.PrescribedInvestmentProperty.Property.butForIs`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L62), [`Canteen.ITA.PrescribedInvestmentProperty.Property.prescribedBuilding`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L67), [`Canteen.ITA.PrescribedInvestmentProperty.Property.machinery`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L74), [`Canteen.ITA.PrescribedInvestmentProperty.Property.energy`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L95), [`Canteen.ITA.PrescribedInvestmentProperty.Property.prescribed`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L100), [`Canteen.ITA.PrescribedInvestmentProperty.credit`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L102), [`Canteen.ITA.PrescribedInvestmentProperty.explain`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L120), [`Canteen.ITA.PrescribedInvestmentProperty.car_not_machinery`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L108), [`Canteen.ITA.PrescribedInvestmentProperty.not_prescribed_nil`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L113), [`Canteen.ITA.PrescribedInvestmentProperty.building_excludes_energy`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L117)
+**Lean:** [`Canteen.ITA.PrescribedInvestmentProperty.Placement`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L38), [`Canteen.ITA.PrescribedInvestmentProperty.Placement.inClass`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L44), [`Canteen.ITA.PrescribedInvestmentProperty.Placement.is`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L45), [`Canteen.ITA.PrescribedInvestmentProperty.Property`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L47), [`Canteen.ITA.PrescribedInvestmentProperty.Property.butForIs`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L63), [`Canteen.ITA.PrescribedInvestmentProperty.Property.prescribedBuilding`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L68), [`Canteen.ITA.PrescribedInvestmentProperty.Property.machinery`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L75), [`Canteen.ITA.PrescribedInvestmentProperty.Property.energy`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L96), [`Canteen.ITA.PrescribedInvestmentProperty.Property.prescribed`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L101), [`Canteen.ITA.PrescribedInvestmentProperty.credit`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L103), [`Canteen.ITA.PrescribedInvestmentProperty.explain`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L121), [`Canteen.ITA.PrescribedInvestmentProperty.car_not_machinery`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L109), [`Canteen.ITA.PrescribedInvestmentProperty.not_prescribed_nil`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L114), [`Canteen.ITA.PrescribedInvestmentProperty.building_excludes_energy`](../../Canteen/ITA/S127/PrescribedInvestmentProperty.lean#L118)
 
 ### R542. A trust's gains that keep the capital gains deduction: 104(21.2)
 
@@ -7638,6 +7672,46 @@ A Canadian development or oil and gas property expense is accelerated if incurre
 A corporation with resource activities takes off its adjusted business income the excess of its net resource income (resource profits, section 59 inclusions over section 64 deductions, less section 65 deductions and the specified percentage of resource profits not in Canadian resource profits or earned depletion base) over its net resource adjustment, and refund interest, and off its costs of capital and labour the parts used in resource activities. A partnership member's cost of capital and labour, and their manufacturing and processing parts, add its share (by income or loss) of the partnership's; partnership property's gross cost is its capital cost once available for use, or a majority-interest partner's gross cost.
 
 **Lean:** [`Canteen.ITA.ManufacturingAdjustments.Resource`](../../Canteen/ITA/S125_1/ManufacturingAdjustments.lean#L44), [`Canteen.ITA.ManufacturingAdjustments.Resource.has`](../../Canteen/ITA/S125_1/ManufacturingAdjustments.lean#L69), [`Canteen.ITA.ManufacturingAdjustments.Resource.netIncome`](../../Canteen/ITA/S125_1/ManufacturingAdjustments.lean#L71), [`Canteen.ITA.ManufacturingAdjustments.Resource.netAdjustment`](../../Canteen/ITA/S125_1/ManufacturingAdjustments.lean#L76), [`Canteen.ITA.ManufacturingAdjustments.Resource.adjustedBusinessIncome`](../../Canteen/ITA/S125_1/ManufacturingAdjustments.lean#L80), [`Canteen.ITA.ManufacturingAdjustments.Costs`](../../Canteen/ITA/S125_1/ManufacturingAdjustments.lean#L86), [`Canteen.ITA.ManufacturingAdjustments.Member`](../../Canteen/ITA/S125_1/ManufacturingAdjustments.lean#L100), [`Canteen.ITA.ManufacturingAdjustments.Member.share`](../../Canteen/ITA/S125_1/ManufacturingAdjustments.lean#L108), [`Canteen.ITA.ManufacturingAdjustments.Member.costOfCapital`](../../Canteen/ITA/S125_1/ManufacturingAdjustments.lean#L111), [`Canteen.ITA.ManufacturingAdjustments.Member.costOfLabour`](../../Canteen/ITA/S125_1/ManufacturingAdjustments.lean#L115), [`Canteen.ITA.ManufacturingAdjustments.Member.qualifiedCapital`](../../Canteen/ITA/S125_1/ManufacturingAdjustments.lean#L117), [`Canteen.ITA.ManufacturingAdjustments.Member.qualifiedLabour`](../../Canteen/ITA/S125_1/ManufacturingAdjustments.lean#L122), [`Canteen.ITA.ManufacturingAdjustments.Member.mpCapital`](../../Canteen/ITA/S125_1/ManufacturingAdjustments.lean#L124), [`Canteen.ITA.ManufacturingAdjustments.Member.mpLabour`](../../Canteen/ITA/S125_1/ManufacturingAdjustments.lean#L125), [`Canteen.ITA.ManufacturingAdjustments.grossCost`](../../Canteen/ITA/S125_1/ManufacturingAdjustments.lean#L127), [`Canteen.ITA.ManufacturingAdjustments.resourceFacts`](../../Canteen/ITA/S125_1/ManufacturingAdjustments.lean#L134), [`Canteen.ITA.ManufacturingAdjustments.memberFacts`](../../Canteen/ITA/S125_1/ManufacturingAdjustments.lean#L142), [`Canteen.ITA.ManufacturingAdjustments.no_resource_same`](../../Canteen/ITA/S125_1/ManufacturingAdjustments.lean#L149), [`Canteen.ITA.ManufacturingAdjustments.abi_le`](../../Canteen/ITA/S125_1/ManufacturingAdjustments.lean#L152), [`Canteen.ITA.ManufacturingAdjustments.mp_capital_le`](../../Canteen/ITA/S125_1/ManufacturingAdjustments.lean#L157), [`Canteen.ITA.ManufacturingAdjustments.member_capital_same`](../../Canteen/ITA/S125_1/ManufacturingAdjustments.lean#L159), [`Canteen.ITA.ManufacturingAdjustments.explain`](../../Canteen/ITA/S125_1/ManufacturingAdjustments.lean#L163)
+
+### R511. What the capital cost allowance classes leave out, leaseholds, additions, and non-residential buildings
+
+**Status:** proven · **Citation:** Income Tax Regulations 1100(1)(a.1), (a.2), 1102(1) to (5.1), (19) to (20.1), (23) to (25), 1104(2) · **Uses:** R96, R236
+
+No class includes property whose cost is otherwise deductible, inventory, property not acquired to earn income, section 37 property, art and antiques above set costs (other than Canadian works or rollovers), 18(1)(l) property, linefill, a partner's interest in partnership property, or land. A leasehold interest is a building if the tenant built, added to or substantially altered it, or bought it after 1975 from a tenant who did; otherwise it is a leasehold interest. An addition to property that would now be in another class joins that class. A new non-residential building in its own class earns an extra 6% if 90% of its floor space is manufacturing, or 2% if 90% is non-residential; an addition to a building not in its own class counts as a separate building, tested with the building.
+
+**Lean:** [`Canteen.ITA.PropertyInClasses.Art`](../../Canteen/ITA/S13/PropertyInClasses.lean#L53), [`Canteen.ITA.PropertyInClasses.Art.caught`](../../Canteen/ITA/S13/PropertyInClasses.lean#L64), [`Canteen.ITA.PropertyInClasses.Reason`](../../Canteen/ITA/S13/PropertyInClasses.lean#L70), [`Canteen.ITA.PropertyInClasses.Property`](../../Canteen/ITA/S13/PropertyInClasses.lean#L75), [`Canteen.ITA.PropertyInClasses.Property.reasons`](../../Canteen/ITA/S13/PropertyInClasses.lean#L96), [`Canteen.ITA.PropertyInClasses.Property.inClass`](../../Canteen/ITA/S13/PropertyInClasses.lean#L105), [`Canteen.ITA.PropertyInClasses.LeaseholdOrigin`](../../Canteen/ITA/S13/PropertyInClasses.lean#L109), [`Canteen.ITA.PropertyInClasses.LeaseholdTreatment`](../../Canteen/ITA/S13/PropertyInClasses.lean#L120), [`Canteen.ITA.PropertyInClasses.leasehold`](../../Canteen/ITA/S13/PropertyInClasses.lean#L127), [`Canteen.ITA.PropertyInClasses.additionClass`](../../Canteen/ITA/S13/PropertyInClasses.lean#L136), [`Canteen.ITA.PropertyInClasses.nonArmsLengthFor1102_14`](../../Canteen/ITA/S13/PropertyInClasses.lean#L141), [`Canteen.ITA.PropertyInClasses.nonArmsLengthForIncentives`](../../Canteen/ITA/S13/PropertyInClasses.lean#L144), [`Canteen.ITA.PropertyInClasses.Building`](../../Canteen/ITA/S13/PropertyInClasses.lean#L150), [`Canteen.ITA.PropertyInClasses.Building.eligible`](../../Canteen/ITA/S13/PropertyInClasses.lean#L166), [`Canteen.ITA.PropertyInClasses.ratePct`](../../Canteen/ITA/S13/PropertyInClasses.lean#L170), [`Canteen.ITA.PropertyInClasses.Building.additionalAllowance`](../../Canteen/ITA/S13/PropertyInClasses.lean#L174), [`Canteen.ITA.PropertyInClasses.Addition`](../../Canteen/ITA/S13/PropertyInClasses.lean#L179), [`Canteen.ITA.PropertyInClasses.Addition.separateBuilding`](../../Canteen/ITA/S13/PropertyInClasses.lean#L188), [`Canteen.ITA.PropertyInClasses.Addition.additionalAllowance`](../../Canteen/ITA/S13/PropertyInClasses.lean#L190), [`Canteen.ITA.PropertyInClasses.costDate`](../../Canteen/ITA/S13/PropertyInClasses.lean#L196), [`Canteen.ITA.PropertyInClasses.land_out`](../../Canteen/ITA/S13/PropertyInClasses.lean#L202), [`Canteen.ITA.PropertyInClasses.canadian_work_in`](../../Canteen/ITA/S13/PropertyInClasses.lean#L205), [`Canteen.ITA.PropertyInClasses.built_is_building`](../../Canteen/ITA/S13/PropertyInClasses.lean#L207), [`Canteen.ITA.PropertyInClasses.no_allowance_shared`](../../Canteen/ITA/S13/PropertyInClasses.lean#L209), [`Canteen.ITA.PropertyInClasses.rate_le`](../../Canteen/ITA/S13/PropertyInClasses.lean#L213), [`Canteen.ITA.PropertyInClasses.explain`](../../Canteen/ITA/S13/PropertyInClasses.lean#L218)
+
+### R512. Elections to change a property's capital cost allowance class
+
+**Status:** proven · **Citation:** Income Tax Regulations 1103 · **Uses:** R96, R236, R511
+
+A taxpayer may elect to put all its Classes 2 to 12 property of a business into Class 1, Classes 19 and 21 into Class 8, Class 20 into Class 1, 3 or 6, Class 7 property into Class 35, and a property out of Class 44 or Classes 54 to 56; on replacing a property with one of another class in the same year, where each would have been in the other's class, it may elect to dispose of the old property from the new class. Pooled office equipment returns to its class at the start of the fifth year after the first year of use. An election must be made by the return's deadline, and applies from that year on.
+
+**Lean:** [`Canteen.ITA.ClassElections.Election`](../../Canteen/ITA/S13/ClassElections.lean#L36), [`Canteen.ITA.ClassElections.class1Eligible`](../../Canteen/ITA/S13/ClassElections.lean#L51), [`Canteen.ITA.ClassElections.Election.apply`](../../Canteen/ITA/S13/ClassElections.lean#L53), [`Canteen.ITA.ClassElections.Made`](../../Canteen/ITA/S13/ClassElections.lean#L62), [`Canteen.ITA.ClassElections.Made.valid`](../../Canteen/ITA/S13/ClassElections.lean#L70), [`Canteen.ITA.ClassElections.Made.effective`](../../Canteen/ITA/S13/ClassElections.lean#L73), [`Canteen.ITA.ClassElections.classIn`](../../Canteen/ITA/S13/ClassElections.lean#L76), [`Canteen.ITA.ClassElections.Replacement`](../../Canteen/ITA/S13/ClassElections.lean#L82), [`Canteen.ITA.ClassElections.Replacement.applies`](../../Canteen/ITA/S13/ClassElections.lean#L95), [`Canteen.ITA.ClassElections.Replacement.disposedFrom`](../../Canteen/ITA/S13/ClassElections.lean#L99), [`Canteen.ITA.ClassElections.officePoolTransferred`](../../Canteen/ITA/S13/ClassElections.lean#L104), [`Canteen.ITA.ClassElections.class1_from_8`](../../Canteen/ITA/S13/ClassElections.lean#L110), [`Canteen.ITA.ClassElections.late_not_effective`](../../Canteen/ITA/S13/ClassElections.lean#L112), [`Canteen.ITA.ClassElections.not_elected_same`](../../Canteen/ITA/S13/ClassElections.lean#L115), [`Canteen.ITA.ClassElections.explain`](../../Canteen/ITA/S13/ClassElections.lean#L118)
+
+### R513. Qualified property for the Atlantic investment tax credit
+
+**Status:** proven · **Citation:** ITA 127(9) "qualified property"; Income Tax Regulations 4609, 4610 · **Uses:** R206, R493
+
+Qualified property is a new prescribed building, machinery and equipment, or (after March 28, 2012) energy generation and conservation property, to be used in Canada (with the offshore region) primarily in manufacturing or processing, farming or fishing, logging, storing grain or harvesting peat, or to produce electricity or steam for such use by the taxpayer or a related person in the Atlantic region, or leased for such use by a leasing, manufacturing or dealing corporation (any lessor for a building). In the Atlantic provinces, the Gaspé Peninsula and the offshore region it earns a 10% credit.
+
+**Lean:** [`Canteen.ITA.QualifiedProperty.Purpose`](../../Canteen/ITA/S127/QualifiedProperty.lean#L39), [`Canteen.ITA.QualifiedProperty.Purpose.qualifying`](../../Canteen/ITA/S127/QualifiedProperty.lean#L43), [`Canteen.ITA.QualifiedProperty.Lessor`](../../Canteen/ITA/S127/QualifiedProperty.lean#L47), [`Canteen.ITA.QualifiedProperty.Use`](../../Canteen/ITA/S127/QualifiedProperty.lean#L54), [`Canteen.ITA.QualifiedProperty.Acquisition`](../../Canteen/ITA/S127/QualifiedProperty.lean#L64), [`Canteen.ITA.QualifiedProperty.after`](../../Canteen/ITA/S127/QualifiedProperty.lean#L78), [`Canteen.ITA.QualifiedProperty.Acquisition.prescribed`](../../Canteen/ITA/S127/QualifiedProperty.lean#L80), [`Canteen.ITA.QualifiedProperty.Acquisition.useOk`](../../Canteen/ITA/S127/QualifiedProperty.lean#L85), [`Canteen.ITA.QualifiedProperty.Acquisition.qualified`](../../Canteen/ITA/S127/QualifiedProperty.lean#L93), [`Canteen.ITA.QualifiedProperty.Acquisition.credit`](../../Canteen/ITA/S127/QualifiedProperty.lean#L96), [`Canteen.ITA.QualifiedProperty.used_not_qualified`](../../Canteen/ITA/S127/QualifiedProperty.lean#L102), [`Canteen.ITA.QualifiedProperty.credit_le`](../../Canteen/ITA/S127/QualifiedProperty.lean#L105), [`Canteen.ITA.QualifiedProperty.unprescribed_not_qualified`](../../Canteen/ITA/S127/QualifiedProperty.lean#L112), [`Canteen.ITA.QualifiedProperty.explain`](../../Canteen/ITA/S127/QualifiedProperty.lean#L116)
+
+### R514. What is a flow-through share: the prescribed share and right tests
+
+**Status:** proven · **Citation:** ITA 66(15) "flow-through share"; Income Tax Regulations 6202.1 · **Uses:** R170, R308, R502
+
+A flow-through share is a share, or a right to acquire one, of a principal-business corporation issued under a written agreement to incur and renounce, within 24 months, exploration or development expenses at least equal to the consideration (not paid in rolled-over property), unless it is prescribed: a share with a fixed, capped or floored preferred dividend or liquidation entitlement, convertible into anything but unprescribed shares or rights, with an obligation to reduce its capital or return the consideration, a guarantee against loss, an expected redemption, return or change within five years, a price set more than 60 days after the agreement, financing from the issuer, or a planned exchange for a prescribed share; a right also if it leads to a prescribed share. Excluded obligations and fair market value resale agreements do not count.
+
+**Lean:** [`Canteen.ITA.FlowThroughShareDefinition.Entitlement`](../../Canteen/ITA/S66/FlowThroughShareDefinition.lean#L49), [`Canteen.ITA.FlowThroughShareDefinition.Entitlement.caught`](../../Canteen/ITA/S66/FlowThroughShareDefinition.lean#L57), [`Canteen.ITA.FlowThroughShareDefinition.Conversion`](../../Canteen/ITA/S66/FlowThroughShareDefinition.lean#L61), [`Canteen.ITA.FlowThroughShareDefinition.Terms`](../../Canteen/ITA/S66/FlowThroughShareDefinition.lean#L68), [`Canteen.ITA.FlowThroughShareDefinition.Issue`](../../Canteen/ITA/S66/FlowThroughShareDefinition.lean#L90), [`Canteen.ITA.FlowThroughShareDefinition.Issue.caught`](../../Canteen/ITA/S66/FlowThroughShareDefinition.lean#L101), [`Canteen.ITA.FlowThroughShareDefinition.Terms.conversionCaught`](../../Canteen/ITA/S66/FlowThroughShareDefinition.lean#L105), [`Canteen.ITA.FlowThroughShareDefinition.prescribedShare`](../../Canteen/ITA/S66/FlowThroughShareDefinition.lean#L107), [`Canteen.ITA.FlowThroughShareDefinition.prescribedRight`](../../Canteen/ITA/S66/FlowThroughShareDefinition.lean#L113), [`Canteen.ITA.FlowThroughShareDefinition.Security`](../../Canteen/ITA/S66/FlowThroughShareDefinition.lean#L120), [`Canteen.ITA.FlowThroughShareDefinition.Agreement`](../../Canteen/ITA/S66/FlowThroughShareDefinition.lean#L126), [`Canteen.ITA.FlowThroughShareDefinition.Agreement.prescribed`](../../Canteen/ITA/S66/FlowThroughShareDefinition.lean#L141), [`Canteen.ITA.FlowThroughShareDefinition.Agreement.flowThrough`](../../Canteen/ITA/S66/FlowThroughShareDefinition.lean#L146), [`Canteen.ITA.FlowThroughShareDefinition.prescribed_not_flow_through`](../../Canteen/ITA/S66/FlowThroughShareDefinition.lean#L152), [`Canteen.ITA.FlowThroughShareDefinition.multiple_not_caught`](../../Canteen/ITA/S66/FlowThroughShareDefinition.lean#L155), [`Canteen.ITA.FlowThroughShareDefinition.financed_prescribed`](../../Canteen/ITA/S66/FlowThroughShareDefinition.lean#L157), [`Canteen.ITA.FlowThroughShareDefinition.explain`](../../Canteen/ITA/S66/FlowThroughShareDefinition.lean#L161)
+
+### R515. What is a Canadian film or video production
+
+**Status:** proven · **Citation:** Income Tax Regulations 1106 · **Uses:** R199, R394
+
+A Canadian film or video production is a certified production, not excluded, of a prescribed taxable Canadian corporation that is a treaty co-production or has a Canadian producer, at least six points for Canadian key creative personnel (two each for director and screenwriter, one each for two lead performers and four other positions; for animation, one each for six positions, the writer and storyboard together, and three kinds of animation work in Canada), the director or screenwriter and a lead (for animation, the director, lead voice and key animation), and at least 75% of service and post-production costs paid to Canadians or in Canada; a documentary short of points only for unoccupied positions qualifies if every occupied one is Canadian. News, sports, reality, advertising and similar productions, and those without Canadian copyright or showing, are excluded.
+
+**Lean:** [`Canteen.ITA.CanadianProduction.Position`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L49), [`Canteen.ITA.CanadianProduction.pts`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L52), [`Canteen.ITA.CanadianProduction.screenwriter`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L54), [`Canteen.ITA.CanadianProduction.LiveAction`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L58), [`Canteen.ITA.CanadianProduction.LiveAction.points`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L69), [`Canteen.ITA.CanadianProduction.LiveAction.keyPositions`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L73), [`Canteen.ITA.CanadianProduction.LiveAction.allOccupiedCanadian`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L77), [`Canteen.ITA.CanadianProduction.Animation`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L82), [`Canteen.ITA.CanadianProduction.b2n`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L97), [`Canteen.ITA.CanadianProduction.Animation.points`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L99), [`Canteen.ITA.CanadianProduction.Animation.keyPositions`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L104), [`Canteen.ITA.CanadianProduction.Kind`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L108), [`Canteen.ITA.CanadianProduction.Kind.points`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L113), [`Canteen.ITA.CanadianProduction.Kind.keyPositions`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L117), [`Canteen.ITA.CanadianProduction.Kind.enoughPoints`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L121), [`Canteen.ITA.CanadianProduction.Genre`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L126), [`Canteen.ITA.CanadianProduction.Genre.excluded`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L131), [`Canteen.ITA.CanadianProduction.Corporation`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L136), [`Canteen.ITA.CanadianProduction.Corporation.prescribed`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L143), [`Canteen.ITA.CanadianProduction.Production`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L147), [`Canteen.ITA.CanadianProduction.Production.excluded`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L168), [`Canteen.ITA.CanadianProduction.Production.costTests`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L172), [`Canteen.ITA.CanadianProduction.Production.canadian`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L176), [`Canteen.ITA.CanadianProduction.excluded_not_canadian`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L184), [`Canteen.ITA.CanadianProduction.live_points_le`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L187), [`Canteen.ITA.CanadianProduction.sports_excluded`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L192), [`Canteen.ITA.CanadianProduction.explain`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L194)
 
 ### R70. A corporation's year, to taxable income and tax
 
