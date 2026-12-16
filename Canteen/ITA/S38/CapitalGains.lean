@@ -75,8 +75,8 @@ structure Disposition where
   reasonableReserve : Cents := 0
   /-- 40(1)(a)(iii)(D): the number of preceding taxation years ending after the disposition. -/
   precedingYears : Nat := 0
-  /-- 40(1.1), (1.2): "1/5" and "4" read as "1/10" and "9" (a transfer to a child, or an intergenerational business
-  transfer). -/
+  /-- 40(1.1) to (1.4): "1/5" and "4" read as "1/10" and "9" (a transfer to a child, an intergenerational business
+  transfer, or a sale to an employee ownership trust or worker cooperative, `EmployeeOwnershipExemption`). -/
   tenYearReserve : Bool := false
   /-- The loss is nil under paragraph 40(2)(g) or (e.1), or subsection 40(3.4) or (3.6). -/
   lossNil : Bool := false

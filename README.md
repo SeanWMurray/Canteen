@@ -562,6 +562,11 @@ Canteen/
     S104/EligibleGains.lean       104(21.2): trust gains that keep the capital gains deduction
     S12/DerivativeForwards.lean   ITA 12(1)(z.7), 20(1)(xx): derivative forward agreements
     S20/IncomeAndDeductionItems.leanITA 12(1), 20(1): remaining business inclusions and deductions
+    S110_6/EmployeeOwnershipExemption.leanITA 110.61, 110.62: sales to employee ownership trusts and worker cooperatives
+    S157/InstalmentBases.lean     Regulation 5301: corporate instalment bases
+    Reg400/PermanentEstablishment.leanRegulations 400(2) and 8201: permanent establishment
+    S248/PreferredShareDefinitions.lean248(1) preferred share definitions and Regulation 6201
+    S248/DispositionAndCostAmount.lean248(1) "disposition" and "cost amount"
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

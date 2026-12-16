@@ -524,6 +524,11 @@ import Canteen.ITA.S127.PrescribedInvestmentProperty
 import Canteen.ITA.S104.EligibleGains
 import Canteen.ITA.S12.DerivativeForwards
 import Canteen.ITA.S20.IncomeAndDeductionItems
+import Canteen.ITA.S110_6.EmployeeOwnershipExemption
+import Canteen.ITA.S157.InstalmentBases
+import Canteen.ITA.Reg400.PermanentEstablishment
+import Canteen.ITA.S248.PreferredShareDefinitions
+import Canteen.ITA.S248.DispositionAndCostAmount
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1094,4 +1099,9 @@ import Canteen.Tests.AffiliatesThroughPartnerships
 import Canteen.Tests.PrescribedInvestmentProperty
 import Canteen.Tests.DerivativeForwards
 import Canteen.Tests.IncomeAndDeductionItems
+import Canteen.Tests.EmployeeOwnershipExemption
+import Canteen.Tests.InstalmentBases
+import Canteen.Tests.PermanentEstablishment
+import Canteen.Tests.PreferredShareDefinitions
+import Canteen.Tests.DispositionAndCostAmount
 import Canteen.Tests.EligibleGains

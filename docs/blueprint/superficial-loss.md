@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 536 statements:** 517 proven, 16 encoded, 3 not formalized.
+**Status of the 541 statements:** 522 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -536,16 +536,21 @@ graph TD
   n523["R542 · A trust's gains that keep the capital gains deduction: 104(21.2)"]:::proven
   n524["R494 · Derivative forward agreements: 248(1), 12(1)(z.7), 20(1)(xx), 53(1)(s), (t), 53(2)(w), (x)"]:::proven
   n525["R495 · Remaining business inclusions and deductions: 12(1)(d.2), (f), (r), (v), (x.1), (x.2); 20(1)(e.2), (g), (ii), (kk), (ll), (m.2), (m.3), (bb), (dd), (ee), (vv)"]:::proven
-  n526["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n527["R87 · The student loan interest credit"]:::proven
-  n528["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n529["R35 · An individual's year, to taxable income and tax"]:::proven
-  n530["R48 · The minimum tax"]:::proven
-  n531["R11 · The principal residence exemption"]:::proven
-  n532["R2 · Cost of the substituted property"]:::proven
-  n533["N1 · Inputs decided by other provisions"]:::notFormalized
-  n534["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n535["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n526["R496 · Sales of a business to an employee ownership trust or a worker cooperative: 110.61, 110.62, 40(1.3), (1.4) and 248(1)"]:::proven
+  n527["R497 · Corporate instalment bases: Regulation 5301"]:::proven
+  n528["R498 · Permanent establishments: Regulations 400(2) and 8201"]:::proven
+  n529["R499 · Short-term, taxable and term preferred shares, and taxable RFI shares"]:::proven
+  n530["R500 · What is a disposition, and the cost amount of a property"]:::proven
+  n531["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n532["R87 · The student loan interest credit"]:::proven
+  n533["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n534["R35 · An individual's year, to taxable income and tax"]:::proven
+  n535["R48 · The minimum tax"]:::proven
+  n536["R11 · The principal residence exemption"]:::proven
+  n537["R2 · Cost of the substituted property"]:::proven
+  n538["N1 · Inputs decided by other provisions"]:::notFormalized
+  n539["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n540["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1490,59 +1495,72 @@ graph TD
   n53 --> n523
   n44 --> n524
   n195 --> n525
-  n44 --> n526
-  n45 --> n526
-  n57 --> n526
-  n60 --> n526
-  n77 --> n526
-  n78 --> n526
-  n80 --> n526
-  n101 --> n526
-  n102 --> n526
-  n103 --> n526
-  n44 --> n529
-  n45 --> n529
-  n53 --> n529
-  n55 --> n529
-  n56 --> n529
-  n58 --> n529
-  n73 --> n529
-  n74 --> n529
-  n75 --> n529
-  n76 --> n529
-  n81 --> n529
-  n82 --> n529
-  n83 --> n529
-  n84 --> n529
-  n85 --> n529
-  n87 --> n529
-  n88 --> n529
-  n89 --> n529
-  n90 --> n529
-  n91 --> n529
-  n92 --> n529
-  n93 --> n529
-  n94 --> n529
-  n97 --> n529
-  n100 --> n529
-  n527 --> n529
-  n528 --> n529
-  n529 --> n530
+  n53 --> n526
+  n190 --> n526
+  n249 --> n527
+  n307 --> n528
+  n185 --> n529
+  n186 --> n529
+  n171 --> n529
+  n290 --> n529
+  n44 --> n530
+  n125 --> n530
+  n176 --> n530
+  n177 --> n530
+  n272 --> n530
   n44 --> n531
-  n50 --> n531
-  n11 --> n532
-  n1 --> n533
-  n5 --> n533
-  n6 --> n533
-  n8 --> n533
-  n37 --> n533
-  n532 --> n533
-  n38 --> n533
-  n30 --> n534
-  n32 --> n535
-  n34 --> n535
-  n39 --> n535
-  n42 --> n535
+  n45 --> n531
+  n57 --> n531
+  n60 --> n531
+  n77 --> n531
+  n78 --> n531
+  n80 --> n531
+  n101 --> n531
+  n102 --> n531
+  n103 --> n531
+  n44 --> n534
+  n45 --> n534
+  n53 --> n534
+  n55 --> n534
+  n56 --> n534
+  n58 --> n534
+  n73 --> n534
+  n74 --> n534
+  n75 --> n534
+  n76 --> n534
+  n81 --> n534
+  n82 --> n534
+  n83 --> n534
+  n84 --> n534
+  n85 --> n534
+  n87 --> n534
+  n88 --> n534
+  n89 --> n534
+  n90 --> n534
+  n91 --> n534
+  n92 --> n534
+  n93 --> n534
+  n94 --> n534
+  n97 --> n534
+  n100 --> n534
+  n532 --> n534
+  n533 --> n534
+  n534 --> n535
+  n44 --> n536
+  n50 --> n536
+  n11 --> n537
+  n1 --> n538
+  n5 --> n538
+  n6 --> n538
+  n8 --> n538
+  n37 --> n538
+  n537 --> n538
+  n38 --> n538
+  n30 --> n539
+  n32 --> n540
+  n34 --> n540
+  n39 --> n540
+  n42 --> n540
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2085,16 +2103,21 @@ graph TD
   n523["R542"]:::proven
   n524["R494"]:::proven
   n525["R495"]:::proven
-  n526["R70"]:::proven
-  n527["R87"]:::proven
-  n528["R94"]:::proven
-  n529["R35"]:::proven
-  n530["R48"]:::proven
-  n531["R11"]:::proven
-  n532["R2"]:::proven
-  n533["N1"]:::notFormalized
-  n534["N2"]:::notFormalized
-  n535["N4"]:::notFormalized
+  n526["R496"]:::proven
+  n527["R497"]:::proven
+  n528["R498"]:::proven
+  n529["R499"]:::proven
+  n530["R500"]:::proven
+  n531["R70"]:::proven
+  n532["R87"]:::proven
+  n533["R94"]:::proven
+  n534["R35"]:::proven
+  n535["R48"]:::proven
+  n536["R11"]:::proven
+  n537["R2"]:::proven
+  n538["N1"]:::notFormalized
+  n539["N2"]:::notFormalized
+  n540["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3126,68 +3149,81 @@ graph TD
   n53 -.-> n523
   n44 -.-> n524
   n195 --> n525
-  n44 --> n526
-  n57 --> n526
-  n45 --> n526
-  n101 --> n526
-  n102 --> n526
-  n103 --> n526
-  n78 --> n526
-  n77 --> n526
-  n80 --> n526
-  n60 -.-> n526
-  n93 --> n529
-  n55 --> n529
-  n94 --> n529
-  n81 --> n529
-  n91 --> n529
-  n84 --> n529
-  n58 --> n529
-  n87 --> n529
-  n97 --> n529
-  n528 --> n529
-  n44 --> n529
-  n73 --> n529
-  n56 --> n529
-  n100 --> n529
-  n92 --> n529
-  n85 --> n529
-  n53 --> n529
-  n45 --> n529
-  n89 --> n529
-  n90 --> n529
-  n527 --> n529
-  n82 --> n529
-  n74 --> n529
-  n83 --> n529
-  n76 --> n529
-  n75 --> n529
-  n88 -.-> n529
-  n55 --> n530
-  n529 --> n530
-  n81 --> n530
-  n91 --> n530
-  n84 --> n530
-  n58 --> n530
-  n87 --> n530
-  n73 --> n530
-  n45 --> n530
-  n100 --> n530
-  n44 -.-> n531
-  n50 -.-> n531
-  n11 -.-> n532
-  n1 -.-> n533
-  n5 -.-> n533
-  n6 -.-> n533
-  n8 -.-> n533
-  n37 -.-> n533
-  n532 -.-> n533
-  n38 -.-> n533
-  n30 -.-> n534
-  n32 -.-> n535
-  n34 -.-> n535
-  n39 -.-> n535
-  n42 -.-> n535
+  n53 -.-> n526
+  n190 -.-> n526
+  n249 -.-> n527
+  n307 -.-> n528
+  n185 -.-> n529
+  n186 -.-> n529
+  n171 -.-> n529
+  n290 -.-> n529
+  n44 -.-> n530
+  n125 -.-> n530
+  n176 -.-> n530
+  n177 -.-> n530
+  n272 -.-> n530
+  n44 --> n531
+  n57 --> n531
+  n45 --> n531
+  n101 --> n531
+  n102 --> n531
+  n103 --> n531
+  n78 --> n531
+  n77 --> n531
+  n80 --> n531
+  n60 -.-> n531
+  n93 --> n534
+  n55 --> n534
+  n94 --> n534
+  n81 --> n534
+  n91 --> n534
+  n84 --> n534
+  n58 --> n534
+  n87 --> n534
+  n97 --> n534
+  n533 --> n534
+  n44 --> n534
+  n73 --> n534
+  n56 --> n534
+  n100 --> n534
+  n92 --> n534
+  n85 --> n534
+  n53 --> n534
+  n45 --> n534
+  n89 --> n534
+  n90 --> n534
+  n532 --> n534
+  n82 --> n534
+  n74 --> n534
+  n83 --> n534
+  n76 --> n534
+  n75 --> n534
+  n88 -.-> n534
+  n55 --> n535
+  n534 --> n535
+  n81 --> n535
+  n91 --> n535
+  n84 --> n535
+  n58 --> n535
+  n87 --> n535
+  n73 --> n535
+  n45 --> n535
+  n100 --> n535
+  n44 -.-> n536
+  n50 -.-> n536
+  n11 -.-> n537
+  n1 -.-> n538
+  n5 -.-> n538
+  n6 -.-> n538
+  n8 -.-> n538
+  n37 -.-> n538
+  n537 -.-> n538
+  n38 -.-> n538
+  n30 -.-> n539
+  n32 -.-> n540
+  n34 -.-> n540
+  n39 -.-> n540
+  n42 -.-> n540
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4693,7 +4729,7 @@ The dividend refund is made only on a return filed within three years, for divid
 
 A taxable Canadian corporation paying dividends on taxable preferred shares beyond a $500,000 allowance (ground by last year's such dividends over $1 million, shared among associated corporations) pays 40% on short-term preferred shares and elected classes, and 25% on others, and deducts 3.5 times that tax in computing taxable income. Proven: the allowance is at most $500,000, dividends within it bear no tax, and the deduction after 2011 is 3.5 times the tax.
 
-**Lean:** [`Canteen.ITA.PreferredShareTax.baseAllowance`](../../Canteen/ITA/S191/PreferredShareTax.lean#L48), [`Canteen.ITA.PreferredShareTax.allowance`](../../Canteen/ITA/S191/PreferredShareTax.lean#L51), [`Canteen.ITA.PreferredShareTax.shortTermRate`](../../Canteen/ITA/S191/PreferredShareTax.lean#L58), [`Canteen.ITA.PreferredShareTax.tax`](../../Canteen/ITA/S191/PreferredShareTax.lean#L61), [`Canteen.ITA.PreferredShareTax.multiplierTenths`](../../Canteen/ITA/S191/PreferredShareTax.lean#L71), [`Canteen.ITA.PreferredShareTax.deduction`](../../Canteen/ITA/S191/PreferredShareTax.lean#L74), [`Canteen.ITA.PreferredShareTax.base_le`](../../Canteen/ITA/S191/PreferredShareTax.lean#L84), [`Canteen.ITA.PreferredShareTax.within_allowance`](../../Canteen/ITA/S191/PreferredShareTax.lean#L89), [`Canteen.ITA.PreferredShareTax.deduction_after_2011`](../../Canteen/ITA/S191/PreferredShareTax.lean#L94)
+**Lean:** [`Canteen.ITA.PreferredShareTax.baseAllowance`](../../Canteen/ITA/S191/PreferredShareTax.lean#L49), [`Canteen.ITA.PreferredShareTax.allowance`](../../Canteen/ITA/S191/PreferredShareTax.lean#L52), [`Canteen.ITA.PreferredShareTax.shortTermRate`](../../Canteen/ITA/S191/PreferredShareTax.lean#L59), [`Canteen.ITA.PreferredShareTax.tax`](../../Canteen/ITA/S191/PreferredShareTax.lean#L62), [`Canteen.ITA.PreferredShareTax.multiplierTenths`](../../Canteen/ITA/S191/PreferredShareTax.lean#L72), [`Canteen.ITA.PreferredShareTax.deduction`](../../Canteen/ITA/S191/PreferredShareTax.lean#L75), [`Canteen.ITA.PreferredShareTax.base_le`](../../Canteen/ITA/S191/PreferredShareTax.lean#L85), [`Canteen.ITA.PreferredShareTax.within_allowance`](../../Canteen/ITA/S191/PreferredShareTax.lean#L90), [`Canteen.ITA.PreferredShareTax.deduction_after_2011`](../../Canteen/ITA/S191/PreferredShareTax.lean#L95)
 
 ### R157. Part IV.1, and the tax on personal services business income
 
@@ -5205,7 +5241,7 @@ Property moving between classes takes with it depreciation of at least its cost 
 
 A corporation pays monthly instalments on its estimated tax, its first instalment base, or its second base for two months and the rest of the first over ten; a small-CCPC (associated taxable income up to $500,000, taxable capital up to $10 million, claiming the small business deduction, compliant) may pay quarterly; none if the tax or base is $3,000 or less; and interest is measured against whichever method gives the least total. Proven: current-method instalments never exceed the tax, the two-base method never exceeds the first base, small taxes need no instalments, and the required total is never more than any method's.
 
-**Lean:** [`Canteen.ITA.CorporateInstalments.monthly`](../../Canteen/ITA/S157/CorporateInstalments.lean#L42), [`Canteen.ITA.CorporateInstalments.quarterly`](../../Canteen/ITA/S157/CorporateInstalments.lean#L48), [`Canteen.ITA.CorporateInstalments.SmallCcpc.qualifies`](../../Canteen/ITA/S157/CorporateInstalments.lean#L69), [`Canteen.ITA.CorporateInstalments.exempt`](../../Canteen/ITA/S157/CorporateInstalments.lean#L73), [`Canteen.ITA.CorporateInstalments.schedule`](../../Canteen/ITA/S157/CorporateInstalments.lean#L76), [`Canteen.ITA.CorporateInstalments.choose`](../../Canteen/ITA/S157/CorporateInstalments.lean#L80), [`Canteen.ITA.CorporateInstalments.leastMethod`](../../Canteen/ITA/S157/CorporateInstalments.lean#L85), [`Canteen.ITA.CorporateInstalments.required`](../../Canteen/ITA/S157/CorporateInstalments.lean#L88), [`Canteen.ITA.CorporateInstalments.shortfalls`](../../Canteen/ITA/S157/CorporateInstalments.lean#L91), [`Canteen.ITA.CorporateInstalments.balanceDueMonths`](../../Canteen/ITA/S157/CorporateInstalments.lean#L99), [`Canteen.ITA.CorporateInstalments.monthly_current_le`](../../Canteen/ITA/S157/CorporateInstalments.lean#L117), [`Canteen.ITA.CorporateInstalments.two_bases_le`](../../Canteen/ITA/S157/CorporateInstalments.lean#L125), [`Canteen.ITA.CorporateInstalments.small_exempt`](../../Canteen/ITA/S157/CorporateInstalments.lean#L130), [`Canteen.ITA.CorporateInstalments.choose_le`](../../Canteen/ITA/S157/CorporateInstalments.lean#L134), [`Canteen.ITA.CorporateInstalments.least`](../../Canteen/ITA/S157/CorporateInstalments.lean#L140)
+**Lean:** [`Canteen.ITA.CorporateInstalments.monthly`](../../Canteen/ITA/S157/CorporateInstalments.lean#L43), [`Canteen.ITA.CorporateInstalments.quarterly`](../../Canteen/ITA/S157/CorporateInstalments.lean#L49), [`Canteen.ITA.CorporateInstalments.SmallCcpc.qualifies`](../../Canteen/ITA/S157/CorporateInstalments.lean#L70), [`Canteen.ITA.CorporateInstalments.exempt`](../../Canteen/ITA/S157/CorporateInstalments.lean#L74), [`Canteen.ITA.CorporateInstalments.schedule`](../../Canteen/ITA/S157/CorporateInstalments.lean#L77), [`Canteen.ITA.CorporateInstalments.choose`](../../Canteen/ITA/S157/CorporateInstalments.lean#L81), [`Canteen.ITA.CorporateInstalments.leastMethod`](../../Canteen/ITA/S157/CorporateInstalments.lean#L86), [`Canteen.ITA.CorporateInstalments.required`](../../Canteen/ITA/S157/CorporateInstalments.lean#L89), [`Canteen.ITA.CorporateInstalments.shortfalls`](../../Canteen/ITA/S157/CorporateInstalments.lean#L92), [`Canteen.ITA.CorporateInstalments.balanceDueMonths`](../../Canteen/ITA/S157/CorporateInstalments.lean#L100), [`Canteen.ITA.CorporateInstalments.monthly_current_le`](../../Canteen/ITA/S157/CorporateInstalments.lean#L118), [`Canteen.ITA.CorporateInstalments.two_bases_le`](../../Canteen/ITA/S157/CorporateInstalments.lean#L126), [`Canteen.ITA.CorporateInstalments.small_exempt`](../../Canteen/ITA/S157/CorporateInstalments.lean#L131), [`Canteen.ITA.CorporateInstalments.choose_le`](../../Canteen/ITA/S157/CorporateInstalments.lean#L135), [`Canteen.ITA.CorporateInstalments.least`](../../Canteen/ITA/S157/CorporateInstalments.lean#L141)
 
 ### R221. The surplus a foreign affiliate's dividend is paid from
 
@@ -5669,7 +5705,7 @@ When a mutual insurer converts to a stock company, policyholders' ownership righ
 
 A corporation's 10% abatement applies to its taxable income earned in a province, allocated among the provinces where it has permanent establishments: all of it where it has establishments in only one, none where it has none, and otherwise half in proportion to gross revenue and half in proportion to salaries and wages (only one if the other total is nil). Sales go to the establishment in the destination province, else to the negotiator's, and exports to a country with no establishment go where the goods were made; partnership revenue and wages count by the partner's share. Insurers, banks, railways, airlines, carriers and pipelines use their own formulas. Proven: nothing allocated without an establishment, everything with only one, no place over the total, and the bank and airline formulas within the total.
 
-**Lean:** [`Canteen.ITA.ProvincialAllocation.share`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L42), [`Canteen.ITA.ProvincialAllocation.Establishment`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L45), [`Canteen.ITA.ProvincialAllocation.totalRevenue`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L54), [`Canteen.ITA.ProvincialAllocation.totalWages`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L55), [`Canteen.ITA.ProvincialAllocation.allocate`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L57), [`Canteen.ITA.ProvincialAllocation.abatement`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L67), [`Canteen.ITA.ProvincialAllocation.Sale`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L73), [`Canteen.ITA.ProvincialAllocation.attributeSale`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L85), [`Canteen.ITA.ProvincialAllocation.partnershipShare`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L93), [`Canteen.ITA.ProvincialAllocation.insurer`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L98), [`Canteen.ITA.ProvincialAllocation.bank`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L101), [`Canteen.ITA.ProvincialAllocation.halves`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L105), [`Canteen.ITA.ProvincialAllocation.airline`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L108), [`Canteen.ITA.ProvincialAllocation.share_le`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L114), [`Canteen.ITA.ProvincialAllocation.none_here`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L120), [`Canteen.ITA.ProvincialAllocation.only_here`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L128), [`Canteen.ITA.ProvincialAllocation.allocate_le`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L148), [`Canteen.ITA.ProvincialAllocation.bank_le`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L167), [`Canteen.ITA.ProvincialAllocation.airline_le`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L170)
+**Lean:** [`Canteen.ITA.ProvincialAllocation.share`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L43), [`Canteen.ITA.ProvincialAllocation.Establishment`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L46), [`Canteen.ITA.ProvincialAllocation.totalRevenue`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L55), [`Canteen.ITA.ProvincialAllocation.totalWages`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L56), [`Canteen.ITA.ProvincialAllocation.allocate`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L58), [`Canteen.ITA.ProvincialAllocation.abatement`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L68), [`Canteen.ITA.ProvincialAllocation.Sale`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L74), [`Canteen.ITA.ProvincialAllocation.attributeSale`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L86), [`Canteen.ITA.ProvincialAllocation.partnershipShare`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L94), [`Canteen.ITA.ProvincialAllocation.insurer`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L99), [`Canteen.ITA.ProvincialAllocation.bank`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L102), [`Canteen.ITA.ProvincialAllocation.halves`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L106), [`Canteen.ITA.ProvincialAllocation.airline`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L109), [`Canteen.ITA.ProvincialAllocation.share_le`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L115), [`Canteen.ITA.ProvincialAllocation.none_here`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L121), [`Canteen.ITA.ProvincialAllocation.only_here`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L129), [`Canteen.ITA.ProvincialAllocation.allocate_le`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L149), [`Canteen.ITA.ProvincialAllocation.bank_le`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L168), [`Canteen.ITA.ProvincialAllocation.airline_le`](../../Canteen/ITA/Reg400/ProvincialAllocation.lean#L171)
 
 ### R279. Income earned in a province by an individual
 
@@ -7414,6 +7450,46 @@ An agreement over 180 days to buy or sell capital property at a price driven by 
 Business income includes insurance proceeds spent on repairing depreciable property, depreciation built into inventory cost (deducted the next year), an SR&ED pool whose reductions exceed its additions, fuel tax rebates grossed up tenfold less what reduced losses, and refunds of Crown charges; a reserve may be claimed for the unamortized premium on a re-opened bond issue (and brought back the next year); collateral life insurance premiums are deductible up to the net cost of pure insurance and the share relating to the debt; and a corporation's transfer and listing fees, investment counsel, site investigations, utility hook-ups, duties on non-depreciable property and repayments of included amounts are deductible.
 
 **Lean:** [`Canteen.ITA.IncomeAndDeductionItems.insuranceSpent`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L45), [`Canteen.ITA.IncomeAndDeductionItems.negativePool`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L49), [`Canteen.ITA.IncomeAndDeductionItems.FuelRebates`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L54), [`Canteen.ITA.IncomeAndDeductionItems.FuelRebates.inclusion`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L63), [`Canteen.ITA.IncomeAndDeductionItems.crownRebates`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L66), [`Canteen.ITA.IncomeAndDeductionItems.Reopening`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L71), [`Canteen.ITA.IncomeAndDeductionItems.Reopening.qualifies`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L84), [`Canteen.ITA.IncomeAndDeductionItems.Reopening.reserve`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L87), [`Canteen.ITA.IncomeAndDeductionItems.reserveNet`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L91), [`Canteen.ITA.IncomeAndDeductionItems.Collateral`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L96), [`Canteen.ITA.IncomeAndDeductionItems.Collateral.deduction`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L110), [`Canteen.ITA.IncomeAndDeductionItems.Item`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L118), [`Canteen.ITA.IncomeAndDeductionItems.Item.deductible`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L139), [`Canteen.ITA.IncomeAndDeductionItems.deductions`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L150), [`Canteen.ITA.IncomeAndDeductionItems.explain`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L174), [`Canteen.ITA.IncomeAndDeductionItems.negative_pool_zero`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L154), [`Canteen.ITA.IncomeAndDeductionItems.collateral_le_premiums`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L158), [`Canteen.ITA.IncomeAndDeductionItems.reserve_le_premium`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L163), [`Canteen.ITA.IncomeAndDeductionItems.duty_on_depreciable`](../../Canteen/ITA/S20/IncomeAndDeductionItems.lean#L171)
+
+### R496. Sales of a business to an employee ownership trust or a worker cooperative: 110.61, 110.62, 40(1.3), (1.4) and 248(1)
+
+**Status:** proven · **Citation:** ITA 110.61, 110.62; 40(1.3), (1.4); 248(1) "employee ownership trust", "qualifying business", "qualifying business transfer", "worker cooperative", "qualifying cooperative business", "qualifying cooperative conversion", "qualifying cooperative worker" · **Uses:** R19, R161
+
+An individual who sells shares of an active business corporation after 2023 to an employee ownership trust or a worker cooperative, at arm's length and giving up control, may deduct a share of up to $10,000,000 of jointly elected gains (at the inclusion rate, less earlier claims), capped by the year's taxable gains on those shares net of allowable business investment losses, net investment expense and net capital losses used, if the shares were held by related persons and mostly active for 24 months, the business is not a professional corporation and the seller was actively engaged; a disqualifying event within 24 months undoes the deduction, and within the next eight years gives the buyer a gain of the elected amount; anti-avoidance and dividend-stripping rules deny it; and the reserve for unpaid proceeds runs over ten years.
+
+**Lean:** [`Canteen.ITA.EmployeeOwnershipExemption.ppm`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L69), [`Canteen.ITA.EmployeeOwnershipExemption.limit`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L70), [`Canteen.ITA.EmployeeOwnershipExemption.Trust`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L74), [`Canteen.ITA.EmployeeOwnershipExemption.Trust.trusteesOk`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L99), [`Canteen.ITA.EmployeeOwnershipExemption.Trust.qualifies`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L103), [`Canteen.ITA.EmployeeOwnershipExemption.Cooperative`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L107), [`Canteen.ITA.EmployeeOwnershipExemption.Cooperative.qualifies`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L125), [`Canteen.ITA.EmployeeOwnershipExemption.Business`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L131), [`Canteen.ITA.EmployeeOwnershipExemption.Business.qualifies`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L140), [`Canteen.ITA.EmployeeOwnershipExemption.Buyer`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L143), [`Canteen.ITA.EmployeeOwnershipExemption.Buyer.qualifies`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L148), [`Canteen.ITA.EmployeeOwnershipExemption.Transfer`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L154), [`Canteen.ITA.EmployeeOwnershipExemption.Transfer.qualifies`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L168), [`Canteen.ITA.EmployeeOwnershipExemption.Transfer.tenYearReserve`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L173), [`Canteen.ITA.EmployeeOwnershipExemption.Seller`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L178), [`Canteen.ITA.EmployeeOwnershipExemption.Election`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L193), [`Canteen.ITA.EmployeeOwnershipExemption.Election.valid`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L200), [`Canteen.ITA.EmployeeOwnershipExemption.eligible`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L203), [`Canteen.ITA.EmployeeOwnershipExemption.Denials`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L210), [`Canteen.ITA.EmployeeOwnershipExemption.Denials.any`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L221), [`Canteen.ITA.EmployeeOwnershipExemption.Year`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L225), [`Canteen.ITA.EmployeeOwnershipExemption.Year.b`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L244), [`Canteen.ITA.EmployeeOwnershipExemption.Year.d`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L246), [`Canteen.ITA.EmployeeOwnershipExemption.Year.capA`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L249), [`Canteen.ITA.EmployeeOwnershipExemption.Year.g`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L253), [`Canteen.ITA.EmployeeOwnershipExemption.Year.capB`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L255), [`Canteen.ITA.EmployeeOwnershipExemption.deduction`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L259), [`Canteen.ITA.EmployeeOwnershipExemption.Consequence`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L269), [`Canteen.ITA.EmployeeOwnershipExemption.consequence`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L275), [`Canteen.ITA.EmployeeOwnershipExemption.explain`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L303), [`Canteen.ITA.EmployeeOwnershipExemption.deduction_le_capB`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L283), [`Canteen.ITA.EmployeeOwnershipExemption.denied_nil`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L291), [`Canteen.ITA.EmployeeOwnershipExemption.over_limit_invalid`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L295), [`Canteen.ITA.EmployeeOwnershipExemption.late_event_nothing`](../../Canteen/ITA/S110_6/EmployeeOwnershipExemption.lean#L298)
+
+### R497. Corporate instalment bases: Regulation 5301
+
+**Status:** proven · **Citation:** ITR 5301(1) to (10) · **Uses:** R220
+
+A corporation's first instalment base is last year's tax under Parts I, VI, VI.1 and XIII.1 annualized to 365 days (for a short year, at least the last full year's), and its second the first base of the year before; an amalgamated corporation starts from the total of its predecessors' bases; and on a wind-up into a parent or a section 85 transfer of substantially all the property to a related corporation the transferee takes on the transferor's bases for that year and, prorated by months, the next, though instalments already due are unaffected.
+
+**Lean:** [`Canteen.ITA.InstalmentBases.TaxYear`](../../Canteen/ITA/S157/InstalmentBases.lean#L34), [`Canteen.ITA.InstalmentBases.TaxYear.annualized`](../../Canteen/ITA/S157/InstalmentBases.lean#L41), [`Canteen.ITA.InstalmentBases.firstBase`](../../Canteen/ITA/S157/InstalmentBases.lean#L44), [`Canteen.ITA.InstalmentBases.secondBase`](../../Canteen/ITA/S157/InstalmentBases.lean#L54), [`Canteen.ITA.InstalmentBases.Predecessor`](../../Canteen/ITA/S157/InstalmentBases.lean#L59), [`Canteen.ITA.InstalmentBases.Predecessor.contribution`](../../Canteen/ITA/S157/InstalmentBases.lean#L65), [`Canteen.ITA.InstalmentBases.amalgamatedFirst`](../../Canteen/ITA/S157/InstalmentBases.lean#L69), [`Canteen.ITA.InstalmentBases.amalgamatedSecond`](../../Canteen/ITA/S157/InstalmentBases.lean#L71), [`Canteen.ITA.InstalmentBases.secondYearFirst`](../../Canteen/ITA/S157/InstalmentBases.lean#L74), [`Canteen.ITA.InstalmentBases.Absorbed`](../../Canteen/ITA/S157/InstalmentBases.lean#L80), [`Canteen.ITA.InstalmentBases.Bases`](../../Canteen/ITA/S157/InstalmentBases.lean#L88), [`Canteen.ITA.InstalmentBases.thisYear`](../../Canteen/ITA/S157/InstalmentBases.lean#L93), [`Canteen.ITA.InstalmentBases.nextYear`](../../Canteen/ITA/S157/InstalmentBases.lean#L98), [`Canteen.ITA.InstalmentBases.explain`](../../Canteen/ITA/S157/InstalmentBases.lean#L119), [`Canteen.ITA.InstalmentBases.full_year_same`](../../Canteen/ITA/S157/InstalmentBases.lean#L104), [`Canteen.ITA.InstalmentBases.short_year_ge`](../../Canteen/ITA/S157/InstalmentBases.lean#L107), [`Canteen.ITA.InstalmentBases.next_first_le`](../../Canteen/ITA/S157/InstalmentBases.lean#L114)
+
+### R498. Permanent establishments: Regulations 400(2) and 8201
+
+**Status:** proven · **Citation:** ITR 400(2); 8201 · **Uses:** R278
+
+A permanent establishment is a fixed place of business, or failing one the principal place of business, together with each place where an employee or agent with general authority to contract or a stock of merchandise is established, each province or country where an insurer is registered, and each place where substantial machinery or equipment is used; independent agents, purchasing offices and subsidiaries do not of themselves make one. For provincial allocation, land owned in a province also counts for a corporation otherwise established in Canada, and failing all else the designated head office; for the Act's other uses, a treaty's meaning governs for a resident of the treaty country.
+
+**Lean:** [`Canteen.ITA.PermanentEstablishment.Place`](../../Canteen/ITA/Reg400/PermanentEstablishment.lean#L31), [`Canteen.ITA.PermanentEstablishment.Regime`](../../Canteen/ITA/Reg400/PermanentEstablishment.lean#L49), [`Canteen.ITA.PermanentEstablishment.Place.direct`](../../Canteen/ITA/Reg400/PermanentEstablishment.lean#L56), [`Canteen.ITA.PermanentEstablishment.Facts`](../../Canteen/ITA/Reg400/PermanentEstablishment.lean#L60), [`Canteen.ITA.PermanentEstablishment.Facts.anyFixed`](../../Canteen/ITA/Reg400/PermanentEstablishment.lean#L66), [`Canteen.ITA.PermanentEstablishment.Facts.basic`](../../Canteen/ITA/Reg400/PermanentEstablishment.lean#L68), [`Canteen.ITA.PermanentEstablishment.Facts.establishments`](../../Canteen/ITA/Reg400/PermanentEstablishment.lean#L72), [`Canteen.ITA.PermanentEstablishment.Facts.has`](../../Canteen/ITA/Reg400/PermanentEstablishment.lean#L85), [`Canteen.ITA.PermanentEstablishment.independent_agent_alone`](../../Canteen/ITA/Reg400/PermanentEstablishment.lean#L89), [`Canteen.ITA.PermanentEstablishment.treaty_governs`](../../Canteen/ITA/Reg400/PermanentEstablishment.lean#L93), [`Canteen.ITA.PermanentEstablishment.explain`](../../Canteen/ITA/Reg400/PermanentEstablishment.lean#L97)
+
+### R499. Short-term, taxable and term preferred shares, and taxable RFI shares
+
+**Status:** proven · **Citation:** ITA 248(1) "short-term preferred share", "taxable preferred share", "term preferred share", "taxable RFI share", "grandfathered share"; ITR 6201 · **Uses:** R156, R157, R142, R261
+
+A share issued after 1987 that its issuer or a specified person may have to redeem within five years, that is convertible within five years into such a share, that is guaranteed against loss by an outsider, or whose issuer's existence may end within five years, is a short-term preferred share; such a share, or one with a fixed, capped or floored preferred dividend or liquidation entitlement, a conversion into such a share or an outside guarantee, is a taxable preferred share. Agreements to buy at fair market value are disregarded, entitlements that track a plain share are not fixed, changes to the terms re-issue the share, and grandfathered, prescribed and distress shares are left out. A term preferred share is one its owner can retract or that is redeemable, guaranteed or convertible, or held by a controlling financial institution, unless Regulation 6201 prescribes it for a small portfolio holding of a listed class; a taxable RFI share is an older share with a fixed entitlement held outside those kinds.
+
+**Lean:** [`Canteen.ITA.PreferredShareDefinitions.june1982`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L74), [`Canteen.ITA.PreferredShareDefinitions.june1987`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L75), [`Canteen.ITA.PreferredShareDefinitions.dec1987`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L76), [`Canteen.ITA.PreferredShareDefinitions.after`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L78), [`Canteen.ITA.PreferredShareDefinitions.fiveYears`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L80), [`Canteen.ITA.PreferredShareDefinitions.withinFive`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L83), [`Canteen.ITA.PreferredShareDefinitions.latest`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L85), [`Canteen.ITA.PreferredShareDefinitions.Price`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L90), [`Canteen.ITA.PreferredShareDefinitions.Obligation`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L99), [`Canteen.ITA.PreferredShareDefinitions.Conversion`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L111), [`Canteen.ITA.PreferredShareDefinitions.Conversion.other`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L124), [`Canteen.ITA.PreferredShareDefinitions.Guarantee`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L126), [`Canteen.ITA.PreferredShareDefinitions.Entitlement`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L141), [`Canteen.ITA.PreferredShareDefinitions.Share`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L152), [`Canteen.ITA.PreferredShareDefinitions.Share.distressAt`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L193), [`Canteen.ITA.PreferredShareDefinitions.taxableDisregarded`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L198), [`Canteen.ITA.PreferredShareDefinitions.Share.taxableIssue`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L202), [`Canteen.ITA.PreferredShareDefinitions.Share.taxableGrandfathered`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L208), [`Canteen.ITA.PreferredShareDefinitions.Entitlement.caught`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L210), [`Canteen.ITA.PreferredShareDefinitions.Share.taxableTerms`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L212), [`Canteen.ITA.PreferredShareDefinitions.Share.paragraphB`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L219), [`Canteen.ITA.PreferredShareDefinitions.Share.shortIssue`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L224), [`Canteen.ITA.PreferredShareDefinitions.Share.shortGrandfathered`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L229), [`Canteen.ITA.PreferredShareDefinitions.Share.shortDisregarded`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L231), [`Canteen.ITA.PreferredShareDefinitions.Share.shortA`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L237), [`Canteen.ITA.PreferredShareDefinitions.Share.shortB`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L241), [`Canteen.ITA.PreferredShareDefinitions.Share.shortE`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L246), [`Canteen.ITA.PreferredShareDefinitions.Share.shortF`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L251), [`Canteen.ITA.PreferredShareDefinitions.Share.shortH`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L254), [`Canteen.ITA.PreferredShareDefinitions.Share.shortTerm`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L257), [`Canteen.ITA.PreferredShareDefinitions.Share.taxable`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L261), [`Canteen.ITA.PreferredShareDefinitions.Holder`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L266), [`Canteen.ITA.PreferredShareDefinitions.pct5`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L298), [`Canteen.ITA.PreferredShareDefinitions.pct10`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L299), [`Canteen.ITA.PreferredShareDefinitions.prescribedTerm`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L301), [`Canteen.ITA.PreferredShareDefinitions.prescribedRfi`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L312), [`Canteen.ITA.PreferredShareDefinitions.Share.termA`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L321), [`Canteen.ITA.PreferredShareDefinitions.termPreferred`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L327), [`Canteen.ITA.PreferredShareDefinitions.taxableRfi`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L332), [`Canteen.ITA.PreferredShareDefinitions.short_term_taxable`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L341), [`Canteen.ITA.PreferredShareDefinitions.distress_not_taxable`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L348), [`Canteen.ITA.PreferredShareDefinitions.prescribed_not_short`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L351), [`Canteen.ITA.PreferredShareDefinitions.fair_value_disregarded`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L354), [`Canteen.ITA.PreferredShareDefinitions.explain`](../../Canteen/ITA/S248/PreferredShareDefinitions.lean#L356)
+
+### R500. What is a disposition, and the cost amount of a property
+
+**Status:** proven · **Citation:** ITA 248(1) "disposition", "cost amount" · **Uses:** R8, R96, R147, R148, R243
+
+A disposition includes anything giving proceeds, the redemption or cancellation of a share or debt, the settlement of a right, a share's conversion on an amalgamation, an option's expiry, a bare trust ceasing to act as agent, transfers to and from trusts, and capital payments from a trust; it excludes transfers without a change in beneficial ownership (other than to one's own trust, from a trust to a beneficiary, or between trusts for the same beneficiaries), qualifying trust-to-trust wind-ups, payments out of a trust's income or on unit trust units that are not reduced, security transfers, a corporation's issue of its own shares or debt, and cancellations of shares between merging corporations for no consideration. The cost amount of a property is its share of the class's undepreciated capital cost, its adjusted cost base, its inventory value, its amortized cost or tax basis, the amount receivable on a right, nil for policy loans and environmental trust interests, or its undeducted cost.
+
+**Lean:** [`Canteen.ITA.DispositionAndCostAmount.Route`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L48), [`Canteen.ITA.DispositionAndCostAmount.TrustRollover`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L60), [`Canteen.ITA.DispositionAndCostAmount.TrustRollover.applies`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L75), [`Canteen.ITA.DispositionAndCostAmount.Transfer`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L79), [`Canteen.ITA.DispositionAndCostAmount.Transfer.disposition`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L88), [`Canteen.ITA.DispositionAndCostAmount.TrustPayment`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L97), [`Canteen.ITA.DispositionAndCostAmount.TrustPayment.disposed`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L112), [`Canteen.ITA.DispositionAndCostAmount.MergerKind`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L117), [`Canteen.ITA.DispositionAndCostAmount.MergerCancellation`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L127), [`Canteen.ITA.DispositionAndCostAmount.MergerCancellation.excluded`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L136), [`Canteen.ITA.DispositionAndCostAmount.Event`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L145), [`Canteen.ITA.DispositionAndCostAmount.Event.disposition`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L168), [`Canteen.ITA.DispositionAndCostAmount.Holding`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L177), [`Canteen.ITA.DispositionAndCostAmount.costAmount`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L201), [`Canteen.ITA.DispositionAndCostAmount.issue_not_disposition`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L214), [`Canteen.ITA.DispositionAndCostAmount.no_change_other`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L216), [`Canteen.ITA.DispositionAndCostAmount.disposed_le`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L220), [`Canteen.ITA.DispositionAndCostAmount.depreciable_le`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L225), [`Canteen.ITA.DispositionAndCostAmount.explain`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L231)
 
 ### R70. A corporation's year, to taxable income and tax
 

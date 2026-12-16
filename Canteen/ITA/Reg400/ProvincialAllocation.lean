@@ -14,7 +14,8 @@ prescribed rules.
 timberland, factory, workshop, warehouse), or failing one the principal place of business; including a place where an
 agent with general authority to contract or a stock of merchandise acts, land owned in a province, a place where
 substantial machinery or equipment is used, and failing all else the head or registered office; not a commission agent,
-broker or independent agent, a purchasing office, or a subsidiary.
+broker or independent agent, a purchasing office, or a subsidiary. (`PermanentEstablishment` decides which places
+are establishments, under 400(2) and Regulation 8201.)
 
 **Reg. 402** (1) With a permanent establishment only in one province, all the taxable income is earned there; (2) with
 none in a province, none there; (3) otherwise, half the total of the income in proportion to the gross revenue

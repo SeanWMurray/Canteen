@@ -494,6 +494,11 @@ import Canteen.ITA.Reg5900.AffiliatesThroughPartnerships
 import Canteen.ITA.S127.PrescribedInvestmentProperty
 import Canteen.ITA.S12.DerivativeForwards
 import Canteen.ITA.S20.IncomeAndDeductionItems
+import Canteen.ITA.S110_6.EmployeeOwnershipExemption
+import Canteen.ITA.S157.InstalmentBases
+import Canteen.ITA.Reg400.PermanentEstablishment
+import Canteen.ITA.S248.PreferredShareDefinitions
+import Canteen.ITA.S248.DispositionAndCostAmount
 import Canteen.ITA.S104.EligibleGains
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
@@ -7305,6 +7310,123 @@ def blueprint : Blueprint where
             ``IncomeAndDeductionItems.collateral_le_premiums, ``IncomeAndDeductionItems.reserve_le_premium,
             ``IncomeAndDeductionItems.duty_on_depreciable],
           uses := ["R166"] },
+        { id := "R496", kind := .law, title := "Sales of a business to an employee ownership trust or a worker cooperative: 110.61, 110.62, 40(1.3), (1.4) and 248(1)", citation := "ITA 110.61, 110.62; 40(1.3), (1.4); 248(1) \"employee ownership trust\", \"qualifying business\", \"qualifying business transfer\", \"worker cooperative\", \"qualifying cooperative business\", \"qualifying cooperative conversion\", \"qualifying cooperative worker\""
+          statement := "An individual who sells shares of an active business corporation after 2023 to an employee ownership " ++
+            "trust or a worker cooperative, at arm's length and giving up control, may deduct a share of up to " ++
+            "$10,000,000 of jointly elected gains (at the inclusion rate, less earlier claims), capped by the year's " ++
+            "taxable gains on those shares net of allowable business investment losses, net investment expense and " ++
+            "net capital losses used, if the shares were held by related persons and mostly active for 24 months, the " ++
+            "business is not a professional corporation and the seller was actively engaged; a disqualifying event " ++
+            "within 24 months undoes the deduction, and within the next eight years gives the buyer a gain of the " ++
+            "elected amount; anti-avoidance and dividend-stripping rules deny it; and the reserve for unpaid proceeds " ++
+            "runs over ten years."
+          lean := [``EmployeeOwnershipExemption.ppm, ``EmployeeOwnershipExemption.limit,
+            ``EmployeeOwnershipExemption.Trust, ``EmployeeOwnershipExemption.Trust.trusteesOk,
+            ``EmployeeOwnershipExemption.Trust.qualifies, ``EmployeeOwnershipExemption.Cooperative,
+            ``EmployeeOwnershipExemption.Cooperative.qualifies, ``EmployeeOwnershipExemption.Business,
+            ``EmployeeOwnershipExemption.Business.qualifies, ``EmployeeOwnershipExemption.Buyer,
+            ``EmployeeOwnershipExemption.Buyer.qualifies, ``EmployeeOwnershipExemption.Transfer,
+            ``EmployeeOwnershipExemption.Transfer.qualifies,
+            ``EmployeeOwnershipExemption.Transfer.tenYearReserve, ``EmployeeOwnershipExemption.Seller,
+            ``EmployeeOwnershipExemption.Election, ``EmployeeOwnershipExemption.Election.valid,
+            ``EmployeeOwnershipExemption.eligible, ``EmployeeOwnershipExemption.Denials,
+            ``EmployeeOwnershipExemption.Denials.any, ``EmployeeOwnershipExemption.Year,
+            ``EmployeeOwnershipExemption.Year.b, ``EmployeeOwnershipExemption.Year.d,
+            ``EmployeeOwnershipExemption.Year.capA, ``EmployeeOwnershipExemption.Year.g,
+            ``EmployeeOwnershipExemption.Year.capB, ``EmployeeOwnershipExemption.deduction,
+            ``EmployeeOwnershipExemption.Consequence, ``EmployeeOwnershipExemption.consequence,
+            ``EmployeeOwnershipExemption.explain, ``EmployeeOwnershipExemption.deduction_le_capB,
+            ``EmployeeOwnershipExemption.denied_nil, ``EmployeeOwnershipExemption.over_limit_invalid,
+            ``EmployeeOwnershipExemption.late_event_nothing],
+          uses := ["R19", "R161"] },
+        { id := "R497", kind := .law, title := "Corporate instalment bases: Regulation 5301", citation := "ITR 5301(1) to (10)"
+          statement := "A corporation's first instalment base is last year's tax under Parts I, VI, VI.1 and XIII.1 annualized " ++
+            "to 365 days (for a short year, at least the last full year's), and its second the first base of the year " ++
+            "before; an amalgamated corporation starts from the total of its predecessors' bases; and on a wind-up " ++
+            "into a parent or a section 85 transfer of substantially all the property to a related corporation the " ++
+            "transferee takes on the transferor's bases for that year and, prorated by months, the next, though " ++
+            "instalments already due are unaffected."
+          lean := [``InstalmentBases.TaxYear, ``InstalmentBases.TaxYear.annualized,
+            ``InstalmentBases.firstBase, ``InstalmentBases.secondBase, ``InstalmentBases.Predecessor,
+            ``InstalmentBases.Predecessor.contribution, ``InstalmentBases.amalgamatedFirst,
+            ``InstalmentBases.amalgamatedSecond, ``InstalmentBases.secondYearFirst,
+            ``InstalmentBases.Absorbed, ``InstalmentBases.Bases, ``InstalmentBases.thisYear,
+            ``InstalmentBases.nextYear, ``InstalmentBases.explain, ``InstalmentBases.full_year_same,
+            ``InstalmentBases.short_year_ge, ``InstalmentBases.next_first_le],
+          uses := ["R220"] },
+        { id := "R498", kind := .law, title := "Permanent establishments: Regulations 400(2) and 8201", citation := "ITR 400(2); 8201"
+          statement := "A permanent establishment is a fixed place of business, or failing one the principal place of business, " ++
+            "together with each place where an employee or agent with general authority to contract or a stock of " ++
+            "merchandise is established, each province or country where an insurer is registered, and each place " ++
+            "where substantial machinery or equipment is used; independent agents, purchasing offices and " ++
+            "subsidiaries do not of themselves make one. For provincial allocation, land owned in a province also " ++
+            "counts for a corporation otherwise established in Canada, and failing all else the designated head " ++
+            "office; for the Act's other uses, a treaty's meaning governs for a resident of the treaty country."
+          lean := [``PermanentEstablishment.Place, ``PermanentEstablishment.Regime,
+            ``PermanentEstablishment.Place.direct, ``PermanentEstablishment.Facts,
+            ``PermanentEstablishment.Facts.anyFixed, ``PermanentEstablishment.Facts.basic,
+            ``PermanentEstablishment.Facts.establishments, ``PermanentEstablishment.Facts.has,
+            ``PermanentEstablishment.independent_agent_alone, ``PermanentEstablishment.treaty_governs,
+            ``PermanentEstablishment.explain],
+          uses := ["R278"] },
+        { id := "R499", kind := .law, title := "Short-term, taxable and term preferred shares, and taxable RFI shares", citation := "ITA 248(1) \"short-term preferred share\", \"taxable preferred share\", \"term preferred share\", \"taxable RFI share\", \"grandfathered share\"; ITR 6201"
+          statement := "A share issued after 1987 that its issuer or a specified person may have to redeem within five years, " ++
+            "that is convertible within five years into such a share, that is guaranteed against loss by an outsider, " ++
+            "or whose issuer's existence may end within five years, is a short-term preferred share; such a share, or " ++
+            "one with a fixed, capped or floored preferred dividend or liquidation entitlement, a conversion into " ++
+            "such a share or an outside guarantee, is a taxable preferred share. Agreements to buy at fair market " ++
+            "value are disregarded, entitlements that track a plain share are not fixed, changes to the terms " ++
+            "re-issue the share, and grandfathered, prescribed and distress shares are left out. A term preferred " ++
+            "share is one its owner can retract or that is redeemable, guaranteed or convertible, or held by a " ++
+            "controlling financial institution, unless Regulation 6201 prescribes it for a small portfolio holding of " ++
+            "a listed class; a taxable RFI share is an older share with a fixed entitlement held outside those kinds."
+          lean := [``PreferredShareDefinitions.june1982, ``PreferredShareDefinitions.june1987,
+            ``PreferredShareDefinitions.dec1987, ``PreferredShareDefinitions.after,
+            ``PreferredShareDefinitions.fiveYears, ``PreferredShareDefinitions.withinFive,
+            ``PreferredShareDefinitions.latest, ``PreferredShareDefinitions.Price,
+            ``PreferredShareDefinitions.Obligation, ``PreferredShareDefinitions.Conversion,
+            ``PreferredShareDefinitions.Conversion.other, ``PreferredShareDefinitions.Guarantee,
+            ``PreferredShareDefinitions.Entitlement, ``PreferredShareDefinitions.Share,
+            ``PreferredShareDefinitions.Share.distressAt, ``PreferredShareDefinitions.taxableDisregarded,
+            ``PreferredShareDefinitions.Share.taxableIssue,
+            ``PreferredShareDefinitions.Share.taxableGrandfathered,
+            ``PreferredShareDefinitions.Entitlement.caught, ``PreferredShareDefinitions.Share.taxableTerms,
+            ``PreferredShareDefinitions.Share.paragraphB, ``PreferredShareDefinitions.Share.shortIssue,
+            ``PreferredShareDefinitions.Share.shortGrandfathered,
+            ``PreferredShareDefinitions.Share.shortDisregarded, ``PreferredShareDefinitions.Share.shortA,
+            ``PreferredShareDefinitions.Share.shortB, ``PreferredShareDefinitions.Share.shortE,
+            ``PreferredShareDefinitions.Share.shortF, ``PreferredShareDefinitions.Share.shortH,
+            ``PreferredShareDefinitions.Share.shortTerm, ``PreferredShareDefinitions.Share.taxable,
+            ``PreferredShareDefinitions.Holder, ``PreferredShareDefinitions.pct5,
+            ``PreferredShareDefinitions.pct10, ``PreferredShareDefinitions.prescribedTerm,
+            ``PreferredShareDefinitions.prescribedRfi, ``PreferredShareDefinitions.Share.termA,
+            ``PreferredShareDefinitions.termPreferred, ``PreferredShareDefinitions.taxableRfi,
+            ``PreferredShareDefinitions.short_term_taxable, ``PreferredShareDefinitions.distress_not_taxable,
+            ``PreferredShareDefinitions.prescribed_not_short,
+            ``PreferredShareDefinitions.fair_value_disregarded, ``PreferredShareDefinitions.explain],
+          uses := ["R156", "R157", "R142", "R261"] },
+        { id := "R500", kind := .law, title := "What is a disposition, and the cost amount of a property", citation := "ITA 248(1) \"disposition\", \"cost amount\""
+          statement := "A disposition includes anything giving proceeds, the redemption or cancellation of a share or debt, the " ++
+            "settlement of a right, a share's conversion on an amalgamation, an option's expiry, a bare trust ceasing " ++
+            "to act as agent, transfers to and from trusts, and capital payments from a trust; it excludes transfers " ++
+            "without a change in beneficial ownership (other than to one's own trust, from a trust to a beneficiary, " ++
+            "or between trusts for the same beneficiaries), qualifying trust-to-trust wind-ups, payments out of a " ++
+            "trust's income or on unit trust units that are not reduced, security transfers, a corporation's issue of " ++
+            "its own shares or debt, and cancellations of shares between merging corporations for no consideration. " ++
+            "The cost amount of a property is its share of the class's undepreciated capital cost, its adjusted cost " ++
+            "base, its inventory value, its amortized cost or tax basis, the amount receivable on a right, nil for " ++
+            "policy loans and environmental trust interests, or its undeducted cost."
+          lean := [``DispositionAndCostAmount.Route, ``DispositionAndCostAmount.TrustRollover,
+            ``DispositionAndCostAmount.TrustRollover.applies, ``DispositionAndCostAmount.Transfer,
+            ``DispositionAndCostAmount.Transfer.disposition, ``DispositionAndCostAmount.TrustPayment,
+            ``DispositionAndCostAmount.TrustPayment.disposed, ``DispositionAndCostAmount.MergerKind,
+            ``DispositionAndCostAmount.MergerCancellation,
+            ``DispositionAndCostAmount.MergerCancellation.excluded, ``DispositionAndCostAmount.Event,
+            ``DispositionAndCostAmount.Event.disposition, ``DispositionAndCostAmount.Holding,
+            ``DispositionAndCostAmount.costAmount, ``DispositionAndCostAmount.issue_not_disposition,
+            ``DispositionAndCostAmount.no_change_other, ``DispositionAndCostAmount.disposed_le,
+            ``DispositionAndCostAmount.depreciable_le, ``DispositionAndCostAmount.explain],
+          uses := ["R8", "R96", "R147", "R148", "R243"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

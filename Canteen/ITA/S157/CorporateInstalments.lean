@@ -19,7 +19,8 @@ first instalment base is no more than $3,000.
 the actual tax for the year: so a corporation that paid by the prior years' bases owes no interest even if this year's
 tax was higher.
 
-The bases and the tax are given. Each instalment is rounded down to the cent.
+The bases (`InstalmentBases` computes them under Regulation 5301) and the tax are given. Each instalment is rounded
+down to the cent.
 -/
 
 namespace Canteen.ITA.CorporateInstalments

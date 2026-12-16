@@ -493,6 +493,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S104/EligibleGains.lean`: 104(21.2): a trust's taxable capital gains designated to beneficiaries as gains on qualified small business corporation shares or farm or fishing property, for 110.6
 - `S12/DerivativeForwards.lean`: 248(1) "derivative forward agreement", 12(1)(z.7), 20(1)(xx), 53(1)(s), (t) and 53(2)(w), (x): derivative forward agreements
 - `S20/IncomeAndDeductionItems.lean`: 12(1)(d.2), (f), (r), (v), (x.1), (x.2) and 20(1)(e.2), (g), (m.2), (m.3), (bb), (dd), (ee), (ii), (kk), (ll), (vv): the remaining business inclusions and deductions
+- `S110_6/EmployeeOwnershipExemption.lean`: 110.61, 110.62, 40(1.3), (1.4) and the 248(1) definitions: the $10 million exemption on sales of a business to an employee ownership trust or a worker cooperative
+- `S157/InstalmentBases.lean`: Regulation 5301: corporate first and second instalment bases, short years, amalgamations, wind-ups and section 85 transfers
+- `Reg400/PermanentEstablishment.lean`: Regulations 400(2) and 8201: permanent establishments for provincial allocation and for the Act's other uses, with the treaty override
+- `S248/PreferredShareDefinitions.lean`: 248(1) "short-term preferred share", "taxable preferred share", "term preferred share", "taxable RFI share", "grandfathered share" and Regulation 6201 prescribed shares
+- `S248/DispositionAndCostAmount.lean`: 248(1) "disposition" (what is and is not one) and "cost amount" (by kind of property)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

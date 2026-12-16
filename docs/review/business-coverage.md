@@ -6,8 +6,8 @@ files and module headers, with ranges expanded, and compared them against the Ac
 read. A second pass read every module header's list of what it leaves out, because a subsection can be cited while some
 of its paragraphs are not encoded. A third pass looked for sections with no subsections that no module header sets out,
 since a passing mention ("section 68 does not apply") had hidden them from the first. The gaps the three passes found
-are encoded in R449 to R482, a fourth pass (below) added R483 to R493, and the stale "not encoded" notes were
-corrected. What follows is what the passes left out, and why.
+are encoded in R449 to R482, a fourth and a fifth pass (below) added R483 to R499, and the stale "not encoded" notes
+were corrected. What follows is what the passes left out, and why.
 
 ## Obsolete or transitional
 
@@ -20,6 +20,8 @@ corrected. What follows is what the passes left out, and why.
 | 47.1(26.1) to (28) | Indexed security investment plans ended before 1986 |
 | 83(5) to (7), 84.2 | Tax-deferred preferred series and paid-up capital from before 1977 |
 | 87(2.3) | The 2001 Desjardins credit union amalgamation |
+| 181.1(1), (1.1), (4) to (7) | Part I.3 tax, whose specified percentage is nil for years after 2005 (181 and 181.2 to 181.4 serve other Parts and are encoded) |
+| 34.2(11) to (17) | The transitional reserve for corporate partners' 2011 stub-period income, fully brought into income by 2016 |
 | Regulations 4601, 4602 | Equipment for "qualified transportation equipment" (repealed in 1996) and areas for "certified property" (acquired before 1995 or grandfathered from February 22, 1994); saved with `PrescribedInvestmentProperty` |
 | 125.3 | Part I.3 credits for years ending before 1992 |
 | 134.1, 134.2, 212(9) | Non-resident-owned investment corporations (abolished) |
@@ -171,3 +173,30 @@ and 88(2)(c) (12(1)(t) read more widely on a Canadian winding-up).
 ## Still open
 
 Nothing the fourth pass found remains open.
+
+## Fifth pass: paragraph by paragraph
+
+A fifth pass compared every paragraph of every subsection against the saved text and the modules, so that a paragraph
+of a long list (12(1), 18(1), 20(1), 53(1), 53(2)) counts only if it is saved or cited itself. It found:
+
+- 248(1) "derivative forward agreement", 12(1)(z.7), 20(1)(xx), 53(1)(s), (t) and 53(2)(w), (x): derivative forward
+  agreements, with the inclusion, the deduction capped until final settlement and the cost base adjustments
+  (`DerivativeForwards`, R494).
+- 12(1)(d.2), (f), (r), (v), (x.1), (x.2) and 20(1)(e.2), (g), (m.2), (m.3), (bb), (dd), (ee), (ii), (kk), (ll), (vv):
+  the remaining business inclusions and deductions, among them the negative SR&ED pool, fuel tax rebates, re-opened bond
+  premiums and collateral life insurance (`IncomeAndDeductionItems`, R495).
+- 110.61, 110.62, 40(1.3), (1.4) and the 248(1) definitions of employee ownership trusts, worker cooperatives and the
+  transfers to them: the $10,000,000 exemption on selling a business to its employees, found because no 248(1) term of
+  it appeared in any module (`EmployeeOwnershipExemption`, R496).
+- Regulation 5301: the first and second instalment bases, with short years, amalgamations, wind-ups and section 85
+  transfers, which `CorporateInstalments` had taken as given (`InstalmentBases`, R497).
+- Regulations 400(2) and 8201: which places are permanent establishments, for provincial allocation and for the
+  thirteen provisions of the Act that use the term, until now described but not tested (`PermanentEstablishment`, R498).
+- 248(1) "short-term preferred share", "taxable preferred share", "term preferred share", "taxable RFI share" and
+  "grandfathered share", with Regulation 6201's prescribed shares: the definitions that Parts IV.1 and VI.1 and 112(2.1)
+  had taken as given (`PreferredShareDefinitions`, R499).
+
+The rest of what it listed is employee and personal plans (12(1)(n) to (n.3), 18(1)(h) to (k), (o.1) to (o.3), 20(1)(r),
+(s), (w) to (y), (oo), (pp), (rr), 56(1)), cross-references to modules that encode the rule under its own section
+(12(1)(k), (l), (z.3) to (z.6), 18(1)(f), (w), (y), 20(1)(u), (yy), 53), the transitional rules in the table above, and
+20(1)(o), (v) and 12(1)(h), (o.1), whose amounts the regulations or 126(7) prescribe.
