@@ -572,6 +572,11 @@ Canteen/
     S127/MiningExplorationCredits.lean127(9): mineral exploration tax credits
     S18/HybridDefinitions.lean    18.4(1): ordinary income and the hybrid definitions
     S18/AdjustedTaxableIncome.lean18.2(1): adjusted taxable income
+    S129/ForeignInvestmentIncome.lean129(4): foreign investment income and foreign tax credits in non-eligible RDTOH
+    S18/ExcludedInterest.lean     18.2(1): excluded interest and lease financing amounts
+    S95/SpecifiedPersons.lean     95(1): specified persons or partnerships and specified purchasers
+    S66/AcceleratedExpenses.lean  66.2(5), 66.4(5): accelerated and reaccelerated resource expenses
+    S125_1/ManufacturingAdjustments.leanReg. 5203, 5204: resource activities and partnerships in M&P profits
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

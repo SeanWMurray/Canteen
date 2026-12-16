@@ -503,6 +503,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S127/MiningExplorationCredits.lean`: 127(9) "investment tax credit" (a.2), (a.21), (a.3): the 15% and 30% mineral exploration credits and the pre-production mining credit
 - `S18/HybridDefinitions.lean`: 18.4(1) "Canadian ordinary income", "foreign ordinary income", "exempt dealer compensation payment" and "hybrid mismatch amount"
 - `S18/AdjustedTaxableIncome.lean`: 18.2(1) "adjusted taxable income", "specified pre-regime loss" and "exempt interest and financing expenses"
+- `S129/ForeignInvestmentIncome.lean`: 129(4) "foreign investment income" and the foreign tax credits in non-eligible RDTOH; 248(1) "relevant factor"
+- `S18/ExcludedInterest.lean`: 18.2(1) "excluded interest", "lease financing amount", "excluded lease" and the other remaining EIFEL definitions
+- `S95/SpecifiedPersons.lean`: 95(1) "specified person or partnership", "specified purchaser", "antecedent corporation", "designated acquired corporation", "exempt trust"; 95(2.6)
+- `S66/AcceleratedExpenses.lean`: 66.2(5) and 66.4(5) "accelerated" and "reaccelerated" Canadian development and oil and gas property expenses
+- `S125_1/ManufacturingAdjustments.lean`: Regulations 5203 and 5204: resource activities and partnership members in manufacturing and processing profits
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

@@ -6,7 +6,7 @@ files and module headers, with ranges expanded, and compared them against the Ac
 read. A second pass read every module header's list of what it leaves out, because a subsection can be cited while some
 of its paragraphs are not encoded. A third pass looked for sections with no subsections that no module header sets out,
 since a passing mention ("section 68 does not apply") had hidden them from the first. The gaps the three passes found
-are encoded in R449 to R482, a fourth and a fifth pass (below) added R483 to R505, and the stale "not encoded" notes
+are encoded in R449 to R482, a fourth and a fifth pass (below) added R483 to R510, and the stale "not encoded" notes
 were corrected. What follows is what the passes left out, and why.
 
 ## Obsolete or transitional
@@ -211,6 +211,21 @@ of a long list (12(1), 18(1), 20(1), 53(1), 53(2)) counts only if it is saved or
   that the hybrid mismatch modules had taken as given (`HybridDefinitions`, R504).
 - 18.2(1) "adjusted taxable income", "specified pre-regime loss" and "exempt interest and financing expenses": the
   EIFEL base, which `InterestLimitation` had taken as given parts (`AdjustedTaxableIncome`, R505).
+- 129(4) "foreign investment income" and 248(1) "relevant factor", with the eligible portion of gains: the foreign tax
+  credits in non-eligible refundable dividend tax on hand and the substantive CCPC, which `RefundableTax` had taken as
+  nil (`ForeignInvestmentIncome`, R506).
+- 18.2(1) "excluded interest", "lease financing amount", "excluded lease", "special purpose loss corporation", "fixed
+  interest commercial trust" and "public sector authority": the remaining EIFEL definitions, among them the joint
+  election that takes intra-group interest out of both parties' expenses and revenues (`ExcludedInterest`, R507).
+- 95(1) "specified person or partnership", "specified purchaser", "antecedent corporation", "specified predecessor
+  corporation", "designated acquired corporation" and "exempt trust", with 95(2.6): the recursive group definitions that
+  95(2)(f.1) and the exempt trust's 10% test rely on, found because none was saved (`SpecifiedPersons`, R508).
+- 66.2(5) and 66.4(5) "accelerated" and "reaccelerated" Canadian development and oil and gas property expenses: which
+  costs earn the bonus deductions, and on which side of the 2024 and 2030 cutoffs, which `ResourcePools` had taken as
+  given pairs (`AcceleratedExpenses`, R509).
+- Regulations 5203 and 5204: the resource activities adjustment to manufacturing and processing profits (net resource
+  income, the net resource adjustment, refund interest, resource costs) and a partnership member's costs of capital and
+  labour with its share of the partnership's (`ManufacturingAdjustments`, R510).
 
 The rest of what it listed is employee and personal plans (12(1)(n) to (n.3), 18(1)(h) to (k), (o.1) to (o.3), 20(1)(r),
 (s), (w) to (y), (oo), (pp), (rr), 56(1)), cross-references to modules that encode the rule under its own section

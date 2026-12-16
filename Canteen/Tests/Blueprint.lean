@@ -604,6 +604,11 @@ R502: proven
 R503: proven
 R504: proven
 R505: proven
+R506: proven
+R507: proven
+R508: proven
+R509: proven
+R510: proven
 R70: proven
 R87: proven
 R94: proven

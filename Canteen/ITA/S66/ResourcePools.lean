@@ -28,7 +28,8 @@ bonus at 5% (2.5%).
 
 Each pool's additions and reductions at the end of the year are given as totals (with the year's own, for C), and the
 accelerated expenses split by the cutoff. The successor rules (66.7, the 66.7(12.1) specified amounts) and flow-through
-renunciations are the caller's. Percentages are rounded down to the cent.
+renunciations are the caller's. Percentages are rounded down to the cent. `AcceleratedExpenses` builds the
+accelerated and reaccelerated pairs.
 -/
 
 namespace Canteen.ITA.ResourcePools

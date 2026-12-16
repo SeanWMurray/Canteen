@@ -8,7 +8,8 @@ import Canteen.Core.Finding
 
 **95(2)(f)** A foreign affiliate's capital gains and losses, and its income from property and from non-active
 businesses, are computed as if it were resident in Canada; **(f.1)** without what accrued before any specified person
-held the property or carried on the business.
+held the property or carried on the business (who is a specified person or partnership is decided in
+`SpecifiedPersons`).
 
 **(f.12)** Its gains on excluded property, and its active business income, are computed in its *calculating currency*
 (normally its functional currency); **(f.13)** for foreign accrual property income, a gain on excluded property is then

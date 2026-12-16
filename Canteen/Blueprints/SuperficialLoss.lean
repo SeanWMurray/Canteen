@@ -504,6 +504,11 @@ import Canteen.ITA.S66.ResourceExpenseKinds
 import Canteen.ITA.S127.MiningExplorationCredits
 import Canteen.ITA.S18.HybridDefinitions
 import Canteen.ITA.S18.AdjustedTaxableIncome
+import Canteen.ITA.S129.ForeignInvestmentIncome
+import Canteen.ITA.S18.ExcludedInterest
+import Canteen.ITA.S95.SpecifiedPersons
+import Canteen.ITA.S66.AcceleratedExpenses
+import Canteen.ITA.S125_1.ManufacturingAdjustments
 import Canteen.ITA.S104.EligibleGains
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
@@ -7542,6 +7547,112 @@ def blueprint : Blueprint where
             ``AdjustedTaxableIncome.h_le_claim, ``AdjustedTaxableIncome.ati_plain,
             ``AdjustedTaxableIncome.explain],
           uses := ["R144", "R298", "R165"] },
+        { id := "R506", kind := .law, title := "Aggregate and foreign investment income, and foreign tax credits in non-eligible RDTOH", citation := "ITA 129(4) \"aggregate investment income\", \"eligible portion\", \"foreign investment income\", \"non-eligible refundable dividend tax on hand\" (a); 248(1) \"relevant factor\""
+          statement := "Aggregate investment income is the eligible portion of taxable capital gains less allowable capital " ++
+            "losses and the net capital loss deduction, plus income from property (with a specified investment " ++
+            "business in Canada and without exempt income or deductible dividends), less losses from property; " ++
+            "foreign investment income is the same with Canadian-source amounts nil, no net capital loss deduction " ++
+            "and no specified investment business. For a CCPC throughout the year or a substantive CCPC at any time " ++
+            "in it, paragraph (a) of non-eligible refundable dividend tax on hand is the least of 30 2/3% of " ++
+            "aggregate investment income less the 126(1) credit in excess of 8% of foreign investment income, 30 2/3% " ++
+            "of taxable income over the small business amount, 100/38 2/3 of the 126(1) credit and the 126(2) credit " ++
+            "times the relevant factor, and Part I tax."
+          lean := [``ForeignInvestmentIncome.Kind, ``ForeignInvestmentIncome.Item,
+            ``ForeignInvestmentIncome.Item.counted, ``ForeignInvestmentIncome.total,
+            ``ForeignInvestmentIncome.formula, ``ForeignInvestmentIncome.aggregateInvestmentIncome,
+            ``ForeignInvestmentIncome.foreignInvestmentIncome, ``ForeignInvestmentIncome.relevantFactorTimes,
+            ``ForeignInvestmentIncome.Facts, ``ForeignInvestmentIncome.Facts.aii,
+            ``ForeignInvestmentIncome.Facts.fii, ``ForeignInvestmentIncome.Facts.i,
+            ``ForeignInvestmentIncome.Facts.ii, ``ForeignInvestmentIncome.Facts.eligible,
+            ``ForeignInvestmentIncome.Facts.paragraphA, ``ForeignInvestmentIncome.no_credits,
+            ``ForeignInvestmentIncome.fii_no_canadian, ``ForeignInvestmentIncome.not_eligible_nil,
+            ``ForeignInvestmentIncome.paragraphA_le_tax, ``ForeignInvestmentIncome.explain],
+          uses := ["R45", "R174"] },
+        { id := "R507", kind := .law, title := "Excluded interest, lease financing amounts and the remaining EIFEL definitions", citation := "ITA 18.2(1) \"excluded interest\", \"excluded lease\", \"fixed interest commercial trust\", \"lease financing amount\", \"public sector authority\", \"special purpose loss corporation\""
+          statement := "Interest or a lease financing amount between taxable Canadian corporations (or partnerships of them) " ++
+            "that are eligible group entities, on a debt owed or lease between them throughout, is excluded interest, " ++
+            "left out of both parties' interest and financing expenses and revenues, if they elect jointly by the " ++
+            "earliest filing-due date and, where the payee is a financial institution group entity, the payer is one " ++
+            "too or a special purpose loss corporation. A lease financing amount is the interest part of each payment " ++
+            "on a notional loan of the property's value at the prescribed rate, compounded semi-annually, payments " ++
+            "going first to interest; an excluded lease (a 16.1(1) election, a term of a year or less, property worth " ++
+            "$25,000 or less, or exempt property) has none."
+          lean := [``ExcludedInterest.semiAnnualRate, ``ExcludedInterest.Lease, ``ExcludedInterest.Loan,
+            ``ExcludedInterest.step, ``ExcludedInterest.amortize, ``ExcludedInterest.Lease.financingAmounts,
+            ``ExcludedInterest.Lease.excluded, ``ExcludedInterest.Lease.counted,
+            ``ExcludedInterest.LossCorporation, ``ExcludedInterest.LossCorporation.special,
+            ``ExcludedInterest.fixedInterestCommercialTrust, ``ExcludedInterest.Body,
+            ``ExcludedInterest.Body.publicSectorAuthority, ``ExcludedInterest.Party,
+            ``ExcludedInterest.Party.qualifies, ``ExcludedInterest.Payment,
+            ``ExcludedInterest.Payment.financialOk, ``ExcludedInterest.Payment.electionOnTime,
+            ``ExcludedInterest.Payment.excluded, ``ExcludedInterest.Payment.removed,
+            ``ExcludedInterest.excluded_lease_nil, ``ExcludedInterest.step_le_payment,
+            ``ExcludedInterest.no_election_not_excluded, ``ExcludedInterest.removed_le,
+            ``ExcludedInterest.explain],
+          uses := ["R144", "R298"] },
+        { id := "R508", kind := .law, title := "Specified persons or partnerships, specified purchasers, and antecedent and designated acquired corporations", citation := "ITA 95(1) \"antecedent corporation\", \"designated acquired corporation\", \"exempt trust\", \"specified person or partnership\", \"specified predecessor corporation\", \"specified purchaser\"; 95(2.6)"
+          statement := "A specified person or partnership in respect of a taxpayer is the taxpayer, a related resident person, a " ++
+            "specified predecessor (an antecedent corporation, wound up or amalgamated into it under 88(1) or 87(11), " ++
+            "or any amalgamation predecessor, repeated) of the taxpayer or of a specified person, a foreign affiliate " ++
+            "of the taxpayer, of a related person or predecessor or of a specified partnership, or a partnership with " ++
+            "a specified member, but never a designated acquired corporation, an antecedent bought at arm's length; " ++
+            "95(2.6) deems the relationships to go back to when each came into existence. A specified purchaser is " ++
+            "the taxpayer, a related resident, a foreign affiliate, a non-exempt trust with a beneficiary, a " ++
+            "partnership with a member, or an entity related to, any of them; an exempt trust has at least 150 " ++
+            "beneficiaries with $500 or more of fixed interests and no more than 10% held by specified purchasers."
+          lean := [``SpecifiedPersons.Kind, ``SpecifiedPersons.Entity, ``SpecifiedPersons.LinkKind,
+            ``SpecifiedPersons.Link, ``SpecifiedPersons.Acquisition, ``SpecifiedPersons.World,
+            ``SpecifiedPersons.World.ids, ``SpecifiedPersons.World.kindOf,
+            ``SpecifiedPersons.World.isPartnership, ``SpecifiedPersons.World.resident,
+            ``SpecifiedPersons.World.nal, ``SpecifiedPersons.closure, ``SpecifiedPersons.World.edges,
+            ``SpecifiedPersons.World.predecessors, ``SpecifiedPersons.World.antecedents,
+            ``SpecifiedPersons.World.specifiedPredecessors, ``SpecifiedPersons.World.designatedAcquired,
+            ``SpecifiedPersons.Spp, ``SpecifiedPersons.Spp.all, ``SpecifiedPersons.World.sppRound,
+            ``SpecifiedPersons.World.sppIter, ``SpecifiedPersons.World.specifiedPersons,
+            ``SpecifiedPersons.World.isSpecifiedPerson, ``SpecifiedPersons.World.deemedSince,
+            ``SpecifiedPersons.Sp, ``SpecifiedPersons.World.spRound, ``SpecifiedPersons.World.spIter,
+            ``SpecifiedPersons.World.specifiedPurchasers, ``SpecifiedPersons.Trust,
+            ``SpecifiedPersons.exemptTrust, ``SpecifiedPersons.taxpayer_specified,
+            ``SpecifiedPersons.taxpayer_purchaser, ``SpecifiedPersons.no_links_no_predecessors,
+            ``SpecifiedPersons.explain],
+          uses := ["R173", "R238", "R483"] },
+        { id := "R509", kind := .law, title := "Accelerated and reaccelerated Canadian development and oil and gas property expenses", citation := "ITA 66.2(5) \"accelerated Canadian development expense\", \"reaccelerated Canadian development expense\"; 66.4(5) \"accelerated\" and \"reaccelerated Canadian oil and gas property expense\""
+          statement := "A Canadian development or oil and gas property expense is accelerated if incurred after November 20, " ++
+            "2018 and before 2025, and reaccelerated if incurred after 2024 and before 2034, unless the taxpayer has " ++
+            "it as a successor or it is the cost of a resource property bought from a non-arm's length person; a " ++
+            "development expense renounced to it must come under an agreement made after the start of the period, and " ++
+            "one deemed incurred on December 31, 2033 by the look-back rule is not reaccelerated. The bonus rate " ++
+            "halves for expenses incurred after 2023 (accelerated) and after 2029 (reaccelerated)."
+          lean := [``AcceleratedExpenses.Pool, ``AcceleratedExpenses.Expense, ``AcceleratedExpenses.before,
+            ``AcceleratedExpenses.Expense.base, ``AcceleratedExpenses.Expense.agreementFrom,
+            ``AcceleratedExpenses.Expense.accelerated, ``AcceleratedExpenses.Expense.reaccelerated,
+            ``AcceleratedExpenses.pair, ``AcceleratedExpenses.acceleratedPair,
+            ``AcceleratedExpenses.reacceleratedPair, ``AcceleratedExpenses.apply,
+            ``AcceleratedExpenses.successor_neither, ``AcceleratedExpenses.not_both,
+            ``AcceleratedExpenses.explain],
+          uses := ["R169", "R502"] },
+        { id := "R510", kind := .law, title := "Resource activities and partnerships in manufacturing and processing profits", citation := "Income Tax Regulations 5203, 5204"
+          statement := "A corporation with resource activities takes off its adjusted business income the excess of its net " ++
+            "resource income (resource profits, section 59 inclusions over section 64 deductions, less section 65 " ++
+            "deductions and the specified percentage of resource profits not in Canadian resource profits or earned " ++
+            "depletion base) over its net resource adjustment, and refund interest, and off its costs of capital and " ++
+            "labour the parts used in resource activities. A partnership member's cost of capital and labour, and " ++
+            "their manufacturing and processing parts, add its share (by income or loss) of the partnership's; " ++
+            "partnership property's gross cost is its capital cost once available for use, or a majority-interest " ++
+            "partner's gross cost."
+          lean := [``ManufacturingAdjustments.Resource, ``ManufacturingAdjustments.Resource.has,
+            ``ManufacturingAdjustments.Resource.netIncome, ``ManufacturingAdjustments.Resource.netAdjustment,
+            ``ManufacturingAdjustments.Resource.adjustedBusinessIncome, ``ManufacturingAdjustments.Costs,
+            ``ManufacturingAdjustments.Member, ``ManufacturingAdjustments.Member.share,
+            ``ManufacturingAdjustments.Member.costOfCapital, ``ManufacturingAdjustments.Member.costOfLabour,
+            ``ManufacturingAdjustments.Member.qualifiedCapital,
+            ``ManufacturingAdjustments.Member.qualifiedLabour, ``ManufacturingAdjustments.Member.mpCapital,
+            ``ManufacturingAdjustments.Member.mpLabour, ``ManufacturingAdjustments.grossCost,
+            ``ManufacturingAdjustments.resourceFacts, ``ManufacturingAdjustments.memberFacts,
+            ``ManufacturingAdjustments.no_resource_same, ``ManufacturingAdjustments.abi_le,
+            ``ManufacturingAdjustments.mp_capital_le, ``ManufacturingAdjustments.member_capital_same,
+            ``ManufacturingAdjustments.explain],
+          uses := ["R168"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

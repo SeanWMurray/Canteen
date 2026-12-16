@@ -34,7 +34,9 @@ amounts paid others for management, administration, SR&ED or employees' function
 capital" (MC): 100/85 of the part of C used directly in qualified activities, at most C; "... labour" (ML): 100/75 of
 the part of L directly engaged in them, at most L.
 
-The costs and their qualified portions, the resource adjustment and the activity tests are given; the relevant factor
+The costs and their qualified portions, the resource adjustment and the activity tests are given
+(`ManufacturingAdjustments` computes the 5203 resource adjustment and a partnership member's 5204 costs);
+the relevant factor
 is 4. Each proportion and percentage is rounded down to the cent. The zero-emission technology manufacturing deduction
 (125.2) is in `ZeroEmissionManufacturing`, its ZETM costs given.
 -/

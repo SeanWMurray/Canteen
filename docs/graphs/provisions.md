@@ -520,8 +520,13 @@ flowchart BT
   v511["Mining exploration credits"]:::prov
   v512["Hybrid definitions"]:::prov
   v513["Adjusted taxable income"]:::prov
-  v514["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v515["50(2) bad personal-use debts"]:::prov
+  v514["Foreign investment income"]:::prov
+  v515["Excluded interest"]:::prov
+  v516["Specified persons"]:::prov
+  v517["Accelerated expenses"]:::prov
+  v518["M&P adjustments"]:::prov
+  v519["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v520["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -702,13 +707,16 @@ flowchart BT
   v492 --> v498
   v213 --> v500
   v173 --> v503
-  v19 --> v514
-  v20 --> v514
-  v32 --> v514
-  v80 --> v514
   v71 --> v514
-  v81 --> v514
-  v73 --> v514
-  v35 --> v514
+  v176 --> v517
+  v175 --> v518
+  v19 --> v519
+  v20 --> v519
+  v32 --> v519
+  v80 --> v519
+  v71 --> v519
+  v81 --> v519
+  v73 --> v519
+  v35 --> v519
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

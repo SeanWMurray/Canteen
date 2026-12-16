@@ -1,0 +1,9 @@
+Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), subsection 129(4) "foreign investment income" and subsection 248(1) "relevant factor"
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+129(4) foreign investment income of a corporation for a taxation year is the amount that would be its aggregate investment income for the year if(a)every amount of its income, loss, capital gain or capital loss for the year that can reasonably be regarded as being from a source in Canada were nil,(b)no amount were deducted under paragraph 111(1)(b) in computing its taxable income for the year, and(c)this Act were read without reference to paragraph (a) of the definition income or loss in this subsection. (revenu de placement étranger)
+
+248(1) relevant factor means(a)for taxation years that end before 2010, 3, and(b)for taxation years that end after 2009, the amount determined by the formula1/(A – B)whereAis the percentage set out in paragraph 123(1)(a), andBis the percentage that is the corporation’s general rate reduction percentage (as defined by section 123.4) for the taxation year; (facteur de référence)

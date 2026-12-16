@@ -39,6 +39,7 @@ the earlier years' remaining excess capacity
 and the received capacity are given; the 18.21 group ratio, controlled foreign affiliates and partnerships' shares are
 not computed here (the group ratio is in `GroupRatio`: where 18.21(2) applies, its allocated amount is 18.2(2)'s B and absorbed
 capacity's, and the excess capacity, and so 111(1)(a.1)'s A, is nil). Products and proportions are rounded down to the cent.
+Excluded interest and lease financing amounts are in `ExcludedInterest`.
 -/
 
 namespace Canteen.ITA.InterestLimitation

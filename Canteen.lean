@@ -534,6 +534,11 @@ import Canteen.ITA.S66.ResourceExpenseKinds
 import Canteen.ITA.S127.MiningExplorationCredits
 import Canteen.ITA.S18.HybridDefinitions
 import Canteen.ITA.S18.AdjustedTaxableIncome
+import Canteen.ITA.S129.ForeignInvestmentIncome
+import Canteen.ITA.S18.ExcludedInterest
+import Canteen.ITA.S95.SpecifiedPersons
+import Canteen.ITA.S66.AcceleratedExpenses
+import Canteen.ITA.S125_1.ManufacturingAdjustments
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1114,4 +1119,9 @@ import Canteen.Tests.ResourceExpenseKinds
 import Canteen.Tests.MiningExplorationCredits
 import Canteen.Tests.HybridDefinitions
 import Canteen.Tests.AdjustedTaxableIncome
+import Canteen.Tests.ForeignInvestmentIncome
+import Canteen.Tests.ExcludedInterest
+import Canteen.Tests.SpecifiedPersons
+import Canteen.Tests.AcceleratedExpenses
+import Canteen.Tests.ManufacturingAdjustments
 import Canteen.Tests.EligibleGains

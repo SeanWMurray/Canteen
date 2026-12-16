@@ -22,7 +22,8 @@ import Canteen.ITA.S123.CorporateRates
   excess and what is left of the eligible account.
 
 The opening balances (last year's balance less last year's refunds) are given; foreign tax credits are
-nil. The losses claimed under 186(1)(c) and (d) are given (see `CorporateYear` for their limits); their
+nil (`ForeignInvestmentIncome` applies them). The losses claimed under 186(1)(c) and (d) are given (see
+`CorporateYear` for their limits); their
 reduction comes off the Part IV tax on non-eligible dividends first, and only then off the eligible part. 38⅓%, 10⅔% and 30⅔% are 115/300, 32/300 and 92/300, each product
 rounded down to the cent. The 129(4) Part I tax cap uses the tax from `CorporateRates`.
 -/
