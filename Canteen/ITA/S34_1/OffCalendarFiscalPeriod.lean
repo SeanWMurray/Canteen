@@ -27,6 +27,8 @@ death (the short period), the legal representative may elect (or file a separate
 C/D for the short period, A and D for the other periods ending in the year.
 
 Days and incomes are given; each formula is rounded down to the cent.
+
+A proprietor who disposes of a business may keep its fiscal period under 25 (`CeasingBusiness`).
 -/
 
 namespace Canteen.ITA.OffCalendarFiscalPeriod

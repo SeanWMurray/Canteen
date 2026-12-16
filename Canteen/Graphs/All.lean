@@ -501,6 +501,11 @@ import Canteen.ITA.S13.ClassElections
 import Canteen.ITA.S127.QualifiedProperty
 import Canteen.ITA.S66.FlowThroughShareDefinition
 import Canteen.ITA.S125_4.CanadianProduction
+import Canteen.ITA.S13.ExemptLeasingProperty
+import Canteen.ITA.S110_6.PrescribedShares
+import Canteen.ITA.S17.PertinentLoans
+import Canteen.ITA.S22.CeasingBusiness
+import Canteen.ITA.S32.AgentsAndProspectors
 import Canteen.ITA.S104.EligibleGains
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
@@ -1120,6 +1125,11 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S127.QualifiedProperty, "Qualified property"),
    (`Canteen.ITA.S66.FlowThroughShareDefinition, "Flow-through share definition"),
    (`Canteen.ITA.S125_4.CanadianProduction, "Canadian production"),
+   (`Canteen.ITA.S13.ExemptLeasingProperty, "Exempt leasing property"),
+   (`Canteen.ITA.S110_6.PrescribedShares, "Prescribed shares 110.6"),
+   (`Canteen.ITA.S17.PertinentLoans, "Pertinent loans"),
+   (`Canteen.ITA.S22.CeasingBusiness, "Ceasing a business"),
+   (`Canteen.ITA.S32.AgentsAndProspectors, "Agents and prospectors"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

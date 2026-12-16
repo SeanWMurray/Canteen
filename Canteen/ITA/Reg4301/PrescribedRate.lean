@@ -16,6 +16,8 @@ The auctions' average yields are given, in thousandths of a percent (as the Bank
 them, to three decimals); they are not available from Statistics Canada, whose tables hold a single
 monthly auction figure, and the Bank of Canada's site is not reachable here. Rates are returned in
 basis points. 4302 (rates for certain earlier periods) is not encoded.
+
+The 17.1 rate of (b.1) is `PertinentLoans.rateBp`.
 -/
 
 namespace Canteen.ITA.PrescribedRate

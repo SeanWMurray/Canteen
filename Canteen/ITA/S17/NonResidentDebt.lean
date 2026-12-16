@@ -32,6 +32,8 @@ ordinary course of business, on arm's length terms.
 The debt's balance over the year is given as periods (days, balance, prescribed rate); interest at a rate for a period
 is balance × rate × days ÷ 365, summed and rounded down once. Whether a conclusion under (2) is reasonable, and arm's
 length terms, are facts or judgment calls; the portions established under (7) and (8) are given.
+
+A pertinent loan or indebtedness is outside this section and dealt with in `PertinentLoans` (17.1).
 -/
 
 namespace Canteen.ITA.NonResidentDebt

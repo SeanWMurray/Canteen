@@ -19,6 +19,8 @@ prescribed rate (section 4302) compounded semi-annually, repaid by the lease pay
 deductions follow a loan's amortization. **(1.12)** None in the year it is acquired if not used before being so leased.
 
 Amounts and the rate are given. Interest is rounded down to the cent each half-year.
+
+Exempt property and the rest of the rules, 1100(1.13) to (1.2), are in `ExemptLeasingProperty`.
 -/
 
 namespace Canteen.ITA.LeasingPropertyCca

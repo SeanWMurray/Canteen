@@ -514,6 +514,11 @@ import Canteen.ITA.S13.ClassElections
 import Canteen.ITA.S127.QualifiedProperty
 import Canteen.ITA.S66.FlowThroughShareDefinition
 import Canteen.ITA.S125_4.CanadianProduction
+import Canteen.ITA.S13.ExemptLeasingProperty
+import Canteen.ITA.S110_6.PrescribedShares
+import Canteen.ITA.S17.PertinentLoans
+import Canteen.ITA.S22.CeasingBusiness
+import Canteen.ITA.S32.AgentsAndProspectors
 import Canteen.ITA.S104.EligibleGains
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
@@ -7754,6 +7759,97 @@ def blueprint : Blueprint where
             ``CanadianProduction.live_points_le, ``CanadianProduction.sports_excluded,
             ``CanadianProduction.explain],
           uses := ["R199", "R394"] },
+        { id := "R516", kind := .law, title := "Exempt property and the other specified leasing property rules; 16.1 prescribed property", citation := "Income Tax Regulations 1100(1.13)-(1.2), 8200"
+          statement := "Office and computer equipment (each piece costing at most $1,000,000), residential furnishings, cars, " ++
+            "vans and pick-ups, highway trucks and trailers, buildings (other than sale-leasebacks from exempt " ++
+            "persons and public authorities), mooring space and railway cars are exempt from the specified leasing " ++
+            "property rules, unless more than $1,000,000 of property is leased to an exempt person, a government or a " ++
+            "non-resident outside a taxable Canadian business. A lease is for more than a year if the lessee and " ++
+            "related persons have leased the property for more than a year or the lessor knew they would; split " ++
+            "leases are deemed over the thresholds; a leasing corporation may elect out of the exemptions. Acquirers, " ++
+            "replacements, breakdowns, additions and renegotiations are dealt with. For a 16.1 election, exempt " ++
+            "property (other than heavy freight equipment and railway cars leased before February 3, 1990), leases of " ++
+            "at most $25,000 of non-exempt tangible property, and intangibles are prescribed."
+          lean := [``ExemptLeasingProperty.Kind, ``ExemptLeasingProperty.Item,
+            ``ExemptLeasingProperty.Item.exemptKind, ``ExemptLeasingProperty.Lessee,
+            ``ExemptLeasingProperty.Lessee.taxIndifferent, ``ExemptLeasingProperty.Lease,
+            ``ExemptLeasingProperty.Lease.value, ``ExemptLeasingProperty.Lease.overMillion,
+            ``ExemptLeasingProperty.Lease.exempt, ``ExemptLeasingProperty.Lease.nonExemptTangible,
+            ``ExemptLeasingProperty.Lease.overThreshold, ``ExemptLeasingProperty.Lease.longTerm,
+            ``ExemptLeasingProperty.Lease.specified, ``ExemptLeasingProperty.continues,
+            ``ExemptLeasingProperty.Notional, ``ExemptLeasingProperty.replacement,
+            ``ExemptLeasingProperty.withBreakdowns, ``ExemptLeasingProperty.addition,
+            ``ExemptLeasingProperty.Lease.renegotiated, ``ExemptLeasingProperty.Lease.grandfathered,
+            ``ExemptLeasingProperty.Lease.prescribed16_1, ``ExemptLeasingProperty.other_never_exempt,
+            ``ExemptLeasingProperty.election_not_exempt, ``ExemptLeasingProperty.intangible_prescribed,
+            ``ExemptLeasingProperty.exempt_not_specified, ``ExemptLeasingProperty.explain],
+          uses := ["R211", "R258"] },
+        { id := "R517", kind := .law, title := "Shares outside the dividend test for the capital gains deduction", citation := "Income Tax Regulations 6205"
+          statement := "The 110.6(8) and (9) denial for gains owing to withheld dividends does not reach prescribed shares: " ++
+            "shares with open dividend and liquidation entitlements, no conversion except into prescribed shares, no " ++
+            "redemption or retraction rights (other than in a controlling shareholders' agreement or an arm's length " ++
+            "employee share plan), no obligation to reduce paid-up capital or return the consideration, no protective " ++
+            "undertaking and no expected change; freeze shares issued to let growth accrue to such shares held by the " ++
+            "family or employees; and mutual fund corporation shares, unless their value comes from connected " ++
+            "corporations. Amalgamation shares keep their status and changed terms mean a new issue."
+          lean := [``PrescribedShares.Entitlement, ``PrescribedShares.Entitlement.ok,
+            ``PrescribedShares.Conversion, ``PrescribedShares.Right,
+            ``PrescribedShares.Right.ignoredByAgreement, ``PrescribedShares.Right.counts,
+            ``PrescribedShares.Terms, ``PrescribedShares.Terms.prescribed, ``PrescribedShares.Owner,
+            ``PrescribedShares.allowed, ``PrescribedShares.Freeze, ``PrescribedShares.Freeze.prescribed,
+            ``PrescribedShares.Share, ``PrescribedShares.Share.prescribed,
+            ``PrescribedShares.amalgamationShare, ``PrescribedShares.dividendTestApplies,
+            ``PrescribedShares.fixed_dividend_not_by_terms, ``PrescribedShares.prescribed_escapes,
+            ``PrescribedShares.conversion_ignored, ``PrescribedShares.explain],
+          uses := ["R161"] },
+        { id := "R518", kind := .law, title := "Deemed interest on a pertinent loan or indebtedness", citation := "ITA 17.1(1)-(3); Income Tax Regulations 4301(b.1)"
+          statement := "A Canadian corporation (or qualifying Canadian partnership) owed a pertinent loan or indebtedness by a " ++
+            "non-resident corporation is outside section 17 and includes the greater of interest at the 17.1 " ++
+            "prescribed rate (the Treasury bill mean, to two decimals, plus 4%) and the interest on the Canadian " ++
+            "group's borrowings that funded it, less the interest already included. Nothing is included on a " ++
+            "212.3(11) loan for 180 days after a foreign parent acquires control, and a loan whose inclusion a treaty " ++
+            "would reduce is not pertinent."
+          lean := [``PertinentLoans.rateBp, ``PertinentLoans.Period, ``PertinentLoans.graceDays,
+            ``PertinentLoans.Funding, ``PertinentLoans.Facts, ``PertinentLoans.Facts.applies,
+            ``PertinentLoans.Facts.section17Applies, ``PertinentLoans.Facts.counted,
+            ``PertinentLoans.Facts.prescribedInterest, ``PertinentLoans.Facts.fundingInterest,
+            ``PertinentLoans.Facts.a, ``PertinentLoans.Facts.inclusion, ``PertinentLoans.treaty_nil,
+            ``PertinentLoans.inclusion_le_a, ``PertinentLoans.displaces_17, ``PertinentLoans.explain],
+          uses := ["R98", "R171", "R172", "R424"] },
+        { id := "R519", kind := .law, title := "Selling or ceasing a business: receivables, inventory and a proprietor's fiscal period", citation := "ITA 22, 23, 25"
+          statement := "A vendor selling substantially all of a business's property, receivables included, to a purchaser who " ++
+            "will carry it on may elect jointly with the purchaser: the vendor deducts the face value of the " ++
+            "receivables (not those written off) less their price, the purchaser includes the same amount, may " ++
+            "reserve for and write off the receivables (not those already written off), and includes recoveries of " ++
+            "the vendor's write-offs. Inventory sold on or after ceasing a business is sold in the course of it. A " ++
+            "proprietor who disposes of a business may elect, if resident and not on the alternative method, to keep " ++
+            "its fiscal period, without 13(8)."
+          lean := [``CeasingBusiness.Debt, ``CeasingBusiness.Sale, ``CeasingBusiness.Sale.applies,
+            ``CeasingBusiness.Sale.face, ``CeasingBusiness.Sale.vendorDeduction,
+            ``CeasingBusiness.Sale.purchaserInclusion, ``CeasingBusiness.Sale.purchaserMayDeduct,
+            ``CeasingBusiness.Sale.recoveryIncome, ``CeasingBusiness.inventoryIncome,
+            ``CeasingBusiness.Proprietor, ``CeasingBusiness.Proprietor.extended,
+            ``CeasingBusiness.Proprietor.fiscalEnd, ``CeasingBusiness.Proprietor.section13_8,
+            ``CeasingBusiness.no_election_nil, ``CeasingBusiness.symmetric,
+            ``CeasingBusiness.written_off_not_again, ``CeasingBusiness.nonresident_not_extended,
+            ``CeasingBusiness.explain],
+          uses := ["R77", "R143"] },
+        { id := "R520", kind := .law, title := "Insurance agents' unearned commissions and prospectors' shares", citation := "ITA 32, 35"
+          statement := "An insurance agent or broker reserves for unearned commissions on non-life policies, not under 20(1)(m), " ++
+            "but at the lesser of the unexpired part of each commission (by days of the policy after the year) and " ++
+            "what 20(1)(m) would allow, and includes last year's reserve. A prospector, or a grubstaker who financed " ++
+            "one, receiving shares for a mining property includes nothing on receipt and has a nil cost for them; an " ++
+            "individual or a partnership not made up of taxable Canadian corporations includes, when it disposes of " ++
+            "the shares (first in, first out), the lesser of their value when received and when disposed of."
+          lean := [``AgentsAndProspectors.Commission, ``AgentsAndProspectors.Commission.counts,
+            ``AgentsAndProspectors.Commission.unexpired, ``AgentsAndProspectors.reserve,
+            ``AgentsAndProspectors.net, ``AgentsAndProspectors.Recipient,
+            ``AgentsAndProspectors.Recipient.includesOnDisposition, ``AgentsAndProspectors.Lot,
+            ``AgentsAndProspectors.dispose, ``AgentsAndProspectors.inclusion,
+            ``AgentsAndProspectors.shareCostForProperty, ``AgentsAndProspectors.propertyCostForShare,
+            ``AgentsAndProspectors.life_excluded, ``AgentsAndProspectors.reserve_le_20m,
+            ``AgentsAndProspectors.corporation_nil, ``AgentsAndProspectors.explain],
+          uses := ["R78", "R169"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 556 statements:** 537 proven, 16 encoded, 3 not formalized.
+**Status of the 561 statements:** 542 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -556,16 +556,21 @@ graph TD
   n543["R513 · Qualified property for the Atlantic investment tax credit"]:::proven
   n544["R514 · What is a flow-through share: the prescribed share and right tests"]:::proven
   n545["R515 · What is a Canadian film or video production"]:::proven
-  n546["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n547["R87 · The student loan interest credit"]:::proven
-  n548["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n549["R35 · An individual's year, to taxable income and tax"]:::proven
-  n550["R48 · The minimum tax"]:::proven
-  n551["R11 · The principal residence exemption"]:::proven
-  n552["R2 · Cost of the substituted property"]:::proven
-  n553["N1 · Inputs decided by other provisions"]:::notFormalized
-  n554["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n555["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n546["R516 · Exempt property and the other specified leasing property rules; 16.1 prescribed property"]:::proven
+  n547["R517 · Shares outside the dividend test for the capital gains deduction"]:::proven
+  n548["R518 · Deemed interest on a pertinent loan or indebtedness"]:::proven
+  n549["R519 · Selling or ceasing a business: receivables, inventory and a proprietor's fiscal period"]:::proven
+  n550["R520 · Insurance agents' unearned commissions and prospectors' shares"]:::proven
+  n551["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n552["R87 · The student loan interest credit"]:::proven
+  n553["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n554["R35 · An individual's year, to taxable income and tax"]:::proven
+  n555["R48 · The minimum tax"]:::proven
+  n556["R11 · The principal residence exemption"]:::proven
+  n557["R2 · Cost of the substituted property"]:::proven
+  n558["N1 · Inputs decided by other provisions"]:::notFormalized
+  n559["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n560["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1559,59 +1564,70 @@ graph TD
   n532 --> n544
   n228 --> n545
   n423 --> n545
-  n44 --> n546
-  n45 --> n546
-  n57 --> n546
-  n60 --> n546
-  n77 --> n546
-  n78 --> n546
-  n80 --> n546
-  n101 --> n546
-  n102 --> n546
-  n103 --> n546
-  n44 --> n549
-  n45 --> n549
-  n53 --> n549
-  n55 --> n549
-  n56 --> n549
-  n58 --> n549
-  n73 --> n549
-  n74 --> n549
-  n75 --> n549
-  n76 --> n549
-  n81 --> n549
-  n82 --> n549
-  n83 --> n549
-  n84 --> n549
-  n85 --> n549
-  n87 --> n549
-  n88 --> n549
-  n89 --> n549
-  n90 --> n549
-  n91 --> n549
-  n92 --> n549
-  n93 --> n549
-  n94 --> n549
-  n97 --> n549
-  n100 --> n549
-  n547 --> n549
-  n548 --> n549
-  n549 --> n550
+  n240 --> n546
+  n287 --> n546
+  n190 --> n547
+  n127 --> n548
+  n200 --> n548
+  n201 --> n548
+  n453 --> n548
+  n108 --> n549
+  n172 --> n549
+  n109 --> n550
+  n198 --> n550
   n44 --> n551
-  n50 --> n551
-  n11 --> n552
-  n1 --> n553
-  n5 --> n553
-  n6 --> n553
-  n8 --> n553
-  n37 --> n553
-  n552 --> n553
-  n38 --> n553
-  n30 --> n554
-  n32 --> n555
-  n34 --> n555
-  n39 --> n555
-  n42 --> n555
+  n45 --> n551
+  n57 --> n551
+  n60 --> n551
+  n77 --> n551
+  n78 --> n551
+  n80 --> n551
+  n101 --> n551
+  n102 --> n551
+  n103 --> n551
+  n44 --> n554
+  n45 --> n554
+  n53 --> n554
+  n55 --> n554
+  n56 --> n554
+  n58 --> n554
+  n73 --> n554
+  n74 --> n554
+  n75 --> n554
+  n76 --> n554
+  n81 --> n554
+  n82 --> n554
+  n83 --> n554
+  n84 --> n554
+  n85 --> n554
+  n87 --> n554
+  n88 --> n554
+  n89 --> n554
+  n90 --> n554
+  n91 --> n554
+  n92 --> n554
+  n93 --> n554
+  n94 --> n554
+  n97 --> n554
+  n100 --> n554
+  n552 --> n554
+  n553 --> n554
+  n554 --> n555
+  n44 --> n556
+  n50 --> n556
+  n11 --> n557
+  n1 --> n558
+  n5 --> n558
+  n6 --> n558
+  n8 --> n558
+  n37 --> n558
+  n557 --> n558
+  n38 --> n558
+  n30 --> n559
+  n32 --> n560
+  n34 --> n560
+  n39 --> n560
+  n42 --> n560
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2174,16 +2190,21 @@ graph TD
   n543["R513"]:::proven
   n544["R514"]:::proven
   n545["R515"]:::proven
-  n546["R70"]:::proven
-  n547["R87"]:::proven
-  n548["R94"]:::proven
-  n549["R35"]:::proven
-  n550["R48"]:::proven
-  n551["R11"]:::proven
-  n552["R2"]:::proven
-  n553["N1"]:::notFormalized
-  n554["N2"]:::notFormalized
-  n555["N4"]:::notFormalized
+  n546["R516"]:::proven
+  n547["R517"]:::proven
+  n548["R518"]:::proven
+  n549["R519"]:::proven
+  n550["R520"]:::proven
+  n551["R70"]:::proven
+  n552["R87"]:::proven
+  n553["R94"]:::proven
+  n554["R35"]:::proven
+  n555["R48"]:::proven
+  n556["R11"]:::proven
+  n557["R2"]:::proven
+  n558["N1"]:::notFormalized
+  n559["N2"]:::notFormalized
+  n560["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3264,68 +3285,79 @@ graph TD
   n532 -.-> n544
   n228 -.-> n545
   n423 -.-> n545
-  n44 --> n546
-  n57 --> n546
-  n45 --> n546
-  n101 --> n546
-  n102 --> n546
-  n103 --> n546
-  n78 --> n546
-  n77 --> n546
-  n80 --> n546
-  n60 -.-> n546
-  n93 --> n549
-  n55 --> n549
-  n94 --> n549
-  n81 --> n549
-  n91 --> n549
-  n84 --> n549
-  n58 --> n549
-  n87 --> n549
-  n97 --> n549
-  n548 --> n549
-  n44 --> n549
-  n73 --> n549
-  n56 --> n549
-  n100 --> n549
-  n92 --> n549
-  n85 --> n549
-  n53 --> n549
-  n45 --> n549
-  n89 --> n549
-  n90 --> n549
-  n547 --> n549
-  n82 --> n549
-  n74 --> n549
-  n83 --> n549
-  n76 --> n549
-  n75 --> n549
-  n88 -.-> n549
-  n55 --> n550
-  n549 --> n550
-  n81 --> n550
-  n91 --> n550
-  n84 --> n550
-  n58 --> n550
-  n87 --> n550
-  n73 --> n550
-  n45 --> n550
-  n100 --> n550
-  n44 -.-> n551
-  n50 -.-> n551
-  n11 -.-> n552
-  n1 -.-> n553
-  n5 -.-> n553
-  n6 -.-> n553
-  n8 -.-> n553
-  n37 -.-> n553
-  n552 -.-> n553
-  n38 -.-> n553
-  n30 -.-> n554
-  n32 -.-> n555
-  n34 -.-> n555
-  n39 -.-> n555
-  n42 -.-> n555
+  n240 --> n546
+  n287 -.-> n546
+  n190 -.-> n547
+  n127 -.-> n548
+  n200 -.-> n548
+  n201 -.-> n548
+  n453 -.-> n548
+  n108 -.-> n549
+  n172 -.-> n549
+  n109 -.-> n550
+  n198 -.-> n550
+  n44 --> n551
+  n57 --> n551
+  n45 --> n551
+  n101 --> n551
+  n102 --> n551
+  n103 --> n551
+  n78 --> n551
+  n77 --> n551
+  n80 --> n551
+  n60 -.-> n551
+  n93 --> n554
+  n55 --> n554
+  n94 --> n554
+  n81 --> n554
+  n91 --> n554
+  n84 --> n554
+  n58 --> n554
+  n87 --> n554
+  n97 --> n554
+  n553 --> n554
+  n44 --> n554
+  n73 --> n554
+  n56 --> n554
+  n100 --> n554
+  n92 --> n554
+  n85 --> n554
+  n53 --> n554
+  n45 --> n554
+  n89 --> n554
+  n90 --> n554
+  n552 --> n554
+  n82 --> n554
+  n74 --> n554
+  n83 --> n554
+  n76 --> n554
+  n75 --> n554
+  n88 -.-> n554
+  n55 --> n555
+  n554 --> n555
+  n81 --> n555
+  n91 --> n555
+  n84 --> n555
+  n58 --> n555
+  n87 --> n555
+  n73 --> n555
+  n45 --> n555
+  n100 --> n555
+  n44 -.-> n556
+  n50 -.-> n556
+  n11 -.-> n557
+  n1 -.-> n558
+  n5 -.-> n558
+  n6 -.-> n558
+  n8 -.-> n558
+  n37 -.-> n558
+  n557 -.-> n558
+  n38 -.-> n558
+  n30 -.-> n559
+  n32 -.-> n560
+  n34 -.-> n560
+  n39 -.-> n560
+  n42 -.-> n560
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4215,7 +4247,7 @@ A home work space is deductible only if it is the principal place of business (o
 
 A business deducts a reasonable reserve for doubtful debts it has included in income, and adds it back the next year; debts established to be bad are deducted, and amounts later recovered on them included. Proven: a reserve never exceeds the debt, no debt is both reserved and written off, a debt never included in income gives neither, and the reserve reverses the next year.
 
-**Lean:** [`Canteen.ITA.DoubtfulDebts.reserve`](../../Canteen/ITA/S20/DoubtfulDebts.lean#L52), [`Canteen.ITA.DoubtfulDebts.badDebts`](../../Canteen/ITA/S20/DoubtfulDebts.lean#L53), [`Canteen.ITA.DoubtfulDebts.inclusions`](../../Canteen/ITA/S20/DoubtfulDebts.lean#L55), [`Canteen.ITA.DoubtfulDebts.net`](../../Canteen/ITA/S20/DoubtfulDebts.lean#L57), [`Canteen.ITA.DoubtfulDebts.Receivable.reserve_le`](../../Canteen/ITA/S20/DoubtfulDebts.lean#L77), [`Canteen.ITA.DoubtfulDebts.Receivable.not_both`](../../Canteen/ITA/S20/DoubtfulDebts.lean#L82), [`Canteen.ITA.DoubtfulDebts.Receivable.not_included`](../../Canteen/ITA/S20/DoubtfulDebts.lean#L87), [`Canteen.ITA.DoubtfulDebts.reverses`](../../Canteen/ITA/S20/DoubtfulDebts.lean#L91)
+**Lean:** [`Canteen.ITA.DoubtfulDebts.reserve`](../../Canteen/ITA/S20/DoubtfulDebts.lean#L54), [`Canteen.ITA.DoubtfulDebts.badDebts`](../../Canteen/ITA/S20/DoubtfulDebts.lean#L55), [`Canteen.ITA.DoubtfulDebts.inclusions`](../../Canteen/ITA/S20/DoubtfulDebts.lean#L57), [`Canteen.ITA.DoubtfulDebts.net`](../../Canteen/ITA/S20/DoubtfulDebts.lean#L59), [`Canteen.ITA.DoubtfulDebts.Receivable.reserve_le`](../../Canteen/ITA/S20/DoubtfulDebts.lean#L79), [`Canteen.ITA.DoubtfulDebts.Receivable.not_both`](../../Canteen/ITA/S20/DoubtfulDebts.lean#L84), [`Canteen.ITA.DoubtfulDebts.Receivable.not_included`](../../Canteen/ITA/S20/DoubtfulDebts.lean#L89), [`Canteen.ITA.DoubtfulDebts.reverses`](../../Canteen/ITA/S20/DoubtfulDebts.lean#L93)
 
 ### R78. Amounts received in advance
 
@@ -4223,7 +4255,7 @@ A business deducts a reasonable reserve for doubtful debts it has included in in
 
 Amounts received for goods or services not yet delivered are income when received, less a reasonable reserve for what remains after the year, which comes back into income the next year. Proven: the reserve never exceeds the advances, and over the two years an advance is income exactly once.
 
-**Lean:** [`Canteen.ITA.AdvancePayments.included`](../../Canteen/ITA/S20/AdvancePayments.lean#L54), [`Canteen.ITA.AdvancePayments.reserve`](../../Canteen/ITA/S20/AdvancePayments.lean#L56), [`Canteen.ITA.AdvancePayments.net`](../../Canteen/ITA/S20/AdvancePayments.lean#L58), [`Canteen.ITA.AdvancePayments.Advance.reserve_le`](../../Canteen/ITA/S20/AdvancePayments.lean#L71), [`Canteen.ITA.AdvancePayments.reserve_le`](../../Canteen/ITA/S20/AdvancePayments.lean#L76), [`Canteen.ITA.AdvancePayments.two_years`](../../Canteen/ITA/S20/AdvancePayments.lean#L83)
+**Lean:** [`Canteen.ITA.AdvancePayments.included`](../../Canteen/ITA/S20/AdvancePayments.lean#L56), [`Canteen.ITA.AdvancePayments.reserve`](../../Canteen/ITA/S20/AdvancePayments.lean#L58), [`Canteen.ITA.AdvancePayments.net`](../../Canteen/ITA/S20/AdvancePayments.lean#L60), [`Canteen.ITA.AdvancePayments.Advance.reserve_le`](../../Canteen/ITA/S20/AdvancePayments.lean#L73), [`Canteen.ITA.AdvancePayments.reserve_le`](../../Canteen/ITA/S20/AdvancePayments.lean#L78), [`Canteen.ITA.AdvancePayments.two_years`](../../Canteen/ITA/S20/AdvancePayments.lean#L85)
 
 ### R79. The reserve for unpaid amounts on property sold
 
@@ -4367,7 +4399,7 @@ A passenger vehicle's capital cost is capped at the prescribed amount for its ye
 
 The prescribed rate for a quarter is the mean of the three-month Treasury Bill auction yields in the first month of the quarter before, rounded up to a whole percent; 4% more on amounts owed to the Receiver General, and 2% more (nil for a corporation) on refunds. Proven: the rate is always a whole percent, and the rate on amounts owed is always 4% above it.
 
-**Lean:** [`Canteen.ITA.PrescribedRate.base`](../../Canteen/ITA/Reg4301/PrescribedRate.lean#L23), [`Canteen.ITA.PrescribedRate.general`](../../Canteen/ITA/Reg4301/PrescribedRate.lean#L31), [`Canteen.ITA.PrescribedRate.owing`](../../Canteen/ITA/Reg4301/PrescribedRate.lean#L34), [`Canteen.ITA.PrescribedRate.refund`](../../Canteen/ITA/Reg4301/PrescribedRate.lean#L37), [`Canteen.ITA.PrescribedRate.whole`](../../Canteen/ITA/Reg4301/PrescribedRate.lean#L46), [`Canteen.ITA.PrescribedRate.owing_spread`](../../Canteen/ITA/Reg4301/PrescribedRate.lean#L52)
+**Lean:** [`Canteen.ITA.PrescribedRate.base`](../../Canteen/ITA/Reg4301/PrescribedRate.lean#L25), [`Canteen.ITA.PrescribedRate.general`](../../Canteen/ITA/Reg4301/PrescribedRate.lean#L33), [`Canteen.ITA.PrescribedRate.owing`](../../Canteen/ITA/Reg4301/PrescribedRate.lean#L36), [`Canteen.ITA.PrescribedRate.refund`](../../Canteen/ITA/Reg4301/PrescribedRate.lean#L39), [`Canteen.ITA.PrescribedRate.whole`](../../Canteen/ITA/Reg4301/PrescribedRate.lean#L48), [`Canteen.ITA.PrescribedRate.owing_spread`](../../Canteen/ITA/Reg4301/PrescribedRate.lean#L54)
 
 ### R99. The Canada workers benefit
 
@@ -4727,7 +4759,7 @@ A dividend from a non-resident corporation with a long-standing Canadian branch 
 
 An individual's business must end its fiscal period by December 31 unless the individual (alone, or in a partnership of individuals) elects the alternative method; then each year includes, besides the income of the period ending in it, that income (less qualifying gains sheltered by 110.6) prorated for the days of the next period falling in the year, and deducts last year's such amount; a new business may designate up to the first period's prorated income; nothing is added in the year the business ends; and on death a short period may be added the same way. Proven: the addition is at most the prorated income, the additions cancel when income is steady, the ending year only deducts, and without the election the period ends in its calendar year.
 
-**Lean:** [`Canteen.ITA.OffCalendarFiscalPeriod.Taxpayer.alternative`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L50), [`Canteen.ITA.OffCalendarFiscalPeriod.Taxpayer.mayEndIn`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L53), [`Canteen.ITA.OffCalendarFiscalPeriod.Year.b`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L73), [`Canteen.ITA.OffCalendarFiscalPeriod.Year.addition`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L76), [`Canteen.ITA.OffCalendarFiscalPeriod.Year.businessIncome`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L80), [`Canteen.ITA.OffCalendarFiscalPeriod.FirstYear.addition`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L97), [`Canteen.ITA.OffCalendarFiscalPeriod.DeathYear.addition`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L115), [`Canteen.ITA.OffCalendarFiscalPeriod.addition_le`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L125), [`Canteen.ITA.OffCalendarFiscalPeriod.steady`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L131), [`Canteen.ITA.OffCalendarFiscalPeriod.ending_year`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L136), [`Canteen.ITA.OffCalendarFiscalPeriod.calendar`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L140)
+**Lean:** [`Canteen.ITA.OffCalendarFiscalPeriod.Taxpayer.alternative`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L52), [`Canteen.ITA.OffCalendarFiscalPeriod.Taxpayer.mayEndIn`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L55), [`Canteen.ITA.OffCalendarFiscalPeriod.Year.b`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L75), [`Canteen.ITA.OffCalendarFiscalPeriod.Year.addition`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L78), [`Canteen.ITA.OffCalendarFiscalPeriod.Year.businessIncome`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L82), [`Canteen.ITA.OffCalendarFiscalPeriod.FirstYear.addition`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L99), [`Canteen.ITA.OffCalendarFiscalPeriod.DeathYear.addition`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L117), [`Canteen.ITA.OffCalendarFiscalPeriod.addition_le`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L127), [`Canteen.ITA.OffCalendarFiscalPeriod.steady`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L133), [`Canteen.ITA.OffCalendarFiscalPeriod.ending_year`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L138), [`Canteen.ITA.OffCalendarFiscalPeriod.calendar`](../../Canteen/ITA/S34_1/OffCalendarFiscalPeriod.lean#L142)
 
 ### R144. The excessive interest and financing expenses limitation
 
@@ -4871,7 +4903,7 @@ A share qualifies for the capital gains deduction if, when sold, its corporation
 
 The capital gains deduction is denied for a gain not reported (knowingly or by gross negligence), from a series including a butterfly dividend or an undervalue transfer into a corporation or partnership, attributable to withheld dividends (below 90% of the expected return), or allocated disproportionately by a partnership, trust or investment corporation. Proven: never more than computed, and the computed amount when no denial applies.
 
-**Lean:** [`Canteen.ITA.DeductionDenials.denial`](../../Canteen/ITA/S110_6/DeductionDenials.lean#L41), [`Canteen.ITA.DeductionDenials.allowed`](../../Canteen/ITA/S110_6/DeductionDenials.lean#L50), [`Canteen.ITA.DeductionDenials.belowNinety`](../../Canteen/ITA/S110_6/DeductionDenials.lean#L53), [`Canteen.ITA.DeductionDenials.allowed_le`](../../Canteen/ITA/S110_6/DeductionDenials.lean#L66), [`Canteen.ITA.DeductionDenials.none_applies`](../../Canteen/ITA/S110_6/DeductionDenials.lean#L71)
+**Lean:** [`Canteen.ITA.DeductionDenials.denial`](../../Canteen/ITA/S110_6/DeductionDenials.lean#L43), [`Canteen.ITA.DeductionDenials.allowed`](../../Canteen/ITA/S110_6/DeductionDenials.lean#L52), [`Canteen.ITA.DeductionDenials.belowNinety`](../../Canteen/ITA/S110_6/DeductionDenials.lean#L55), [`Canteen.ITA.DeductionDenials.allowed_le`](../../Canteen/ITA/S110_6/DeductionDenials.lean#L68), [`Canteen.ITA.DeductionDenials.none_applies`](../../Canteen/ITA/S110_6/DeductionDenials.lean#L73)
 
 ### R162. The additional capital gains deduction for 2024
 
@@ -4951,7 +4983,7 @@ A corporation may renounce to a flow-through share investor its exploration (or 
 
 A Canadian corporation owed an amount by a non-resident for more than a year, without interest at a reasonable rate in income, includes interest at the prescribed rate less what it did include; a debt to someone else is deemed owed to it where reasonably attributable to its loan or transfer (not an exempt one, nor between controlled foreign affiliates or at arm's length); not on what bore Part XIII tax, a controlled foreign affiliate's active business debt, or an arm's length trade debt. Proven: reasonable interest leaves nothing, the inclusion never exceeds the prescribed-rate interest, trade debts and debts of a year or less are outside, an active business debt is outside, and debts between controlled foreign affiliates are not deemed owed.
 
-**Lean:** [`Canteen.ITA.NonResidentDebt.interest`](../../Canteen/ITA/S17/NonResidentDebt.lean#L47), [`Canteen.ITA.NonResidentDebt.applies`](../../Canteen/ITA/S17/NonResidentDebt.lean#L92), [`Canteen.ITA.NonResidentDebt.inclusion`](../../Canteen/ITA/S17/NonResidentDebt.lean#L102), [`Canteen.ITA.NonResidentDebt.Indirect.deemed`](../../Canteen/ITA/S17/NonResidentDebt.lean#L63), [`Canteen.ITA.NonResidentDebt.share`](../../Canteen/ITA/S17/NonResidentDebt.lean#L105), [`Canteen.ITA.NonResidentDebt.reasonable_none`](../../Canteen/ITA/S17/NonResidentDebt.lean#L121), [`Canteen.ITA.NonResidentDebt.inclusion_le`](../../Canteen/ITA/S17/NonResidentDebt.lean#L126), [`Canteen.ITA.NonResidentDebt.trade_debt`](../../Canteen/ITA/S17/NonResidentDebt.lean#L132), [`Canteen.ITA.NonResidentDebt.within_a_year`](../../Canteen/ITA/S17/NonResidentDebt.lean#L135), [`Canteen.ITA.NonResidentDebt.active_business`](../../Canteen/ITA/S17/NonResidentDebt.lean#L138), [`Canteen.ITA.NonResidentDebt.between_cfas`](../../Canteen/ITA/S17/NonResidentDebt.lean#L142)
+**Lean:** [`Canteen.ITA.NonResidentDebt.interest`](../../Canteen/ITA/S17/NonResidentDebt.lean#L49), [`Canteen.ITA.NonResidentDebt.applies`](../../Canteen/ITA/S17/NonResidentDebt.lean#L94), [`Canteen.ITA.NonResidentDebt.inclusion`](../../Canteen/ITA/S17/NonResidentDebt.lean#L104), [`Canteen.ITA.NonResidentDebt.Indirect.deemed`](../../Canteen/ITA/S17/NonResidentDebt.lean#L65), [`Canteen.ITA.NonResidentDebt.share`](../../Canteen/ITA/S17/NonResidentDebt.lean#L107), [`Canteen.ITA.NonResidentDebt.reasonable_none`](../../Canteen/ITA/S17/NonResidentDebt.lean#L123), [`Canteen.ITA.NonResidentDebt.inclusion_le`](../../Canteen/ITA/S17/NonResidentDebt.lean#L128), [`Canteen.ITA.NonResidentDebt.trade_debt`](../../Canteen/ITA/S17/NonResidentDebt.lean#L134), [`Canteen.ITA.NonResidentDebt.within_a_year`](../../Canteen/ITA/S17/NonResidentDebt.lean#L137), [`Canteen.ITA.NonResidentDebt.active_business`](../../Canteen/ITA/S17/NonResidentDebt.lean#L140), [`Canteen.ITA.NonResidentDebt.between_cfas`](../../Canteen/ITA/S17/NonResidentDebt.lean#L144)
 
 ### R172. Foreign affiliate dumping
 
@@ -5271,7 +5303,7 @@ Capital cost allowance on classes with rental buildings is limited to net rental
 
 Capital cost allowance on leasing property is limited to net leasing income, except for corporations whose principal business (90% of gross revenue) is leasing; and on specified leasing property (leased for over a year at arm's length, worth over $25,000) to the principal that would have been repaid on a notional loan of its value at the prescribed rate, compounded semi-annually, by the lease payments, nil in the year of acquisition if first used by such a lease. Proven: the notional principal never exceeds the loan, the allowance never exceeds the property's value, and a leasing corporation is not limited.
 
-**Lean:** [`Canteen.ITA.LeasingPropertyCca.leasingAllowed`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L28), [`Canteen.ITA.LeasingPropertyCca.leasingCorporation`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L32), [`Canteen.ITA.LeasingPropertyCca.specified`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L37), [`Canteen.ITA.LeasingPropertyCca.amortize`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L41), [`Canteen.ITA.LeasingPropertyCca.specifiedAllowed`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L51), [`Canteen.ITA.LeasingPropertyCca.amortize_le`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L66), [`Canteen.ITA.LeasingPropertyCca.specified_le`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L73), [`Canteen.ITA.LeasingPropertyCca.leasing_corp`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L79)
+**Lean:** [`Canteen.ITA.LeasingPropertyCca.leasingAllowed`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L30), [`Canteen.ITA.LeasingPropertyCca.leasingCorporation`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L34), [`Canteen.ITA.LeasingPropertyCca.specified`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L39), [`Canteen.ITA.LeasingPropertyCca.amortize`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L43), [`Canteen.ITA.LeasingPropertyCca.specifiedAllowed`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L53), [`Canteen.ITA.LeasingPropertyCca.amortize_le`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L68), [`Canteen.ITA.LeasingPropertyCca.specified_le`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L75), [`Canteen.ITA.LeasingPropertyCca.leasing_corp`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L81)
 
 ### R212. Specified investment business and active business
 
@@ -5647,7 +5679,7 @@ Interest on debt to acquire land and property taxes on it are deductible only up
 
 A lessee of depreciable tangible property, leased for more than a year from an arm's length owner taxable in Canada on the lease, may jointly elect to be treated as having bought the property at its fair market value with a loan of that amount from the lessor, bearing interest at the prescribed rate compounded semi-annually. Its lease payments are blended payments: first interest on principal, then interest on unpaid interest, then principal, any excess being interest. When the lease ends, is assigned or the property is subleased, it disposes of the property for the loan plus amounts received on the cancellation or assignment, less the principal repaid and amounts paid; a related assignee continues it at that cost; an addition that raises the rent is a separate lease of the excess. Proven: each payment wholly interest or principal, principal repaid within the principal, principal outstanding plus repaid equal to the loan, the expiry proceeds equal to the principal outstanding, and no election for a term of a year or less.
 
-**Lean:** [`Canteen.ITA.LeaseElection.Lease.eligible`](../../Canteen/ITA/S16_1/LeaseElection.lean#L46), [`Canteen.ITA.LeaseElection.period`](../../Canteen/ITA/S16_1/LeaseElection.lean#L64), [`Canteen.ITA.LeaseElection.schedule`](../../Canteen/ITA/S16_1/LeaseElection.lean#L75), [`Canteen.ITA.LeaseElection.principalRepaid`](../../Canteen/ITA/S16_1/LeaseElection.lean#L82), [`Canteen.ITA.LeaseElection.interestPaid`](../../Canteen/ITA/S16_1/LeaseElection.lean#L84), [`Canteen.ITA.LeaseElection.proceeds`](../../Canteen/ITA/S16_1/LeaseElection.lean#L88), [`Canteen.ITA.LeaseElection.assigneeCost`](../../Canteen/ITA/S16_1/LeaseElection.lean#L91), [`Canteen.ITA.LeaseElection.additionalRent`](../../Canteen/ITA/S16_1/LeaseElection.lean#L94), [`Canteen.ITA.LeaseElection.split`](../../Canteen/ITA/S16_1/LeaseElection.lean#L104), [`Canteen.ITA.LeaseElection.repaid_le`](../../Canteen/ITA/S16_1/LeaseElection.lean#L110), [`Canteen.ITA.LeaseElection.principal_conserved`](../../Canteen/ITA/S16_1/LeaseElection.lean#L118), [`Canteen.ITA.LeaseElection.proceeds_outstanding`](../../Canteen/ITA/S16_1/LeaseElection.lean#L128), [`Canteen.ITA.LeaseElection.eligible_term`](../../Canteen/ITA/S16_1/LeaseElection.lean#L133)
+**Lean:** [`Canteen.ITA.LeaseElection.Lease.eligible`](../../Canteen/ITA/S16_1/LeaseElection.lean#L48), [`Canteen.ITA.LeaseElection.period`](../../Canteen/ITA/S16_1/LeaseElection.lean#L66), [`Canteen.ITA.LeaseElection.schedule`](../../Canteen/ITA/S16_1/LeaseElection.lean#L77), [`Canteen.ITA.LeaseElection.principalRepaid`](../../Canteen/ITA/S16_1/LeaseElection.lean#L84), [`Canteen.ITA.LeaseElection.interestPaid`](../../Canteen/ITA/S16_1/LeaseElection.lean#L86), [`Canteen.ITA.LeaseElection.proceeds`](../../Canteen/ITA/S16_1/LeaseElection.lean#L90), [`Canteen.ITA.LeaseElection.assigneeCost`](../../Canteen/ITA/S16_1/LeaseElection.lean#L93), [`Canteen.ITA.LeaseElection.additionalRent`](../../Canteen/ITA/S16_1/LeaseElection.lean#L96), [`Canteen.ITA.LeaseElection.split`](../../Canteen/ITA/S16_1/LeaseElection.lean#L106), [`Canteen.ITA.LeaseElection.repaid_le`](../../Canteen/ITA/S16_1/LeaseElection.lean#L112), [`Canteen.ITA.LeaseElection.principal_conserved`](../../Canteen/ITA/S16_1/LeaseElection.lean#L120), [`Canteen.ITA.LeaseElection.proceeds_outstanding`](../../Canteen/ITA/S16_1/LeaseElection.lean#L130), [`Canteen.ITA.LeaseElection.eligible_term`](../../Canteen/ITA/S16_1/LeaseElection.lean#L135)
 
 ### R259. Matchable expenditures
 
@@ -7712,6 +7744,46 @@ A flow-through share is a share, or a right to acquire one, of a principal-busin
 A Canadian film or video production is a certified production, not excluded, of a prescribed taxable Canadian corporation that is a treaty co-production or has a Canadian producer, at least six points for Canadian key creative personnel (two each for director and screenwriter, one each for two lead performers and four other positions; for animation, one each for six positions, the writer and storyboard together, and three kinds of animation work in Canada), the director or screenwriter and a lead (for animation, the director, lead voice and key animation), and at least 75% of service and post-production costs paid to Canadians or in Canada; a documentary short of points only for unoccupied positions qualifies if every occupied one is Canadian. News, sports, reality, advertising and similar productions, and those without Canadian copyright or showing, are excluded.
 
 **Lean:** [`Canteen.ITA.CanadianProduction.Position`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L49), [`Canteen.ITA.CanadianProduction.pts`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L52), [`Canteen.ITA.CanadianProduction.screenwriter`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L54), [`Canteen.ITA.CanadianProduction.LiveAction`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L58), [`Canteen.ITA.CanadianProduction.LiveAction.points`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L69), [`Canteen.ITA.CanadianProduction.LiveAction.keyPositions`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L73), [`Canteen.ITA.CanadianProduction.LiveAction.allOccupiedCanadian`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L77), [`Canteen.ITA.CanadianProduction.Animation`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L82), [`Canteen.ITA.CanadianProduction.b2n`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L97), [`Canteen.ITA.CanadianProduction.Animation.points`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L99), [`Canteen.ITA.CanadianProduction.Animation.keyPositions`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L104), [`Canteen.ITA.CanadianProduction.Kind`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L108), [`Canteen.ITA.CanadianProduction.Kind.points`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L113), [`Canteen.ITA.CanadianProduction.Kind.keyPositions`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L117), [`Canteen.ITA.CanadianProduction.Kind.enoughPoints`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L121), [`Canteen.ITA.CanadianProduction.Genre`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L126), [`Canteen.ITA.CanadianProduction.Genre.excluded`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L131), [`Canteen.ITA.CanadianProduction.Corporation`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L136), [`Canteen.ITA.CanadianProduction.Corporation.prescribed`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L143), [`Canteen.ITA.CanadianProduction.Production`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L147), [`Canteen.ITA.CanadianProduction.Production.excluded`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L168), [`Canteen.ITA.CanadianProduction.Production.costTests`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L172), [`Canteen.ITA.CanadianProduction.Production.canadian`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L176), [`Canteen.ITA.CanadianProduction.excluded_not_canadian`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L184), [`Canteen.ITA.CanadianProduction.live_points_le`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L187), [`Canteen.ITA.CanadianProduction.sports_excluded`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L192), [`Canteen.ITA.CanadianProduction.explain`](../../Canteen/ITA/S125_4/CanadianProduction.lean#L194)
+
+### R516. Exempt property and the other specified leasing property rules; 16.1 prescribed property
+
+**Status:** proven · **Citation:** Income Tax Regulations 1100(1.13)-(1.2), 8200 · **Uses:** R211, R258
+
+Office and computer equipment (each piece costing at most $1,000,000), residential furnishings, cars, vans and pick-ups, highway trucks and trailers, buildings (other than sale-leasebacks from exempt persons and public authorities), mooring space and railway cars are exempt from the specified leasing property rules, unless more than $1,000,000 of property is leased to an exempt person, a government or a non-resident outside a taxable Canadian business. A lease is for more than a year if the lessee and related persons have leased the property for more than a year or the lessor knew they would; split leases are deemed over the thresholds; a leasing corporation may elect out of the exemptions. Acquirers, replacements, breakdowns, additions and renegotiations are dealt with. For a 16.1 election, exempt property (other than heavy freight equipment and railway cars leased before February 3, 1990), leases of at most $25,000 of non-exempt tangible property, and intangibles are prescribed.
+
+**Lean:** [`Canteen.ITA.ExemptLeasingProperty.Kind`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L55), [`Canteen.ITA.ExemptLeasingProperty.Item`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L76), [`Canteen.ITA.ExemptLeasingProperty.Item.exemptKind`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L85), [`Canteen.ITA.ExemptLeasingProperty.Lessee`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L93), [`Canteen.ITA.ExemptLeasingProperty.Lessee.taxIndifferent`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L104), [`Canteen.ITA.ExemptLeasingProperty.Lease`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L107), [`Canteen.ITA.ExemptLeasingProperty.Lease.value`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L125), [`Canteen.ITA.ExemptLeasingProperty.Lease.overMillion`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L127), [`Canteen.ITA.ExemptLeasingProperty.Lease.exempt`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L131), [`Canteen.ITA.ExemptLeasingProperty.Lease.nonExemptTangible`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L134), [`Canteen.ITA.ExemptLeasingProperty.Lease.overThreshold`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L138), [`Canteen.ITA.ExemptLeasingProperty.Lease.longTerm`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L142), [`Canteen.ITA.ExemptLeasingProperty.Lease.specified`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L146), [`Canteen.ITA.ExemptLeasingProperty.continues`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L153), [`Canteen.ITA.ExemptLeasingProperty.Notional`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L156), [`Canteen.ITA.ExemptLeasingProperty.replacement`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L167), [`Canteen.ITA.ExemptLeasingProperty.withBreakdowns`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L170), [`Canteen.ITA.ExemptLeasingProperty.addition`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L173), [`Canteen.ITA.ExemptLeasingProperty.Lease.renegotiated`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L180), [`Canteen.ITA.ExemptLeasingProperty.Lease.grandfathered`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L188), [`Canteen.ITA.ExemptLeasingProperty.Lease.prescribed16_1`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L196), [`Canteen.ITA.ExemptLeasingProperty.other_never_exempt`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L201), [`Canteen.ITA.ExemptLeasingProperty.election_not_exempt`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L204), [`Canteen.ITA.ExemptLeasingProperty.intangible_prescribed`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L207), [`Canteen.ITA.ExemptLeasingProperty.exempt_not_specified`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L210), [`Canteen.ITA.ExemptLeasingProperty.explain`](../../Canteen/ITA/S13/ExemptLeasingProperty.lean#L213)
+
+### R517. Shares outside the dividend test for the capital gains deduction
+
+**Status:** proven · **Citation:** Income Tax Regulations 6205 · **Uses:** R161
+
+The 110.6(8) and (9) denial for gains owing to withheld dividends does not reach prescribed shares: shares with open dividend and liquidation entitlements, no conversion except into prescribed shares, no redemption or retraction rights (other than in a controlling shareholders' agreement or an arm's length employee share plan), no obligation to reduce paid-up capital or return the consideration, no protective undertaking and no expected change; freeze shares issued to let growth accrue to such shares held by the family or employees; and mutual fund corporation shares, unless their value comes from connected corporations. Amalgamation shares keep their status and changed terms mean a new issue.
+
+**Lean:** [`Canteen.ITA.PrescribedShares.Entitlement`](../../Canteen/ITA/S110_6/PrescribedShares.lean#L41), [`Canteen.ITA.PrescribedShares.Entitlement.ok`](../../Canteen/ITA/S110_6/PrescribedShares.lean#L51), [`Canteen.ITA.PrescribedShares.Conversion`](../../Canteen/ITA/S110_6/PrescribedShares.lean#L55), [`Canteen.ITA.PrescribedShares.Right`](../../Canteen/ITA/S110_6/PrescribedShares.lean#L62), [`Canteen.ITA.PrescribedShares.Right.ignoredByAgreement`](../../Canteen/ITA/S110_6/PrescribedShares.lean#L77), [`Canteen.ITA.PrescribedShares.Right.counts`](../../Canteen/ITA/S110_6/PrescribedShares.lean#L79), [`Canteen.ITA.PrescribedShares.Terms`](../../Canteen/ITA/S110_6/PrescribedShares.lean#L82), [`Canteen.ITA.PrescribedShares.Terms.prescribed`](../../Canteen/ITA/S110_6/PrescribedShares.lean#L97), [`Canteen.ITA.PrescribedShares.Owner`](../../Canteen/ITA/S110_6/PrescribedShares.lean#L103), [`Canteen.ITA.PrescribedShares.allowed`](../../Canteen/ITA/S110_6/PrescribedShares.lean#L113), [`Canteen.ITA.PrescribedShares.Freeze`](../../Canteen/ITA/S110_6/PrescribedShares.lean#L115), [`Canteen.ITA.PrescribedShares.Freeze.prescribed`](../../Canteen/ITA/S110_6/PrescribedShares.lean#L126), [`Canteen.ITA.PrescribedShares.Share`](../../Canteen/ITA/S110_6/PrescribedShares.lean#L129), [`Canteen.ITA.PrescribedShares.Share.prescribed`](../../Canteen/ITA/S110_6/PrescribedShares.lean#L139), [`Canteen.ITA.PrescribedShares.amalgamationShare`](../../Canteen/ITA/S110_6/PrescribedShares.lean#L144), [`Canteen.ITA.PrescribedShares.dividendTestApplies`](../../Canteen/ITA/S110_6/PrescribedShares.lean#L149), [`Canteen.ITA.PrescribedShares.fixed_dividend_not_by_terms`](../../Canteen/ITA/S110_6/PrescribedShares.lean#L154), [`Canteen.ITA.PrescribedShares.prescribed_escapes`](../../Canteen/ITA/S110_6/PrescribedShares.lean#L157), [`Canteen.ITA.PrescribedShares.conversion_ignored`](../../Canteen/ITA/S110_6/PrescribedShares.lean#L160), [`Canteen.ITA.PrescribedShares.explain`](../../Canteen/ITA/S110_6/PrescribedShares.lean#L163)
+
+### R518. Deemed interest on a pertinent loan or indebtedness
+
+**Status:** proven · **Citation:** ITA 17.1(1)-(3); Income Tax Regulations 4301(b.1) · **Uses:** R98, R171, R172, R424
+
+A Canadian corporation (or qualifying Canadian partnership) owed a pertinent loan or indebtedness by a non-resident corporation is outside section 17 and includes the greater of interest at the 17.1 prescribed rate (the Treasury bill mean, to two decimals, plus 4%) and the interest on the Canadian group's borrowings that funded it, less the interest already included. Nothing is included on a 212.3(11) loan for 180 days after a foreign parent acquires control, and a loan whose inclusion a treaty would reduce is not pertinent.
+
+**Lean:** [`Canteen.ITA.PertinentLoans.rateBp`](../../Canteen/ITA/S17/PertinentLoans.lean#L34), [`Canteen.ITA.PertinentLoans.Period`](../../Canteen/ITA/S17/PertinentLoans.lean#L39), [`Canteen.ITA.PertinentLoans.graceDays`](../../Canteen/ITA/S17/PertinentLoans.lean#L47), [`Canteen.ITA.PertinentLoans.Funding`](../../Canteen/ITA/S17/PertinentLoans.lean#L53), [`Canteen.ITA.PertinentLoans.Facts`](../../Canteen/ITA/S17/PertinentLoans.lean#L60), [`Canteen.ITA.PertinentLoans.Facts.applies`](../../Canteen/ITA/S17/PertinentLoans.lean#L74), [`Canteen.ITA.PertinentLoans.Facts.section17Applies`](../../Canteen/ITA/S17/PertinentLoans.lean#L77), [`Canteen.ITA.PertinentLoans.Facts.counted`](../../Canteen/ITA/S17/PertinentLoans.lean#L80), [`Canteen.ITA.PertinentLoans.Facts.prescribedInterest`](../../Canteen/ITA/S17/PertinentLoans.lean#L86), [`Canteen.ITA.PertinentLoans.Facts.fundingInterest`](../../Canteen/ITA/S17/PertinentLoans.lean#L90), [`Canteen.ITA.PertinentLoans.Facts.a`](../../Canteen/ITA/S17/PertinentLoans.lean#L93), [`Canteen.ITA.PertinentLoans.Facts.inclusion`](../../Canteen/ITA/S17/PertinentLoans.lean#L95), [`Canteen.ITA.PertinentLoans.treaty_nil`](../../Canteen/ITA/S17/PertinentLoans.lean#L100), [`Canteen.ITA.PertinentLoans.inclusion_le_a`](../../Canteen/ITA/S17/PertinentLoans.lean#L103), [`Canteen.ITA.PertinentLoans.displaces_17`](../../Canteen/ITA/S17/PertinentLoans.lean#L108), [`Canteen.ITA.PertinentLoans.explain`](../../Canteen/ITA/S17/PertinentLoans.lean#L111)
+
+### R519. Selling or ceasing a business: receivables, inventory and a proprietor's fiscal period
+
+**Status:** proven · **Citation:** ITA 22, 23, 25 · **Uses:** R77, R143
+
+A vendor selling substantially all of a business's property, receivables included, to a purchaser who will carry it on may elect jointly with the purchaser: the vendor deducts the face value of the receivables (not those written off) less their price, the purchaser includes the same amount, may reserve for and write off the receivables (not those already written off), and includes recoveries of the vendor's write-offs. Inventory sold on or after ceasing a business is sold in the course of it. A proprietor who disposes of a business may elect, if resident and not on the alternative method, to keep its fiscal period, without 13(8).
+
+**Lean:** [`Canteen.ITA.CeasingBusiness.Debt`](../../Canteen/ITA/S22/CeasingBusiness.lean#L37), [`Canteen.ITA.CeasingBusiness.Sale`](../../Canteen/ITA/S22/CeasingBusiness.lean#L46), [`Canteen.ITA.CeasingBusiness.Sale.applies`](../../Canteen/ITA/S22/CeasingBusiness.lean#L56), [`Canteen.ITA.CeasingBusiness.Sale.face`](../../Canteen/ITA/S22/CeasingBusiness.lean#L58), [`Canteen.ITA.CeasingBusiness.Sale.vendorDeduction`](../../Canteen/ITA/S22/CeasingBusiness.lean#L61), [`Canteen.ITA.CeasingBusiness.Sale.purchaserInclusion`](../../Canteen/ITA/S22/CeasingBusiness.lean#L63), [`Canteen.ITA.CeasingBusiness.Sale.purchaserMayDeduct`](../../Canteen/ITA/S22/CeasingBusiness.lean#L65), [`Canteen.ITA.CeasingBusiness.Sale.recoveryIncome`](../../Canteen/ITA/S22/CeasingBusiness.lean#L68), [`Canteen.ITA.CeasingBusiness.inventoryIncome`](../../Canteen/ITA/S22/CeasingBusiness.lean#L75), [`Canteen.ITA.CeasingBusiness.Proprietor`](../../Canteen/ITA/S22/CeasingBusiness.lean#L82), [`Canteen.ITA.CeasingBusiness.Proprietor.extended`](../../Canteen/ITA/S22/CeasingBusiness.lean#L93), [`Canteen.ITA.CeasingBusiness.Proprietor.fiscalEnd`](../../Canteen/ITA/S22/CeasingBusiness.lean#L95), [`Canteen.ITA.CeasingBusiness.Proprietor.section13_8`](../../Canteen/ITA/S22/CeasingBusiness.lean#L98), [`Canteen.ITA.CeasingBusiness.no_election_nil`](../../Canteen/ITA/S22/CeasingBusiness.lean#L103), [`Canteen.ITA.CeasingBusiness.symmetric`](../../Canteen/ITA/S22/CeasingBusiness.lean#L106), [`Canteen.ITA.CeasingBusiness.written_off_not_again`](../../Canteen/ITA/S22/CeasingBusiness.lean#L108), [`Canteen.ITA.CeasingBusiness.nonresident_not_extended`](../../Canteen/ITA/S22/CeasingBusiness.lean#L111), [`Canteen.ITA.CeasingBusiness.explain`](../../Canteen/ITA/S22/CeasingBusiness.lean#L114)
+
+### R520. Insurance agents' unearned commissions and prospectors' shares
+
+**Status:** proven · **Citation:** ITA 32, 35 · **Uses:** R78, R169
+
+An insurance agent or broker reserves for unearned commissions on non-life policies, not under 20(1)(m), but at the lesser of the unexpired part of each commission (by days of the policy after the year) and what 20(1)(m) would allow, and includes last year's reserve. A prospector, or a grubstaker who financed one, receiving shares for a mining property includes nothing on receipt and has a nil cost for them; an individual or a partnership not made up of taxable Canadian corporations includes, when it disposes of the shares (first in, first out), the lesser of their value when received and when disposed of.
+
+**Lean:** [`Canteen.ITA.AgentsAndProspectors.Commission`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L37), [`Canteen.ITA.AgentsAndProspectors.Commission.counts`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L48), [`Canteen.ITA.AgentsAndProspectors.Commission.unexpired`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L50), [`Canteen.ITA.AgentsAndProspectors.reserve`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L54), [`Canteen.ITA.AgentsAndProspectors.net`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L58), [`Canteen.ITA.AgentsAndProspectors.Recipient`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L63), [`Canteen.ITA.AgentsAndProspectors.Recipient.includesOnDisposition`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L73), [`Canteen.ITA.AgentsAndProspectors.Lot`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L79), [`Canteen.ITA.AgentsAndProspectors.dispose`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L85), [`Canteen.ITA.AgentsAndProspectors.inclusion`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L95), [`Canteen.ITA.AgentsAndProspectors.shareCostForProperty`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L99), [`Canteen.ITA.AgentsAndProspectors.propertyCostForShare`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L101), [`Canteen.ITA.AgentsAndProspectors.life_excluded`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L105), [`Canteen.ITA.AgentsAndProspectors.reserve_le_20m`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L108), [`Canteen.ITA.AgentsAndProspectors.corporation_nil`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L111), [`Canteen.ITA.AgentsAndProspectors.explain`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L113)
 
 ### R70. A corporation's year, to taxable income and tax
 

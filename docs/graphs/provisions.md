@@ -530,8 +530,13 @@ flowchart BT
   v521["Qualified property"]:::prov
   v522["Flow-through share definition"]:::prov
   v523["Canadian production"]:::prov
-  v524["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v525["50(2) bad personal-use debts"]:::prov
+  v524["Exempt leasing property"]:::prov
+  v525["Prescribed shares 110.6"]:::prov
+  v526["Pertinent loans"]:::prov
+  v527["Ceasing a business"]:::prov
+  v528["Agents and prospectors"]:::prov
+  v529["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v530["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -716,13 +721,14 @@ flowchart BT
   v176 --> v517
   v175 --> v518
   v500 --> v521
-  v19 --> v524
-  v20 --> v524
-  v32 --> v524
-  v80 --> v524
-  v71 --> v524
-  v81 --> v524
-  v73 --> v524
-  v35 --> v524
+  v218 --> v524
+  v19 --> v529
+  v20 --> v529
+  v32 --> v529
+  v80 --> v529
+  v71 --> v529
+  v81 --> v529
+  v73 --> v529
+  v35 --> v529
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

@@ -6,7 +6,7 @@ files and module headers, with ranges expanded, and compared them against the Ac
 read. A second pass read every module header's list of what it leaves out, because a subsection can be cited while some
 of its paragraphs are not encoded. A third pass looked for sections with no subsections that no module header sets out,
 since a passing mention ("section 68 does not apply") had hidden them from the first. The gaps the three passes found
-are encoded in R449 to R482, a fourth and a fifth pass (below) added R483 to R515, and the stale "not encoded" notes
+are encoded in R449 to R482, a fourth and a fifth pass (below) added R483 to R520, and the stale "not encoded" notes
 were corrected. What follows is what the passes left out, and why.
 
 ## Obsolete or transitional
@@ -242,6 +242,20 @@ of a long list (12(1), 18(1), 20(1), 53(1), 53(2)) counts only if it is saved or
   live-action and animation key-position rules, the documentary exception, the 75% cost tests, excluded productions and
   prescribed taxable Canadian corporations), which the film credit modules had taken as certified (`CanadianProduction`,
   R515).
+- Regulations 1100(1.13) to (1.2) and 8200: which leased property is exempt from the specified leasing property rules,
+  when a lease is for more than a year, split leases, the leasing corporation election, acquirers, replacements,
+  breakdowns, additions and renegotiations, and the property a 16.1 election cannot cover, which had been taken as
+  given (`ExemptLeasingProperty`, R516).
+- Regulation 6205: which shares are prescribed and so outside the 110.6(8) and (9) denial of the capital gains deduction
+  for withheld dividends (open entitlements, no retraction or redemption rights, freeze shares, mutual fund shares,
+  amalgamations and changed terms), which `DeductionDenials` had left to the caller (`PrescribedShares`, R517).
+- 17.1 with Regulation 4301(b.1): deemed interest on a pertinent loan or indebtedness owed by a non-resident corporation
+  (the greater of prescribed-rate and funding interest, the 180-day grace after an acquisition of control, and the
+  treaty exception), which `NonResidentDebt` had left out (`PertinentLoans`, R518).
+- Sections 22, 23 and 25: receivables sold with a business under a joint election, inventory sold on or after ceasing a
+  business, and a proprietor's election to keep the fiscal period of a business disposed of (`CeasingBusiness`, R519).
+- Sections 32 and 35: insurance agents' and brokers' reserve for unearned commissions, and shares prospectors and
+  grubstakers receive for mining properties (`AgentsAndProspectors`, R520).
 
 The rest of what it listed is employee and personal plans (12(1)(n) to (n.3), 18(1)(h) to (k), (o.1) to (o.3), 20(1)(r),
 (s), (w) to (y), (oo), (pp), (rr), 56(1)), cross-references to modules that encode the rule under its own section

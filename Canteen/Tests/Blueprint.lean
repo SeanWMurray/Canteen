@@ -614,6 +614,11 @@ R512: proven
 R513: proven
 R514: proven
 R515: proven
+R516: proven
+R517: proven
+R518: proven
+R519: proven
+R520: proven
 R70: proven
 R87: proven
 R94: proven

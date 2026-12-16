@@ -22,6 +22,8 @@ without the cancellation amounts. **(4)** So does the new corporation on an amal
 winding-up. **(5)** A replacement property at the same rent is the same property. **(6)** An addition or alteration that
 raises the rent is a separate elected lease of the additional property, for the excess, at the original rate. **(7)** A
 bona fide renegotiation that changes the rent ends the lease and begins a new one.
+
+Which property is prescribed (Regulation 8200) is decided in `ExemptLeasingProperty`.
 -/
 
 namespace Canteen.ITA.LeaseElection

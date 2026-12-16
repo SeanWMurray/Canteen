@@ -544,6 +544,11 @@ import Canteen.ITA.S13.ClassElections
 import Canteen.ITA.S127.QualifiedProperty
 import Canteen.ITA.S66.FlowThroughShareDefinition
 import Canteen.ITA.S125_4.CanadianProduction
+import Canteen.ITA.S13.ExemptLeasingProperty
+import Canteen.ITA.S110_6.PrescribedShares
+import Canteen.ITA.S17.PertinentLoans
+import Canteen.ITA.S22.CeasingBusiness
+import Canteen.ITA.S32.AgentsAndProspectors
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1134,4 +1139,9 @@ import Canteen.Tests.ClassElections
 import Canteen.Tests.QualifiedProperty
 import Canteen.Tests.FlowThroughShareDefinition
 import Canteen.Tests.CanadianProduction
+import Canteen.Tests.ExemptLeasingProperty
+import Canteen.Tests.PrescribedShares
+import Canteen.Tests.PertinentLoans
+import Canteen.Tests.CeasingBusiness
+import Canteen.Tests.AgentsAndProspectors
 import Canteen.Tests.EligibleGains

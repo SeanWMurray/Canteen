@@ -18,6 +18,8 @@ gains allocated by a partnership, trust or investment, mortgage investment or mu
 main reasons for the interest or its terms is to allocate a larger share of gains than of income.
 
 Each test is a fact or a judgment call.
+
+Which shares are prescribed, and so outside (8) and (9), is decided in `PrescribedShares` (Regulation 6205).
 -/
 
 namespace Canteen.ITA.DeductionDenials

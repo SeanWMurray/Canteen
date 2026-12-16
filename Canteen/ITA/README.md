@@ -513,6 +513,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S127/QualifiedProperty.lean`: 127(9) "qualified property" with Regulations 4609 and 4610
 - `S66/FlowThroughShareDefinition.lean`: 66(15) "flow-through share" with Regulation 6202.1's prescribed shares and rights
 - `S125_4/CanadianProduction.lean`: Regulation 1106: what is a Canadian film or video production
+- `S13/ExemptLeasingProperty.lean`: Regulations 1100(1.13) to (1.2) and 8200: exempt property, the other specified leasing property rules, and 16.1 prescribed property
+- `S110_6/PrescribedShares.lean`: Regulation 6205: shares outside the 110.6(8), (9) dividend test
+- `S17/PertinentLoans.lean`: 17.1 with Regulation 4301(b.1): deemed interest on a pertinent loan or indebtedness
+- `S22/CeasingBusiness.lean`: Sections 22, 23 and 25: selling or ceasing a business
+- `S32/AgentsAndProspectors.lean`: Sections 32 and 35: insurance agents' unearned commissions and prospectors' shares
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

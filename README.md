@@ -582,6 +582,11 @@ Canteen/
     S127/QualifiedProperty.lean   127(9): qualified property for the Atlantic investment tax credit
     S66/FlowThroughShareDefinition.lean66(15), Reg. 6202.1: what is a flow-through share
     S125_4/CanadianProduction.leanReg. 1106: Canadian film or video production
+    S13/ExemptLeasingProperty.leanReg. 1100(1.13)-(1.2), 8200: exempt property and specified leasing property details
+    S110_6/PrescribedShares.lean  Reg. 6205: prescribed shares for 110.6(8), (9)
+    S17/PertinentLoans.lean       17.1: deemed interest on a pertinent loan or indebtedness
+    S22/CeasingBusiness.lean      22, 23, 25: receivables, inventory and the fiscal period on selling a business
+    S32/AgentsAndProspectors.lean 32, 35: insurance agents and prospectors
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

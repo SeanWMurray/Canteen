@@ -19,6 +19,8 @@ for periods, and (iv) container deposits to be repaid (other than for bottles), 
 The reasonable reserve for each advance is given and capped at the advance. 20(6) (reserves for
 transportation tickets and the like), 20(1)(m.1) and 20(7) are in `WarrantyReserves`; 20(1)(n) is in
 `InstalmentSales`.
+
+Insurance agents and brokers reserve for unearned commissions under 32 instead (`AgentsAndProspectors`).
 -/
 
 namespace Canteen.ITA.AdvancePayments

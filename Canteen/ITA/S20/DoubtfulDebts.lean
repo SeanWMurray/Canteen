@@ -19,6 +19,8 @@ and whether it is doubtful (with the reasonable reserve for it) or has been esta
 call). A reserve is never more than the debt. The lenders' and financial institutions' parts, 20(1)(l)(ii) and
 20(1)(p)(ii), are in `LendingReserves`; 12(1)(i.1) is in `BadDebtRecovery`. A debt not included in income that goes bad
 is a capital loss, if anything (50(1), `BadDebtOrShare`).
+
+Receivables sold with a business under a 22 election are in `CeasingBusiness`.
 -/
 
 namespace Canteen.ITA.DoubtfulDebts
