@@ -592,6 +592,7 @@ R491: proven
 R492: proven
 R493: proven
 R542: proven
+R494: proven
 R70: proven
 R87: proven
 R94: proven

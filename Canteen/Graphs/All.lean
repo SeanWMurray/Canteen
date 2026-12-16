@@ -479,6 +479,7 @@ import Canteen.ITA.Reg5900.SurplusReorganizations
 import Canteen.ITA.Reg5900.SurplusMergers
 import Canteen.ITA.Reg5900.AffiliatesThroughPartnerships
 import Canteen.ITA.S127.PrescribedInvestmentProperty
+import Canteen.ITA.S12.DerivativeForwards
 import Canteen.ITA.S104.EligibleGains
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
@@ -1076,6 +1077,7 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.Reg5900.AffiliatesThroughPartnerships, "Affiliates through partnerships"),
    (`Canteen.ITA.S127.PrescribedInvestmentProperty, "Prescribed ITC property"),
    (`Canteen.ITA.S104.EligibleGains, "Eligible trust gains"),
+   (`Canteen.ITA.S12.DerivativeForwards, "Derivative forward agreements"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

@@ -492,6 +492,7 @@ import Canteen.ITA.Reg5900.SurplusReorganizations
 import Canteen.ITA.Reg5900.SurplusMergers
 import Canteen.ITA.Reg5900.AffiliatesThroughPartnerships
 import Canteen.ITA.S127.PrescribedInvestmentProperty
+import Canteen.ITA.S12.DerivativeForwards
 import Canteen.ITA.S104.EligibleGains
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
@@ -7266,6 +7267,23 @@ def blueprint : Blueprint where
             ``EligibleGains.designatedEligible, ``EligibleGains.explain, ``EligibleGains.not_personal,
             ``EligibleGains.no_shares, ``EligibleGains.shares_le],
           uses := ["R91", "R19"] },
+        { id := "R494", kind := .law, title := "Derivative forward agreements: 248(1), 12(1)(z.7), 20(1)(xx), 53(1)(s), (t), 53(2)(w), (x)", citation := "ITA 248(1) \"derivative forward agreement\"; 12(1)(z.7); 20(1)(xx); 53(1)(s), (t); 53(2)(w), (x)"
+          statement := "An agreement over 180 days to buy or sell capital property at a price driven by something other than the " ++
+            "property's own returns or a currency hedge (for a sale, as part of an arrangement removing most of the " ++
+            "risk and reward) is a derivative forward agreement; the part of the gain on settlement attributable to " ++
+            "that other underlying interest is income, the matching part of a loss is deductible but capped at the " ++
+            "gains included until final settlement (and permanently if the deduction was a main reason for the " ++
+            "agreement), and both adjust the property's adjusted cost base."
+          lean := [``DerivativeForwards.Agreement, ``DerivativeForwards.Agreement.longTerm,
+            ``DerivativeForwards.Agreement.conversion, ``DerivativeForwards.Agreement.isDfa,
+            ``DerivativeForwards.Settlement, ``DerivativeForwards.Settlement.gain,
+            ``DerivativeForwards.Settlement.loss, ``DerivativeForwards.Facts, ``DerivativeForwards.Facts.upTo,
+            ``DerivativeForwards.Facts.inclusion, ``DerivativeForwards.Facts.a, ``DerivativeForwards.Facts.b,
+            ``DerivativeForwards.Facts.deduction, ``DerivativeForwards.Facts.acbAdjustment,
+            ``DerivativeForwards.explain, ``DerivativeForwards.short_not_dfa,
+            ``DerivativeForwards.sale_needs_risk, ``DerivativeForwards.gain_le,
+            ``DerivativeForwards.a_le_losses],
+          uses := ["R8"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
