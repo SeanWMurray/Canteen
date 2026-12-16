@@ -567,6 +567,11 @@ Canteen/
     Reg400/PermanentEstablishment.leanRegulations 400(2) and 8201: permanent establishment
     S248/PreferredShareDefinitions.lean248(1) preferred share definitions and Regulation 6201
     S248/DispositionAndCostAmount.lean248(1) "disposition" and "cost amount"
+    S112/DividendRentalArrangements.lean248(1) dividend rental arrangements and DRA shares; 260(6.2)
+    S66/ResourceExpenseKinds.lean 66(15), 66.1(6), 66.2(5), 66.4(5): which resource expense
+    S127/MiningExplorationCredits.lean127(9): mineral exploration tax credits
+    S18/HybridDefinitions.lean    18.4(1): ordinary income and the hybrid definitions
+    S18/AdjustedTaxableIncome.lean18.2(1): adjusted taxable income
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

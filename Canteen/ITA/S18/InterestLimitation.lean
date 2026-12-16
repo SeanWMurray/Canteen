@@ -34,7 +34,8 @@ foreign-affiliate interest payee.
 Restricted amounts of earlier years are deducted up to the excess capacity (computed with no 111(1)(a.1) deduction) and
 the received capacity of the year. **257** A formula that would be negative is nil.
 
-The IFE and IFR (each as its A − B), the parts of adjusted taxable income, the earlier years' remaining excess capacity
+The IFE and IFR (each as its A − B), the parts of adjusted taxable income (`AdjustedTaxableIncome` computes them),
+the earlier years' remaining excess capacity
 and the received capacity are given; the 18.21 group ratio, controlled foreign affiliates and partnerships' shares are
 not computed here (the group ratio is in `GroupRatio`: where 18.21(2) applies, its allocated amount is 18.2(2)'s B and absorbed
 capacity's, and the excess capacity, and so 111(1)(a.1)'s A, is nil). Products and proportions are rounded down to the cent.

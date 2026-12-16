@@ -8,7 +8,8 @@ import Canteen.Core.Finding
 
 **1100(1)(a)** A taxpayer may claim, for property of each class in Schedule II, up to the class's rate of
 the undepreciated capital cost at the end of the year: Class 1, 4%; 8, 20%; 10 and 10.1, 30%; 12, 100%;
-14.1, 5%; 17, 8%; 43, 30%; 45, 45%; 50, 55%; 53, 50%; 54, 30% and the others listed.
+14.1, 5%; 17, 8%; 43, 30%; 45, 45%; 50, 55%; 53, 50%; 54, 30%; 55, 40%; 56, 30%; 57, 8%; 58, 20%; 59, 100%;
+60, 30% and the others listed (all 52 classes the paragraph lists).
 
 **1100(2)** The UCC (before the year's claim) is adjusted by A(B) + A.1(B.1) − 0.5(C): C (= F − G) the
 additions of the year other than accelerated investment incentive property (AIIP), less the year's
@@ -34,7 +35,8 @@ def rate : String → Option Nat
   | "32" => some 100 | "33" => some 150 | "35" => some 70 | "37" => some 150 | "41" => some 250 | "42" => some 120
   | "43" => some 300 | "43.1" => some 300 | "43.2" => some 500 | "44" => some 250 | "45" => some 450 | "46" => some 300
   | "47" => some 80 | "48" => some 150 | "49" => some 80 | "50" => some 550 | "51" => some 60 | "52" => some 1000
-  | "53" => some 500 | "54" => some 300
+  | "53" => some 500 | "54" => some 300 | "41.1" => some 250 | "41.2" => some 250 | "55" => some 400 | "56" => some 300
+  | "57" => some 80 | "58" => some 200 | "59" => some 1000 | "60" => some 300
   | _ => none
 
 structure ClassYear where

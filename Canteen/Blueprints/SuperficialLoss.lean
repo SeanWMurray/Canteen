@@ -499,6 +499,11 @@ import Canteen.ITA.S157.InstalmentBases
 import Canteen.ITA.Reg400.PermanentEstablishment
 import Canteen.ITA.S248.PreferredShareDefinitions
 import Canteen.ITA.S248.DispositionAndCostAmount
+import Canteen.ITA.S112.DividendRentalArrangements
+import Canteen.ITA.S66.ResourceExpenseKinds
+import Canteen.ITA.S127.MiningExplorationCredits
+import Canteen.ITA.S18.HybridDefinitions
+import Canteen.ITA.S18.AdjustedTaxableIncome
 import Canteen.ITA.S104.EligibleGains
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
@@ -1195,18 +1200,18 @@ def blueprint : Blueprint where
             "down to the loss less the taxable dividends; for a corporation, by the taxable dividends it deducted under " ++
             "section 112, the capital dividends and the life insurance capital dividends; except qualified dividends on a " ++
             "holding of 5% or less owned 365 days. The same for a partner's share of a partnership's loss on a share " ++
-            "(112(3.1), without the small-holding exception, and for a trust partner by the dividends it designated to " ++
+            "(112(3.1), with the same small-holding exception (112(3.11)), and for a trust partner by the dividends it designated to " ++
             "corporations, partnerships or trusts); and a loss on a share that is not capital property by all dividends " ++
             "(112(4)). A trust's loss is reduced by its capital dividends (down to the loss less taxable dividends), less " ++
             "an estate's relief for the deceased's gain, plus the dividends it designated to corporations, partnerships or " ++
             "trusts (112(3.2) to (3.32)). Proven: never more than the loss, an individual with no capital dividends keeps it all, the " ++
-            "small-holding exception never reaches a partner, an individual's inventory share loss falls by all its dividends, " ++
+            "small-holding exception reaches a partner just as it does a holder, an individual's inventory share loss falls by all its dividends, " ++
             "and an estate's relief never increases the reduction. Inventory shares are valued for section 10 with the " ++
             "dividends added back, a trust's inventory share loss falls by its dividends (112(4.2)), small holdings owned " ++
             "a year are left out, and none of it applies to a financial institution's mark-to-market shares. Proven also: " ++
             "the section 10 value is never below the share's value, and the mark-to-market exception."
           lean := [``StopLoss.qualified, ``StopLoss.reduction, ``StopLoss.apply, ``StopLoss.reduction_le,
-            ``StopLoss.individual_taxable_only, ``StopLoss.counted4, ``StopLoss.partner_not_excluded, ``StopLoss.inventory_individual, ``StopLoss.trustReduction,
+            ``StopLoss.individual_taxable_only, ``StopLoss.counted4, ``StopLoss.partner_same_exclusion, ``StopLoss.inventory_individual, ``StopLoss.trustReduction,
             ``StopLoss.relief_helps, ``StopLoss.held, ``StopLoss.counted4Raw, ``StopLoss.excluded401, ``StopLoss.inventoryValue,
             ``StopLoss.trustInventory, ``StopLoss.stop_loss_off, ``StopLoss.inventoryValue_ge, ``StopLoss.small_inventory] },
         { id := "R64", kind := .law, title := "A distribution on winding-up", citation := "ITA 84(2), (5)(a), (c), (6)(a); 54 \"proceeds of disposition\" (j)"
@@ -7427,6 +7432,116 @@ def blueprint : Blueprint where
             ``DispositionAndCostAmount.no_change_other, ``DispositionAndCostAmount.disposed_le,
             ``DispositionAndCostAmount.depreciable_le, ``DispositionAndCostAmount.explain],
           uses := ["R8", "R96", "R147", "R148", "R243"] },
+        { id := "R501", kind := .law, title := "Dividend rental arrangements, DRA shares, synthetic equity arrangements and specified hedging transactions", citation := "ITA 248(1) \"dividend rental arrangement\", \"DRA share\", \"synthetic equity arrangement\", \"specified hedging transaction\", \"fully collateralized arrangement\"; 260(6.2)"
+          statement := "A dividend rental arrangement, which denies the 112(1) deduction under 112(2.3), is one entered into " ++
+            "mainly to receive a dividend while someone else bears the share's risk, one under which a corporation " ++
+            "owes dividend compensation, a specified hedging transaction on a DRA share, or any other synthetic " ++
+            "equity arrangement on one. A DRA share is one the person owns, gets 260(5.1), 104(19) or 82(2) dividends " ++
+            "on, or could deduct dividends on. A synthetic equity arrangement eliminates all or substantially all of " ++
+            "the person's risk and opportunity on the share through it or connected persons who knew, other than an " ++
+            "offsetting short position and a control acquisition; a specified hedging transaction is a registered " ++
+            "dealer's hedge that does so on its own and on which 260(6)(a) would allow a deduction, and 260(6.2) lets " ++
+            "the dealer deduct its compensation up to the dividends identified as non-deductible. A securities loan " ++
+            "is fully collateralized with collateral of at least 95%."
+          lean := [``DividendRentalArrangements.Share, ``DividendRentalArrangements.Share.isDra,
+            ``DividendRentalArrangements.Party, ``DividendRentalArrangements.Arrangement,
+            ``DividendRentalArrangements.Arrangement.knowing,
+            ``DividendRentalArrangements.Arrangement.syntheticEquity,
+            ``DividendRentalArrangements.Arrangement.specifiedHedging, ``DividendRentalArrangements.Facts,
+            ``DividendRentalArrangements.Facts.paragraphA, ``DividendRentalArrangements.Facts.hedged,
+            ``DividendRentalArrangements.Facts.synthetic, ``DividendRentalArrangements.Facts.rental,
+            ``DividendRentalArrangements.dealerDeduction, ``DividendRentalArrangements.fullyCollateralized,
+            ``DividendRentalArrangements.not_dra_no_hedge, ``DividendRentalArrangements.offset_not_synthetic,
+            ``DividendRentalArrangements.deduction_le, ``DividendRentalArrangements.explain],
+          uses := ["R142", "R255", "R419"] },
+        { id := "R502", kind := .law, title := "Which resource expense an expense is: exploration, development and oil and gas property expenses", citation := "ITA 66(15) \"Canadian resource property\", \"foreign resource property\", \"principal-business corporation\"; 66.1(6) \"Canadian exploration expense\", \"specified purpose\", oil sands mine development expenses; 66.2(5) \"Canadian development expense\"; 66.4(5) \"Canadian oil and gas property expense\""
+          statement := "Exploration for oil, gas and minerals, bringing an oil or gas accumulation into production, renewable " ++
+            "and conservation expenses, and wells that discover a new reservoir (until 2018), are abandoned, go 24 " ++
+            "months without producing or are certified, are Canadian exploration expenses; mineral exploration counts " ++
+            "only beyond the revenue it brings before a new mine produces and not for a producing mine. Bringing a " ++
+            "new mine into production is exploration until March 20, 2013, then (unless grandfathered until 2017) " ++
+            "phases out to development by 2018, and oil sands mines likewise by 2016. Other wells, recompletions, " ++
+            "mine shafts after production and mineral property costs are development expenses; oil and gas rights, " ++
+            "wells and royalties are oil and gas property expenses. The kinds of Canadian resource property are " ++
+            "classified, and a principal-business corporation is one whose principal business is in the listed " ++
+            "resource, processing and clean energy activities."
+          lean := [``ResourceExpenseKinds.onOrBefore, ``ResourceExpenseKinds.Right,
+            ``ResourceExpenseKinds.Property, ``ResourceExpenseKinds.Holding, ``ResourceExpenseKinds.Paragraph,
+            ``ResourceExpenseKinds.Holding.paragraph, ``ResourceExpenseKinds.Holding.canadian,
+            ``ResourceExpenseKinds.Holding.foreign, ``ResourceExpenseKinds.Well,
+            ``ResourceExpenseKinds.MineStart, ``ResourceExpenseKinds.MineStart.grandfathered,
+            ``ResourceExpenseKinds.Activity, ``ResourceExpenseKinds.Expense, ``ResourceExpenseKinds.Split,
+            ``ResourceExpenseKinds.Split.total, ``ResourceExpenseKinds.phaseOut, ``ResourceExpenseKinds.g4Pct,
+            ``ResourceExpenseKinds.oilSandsPct, ``ResourceExpenseKinds.splitPct,
+            ``ResourceExpenseKinds.Well.exploration, ``ResourceExpenseKinds.Expense.classify,
+            ``ResourceExpenseKinds.Expense.kinds, ``ResourceExpenseKinds.Line,
+            ``ResourceExpenseKinds.Line.listed, ``ResourceExpenseKinds.principalBusiness,
+            ``ResourceExpenseKinds.total_split, ``ResourceExpenseKinds.trust_interest_not_property,
+            ``ResourceExpenseKinds.excluded_nothing, ``ResourceExpenseKinds.explain],
+          uses := ["R169", "R335", "R308"] },
+        { id := "R503", kind := .law, title := "The mineral exploration tax credits and the pre-production mining credit", citation := "ITA 127(9) \"investment tax credit\" (a.2), (a.21), (a.3), \"flow-through mining expenditure\", \"flow-through critical mineral mining expenditure\", \"critical mineral\", \"pre-production mining expenditure\", \"specified percentage\" (j), (k)"
+          statement := "An individual (not a trust) earns a 15% investment tax credit on surface mineral exploration expenses " ++
+            "renounced to it under flow-through share agreements made from April 2025 to March 2027 (for expenses " ++
+            "incurred before 2028), and 30% on those primarily targeting the listed critical minerals under " ++
+            "agreements from April 8, 2022 to March 31, 2027 with an engineer's or geoscientist's certification, an " ++
+            "expense counting for only one, and neither for trenching, test pits or preliminary sampling. A taxable " ++
+            "Canadian corporation earned 10% on its own exploration and new mine development for diamond, base and " ++
+            "precious metal deposits, phased out after 2012 and 2013, unless renounced to it by others than a " ++
+            "wholly-owned subsidiary."
+          lean := [``MiningExplorationCredits.onOrBefore, ``MiningExplorationCredits.between,
+            ``MiningExplorationCredits.Mineral, ``MiningExplorationCredits.Mineral.critical,
+            ``MiningExplorationCredits.FlowThrough, ``MiningExplorationCredits.FlowThrough.base,
+            ``MiningExplorationCredits.FlowThrough.mining, ``MiningExplorationCredits.FlowThrough.critical,
+            ``MiningExplorationCredits.FlowThrough.credit, ``MiningExplorationCredits.individualCredit,
+            ``MiningExplorationCredits.Part, ``MiningExplorationCredits.PreProduction,
+            ``MiningExplorationCredits.PreProduction.qualifies,
+            ``MiningExplorationCredits.PreProduction.percent, ``MiningExplorationCredits.PreProduction.credit,
+            ``MiningExplorationCredits.corporateCredit, ``MiningExplorationCredits.credit_le,
+            ``MiningExplorationCredits.trust_nothing, ``MiningExplorationCredits.late_nothing,
+            ``MiningExplorationCredits.explain],
+          uses := ["R206", "R308", "R502"] },
+        { id := "R504", kind := .law, title := "Canadian and foreign ordinary income, exempt dealer compensation payments and the hybrid mismatch amount", citation := "ITA 18.4(1)"
+          statement := "Canadian ordinary income for a payment is what a taxpayer includes for it (less what section 112 or 113 " ++
+            "deducts and what is specifically sheltered), a partnership's inclusion times its Canadian members' share " ++
+            "less their dividend deductions, or a controlled foreign affiliate's foreign accrual property income for " ++
+            "it times the participating percentage. Foreign ordinary income is what is included in income subject to " ++
+            "a foreign income tax (not a withholding, CFC or minimum tax regime), nil at a nil rate, less foreign " ++
+            "hybrid rule inclusions, specific shelters, the share refunded, and the share untaxed by reason of a rate " ++
+            "below the top rate on financial instrument income. A dealer compensation payment from a regulated " ++
+            "foreign trading affiliate with a local market presence and arm's length clients, not structured, is " ++
+            "exempt."
+          lean := [``HybridDefinitions.ppm, ``HybridDefinitions.Direct, ``HybridDefinitions.Direct.amount,
+            ``HybridDefinitions.Partnership, ``HybridDefinitions.Partnership.amount,
+            ``HybridDefinitions.ThroughFapi, ``HybridDefinitions.ThroughFapi.amount,
+            ``HybridDefinitions.Foreign, ``HybridDefinitions.Foreign.a, ``HybridDefinitions.Foreign.e,
+            ``HybridDefinitions.Foreign.f, ``HybridDefinitions.Foreign.amount,
+            ``HybridDefinitions.DealerPayment, ``HybridDefinitions.DealerPayment.exempt,
+            ``HybridDefinitions.Arrangement, ``HybridDefinitions.hybridMismatchAmount,
+            ``HybridDefinitions.direct_le, ``HybridDefinitions.nil_rate_nothing,
+            ``HybridDefinitions.excluded_regime_nothing, ``HybridDefinitions.structured_not_exempt,
+            ``HybridDefinitions.explain],
+          uses := ["R186", "R297"] },
+        { id := "R505", kind := .law, title := "Adjusted taxable income, specified pre-regime losses and exempt interest and financing expenses", citation := "ITA 18.2(1) \"adjusted taxable income\", \"specified pre-regime loss\", \"exempt interest and financing expenses\""
+          statement := "Adjusted taxable income, the base for the EIFEL limit, is taxable income less the non-capital loss and " ++
+            "unused loss claims, plus interest and financing expenses, capital cost allowance and resource " ++
+            "deductions, terminal losses, partnership shares of them, the Part VI.1 and trust deductions, for each " ++
+            "loss carried forward the claim times the share of the loss year's loss that came from net interest and " ++
+            "depreciation, 25% of claims of elected pre-2022 losses, and other add-backs, less interest and financing " ++
+            "revenues, recapture, resource inclusions, foreign tax credits grossed up (100/28 for a corporation's " ++
+            "non-business credit), and income exempt or funded by public-private partnership borrowings, whose " ++
+            "interest is itself exempt."
+          lean := [``AdjustedTaxableIncome.ppm, ``AdjustedTaxableIncome.LossClaim,
+            ``AdjustedTaxableIncome.LossClaim.preRegime, ``AdjustedTaxableIncome.LossClaim.h,
+            ``AdjustedTaxableIncome.LossClaim.i, ``AdjustedTaxableIncome.PartnershipShare,
+            ``AdjustedTaxableIncome.PartnershipShare.addBack,
+            ``AdjustedTaxableIncome.PartnershipShare.recaptureShare, ``AdjustedTaxableIncome.Taxpayer,
+            ``AdjustedTaxableIncome.Taxpayer.creditGrossUp, ``AdjustedTaxableIncome.Facts,
+            ``AdjustedTaxableIncome.Facts.a, ``AdjustedTaxableIncome.Facts.b, ``AdjustedTaxableIncome.Facts.c,
+            ``AdjustedTaxableIncome.Facts.ati, ``AdjustedTaxableIncome.Borrowing,
+            ``AdjustedTaxableIncome.Borrowing.exempt, ``AdjustedTaxableIncome.pre_regime_no_h,
+            ``AdjustedTaxableIncome.h_le_claim, ``AdjustedTaxableIncome.ati_plain,
+            ``AdjustedTaxableIncome.explain],
+          uses := ["R144", "R298", "R165"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -529,6 +529,11 @@ import Canteen.ITA.S157.InstalmentBases
 import Canteen.ITA.Reg400.PermanentEstablishment
 import Canteen.ITA.S248.PreferredShareDefinitions
 import Canteen.ITA.S248.DispositionAndCostAmount
+import Canteen.ITA.S112.DividendRentalArrangements
+import Canteen.ITA.S66.ResourceExpenseKinds
+import Canteen.ITA.S127.MiningExplorationCredits
+import Canteen.ITA.S18.HybridDefinitions
+import Canteen.ITA.S18.AdjustedTaxableIncome
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1104,4 +1109,9 @@ import Canteen.Tests.InstalmentBases
 import Canteen.Tests.PermanentEstablishment
 import Canteen.Tests.PreferredShareDefinitions
 import Canteen.Tests.DispositionAndCostAmount
+import Canteen.Tests.DividendRentalArrangements
+import Canteen.Tests.ResourceExpenseKinds
+import Canteen.Tests.MiningExplorationCredits
+import Canteen.Tests.HybridDefinitions
+import Canteen.Tests.AdjustedTaxableIncome
 import Canteen.Tests.EligibleGains

@@ -41,8 +41,15 @@ example : reduction { individual := false, held365 := true, dividends := [{ publ
 example : (apply corporation { sale with proceeds := 12000000 }).gain = 2000000 := by decide
 
 -- 112(3.1): a partner's share of the partnership's $60,000 loss, with $30,000 of capital dividends allocated to it:
--- reduced to $30,000; 112(3.01) does not exclude them.
-example : reduction { individual := true, partnershipMember := true, held365 := true, dividends := [{ capitalDiv with smallHolding := true }] } sale.loss = 3000000 := by decide
+-- reduced to $30,000.
+example : reduction { individual := true, partnershipMember := true, held365 := true, dividends := [capitalDiv] } sale.loss = 3000000 := by decide
+-- 112(3.11): the partnership, the partner and those not at arm's length with it held no more than 5%, and the partnership
+-- held the share 365 days: the dividends are left out, and the loss stands at $60,000.
+example : reduction { individual := true, partnershipMember := true, held365 := true, dividends := [{ capitalDiv with smallHolding := true }] } sale.loss = 0 := by decide
+-- Held for less than the 365 days: reduced again.
+example : reduction { individual := true, partnershipMember := true, dividends := [{ capitalDiv with smallHolding := true }] } sale.loss = 3000000 := by decide
+-- A trust partner's designated dividend on a small holding held 365 days: left out of (3.1)(c) as well.
+example : reduction { individual := false, partnershipMember := true, trust := true, held365 := true, dividends := [{ amount := 5000000, kind := .taxable, designatedToNonIndividual := true, smallHolding := true }] } sale.loss = 0 := by decide
 -- (3.1)(c): a trust partner: its $50,000 taxable dividend designated to a corporate beneficiary counts; kept by
 -- the trust or designated to an individual, it does not.
 example : reduction { individual := false, partnershipMember := true, trust := true, dividends := [{ amount := 5000000, kind := .taxable, designatedToNonIndividual := true }] } sale.loss = 5000000 := by decide

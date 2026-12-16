@@ -34,6 +34,13 @@ example : ({ cls := "1", ucc := 50000000 } : ClassYear).maximum = 2000000 := by 
 example : ({ cls := "1", ucc := 50000000 } : ClassYear).closing 1000000 = 49000000 := by decide
 -- A class not listed: no rate.
 example : rate "13" = none := by decide
+-- The newer classes: 41.1 and 41.2 (mining), 25%; 55 (zero-emission vehicles otherwise in Class 16), 40%; 56
+-- (zero-emission automotive equipment), 30%; 57 (carbon capture equipment), 8%; 58 (equipment using captured carbon), 20%;
+-- 59 (intangibles for finding carbon storage), 100%; 60 (intangibles for storage wells), 30%.
+example : rate "41.1" = some 250 ∧ rate "41.2" = some 250 ∧ rate "55" = some 400 ∧ rate "56" = some 300 ∧
+    rate "57" = some 80 ∧ rate "58" = some 200 ∧ rate "59" = some 1000 ∧ rate "60" = some 300 := by decide
+-- A Class 57 carbon capture pool of $1,000,000: 8%, $80,000.
+example : ({ cls := "57", ucc := 100000000 } : ClassYear).maximum = 8000000 := by decide
 
 -- 1100(3): a first year of 146 days (incorporated August 7): 40% of the maximum. Class 1 at $500,000: $20,000 → $8,000.
 example : ({ cls := "1", ucc := 50000000, shortYearDays := some 146 } : ClassYear).maximum = 800000 := by decide

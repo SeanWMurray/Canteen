@@ -24,8 +24,8 @@ whose arrangement has a foreign deduction component includes the hybrid mismatch
 **18.4(5)** Neither applies to a structured arrangement the taxpayer (and non-arm's length and specified entities) could
 not reasonably have known of, and shared no benefit from, where without it there would be no hybrid mismatch.
 
-The amounts deductible and included in each country, and the part of the mismatch arising from the hybrid difference
-(often a judgment call), are given.
+The amounts deductible and included in each country (`HybridDefinitions` computes the Canadian and foreign ordinary
+income), and the part of the mismatch arising from the hybrid difference (often a judgment call), are given.
 -/
 
 namespace Canteen.ITA.HybridMismatch

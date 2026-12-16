@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 541 statements:** 522 proven, 16 encoded, 3 not formalized.
+**Status of the 546 statements:** 527 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -541,16 +541,21 @@ graph TD
   n528["R498 · Permanent establishments: Regulations 400(2) and 8201"]:::proven
   n529["R499 · Short-term, taxable and term preferred shares, and taxable RFI shares"]:::proven
   n530["R500 · What is a disposition, and the cost amount of a property"]:::proven
-  n531["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n532["R87 · The student loan interest credit"]:::proven
-  n533["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n534["R35 · An individual's year, to taxable income and tax"]:::proven
-  n535["R48 · The minimum tax"]:::proven
-  n536["R11 · The principal residence exemption"]:::proven
-  n537["R2 · Cost of the substituted property"]:::proven
-  n538["N1 · Inputs decided by other provisions"]:::notFormalized
-  n539["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n540["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n531["R501 · Dividend rental arrangements, DRA shares, synthetic equity arrangements and specified hedging transactions"]:::proven
+  n532["R502 · Which resource expense an expense is: exploration, development and oil and gas property expenses"]:::proven
+  n533["R503 · The mineral exploration tax credits and the pre-production mining credit"]:::proven
+  n534["R504 · Canadian and foreign ordinary income, exempt dealer compensation payments and the hybrid mismatch amount"]:::proven
+  n535["R505 · Adjusted taxable income, specified pre-regime losses and exempt interest and financing expenses"]:::proven
+  n536["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n537["R87 · The student loan interest credit"]:::proven
+  n538["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n539["R35 · An individual's year, to taxable income and tax"]:::proven
+  n540["R48 · The minimum tax"]:::proven
+  n541["R11 · The principal residence exemption"]:::proven
+  n542["R2 · Cost of the substituted property"]:::proven
+  n543["N1 · Inputs decided by other provisions"]:::notFormalized
+  n544["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n545["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1508,59 +1513,73 @@ graph TD
   n176 --> n530
   n177 --> n530
   n272 --> n530
-  n44 --> n531
-  n45 --> n531
-  n57 --> n531
-  n60 --> n531
-  n77 --> n531
-  n78 --> n531
-  n80 --> n531
-  n101 --> n531
-  n102 --> n531
-  n103 --> n531
-  n44 --> n534
-  n45 --> n534
-  n53 --> n534
-  n55 --> n534
-  n56 --> n534
-  n58 --> n534
-  n73 --> n534
-  n74 --> n534
-  n75 --> n534
-  n76 --> n534
-  n81 --> n534
-  n82 --> n534
-  n83 --> n534
-  n84 --> n534
-  n85 --> n534
-  n87 --> n534
-  n88 --> n534
-  n89 --> n534
-  n90 --> n534
-  n91 --> n534
-  n92 --> n534
-  n93 --> n534
-  n94 --> n534
-  n97 --> n534
-  n100 --> n534
-  n532 --> n534
-  n533 --> n534
-  n534 --> n535
+  n171 --> n531
+  n284 --> n531
+  n448 --> n531
+  n198 --> n532
+  n364 --> n532
+  n337 --> n532
+  n235 --> n533
+  n337 --> n533
+  n532 --> n533
+  n215 --> n534
+  n326 --> n534
+  n173 --> n535
+  n327 --> n535
+  n194 --> n535
   n44 --> n536
-  n50 --> n536
-  n11 --> n537
-  n1 --> n538
-  n5 --> n538
-  n6 --> n538
-  n8 --> n538
-  n37 --> n538
-  n537 --> n538
-  n38 --> n538
-  n30 --> n539
-  n32 --> n540
-  n34 --> n540
-  n39 --> n540
-  n42 --> n540
+  n45 --> n536
+  n57 --> n536
+  n60 --> n536
+  n77 --> n536
+  n78 --> n536
+  n80 --> n536
+  n101 --> n536
+  n102 --> n536
+  n103 --> n536
+  n44 --> n539
+  n45 --> n539
+  n53 --> n539
+  n55 --> n539
+  n56 --> n539
+  n58 --> n539
+  n73 --> n539
+  n74 --> n539
+  n75 --> n539
+  n76 --> n539
+  n81 --> n539
+  n82 --> n539
+  n83 --> n539
+  n84 --> n539
+  n85 --> n539
+  n87 --> n539
+  n88 --> n539
+  n89 --> n539
+  n90 --> n539
+  n91 --> n539
+  n92 --> n539
+  n93 --> n539
+  n94 --> n539
+  n97 --> n539
+  n100 --> n539
+  n537 --> n539
+  n538 --> n539
+  n539 --> n540
+  n44 --> n541
+  n50 --> n541
+  n11 --> n542
+  n1 --> n543
+  n5 --> n543
+  n6 --> n543
+  n8 --> n543
+  n37 --> n543
+  n542 --> n543
+  n38 --> n543
+  n30 --> n544
+  n32 --> n545
+  n34 --> n545
+  n39 --> n545
+  n42 --> n545
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2108,16 +2127,21 @@ graph TD
   n528["R498"]:::proven
   n529["R499"]:::proven
   n530["R500"]:::proven
-  n531["R70"]:::proven
-  n532["R87"]:::proven
-  n533["R94"]:::proven
-  n534["R35"]:::proven
-  n535["R48"]:::proven
-  n536["R11"]:::proven
-  n537["R2"]:::proven
-  n538["N1"]:::notFormalized
-  n539["N2"]:::notFormalized
-  n540["N4"]:::notFormalized
+  n531["R501"]:::proven
+  n532["R502"]:::proven
+  n533["R503"]:::proven
+  n534["R504"]:::proven
+  n535["R505"]:::proven
+  n536["R70"]:::proven
+  n537["R87"]:::proven
+  n538["R94"]:::proven
+  n539["R35"]:::proven
+  n540["R48"]:::proven
+  n541["R11"]:::proven
+  n542["R2"]:::proven
+  n543["N1"]:::notFormalized
+  n544["N2"]:::notFormalized
+  n545["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3162,68 +3186,82 @@ graph TD
   n176 -.-> n530
   n177 -.-> n530
   n272 -.-> n530
-  n44 --> n531
-  n57 --> n531
-  n45 --> n531
-  n101 --> n531
-  n102 --> n531
-  n103 --> n531
-  n78 --> n531
-  n77 --> n531
-  n80 --> n531
-  n60 -.-> n531
-  n93 --> n534
-  n55 --> n534
-  n94 --> n534
-  n81 --> n534
-  n91 --> n534
-  n84 --> n534
-  n58 --> n534
-  n87 --> n534
-  n97 --> n534
-  n533 --> n534
-  n44 --> n534
-  n73 --> n534
-  n56 --> n534
-  n100 --> n534
-  n92 --> n534
-  n85 --> n534
-  n53 --> n534
-  n45 --> n534
-  n89 --> n534
-  n90 --> n534
-  n532 --> n534
-  n82 --> n534
-  n74 --> n534
-  n83 --> n534
-  n76 --> n534
-  n75 --> n534
-  n88 -.-> n534
-  n55 --> n535
-  n534 --> n535
-  n81 --> n535
-  n91 --> n535
-  n84 --> n535
-  n58 --> n535
-  n87 --> n535
-  n73 --> n535
-  n45 --> n535
-  n100 --> n535
-  n44 -.-> n536
-  n50 -.-> n536
-  n11 -.-> n537
-  n1 -.-> n538
-  n5 -.-> n538
-  n6 -.-> n538
-  n8 -.-> n538
-  n37 -.-> n538
-  n537 -.-> n538
-  n38 -.-> n538
-  n30 -.-> n539
-  n32 -.-> n540
-  n34 -.-> n540
-  n39 -.-> n540
-  n42 -.-> n540
+  n171 -.-> n531
+  n284 -.-> n531
+  n448 -.-> n531
+  n198 -.-> n532
+  n364 -.-> n532
+  n337 -.-> n532
+  n235 -.-> n533
+  n337 -.-> n533
+  n532 -.-> n533
+  n215 -.-> n534
+  n326 -.-> n534
+  n173 -.-> n535
+  n327 -.-> n535
+  n194 -.-> n535
+  n44 --> n536
+  n57 --> n536
+  n45 --> n536
+  n101 --> n536
+  n102 --> n536
+  n103 --> n536
+  n78 --> n536
+  n77 --> n536
+  n80 --> n536
+  n60 -.-> n536
+  n93 --> n539
+  n55 --> n539
+  n94 --> n539
+  n81 --> n539
+  n91 --> n539
+  n84 --> n539
+  n58 --> n539
+  n87 --> n539
+  n97 --> n539
+  n538 --> n539
+  n44 --> n539
+  n73 --> n539
+  n56 --> n539
+  n100 --> n539
+  n92 --> n539
+  n85 --> n539
+  n53 --> n539
+  n45 --> n539
+  n89 --> n539
+  n90 --> n539
+  n537 --> n539
+  n82 --> n539
+  n74 --> n539
+  n83 --> n539
+  n76 --> n539
+  n75 --> n539
+  n88 -.-> n539
+  n55 --> n540
+  n539 --> n540
+  n81 --> n540
+  n91 --> n540
+  n84 --> n540
+  n58 --> n540
+  n87 --> n540
+  n73 --> n540
+  n45 --> n540
+  n100 --> n540
+  n44 -.-> n541
+  n50 -.-> n541
+  n11 -.-> n542
+  n1 -.-> n543
+  n5 -.-> n543
+  n6 -.-> n543
+  n8 -.-> n543
+  n37 -.-> n543
+  n542 -.-> n543
+  n38 -.-> n543
+  n30 -.-> n544
+  n32 -.-> n545
+  n34 -.-> n545
+  n39 -.-> n545
+  n42 -.-> n545
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4007,9 +4045,9 @@ An employee includes 2% a month of the cost of an employer's car (or 2/3 of the 
 
 **Status:** proven · **Citation:** ITA 112(3) to (4.22), (5.5), (5.6), (6.1)
 
-A loss on a share is reduced: for an individual, by the capital dividends received on it, but only down to the loss less the taxable dividends; for a corporation, by the taxable dividends it deducted under section 112, the capital dividends and the life insurance capital dividends; except qualified dividends on a holding of 5% or less owned 365 days. The same for a partner's share of a partnership's loss on a share (112(3.1), without the small-holding exception, and for a trust partner by the dividends it designated to corporations, partnerships or trusts); and a loss on a share that is not capital property by all dividends (112(4)). A trust's loss is reduced by its capital dividends (down to the loss less taxable dividends), less an estate's relief for the deceased's gain, plus the dividends it designated to corporations, partnerships or trusts (112(3.2) to (3.32)). Proven: never more than the loss, an individual with no capital dividends keeps it all, the small-holding exception never reaches a partner, an individual's inventory share loss falls by all its dividends, and an estate's relief never increases the reduction. Inventory shares are valued for section 10 with the dividends added back, a trust's inventory share loss falls by its dividends (112(4.2)), small holdings owned a year are left out, and none of it applies to a financial institution's mark-to-market shares. Proven also: the section 10 value is never below the share's value, and the mark-to-market exception.
+A loss on a share is reduced: for an individual, by the capital dividends received on it, but only down to the loss less the taxable dividends; for a corporation, by the taxable dividends it deducted under section 112, the capital dividends and the life insurance capital dividends; except qualified dividends on a holding of 5% or less owned 365 days. The same for a partner's share of a partnership's loss on a share (112(3.1), with the same small-holding exception (112(3.11)), and for a trust partner by the dividends it designated to corporations, partnerships or trusts); and a loss on a share that is not capital property by all dividends (112(4)). A trust's loss is reduced by its capital dividends (down to the loss less taxable dividends), less an estate's relief for the deceased's gain, plus the dividends it designated to corporations, partnerships or trusts (112(3.2) to (3.32)). Proven: never more than the loss, an individual with no capital dividends keeps it all, the small-holding exception reaches a partner just as it does a holder, an individual's inventory share loss falls by all its dividends, and an estate's relief never increases the reduction. Inventory shares are valued for section 10 with the dividends added back, a trust's inventory share loss falls by its dividends (112(4.2)), small holdings owned a year are left out, and none of it applies to a financial institution's mark-to-market shares. Proven also: the section 10 value is never below the share's value, and the mark-to-market exception.
 
-**Lean:** [`Canteen.ITA.StopLoss.qualified`](../../Canteen/ITA/S112/StopLoss.lean#L141), [`Canteen.ITA.StopLoss.reduction`](../../Canteen/ITA/S112/StopLoss.lean#L212), [`Canteen.ITA.StopLoss.apply`](../../Canteen/ITA/S112/StopLoss.lean#L221), [`Canteen.ITA.StopLoss.reduction_le`](../../Canteen/ITA/S112/StopLoss.lean#L227), [`Canteen.ITA.StopLoss.individual_taxable_only`](../../Canteen/ITA/S112/StopLoss.lean#L252), [`Canteen.ITA.StopLoss.counted4`](../../Canteen/ITA/S112/StopLoss.lean#L161), [`Canteen.ITA.StopLoss.partner_not_excluded`](../../Canteen/ITA/S112/StopLoss.lean#L267), [`Canteen.ITA.StopLoss.inventory_individual`](../../Canteen/ITA/S112/StopLoss.lean#L271), [`Canteen.ITA.StopLoss.trustReduction`](../../Canteen/ITA/S112/StopLoss.lean#L206), [`Canteen.ITA.StopLoss.relief_helps`](../../Canteen/ITA/S112/StopLoss.lean#L241), [`Canteen.ITA.StopLoss.held`](../../Canteen/ITA/S112/StopLoss.lean#L133), [`Canteen.ITA.StopLoss.counted4Raw`](../../Canteen/ITA/S112/StopLoss.lean#L150), [`Canteen.ITA.StopLoss.excluded401`](../../Canteen/ITA/S112/StopLoss.lean#L158), [`Canteen.ITA.StopLoss.inventoryValue`](../../Canteen/ITA/S112/StopLoss.lean#L164), [`Canteen.ITA.StopLoss.trustInventory`](../../Canteen/ITA/S112/StopLoss.lean#L187), [`Canteen.ITA.StopLoss.stop_loss_off`](../../Canteen/ITA/S112/StopLoss.lean#L281), [`Canteen.ITA.StopLoss.inventoryValue_ge`](../../Canteen/ITA/S112/StopLoss.lean#L285), [`Canteen.ITA.StopLoss.small_inventory`](../../Canteen/ITA/S112/StopLoss.lean#L288)
+**Lean:** [`Canteen.ITA.StopLoss.qualified`](../../Canteen/ITA/S112/StopLoss.lean#L145), [`Canteen.ITA.StopLoss.reduction`](../../Canteen/ITA/S112/StopLoss.lean#L216), [`Canteen.ITA.StopLoss.apply`](../../Canteen/ITA/S112/StopLoss.lean#L225), [`Canteen.ITA.StopLoss.reduction_le`](../../Canteen/ITA/S112/StopLoss.lean#L231), [`Canteen.ITA.StopLoss.individual_taxable_only`](../../Canteen/ITA/S112/StopLoss.lean#L256), [`Canteen.ITA.StopLoss.counted4`](../../Canteen/ITA/S112/StopLoss.lean#L165), [`Canteen.ITA.StopLoss.partner_same_exclusion`](../../Canteen/ITA/S112/StopLoss.lean#L271), [`Canteen.ITA.StopLoss.inventory_individual`](../../Canteen/ITA/S112/StopLoss.lean#L275), [`Canteen.ITA.StopLoss.trustReduction`](../../Canteen/ITA/S112/StopLoss.lean#L210), [`Canteen.ITA.StopLoss.relief_helps`](../../Canteen/ITA/S112/StopLoss.lean#L245), [`Canteen.ITA.StopLoss.held`](../../Canteen/ITA/S112/StopLoss.lean#L137), [`Canteen.ITA.StopLoss.counted4Raw`](../../Canteen/ITA/S112/StopLoss.lean#L154), [`Canteen.ITA.StopLoss.excluded401`](../../Canteen/ITA/S112/StopLoss.lean#L162), [`Canteen.ITA.StopLoss.inventoryValue`](../../Canteen/ITA/S112/StopLoss.lean#L168), [`Canteen.ITA.StopLoss.trustInventory`](../../Canteen/ITA/S112/StopLoss.lean#L191), [`Canteen.ITA.StopLoss.stop_loss_off`](../../Canteen/ITA/S112/StopLoss.lean#L285), [`Canteen.ITA.StopLoss.inventoryValue_ge`](../../Canteen/ITA/S112/StopLoss.lean#L289), [`Canteen.ITA.StopLoss.small_inventory`](../../Canteen/ITA/S112/StopLoss.lean#L292)
 
 ### R64. A distribution on winding-up
 
@@ -4249,7 +4287,7 @@ A RRIF must pay out at least its value at the start of the year times a factor: 
 
 The most a taxpayer may claim for a class is its rate of the undepreciated capital cost, adjusted by the half-year rule (half the year's net additions off) and, for accelerated investment incentive property of the general classes available before 2024, half of it added (after 2023, neither). Proven: the half-year rule halves a new addition's claim, and the claim never exceeds the adjusted UCC.
 
-**Lean:** [`Canteen.ITA.CapitalCostAllowance.rate`](../../Canteen/ITA/S13/CapitalCostAllowance.lean#L28), [`Canteen.ITA.CapitalCostAllowance.ClassYear.a`](../../Canteen/ITA/S13/CapitalCostAllowance.lean#L65), [`Canteen.ITA.CapitalCostAllowance.ClassYear.adjusted`](../../Canteen/ITA/S13/CapitalCostAllowance.lean#L72), [`Canteen.ITA.CapitalCostAllowance.ClassYear.maximum`](../../Canteen/ITA/S13/CapitalCostAllowance.lean#L75), [`Canteen.ITA.CapitalCostAllowance.ClassYear.closing`](../../Canteen/ITA/S13/CapitalCostAllowance.lean#L82), [`Canteen.ITA.CapitalCostAllowance.half_year`](../../Canteen/ITA/S13/CapitalCostAllowance.lean#L95), [`Canteen.ITA.CapitalCostAllowance.maximum_le`](../../Canteen/ITA/S13/CapitalCostAllowance.lean#L100), [`Canteen.ITA.CapitalCostAllowance.short_le`](../../Canteen/ITA/S13/CapitalCostAllowance.lean#L109)
+**Lean:** [`Canteen.ITA.CapitalCostAllowance.rate`](../../Canteen/ITA/S13/CapitalCostAllowance.lean#L29), [`Canteen.ITA.CapitalCostAllowance.ClassYear.a`](../../Canteen/ITA/S13/CapitalCostAllowance.lean#L67), [`Canteen.ITA.CapitalCostAllowance.ClassYear.adjusted`](../../Canteen/ITA/S13/CapitalCostAllowance.lean#L74), [`Canteen.ITA.CapitalCostAllowance.ClassYear.maximum`](../../Canteen/ITA/S13/CapitalCostAllowance.lean#L77), [`Canteen.ITA.CapitalCostAllowance.ClassYear.closing`](../../Canteen/ITA/S13/CapitalCostAllowance.lean#L84), [`Canteen.ITA.CapitalCostAllowance.half_year`](../../Canteen/ITA/S13/CapitalCostAllowance.lean#L97), [`Canteen.ITA.CapitalCostAllowance.maximum_le`](../../Canteen/ITA/S13/CapitalCostAllowance.lean#L102), [`Canteen.ITA.CapitalCostAllowance.short_le`](../../Canteen/ITA/S13/CapitalCostAllowance.lean#L111)
 
 ### R97. Passenger vehicle limits
 
@@ -4633,7 +4671,7 @@ An individual's business must end its fiscal period by December 31 unless the in
 
 A corporation that is not an excluded entity (a small CCPC, a group with $1 million or less of net interest expense, or a domestic group) deducts interest and financing expenses only up to 30% of its adjusted taxable income (EBITDA for tax purposes) plus its interest and financing revenues, capacity received from its group, and excess capacity of the three preceding years; the rest is carried forward and deducted in a later year with excess capacity. Proven: never more denied than the expenses, what is allowed and denied add up, an excluded entity is not limited, nothing is denied within capacity, and a small CCPC is excluded.
 
-**Lean:** [`Canteen.ITA.InterestLimitation.excluded`](../../Canteen/ITA/S18/InterestLimitation.lean#L76), [`Canteen.ITA.InterestLimitation.atiRaw`](../../Canteen/ITA/S18/InterestLimitation.lean#L80), [`Canteen.ITA.InterestLimitation.ati`](../../Canteen/ITA/S18/InterestLimitation.lean#L83), [`Canteen.ITA.InterestLimitation.permitted`](../../Canteen/ITA/S18/InterestLimitation.lean#L86), [`Canteen.ITA.InterestLimitation.absorbed`](../../Canteen/ITA/S18/InterestLimitation.lean#L91), [`Canteen.ITA.InterestLimitation.negativeAti`](../../Canteen/ITA/S18/InterestLimitation.lean#L94), [`Canteen.ITA.InterestLimitation.fTerm`](../../Canteen/ITA/S18/InterestLimitation.lean#L97), [`Canteen.ITA.InterestLimitation.carriedDeduction`](../../Canteen/ITA/S18/InterestLimitation.lean#L100), [`Canteen.ITA.InterestLimitation.denied`](../../Canteen/ITA/S18/InterestLimitation.lean#L105), [`Canteen.ITA.InterestLimitation.excessCapacity`](../../Canteen/ITA/S18/InterestLimitation.lean#L109), [`Canteen.ITA.InterestLimitation.cumulativeCapacity`](../../Canteen/ITA/S18/InterestLimitation.lean#L113), [`Canteen.ITA.InterestLimitation.allowed`](../../Canteen/ITA/S18/InterestLimitation.lean#L116), [`Canteen.ITA.InterestLimitation.denied_le`](../../Canteen/ITA/S18/InterestLimitation.lean#L131), [`Canteen.ITA.InterestLimitation.allowed_add`](../../Canteen/ITA/S18/InterestLimitation.lean#L137), [`Canteen.ITA.InterestLimitation.excluded_nil`](../../Canteen/ITA/S18/InterestLimitation.lean#L139), [`Canteen.ITA.InterestLimitation.within_capacity`](../../Canteen/ITA/S18/InterestLimitation.lean#L142), [`Canteen.ITA.InterestLimitation.small_ccpc`](../../Canteen/ITA/S18/InterestLimitation.lean#L152)
+**Lean:** [`Canteen.ITA.InterestLimitation.excluded`](../../Canteen/ITA/S18/InterestLimitation.lean#L77), [`Canteen.ITA.InterestLimitation.atiRaw`](../../Canteen/ITA/S18/InterestLimitation.lean#L81), [`Canteen.ITA.InterestLimitation.ati`](../../Canteen/ITA/S18/InterestLimitation.lean#L84), [`Canteen.ITA.InterestLimitation.permitted`](../../Canteen/ITA/S18/InterestLimitation.lean#L87), [`Canteen.ITA.InterestLimitation.absorbed`](../../Canteen/ITA/S18/InterestLimitation.lean#L92), [`Canteen.ITA.InterestLimitation.negativeAti`](../../Canteen/ITA/S18/InterestLimitation.lean#L95), [`Canteen.ITA.InterestLimitation.fTerm`](../../Canteen/ITA/S18/InterestLimitation.lean#L98), [`Canteen.ITA.InterestLimitation.carriedDeduction`](../../Canteen/ITA/S18/InterestLimitation.lean#L101), [`Canteen.ITA.InterestLimitation.denied`](../../Canteen/ITA/S18/InterestLimitation.lean#L106), [`Canteen.ITA.InterestLimitation.excessCapacity`](../../Canteen/ITA/S18/InterestLimitation.lean#L110), [`Canteen.ITA.InterestLimitation.cumulativeCapacity`](../../Canteen/ITA/S18/InterestLimitation.lean#L114), [`Canteen.ITA.InterestLimitation.allowed`](../../Canteen/ITA/S18/InterestLimitation.lean#L117), [`Canteen.ITA.InterestLimitation.denied_le`](../../Canteen/ITA/S18/InterestLimitation.lean#L132), [`Canteen.ITA.InterestLimitation.allowed_add`](../../Canteen/ITA/S18/InterestLimitation.lean#L138), [`Canteen.ITA.InterestLimitation.excluded_nil`](../../Canteen/ITA/S18/InterestLimitation.lean#L140), [`Canteen.ITA.InterestLimitation.within_capacity`](../../Canteen/ITA/S18/InterestLimitation.lean#L143), [`Canteen.ITA.InterestLimitation.small_ccpc`](../../Canteen/ITA/S18/InterestLimitation.lean#L153)
 
 ### R145. Restricted farm losses
 
@@ -4801,7 +4839,7 @@ A sale of qualified small business or family farm or fishing corporation shares 
 
 A consolidated group's ratio is 1.1 times its net interest expense (less that with specified non-members) over its adjusted net book income (net income, tax, interest and depreciation added back); its Canadian members may jointly elect to allocate, in all, up to the least of the ratio times their adjusted taxable incomes, the group net interest expense, and their adjusted taxable incomes before section 257; each allocation then replaces the fixed-ratio amount, and the member has no excess capacity. Proven: a nil book income gives a nil ratio, an effective election allocates no more than the net interest expense or the incomes, unaudited statements give no election, and interest to a specified non-member is left out.
 
-**Lean:** [`Canteen.ITA.GroupRatio.Statements.netInterestExpense`](../../Canteen/ITA/S18/GroupRatio.lean#L87), [`Canteen.ITA.GroupRatio.Statements.adjustedNetBookIncome`](../../Canteen/ITA/S18/GroupRatio.lean#L102), [`Canteen.ITA.GroupRatio.Statements.times`](../../Canteen/ITA/S18/GroupRatio.lean#L109), [`Canteen.ITA.GroupRatio.Election.limit`](../../Canteen/ITA/S18/GroupRatio.lean#L148), [`Canteen.ITA.GroupRatio.Election.valid`](../../Canteen/ITA/S18/GroupRatio.lean#L153), [`Canteen.ITA.GroupRatio.Election.apply`](../../Canteen/ITA/S18/GroupRatio.lean#L161), [`Canteen.ITA.GroupRatio.nil_book`](../../Canteen/ITA/S18/GroupRatio.lean#L180), [`Canteen.ITA.GroupRatio.total_le_net`](../../Canteen/ITA/S18/GroupRatio.lean#L184), [`Canteen.ITA.GroupRatio.total_le_ati`](../../Canteen/ITA/S18/GroupRatio.lean#L189), [`Canteen.ITA.GroupRatio.unaudited`](../../Canteen/ITA/S18/GroupRatio.lean#L194), [`Canteen.ITA.GroupRatio.non_member`](../../Canteen/ITA/S18/GroupRatio.lean#L198), [`Canteen.ITA.GroupRatio.applied`](../../Canteen/ITA/S18/GroupRatio.lean#L204), [`Canteen.ITA.InterestLimitation.group_no_capacity`](../../Canteen/ITA/S18/InterestLimitation.lean#L148)
+**Lean:** [`Canteen.ITA.GroupRatio.Statements.netInterestExpense`](../../Canteen/ITA/S18/GroupRatio.lean#L87), [`Canteen.ITA.GroupRatio.Statements.adjustedNetBookIncome`](../../Canteen/ITA/S18/GroupRatio.lean#L102), [`Canteen.ITA.GroupRatio.Statements.times`](../../Canteen/ITA/S18/GroupRatio.lean#L109), [`Canteen.ITA.GroupRatio.Election.limit`](../../Canteen/ITA/S18/GroupRatio.lean#L148), [`Canteen.ITA.GroupRatio.Election.valid`](../../Canteen/ITA/S18/GroupRatio.lean#L153), [`Canteen.ITA.GroupRatio.Election.apply`](../../Canteen/ITA/S18/GroupRatio.lean#L161), [`Canteen.ITA.GroupRatio.nil_book`](../../Canteen/ITA/S18/GroupRatio.lean#L180), [`Canteen.ITA.GroupRatio.total_le_net`](../../Canteen/ITA/S18/GroupRatio.lean#L184), [`Canteen.ITA.GroupRatio.total_le_ati`](../../Canteen/ITA/S18/GroupRatio.lean#L189), [`Canteen.ITA.GroupRatio.unaudited`](../../Canteen/ITA/S18/GroupRatio.lean#L194), [`Canteen.ITA.GroupRatio.non_member`](../../Canteen/ITA/S18/GroupRatio.lean#L198), [`Canteen.ITA.GroupRatio.applied`](../../Canteen/ITA/S18/GroupRatio.lean#L204), [`Canteen.ITA.InterestLimitation.group_no_capacity`](../../Canteen/ITA/S18/InterestLimitation.lean#L149)
 
 ### R166. Scientific research and experimental development
 
@@ -7490,6 +7528,46 @@ A share issued after 1987 that its issuer or a specified person may have to rede
 A disposition includes anything giving proceeds, the redemption or cancellation of a share or debt, the settlement of a right, a share's conversion on an amalgamation, an option's expiry, a bare trust ceasing to act as agent, transfers to and from trusts, and capital payments from a trust; it excludes transfers without a change in beneficial ownership (other than to one's own trust, from a trust to a beneficiary, or between trusts for the same beneficiaries), qualifying trust-to-trust wind-ups, payments out of a trust's income or on unit trust units that are not reduced, security transfers, a corporation's issue of its own shares or debt, and cancellations of shares between merging corporations for no consideration. The cost amount of a property is its share of the class's undepreciated capital cost, its adjusted cost base, its inventory value, its amortized cost or tax basis, the amount receivable on a right, nil for policy loans and environmental trust interests, or its undeducted cost.
 
 **Lean:** [`Canteen.ITA.DispositionAndCostAmount.Route`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L48), [`Canteen.ITA.DispositionAndCostAmount.TrustRollover`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L60), [`Canteen.ITA.DispositionAndCostAmount.TrustRollover.applies`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L75), [`Canteen.ITA.DispositionAndCostAmount.Transfer`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L79), [`Canteen.ITA.DispositionAndCostAmount.Transfer.disposition`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L88), [`Canteen.ITA.DispositionAndCostAmount.TrustPayment`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L97), [`Canteen.ITA.DispositionAndCostAmount.TrustPayment.disposed`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L112), [`Canteen.ITA.DispositionAndCostAmount.MergerKind`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L117), [`Canteen.ITA.DispositionAndCostAmount.MergerCancellation`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L127), [`Canteen.ITA.DispositionAndCostAmount.MergerCancellation.excluded`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L136), [`Canteen.ITA.DispositionAndCostAmount.Event`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L145), [`Canteen.ITA.DispositionAndCostAmount.Event.disposition`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L168), [`Canteen.ITA.DispositionAndCostAmount.Holding`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L177), [`Canteen.ITA.DispositionAndCostAmount.costAmount`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L201), [`Canteen.ITA.DispositionAndCostAmount.issue_not_disposition`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L214), [`Canteen.ITA.DispositionAndCostAmount.no_change_other`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L216), [`Canteen.ITA.DispositionAndCostAmount.disposed_le`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L220), [`Canteen.ITA.DispositionAndCostAmount.depreciable_le`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L225), [`Canteen.ITA.DispositionAndCostAmount.explain`](../../Canteen/ITA/S248/DispositionAndCostAmount.lean#L231)
+
+### R501. Dividend rental arrangements, DRA shares, synthetic equity arrangements and specified hedging transactions
+
+**Status:** proven · **Citation:** ITA 248(1) "dividend rental arrangement", "DRA share", "synthetic equity arrangement", "specified hedging transaction", "fully collateralized arrangement"; 260(6.2) · **Uses:** R142, R255, R419
+
+A dividend rental arrangement, which denies the 112(1) deduction under 112(2.3), is one entered into mainly to receive a dividend while someone else bears the share's risk, one under which a corporation owes dividend compensation, a specified hedging transaction on a DRA share, or any other synthetic equity arrangement on one. A DRA share is one the person owns, gets 260(5.1), 104(19) or 82(2) dividends on, or could deduct dividends on. A synthetic equity arrangement eliminates all or substantially all of the person's risk and opportunity on the share through it or connected persons who knew, other than an offsetting short position and a control acquisition; a specified hedging transaction is a registered dealer's hedge that does so on its own and on which 260(6)(a) would allow a deduction, and 260(6.2) lets the dealer deduct its compensation up to the dividends identified as non-deductible. A securities loan is fully collateralized with collateral of at least 95%.
+
+**Lean:** [`Canteen.ITA.DividendRentalArrangements.Share`](../../Canteen/ITA/S112/DividendRentalArrangements.lean#L56), [`Canteen.ITA.DividendRentalArrangements.Share.isDra`](../../Canteen/ITA/S112/DividendRentalArrangements.lean#L68), [`Canteen.ITA.DividendRentalArrangements.Party`](../../Canteen/ITA/S112/DividendRentalArrangements.lean#L73), [`Canteen.ITA.DividendRentalArrangements.Arrangement`](../../Canteen/ITA/S112/DividendRentalArrangements.lean#L79), [`Canteen.ITA.DividendRentalArrangements.Arrangement.knowing`](../../Canteen/ITA/S112/DividendRentalArrangements.lean#L101), [`Canteen.ITA.DividendRentalArrangements.Arrangement.syntheticEquity`](../../Canteen/ITA/S112/DividendRentalArrangements.lean#L103), [`Canteen.ITA.DividendRentalArrangements.Arrangement.specifiedHedging`](../../Canteen/ITA/S112/DividendRentalArrangements.lean#L106), [`Canteen.ITA.DividendRentalArrangements.Facts`](../../Canteen/ITA/S112/DividendRentalArrangements.lean#L111), [`Canteen.ITA.DividendRentalArrangements.Facts.paragraphA`](../../Canteen/ITA/S112/DividendRentalArrangements.lean#L124), [`Canteen.ITA.DividendRentalArrangements.Facts.hedged`](../../Canteen/ITA/S112/DividendRentalArrangements.lean#L126), [`Canteen.ITA.DividendRentalArrangements.Facts.synthetic`](../../Canteen/ITA/S112/DividendRentalArrangements.lean#L128), [`Canteen.ITA.DividendRentalArrangements.Facts.rental`](../../Canteen/ITA/S112/DividendRentalArrangements.lean#L131), [`Canteen.ITA.DividendRentalArrangements.dealerDeduction`](../../Canteen/ITA/S112/DividendRentalArrangements.lean#L136), [`Canteen.ITA.DividendRentalArrangements.fullyCollateralized`](../../Canteen/ITA/S112/DividendRentalArrangements.lean#L141), [`Canteen.ITA.DividendRentalArrangements.not_dra_no_hedge`](../../Canteen/ITA/S112/DividendRentalArrangements.lean#L148), [`Canteen.ITA.DividendRentalArrangements.offset_not_synthetic`](../../Canteen/ITA/S112/DividendRentalArrangements.lean#L151), [`Canteen.ITA.DividendRentalArrangements.deduction_le`](../../Canteen/ITA/S112/DividendRentalArrangements.lean#L154), [`Canteen.ITA.DividendRentalArrangements.explain`](../../Canteen/ITA/S112/DividendRentalArrangements.lean#L156)
+
+### R502. Which resource expense an expense is: exploration, development and oil and gas property expenses
+
+**Status:** proven · **Citation:** ITA 66(15) "Canadian resource property", "foreign resource property", "principal-business corporation"; 66.1(6) "Canadian exploration expense", "specified purpose", oil sands mine development expenses; 66.2(5) "Canadian development expense"; 66.4(5) "Canadian oil and gas property expense" · **Uses:** R169, R335, R308
+
+Exploration for oil, gas and minerals, bringing an oil or gas accumulation into production, renewable and conservation expenses, and wells that discover a new reservoir (until 2018), are abandoned, go 24 months without producing or are certified, are Canadian exploration expenses; mineral exploration counts only beyond the revenue it brings before a new mine produces and not for a producing mine. Bringing a new mine into production is exploration until March 20, 2013, then (unless grandfathered until 2017) phases out to development by 2018, and oil sands mines likewise by 2016. Other wells, recompletions, mine shafts after production and mineral property costs are development expenses; oil and gas rights, wells and royalties are oil and gas property expenses. The kinds of Canadian resource property are classified, and a principal-business corporation is one whose principal business is in the listed resource, processing and clean energy activities.
+
+**Lean:** [`Canteen.ITA.ResourceExpenseKinds.onOrBefore`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L66), [`Canteen.ITA.ResourceExpenseKinds.Right`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L70), [`Canteen.ITA.ResourceExpenseKinds.Property`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L79), [`Canteen.ITA.ResourceExpenseKinds.Holding`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L89), [`Canteen.ITA.ResourceExpenseKinds.Paragraph`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L102), [`Canteen.ITA.ResourceExpenseKinds.Holding.paragraph`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L107), [`Canteen.ITA.ResourceExpenseKinds.Holding.canadian`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L120), [`Canteen.ITA.ResourceExpenseKinds.Holding.foreign`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L121), [`Canteen.ITA.ResourceExpenseKinds.Well`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L125), [`Canteen.ITA.ResourceExpenseKinds.MineStart`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L140), [`Canteen.ITA.ResourceExpenseKinds.MineStart.grandfathered`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L147), [`Canteen.ITA.ResourceExpenseKinds.Activity`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L150), [`Canteen.ITA.ResourceExpenseKinds.Expense`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L180), [`Canteen.ITA.ResourceExpenseKinds.Split`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L191), [`Canteen.ITA.ResourceExpenseKinds.Split.total`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L197), [`Canteen.ITA.ResourceExpenseKinds.phaseOut`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L199), [`Canteen.ITA.ResourceExpenseKinds.g4Pct`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L205), [`Canteen.ITA.ResourceExpenseKinds.oilSandsPct`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L207), [`Canteen.ITA.ResourceExpenseKinds.splitPct`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L209), [`Canteen.ITA.ResourceExpenseKinds.Well.exploration`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L214), [`Canteen.ITA.ResourceExpenseKinds.Expense.classify`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L220), [`Canteen.ITA.ResourceExpenseKinds.Expense.kinds`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L248), [`Canteen.ITA.ResourceExpenseKinds.Line`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L255), [`Canteen.ITA.ResourceExpenseKinds.Line.listed`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L261), [`Canteen.ITA.ResourceExpenseKinds.principalBusiness`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L265), [`Canteen.ITA.ResourceExpenseKinds.total_split`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L272), [`Canteen.ITA.ResourceExpenseKinds.trust_interest_not_property`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L276), [`Canteen.ITA.ResourceExpenseKinds.excluded_nothing`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L279), [`Canteen.ITA.ResourceExpenseKinds.explain`](../../Canteen/ITA/S66/ResourceExpenseKinds.lean#L281)
+
+### R503. The mineral exploration tax credits and the pre-production mining credit
+
+**Status:** proven · **Citation:** ITA 127(9) "investment tax credit" (a.2), (a.21), (a.3), "flow-through mining expenditure", "flow-through critical mineral mining expenditure", "critical mineral", "pre-production mining expenditure", "specified percentage" (j), (k) · **Uses:** R206, R308, R502
+
+An individual (not a trust) earns a 15% investment tax credit on surface mineral exploration expenses renounced to it under flow-through share agreements made from April 2025 to March 2027 (for expenses incurred before 2028), and 30% on those primarily targeting the listed critical minerals under agreements from April 8, 2022 to March 31, 2027 with an engineer's or geoscientist's certification, an expense counting for only one, and neither for trenching, test pits or preliminary sampling. A taxable Canadian corporation earned 10% on its own exploration and new mine development for diamond, base and precious metal deposits, phased out after 2012 and 2013, unless renounced to it by others than a wholly-owned subsidiary.
+
+**Lean:** [`Canteen.ITA.MiningExplorationCredits.onOrBefore`](../../Canteen/ITA/S127/MiningExplorationCredits.lean#L48), [`Canteen.ITA.MiningExplorationCredits.between`](../../Canteen/ITA/S127/MiningExplorationCredits.lean#L49), [`Canteen.ITA.MiningExplorationCredits.Mineral`](../../Canteen/ITA/S127/MiningExplorationCredits.lean#L51), [`Canteen.ITA.MiningExplorationCredits.Mineral.critical`](../../Canteen/ITA/S127/MiningExplorationCredits.lean#L58), [`Canteen.ITA.MiningExplorationCredits.FlowThrough`](../../Canteen/ITA/S127/MiningExplorationCredits.lean#L64), [`Canteen.ITA.MiningExplorationCredits.FlowThrough.base`](../../Canteen/ITA/S127/MiningExplorationCredits.lean#L87), [`Canteen.ITA.MiningExplorationCredits.FlowThrough.mining`](../../Canteen/ITA/S127/MiningExplorationCredits.lean#L90), [`Canteen.ITA.MiningExplorationCredits.FlowThrough.critical`](../../Canteen/ITA/S127/MiningExplorationCredits.lean#L96), [`Canteen.ITA.MiningExplorationCredits.FlowThrough.credit`](../../Canteen/ITA/S127/MiningExplorationCredits.lean#L102), [`Canteen.ITA.MiningExplorationCredits.individualCredit`](../../Canteen/ITA/S127/MiningExplorationCredits.lean#L107), [`Canteen.ITA.MiningExplorationCredits.Part`](../../Canteen/ITA/S127/MiningExplorationCredits.lean#L111), [`Canteen.ITA.MiningExplorationCredits.PreProduction`](../../Canteen/ITA/S127/MiningExplorationCredits.lean#L118), [`Canteen.ITA.MiningExplorationCredits.PreProduction.qualifies`](../../Canteen/ITA/S127/MiningExplorationCredits.lean#L137), [`Canteen.ITA.MiningExplorationCredits.PreProduction.percent`](../../Canteen/ITA/S127/MiningExplorationCredits.lean#L141), [`Canteen.ITA.MiningExplorationCredits.PreProduction.credit`](../../Canteen/ITA/S127/MiningExplorationCredits.lean#L153), [`Canteen.ITA.MiningExplorationCredits.corporateCredit`](../../Canteen/ITA/S127/MiningExplorationCredits.lean#L155), [`Canteen.ITA.MiningExplorationCredits.credit_le`](../../Canteen/ITA/S127/MiningExplorationCredits.lean#L159), [`Canteen.ITA.MiningExplorationCredits.trust_nothing`](../../Canteen/ITA/S127/MiningExplorationCredits.lean#L166), [`Canteen.ITA.MiningExplorationCredits.late_nothing`](../../Canteen/ITA/S127/MiningExplorationCredits.lean#L169), [`Canteen.ITA.MiningExplorationCredits.explain`](../../Canteen/ITA/S127/MiningExplorationCredits.lean#L181)
+
+### R504. Canadian and foreign ordinary income, exempt dealer compensation payments and the hybrid mismatch amount
+
+**Status:** proven · **Citation:** ITA 18.4(1) · **Uses:** R186, R297
+
+Canadian ordinary income for a payment is what a taxpayer includes for it (less what section 112 or 113 deducts and what is specifically sheltered), a partnership's inclusion times its Canadian members' share less their dividend deductions, or a controlled foreign affiliate's foreign accrual property income for it times the participating percentage. Foreign ordinary income is what is included in income subject to a foreign income tax (not a withholding, CFC or minimum tax regime), nil at a nil rate, less foreign hybrid rule inclusions, specific shelters, the share refunded, and the share untaxed by reason of a rate below the top rate on financial instrument income. A dealer compensation payment from a regulated foreign trading affiliate with a local market presence and arm's length clients, not structured, is exempt.
+
+**Lean:** [`Canteen.ITA.HybridDefinitions.ppm`](../../Canteen/ITA/S18/HybridDefinitions.lean#L43), [`Canteen.ITA.HybridDefinitions.Direct`](../../Canteen/ITA/S18/HybridDefinitions.lean#L47), [`Canteen.ITA.HybridDefinitions.Direct.amount`](../../Canteen/ITA/S18/HybridDefinitions.lean#L55), [`Canteen.ITA.HybridDefinitions.Partnership`](../../Canteen/ITA/S18/HybridDefinitions.lean#L57), [`Canteen.ITA.HybridDefinitions.Partnership.amount`](../../Canteen/ITA/S18/HybridDefinitions.lean#L69), [`Canteen.ITA.HybridDefinitions.ThroughFapi`](../../Canteen/ITA/S18/HybridDefinitions.lean#L72), [`Canteen.ITA.HybridDefinitions.ThroughFapi.amount`](../../Canteen/ITA/S18/HybridDefinitions.lean#L82), [`Canteen.ITA.HybridDefinitions.Foreign`](../../Canteen/ITA/S18/HybridDefinitions.lean#L87), [`Canteen.ITA.HybridDefinitions.Foreign.a`](../../Canteen/ITA/S18/HybridDefinitions.lean#L105), [`Canteen.ITA.HybridDefinitions.Foreign.e`](../../Canteen/ITA/S18/HybridDefinitions.lean#L107), [`Canteen.ITA.HybridDefinitions.Foreign.f`](../../Canteen/ITA/S18/HybridDefinitions.lean#L110), [`Canteen.ITA.HybridDefinitions.Foreign.amount`](../../Canteen/ITA/S18/HybridDefinitions.lean#L114), [`Canteen.ITA.HybridDefinitions.DealerPayment`](../../Canteen/ITA/S18/HybridDefinitions.lean#L119), [`Canteen.ITA.HybridDefinitions.DealerPayment.exempt`](../../Canteen/ITA/S18/HybridDefinitions.lean#L139), [`Canteen.ITA.HybridDefinitions.Arrangement`](../../Canteen/ITA/S18/HybridDefinitions.lean#L145), [`Canteen.ITA.HybridDefinitions.hybridMismatchAmount`](../../Canteen/ITA/S18/HybridDefinitions.lean#L151), [`Canteen.ITA.HybridDefinitions.direct_le`](../../Canteen/ITA/S18/HybridDefinitions.lean#L157), [`Canteen.ITA.HybridDefinitions.nil_rate_nothing`](../../Canteen/ITA/S18/HybridDefinitions.lean#L159), [`Canteen.ITA.HybridDefinitions.excluded_regime_nothing`](../../Canteen/ITA/S18/HybridDefinitions.lean#L161), [`Canteen.ITA.HybridDefinitions.structured_not_exempt`](../../Canteen/ITA/S18/HybridDefinitions.lean#L163), [`Canteen.ITA.HybridDefinitions.explain`](../../Canteen/ITA/S18/HybridDefinitions.lean#L166)
+
+### R505. Adjusted taxable income, specified pre-regime losses and exempt interest and financing expenses
+
+**Status:** proven · **Citation:** ITA 18.2(1) "adjusted taxable income", "specified pre-regime loss", "exempt interest and financing expenses" · **Uses:** R144, R298, R165
+
+Adjusted taxable income, the base for the EIFEL limit, is taxable income less the non-capital loss and unused loss claims, plus interest and financing expenses, capital cost allowance and resource deductions, terminal losses, partnership shares of them, the Part VI.1 and trust deductions, for each loss carried forward the claim times the share of the loss year's loss that came from net interest and depreciation, 25% of claims of elected pre-2022 losses, and other add-backs, less interest and financing revenues, recapture, resource inclusions, foreign tax credits grossed up (100/28 for a corporation's non-business credit), and income exempt or funded by public-private partnership borrowings, whose interest is itself exempt.
+
+**Lean:** [`Canteen.ITA.AdjustedTaxableIncome.ppm`](../../Canteen/ITA/S18/AdjustedTaxableIncome.lean#L45), [`Canteen.ITA.AdjustedTaxableIncome.LossClaim`](../../Canteen/ITA/S18/AdjustedTaxableIncome.lean#L49), [`Canteen.ITA.AdjustedTaxableIncome.LossClaim.preRegime`](../../Canteen/ITA/S18/AdjustedTaxableIncome.lean#L65), [`Canteen.ITA.AdjustedTaxableIncome.LossClaim.h`](../../Canteen/ITA/S18/AdjustedTaxableIncome.lean#L68), [`Canteen.ITA.AdjustedTaxableIncome.LossClaim.i`](../../Canteen/ITA/S18/AdjustedTaxableIncome.lean#L72), [`Canteen.ITA.AdjustedTaxableIncome.PartnershipShare`](../../Canteen/ITA/S18/AdjustedTaxableIncome.lean#L77), [`Canteen.ITA.AdjustedTaxableIncome.PartnershipShare.addBack`](../../Canteen/ITA/S18/AdjustedTaxableIncome.lean#L87), [`Canteen.ITA.AdjustedTaxableIncome.PartnershipShare.recaptureShare`](../../Canteen/ITA/S18/AdjustedTaxableIncome.lean#L88), [`Canteen.ITA.AdjustedTaxableIncome.Taxpayer`](../../Canteen/ITA/S18/AdjustedTaxableIncome.lean#L92), [`Canteen.ITA.AdjustedTaxableIncome.Taxpayer.creditGrossUp`](../../Canteen/ITA/S18/AdjustedTaxableIncome.lean#L101), [`Canteen.ITA.AdjustedTaxableIncome.Facts`](../../Canteen/ITA/S18/AdjustedTaxableIncome.lean#L108), [`Canteen.ITA.AdjustedTaxableIncome.Facts.a`](../../Canteen/ITA/S18/AdjustedTaxableIncome.lean#L139), [`Canteen.ITA.AdjustedTaxableIncome.Facts.b`](../../Canteen/ITA/S18/AdjustedTaxableIncome.lean#L141), [`Canteen.ITA.AdjustedTaxableIncome.Facts.c`](../../Canteen/ITA/S18/AdjustedTaxableIncome.lean#L147), [`Canteen.ITA.AdjustedTaxableIncome.Facts.ati`](../../Canteen/ITA/S18/AdjustedTaxableIncome.lean#L151), [`Canteen.ITA.AdjustedTaxableIncome.Borrowing`](../../Canteen/ITA/S18/AdjustedTaxableIncome.lean#L156), [`Canteen.ITA.AdjustedTaxableIncome.Borrowing.exempt`](../../Canteen/ITA/S18/AdjustedTaxableIncome.lean#L165), [`Canteen.ITA.AdjustedTaxableIncome.pre_regime_no_h`](../../Canteen/ITA/S18/AdjustedTaxableIncome.lean#L169), [`Canteen.ITA.AdjustedTaxableIncome.h_le_claim`](../../Canteen/ITA/S18/AdjustedTaxableIncome.lean#L171), [`Canteen.ITA.AdjustedTaxableIncome.ati_plain`](../../Canteen/ITA/S18/AdjustedTaxableIncome.lean#L178), [`Canteen.ITA.AdjustedTaxableIncome.explain`](../../Canteen/ITA/S18/AdjustedTaxableIncome.lean#L181)
 
 ### R70. A corporation's year, to taxable income and tax
 

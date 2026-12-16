@@ -486,6 +486,11 @@ import Canteen.ITA.S157.InstalmentBases
 import Canteen.ITA.Reg400.PermanentEstablishment
 import Canteen.ITA.S248.PreferredShareDefinitions
 import Canteen.ITA.S248.DispositionAndCostAmount
+import Canteen.ITA.S112.DividendRentalArrangements
+import Canteen.ITA.S66.ResourceExpenseKinds
+import Canteen.ITA.S127.MiningExplorationCredits
+import Canteen.ITA.S18.HybridDefinitions
+import Canteen.ITA.S18.AdjustedTaxableIncome
 import Canteen.ITA.S104.EligibleGains
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
@@ -1090,6 +1095,11 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.Reg400.PermanentEstablishment, "Permanent establishment"),
    (`Canteen.ITA.S248.PreferredShareDefinitions, "Preferred share definitions"),
    (`Canteen.ITA.S248.DispositionAndCostAmount, "Disposition and cost amount"),
+   (`Canteen.ITA.S112.DividendRentalArrangements, "Dividend rental arrangements"),
+   (`Canteen.ITA.S66.ResourceExpenseKinds, "Resource expense kinds"),
+   (`Canteen.ITA.S127.MiningExplorationCredits, "Mining exploration credits"),
+   (`Canteen.ITA.S18.HybridDefinitions, "Hybrid definitions"),
+   (`Canteen.ITA.S18.AdjustedTaxableIncome, "Adjusted taxable income"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

@@ -6,7 +6,7 @@ files and module headers, with ranges expanded, and compared them against the Ac
 read. A second pass read every module header's list of what it leaves out, because a subsection can be cited while some
 of its paragraphs are not encoded. A third pass looked for sections with no subsections that no module header sets out,
 since a passing mention ("section 68 does not apply") had hidden them from the first. The gaps the three passes found
-are encoded in R449 to R482, a fourth and a fifth pass (below) added R483 to R499, and the stale "not encoded" notes
+are encoded in R449 to R482, a fourth and a fifth pass (below) added R483 to R505, and the stale "not encoded" notes
 were corrected. What follows is what the passes left out, and why.
 
 ## Obsolete or transitional
@@ -195,6 +195,22 @@ of a long list (12(1), 18(1), 20(1), 53(1), 53(2)) counts only if it is saved or
 - 248(1) "short-term preferred share", "taxable preferred share", "term preferred share", "taxable RFI share" and
   "grandfathered share", with Regulation 6201's prescribed shares: the definitions that Parts IV.1 and VI.1 and 112(2.1)
   had taken as given (`PreferredShareDefinitions`, R499).
+- 248(1) "disposition" and "cost amount": what is and is not a disposition, and the cost amount of each kind of
+  property, found because neither definition was saved (`DispositionAndCostAmount`, R500).
+- 248(1) "DRA share", "synthetic equity arrangement", "specified hedging transaction" and "fully collateralized
+  arrangement", with 260(6.2): the 2026 dividend rental rules that 112(2.3) applies (`DividendRentalArrangements`,
+  R501).
+- 66.1(6) "Canadian exploration expense", 66.2(5) "Canadian development expense", 66.4(5) "Canadian oil and gas
+  property expense" and 66(15) "Canadian resource property", "foreign resource property" and "principal-business
+  corporation": which expense goes to which pool, where the pool modules had taken the additions as given
+  (`ResourceExpenseKinds`, R502).
+- 127(9) "investment tax credit" (a.2), (a.21) and (a.3), with "flow-through mining expenditure", "flow-through
+  critical mineral mining expenditure", "critical mineral" and "pre-production mining expenditure": the 15% and 30%
+  mineral exploration credits and the corporate pre-production credit (`MiningExplorationCredits`, R503).
+- 18.4(1) "Canadian ordinary income", "foreign ordinary income" and "exempt dealer compensation payment": the amounts
+  that the hybrid mismatch modules had taken as given (`HybridDefinitions`, R504).
+- 18.2(1) "adjusted taxable income", "specified pre-regime loss" and "exempt interest and financing expenses": the
+  EIFEL base, which `InterestLimitation` had taken as given parts (`AdjustedTaxableIncome`, R505).
 
 The rest of what it listed is employee and personal plans (12(1)(n) to (n.3), 18(1)(h) to (k), (o.1) to (o.3), 20(1)(r),
 (s), (w) to (y), (oo), (pp), (rr), 56(1)), cross-references to modules that encode the rule under its own section

@@ -515,8 +515,13 @@ flowchart BT
   v506["Permanent establishment"]:::prov
   v507["Preferred share definitions"]:::prov
   v508["Disposition and cost amount"]:::prov
-  v509["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v510["50(2) bad personal-use debts"]:::prov
+  v509["Dividend rental arrangements"]:::prov
+  v510["Resource expense kinds"]:::prov
+  v511["Mining exploration credits"]:::prov
+  v512["Hybrid definitions"]:::prov
+  v513["Adjusted taxable income"]:::prov
+  v514["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v515["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -697,13 +702,13 @@ flowchart BT
   v492 --> v498
   v213 --> v500
   v173 --> v503
-  v19 --> v509
-  v20 --> v509
-  v32 --> v509
-  v80 --> v509
-  v71 --> v509
-  v81 --> v509
-  v73 --> v509
-  v35 --> v509
+  v19 --> v514
+  v20 --> v514
+  v32 --> v514
+  v80 --> v514
+  v71 --> v514
+  v81 --> v514
+  v73 --> v514
+  v35 --> v514
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

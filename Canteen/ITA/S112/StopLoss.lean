@@ -18,7 +18,9 @@ import Canteen.ITA.S38.CapitalGains
   on a share held as capital property is reduced the same way, by the dividends the partner received on
   it ((a), (b)), and for a trust partner (c) by the taxable and life insurance capital dividends received
   on it and designated under 104(19) or (20) to a beneficiary that is a corporation, partnership or trust.
-  112(3.01) does not reach it.
+* **112(3.11)** a qualified dividend is left out of (3.1)(a)(i), (b) and (c) if the partner establishes it was
+  received while the partnership, the partner and non-arm's length persons held no more than 5% of any class of
+  the payer's shares, on a share the partnership held throughout the 365 days before the disposition.
 * **112(3.2)** a trust's (other than a mutual fund trust's) loss on a share that is capital property is reduced
   by (a) the lesser of its capital dividends on the share and the loss less the taxable dividends on it, less
   (iii) for a graduated rate estate disposing in its first three years of a share acquired on the death, half
@@ -89,7 +91,8 @@ structure Dividend where
   /-- 112(6.1)(b)(iii)(B), (C), (iv): for a share a trust or partnership holds, the dividend designated to (or
   included in the income of) a beneficiary or member described there, or established to reach one. -/
   recipientQualifies : Bool := false
-  /-- 112(3.01)(a): the holder and non-arm's length persons held no more than 5% of any class. -/
+  /-- 112(3.01)(a): the holder and non-arm's length persons held no more than 5% of any class; for a partner (112(3.11)(a)),
+  the partnership, the partner and those persons. -/
   smallHolding : Bool := false
   /-- 112(3.1)(c): designated by a trust partner under 104(19) or (20) to a corporation, partnership or trust. -/
   designatedToNonIndividual : Bool := false
@@ -105,7 +108,8 @@ structure Facts where
   /-- The holder is an individual (`false`: a corporation). -/
   individual : Bool
   dividends : List Dividend
-  /-- 112(3.01)(b): the share was owned throughout the 365 days before the disposition. -/
+  /-- 112(3.01)(b): the share was owned throughout the 365 days before the disposition; for a partner (112(3.11)(b)), held
+  by the partnership. -/
   held365 : Bool := false
   /-- 112(3.1): the loss is the holder's share of a partnership's loss on a share it holds as capital property. -/
   partnershipMember : Bool := false
@@ -143,9 +147,9 @@ def qualified (f : Facts) (d : Dividend) : Bool :=
   if f.trustHolder then trustQualified d
   else !d.onRedemption || f.individual || d.privateToPrivate || d.recipientQualifies
 
-/-- 112(3.01): excluded from the reduction (for 112(3) only). -/
+/-- 112(3.01), (3.11): excluded from the reduction under 112(3) or, for a partner, 112(3.1). -/
 def excluded (f : Facts) (d : Dividend) : Bool :=
-  f.capitalProperty && !f.partnershipMember && qualified f d && d.smallHolding && held f
+  f.capitalProperty && qualified f d && d.smallHolding && held f
 
 /-- 112(4), (4.1): what a dividend counts for, before (4.01) and (4.11). -/
 def counted4Raw (f : Facts) (d : Dividend) : Cents :=
@@ -264,9 +268,9 @@ theorem individual_taxable_only (f : Facts) (h : f.individual = true) (hc : f.ca
     · split <;> simp_all
   unfold reduction; simp [h, hc, ht, hh, hz, sum_zeros, hs]
 
-/-- 112(3.01) does not reach a partner's share under 112(3.1). -/
-theorem partner_not_excluded (f : Facts) (d : Dividend) (h : f.partnershipMember = true) : excluded f d = false := by
-  simp [excluded, h]
+/-- 112(3.11): the small-holding exclusion reaches a partner's share under 112(3.1) just as 112(3.01) reaches a holder. -/
+theorem partner_same_exclusion (f : Facts) (d : Dividend) :
+    excluded { f with partnershipMember := true } d = excluded { f with partnershipMember := false } d := rfl
 
 /-- 112(4)(a): an individual's loss on an inventory share is reduced by all its dividends from a resident
 corporation, up to the loss. -/

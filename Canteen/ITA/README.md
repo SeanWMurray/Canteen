@@ -498,6 +498,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `Reg400/PermanentEstablishment.lean`: Regulations 400(2) and 8201: permanent establishments for provincial allocation and for the Act's other uses, with the treaty override
 - `S248/PreferredShareDefinitions.lean`: 248(1) "short-term preferred share", "taxable preferred share", "term preferred share", "taxable RFI share", "grandfathered share" and Regulation 6201 prescribed shares
 - `S248/DispositionAndCostAmount.lean`: 248(1) "disposition" (what is and is not one) and "cost amount" (by kind of property)
+- `S112/DividendRentalArrangements.lean`: 248(1) "dividend rental arrangement", "DRA share", "synthetic equity arrangement", "specified hedging transaction", "fully collateralized arrangement" and 260(6.2)
+- `S66/ResourceExpenseKinds.lean`: 66(15) "Canadian resource property", "foreign resource property", "principal-business corporation" and the 66.1(6), 66.2(5), 66.4(5) expense definitions
+- `S127/MiningExplorationCredits.lean`: 127(9) "investment tax credit" (a.2), (a.21), (a.3): the 15% and 30% mineral exploration credits and the pre-production mining credit
+- `S18/HybridDefinitions.lean`: 18.4(1) "Canadian ordinary income", "foreign ordinary income", "exempt dealer compensation payment" and "hybrid mismatch amount"
+- `S18/AdjustedTaxableIncome.lean`: 18.2(1) "adjusted taxable income", "specified pre-regime loss" and "exempt interest and financing expenses"
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
