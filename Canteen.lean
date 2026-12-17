@@ -559,6 +559,11 @@ import Canteen.ITA.S20.SurveyReserve
 import Canteen.ITA.S95.InsuranceSwaps
 import Canteen.ITA.S126.ForeignOilGas
 import Canteen.ITA.S142.ResidualAmortization
+import Canteen.ITA.S142.PrescribedMarkToMarket
+import Canteen.ITA.S142.DebtAccrualAdjustments
+import Canteen.ITA.S20.DesignatedCountryReserve
+import Canteen.ITA.S10.PrescribedInventory
+import Canteen.ITA.S95.AffiliateComputation
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1164,4 +1169,9 @@ import Canteen.Tests.SurveyReserve
 import Canteen.Tests.InsuranceSwaps
 import Canteen.Tests.ForeignOilGas
 import Canteen.Tests.ResidualAmortization
+import Canteen.Tests.PrescribedMarkToMarket
+import Canteen.Tests.DebtAccrualAdjustments
+import Canteen.Tests.DesignatedCountryReserve
+import Canteen.Tests.PrescribedInventory
+import Canteen.Tests.AffiliateComputation
 import Canteen.Tests.EligibleGains

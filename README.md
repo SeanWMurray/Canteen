@@ -597,6 +597,11 @@ Canteen/
     S95/InsuranceSwaps.lean       95(2)(a.21) to (a.24): insurance swaps and specified Canadian risks
     S126/ForeignOilGas.lean       12(1)(o.1), 126(5): foreign oil and gas production taxes
     S142/ResidualAmortization.leanITR 9200 to 9204: spreading a financial institution's residual gain or loss
+    S142/PrescribedMarkToMarket.leanITR 6209, 9000 to 9004: prescribed financial institution persons and property
+    S142/DebtAccrualAdjustments.leanITR 9103, 9104: adjusting a financial institution's accrued return on debt
+    S20/DesignatedCountryReserve.leanITR 8000 to 8006: a bank's prescribed reserve for designated-country exposures
+    S10/PrescribedInventory.lean  ITR 1800 to 1802: the prescribed manner of valuing inventory and livestock
+    S95/AffiliateComputation.lean 95(2)(g.04), (g.1), (g.2), (j), (w), (x): computing a foreign affiliate's income
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

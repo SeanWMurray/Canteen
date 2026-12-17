@@ -6,15 +6,15 @@ import Canteen.Core.Finding
 
 *Income Tax Act*, as consolidated to 2026-10-29 (verbatim in `statute/ITA-39-2.1-2.3.txt`):
 
-**39(2.1)** A Canadian corporation (or a partnership of which one is a member), the *borrowing party*, that repays a loan
-from a foreign affiliate of a *qualifying entity* (or from a partnership of which such an affiliate is a member) reduces
-its foreign exchange capital gain or loss under 39(2) on the repayment by twice the foreign accrual property income that
-the qualifying entities would include under 91(1) if the creditor's mirror loss (treated as a gain) or gain were its only
-income: so where the group owns the creditor, the borrowing party's gain and the creditor's loss cancel, and so do its
-loss and the creditor's gain (which 95(2)(g.04) excludes from the creditor's income). **(2.2)** The qualifying entities
-are the borrowing party, its wholly-owning Canadian parents, Canadian corporations wholly owned within that group (or
-substantially all owned by borrowing parties under 90(7)), and partnerships of them. **(2.3)** Not if they jointly
-elected before 2019.
+**39(2.1)** A Canadian corporation (or a partnership of which one is a member), the *borrowing party*, that repays a
+loan from a foreign affiliate of a *qualifying entity* (or from a partnership of which such an affiliate is a member)
+reduces its foreign exchange capital gain or loss under 39(2) on the repayment by twice the foreign accrual property
+income that the qualifying entities would include under 91(1) if the creditor's mirror loss (treated as a gain) or gain
+were its only income: so where the group owns the creditor, the borrowing party's gain and the creditor's loss cancel,
+and so do its loss and the creditor's gain (which 95(2)(g.04), in `AffiliateComputation`, excludes from the creditor's
+income). **(2.2)** The qualifying entities are the borrowing party, its wholly-owning Canadian parents, Canadian
+corporations wholly owned within that group (or substantially all owned by borrowing parties under 90(7)), and
+partnerships of them. **(2.3)** Not if they jointly elected before 2019.
 
 The creditor's mirror amount (in Canadian dollars), each path from the creditor to a qualifying entity (the share of a
 creditor partnership's amount, and the entity's participating percentage), are given. Twice the taxable half of a gain

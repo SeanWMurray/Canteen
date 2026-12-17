@@ -23,6 +23,8 @@ or stops using the property in its Canadian business, is deemed to dispose of it
 mark-to-market property at fair market value, and reacquire them at that cost.
 
 The yield per period is given as a fraction. Allocations are rounded toward zero.
+
+Exchange rights, amended terms, the first year and foreign exchange (9103, 9104) are `DebtAccrualAdjustments`.
 -/
 
 namespace Canteen.ITA.DebtAccrual

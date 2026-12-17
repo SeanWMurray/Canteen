@@ -528,6 +528,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S95/InsuranceSwaps.lean`: Paragraphs 95(2)(a.21) to (a.24): insurance swaps and specified Canadian risks
 - `S126/ForeignOilGas.lean`: Paragraph 12(1)(o.1) and subsection 126(5): foreign oil and gas production taxes
 - `S142/ResidualAmortization.lean`: Regulations 9200 to 9204: spreading a financial institution's residual gain or loss
+- `S142/PrescribedMarkToMarket.lean`: Regulations 6209 and 9000 to 9004: prescribed financial institution persons and property
+- `S142/DebtAccrualAdjustments.lean`: Regulations 9103 and 9104: adjusting a financial institution's accrued return on debt
+- `S20/DesignatedCountryReserve.lean`: Regulations 8000 to 8006: a bank's prescribed reserve for designated-country exposures
+- `S10/PrescribedInventory.lean`: Regulations 1800 to 1802: the prescribed manner of valuing inventory and livestock
+- `S95/AffiliateComputation.lean`: Paragraphs 95(2)(g.04), (g.1), (g.2), (j), (w) and (x): computing a foreign affiliate's income
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

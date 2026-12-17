@@ -529,6 +529,11 @@ import Canteen.ITA.S20.SurveyReserve
 import Canteen.ITA.S95.InsuranceSwaps
 import Canteen.ITA.S126.ForeignOilGas
 import Canteen.ITA.S142.ResidualAmortization
+import Canteen.ITA.S142.PrescribedMarkToMarket
+import Canteen.ITA.S142.DebtAccrualAdjustments
+import Canteen.ITA.S20.DesignatedCountryReserve
+import Canteen.ITA.S10.PrescribedInventory
+import Canteen.ITA.S95.AffiliateComputation
 import Canteen.ITA.S104.EligibleGains
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
@@ -8045,6 +8050,115 @@ def blueprint : Blueprint where
             ``ResidualAmortization.spread_sum, ``ResidualAmortization.split_total,
             ``ResidualAmortization.reorganization_spreads],
           uses := ["R241", "R378"] },
+        { id := "R531", kind := .law, title := "Prescribed persons and property of the financial institution rules", citation := "ITR 6209; 9000; 9001(1), (2); 9002(1) to (5); 9002.1; 9003; 9004"
+          statement := "The Business Development Bank, Farm Credit Canada, BDC Capital and a new related segregated fund trust " ++
+            "of at most $5 million are not financial institutions. A financial institution does not mark to market " ++
+            "shares of a qualified small business corporation (a CCPC eligible under 5100(1) with group assets of at " ++
+            "most $50 million and 500 employees), a bank's designated-country debts, lending-asset and term preferred " ++
+            "shares, a credit union's shares of a corporation that credit unions hold and control (looking through " ++
+            "partnerships with half the value), or unlisted payment card shares; a financing lease reported as a " ++
+            "loan, with CCA available, is not a specified debt obligation; and a bank's loan-substitute preferred " ++
+            "share is a lending asset while mark-to-market property and inventory are not. Proven: a prescribed share " ++
+            "is never marked to market, a financing lease is never a specified debt obligation, mark-to-market " ++
+            "property is never a lending asset, and a group of more than 500 employees never qualifies."
+          lean := [``PrescribedMarkToMarket.Person, ``PrescribedMarkToMarket.Person.prescribed,
+            ``PrescribedMarkToMarket.Corporation, ``PrescribedMarkToMarket.Corporation.qualified,
+            ``PrescribedMarkToMarket.SmallBusinessShare,
+            ``PrescribedMarkToMarket.SmallBusinessShare.prescribed, ``PrescribedMarkToMarket.BankDebt,
+            ``PrescribedMarkToMarket.BankDebt.prescribed, ``PrescribedMarkToMarket.Share,
+            ``PrescribedMarkToMarket.Share.termPreferred, ``PrescribedMarkToMarket.Share.prescribed,
+            ``PrescribedMarkToMarket.Share.significantInterestPrescribed, ``PrescribedMarkToMarket.Holder,
+            ``PrescribedMarkToMarket.Member, ``PrescribedMarkToMarket.Partnership,
+            ``PrescribedMarkToMarket.Shareholding, ``PrescribedMarkToMarket.Partnership.lookedThrough,
+            ``PrescribedMarkToMarket.Partnership.allocated, ``PrescribedMarkToMarket.Shareholding.effective,
+            ``PrescribedMarkToMarket.Shareholding.creditUnionVotes,
+            ``PrescribedMarkToMarket.Shareholding.creditUnionValue,
+            ``PrescribedMarkToMarket.Shareholding.otherVotes,
+            ``PrescribedMarkToMarket.Shareholding.prescribed, ``PrescribedMarkToMarket.Issuer,
+            ``PrescribedMarkToMarket.paymentCard, ``PrescribedMarkToMarket.financingLease,
+            ``PrescribedMarkToMarket.PreferredShare, ``PrescribedMarkToMarket.PreferredShare.prescribed,
+            ``PrescribedMarkToMarket.excludedFromLending, ``PrescribedMarkToMarket.lendingAsset,
+            ``PrescribedMarkToMarket.classify, ``PrescribedMarkToMarket.classifyDebt,
+            ``PrescribedMarkToMarket.explain, ``PrescribedMarkToMarket.big_group,
+            ``PrescribedMarkToMarket.lease_not_specified, ``PrescribedMarkToMarket.prescribed_not_marked,
+            ``PrescribedMarkToMarket.marked_not_lending, ``PrescribedMarkToMarket.significant_prescribed],
+          uses := ["R243", "R378"] },
+        { id := "R532", kind := .law, title := "Adjusting a financial institution's accrued return on debt", citation := "ITR 9103(1), (3) to (5); 9104(1) to (3)"
+          statement := "In accruing a financial institution's return on a specified debt obligation, a right to exchange it for " ++
+            "shares is disregarded, the cost reduced by the right's part if 5% or more; amended payment terms are " ++
+            "reflected by redetermining the level-yield return from the amendment on the balance then; in the first " ++
+            "year under 142.3(1) what was already included is not included again and otherwise untaxed earlier " ++
+            "interest is included over its cost; and a foreign-currency obligation's tax basis at the year-end rate " ++
+            "less its Canadian-dollar basis is included if positive and deducted if negative. Proven: the inclusion " ++
+            "less the deduction is the accrued return plus both adjustments, a right under 5% leaves the cost alone, " ++
+            "the first-year exclusion never increases a return, and an unchanged value gives no exchange adjustment."
+          lean := [``DebtAccrualAdjustments.significantRight, ``DebtAccrualAdjustments.adjustedCost,
+            ``DebtAccrualAdjustments.amended, ``DebtAccrualAdjustments.excludePrior,
+            ``DebtAccrualAdjustments.preInitialInterest, ``DebtAccrualAdjustments.prepaid,
+            ``DebtAccrualAdjustments.Holding, ``DebtAccrualAdjustments.Holding.adjustment,
+            ``DebtAccrualAdjustments.included, ``DebtAccrualAdjustments.deducted,
+            ``DebtAccrualAdjustments.explain, ``DebtAccrualAdjustments.net,
+            ``DebtAccrualAdjustments.small_right, ``DebtAccrualAdjustments.excludePrior_le,
+            ``DebtAccrualAdjustments.no_change],
+          uses := ["R242"] },
+        { id := "R533", kind := .law, title := "A bank's prescribed reserve for designated-country exposures", citation := "ITR 8000; 8002; 8003; 8005; 8006"
+          statement := "A bank's prescribed reserve amount for 20(1)(l)(ii)(C) is the lesser of its reported provisions for " ++
+            "designated-country exposures and 45% of the amortized cost plus acquisition discounts of its reported " ++
+            "exposure loans less those discounts, the year's specific reserves and net write-offs, plus the same " ++
+            "formula for the 2019 Mexican collateralized bonds; a share's principal is its outstanding issue price, " ++
+            "an exchanged loan keeps the former loan's principal, pre-1988 arm's length loans are out by election, " ++
+            "and a related holder's replacement loan bought below 55 cents is the bank's. Proven: without the Mexican " ++
+            "bonds it never exceeds the reported provisions, only banks have one, a par loan contributes 45% of its " ++
+            "cost, and an elected-out loan never counts."
+          lean := [``DesignatedCountryReserve.Form, ``DesignatedCountryReserve.Loan,
+            ``DesignatedCountryReserve.Loan.principalOnAcquisition, ``DesignatedCountryReserve.Loan.cost,
+            ``DesignatedCountryReserve.Loan.discount, ``DesignatedCountryReserve.Loan.charged,
+            ``DesignatedCountryReserve.Loan.exposure, ``DesignatedCountryReserve.formula,
+            ``DesignatedCountryReserve.RelatedLoan, ``DesignatedCountryReserve.RelatedLoan.deepDiscount,
+            ``DesignatedCountryReserve.RelatedLoan.deemed, ``DesignatedCountryReserve.RelatedLoan.asBanks,
+            ``DesignatedCountryReserve.Bank, ``DesignatedCountryReserve.Bank.allLoans,
+            ``DesignatedCountryReserve.Bank.exposureAmount, ``DesignatedCountryReserve.Bank.specifiedAmount,
+            ``DesignatedCountryReserve.Bank.prescribedReserve,
+            ``DesignatedCountryReserve.Bank.forLendingReserves, ``DesignatedCountryReserve.explain,
+            ``DesignatedCountryReserve.capped, ``DesignatedCountryReserve.banks_only,
+            ``DesignatedCountryReserve.par_loan, ``DesignatedCountryReserve.elected_out],
+          uses := ["R306"] },
+        { id := "R534", kind := .law, title := "The prescribed manner of valuing inventory and livestock", citation := "ITR 1800; 1801; 1802(1) to (5)"
+          statement := "A business may value all its inventory at fair market value instead of the lower of cost and value; a " ++
+            "breeder may elect to value each class of its animals (not registered animals, feedlot purchases or a " ++
+            "drover's stock) at a unit price, the previous year's value per head of the class or a price the Minister " ++
+            "sets, or at market value if lower, until it revokes the election, after which electing again needs the " ++
+            "Minister. Proven: fair market value is never below the lower of cost and value, the market option never " ++
+            "raises a class's value, and registered animals are never on the unit-price method."
+          lean := [``PrescribedInventory.recordsSufficient, ``PrescribedInventory.atMarket,
+            ``PrescribedInventory.marketClosing, ``PrescribedInventory.Excluded,
+            ``PrescribedInventory.AnimalClass, ``PrescribedInventory.AnimalClass.unitPrice,
+            ``PrescribedInventory.AnimalClass.value, ``PrescribedInventory.Election,
+            ``PrescribedInventory.Election.applies, ``PrescribedInventory.mayElectAgain,
+            ``PrescribedInventory.Fallback, ``PrescribedInventory.AnimalClass.closing,
+            ``PrescribedInventory.explain, ``PrescribedInventory.market_ge,
+            ``PrescribedInventory.market_option_le, ``PrescribedInventory.registered_out],
+          uses := ["R148"] },
+        { id := "R535", kind := .law, title := "Computing a foreign affiliate's income: upstream loans, forgiveness, spin-offs, location and losses", citation := "ITA 95(2)(g.04), (g.1), (g.2), (j), (w), (x)"
+          statement := "A creditor affiliate's currency gain or loss on an upstream loan's repayment is reduced by the borrowing " ++
+            "party's 39(2.1) reduction divided by the qualifying entities' participating percentage (and, for a " ++
+            "creditor partnership, the affiliate members' share), so the two sides cancel; in FAPI a forgiven " ++
+            "commercial debt reduces nothing and is included in full; a foreign spin-off election is filed by the " ++
+            "Canadian shareholder, or jointly by all of them; an active business is carried on in a foreign country " ++
+            "only through a permanent establishment there and in Canada only as taxed here; and losses follow the " ++
+            "income rules. Proven: the reduction never exceeds the creditor's gain or loss, a wholly-owned creditor's " ++
+            "mirror amount is eliminated, a non-commercial debt adds nothing, and an amount is never both income and " ++
+            "a loss."
+          lean := [``AffiliateComputation.Creditor, ``AffiliateComputation.reduction,
+            ``AffiliateComputation.adjusted, ``AffiliateComputation.creditorSide,
+            ``AffiliateComputation.commercial, ``AffiliateComputation.forgivenessAmount,
+            ``AffiliateComputation.fapiA1, ``AffiliateComputation.electionFiled,
+            ``AffiliateComputation.Country, ``AffiliateComputation.Country.share,
+            ``AffiliateComputation.Country.carriesOn, ``AffiliateComputation.carriedOn,
+            ``AffiliateComputation.loss, ``AffiliateComputation.income, ``AffiliateComputation.explain,
+            ``AffiliateComputation.reduction_le, ``AffiliateComputation.wholly_owned,
+            ``AffiliateComputation.not_commercial, ``AffiliateComputation.income_or_loss],
+          uses := ["R228", "R173"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

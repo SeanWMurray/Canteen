@@ -42,6 +42,8 @@ non-discretionary trust is a corporation with 100 shares divided by the fair mar
 Financial institution status is computed over a list of entities: a corporation's controllers are indices into the
 list, a trust's or partnership's holders are indices with the fair market value they hold. Control can chain; the
 status is the least fixed point, reached by iterating once per entity.
+
+The prescribed persons, shares and debts (Regulations 6209, 9000 to 9004) are `PrescribedMarkToMarket`.
 -/
 
 namespace Canteen.ITA.FinancialInstitutions

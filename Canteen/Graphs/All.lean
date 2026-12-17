@@ -516,6 +516,11 @@ import Canteen.ITA.S20.SurveyReserve
 import Canteen.ITA.S95.InsuranceSwaps
 import Canteen.ITA.S126.ForeignOilGas
 import Canteen.ITA.S142.ResidualAmortization
+import Canteen.ITA.S142.PrescribedMarkToMarket
+import Canteen.ITA.S142.DebtAccrualAdjustments
+import Canteen.ITA.S20.DesignatedCountryReserve
+import Canteen.ITA.S10.PrescribedInventory
+import Canteen.ITA.S95.AffiliateComputation
 import Canteen.ITA.S104.EligibleGains
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
@@ -1150,6 +1155,11 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S95.InsuranceSwaps, "Insurance swaps"),
    (`Canteen.ITA.S126.ForeignOilGas, "Foreign oil and gas production taxes"),
    (`Canteen.ITA.S142.ResidualAmortization, "Spreading a financial institution's residual gain or loss"),
+   (`Canteen.ITA.S142.PrescribedMarkToMarket, "Prescribed persons and property of the financial institution rules"),
+   (`Canteen.ITA.S142.DebtAccrualAdjustments, "Adjusting a financial institution's accrued return on debt"),
+   (`Canteen.ITA.S20.DesignatedCountryReserve, "A bank's prescribed reserve for designated-country exposures"),
+   (`Canteen.ITA.S10.PrescribedInventory, "The prescribed manner of valuing inventory and livestock"),
+   (`Canteen.ITA.S95.AffiliateComputation, "Computing a foreign affiliate's income"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

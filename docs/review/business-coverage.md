@@ -6,7 +6,7 @@ files and module headers, with ranges expanded, and compared them against the Ac
 read. A second pass read every module header's list of what it leaves out, because a subsection can be cited while some
 of its paragraphs are not encoded. A third pass looked for sections with no subsections that no module header sets out,
 since a passing mention ("section 68 does not apply") had hidden them from the first. The gaps the three passes found
-are encoded in R449 to R482, a fourth and a fifth pass (below) added R483 to R530, and the stale "not encoded" notes
+are encoded in R449 to R482, a fourth and a fifth pass (below) added R483 to R535, and the stale "not encoded" notes
 were corrected. What follows is what the passes left out, and why.
 
 ## Obsolete or transitional
@@ -277,6 +277,17 @@ of a long list (12(1), 18(1), 20(1), 53(1), 53(2)) counts only if it is saved or
 - Regulations 9200 to 9204: the amortization date, the transition amount, the obligations whose gain or loss is
   recognized at once, the weighted average amortization date and the reorganization rules for spreading a financial
   institution's residual portion under 142.4(4) (`ResidualAmortization`, R530).
+- Regulations 6209 and 9000 to 9004: the prescribed persons, shares and debts that the 142.2(1) definitions and the
+  248(1) "lending asset" definition leave out (`PrescribedMarkToMarket`, R531).
+- Regulations 9103 and 9104: exchange rights, amended terms, the first year under 142.3(1) and the foreign exchange
+  adjustment on a financial institution's specified debt obligations (`DebtAccrualAdjustments`, R532).
+- Regulations 8000 to 8006: a bank's prescribed reserve amount for designated-country exposures, which
+  `LendingReserves` had taken as an input (`DesignatedCountryReserve`, R533).
+- Regulations 1800 to 1802: the prescribed manner of valuing inventory (all at fair market value) and the
+  unit-price method for a breeder's livestock (`PrescribedInventory`, R534).
+- 95(2)(g.04), (g.1), (g.2), (j), (w) and (x): the creditor affiliate's side of an upstream loan's currency gain or loss,
+  debt forgiveness in FAPI, foreign spin-off elections, where an active business is carried on, and losses
+  (`AffiliateComputation`, R535).
 
 The rest of what it listed is employee and personal plans (12(1)(n) to (n.3), 18(1)(h) to (k), (o.1) to (o.3), 20(1)(r),
 (s), (w) to (y), (oo), (pp), (rr), 56(1)), cross-references to modules that encode the rule under its own section

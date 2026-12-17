@@ -23,7 +23,7 @@ to) its Canadian business inventory is treated as disposing of (or acquiring) it
 (swaps, forwards, futures, options and the like) are not inventory.
 
 Each item's cost, value, replacement cost or expected receivable, and kind are given; items are valued one by one. The
-prescribed manner (Regulation 1801) is not encoded.
+prescribed manner (Regulations 1801 and 1802) is `PrescribedInventory`.
 -/
 
 namespace Canteen.ITA.Inventory

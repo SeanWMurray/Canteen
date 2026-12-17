@@ -545,8 +545,13 @@ flowchart BT
   v536["Insurance swaps"]:::prov
   v537["Foreign oil and gas production taxes"]:::prov
   v538["Spreading a financial institution's residual gain or loss"]:::prov
-  v539["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v540["50(2) bad personal-use debts"]:::prov
+  v539["Prescribed persons and property of the financial institution rules"]:::prov
+  v540["Adjusting a financial institution's accrued return on debt"]:::prov
+  v541["A bank's prescribed reserve for designated-country exposures"]:::prov
+  v542["The prescribed manner of valuing inventory and livestock"]:::prov
+  v543["Computing a foreign affiliate's income"]:::prov
+  v544["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v545["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -738,13 +743,19 @@ flowchart BT
   v181 --> v537
   v385 --> v538
   v248 --> v538
-  v19 --> v539
-  v20 --> v539
-  v32 --> v539
-  v80 --> v539
-  v71 --> v539
-  v81 --> v539
-  v73 --> v539
-  v35 --> v539
+  v385 --> v539
+  v250 --> v539
+  v249 --> v540
+  v313 --> v541
+  v155 --> v542
+  v235 --> v543
+  v19 --> v544
+  v20 --> v544
+  v32 --> v544
+  v80 --> v544
+  v71 --> v544
+  v81 --> v544
+  v73 --> v544
+  v35 --> v544
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

@@ -31,9 +31,9 @@ institution, it is a specified debt obligation.
 non-arm's length person is deemed acquired in its ordinary course if that person carried on the business and made or
 acquired it in the ordinary course of it.
 
-The prescribed reserve amount (Regulation 8000), impairment, GAAP amounts, reasonable reserves, sectoral portions
-(excluded from the amounts given), and uncollectibility are given. Rates are in basis points; percentages in whole
-percent; results are rounded down.
+The prescribed reserve amount (Regulation 8000, computed in `DesignatedCountryReserve`), impairment, GAAP amounts,
+reasonable reserves, sectoral portions (excluded from the amounts given), and uncollectibility are given. Rates are
+in basis points; percentages in whole percent; results are rounded down.
 -/
 
 namespace Canteen.ITA.LendingReserves

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 571 statements:** 552 proven, 16 encoded, 3 not formalized.
+**Status of the 576 statements:** 557 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -571,16 +571,21 @@ graph TD
   n558["R528 · Insurance swaps and specified Canadian risks"]:::proven
   n559["R529 · Foreign oil and gas production taxes"]:::proven
   n560["R530 · Spreading a financial institution's residual gain or loss"]:::proven
-  n561["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n562["R87 · The student loan interest credit"]:::proven
-  n563["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n564["R35 · An individual's year, to taxable income and tax"]:::proven
-  n565["R48 · The minimum tax"]:::proven
-  n566["R11 · The principal residence exemption"]:::proven
-  n567["R2 · Cost of the substituted property"]:::proven
-  n568["N1 · Inputs decided by other provisions"]:::notFormalized
-  n569["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n570["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n561["R531 · Prescribed persons and property of the financial institution rules"]:::proven
+  n562["R532 · Adjusting a financial institution's accrued return on debt"]:::proven
+  n563["R533 · A bank's prescribed reserve for designated-country exposures"]:::proven
+  n564["R534 · The prescribed manner of valuing inventory and livestock"]:::proven
+  n565["R535 · Computing a foreign affiliate's income: upstream loans, forgiveness, spin-offs, location and losses"]:::proven
+  n566["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n567["R87 · The student loan interest credit"]:::proven
+  n568["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n569["R35 · An individual's year, to taxable income and tax"]:::proven
+  n570["R48 · The minimum tax"]:::proven
+  n571["R11 · The principal residence exemption"]:::proven
+  n572["R2 · Cost of the substituted property"]:::proven
+  n573["N1 · Inputs decided by other provisions"]:::notFormalized
+  n574["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n575["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1601,59 +1606,66 @@ graph TD
   n203 --> n559
   n270 --> n560
   n407 --> n560
-  n44 --> n561
-  n45 --> n561
-  n57 --> n561
-  n60 --> n561
-  n77 --> n561
-  n78 --> n561
-  n80 --> n561
-  n101 --> n561
-  n102 --> n561
-  n103 --> n561
-  n44 --> n564
-  n45 --> n564
-  n53 --> n564
-  n55 --> n564
-  n56 --> n564
-  n58 --> n564
-  n73 --> n564
-  n74 --> n564
-  n75 --> n564
-  n76 --> n564
-  n81 --> n564
-  n82 --> n564
-  n83 --> n564
-  n84 --> n564
-  n85 --> n564
-  n87 --> n564
-  n88 --> n564
-  n89 --> n564
-  n90 --> n564
-  n91 --> n564
-  n92 --> n564
-  n93 --> n564
-  n94 --> n564
-  n97 --> n564
-  n100 --> n564
-  n562 --> n564
-  n563 --> n564
-  n564 --> n565
+  n272 --> n561
+  n407 --> n561
+  n271 --> n562
+  n335 --> n563
+  n177 --> n564
+  n257 --> n565
+  n202 --> n565
   n44 --> n566
-  n50 --> n566
-  n11 --> n567
-  n1 --> n568
-  n5 --> n568
-  n6 --> n568
-  n8 --> n568
-  n37 --> n568
-  n567 --> n568
-  n38 --> n568
-  n30 --> n569
-  n32 --> n570
-  n34 --> n570
-  n39 --> n570
-  n42 --> n570
+  n45 --> n566
+  n57 --> n566
+  n60 --> n566
+  n77 --> n566
+  n78 --> n566
+  n80 --> n566
+  n101 --> n566
+  n102 --> n566
+  n103 --> n566
+  n44 --> n569
+  n45 --> n569
+  n53 --> n569
+  n55 --> n569
+  n56 --> n569
+  n58 --> n569
+  n73 --> n569
+  n74 --> n569
+  n75 --> n569
+  n76 --> n569
+  n81 --> n569
+  n82 --> n569
+  n83 --> n569
+  n84 --> n569
+  n85 --> n569
+  n87 --> n569
+  n88 --> n569
+  n89 --> n569
+  n90 --> n569
+  n91 --> n569
+  n92 --> n569
+  n93 --> n569
+  n94 --> n569
+  n97 --> n569
+  n100 --> n569
+  n567 --> n569
+  n568 --> n569
+  n569 --> n570
+  n44 --> n571
+  n50 --> n571
+  n11 --> n572
+  n1 --> n573
+  n5 --> n573
+  n6 --> n573
+  n8 --> n573
+  n37 --> n573
+  n572 --> n573
+  n38 --> n573
+  n30 --> n574
+  n32 --> n575
+  n34 --> n575
+  n39 --> n575
+  n42 --> n575
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2231,16 +2243,21 @@ graph TD
   n558["R528"]:::proven
   n559["R529"]:::proven
   n560["R530"]:::proven
-  n561["R70"]:::proven
-  n562["R87"]:::proven
-  n563["R94"]:::proven
-  n564["R35"]:::proven
-  n565["R48"]:::proven
-  n566["R11"]:::proven
-  n567["R2"]:::proven
-  n568["N1"]:::notFormalized
-  n569["N2"]:::notFormalized
-  n570["N4"]:::notFormalized
+  n561["R531"]:::proven
+  n562["R532"]:::proven
+  n563["R533"]:::proven
+  n564["R534"]:::proven
+  n565["R535"]:::proven
+  n566["R70"]:::proven
+  n567["R87"]:::proven
+  n568["R94"]:::proven
+  n569["R35"]:::proven
+  n570["R48"]:::proven
+  n571["R11"]:::proven
+  n572["R2"]:::proven
+  n573["N1"]:::notFormalized
+  n574["N2"]:::notFormalized
+  n575["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3348,68 +3365,75 @@ graph TD
   n203 -.-> n559
   n407 --> n560
   n270 --> n560
-  n44 --> n561
-  n57 --> n561
-  n45 --> n561
-  n101 --> n561
-  n102 --> n561
-  n103 --> n561
-  n78 --> n561
-  n77 --> n561
-  n80 --> n561
-  n60 -.-> n561
-  n93 --> n564
-  n55 --> n564
-  n94 --> n564
-  n81 --> n564
-  n91 --> n564
-  n84 --> n564
-  n58 --> n564
-  n87 --> n564
-  n97 --> n564
-  n563 --> n564
-  n44 --> n564
-  n73 --> n564
-  n56 --> n564
-  n100 --> n564
-  n92 --> n564
-  n85 --> n564
-  n53 --> n564
-  n45 --> n564
-  n89 --> n564
-  n90 --> n564
-  n562 --> n564
-  n82 --> n564
-  n74 --> n564
-  n83 --> n564
-  n76 --> n564
-  n75 --> n564
-  n88 -.-> n564
-  n55 --> n565
-  n564 --> n565
-  n81 --> n565
-  n91 --> n565
-  n84 --> n565
-  n58 --> n565
-  n87 --> n565
-  n73 --> n565
-  n45 --> n565
-  n100 --> n565
-  n44 -.-> n566
-  n50 -.-> n566
-  n11 -.-> n567
-  n1 -.-> n568
-  n5 -.-> n568
-  n6 -.-> n568
-  n8 -.-> n568
-  n37 -.-> n568
-  n567 -.-> n568
-  n38 -.-> n568
-  n30 -.-> n569
-  n32 -.-> n570
-  n34 -.-> n570
-  n39 -.-> n570
-  n42 -.-> n570
+  n407 --> n561
+  n272 --> n561
+  n271 --> n562
+  n335 -.-> n563
+  n177 --> n564
+  n257 --> n565
+  n202 -.-> n565
+  n44 --> n566
+  n57 --> n566
+  n45 --> n566
+  n101 --> n566
+  n102 --> n566
+  n103 --> n566
+  n78 --> n566
+  n77 --> n566
+  n80 --> n566
+  n60 -.-> n566
+  n93 --> n569
+  n55 --> n569
+  n94 --> n569
+  n81 --> n569
+  n91 --> n569
+  n84 --> n569
+  n58 --> n569
+  n87 --> n569
+  n97 --> n569
+  n568 --> n569
+  n44 --> n569
+  n73 --> n569
+  n56 --> n569
+  n100 --> n569
+  n92 --> n569
+  n85 --> n569
+  n53 --> n569
+  n45 --> n569
+  n89 --> n569
+  n90 --> n569
+  n567 --> n569
+  n82 --> n569
+  n74 --> n569
+  n83 --> n569
+  n76 --> n569
+  n75 --> n569
+  n88 -.-> n569
+  n55 --> n570
+  n569 --> n570
+  n81 --> n570
+  n91 --> n570
+  n84 --> n570
+  n58 --> n570
+  n87 --> n570
+  n73 --> n570
+  n45 --> n570
+  n100 --> n570
+  n44 -.-> n571
+  n50 -.-> n571
+  n11 -.-> n572
+  n1 -.-> n573
+  n5 -.-> n573
+  n6 -.-> n573
+  n8 -.-> n573
+  n37 -.-> n573
+  n572 -.-> n573
+  n38 -.-> n573
+  n30 -.-> n574
+  n32 -.-> n575
+  n34 -.-> n575
+  n39 -.-> n575
+  n42 -.-> n575
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5603,7 +5627,7 @@ A financial institution's mark-to-market property is on income account and reval
 
 A financial institution amortizes the total return on its specified debt obligations (payments less cost) into income by the level-yield method, adjusting each year for redetermined earlier returns, and catching up anything missed; not for mark-to-market or indexed obligations or while impaired. Becoming a financial institution, or a non-resident's starting or stopping Canadian business use, is a disposition at fair market value. Proven: whatever the yield, the closing balance is cost plus return less payments, so the allocations are exactly the total return when the balance runs out; grouping into years loses nothing; an adjustment is never both included and deducted.
 
-**Lean:** [`Canteen.ITA.DebtAccrual.totalReturn`](../../Canteen/ITA/S142/DebtAccrual.lean#L30), [`Canteen.ITA.DebtAccrual.levelYield`](../../Canteen/ITA/S142/DebtAccrual.lean#L33), [`Canteen.ITA.DebtAccrual.finalBalance`](../../Canteen/ITA/S142/DebtAccrual.lean#L41), [`Canteen.ITA.DebtAccrual.byYear`](../../Canteen/ITA/S142/DebtAccrual.lean#L46), [`Canteen.ITA.DebtAccrual.accrualAdjustment`](../../Canteen/ITA/S142/DebtAccrual.lean#L51), [`Canteen.ITA.DebtAccrual.inclusion`](../../Canteen/ITA/S142/DebtAccrual.lean#L55), [`Canteen.ITA.DebtAccrual.deduction`](../../Canteen/ITA/S142/DebtAccrual.lean#L59), [`Canteen.ITA.DebtAccrual.catchUp`](../../Canteen/ITA/S142/DebtAccrual.lean#L62), [`Canteen.ITA.DebtAccrual.deemedDisposition`](../../Canteen/ITA/S142/DebtAccrual.lean#L65), [`Canteen.ITA.DebtAccrual.telescopes`](../../Canteen/ITA/S142/DebtAccrual.lean#L73), [`Canteen.ITA.DebtAccrual.allocates_total`](../../Canteen/ITA/S142/DebtAccrual.lean#L83), [`Canteen.ITA.DebtAccrual.byYear_sum`](../../Canteen/ITA/S142/DebtAccrual.lean#L89), [`Canteen.ITA.DebtAccrual.one_way`](../../Canteen/ITA/S142/DebtAccrual.lean#L97), [`Canteen.ITA.DebtAccrual.deemed_consistent`](../../Canteen/ITA/S142/DebtAccrual.lean#L106)
+**Lean:** [`Canteen.ITA.DebtAccrual.totalReturn`](../../Canteen/ITA/S142/DebtAccrual.lean#L32), [`Canteen.ITA.DebtAccrual.levelYield`](../../Canteen/ITA/S142/DebtAccrual.lean#L35), [`Canteen.ITA.DebtAccrual.finalBalance`](../../Canteen/ITA/S142/DebtAccrual.lean#L43), [`Canteen.ITA.DebtAccrual.byYear`](../../Canteen/ITA/S142/DebtAccrual.lean#L48), [`Canteen.ITA.DebtAccrual.accrualAdjustment`](../../Canteen/ITA/S142/DebtAccrual.lean#L53), [`Canteen.ITA.DebtAccrual.inclusion`](../../Canteen/ITA/S142/DebtAccrual.lean#L57), [`Canteen.ITA.DebtAccrual.deduction`](../../Canteen/ITA/S142/DebtAccrual.lean#L61), [`Canteen.ITA.DebtAccrual.catchUp`](../../Canteen/ITA/S142/DebtAccrual.lean#L64), [`Canteen.ITA.DebtAccrual.deemedDisposition`](../../Canteen/ITA/S142/DebtAccrual.lean#L67), [`Canteen.ITA.DebtAccrual.telescopes`](../../Canteen/ITA/S142/DebtAccrual.lean#L75), [`Canteen.ITA.DebtAccrual.allocates_total`](../../Canteen/ITA/S142/DebtAccrual.lean#L85), [`Canteen.ITA.DebtAccrual.byYear_sum`](../../Canteen/ITA/S142/DebtAccrual.lean#L91), [`Canteen.ITA.DebtAccrual.one_way`](../../Canteen/ITA/S142/DebtAccrual.lean#L99), [`Canteen.ITA.DebtAccrual.deemed_consistent`](../../Canteen/ITA/S142/DebtAccrual.lean#L108)
 
 ### R243. Financial institutions and mark-to-market property
 
@@ -5611,7 +5635,7 @@ A financial institution amortizes the total return on its specified debt obligat
 
 A bank, trust company, credit union, insurer, money lender or investment dealer is a financial institution, as is a corporation controlled by financial institutions (not on a debtor's default) and a trust or partnership more than half held by them, unless it is an investment, mortgage investment, mutual fund or deposit insurance corporation or mutual fund trust. Its shares, fair value specified debt obligations (all of them for a dealer) and fair value tracking property are marked to market, except shares of corporations in which it has a significant interest (relation, or 10% of votes and value, counting related holders) and other excluded property. Proven: status only grows as control chains are followed; excluded entities never qualify, listed ones always do; default control and default or prescribed shares do not count; votes alone are not a significant interest; a related debt or a significant-interest share is never marked to market.
 
-**Lean:** [`Canteen.ITA.FinancialInstitutions.Entity`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L65), [`Canteen.ITA.FinancialInstitutions.Entity.qualifies`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L91), [`Canteen.ITA.FinancialInstitutions.status`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L100), [`Canteen.ITA.FinancialInstitutions.financialInstitution`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L107), [`Canteen.ITA.FinancialInstitutions.qualifies_mono`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L120), [`Canteen.ITA.FinancialInstitutions.status_mono`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L136), [`Canteen.ITA.FinancialInstitutions.excluded_never`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L147), [`Canteen.ITA.FinancialInstitutions.listed_is`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L155), [`Canteen.ITA.FinancialInstitutions.default_control`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L161), [`Canteen.ITA.FinancialInstitutions.significantInterest`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L186), [`Canteen.ITA.FinancialInstitutions.deemedShares`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L191), [`Canteen.ITA.FinancialInstitutions.disregarded`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L195), [`Canteen.ITA.FinancialInstitutions.needs_value`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L200), [`Canteen.ITA.FinancialInstitutions.fairValueProperty`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L208), [`Canteen.ITA.FinancialInstitutions.Instrument.specified`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L225), [`Canteen.ITA.FinancialInstitutions.Property.excluded`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L254), [`Canteen.ITA.FinancialInstitutions.Property.markToMarket`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L259), [`Canteen.ITA.FinancialInstitutions.significant_share`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L268), [`Canteen.ITA.FinancialInstitutions.debt_needs_fair_value`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L274), [`Canteen.ITA.FinancialInstitutions.dealer_debt`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L280), [`Canteen.ITA.FinancialInstitutions.related_debt`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L285)
+**Lean:** [`Canteen.ITA.FinancialInstitutions.Entity`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L67), [`Canteen.ITA.FinancialInstitutions.Entity.qualifies`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L93), [`Canteen.ITA.FinancialInstitutions.status`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L102), [`Canteen.ITA.FinancialInstitutions.financialInstitution`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L109), [`Canteen.ITA.FinancialInstitutions.qualifies_mono`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L122), [`Canteen.ITA.FinancialInstitutions.status_mono`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L138), [`Canteen.ITA.FinancialInstitutions.excluded_never`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L149), [`Canteen.ITA.FinancialInstitutions.listed_is`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L157), [`Canteen.ITA.FinancialInstitutions.default_control`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L163), [`Canteen.ITA.FinancialInstitutions.significantInterest`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L188), [`Canteen.ITA.FinancialInstitutions.deemedShares`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L193), [`Canteen.ITA.FinancialInstitutions.disregarded`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L197), [`Canteen.ITA.FinancialInstitutions.needs_value`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L202), [`Canteen.ITA.FinancialInstitutions.fairValueProperty`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L210), [`Canteen.ITA.FinancialInstitutions.Instrument.specified`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L227), [`Canteen.ITA.FinancialInstitutions.Property.excluded`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L256), [`Canteen.ITA.FinancialInstitutions.Property.markToMarket`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L261), [`Canteen.ITA.FinancialInstitutions.significant_share`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L270), [`Canteen.ITA.FinancialInstitutions.debt_needs_fair_value`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L276), [`Canteen.ITA.FinancialInstitutions.dealer_debt`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L282), [`Canteen.ITA.FinancialInstitutions.related_debt`](../../Canteen/ITA/S142/FinancialInstitutions.lean#L287)
 
 ### R244. An employer's registered pension plan contributions
 
@@ -7916,6 +7940,46 @@ A resident carrying on an oil and gas extraction business in a country with a ge
 A financial institution spreads the residual portion of its gain or loss on a specified debt obligation from the disposition to the amortization date (the financial statements' period, the next rate reset of a floating-rate note, or the final payment), at most 20 years, or to the weighted average date of a block of 50 or more; recognizes it at once if the obligation is prescribed (amortizing within two years unless it elected out under GAAP, de minimis by election, or extinguished or settleable at any time); and on a winding-up, partnership continuation or insurance transfer the predecessor's year is taken to end at the transfer. Proven: the allocations add up to the residual portion, the split between predecessor and successor loses nothing, and a debtor's settlement right always makes the obligation prescribed.
 
 **Lean:** [`Canteen.ITA.ResidualAmortization.Obligation`](../../Canteen/ITA/S142/ResidualAmortization.lean#L62), [`Canteen.ITA.ResidualAmortization.later`](../../Canteen/ITA/S142/ResidualAmortization.lean#L81), [`Canteen.ITA.ResidualAmortization.earlier`](../../Canteen/ITA/S142/ResidualAmortization.lean#L84), [`Canteen.ITA.ResidualAmortization.Obligation.floating`](../../Canteen/ITA/S142/ResidualAmortization.lean#L87), [`Canteen.ITA.ResidualAmortization.Obligation.amortizationDate`](../../Canteen/ITA/S142/ResidualAmortization.lean#L90), [`Canteen.ITA.ResidualAmortization.Legacy`](../../Canteen/ITA/S142/ResidualAmortization.lean#L104), [`Canteen.ITA.ResidualAmortization.Legacy.transition`](../../Canteen/ITA/S142/ResidualAmortization.lean#L119), [`Canteen.ITA.ResidualAmortization.Election`](../../Canteen/ITA/S142/ResidualAmortization.lean#L129), [`Canteen.ITA.ResidualAmortization.Election.onTime`](../../Canteen/ITA/S142/ResidualAmortization.lean#L142), [`Canteen.ITA.ResidualAmortization.Election.applies`](../../Canteen/ITA/S142/ResidualAmortization.lean#L145), [`Canteen.ITA.ResidualAmortization.Year`](../../Canteen/ITA/S142/ResidualAmortization.lean#L152), [`Canteen.ITA.ResidualAmortization.Disposition`](../../Canteen/ITA/S142/ResidualAmortization.lean#L165), [`Canteen.ITA.ResidualAmortization.Disposition.shortTerm`](../../Canteen/ITA/S142/ResidualAmortization.lean#L181), [`Canteen.ITA.ResidualAmortization.Year.optedOut`](../../Canteen/ITA/S142/ResidualAmortization.lean#L185), [`Canteen.ITA.ResidualAmortization.Year.threshold`](../../Canteen/ITA/S142/ResidualAmortization.lean#L192), [`Canteen.ITA.ResidualAmortization.Disposition.deMinimis`](../../Canteen/ITA/S142/ResidualAmortization.lean#L198), [`Canteen.ITA.ResidualAmortization.Disposition.settleable`](../../Canteen/ITA/S142/ResidualAmortization.lean#L206), [`Canteen.ITA.ResidualAmortization.Disposition.prescribed`](../../Canteen/ITA/S142/ResidualAmortization.lean#L210), [`Canteen.ITA.ResidualAmortization.Method`](../../Canteen/ITA/S142/ResidualAmortization.lean#L217), [`Canteen.ITA.ResidualAmortization.Method.allowed`](../../Canteen/ITA/S142/ResidualAmortization.lean#L227), [`Canteen.ITA.ResidualAmortization.Obligation.periodEnd`](../../Canteen/ITA/S142/ResidualAmortization.lean#L232), [`Canteen.ITA.ResidualAmortization.Obligation.periodDays`](../../Canteen/ITA/S142/ResidualAmortization.lean#L235), [`Canteen.ITA.ResidualAmortization.Batch`](../../Canteen/ITA/S142/ResidualAmortization.lean#L238), [`Canteen.ITA.ResidualAmortization.Group`](../../Canteen/ITA/S142/ResidualAmortization.lean#L246), [`Canteen.ITA.ResidualAmortization.Group.count`](../../Canteen/ITA/S142/ResidualAmortization.lean#L257), [`Canteen.ITA.ResidualAmortization.Group.qualifies`](../../Canteen/ITA/S142/ResidualAmortization.lean#L260), [`Canteen.ITA.ResidualAmortization.Group.weightedDays`](../../Canteen/ITA/S142/ResidualAmortization.lean#L263), [`Canteen.ITA.ResidualAmortization.periodDays`](../../Canteen/ITA/S142/ResidualAmortization.lean#L272), [`Canteen.ITA.ResidualAmortization.daysIn`](../../Canteen/ITA/S142/ResidualAmortization.lean#L278), [`Canteen.ITA.ResidualAmortization.spread`](../../Canteen/ITA/S142/ResidualAmortization.lean#L286), [`Canteen.ITA.ResidualAmortization.schedule`](../../Canteen/ITA/S142/ResidualAmortization.lean#L290), [`Canteen.ITA.ResidualAmortization.Succession`](../../Canteen/ITA/S142/ResidualAmortization.lean#L298), [`Canteen.ITA.ResidualAmortization.successionYearEnds`](../../Canteen/ITA/S142/ResidualAmortization.lean#L309), [`Canteen.ITA.ResidualAmortization.split`](../../Canteen/ITA/S142/ResidualAmortization.lean#L316), [`Canteen.ITA.ResidualAmortization.Cessation`](../../Canteen/ITA/S142/ResidualAmortization.lean#L322), [`Canteen.ITA.ResidualAmortization.Cessation.accelerates`](../../Canteen/ITA/S142/ResidualAmortization.lean#L333), [`Canteen.ITA.ResidualAmortization.explain`](../../Canteen/ITA/S142/ResidualAmortization.lean#L340), [`Canteen.ITA.ResidualAmortization.book_governs`](../../Canteen/ITA/S142/ResidualAmortization.lean#L350), [`Canteen.ITA.ResidualAmortization.settleable_prescribed`](../../Canteen/ITA/S142/ResidualAmortization.lean#L354), [`Canteen.ITA.ResidualAmortization.par_no_transition`](../../Canteen/ITA/S142/ResidualAmortization.lean#L358), [`Canteen.ITA.ResidualAmortization.spread_sum`](../../Canteen/ITA/S142/ResidualAmortization.lean#L362), [`Canteen.ITA.ResidualAmortization.split_total`](../../Canteen/ITA/S142/ResidualAmortization.lean#L369), [`Canteen.ITA.ResidualAmortization.reorganization_spreads`](../../Canteen/ITA/S142/ResidualAmortization.lean#L375)
+
+### R531. Prescribed persons and property of the financial institution rules
+
+**Status:** proven · **Citation:** ITR 6209; 9000; 9001(1), (2); 9002(1) to (5); 9002.1; 9003; 9004 · **Uses:** R243, R378
+
+The Business Development Bank, Farm Credit Canada, BDC Capital and a new related segregated fund trust of at most $5 million are not financial institutions. A financial institution does not mark to market shares of a qualified small business corporation (a CCPC eligible under 5100(1) with group assets of at most $50 million and 500 employees), a bank's designated-country debts, lending-asset and term preferred shares, a credit union's shares of a corporation that credit unions hold and control (looking through partnerships with half the value), or unlisted payment card shares; a financing lease reported as a loan, with CCA available, is not a specified debt obligation; and a bank's loan-substitute preferred share is a lending asset while mark-to-market property and inventory are not. Proven: a prescribed share is never marked to market, a financing lease is never a specified debt obligation, mark-to-market property is never a lending asset, and a group of more than 500 employees never qualifies.
+
+**Lean:** [`Canteen.ITA.PrescribedMarkToMarket.Person`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L59), [`Canteen.ITA.PrescribedMarkToMarket.Person.prescribed`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L70), [`Canteen.ITA.PrescribedMarkToMarket.Corporation`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L79), [`Canteen.ITA.PrescribedMarkToMarket.Corporation.qualified`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L91), [`Canteen.ITA.PrescribedMarkToMarket.SmallBusinessShare`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L95), [`Canteen.ITA.PrescribedMarkToMarket.SmallBusinessShare.prescribed`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L104), [`Canteen.ITA.PrescribedMarkToMarket.BankDebt`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L111), [`Canteen.ITA.PrescribedMarkToMarket.BankDebt.prescribed`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L119), [`Canteen.ITA.PrescribedMarkToMarket.Share`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L121), [`Canteen.ITA.PrescribedMarkToMarket.Share.termPreferred`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L132), [`Canteen.ITA.PrescribedMarkToMarket.Share.prescribed`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L135), [`Canteen.ITA.PrescribedMarkToMarket.Share.significantInterestPrescribed`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L138), [`Canteen.ITA.PrescribedMarkToMarket.Holder`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L143), [`Canteen.ITA.PrescribedMarkToMarket.Member`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L153), [`Canteen.ITA.PrescribedMarkToMarket.Partnership`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L160), [`Canteen.ITA.PrescribedMarkToMarket.Shareholding`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L167), [`Canteen.ITA.PrescribedMarkToMarket.Partnership.lookedThrough`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L179), [`Canteen.ITA.PrescribedMarkToMarket.Partnership.allocated`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L182), [`Canteen.ITA.PrescribedMarkToMarket.Shareholding.effective`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L189), [`Canteen.ITA.PrescribedMarkToMarket.Shareholding.creditUnionVotes`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L195), [`Canteen.ITA.PrescribedMarkToMarket.Shareholding.creditUnionValue`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L198), [`Canteen.ITA.PrescribedMarkToMarket.Shareholding.otherVotes`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L201), [`Canteen.ITA.PrescribedMarkToMarket.Shareholding.prescribed`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L205), [`Canteen.ITA.PrescribedMarkToMarket.Issuer`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L213), [`Canteen.ITA.PrescribedMarkToMarket.paymentCard`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L217), [`Canteen.ITA.PrescribedMarkToMarket.financingLease`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L223), [`Canteen.ITA.PrescribedMarkToMarket.PreferredShare`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L227), [`Canteen.ITA.PrescribedMarkToMarket.PreferredShare.prescribed`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L241), [`Canteen.ITA.PrescribedMarkToMarket.excludedFromLending`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L244), [`Canteen.ITA.PrescribedMarkToMarket.lendingAsset`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L247), [`Canteen.ITA.PrescribedMarkToMarket.classify`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L255), [`Canteen.ITA.PrescribedMarkToMarket.classifyDebt`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L260), [`Canteen.ITA.PrescribedMarkToMarket.explain`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L265), [`Canteen.ITA.PrescribedMarkToMarket.big_group`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L275), [`Canteen.ITA.PrescribedMarkToMarket.lease_not_specified`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L279), [`Canteen.ITA.PrescribedMarkToMarket.prescribed_not_marked`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L284), [`Canteen.ITA.PrescribedMarkToMarket.marked_not_lending`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L289), [`Canteen.ITA.PrescribedMarkToMarket.significant_prescribed`](../../Canteen/ITA/S142/PrescribedMarkToMarket.lean#L294)
+
+### R532. Adjusting a financial institution's accrued return on debt
+
+**Status:** proven · **Citation:** ITR 9103(1), (3) to (5); 9104(1) to (3) · **Uses:** R242
+
+In accruing a financial institution's return on a specified debt obligation, a right to exchange it for shares is disregarded, the cost reduced by the right's part if 5% or more; amended payment terms are reflected by redetermining the level-yield return from the amendment on the balance then; in the first year under 142.3(1) what was already included is not included again and otherwise untaxed earlier interest is included over its cost; and a foreign-currency obligation's tax basis at the year-end rate less its Canadian-dollar basis is included if positive and deducted if negative. Proven: the inclusion less the deduction is the accrued return plus both adjustments, a right under 5% leaves the cost alone, the first-year exclusion never increases a return, and an unchanged value gives no exchange adjustment.
+
+**Lean:** [`Canteen.ITA.DebtAccrualAdjustments.significantRight`](../../Canteen/ITA/S142/DebtAccrualAdjustments.lean#L38), [`Canteen.ITA.DebtAccrualAdjustments.adjustedCost`](../../Canteen/ITA/S142/DebtAccrualAdjustments.lean#L41), [`Canteen.ITA.DebtAccrualAdjustments.amended`](../../Canteen/ITA/S142/DebtAccrualAdjustments.lean#L47), [`Canteen.ITA.DebtAccrualAdjustments.excludePrior`](../../Canteen/ITA/S142/DebtAccrualAdjustments.lean#L57), [`Canteen.ITA.DebtAccrualAdjustments.preInitialInterest`](../../Canteen/ITA/S142/DebtAccrualAdjustments.lean#L65), [`Canteen.ITA.DebtAccrualAdjustments.prepaid`](../../Canteen/ITA/S142/DebtAccrualAdjustments.lean#L70), [`Canteen.ITA.DebtAccrualAdjustments.Holding`](../../Canteen/ITA/S142/DebtAccrualAdjustments.lean#L75), [`Canteen.ITA.DebtAccrualAdjustments.Holding.adjustment`](../../Canteen/ITA/S142/DebtAccrualAdjustments.lean#L86), [`Canteen.ITA.DebtAccrualAdjustments.included`](../../Canteen/ITA/S142/DebtAccrualAdjustments.lean#L91), [`Canteen.ITA.DebtAccrualAdjustments.deducted`](../../Canteen/ITA/S142/DebtAccrualAdjustments.lean#L96), [`Canteen.ITA.DebtAccrualAdjustments.explain`](../../Canteen/ITA/S142/DebtAccrualAdjustments.lean#L99), [`Canteen.ITA.DebtAccrualAdjustments.net`](../../Canteen/ITA/S142/DebtAccrualAdjustments.lean#L105), [`Canteen.ITA.DebtAccrualAdjustments.small_right`](../../Canteen/ITA/S142/DebtAccrualAdjustments.lean#L109), [`Canteen.ITA.DebtAccrualAdjustments.excludePrior_le`](../../Canteen/ITA/S142/DebtAccrualAdjustments.lean#L114), [`Canteen.ITA.DebtAccrualAdjustments.no_change`](../../Canteen/ITA/S142/DebtAccrualAdjustments.lean#L122)
+
+### R533. A bank's prescribed reserve for designated-country exposures
+
+**Status:** proven · **Citation:** ITR 8000; 8002; 8003; 8005; 8006 · **Uses:** R306
+
+A bank's prescribed reserve amount for 20(1)(l)(ii)(C) is the lesser of its reported provisions for designated-country exposures and 45% of the amortized cost plus acquisition discounts of its reported exposure loans less those discounts, the year's specific reserves and net write-offs, plus the same formula for the 2019 Mexican collateralized bonds; a share's principal is its outstanding issue price, an exchanged loan keeps the former loan's principal, pre-1988 arm's length loans are out by election, and a related holder's replacement loan bought below 55 cents is the bank's. Proven: without the Mexican bonds it never exceeds the reported provisions, only banks have one, a par loan contributes 45% of its cost, and an elected-out loan never counts.
+
+**Lean:** [`Canteen.ITA.DesignatedCountryReserve.Form`](../../Canteen/ITA/S20/DesignatedCountryReserve.lean#L45), [`Canteen.ITA.DesignatedCountryReserve.Loan`](../../Canteen/ITA/S20/DesignatedCountryReserve.lean#L51), [`Canteen.ITA.DesignatedCountryReserve.Loan.principalOnAcquisition`](../../Canteen/ITA/S20/DesignatedCountryReserve.lean#L81), [`Canteen.ITA.DesignatedCountryReserve.Loan.cost`](../../Canteen/ITA/S20/DesignatedCountryReserve.lean#L90), [`Canteen.ITA.DesignatedCountryReserve.Loan.discount`](../../Canteen/ITA/S20/DesignatedCountryReserve.lean#L96), [`Canteen.ITA.DesignatedCountryReserve.Loan.charged`](../../Canteen/ITA/S20/DesignatedCountryReserve.lean#L99), [`Canteen.ITA.DesignatedCountryReserve.Loan.exposure`](../../Canteen/ITA/S20/DesignatedCountryReserve.lean#L102), [`Canteen.ITA.DesignatedCountryReserve.formula`](../../Canteen/ITA/S20/DesignatedCountryReserve.lean#L107), [`Canteen.ITA.DesignatedCountryReserve.RelatedLoan`](../../Canteen/ITA/S20/DesignatedCountryReserve.lean#L116), [`Canteen.ITA.DesignatedCountryReserve.RelatedLoan.deepDiscount`](../../Canteen/ITA/S20/DesignatedCountryReserve.lean#L126), [`Canteen.ITA.DesignatedCountryReserve.RelatedLoan.deemed`](../../Canteen/ITA/S20/DesignatedCountryReserve.lean#L130), [`Canteen.ITA.DesignatedCountryReserve.RelatedLoan.asBanks`](../../Canteen/ITA/S20/DesignatedCountryReserve.lean#L133), [`Canteen.ITA.DesignatedCountryReserve.Bank`](../../Canteen/ITA/S20/DesignatedCountryReserve.lean#L139), [`Canteen.ITA.DesignatedCountryReserve.Bank.allLoans`](../../Canteen/ITA/S20/DesignatedCountryReserve.lean#L152), [`Canteen.ITA.DesignatedCountryReserve.Bank.exposureAmount`](../../Canteen/ITA/S20/DesignatedCountryReserve.lean#L155), [`Canteen.ITA.DesignatedCountryReserve.Bank.specifiedAmount`](../../Canteen/ITA/S20/DesignatedCountryReserve.lean#L158), [`Canteen.ITA.DesignatedCountryReserve.Bank.prescribedReserve`](../../Canteen/ITA/S20/DesignatedCountryReserve.lean#L161), [`Canteen.ITA.DesignatedCountryReserve.Bank.forLendingReserves`](../../Canteen/ITA/S20/DesignatedCountryReserve.lean#L165), [`Canteen.ITA.DesignatedCountryReserve.explain`](../../Canteen/ITA/S20/DesignatedCountryReserve.lean#L169), [`Canteen.ITA.DesignatedCountryReserve.capped`](../../Canteen/ITA/S20/DesignatedCountryReserve.lean#L175), [`Canteen.ITA.DesignatedCountryReserve.banks_only`](../../Canteen/ITA/S20/DesignatedCountryReserve.lean#L180), [`Canteen.ITA.DesignatedCountryReserve.par_loan`](../../Canteen/ITA/S20/DesignatedCountryReserve.lean#L184), [`Canteen.ITA.DesignatedCountryReserve.elected_out`](../../Canteen/ITA/S20/DesignatedCountryReserve.lean#L190)
+
+### R534. The prescribed manner of valuing inventory and livestock
+
+**Status:** proven · **Citation:** ITR 1800; 1801; 1802(1) to (5) · **Uses:** R148
+
+A business may value all its inventory at fair market value instead of the lower of cost and value; a breeder may elect to value each class of its animals (not registered animals, feedlot purchases or a drover's stock) at a unit price, the previous year's value per head of the class or a price the Minister sets, or at market value if lower, until it revokes the election, after which electing again needs the Minister. Proven: fair market value is never below the lower of cost and value, the market option never raises a class's value, and registered animals are never on the unit-price method.
+
+**Lean:** [`Canteen.ITA.PrescribedInventory.recordsSufficient`](../../Canteen/ITA/S10/PrescribedInventory.lean#L39), [`Canteen.ITA.PrescribedInventory.atMarket`](../../Canteen/ITA/S10/PrescribedInventory.lean#L45), [`Canteen.ITA.PrescribedInventory.marketClosing`](../../Canteen/ITA/S10/PrescribedInventory.lean#L48), [`Canteen.ITA.PrescribedInventory.Excluded`](../../Canteen/ITA/S10/PrescribedInventory.lean#L53), [`Canteen.ITA.PrescribedInventory.AnimalClass`](../../Canteen/ITA/S10/PrescribedInventory.lean#L64), [`Canteen.ITA.PrescribedInventory.AnimalClass.unitPrice`](../../Canteen/ITA/S10/PrescribedInventory.lean#L80), [`Canteen.ITA.PrescribedInventory.AnimalClass.value`](../../Canteen/ITA/S10/PrescribedInventory.lean#L84), [`Canteen.ITA.PrescribedInventory.Election`](../../Canteen/ITA/S10/PrescribedInventory.lean#L89), [`Canteen.ITA.PrescribedInventory.Election.applies`](../../Canteen/ITA/S10/PrescribedInventory.lean#L95), [`Canteen.ITA.PrescribedInventory.mayElectAgain`](../../Canteen/ITA/S10/PrescribedInventory.lean#L102), [`Canteen.ITA.PrescribedInventory.Fallback`](../../Canteen/ITA/S10/PrescribedInventory.lean#L105), [`Canteen.ITA.PrescribedInventory.AnimalClass.closing`](../../Canteen/ITA/S10/PrescribedInventory.lean#L111), [`Canteen.ITA.PrescribedInventory.explain`](../../Canteen/ITA/S10/PrescribedInventory.lean#L123), [`Canteen.ITA.PrescribedInventory.market_ge`](../../Canteen/ITA/S10/PrescribedInventory.lean#L129), [`Canteen.ITA.PrescribedInventory.market_option_le`](../../Canteen/ITA/S10/PrescribedInventory.lean#L142), [`Canteen.ITA.PrescribedInventory.registered_out`](../../Canteen/ITA/S10/PrescribedInventory.lean#L150)
+
+### R535. Computing a foreign affiliate's income: upstream loans, forgiveness, spin-offs, location and losses
+
+**Status:** proven · **Citation:** ITA 95(2)(g.04), (g.1), (g.2), (j), (w), (x) · **Uses:** R228, R173
+
+A creditor affiliate's currency gain or loss on an upstream loan's repayment is reduced by the borrowing party's 39(2.1) reduction divided by the qualifying entities' participating percentage (and, for a creditor partnership, the affiliate members' share), so the two sides cancel; in FAPI a forgiven commercial debt reduces nothing and is included in full; a foreign spin-off election is filed by the Canadian shareholder, or jointly by all of them; an active business is carried on in a foreign country only through a permanent establishment there and in Canada only as taxed here; and losses follow the income rules. Proven: the reduction never exceeds the creditor's gain or loss, a wholly-owned creditor's mirror amount is eliminated, a non-commercial debt adds nothing, and an amount is never both income and a loss.
+
+**Lean:** [`Canteen.ITA.AffiliateComputation.Creditor`](../../Canteen/ITA/S95/AffiliateComputation.lean#L43), [`Canteen.ITA.AffiliateComputation.reduction`](../../Canteen/ITA/S95/AffiliateComputation.lean#L52), [`Canteen.ITA.AffiliateComputation.adjusted`](../../Canteen/ITA/S95/AffiliateComputation.lean#L58), [`Canteen.ITA.AffiliateComputation.creditorSide`](../../Canteen/ITA/S95/AffiliateComputation.lean#L61), [`Canteen.ITA.AffiliateComputation.commercial`](../../Canteen/ITA/S95/AffiliateComputation.lean#L67), [`Canteen.ITA.AffiliateComputation.forgivenessAmount`](../../Canteen/ITA/S95/AffiliateComputation.lean#L71), [`Canteen.ITA.AffiliateComputation.fapiA1`](../../Canteen/ITA/S95/AffiliateComputation.lean#L76), [`Canteen.ITA.AffiliateComputation.electionFiled`](../../Canteen/ITA/S95/AffiliateComputation.lean#L82), [`Canteen.ITA.AffiliateComputation.Country`](../../Canteen/ITA/S95/AffiliateComputation.lean#L93), [`Canteen.ITA.AffiliateComputation.Country.share`](../../Canteen/ITA/S95/AffiliateComputation.lean#L103), [`Canteen.ITA.AffiliateComputation.Country.carriesOn`](../../Canteen/ITA/S95/AffiliateComputation.lean#L106), [`Canteen.ITA.AffiliateComputation.carriedOn`](../../Canteen/ITA/S95/AffiliateComputation.lean#L109), [`Canteen.ITA.AffiliateComputation.loss`](../../Canteen/ITA/S95/AffiliateComputation.lean#L114), [`Canteen.ITA.AffiliateComputation.income`](../../Canteen/ITA/S95/AffiliateComputation.lean#L117), [`Canteen.ITA.AffiliateComputation.explain`](../../Canteen/ITA/S95/AffiliateComputation.lean#L120), [`Canteen.ITA.AffiliateComputation.reduction_le`](../../Canteen/ITA/S95/AffiliateComputation.lean#L126), [`Canteen.ITA.AffiliateComputation.wholly_owned`](../../Canteen/ITA/S95/AffiliateComputation.lean#L130), [`Canteen.ITA.AffiliateComputation.not_commercial`](../../Canteen/ITA/S95/AffiliateComputation.lean#L134), [`Canteen.ITA.AffiliateComputation.income_or_loss`](../../Canteen/ITA/S95/AffiliateComputation.lean#L138)
 
 ### R70. A corporation's year, to taxable income and tax
 
