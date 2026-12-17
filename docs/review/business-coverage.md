@@ -6,7 +6,7 @@ files and module headers, with ranges expanded, and compared them against the Ac
 read. A second pass read every module header's list of what it leaves out, because a subsection can be cited while some
 of its paragraphs are not encoded. A third pass looked for sections with no subsections that no module header sets out,
 since a passing mention ("section 68 does not apply") had hidden them from the first. The gaps the three passes found
-are encoded in R449 to R482, a fourth, a fifth and a sixth pass (below) added R483 to R541 and R543 to R581, and the stale "not encoded" notes
+are encoded in R449 to R482, a fourth, a fifth and a sixth pass (below) added R483 to R541 and R543 to R586, and the stale "not encoded" notes
 were corrected. What follows is what the passes left out, and why.
 
 ## Obsolete or transitional
@@ -441,6 +441,20 @@ are taxable rather than exempt (2.02), Part I computations take every deduction 
 acquisition date carried over (5.1) (`AffiliateEarningsRules`, R580). The designation by which a Canadian corporation treats part of an exempt surplus
 dividend as paid out of taxable surplus (5900(2), 5901(3)), the taxable surplus rule for individuals' dividends
 (5900(3)), and the Minister's acceptance of late 5901(2.1) elections (5901(2.2)) are in `TaxableDesignation` (R581).
+Salary deferral arrangements, which take deferred pay outside the 180-day rule of 78(4), are now classified under
+248(1), with the three-year bonus exclusion and the prescribed leave, NHL official and deferred share unit plans of
+Regulation 6801, and the employee's annual inclusion under 6(11) to (14) (`SalaryDeferral`, R582).
+A non-resident that makes anything in Canada, solicits orders through an agent or servant here, or sells Canadian
+resource, timber or inventory real property is deemed to carry on business in Canada (section 253), with Canada
+extended to the licensed offshore (section 255) (`DeemedBusiness`, R583).
+The general rule that an otherwise deductible outlay is deductible only to the extent it is reasonable in the
+circumstances (section 67), with the reasonable amount a judgment call for family salaries and related-party fees, is
+in `ReasonableOutlays` (R584).
+The returns for Parts I.3, IV.1 and VI (due with the Part I return, and filed under Parts I.3 and VI even when the
+Part I surtax shelters the tax), who signs for a corporation (section 236), and the officers, directors and agents who
+are parties to its offences (section 242) are in `CorporateReturns` (R585).
+An insurer's purchase of its own shares on a mutualization gives its shareholders proceeds of disposition rather than
+a section 84 dividend or a section 15 benefit (section 139, `Mutualization`, R586).
 The other Regulations no module cites are withholding and information-return rules,
 elections' forms, registered plans, pensions, spent resource allowances (1201 to 1212) and prescribed lists.
 

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 621 statements:** 602 proven, 16 encoded, 3 not formalized.
+**Status of the 626 statements:** 607 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -621,16 +621,21 @@ graph TD
   n608["R579 · Foreign consolidated returns and group loss relief in surplus: Regulation 5907(1.1), (1.2)"]:::proven
   n609["R580 · Designated-person dispositions, maximum deductions and foreign rollovers in a foreign affiliate's surplus: Regulation 5907(2.02), (2.03), (5.1)"]:::proven
   n610["R581 · Designating exempt surplus dividends as taxable, individuals' dividends and late surplus elections: Regulations 5900(2), (3), 5901(2.2), (3)"]:::proven
-  n611["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n612["R87 · The student loan interest credit"]:::proven
-  n613["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n614["R35 · An individual's year, to taxable income and tax"]:::proven
-  n615["R48 · The minimum tax"]:::proven
-  n616["R11 · The principal residence exemption"]:::proven
-  n617["R2 · Cost of the substituted property"]:::proven
-  n618["N1 · Inputs decided by other provisions"]:::notFormalized
-  n619["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n620["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n611["R582 · Salary deferral arrangements: 248(1) definitions, 6(11) to (14) and Regulation 6801"]:::proven
+  n612["R583 · Extended meaning of carrying on business in Canada, and the offshore: sections 253 and 255"]:::proven
+  n613["R584 · The general limitation to reasonable outlays: section 67"]:::proven
+  n614["R585 · Corporate returns under Parts I.3, IV.1 and VI, signing, and officers' liability for offences: sections 181.6 to 181.71, 187.5 to 187.61, 190.2 to 190.211, 191.6, 236 and 242"]:::proven
+  n615["R586 · Insurers buying their shares on mutualization: section 139"]:::proven
+  n616["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n617["R87 · The student loan interest credit"]:::proven
+  n618["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n619["R35 · An individual's year, to taxable income and tax"]:::proven
+  n620["R48 · The minimum tax"]:::proven
+  n621["R11 · The principal residence exemption"]:::proven
+  n622["R2 · Cost of the substituted property"]:::proven
+  n623["N1 · Inputs decided by other provisions"]:::notFormalized
+  n624["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n625["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1736,59 +1741,65 @@ graph TD
   n261 --> n608
   n603 --> n609
   n250 --> n610
-  n44 --> n611
-  n45 --> n611
-  n57 --> n611
-  n60 --> n611
-  n77 --> n611
-  n78 --> n611
-  n80 --> n611
-  n101 --> n611
-  n102 --> n611
-  n103 --> n611
-  n44 --> n614
-  n45 --> n614
-  n53 --> n614
-  n55 --> n614
-  n56 --> n614
-  n58 --> n614
-  n73 --> n614
-  n74 --> n614
-  n75 --> n614
-  n76 --> n614
-  n81 --> n614
-  n82 --> n614
-  n83 --> n614
-  n84 --> n614
-  n85 --> n614
-  n87 --> n614
-  n88 --> n614
-  n89 --> n614
-  n90 --> n614
-  n91 --> n614
-  n92 --> n614
-  n93 --> n614
-  n94 --> n614
-  n97 --> n614
-  n100 --> n614
-  n612 --> n614
-  n613 --> n614
-  n614 --> n615
+  n243 --> n611
+  n439 --> n612
+  n105 --> n613
+  n439 --> n614
+  n59 --> n615
+  n44 --> n615
   n44 --> n616
-  n50 --> n616
-  n11 --> n617
-  n1 --> n618
-  n5 --> n618
-  n6 --> n618
-  n8 --> n618
-  n37 --> n618
-  n617 --> n618
-  n38 --> n618
-  n30 --> n619
-  n32 --> n620
-  n34 --> n620
-  n39 --> n620
-  n42 --> n620
+  n45 --> n616
+  n57 --> n616
+  n60 --> n616
+  n77 --> n616
+  n78 --> n616
+  n80 --> n616
+  n101 --> n616
+  n102 --> n616
+  n103 --> n616
+  n44 --> n619
+  n45 --> n619
+  n53 --> n619
+  n55 --> n619
+  n56 --> n619
+  n58 --> n619
+  n73 --> n619
+  n74 --> n619
+  n75 --> n619
+  n76 --> n619
+  n81 --> n619
+  n82 --> n619
+  n83 --> n619
+  n84 --> n619
+  n85 --> n619
+  n87 --> n619
+  n88 --> n619
+  n89 --> n619
+  n90 --> n619
+  n91 --> n619
+  n92 --> n619
+  n93 --> n619
+  n94 --> n619
+  n97 --> n619
+  n100 --> n619
+  n617 --> n619
+  n618 --> n619
+  n619 --> n620
+  n44 --> n621
+  n50 --> n621
+  n11 --> n622
+  n1 --> n623
+  n5 --> n623
+  n6 --> n623
+  n8 --> n623
+  n37 --> n623
+  n622 --> n623
+  n38 --> n623
+  n30 --> n624
+  n32 --> n625
+  n34 --> n625
+  n39 --> n625
+  n42 --> n625
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2416,16 +2427,21 @@ graph TD
   n608["R579"]:::proven
   n609["R580"]:::proven
   n610["R581"]:::proven
-  n611["R70"]:::proven
-  n612["R87"]:::proven
-  n613["R94"]:::proven
-  n614["R35"]:::proven
-  n615["R48"]:::proven
-  n616["R11"]:::proven
-  n617["R2"]:::proven
-  n618["N1"]:::notFormalized
-  n619["N2"]:::notFormalized
-  n620["N4"]:::notFormalized
+  n611["R582"]:::proven
+  n612["R583"]:::proven
+  n613["R584"]:::proven
+  n614["R585"]:::proven
+  n615["R586"]:::proven
+  n616["R70"]:::proven
+  n617["R87"]:::proven
+  n618["R94"]:::proven
+  n619["R35"]:::proven
+  n620["R48"]:::proven
+  n621["R11"]:::proven
+  n622["R2"]:::proven
+  n623["N1"]:::notFormalized
+  n624["N2"]:::notFormalized
+  n625["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3619,68 +3635,74 @@ graph TD
   n261 -.-> n608
   n603 -.-> n609
   n250 -.-> n610
-  n44 --> n611
-  n57 --> n611
-  n45 --> n611
-  n101 --> n611
-  n102 --> n611
-  n103 --> n611
-  n78 --> n611
-  n77 --> n611
-  n80 --> n611
-  n60 -.-> n611
-  n93 --> n614
-  n55 --> n614
-  n94 --> n614
-  n81 --> n614
-  n91 --> n614
-  n84 --> n614
-  n58 --> n614
-  n87 --> n614
-  n97 --> n614
-  n613 --> n614
-  n44 --> n614
-  n73 --> n614
-  n56 --> n614
-  n100 --> n614
-  n92 --> n614
-  n85 --> n614
-  n53 --> n614
-  n45 --> n614
-  n89 --> n614
-  n90 --> n614
-  n612 --> n614
-  n82 --> n614
-  n74 --> n614
-  n83 --> n614
-  n76 --> n614
-  n75 --> n614
-  n88 -.-> n614
-  n55 --> n615
-  n614 --> n615
-  n81 --> n615
-  n91 --> n615
-  n84 --> n615
-  n58 --> n615
-  n87 --> n615
-  n73 --> n615
-  n45 --> n615
-  n100 --> n615
-  n44 -.-> n616
-  n50 -.-> n616
-  n11 -.-> n617
-  n1 -.-> n618
-  n5 -.-> n618
-  n6 -.-> n618
-  n8 -.-> n618
-  n37 -.-> n618
-  n617 -.-> n618
-  n38 -.-> n618
-  n30 -.-> n619
-  n32 -.-> n620
-  n34 -.-> n620
-  n39 -.-> n620
-  n42 -.-> n620
+  n243 --> n611
+  n439 --> n612
+  n105 -.-> n613
+  n439 --> n614
+  n59 --> n615
+  n44 -.-> n615
+  n44 --> n616
+  n57 --> n616
+  n45 --> n616
+  n101 --> n616
+  n102 --> n616
+  n103 --> n616
+  n78 --> n616
+  n77 --> n616
+  n80 --> n616
+  n60 -.-> n616
+  n93 --> n619
+  n55 --> n619
+  n94 --> n619
+  n81 --> n619
+  n91 --> n619
+  n84 --> n619
+  n58 --> n619
+  n87 --> n619
+  n97 --> n619
+  n618 --> n619
+  n44 --> n619
+  n73 --> n619
+  n56 --> n619
+  n100 --> n619
+  n92 --> n619
+  n85 --> n619
+  n53 --> n619
+  n45 --> n619
+  n89 --> n619
+  n90 --> n619
+  n617 --> n619
+  n82 --> n619
+  n74 --> n619
+  n83 --> n619
+  n76 --> n619
+  n75 --> n619
+  n88 -.-> n619
+  n55 --> n620
+  n619 --> n620
+  n81 --> n620
+  n91 --> n620
+  n84 --> n620
+  n58 --> n620
+  n87 --> n620
+  n73 --> n620
+  n45 --> n620
+  n100 --> n620
+  n44 -.-> n621
+  n50 -.-> n621
+  n11 -.-> n622
+  n1 -.-> n623
+  n5 -.-> n623
+  n6 -.-> n623
+  n8 -.-> n623
+  n37 -.-> n623
+  n622 -.-> n623
+  n38 -.-> n623
+  n30 -.-> n624
+  n32 -.-> n625
+  n34 -.-> n625
+  n39 -.-> n625
+  n42 -.-> n625
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -8587,6 +8609,46 @@ An amount that would be exempt earnings or loss of a foreign affiliate, arising 
 A Canadian corporation receiving a dividend from a foreign affiliate (other than on a share with a 93(1) election) may designate in its return up to the part otherwise paid out of exempt surplus as paid out of taxable surplus instead, as a separate whole dividend paid immediately after, which moves that amount from the exempt to the taxable part. A dividend an individual receives from its foreign affiliate is paid out of taxable surplus. A late 5901(2.1) election is deemed filed on time if the Minister considers it just and equitable. Proven: a designation never changes the dividend's total; the taxable part never exceeds the original taxable and exempt parts together; a 93(1) share is unchanged; and an individual's dividend is never from exempt surplus.
 
 **Lean:** [`Canteen.ITA.TaxableDesignation.designate`](../../Canteen/ITA/Reg5900/TaxableDesignation.lean#L31), [`Canteen.ITA.TaxableDesignation.individual`](../../Canteen/ITA/Reg5900/TaxableDesignation.lean#L38), [`Canteen.ITA.TaxableDesignation.lateElectionCounts`](../../Canteen/ITA/Reg5900/TaxableDesignation.lean#L41), [`Canteen.ITA.TaxableDesignation.explain`](../../Canteen/ITA/Reg5900/TaxableDesignation.lean#L44), [`Canteen.ITA.TaxableDesignation.total_same`](../../Canteen/ITA/Reg5900/TaxableDesignation.lean#L54), [`Canteen.ITA.TaxableDesignation.capped`](../../Canteen/ITA/Reg5900/TaxableDesignation.lean#L60), [`Canteen.ITA.TaxableDesignation.elected_unchanged`](../../Canteen/ITA/Reg5900/TaxableDesignation.lean#L65), [`Canteen.ITA.TaxableDesignation.individual_not_exempt`](../../Canteen/ITA/Reg5900/TaxableDesignation.lean#L68), [`Canteen.ITA.TaxableDesignation.explain_sound`](../../Canteen/ITA/Reg5900/TaxableDesignation.lean#L71)
+
+### R582. Salary deferral arrangements: 248(1) definitions, 6(11) to (14) and Regulation 6801
+
+**Status:** proven · **Citation:** ITA 248(1) salary deferral arrangement, deferred amount; 6(11)-(14); ITR 6801 · **Uses:** R214
+
+A salary deferral arrangement is a plan under which a person has a right to receive salary after the year where one of the main purposes is to postpone tax, unless it is excluded: registered plans, insurance and benefit trusts, training and athlete plans, a bonus paid within 3 years after the end of the year, and the prescribed plans of Regulation 6801 (deferred salary leave plans meeting the leave, 33 1/3% and return conditions, NHL officials, and unhedged deferred share unit plans paid out after departure). The deferred amount (ignoring rights at substantial risk, plus accrued interest outside a trust) is included each year to the extent not already included, except for non-resident services under a plan for employees abroad; 6(14) separates the arrangement from a larger plan. The employer deducts the included amount instead of following 78(4). Proven: a bonus within 3 years and an unhedged share unit plan are never salary deferral arrangements; a plan with no tax-postponing purpose is never one; inclusions catch up with the deferred amount and never exceed it; 6(14) never deems more than was received; and outside an arrangement the employer follows 78(4).
+
+**Lean:** [`Canteen.ITA.SalaryDeferral.LeavePlan.prescribed`](../../Canteen/ITA/S248/SalaryDeferral.lean#L82), [`Canteen.ITA.SalaryDeferral.ShareUnitPlan.prescribed`](../../Canteen/ITA/S248/SalaryDeferral.lean#L104), [`Canteen.ITA.SalaryDeferral.Plan.excluded`](../../Canteen/ITA/S248/SalaryDeferral.lean#L124), [`Canteen.ITA.SalaryDeferral.Arrangement.isSda`](../../Canteen/ITA/S248/SalaryDeferral.lean#L144), [`Canteen.ITA.SalaryDeferral.deferredAmount`](../../Canteen/ITA/S248/SalaryDeferral.lean#L154), [`Canteen.ITA.SalaryDeferral.inclusion`](../../Canteen/ITA/S248/SalaryDeferral.lean#L173), [`Canteen.ITA.SalaryDeferral.fromArrangement`](../../Canteen/ITA/S248/SalaryDeferral.lean#L178), [`Canteen.ITA.SalaryDeferral.employerDeduction`](../../Canteen/ITA/S248/SalaryDeferral.lean#L182), [`Canteen.ITA.SalaryDeferral.explain`](../../Canteen/ITA/S248/SalaryDeferral.lean#L188), [`Canteen.ITA.SalaryDeferral.bonus_within_3_years`](../../Canteen/ITA/S248/SalaryDeferral.lean#L197), [`Canteen.ITA.SalaryDeferral.share_units_out`](../../Canteen/ITA/S248/SalaryDeferral.lean#L202), [`Canteen.ITA.SalaryDeferral.no_purpose`](../../Canteen/ITA/S248/SalaryDeferral.lean#L207), [`Canteen.ITA.SalaryDeferral.catches_up`](../../Canteen/ITA/S248/SalaryDeferral.lean#L212), [`Canteen.ITA.SalaryDeferral.inclusion_le`](../../Canteen/ITA/S248/SalaryDeferral.lean#L218), [`Canteen.ITA.SalaryDeferral.from_le`](../../Canteen/ITA/S248/SalaryDeferral.lean#L224), [`Canteen.ITA.SalaryDeferral.employer_78_4`](../../Canteen/ITA/S248/SalaryDeferral.lean#L227), [`Canteen.ITA.SalaryDeferral.explain_sound`](../../Canteen/ITA/S248/SalaryDeferral.lean#L232)
+
+### R583. Extended meaning of carrying on business in Canada, and the offshore: sections 253 and 255
+
+**Status:** proven · **Citation:** ITA 253, 255 · **Uses:** R410
+
+A non-resident (or a trust subject to Part XII.2) is deemed to carry on business in Canada in respect of producing, manufacturing, constructing or otherwise making anything in Canada (even if exported unsold), soliciting orders or offering anything for sale in Canada through an agent or servant, or disposing of Canadian resource property (unless 66.2(1)(a) or 66.4(1)(a) includes the proceeds), timber resource property that is not depreciable property, or Canadian real property that is not capital property. Canada includes the seabed and subsoil of submarine areas for which Canadian mineral or hydrocarbon rights are granted, and the seas and airspace above them for resource activities. A non-resident corporation that carries on business in Canada, in fact or by section 253, must file a return. Proven: manufacturing in Canada is always deemed business; soliciting without an agent or servant and selling real property held as capital property never are; licensed seabed is in Canada and the airspace above it only for resource activities; residents are untouched; and every deemed business files.
+
+**Lean:** [`Canteen.ITA.DeemedBusiness.Place.inCanada`](../../Canteen/ITA/S253/DeemedBusiness.lean#L46), [`Canteen.ITA.DeemedBusiness.Activity.deemed`](../../Canteen/ITA/S253/DeemedBusiness.lean#L68), [`Canteen.ITA.DeemedBusiness.Person.deemedActivities`](../../Canteen/ITA/S253/DeemedBusiness.lean#L85), [`Canteen.ITA.DeemedBusiness.Person.carriesOnBusiness`](../../Canteen/ITA/S253/DeemedBusiness.lean#L89), [`Canteen.ITA.DeemedBusiness.mustFile`](../../Canteen/ITA/S253/DeemedBusiness.lean#L92), [`Canteen.ITA.DeemedBusiness.explain`](../../Canteen/ITA/S253/DeemedBusiness.lean#L97), [`Canteen.ITA.DeemedBusiness.produces_on_land`](../../Canteen/ITA/S253/DeemedBusiness.lean#L105), [`Canteen.ITA.DeemedBusiness.no_agent`](../../Canteen/ITA/S253/DeemedBusiness.lean#L108), [`Canteen.ITA.DeemedBusiness.capital_realty`](../../Canteen/ITA/S253/DeemedBusiness.lean#L112), [`Canteen.ITA.DeemedBusiness.offshore`](../../Canteen/ITA/S253/DeemedBusiness.lean#L116), [`Canteen.ITA.DeemedBusiness.resident_untouched`](../../Canteen/ITA/S253/DeemedBusiness.lean#L119), [`Canteen.ITA.DeemedBusiness.deemed_files`](../../Canteen/ITA/S253/DeemedBusiness.lean#L123), [`Canteen.ITA.DeemedBusiness.explain_sound`](../../Canteen/ITA/S253/DeemedBusiness.lean#L127)
+
+### R584. The general limitation to reasonable outlays: section 67
+
+**Status:** proven · **Citation:** ITA 67 · **Uses:** R74
+
+In computing income, no deduction is made for an outlay or expense otherwise deductible except to the extent it was reasonable in the circumstances. The reasonable amount is either settled or a judgment call (family salaries, related-party management fees, rent to a shareholder), and a finding on a disputed amount relies on that judgment. Section 67 then feeds 67.1 for meals and entertainment. Proven: the deducted and denied parts add up to the outlay; never more is deducted than was laid out; an outlay nothing makes deductible stays non-deductible; an outlay reasonable in full is deducted in full; and a disputed amount's finding names its judgment.
+
+**Lean:** [`Canteen.ITA.ReasonableOutlays.Outlay.reasonablePart`](../../Canteen/ITA/S67/ReasonableOutlays.lean#L43), [`Canteen.ITA.ReasonableOutlays.Outlay.deductible`](../../Canteen/ITA/S67/ReasonableOutlays.lean#L49), [`Canteen.ITA.ReasonableOutlays.Outlay.denied`](../../Canteen/ITA/S67/ReasonableOutlays.lean#L52), [`Canteen.ITA.ReasonableOutlays.throughMeals`](../../Canteen/ITA/S67/ReasonableOutlays.lean#L55), [`Canteen.ITA.ReasonableOutlays.explain`](../../Canteen/ITA/S67/ReasonableOutlays.lean#L59), [`Canteen.ITA.ReasonableOutlays.split`](../../Canteen/ITA/S67/ReasonableOutlays.lean#L69), [`Canteen.ITA.ReasonableOutlays.deductible_le`](../../Canteen/ITA/S67/ReasonableOutlays.lean#L76), [`Canteen.ITA.ReasonableOutlays.not_otherwise`](../../Canteen/ITA/S67/ReasonableOutlays.lean#L85), [`Canteen.ITA.ReasonableOutlays.whole_deducted`](../../Canteen/ITA/S67/ReasonableOutlays.lean#L89), [`Canteen.ITA.ReasonableOutlays.relies`](../../Canteen/ITA/S67/ReasonableOutlays.lean#L92), [`Canteen.ITA.ReasonableOutlays.explain_sound`](../../Canteen/ITA/S67/ReasonableOutlays.lean#L95)
+
+### R585. Corporate returns under Parts I.3, IV.1 and VI, signing, and officers' liability for offences: sections 181.6 to 181.71, 187.5 to 187.61, 190.2 to 190.211, 191.6, 236 and 242
+
+**Status:** proven · **Citation:** ITA 181.6, 181.7, 181.71, 187.5, 187.6, 187.61, 190.2, 190.21, 190.211, 191.6, 236, 242 · **Uses:** R410
+
+A corporation liable to Part IV.1 tax files a Part IV.1 return by its Part I filing-due date; one liable to Part VI or Part I.3 tax, or that would be but for the Part I surtax credit, files a return of capital by the same day. Assessment, interest, penalties and appeals apply to Parts I.3, IV.1, VI and VI.1, and section 27 to Parts I.3, IV.1 and VI. A corporation's documents are signed by its president, secretary or treasurer, or another person the board authorizes. An officer, director or agent who directed, authorized, assented to, acquiesced in or participated in the corporation's offence is a party to it, whether or not the corporation is prosecuted. Proven: a corporation sheltered by the surtax credit still files; Part IV.1 returns are filed only when tax is payable; a liable corporation always files; the three named officers may always sign; and an officer's liability does not depend on the corporation's prosecution.
+
+**Lean:** [`Canteen.ITA.CorporateReturns.Liability.mustFile`](../../Canteen/ITA/S236/CorporateReturns.lean#L48), [`Canteen.ITA.CorporateReturns.dueDate`](../../Canteen/ITA/S236/CorporateReturns.lean#L54), [`Canteen.ITA.CorporateReturns.divisionsIAndJApply`](../../Canteen/ITA/S236/CorporateReturns.lean#L57), [`Canteen.ITA.CorporateReturns.section27Applies`](../../Canteen/ITA/S236/CorporateReturns.lean#L60), [`Canteen.ITA.CorporateReturns.Signer.valid`](../../Canteen/ITA/S236/CorporateReturns.lean#L69), [`Canteen.ITA.CorporateReturns.Role.party`](../../Canteen/ITA/S236/CorporateReturns.lean#L82), [`Canteen.ITA.CorporateReturns.explain`](../../Canteen/ITA/S236/CorporateReturns.lean#L85), [`Canteen.ITA.CorporateReturns.sheltered_files`](../../Canteen/ITA/S236/CorporateReturns.lean#L92), [`Canteen.ITA.CorporateReturns.iv1_only_liable`](../../Canteen/ITA/S236/CorporateReturns.lean#L95), [`Canteen.ITA.CorporateReturns.liable_files`](../../Canteen/ITA/S236/CorporateReturns.lean#L98), [`Canteen.ITA.CorporateReturns.officers_sign`](../../Canteen/ITA/S236/CorporateReturns.lean#L102), [`Canteen.ITA.CorporateReturns.independent`](../../Canteen/ITA/S236/CorporateReturns.lean#L105), [`Canteen.ITA.CorporateReturns.explain_sound`](../../Canteen/ITA/S236/CorporateReturns.lean#L108)
+
+### R586. Insurers buying their shares on mutualization: section 139
+
+**Status:** proven · **Citation:** ITA 139 · **Uses:** R25, R8
+
+When a Canadian insurance corporation applies an amount to buy its own shares under a mutualization proposal under the Insurance Companies Act or a provincial conversion law, section 15 includes nothing in a shareholder's income, and no part of the amount is a 138(7) payment to shareholders or a section 84 dividend, so the whole amount is the shareholder's proceeds of disposition. Proven: on a mutualization there is no deemed dividend and no benefit, and the whole amount received is proceeds; otherwise the proceeds are exactly those of an ordinary 84(3) redemption.
+
+**Lean:** [`Canteen.ITA.Mutualization.Purchase.applies`](../../Canteen/ITA/S139/Mutualization.lean#L34), [`Canteen.ITA.Mutualization.Purchase.dividend`](../../Canteen/ITA/S139/Mutualization.lean#L37), [`Canteen.ITA.Mutualization.Purchase.benefit`](../../Canteen/ITA/S139/Mutualization.lean#L40), [`Canteen.ITA.Mutualization.Purchase.paidToShareholders`](../../Canteen/ITA/S139/Mutualization.lean#L44), [`Canteen.ITA.Mutualization.Purchase.proceeds`](../../Canteen/ITA/S139/Mutualization.lean#L47), [`Canteen.ITA.Mutualization.Purchase.disposition`](../../Canteen/ITA/S139/Mutualization.lean#L50), [`Canteen.ITA.Mutualization.explain`](../../Canteen/ITA/S139/Mutualization.lean#L53), [`Canteen.ITA.Mutualization.no_dividend`](../../Canteen/ITA/S139/Mutualization.lean#L61), [`Canteen.ITA.Mutualization.all_proceeds`](../../Canteen/ITA/S139/Mutualization.lean#L64), [`Canteen.ITA.Mutualization.otherwise_redemption`](../../Canteen/ITA/S139/Mutualization.lean#L68), [`Canteen.ITA.Mutualization.no_benefit`](../../Canteen/ITA/S139/Mutualization.lean#L73), [`Canteen.ITA.Mutualization.explain_sound`](../../Canteen/ITA/S139/Mutualization.lean#L77)
 
 ### R70. A corporation's year, to taxable income and tax
 

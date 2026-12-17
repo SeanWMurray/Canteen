@@ -580,6 +580,11 @@ import Canteen.ITA.Reg5900.LiquidationSurplus
 import Canteen.ITA.Reg5900.GroupTaxation
 import Canteen.ITA.Reg5900.AffiliateEarningsRules
 import Canteen.ITA.Reg5900.TaxableDesignation
+import Canteen.ITA.S248.SalaryDeferral
+import Canteen.ITA.S253.DeemedBusiness
+import Canteen.ITA.S67.ReasonableOutlays
+import Canteen.ITA.S236.CorporateReturns
+import Canteen.ITA.S139.Mutualization
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -9107,6 +9112,91 @@ def blueprint : Blueprint where
             ``TaxableDesignation.elected_unchanged, ``TaxableDesignation.individual_not_exempt,
             ``TaxableDesignation.explain_sound],
           uses := ["R221"] },
+        { id := "R582", kind := .law, title := "Salary deferral arrangements: 248(1) definitions, 6(11) to (14) and Regulation 6801", citation := "ITA 248(1) salary deferral arrangement, deferred amount; 6(11)-(14); ITR 6801"
+          statement := "A salary deferral arrangement is a plan under which a person has a right to receive salary after the " ++
+            "year where one of the main purposes is to postpone tax, unless it is excluded: registered plans, " ++
+            "insurance and benefit trusts, training and athlete plans, a bonus paid within 3 years after the end of " ++
+            "the year, and the prescribed plans of Regulation 6801 (deferred salary leave plans meeting the leave, 33 " ++
+            "1/3% and return conditions, NHL officials, and unhedged deferred share unit plans paid out after " ++
+            "departure). The deferred amount (ignoring rights at substantial risk, plus accrued interest outside a " ++
+            "trust) is included each year to the extent not already included, except for non-resident services under " ++
+            "a plan for employees abroad; 6(14) separates the arrangement from a larger plan. The employer deducts " ++
+            "the included amount instead of following 78(4). Proven: a bonus within 3 years and an unhedged share " ++
+            "unit plan are never salary deferral arrangements; a plan with no tax-postponing purpose is never one; " ++
+            "inclusions catch up with the deferred amount and never exceed it; 6(14) never deems more than was " ++
+            "received; and outside an arrangement the employer follows 78(4)."
+          lean := [``SalaryDeferral.LeavePlan.prescribed, ``SalaryDeferral.ShareUnitPlan.prescribed,
+            ``SalaryDeferral.Plan.excluded, ``SalaryDeferral.Arrangement.isSda,
+            ``SalaryDeferral.deferredAmount, ``SalaryDeferral.inclusion, ``SalaryDeferral.fromArrangement,
+            ``SalaryDeferral.employerDeduction, ``SalaryDeferral.explain,
+            ``SalaryDeferral.bonus_within_3_years, ``SalaryDeferral.share_units_out,
+            ``SalaryDeferral.no_purpose, ``SalaryDeferral.catches_up, ``SalaryDeferral.inclusion_le,
+            ``SalaryDeferral.from_le, ``SalaryDeferral.employer_78_4, ``SalaryDeferral.explain_sound],
+          uses := ["R214"] },
+        { id := "R583", kind := .law, title := "Extended meaning of carrying on business in Canada, and the offshore: sections 253 and 255", citation := "ITA 253, 255"
+          statement := "A non-resident (or a trust subject to Part XII.2) is deemed to carry on business in Canada in respect of " ++
+            "producing, manufacturing, constructing or otherwise making anything in Canada (even if exported unsold), " ++
+            "soliciting orders or offering anything for sale in Canada through an agent or servant, or disposing of " ++
+            "Canadian resource property (unless 66.2(1)(a) or 66.4(1)(a) includes the proceeds), timber resource " ++
+            "property that is not depreciable property, or Canadian real property that is not capital property. " ++
+            "Canada includes the seabed and subsoil of submarine areas for which Canadian mineral or hydrocarbon " ++
+            "rights are granted, and the seas and airspace above them for resource activities. A non-resident " ++
+            "corporation that carries on business in Canada, in fact or by section 253, must file a return. Proven: " ++
+            "manufacturing in Canada is always deemed business; soliciting without an agent or servant and selling " ++
+            "real property held as capital property never are; licensed seabed is in Canada and the airspace above it " ++
+            "only for resource activities; residents are untouched; and every deemed business files."
+          lean := [``DeemedBusiness.Place.inCanada, ``DeemedBusiness.Activity.deemed,
+            ``DeemedBusiness.Person.deemedActivities, ``DeemedBusiness.Person.carriesOnBusiness,
+            ``DeemedBusiness.mustFile, ``DeemedBusiness.explain, ``DeemedBusiness.produces_on_land,
+            ``DeemedBusiness.no_agent, ``DeemedBusiness.capital_realty, ``DeemedBusiness.offshore,
+            ``DeemedBusiness.resident_untouched, ``DeemedBusiness.deemed_files,
+            ``DeemedBusiness.explain_sound],
+          uses := ["R410"] },
+        { id := "R584", kind := .law, title := "The general limitation to reasonable outlays: section 67", citation := "ITA 67"
+          statement := "In computing income, no deduction is made for an outlay or expense otherwise deductible except to the " ++
+            "extent it was reasonable in the circumstances. The reasonable amount is either settled or a judgment " ++
+            "call (family salaries, related-party management fees, rent to a shareholder), and a finding on a " ++
+            "disputed amount relies on that judgment. Section 67 then feeds 67.1 for meals and entertainment. Proven: " ++
+            "the deducted and denied parts add up to the outlay; never more is deducted than was laid out; an outlay " ++
+            "nothing makes deductible stays non-deductible; an outlay reasonable in full is deducted in full; and a " ++
+            "disputed amount's finding names its judgment."
+          lean := [``ReasonableOutlays.Outlay.reasonablePart, ``ReasonableOutlays.Outlay.deductible,
+            ``ReasonableOutlays.Outlay.denied, ``ReasonableOutlays.throughMeals, ``ReasonableOutlays.explain,
+            ``ReasonableOutlays.split, ``ReasonableOutlays.deductible_le, ``ReasonableOutlays.not_otherwise,
+            ``ReasonableOutlays.whole_deducted, ``ReasonableOutlays.relies,
+            ``ReasonableOutlays.explain_sound],
+          uses := ["R74"] },
+        { id := "R585", kind := .law, title := "Corporate returns under Parts I.3, IV.1 and VI, signing, and officers' liability for offences: sections 181.6 to 181.71, 187.5 to 187.61, 190.2 to 190.211, 191.6, 236 and 242", citation := "ITA 181.6, 181.7, 181.71, 187.5, 187.6, 187.61, 190.2, 190.21, 190.211, 191.6, 236, 242"
+          statement := "A corporation liable to Part IV.1 tax files a Part IV.1 return by its Part I filing-due date; one liable " ++
+            "to Part VI or Part I.3 tax, or that would be but for the Part I surtax credit, files a return of capital " ++
+            "by the same day. Assessment, interest, penalties and appeals apply to Parts I.3, IV.1, VI and VI.1, and " ++
+            "section 27 to Parts I.3, IV.1 and VI. A corporation's documents are signed by its president, secretary " ++
+            "or treasurer, or another person the board authorizes. An officer, director or agent who directed, " ++
+            "authorized, assented to, acquiesced in or participated in the corporation's offence is a party to it, " ++
+            "whether or not the corporation is prosecuted. Proven: a corporation sheltered by the surtax credit still " ++
+            "files; Part IV.1 returns are filed only when tax is payable; a liable corporation always files; the " ++
+            "three named officers may always sign; and an officer's liability does not depend on the corporation's " ++
+            "prosecution."
+          lean := [``CorporateReturns.Liability.mustFile, ``CorporateReturns.dueDate,
+            ``CorporateReturns.divisionsIAndJApply, ``CorporateReturns.section27Applies,
+            ``CorporateReturns.Signer.valid, ``CorporateReturns.Role.party, ``CorporateReturns.explain,
+            ``CorporateReturns.sheltered_files, ``CorporateReturns.iv1_only_liable,
+            ``CorporateReturns.liable_files, ``CorporateReturns.officers_sign, ``CorporateReturns.independent,
+            ``CorporateReturns.explain_sound],
+          uses := ["R410"] },
+        { id := "R586", kind := .law, title := "Insurers buying their shares on mutualization: section 139", citation := "ITA 139"
+          statement := "When a Canadian insurance corporation applies an amount to buy its own shares under a mutualization " ++
+            "proposal under the Insurance Companies Act or a provincial conversion law, section 15 includes nothing " ++
+            "in a shareholder's income, and no part of the amount is a 138(7) payment to shareholders or a section 84 " ++
+            "dividend, so the whole amount is the shareholder's proceeds of disposition. Proven: on a mutualization " ++
+            "there is no deemed dividend and no benefit, and the whole amount received is proceeds; otherwise the " ++
+            "proceeds are exactly those of an ordinary 84(3) redemption."
+          lean := [``Mutualization.Purchase.applies, ``Mutualization.Purchase.dividend,
+            ``Mutualization.Purchase.benefit, ``Mutualization.Purchase.paidToShareholders,
+            ``Mutualization.Purchase.proceeds, ``Mutualization.Purchase.disposition, ``Mutualization.explain,
+            ``Mutualization.no_dividend, ``Mutualization.all_proceeds, ``Mutualization.otherwise_redemption,
+            ``Mutualization.no_benefit, ``Mutualization.explain_sound],
+          uses := ["R25", "R8"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

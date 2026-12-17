@@ -647,6 +647,11 @@ Canteen/
     Reg5900/GroupTaxation.lean    ITR 5907(1.1), (1.2): consolidated groups
     Reg5900/AffiliateEarningsRules.leanITR 5907(2.02), (2.03), (5.1): affiliate earnings rules
     Reg5900/TaxableDesignation.leanITR 5900(2): taxable surplus designations
+    S248/SalaryDeferral.lean      ITA 248(1), 6(11)-(14): salary deferral arrangements
+    S253/DeemedBusiness.lean      ITA 253, 255: deemed business in Canada
+    S67/ReasonableOutlays.lean    ITA 67: reasonable outlays
+    S236/CorporateReturns.lean    ITA 181.6, 187.5, 190.2, 236, 242: corporate returns and officers
+    S139/Mutualization.lean       ITA 139: insurer mutualization
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

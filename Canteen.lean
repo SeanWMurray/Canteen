@@ -609,6 +609,11 @@ import Canteen.ITA.Reg5900.LiquidationSurplus
 import Canteen.ITA.Reg5900.GroupTaxation
 import Canteen.ITA.Reg5900.AffiliateEarningsRules
 import Canteen.ITA.Reg5900.TaxableDesignation
+import Canteen.ITA.S248.SalaryDeferral
+import Canteen.ITA.S253.DeemedBusiness
+import Canteen.ITA.S67.ReasonableOutlays
+import Canteen.ITA.S236.CorporateReturns
+import Canteen.ITA.S139.Mutualization
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1265,3 +1270,8 @@ import Canteen.Tests.LiquidationSurplus
 import Canteen.Tests.GroupTaxation
 import Canteen.Tests.AffiliateEarningsRules
 import Canteen.Tests.TaxableDesignation
+import Canteen.Tests.SalaryDeferral
+import Canteen.Tests.DeemedBusiness
+import Canteen.Tests.ReasonableOutlays
+import Canteen.Tests.CorporateReturns
+import Canteen.Tests.Mutualization

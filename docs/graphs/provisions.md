@@ -595,8 +595,13 @@ flowchart BT
   v586["Foreign consolidated groups"]:::prov
   v587["Foreign affiliate earnings rules"]:::prov
   v588["Taxable surplus designations"]:::prov
-  v589["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v590["50(2) bad personal-use debts"]:::prov
+  v589["Salary deferral arrangements"]:::prov
+  v590["Deemed business in Canada"]:::prov
+  v591["Reasonable outlays"]:::prov
+  v592["Part returns, signing and officers"]:::prov
+  v593["Insurer mutualization"]:::prov
+  v594["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v595["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -817,13 +822,18 @@ flowchart BT
   v385 --> v583
   v572 --> v584
   v228 --> v588
-  v19 --> v589
-  v20 --> v589
-  v32 --> v589
-  v80 --> v589
-  v71 --> v589
-  v81 --> v589
-  v73 --> v589
-  v35 --> v589
+  v221 --> v589
+  v417 --> v590
+  v83 --> v591
+  v417 --> v592
+  v34 --> v593
+  v19 --> v594
+  v20 --> v594
+  v32 --> v594
+  v80 --> v594
+  v71 --> v594
+  v81 --> v594
+  v73 --> v594
+  v35 --> v594
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

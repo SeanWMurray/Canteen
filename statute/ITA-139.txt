@@ -1,0 +1,7 @@
+Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), section 139
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+139 Where an insurance corporation that is a Canadian corporation applies an amount in payment for shares of the corporation purchased or otherwise acquired by it under a mutualization proposal under Division III of Part VI of the Insurance Companies Act or under a law of the province under the laws of which the corporation is incorporated that provides for the conversion of the corporation into a mutual corporation by the purchase of its shares in accordance with that law,(a)section 15 does not apply to require the inclusion, in computing the income of a shareholder of the corporation, of any part of that amount; and(b)no part of that amount shall be deemed, for the purpose of subsection 138(7), to have been paid to shareholders or, for the purpose of section 84, to have been received as a dividend.
