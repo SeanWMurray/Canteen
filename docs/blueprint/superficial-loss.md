@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 591 statements:** 572 proven, 16 encoded, 3 not formalized.
+**Status of the 596 statements:** 577 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -591,16 +591,21 @@ graph TD
   n578["R549 · Shares for a business, replaced shares, resource property from exempt persons, Part IV.1 partnerships, flow-through thresholds on rollovers, the bank affiliate deduction and non-residents' years: 38.1, 54.2, 66.6, 125.21, 128.3, 187.4, 250.1"]:::proven
   n579["R550 · When a debt is settled, and whose debt it is: foreign currency debts, guarantor payments, partnership, joint and estate debts: 80(2)(a), (k), (l), (n) to (p)"]:::proven
   n580["R551 · Derivatives, suspended losses, Part VI.2, insurers and mark-to-market shares on an amalgamation or a winding-up: 87(2)(e.41), (e.42), (g.3), (xx), 88(1)(g) to (j)"]:::proven
-  n581["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n582["R87 · The student loan interest credit"]:::proven
-  n583["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n584["R35 · An individual's year, to taxable income and tax"]:::proven
-  n585["R48 · The minimum tax"]:::proven
-  n586["R11 · The principal residence exemption"]:::proven
-  n587["R2 · Cost of the substituted property"]:::proven
-  n588["N1 · Inputs decided by other provisions"]:::notFormalized
-  n589["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n590["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n581["R552 · The adjusted cost base of a share: contributions of capital, a specified shareholder's land costs, valuation costs, dividends, returns of paid-up capital and foreign affiliate deductions: 53(1)(c), (d.3), (n), 53(2)(a), (b), (f.1)"]:::proven
+  n582["R553 · Sorting active business income for the small business deduction: specified corporate income, specified farming or fishing income and income from an active business: 125(7), 125(1)(a)(i)(B)"]:::proven
+  n583["R554 · The refundable portion of Part I tax with foreign tax credits, and foreign investment income: 129(4) #quot;non-eligible refundable dividend tax on hand#quot; (a), #quot;foreign investment income#quot;"]:::proven
+  n584["R555 · Specified pre-regime losses and the adjusted taxable income add-backs for loss carryforwards, excluded leases and special purpose loss corporations: 18.2(1)"]:::proven
+  n585["R556 · Non-qualifying countries and businesses of foreign affiliates, and specified persons or partnerships: 95(1), (1.1)"]:::proven
+  n586["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n587["R87 · The student loan interest credit"]:::proven
+  n588["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n589["R35 · An individual's year, to taxable income and tax"]:::proven
+  n590["R48 · The minimum tax"]:::proven
+  n591["R11 · The principal residence exemption"]:::proven
+  n592["R2 · Cost of the substituted property"]:::proven
+  n593["N1 · Inputs decided by other provisions"]:::notFormalized
+  n594["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n595["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1664,59 +1669,68 @@ graph TD
   n140 --> n580
   n219 --> n580
   n448 --> n580
-  n44 --> n581
-  n45 --> n581
-  n57 --> n581
-  n60 --> n581
-  n77 --> n581
-  n78 --> n581
-  n80 --> n581
-  n101 --> n581
-  n102 --> n581
-  n103 --> n581
-  n44 --> n584
-  n45 --> n584
-  n53 --> n584
-  n55 --> n584
-  n56 --> n584
-  n58 --> n584
-  n73 --> n584
-  n74 --> n584
-  n75 --> n584
-  n76 --> n584
-  n81 --> n584
-  n82 --> n584
-  n83 --> n584
-  n84 --> n584
-  n85 --> n584
-  n87 --> n584
-  n88 --> n584
-  n89 --> n584
-  n90 --> n584
-  n91 --> n584
-  n92 --> n584
-  n93 --> n584
-  n94 --> n584
-  n97 --> n584
-  n100 --> n584
-  n582 --> n584
-  n583 --> n584
-  n584 --> n585
+  n65 --> n581
+  n86 --> n581
+  n202 --> n581
+  n341 --> n581
+  n165 --> n582
+  n78 --> n583
+  n460 --> n584
+  n173 --> n584
+  n212 --> n585
   n44 --> n586
-  n50 --> n586
-  n11 --> n587
-  n1 --> n588
-  n5 --> n588
-  n6 --> n588
-  n8 --> n588
-  n37 --> n588
-  n587 --> n588
-  n38 --> n588
-  n30 --> n589
-  n32 --> n590
-  n34 --> n590
-  n39 --> n590
-  n42 --> n590
+  n45 --> n586
+  n57 --> n586
+  n60 --> n586
+  n77 --> n586
+  n78 --> n586
+  n80 --> n586
+  n101 --> n586
+  n102 --> n586
+  n103 --> n586
+  n44 --> n589
+  n45 --> n589
+  n53 --> n589
+  n55 --> n589
+  n56 --> n589
+  n58 --> n589
+  n73 --> n589
+  n74 --> n589
+  n75 --> n589
+  n76 --> n589
+  n81 --> n589
+  n82 --> n589
+  n83 --> n589
+  n84 --> n589
+  n85 --> n589
+  n87 --> n589
+  n88 --> n589
+  n89 --> n589
+  n90 --> n589
+  n91 --> n589
+  n92 --> n589
+  n93 --> n589
+  n94 --> n589
+  n97 --> n589
+  n100 --> n589
+  n587 --> n589
+  n588 --> n589
+  n589 --> n590
+  n44 --> n591
+  n50 --> n591
+  n11 --> n592
+  n1 --> n593
+  n5 --> n593
+  n6 --> n593
+  n8 --> n593
+  n37 --> n593
+  n592 --> n593
+  n38 --> n593
+  n30 --> n594
+  n32 --> n595
+  n34 --> n595
+  n39 --> n595
+  n42 --> n595
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2314,16 +2328,21 @@ graph TD
   n578["R549"]:::proven
   n579["R550"]:::proven
   n580["R551"]:::proven
-  n581["R70"]:::proven
-  n582["R87"]:::proven
-  n583["R94"]:::proven
-  n584["R35"]:::proven
-  n585["R48"]:::proven
-  n586["R11"]:::proven
-  n587["R2"]:::proven
-  n588["N1"]:::notFormalized
-  n589["N2"]:::notFormalized
-  n590["N4"]:::notFormalized
+  n581["R552"]:::proven
+  n582["R553"]:::proven
+  n583["R554"]:::proven
+  n584["R555"]:::proven
+  n585["R556"]:::proven
+  n586["R70"]:::proven
+  n587["R87"]:::proven
+  n588["R94"]:::proven
+  n589["R35"]:::proven
+  n590["R48"]:::proven
+  n591["R11"]:::proven
+  n592["R2"]:::proven
+  n593["N1"]:::notFormalized
+  n594["N2"]:::notFormalized
+  n595["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3474,68 +3493,78 @@ graph TD
   n140 -.-> n580
   n219 -.-> n580
   n448 -.-> n580
-  n44 --> n581
-  n57 --> n581
-  n45 --> n581
-  n101 --> n581
-  n102 --> n581
-  n103 --> n581
-  n78 --> n581
-  n77 --> n581
-  n80 --> n581
-  n60 -.-> n581
-  n93 --> n584
-  n55 --> n584
-  n94 --> n584
-  n81 --> n584
-  n91 --> n584
-  n84 --> n584
-  n58 --> n584
-  n87 --> n584
-  n97 --> n584
-  n583 --> n584
-  n44 --> n584
-  n73 --> n584
-  n56 --> n584
-  n100 --> n584
-  n92 --> n584
-  n85 --> n584
-  n53 --> n584
-  n45 --> n584
-  n89 --> n584
-  n90 --> n584
-  n582 --> n584
-  n82 --> n584
-  n74 --> n584
-  n83 --> n584
-  n76 --> n584
-  n75 --> n584
-  n88 -.-> n584
-  n55 --> n585
-  n584 --> n585
-  n81 --> n585
-  n91 --> n585
-  n84 --> n585
-  n58 --> n585
-  n87 --> n585
-  n73 --> n585
-  n45 --> n585
-  n100 --> n585
-  n44 -.-> n586
-  n50 -.-> n586
-  n11 -.-> n587
-  n1 -.-> n588
-  n5 -.-> n588
-  n6 -.-> n588
-  n8 -.-> n588
-  n37 -.-> n588
-  n587 -.-> n588
-  n38 -.-> n588
-  n30 -.-> n589
-  n32 -.-> n590
-  n34 -.-> n590
-  n39 -.-> n590
-  n42 -.-> n590
+  n65 -.-> n581
+  n86 -.-> n581
+  n202 -.-> n581
+  n341 -.-> n581
+  n165 -.-> n582
+  n77 --> n583
+  n78 --> n583
+  n460 --> n584
+  n173 -.-> n584
+  n212 -.-> n585
+  n44 --> n586
+  n57 --> n586
+  n45 --> n586
+  n101 --> n586
+  n102 --> n586
+  n103 --> n586
+  n78 --> n586
+  n77 --> n586
+  n80 --> n586
+  n60 -.-> n586
+  n93 --> n589
+  n55 --> n589
+  n94 --> n589
+  n81 --> n589
+  n91 --> n589
+  n84 --> n589
+  n58 --> n589
+  n87 --> n589
+  n97 --> n589
+  n588 --> n589
+  n44 --> n589
+  n73 --> n589
+  n56 --> n589
+  n100 --> n589
+  n92 --> n589
+  n85 --> n589
+  n53 --> n589
+  n45 --> n589
+  n89 --> n589
+  n90 --> n589
+  n587 --> n589
+  n82 --> n589
+  n74 --> n589
+  n83 --> n589
+  n76 --> n589
+  n75 --> n589
+  n88 -.-> n589
+  n55 --> n590
+  n589 --> n590
+  n81 --> n590
+  n91 --> n590
+  n84 --> n590
+  n58 --> n590
+  n87 --> n590
+  n73 --> n590
+  n45 --> n590
+  n100 --> n590
+  n44 -.-> n591
+  n50 -.-> n591
+  n11 -.-> n592
+  n1 -.-> n593
+  n5 -.-> n593
+  n6 -.-> n593
+  n8 -.-> n593
+  n37 -.-> n593
+  n592 -.-> n593
+  n38 -.-> n593
+  n30 -.-> n594
+  n32 -.-> n595
+  n34 -.-> n595
+  n39 -.-> n595
+  n42 -.-> n595
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -8202,6 +8231,46 @@ A debt is settled when it is settled or extinguished, not when it passes by bequ
 On an amalgamation, a predecessor's eligible derivatives marked under 10.1(6) are reacquired by the new corporation at their value just before; the new corporation continues each predecessor for the 10.1(7) transition, for losses suspended under 13(21.2), 18(15) and 40(3.4) on property the predecessor disposed of, and for Part VI.2 (and the parent the subsidiary, on an 88(1) winding-up). On an 88(1) winding-up of an insurer, the parent continues it for the insurance provisions and each has an extra year ending just before the transfer; the parent continues the subsidiary for 112(5) to (5.4) and mark-to-market property; and the subsidiary's year ends, for 142.5(2) and 10.1(6), just before the property is distributed. Proven: an amalgamation continues the predecessor for all three, only an insurer is continued for the insurance provisions, the marks before and after add up to the whole change, a suspended loss is continued or released but never lost, and the subsidiary's holding period counts.
 
 **Lean:** [`Canteen.ITA.ContinuityDeemings.Reorg`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L37), [`Canteen.ITA.ContinuityDeemings.Purpose`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L43), [`Canteen.ITA.ContinuityDeemings.continuation`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L56), [`Canteen.ITA.ContinuityDeemings.newCarried`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L73), [`Canteen.ITA.ContinuityDeemings.windUpMark`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L77), [`Canteen.ITA.ContinuityDeemings.inheritedOnDisposition`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L81), [`Canteen.ITA.ContinuityDeemings.Suspended`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L86), [`Canteen.ITA.ContinuityDeemings.Suspended.continued`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L94), [`Canteen.ITA.ContinuityDeemings.Suspended.released`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L97), [`Canteen.ITA.ContinuityDeemings.insurerExtraYears`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L102), [`Canteen.ITA.ContinuityDeemings.DistributedShare`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L107), [`Canteen.ITA.ContinuityDeemings.DistributedShare.heldDays`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L116), [`Canteen.ITA.ContinuityDeemings.DistributedShare.dividends`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L119), [`Canteen.ITA.ContinuityDeemings.DistributedShare.shortHeld`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L122), [`Canteen.ITA.ContinuityDeemings.explain`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L125), [`Canteen.ITA.ContinuityDeemings.amalgamation_continues`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L135), [`Canteen.ITA.ContinuityDeemings.insurer_only`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L140), [`Canteen.ITA.ContinuityDeemings.no_gain_lost`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L143), [`Canteen.ITA.ContinuityDeemings.wind_up_adds`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L149), [`Canteen.ITA.ContinuityDeemings.loss_kept`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L154), [`Canteen.ITA.ContinuityDeemings.held_counts`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L158), [`Canteen.ITA.ContinuityDeemings.explain_sound`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L161)
+
+### R552. The adjusted cost base of a share: contributions of capital, a specified shareholder's land costs, valuation costs, dividends, returns of paid-up capital and foreign affiliate deductions: 53(1)(c), (d.3), (n), 53(2)(a), (b), (f.1)
+
+**Status:** proven · **Citation:** ITA 53(1)(c), (d.3), (n); 53(2)(a), (b), (f.1) · **Uses:** R31, R54, R173, R312
+
+A share's cost base adds a contribution of capital (not a loan, a foreign affiliate share transfer or a section 85 transfer), less any benefit to a related person, in the proportion the share's increase in value is of the increase in all the contributor's shares; a specified shareholder's non-deductible land and building costs of the corporation; and valuation costs. It deducts, for a resident corporation's share, dividends that are neither taxable nor elected capital dividends, returns of paid-up capital not deemed dividends, and amounts 84(8) keeps from being 84(2) dividends; for a foreign affiliate's share, the section 92 deductions and returns of capital before August 20, 2011 or qualifying ones after; for any other non-resident's share, every return of capital; and for a joint exploration corporation, the agreed portion of a contribution. Proven: a loan or rollover adds nothing, a contribution adds no more than its amount, a late non-qualifying foreign return reduces nothing, and the base and the 40(3) gain together account for every addition and deduction.
+
+**Lean:** [`Canteen.ITA.ShareCostBase.ContributionKind`](../../Canteen/ITA/S53/ShareCostBase.lean#L37), [`Canteen.ITA.ShareCostBase.Contribution`](../../Canteen/ITA/S53/ShareCostBase.lean#L47), [`Canteen.ITA.ShareCostBase.Contribution.added`](../../Canteen/ITA/S53/ShareCostBase.lean#L59), [`Canteen.ITA.ShareCostBase.Contribution.deducted`](../../Canteen/ITA/S53/ShareCostBase.lean#L65), [`Canteen.ITA.ShareCostBase.PucReturn`](../../Canteen/ITA/S53/ShareCostBase.lean#L70), [`Canteen.ITA.ShareCostBase.Issuer`](../../Canteen/ITA/S53/ShareCostBase.lean#L80), [`Canteen.ITA.ShareCostBase.PucReturn.deducted`](../../Canteen/ITA/S53/ShareCostBase.lean#L86), [`Canteen.ITA.ShareCostBase.Share`](../../Canteen/ITA/S53/ShareCostBase.lean#L95), [`Canteen.ITA.ShareCostBase.Share.additions`](../../Canteen/ITA/S53/ShareCostBase.lean#L118), [`Canteen.ITA.ShareCostBase.Share.deductions`](../../Canteen/ITA/S53/ShareCostBase.lean#L122), [`Canteen.ITA.ShareCostBase.Share.negativeGain`](../../Canteen/ITA/S53/ShareCostBase.lean#L129), [`Canteen.ITA.ShareCostBase.Share.adjustedCostBase`](../../Canteen/ITA/S53/ShareCostBase.lean#L132), [`Canteen.ITA.ShareCostBase.explain`](../../Canteen/ITA/S53/ShareCostBase.lean#L135), [`Canteen.ITA.ShareCostBase.not_capital_nothing`](../../Canteen/ITA/S53/ShareCostBase.lean#L146), [`Canteen.ITA.ShareCostBase.added_le`](../../Canteen/ITA/S53/ShareCostBase.lean#L150), [`Canteen.ITA.ShareCostBase.late_unqualified`](../../Canteen/ITA/S53/ShareCostBase.lean#L159), [`Canteen.ITA.ShareCostBase.accounts`](../../Canteen/ITA/S53/ShareCostBase.lean#L165), [`Canteen.ITA.ShareCostBase.explain_sound`](../../Canteen/ITA/S53/ShareCostBase.lean#L175)
+
+### R553. Sorting active business income for the small business deduction: specified corporate income, specified farming or fishing income and income from an active business: 125(7), 125(1)(a)(i)(B)
+
+**Status:** proven · **Citation:** ITA 125(7) "specified corporate income" (a)(i), "specified farming or fishing income", "income of the corporation for the year from an active business"; 125(1)(a)(i)(B) · **Uses:** R136
+
+A corporation's income from providing services or property to a private corporation in which it, a shareholder or a non-arm's length person holds an interest is specified corporate income, out of its own active business income, unless all or substantially all of its active business income is from arm's length customers (not counting that private corporation or partnerships with non-arm's length interests); income from selling its farm products or fish catches to an arm's length corporation is excluded. Active business income excludes Canadian property income and includes 12(10.2) amounts. Proven: with mostly arm's length customers nothing is caught, specified farming or fishing income never is, what is caught never exceeds the sales, and the two parts make up the whole.
+
+**Lean:** [`Canteen.ITA.SpecifiedCorporateIncome.Customer`](../../Canteen/ITA/S125/SpecifiedCorporateIncome.lean#L34), [`Canteen.ITA.SpecifiedCorporateIncome.Sale`](../../Canteen/ITA/S125/SpecifiedCorporateIncome.lean#L44), [`Canteen.ITA.SpecifiedCorporateIncome.Sale.specifiedFarming`](../../Canteen/ITA/S125/SpecifiedCorporateIncome.lean#L54), [`Canteen.ITA.SpecifiedCorporateIncome.Sale.toInterestedPrivate`](../../Canteen/ITA/S125/SpecifiedCorporateIncome.lean#L61), [`Canteen.ITA.SpecifiedCorporateIncome.Sale.armsLengthCustomer`](../../Canteen/ITA/S125/SpecifiedCorporateIncome.lean#L67), [`Canteen.ITA.SpecifiedCorporateIncome.Facts`](../../Canteen/ITA/S125/SpecifiedCorporateIncome.lean#L75), [`Canteen.ITA.SpecifiedCorporateIncome.total`](../../Canteen/ITA/S125/SpecifiedCorporateIncome.lean#L85), [`Canteen.ITA.SpecifiedCorporateIncome.armsLengthIncome`](../../Canteen/ITA/S125/SpecifiedCorporateIncome.lean#L87), [`Canteen.ITA.SpecifiedCorporateIncome.mostlyArmsLength`](../../Canteen/ITA/S125/SpecifiedCorporateIncome.lean#L89), [`Canteen.ITA.SpecifiedCorporateIncome.servicesToPrivate`](../../Canteen/ITA/S125/SpecifiedCorporateIncome.lean#L93), [`Canteen.ITA.SpecifiedCorporateIncome.ownActiveIncome`](../../Canteen/ITA/S125/SpecifiedCorporateIncome.lean#L97), [`Canteen.ITA.SpecifiedCorporateIncome.sorted`](../../Canteen/ITA/S125/SpecifiedCorporateIncome.lean#L100), [`Canteen.ITA.SpecifiedCorporateIncome.explain`](../../Canteen/ITA/S125/SpecifiedCorporateIncome.lean#L104), [`Canteen.ITA.SpecifiedCorporateIncome.arms_length_none`](../../Canteen/ITA/S125/SpecifiedCorporateIncome.lean#L124), [`Canteen.ITA.SpecifiedCorporateIncome.farming_excluded`](../../Canteen/ITA/S125/SpecifiedCorporateIncome.lean#L128), [`Canteen.ITA.SpecifiedCorporateIncome.services_le`](../../Canteen/ITA/S125/SpecifiedCorporateIncome.lean#L132), [`Canteen.ITA.SpecifiedCorporateIncome.split_whole`](../../Canteen/ITA/S125/SpecifiedCorporateIncome.lean#L140), [`Canteen.ITA.SpecifiedCorporateIncome.explain_sound`](../../Canteen/ITA/S125/SpecifiedCorporateIncome.lean#L145)
+
+### R554. The refundable portion of Part I tax with foreign tax credits, and foreign investment income: 129(4) "non-eligible refundable dividend tax on hand" (a), "foreign investment income"
+
+**Status:** proven · **Citation:** ITA 129(4) "non-eligible refundable dividend tax on hand" (a), "foreign investment income" · **Uses:** R45
+
+For a CCPC (or a substantive CCPC), the refundable portion of Part I tax is the least of 30⅔% of aggregate investment income less the 126(1) foreign tax deduction in excess of 8% of foreign investment income; 30⅔% of taxable income less the small business amount, 100/38⅔ of the 126(1) deduction and the relevant factor times the 126(2) deduction; and the Part I tax. Foreign investment income is aggregate investment income from foreign sources, without net capital loss deductions. Proven: with no credits the account is the one RefundableTax computes, foreign tax within 8% takes nothing off the first amount, and the refundable portion never exceeds the Part I tax.
+
+**Lean:** [`Canteen.ITA.RefundablePortion.ForeignSources`](../../Canteen/ITA/S129/RefundablePortion.lean#L29), [`Canteen.ITA.RefundablePortion.ForeignSources.income`](../../Canteen/ITA/S129/RefundablePortion.lean#L39), [`Canteen.ITA.RefundablePortion.Credits`](../../Canteen/ITA/S129/RefundablePortion.lean#L43), [`Canteen.ITA.RefundablePortion.Credits.excess`](../../Canteen/ITA/S129/RefundablePortion.lean#L54), [`Canteen.ITA.RefundablePortion.paraI`](../../Canteen/ITA/S129/RefundablePortion.lean#L57), [`Canteen.ITA.RefundablePortion.paraII`](../../Canteen/ITA/S129/RefundablePortion.lean#L60), [`Canteen.ITA.RefundablePortion.refundable`](../../Canteen/ITA/S129/RefundablePortion.lean#L65), [`Canteen.ITA.RefundablePortion.nonEligibleAccount`](../../Canteen/ITA/S129/RefundablePortion.lean#L69), [`Canteen.ITA.RefundablePortion.explain`](../../Canteen/ITA/S129/RefundablePortion.lean#L73), [`Canteen.ITA.RefundablePortion.no_credits`](../../Canteen/ITA/S129/RefundablePortion.lean#L83), [`Canteen.ITA.RefundablePortion.within_eight`](../../Canteen/ITA/S129/RefundablePortion.lean#L89), [`Canteen.ITA.RefundablePortion.refundable_le`](../../Canteen/ITA/S129/RefundablePortion.lean#L94), [`Canteen.ITA.RefundablePortion.explain_sound`](../../Canteen/ITA/S129/RefundablePortion.lean#L100)
+
+### R555. Specified pre-regime losses and the adjusted taxable income add-backs for loss carryforwards, excluded leases and special purpose loss corporations: 18.2(1)
+
+**Status:** proven · **Citation:** ITA 18.2(1) "adjusted taxable income" B (h), (i), "specified pre-regime loss", "excluded lease", "special purpose loss corporation" · **Uses:** R431, R144
+
+A deduction of a non-capital loss of another year adds back to adjusted taxable income the part attributable to the loss year's net interest and financing expenses and capital cost allowance (I × J ÷ K); for a loss of a year ending before February 4, 2022 that the taxpayer elects to treat as a specified pre-regime loss, 25% of the deduction is added back instead. A 16.1 lease, a lease of a year or less, or of property worth $25,000 or less or exempt property, is an excluded lease whose lease financing amounts are left out. A special purpose loss corporation meets all three conditions. Proven: a later loss cannot be elected on, (h) never adds back more than the deduction, a pre-regime loss adds back exactly a quarter, and an excluded lease counts for nothing.
+
+**Lean:** [`Canteen.ITA.EifelLossesAndLeases.LossClaim`](../../Canteen/ITA/S18/EifelLossesAndLeases.lean#L38), [`Canteen.ITA.EifelLossesAndLeases.LossClaim.preRegime`](../../Canteen/ITA/S18/EifelLossesAndLeases.lean#L54), [`Canteen.ITA.EifelLossesAndLeases.LossClaim.addition`](../../Canteen/ITA/S18/EifelLossesAndLeases.lean#L57), [`Canteen.ITA.EifelLossesAndLeases.totalAddition`](../../Canteen/ITA/S18/EifelLossesAndLeases.lean#L61), [`Canteen.ITA.EifelLossesAndLeases.Lease`](../../Canteen/ITA/S18/EifelLossesAndLeases.lean#L65), [`Canteen.ITA.EifelLossesAndLeases.Lease.excluded`](../../Canteen/ITA/S18/EifelLossesAndLeases.lean#L76), [`Canteen.ITA.EifelLossesAndLeases.Lease.counted`](../../Canteen/ITA/S18/EifelLossesAndLeases.lean#L78), [`Canteen.ITA.EifelLossesAndLeases.specialPurposeLossCorporation`](../../Canteen/ITA/S18/EifelLossesAndLeases.lean#L83), [`Canteen.ITA.EifelLossesAndLeases.explain`](../../Canteen/ITA/S18/EifelLossesAndLeases.lean#L86), [`Canteen.ITA.EifelLossesAndLeases.late_not_preregime`](../../Canteen/ITA/S18/EifelLossesAndLeases.lean#L96), [`Canteen.ITA.EifelLossesAndLeases.h_le`](../../Canteen/ITA/S18/EifelLossesAndLeases.lean#L100), [`Canteen.ITA.EifelLossesAndLeases.preregime_quarter`](../../Canteen/ITA/S18/EifelLossesAndLeases.lean#L107), [`Canteen.ITA.EifelLossesAndLeases.excluded_nothing`](../../Canteen/ITA/S18/EifelLossesAndLeases.lean#L111), [`Canteen.ITA.EifelLossesAndLeases.explain_sound`](../../Canteen/ITA/S18/EifelLossesAndLeases.lean#L115)
+
+### R556. Non-qualifying countries and businesses of foreign affiliates, and specified persons or partnerships: 95(1), (1.1)
+
+**Status:** proven · **Citation:** ITA 95(1) "non-qualifying country", "non-qualifying business", "income from a non-qualifying business", "specified person or partnership", "lease obligation", "licensing of property", 95(1.1) · **Uses:** R183
+
+A jurisdiction is a non-qualifying country if Canada has no treaty (signed or in force) with it, the Convention on Mutual Administrative Assistance is not in force for it (after February 2014), there is no tax information exchange agreement in force, and Canada approached it to negotiate one more than 60 months before (the British Virgin Islands are deemed to have one in force from January 1 to March 10, 2014). A foreign affiliate's business carried on through a permanent establishment there (other than an investment business or a business 95(2) deems not active) is a non-qualifying business, and its income (other than from property) is not active business income. Proven: a treaty jurisdiction, one with the Convention in force after February 2014, and one never approached are never non-qualifying; an investment business is never a non-qualifying business; and the income never exceeds the business's.
+
+**Lean:** [`Canteen.ITA.NonQualifyingBusiness.Jurisdiction`](../../Canteen/ITA/S95/NonQualifyingBusiness.lean#L38), [`Canteen.ITA.NonQualifyingBusiness.Jurisdiction.approachedLongAgo`](../../Canteen/ITA/S95/NonQualifyingBusiness.lean#L52), [`Canteen.ITA.NonQualifyingBusiness.Jurisdiction.hasAgreement`](../../Canteen/ITA/S95/NonQualifyingBusiness.lean#L58), [`Canteen.ITA.NonQualifyingBusiness.Jurisdiction.nonQualifying`](../../Canteen/ITA/S95/NonQualifyingBusiness.lean#L63), [`Canteen.ITA.NonQualifyingBusiness.Kind`](../../Canteen/ITA/S95/NonQualifyingBusiness.lean#L70), [`Canteen.ITA.NonQualifyingBusiness.Business`](../../Canteen/ITA/S95/NonQualifyingBusiness.lean#L77), [`Canteen.ITA.NonQualifyingBusiness.Business.nonQualifying`](../../Canteen/ITA/S95/NonQualifyingBusiness.lean#L86), [`Canteen.ITA.NonQualifyingBusiness.Business.nonQualifyingIncome`](../../Canteen/ITA/S95/NonQualifyingBusiness.lean#L89), [`Canteen.ITA.NonQualifyingBusiness.Business.canBeActive`](../../Canteen/ITA/S95/NonQualifyingBusiness.lean#L93), [`Canteen.ITA.NonQualifyingBusiness.Relation`](../../Canteen/ITA/S95/NonQualifyingBusiness.lean#L99), [`Canteen.ITA.NonQualifyingBusiness.Relation.specified`](../../Canteen/ITA/S95/NonQualifyingBusiness.lean#L112), [`Canteen.ITA.NonQualifyingBusiness.explain`](../../Canteen/ITA/S95/NonQualifyingBusiness.lean#L117), [`Canteen.ITA.NonQualifyingBusiness.treaty_never`](../../Canteen/ITA/S95/NonQualifyingBusiness.lean#L129), [`Canteen.ITA.NonQualifyingBusiness.bvi_window`](../../Canteen/ITA/S95/NonQualifyingBusiness.lean#L133), [`Canteen.ITA.NonQualifyingBusiness.convention_enough`](../../Canteen/ITA/S95/NonQualifyingBusiness.lean#L138), [`Canteen.ITA.NonQualifyingBusiness.never_approached`](../../Canteen/ITA/S95/NonQualifyingBusiness.lean#L143), [`Canteen.ITA.NonQualifyingBusiness.investment_not`](../../Canteen/ITA/S95/NonQualifyingBusiness.lean#L147), [`Canteen.ITA.NonQualifyingBusiness.income_le`](../../Canteen/ITA/S95/NonQualifyingBusiness.lean#L151), [`Canteen.ITA.NonQualifyingBusiness.explain_sound`](../../Canteen/ITA/S95/NonQualifyingBusiness.lean#L157)
 
 ### R70. A corporation's year, to taxable income and tax
 

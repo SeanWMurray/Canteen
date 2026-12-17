@@ -548,6 +548,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S54/ResidualCorporateRules.lean`: 38.1, 54.2, 66.6, 125.21, 128.3, 187.4 and 250.1: shares for a business, replaced shares, resource property from exempt persons, Part IV.1 partnerships, flow-through thresholds, the bank affiliate deduction and non-residents' years
 - `S80/SettlementRules.lean`: 80(2)(a), (k), (l) and (n) to (p): when a debt is settled, foreign currency debts, guarantor payments, and partnership, joint and estate debts
 - `S87/ContinuityDeemings.lean`: 87(2)(e.41), (e.42), (g.3), (xx) and 88(1)(g) to (j): derivatives, suspended losses, Part VI.2, insurers and mark-to-market shares on an amalgamation or a winding-up
+- `S53/ShareCostBase.lean`: 53(1)(c), (d.3), (n) and 53(2)(a), (b), (f.1): the adjusted cost base of a share, with contributions of capital, dividends, returns of capital and foreign affiliate deductions
+- `S125/SpecifiedCorporateIncome.lean`: 125(7) "specified corporate income" (a)(i), "specified farming or fishing income" and "income of the corporation for the year from an active business": sorting active business income for the small business deduction
+- `S129/RefundablePortion.lean`: 129(4) "non-eligible refundable dividend tax on hand" (a) and "foreign investment income": the refundable portion of Part I tax with foreign tax credits
+- `S18/EifelLossesAndLeases.lean`: 18.2(1) "specified pre-regime loss", adjusted taxable income (h) and (i), "excluded lease" and "special purpose loss corporation"
+- `S95/NonQualifyingBusiness.lean`: 95(1) "non-qualifying country", "non-qualifying business", "income from a non-qualifying business" and "specified person or partnership"
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

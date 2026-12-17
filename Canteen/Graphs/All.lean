@@ -537,6 +537,11 @@ import Canteen.ITA.S66.RenewableConservation
 import Canteen.ITA.S54.ResidualCorporateRules
 import Canteen.ITA.S80.SettlementRules
 import Canteen.ITA.S87.ContinuityDeemings
+import Canteen.ITA.S53.ShareCostBase
+import Canteen.ITA.S125.SpecifiedCorporateIncome
+import Canteen.ITA.S129.RefundablePortion
+import Canteen.ITA.S18.EifelLossesAndLeases
+import Canteen.ITA.S95.NonQualifyingBusiness
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1190,6 +1195,11 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S54.ResidualCorporateRules, "Residual corporate rules"),
    (`Canteen.ITA.S80.SettlementRules, "Debt settlement timing and issuers"),
    (`Canteen.ITA.S87.ContinuityDeemings, "Amalgamation and winding-up continuity deemings"),
+   (`Canteen.ITA.S53.ShareCostBase, "The adjusted cost base of a share"),
+   (`Canteen.ITA.S125.SpecifiedCorporateIncome, "Specified corporate income"),
+   (`Canteen.ITA.S129.RefundablePortion, "Refundable portion with foreign tax credits"),
+   (`Canteen.ITA.S18.EifelLossesAndLeases, "EIFEL loss add-backs and excluded leases"),
+   (`Canteen.ITA.S95.NonQualifyingBusiness, "Non-qualifying countries and businesses"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

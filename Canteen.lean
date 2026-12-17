@@ -579,6 +579,11 @@ import Canteen.ITA.S66.RenewableConservation
 import Canteen.ITA.S54.ResidualCorporateRules
 import Canteen.ITA.S80.SettlementRules
 import Canteen.ITA.S87.ContinuityDeemings
+import Canteen.ITA.S53.ShareCostBase
+import Canteen.ITA.S125.SpecifiedCorporateIncome
+import Canteen.ITA.S129.RefundablePortion
+import Canteen.ITA.S18.EifelLossesAndLeases
+import Canteen.ITA.S95.NonQualifyingBusiness
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1205,3 +1210,8 @@ import Canteen.Tests.RenewableConservation
 import Canteen.Tests.ResidualCorporateRules
 import Canteen.Tests.SettlementRules
 import Canteen.Tests.ContinuityDeemings
+import Canteen.Tests.ShareCostBase
+import Canteen.Tests.SpecifiedCorporateIncome
+import Canteen.Tests.RefundablePortion
+import Canteen.Tests.EifelLossesAndLeases
+import Canteen.Tests.NonQualifyingBusiness

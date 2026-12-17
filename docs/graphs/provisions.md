@@ -565,8 +565,13 @@ flowchart BT
   v556["Residual corporate rules"]:::prov
   v557["Debt settlement timing and issuers"]:::prov
   v558["Amalgamation and winding-up continuity deemings"]:::prov
-  v559["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v560["50(2) bad personal-use debts"]:::prov
+  v559["The adjusted cost base of a share"]:::prov
+  v560["Specified corporate income"]:::prov
+  v561["Refundable portion with foreign tax credits"]:::prov
+  v562["EIFEL loss add-backs and excluded leases"]:::prov
+  v563["Non-qualifying countries and businesses"]:::prov
+  v564["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v565["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -769,13 +774,16 @@ flowchart BT
   v135 --> v550
   v165 --> v552
   v338 --> v558
-  v19 --> v559
-  v20 --> v559
-  v32 --> v559
-  v80 --> v559
-  v71 --> v559
-  v81 --> v559
-  v73 --> v559
-  v35 --> v559
+  v143 --> v560
+  v71 --> v561
+  v438 --> v562
+  v19 --> v564
+  v20 --> v564
+  v32 --> v564
+  v80 --> v564
+  v71 --> v564
+  v81 --> v564
+  v73 --> v564
+  v35 --> v564
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

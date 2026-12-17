@@ -1,0 +1,7 @@
+Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), subsection 125(7), definition "specified farming or fishing income"
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+125(7) specified farming or fishing income, of a particular corporation for a taxation year, means income of the particular corporation (other than an amount included in the particular corporation’s income under subsection 135(7)), if(a)the income is from the sale of the farming products or fishing catches of the particular corporation’s farming or fishing business to another corporation, and(b)the particular corporation deals at arm’s length with the other corporation; (revenu d’agriculture ou de pêche déterminé)

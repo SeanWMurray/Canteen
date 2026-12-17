@@ -550,6 +550,11 @@ import Canteen.ITA.S66.RenewableConservation
 import Canteen.ITA.S54.ResidualCorporateRules
 import Canteen.ITA.S80.SettlementRules
 import Canteen.ITA.S87.ContinuityDeemings
+import Canteen.ITA.S53.ShareCostBase
+import Canteen.ITA.S125.SpecifiedCorporateIncome
+import Canteen.ITA.S129.RefundablePortion
+import Canteen.ITA.S18.EifelLossesAndLeases
+import Canteen.ITA.S95.NonQualifyingBusiness
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -8490,6 +8495,101 @@ def blueprint : Blueprint where
             ``ContinuityDeemings.wind_up_adds, ``ContinuityDeemings.loss_kept,
             ``ContinuityDeemings.held_counts, ``ContinuityDeemings.explain_sound],
           uses := ["R331", "R6", "R111", "R190", "R419"] },
+        { id := "R552", kind := .law, title := "The adjusted cost base of a share: contributions of capital, a specified shareholder's land costs, valuation costs, dividends, returns of paid-up capital and foreign affiliate deductions: 53(1)(c), (d.3), (n), 53(2)(a), (b), (f.1)", citation := "ITA 53(1)(c), (d.3), (n); 53(2)(a), (b), (f.1)"
+          statement := "A share's cost base adds a contribution of capital (not a loan, a foreign affiliate share transfer or a " ++
+            "section 85 transfer), less any benefit to a related person, in the proportion the share's increase in " ++
+            "value is of the increase in all the contributor's shares; a specified shareholder's non-deductible land " ++
+            "and building costs of the corporation; and valuation costs. It deducts, for a resident corporation's " ++
+            "share, dividends that are neither taxable nor elected capital dividends, returns of paid-up capital not " ++
+            "deemed dividends, and amounts 84(8) keeps from being 84(2) dividends; for a foreign affiliate's share, " ++
+            "the section 92 deductions and returns of capital before August 20, 2011 or qualifying ones after; for " ++
+            "any other non-resident's share, every return of capital; and for a joint exploration corporation, the " ++
+            "agreed portion of a contribution. Proven: a loan or rollover adds nothing, a contribution adds no more " ++
+            "than its amount, a late non-qualifying foreign return reduces nothing, and the base and the 40(3) gain " ++
+            "together account for every addition and deduction."
+          lean := [``ShareCostBase.ContributionKind, ``ShareCostBase.Contribution,
+            ``ShareCostBase.Contribution.added, ``ShareCostBase.Contribution.deducted,
+            ``ShareCostBase.PucReturn, ``ShareCostBase.Issuer, ``ShareCostBase.PucReturn.deducted,
+            ``ShareCostBase.Share, ``ShareCostBase.Share.additions, ``ShareCostBase.Share.deductions,
+            ``ShareCostBase.Share.negativeGain, ``ShareCostBase.Share.adjustedCostBase,
+            ``ShareCostBase.explain, ``ShareCostBase.not_capital_nothing, ``ShareCostBase.added_le,
+            ``ShareCostBase.late_unqualified, ``ShareCostBase.accounts, ``ShareCostBase.explain_sound],
+          uses := ["R31", "R54", "R173", "R312"] },
+        { id := "R553", kind := .law, title := "Sorting active business income for the small business deduction: specified corporate income, specified farming or fishing income and income from an active business: 125(7), 125(1)(a)(i)(B)", citation := "ITA 125(7) \"specified corporate income\" (a)(i), \"specified farming or fishing income\", \"income of the corporation for the year from an active business\"; 125(1)(a)(i)(B)"
+          statement := "A corporation's income from providing services or property to a private corporation in which it, a " ++
+            "shareholder or a non-arm's length person holds an interest is specified corporate income, out of its own " ++
+            "active business income, unless all or substantially all of its active business income is from arm's " ++
+            "length customers (not counting that private corporation or partnerships with non-arm's length " ++
+            "interests); income from selling its farm products or fish catches to an arm's length corporation is " ++
+            "excluded. Active business income excludes Canadian property income and includes 12(10.2) amounts. " ++
+            "Proven: with mostly arm's length customers nothing is caught, specified farming or fishing income never " ++
+            "is, what is caught never exceeds the sales, and the two parts make up the whole."
+          lean := [``SpecifiedCorporateIncome.Customer, ``SpecifiedCorporateIncome.Sale,
+            ``SpecifiedCorporateIncome.Sale.specifiedFarming,
+            ``SpecifiedCorporateIncome.Sale.toInterestedPrivate,
+            ``SpecifiedCorporateIncome.Sale.armsLengthCustomer, ``SpecifiedCorporateIncome.Facts,
+            ``SpecifiedCorporateIncome.total, ``SpecifiedCorporateIncome.armsLengthIncome,
+            ``SpecifiedCorporateIncome.mostlyArmsLength, ``SpecifiedCorporateIncome.servicesToPrivate,
+            ``SpecifiedCorporateIncome.ownActiveIncome, ``SpecifiedCorporateIncome.sorted,
+            ``SpecifiedCorporateIncome.explain, ``SpecifiedCorporateIncome.arms_length_none,
+            ``SpecifiedCorporateIncome.farming_excluded, ``SpecifiedCorporateIncome.services_le,
+            ``SpecifiedCorporateIncome.split_whole, ``SpecifiedCorporateIncome.explain_sound],
+          uses := ["R136"] },
+        { id := "R554", kind := .law, title := "The refundable portion of Part I tax with foreign tax credits, and foreign investment income: 129(4) \"non-eligible refundable dividend tax on hand\" (a), \"foreign investment income\"", citation := "ITA 129(4) \"non-eligible refundable dividend tax on hand\" (a), \"foreign investment income\""
+          statement := "For a CCPC (or a substantive CCPC), the refundable portion of Part I tax is the least of 30⅔% of " ++
+            "aggregate investment income less the 126(1) foreign tax deduction in excess of 8% of foreign investment " ++
+            "income; 30⅔% of taxable income less the small business amount, 100/38⅔ of the 126(1) deduction and the " ++
+            "relevant factor times the 126(2) deduction; and the Part I tax. Foreign investment income is aggregate " ++
+            "investment income from foreign sources, without net capital loss deductions. Proven: with no credits the " ++
+            "account is the one RefundableTax computes, foreign tax within 8% takes nothing off the first amount, and " ++
+            "the refundable portion never exceeds the Part I tax."
+          lean := [``RefundablePortion.ForeignSources, ``RefundablePortion.ForeignSources.income,
+            ``RefundablePortion.Credits, ``RefundablePortion.Credits.excess, ``RefundablePortion.paraI,
+            ``RefundablePortion.paraII, ``RefundablePortion.refundable,
+            ``RefundablePortion.nonEligibleAccount, ``RefundablePortion.explain,
+            ``RefundablePortion.no_credits, ``RefundablePortion.within_eight,
+            ``RefundablePortion.refundable_le, ``RefundablePortion.explain_sound],
+          uses := ["R45"] },
+        { id := "R555", kind := .law, title := "Specified pre-regime losses and the adjusted taxable income add-backs for loss carryforwards, excluded leases and special purpose loss corporations: 18.2(1)", citation := "ITA 18.2(1) \"adjusted taxable income\" B (h), (i), \"specified pre-regime loss\", \"excluded lease\", \"special purpose loss corporation\""
+          statement := "A deduction of a non-capital loss of another year adds back to adjusted taxable income the part " ++
+            "attributable to the loss year's net interest and financing expenses and capital cost allowance (I × J ÷ " ++
+            "K); for a loss of a year ending before February 4, 2022 that the taxpayer elects to treat as a specified " ++
+            "pre-regime loss, 25% of the deduction is added back instead. A 16.1 lease, a lease of a year or less, or " ++
+            "of property worth $25,000 or less or exempt property, is an excluded lease whose lease financing amounts " ++
+            "are left out. A special purpose loss corporation meets all three conditions. Proven: a later loss cannot " ++
+            "be elected on, (h) never adds back more than the deduction, a pre-regime loss adds back exactly a " ++
+            "quarter, and an excluded lease counts for nothing."
+          lean := [``EifelLossesAndLeases.LossClaim, ``EifelLossesAndLeases.LossClaim.preRegime,
+            ``EifelLossesAndLeases.LossClaim.addition, ``EifelLossesAndLeases.totalAddition,
+            ``EifelLossesAndLeases.Lease, ``EifelLossesAndLeases.Lease.excluded,
+            ``EifelLossesAndLeases.Lease.counted, ``EifelLossesAndLeases.specialPurposeLossCorporation,
+            ``EifelLossesAndLeases.explain, ``EifelLossesAndLeases.late_not_preregime,
+            ``EifelLossesAndLeases.h_le, ``EifelLossesAndLeases.preregime_quarter,
+            ``EifelLossesAndLeases.excluded_nothing, ``EifelLossesAndLeases.explain_sound],
+          uses := ["R431", "R144"] },
+        { id := "R556", kind := .law, title := "Non-qualifying countries and businesses of foreign affiliates, and specified persons or partnerships: 95(1), (1.1)", citation := "ITA 95(1) \"non-qualifying country\", \"non-qualifying business\", \"income from a non-qualifying business\", \"specified person or partnership\", \"lease obligation\", \"licensing of property\", 95(1.1)"
+          statement := "A jurisdiction is a non-qualifying country if Canada has no treaty (signed or in force) with it, the " ++
+            "Convention on Mutual Administrative Assistance is not in force for it (after February 2014), there is no " ++
+            "tax information exchange agreement in force, and Canada approached it to negotiate one more than 60 " ++
+            "months before (the British Virgin Islands are deemed to have one in force from January 1 to March 10, " ++
+            "2014). A foreign affiliate's business carried on through a permanent establishment there (other than an " ++
+            "investment business or a business 95(2) deems not active) is a non-qualifying business, and its income " ++
+            "(other than from property) is not active business income. Proven: a treaty jurisdiction, one with the " ++
+            "Convention in force after February 2014, and one never approached are never non-qualifying; an " ++
+            "investment business is never a non-qualifying business; and the income never exceeds the business's."
+          lean := [``NonQualifyingBusiness.Jurisdiction,
+            ``NonQualifyingBusiness.Jurisdiction.approachedLongAgo,
+            ``NonQualifyingBusiness.Jurisdiction.hasAgreement,
+            ``NonQualifyingBusiness.Jurisdiction.nonQualifying, ``NonQualifyingBusiness.Kind,
+            ``NonQualifyingBusiness.Business, ``NonQualifyingBusiness.Business.nonQualifying,
+            ``NonQualifyingBusiness.Business.nonQualifyingIncome,
+            ``NonQualifyingBusiness.Business.canBeActive, ``NonQualifyingBusiness.Relation,
+            ``NonQualifyingBusiness.Relation.specified, ``NonQualifyingBusiness.explain,
+            ``NonQualifyingBusiness.treaty_never, ``NonQualifyingBusiness.bvi_window,
+            ``NonQualifyingBusiness.convention_enough, ``NonQualifyingBusiness.never_approached,
+            ``NonQualifyingBusiness.investment_not, ``NonQualifyingBusiness.income_le,
+            ``NonQualifyingBusiness.explain_sound],
+          uses := ["R183"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

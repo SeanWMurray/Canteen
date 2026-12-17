@@ -617,6 +617,11 @@ Canteen/
     S54/ResidualCorporateRules.leanITA 38.1, 54.2, 66.6, 125.21, 128.3, 187.4, 250.1: residual corporate rules
     S80/SettlementRules.lean      ITA 80(2)(a), (k), (l), (n) to (p): when a debt is settled, and whose debt it is
     S87/ContinuityDeemings.lean   ITA 87(2)(e.41), (e.42), (g.3), (xx), 88(1)(g) to (j): continuity deemings on an amalgamation or a winding-up
+    S53/ShareCostBase.lean        ITA 53(1)(c), (d.3), (n), 53(2)(a), (b), (f.1): the adjusted cost base of a share
+    S125/SpecifiedCorporateIncome.leanITA 125(7) "specified corporate income" (a)(i), "specified farming or fishing income": sorting active business income for the small business deduction
+    S129/RefundablePortion.lean   ITA 129(4) "non-eligible refundable dividend tax on hand" (a), "foreign investment income": the refundable portion of Part I tax with foreign tax credits
+    S18/EifelLossesAndLeases.lean ITA 18.2(1) specified pre-regime losses, the (h) and (i) loss add-backs, excluded leases and special purpose loss corporations
+    S95/NonQualifyingBusiness.leanITA 95(1) non-qualifying countries and businesses, and specified persons or partnerships
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not
