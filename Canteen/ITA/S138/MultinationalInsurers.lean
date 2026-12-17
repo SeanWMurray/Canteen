@@ -42,6 +42,8 @@ life insurer's insurance business. **(10)** For such insurers 142.3 to 142.51 ap
 property. **(15)** "Group term insurance policy" here is not the 248(1) "group term life insurance policy".
 
 Revenues, premiums, prescribed amounts and the facts are given.
+
+The prescribed amount for (4.4) is computed under Regulation 2410 in `InsurerCarryingCost`.
 -/
 
 namespace Canteen.ITA.MultinationalInsurers

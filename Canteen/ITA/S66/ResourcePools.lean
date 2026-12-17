@@ -30,6 +30,8 @@ Each pool's additions and reductions at the end of the year are given as totals 
 accelerated expenses split by the cutoff. The successor rules (66.7, the 66.7(12.1) specified amounts) and flow-through
 renunciations are the caller's. Percentages are rounded down to the cent. `AcceleratedExpenses` builds the
 accelerated and reaccelerated pairs.
+
+Provincial mining taxes on income from mining operations (20(1)(v)) are deducted in `MiningTaxes`.
 -/
 
 namespace Canteen.ITA.ResourcePools

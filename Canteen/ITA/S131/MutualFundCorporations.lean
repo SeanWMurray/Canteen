@@ -34,6 +34,8 @@ distributions) less its capital losses, its capital gains dividends and 100/14 o
 **(5.1), (5.2), "TCP gains balance", "pro rata portion"** Where more than 5% of a capital gains dividend goes to
 non-residents, each shareholder's pro rata portion of the corporation's net gains on taxable Canadian property is a TCP
 gains distribution.
+
+Investment corporations use these rules under 130(2) (`SpecialCorporations`).
 -/
 
 namespace Canteen.ITA.MutualFundCorporations

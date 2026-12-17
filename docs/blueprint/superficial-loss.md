@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 561 statements:** 542 proven, 16 encoded, 3 not formalized.
+**Status of the 566 statements:** 547 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -561,16 +561,21 @@ graph TD
   n548["R518 · Deemed interest on a pertinent loan or indebtedness"]:::proven
   n549["R519 · Selling or ceasing a business: receivables, inventory and a proprietor's fiscal period"]:::proven
   n550["R520 · Insurance agents' unearned commissions and prospectors' shares"]:::proven
-  n551["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n552["R87 · The student loan interest credit"]:::proven
-  n553["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n554["R35 · An individual's year, to taxable income and tax"]:::proven
-  n555["R48 · The minimum tax"]:::proven
-  n556["R11 · The principal residence exemption"]:::proven
-  n557["R2 · Cost of the substituted property"]:::proven
-  n558["N1 · Inputs decided by other provisions"]:::notFormalized
-  n559["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n560["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n551["R521 · Deemed interest on prescribed debt obligations"]:::proven
+  n552["R522 · Investment corporations and cooperative corporations"]:::proven
+  n553["R523 · Canadian, taxable Canadian, private and public corporations"]:::proven
+  n554["R524 · Provincial mining taxes"]:::proven
+  n555["R525 · A life insurer's carrying cost on idle land and construction"]:::proven
+  n556["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n557["R87 · The student loan interest credit"]:::proven
+  n558["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n559["R35 · An individual's year, to taxable income and tax"]:::proven
+  n560["R48 · The minimum tax"]:::proven
+  n561["R11 · The principal residence exemption"]:::proven
+  n562["R2 · Cost of the substituted property"]:::proven
+  n563["N1 · Inputs decided by other provisions"]:::notFormalized
+  n564["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n565["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1575,59 +1580,69 @@ graph TD
   n172 --> n549
   n109 --> n550
   n198 --> n550
-  n44 --> n551
-  n45 --> n551
-  n57 --> n551
-  n60 --> n551
-  n77 --> n551
-  n78 --> n551
-  n80 --> n551
-  n101 --> n551
-  n102 --> n551
-  n103 --> n551
-  n44 --> n554
-  n45 --> n554
-  n53 --> n554
-  n55 --> n554
-  n56 --> n554
-  n58 --> n554
-  n73 --> n554
-  n74 --> n554
-  n75 --> n554
-  n76 --> n554
-  n81 --> n554
-  n82 --> n554
-  n83 --> n554
-  n84 --> n554
-  n85 --> n554
-  n87 --> n554
-  n88 --> n554
-  n89 --> n554
-  n90 --> n554
-  n91 --> n554
-  n92 --> n554
-  n93 --> n554
-  n94 --> n554
-  n97 --> n554
-  n100 --> n554
-  n552 --> n554
-  n553 --> n554
-  n554 --> n555
+  n334 --> n551
+  n283 --> n552
+  n256 --> n552
+  n165 --> n552
+  n224 --> n553
+  n552 --> n553
+  n198 --> n554
+  n407 --> n554
+  n369 --> n555
+  n127 --> n555
   n44 --> n556
-  n50 --> n556
-  n11 --> n557
-  n1 --> n558
-  n5 --> n558
-  n6 --> n558
-  n8 --> n558
-  n37 --> n558
-  n557 --> n558
-  n38 --> n558
-  n30 --> n559
-  n32 --> n560
-  n34 --> n560
-  n39 --> n560
-  n42 --> n560
+  n45 --> n556
+  n57 --> n556
+  n60 --> n556
+  n77 --> n556
+  n78 --> n556
+  n80 --> n556
+  n101 --> n556
+  n102 --> n556
+  n103 --> n556
+  n44 --> n559
+  n45 --> n559
+  n53 --> n559
+  n55 --> n559
+  n56 --> n559
+  n58 --> n559
+  n73 --> n559
+  n74 --> n559
+  n75 --> n559
+  n76 --> n559
+  n81 --> n559
+  n82 --> n559
+  n83 --> n559
+  n84 --> n559
+  n85 --> n559
+  n87 --> n559
+  n88 --> n559
+  n89 --> n559
+  n90 --> n559
+  n91 --> n559
+  n92 --> n559
+  n93 --> n559
+  n94 --> n559
+  n97 --> n559
+  n100 --> n559
+  n557 --> n559
+  n558 --> n559
+  n559 --> n560
+  n44 --> n561
+  n50 --> n561
+  n11 --> n562
+  n1 --> n563
+  n5 --> n563
+  n6 --> n563
+  n8 --> n563
+  n37 --> n563
+  n562 --> n563
+  n38 --> n563
+  n30 --> n564
+  n32 --> n565
+  n34 --> n565
+  n39 --> n565
+  n42 --> n565
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2195,16 +2210,21 @@ graph TD
   n548["R518"]:::proven
   n549["R519"]:::proven
   n550["R520"]:::proven
-  n551["R70"]:::proven
-  n552["R87"]:::proven
-  n553["R94"]:::proven
-  n554["R35"]:::proven
-  n555["R48"]:::proven
-  n556["R11"]:::proven
-  n557["R2"]:::proven
-  n558["N1"]:::notFormalized
-  n559["N2"]:::notFormalized
-  n560["N4"]:::notFormalized
+  n551["R521"]:::proven
+  n552["R522"]:::proven
+  n553["R523"]:::proven
+  n554["R524"]:::proven
+  n555["R525"]:::proven
+  n556["R70"]:::proven
+  n557["R87"]:::proven
+  n558["R94"]:::proven
+  n559["R35"]:::proven
+  n560["R48"]:::proven
+  n561["R11"]:::proven
+  n562["R2"]:::proven
+  n563["N1"]:::notFormalized
+  n564["N2"]:::notFormalized
+  n565["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3296,68 +3316,78 @@ graph TD
   n172 -.-> n549
   n109 -.-> n550
   n198 -.-> n550
-  n44 --> n551
-  n57 --> n551
-  n45 --> n551
-  n101 --> n551
-  n102 --> n551
-  n103 --> n551
-  n78 --> n551
-  n77 --> n551
-  n80 --> n551
-  n60 -.-> n551
-  n93 --> n554
-  n55 --> n554
-  n94 --> n554
-  n81 --> n554
-  n91 --> n554
-  n84 --> n554
-  n58 --> n554
-  n87 --> n554
-  n97 --> n554
-  n553 --> n554
-  n44 --> n554
-  n73 --> n554
-  n56 --> n554
-  n100 --> n554
-  n92 --> n554
-  n85 --> n554
-  n53 --> n554
-  n45 --> n554
-  n89 --> n554
-  n90 --> n554
-  n552 --> n554
-  n82 --> n554
-  n74 --> n554
-  n83 --> n554
-  n76 --> n554
-  n75 --> n554
-  n88 -.-> n554
-  n55 --> n555
-  n554 --> n555
-  n81 --> n555
-  n91 --> n555
-  n84 --> n555
-  n58 --> n555
-  n87 --> n555
-  n73 --> n555
-  n45 --> n555
-  n100 --> n555
-  n44 -.-> n556
-  n50 -.-> n556
-  n11 -.-> n557
-  n1 -.-> n558
-  n5 -.-> n558
-  n6 -.-> n558
-  n8 -.-> n558
-  n37 -.-> n558
-  n557 -.-> n558
-  n38 -.-> n558
-  n30 -.-> n559
-  n32 -.-> n560
-  n34 -.-> n560
-  n39 -.-> n560
-  n42 -.-> n560
+  n334 -.-> n551
+  n283 -.-> n552
+  n256 -.-> n552
+  n165 -.-> n552
+  n224 -.-> n553
+  n552 -.-> n553
+  n407 --> n554
+  n198 -.-> n554
+  n369 -.-> n555
+  n127 -.-> n555
+  n44 --> n556
+  n57 --> n556
+  n45 --> n556
+  n101 --> n556
+  n102 --> n556
+  n103 --> n556
+  n78 --> n556
+  n77 --> n556
+  n80 --> n556
+  n60 -.-> n556
+  n93 --> n559
+  n55 --> n559
+  n94 --> n559
+  n81 --> n559
+  n91 --> n559
+  n84 --> n559
+  n58 --> n559
+  n87 --> n559
+  n97 --> n559
+  n558 --> n559
+  n44 --> n559
+  n73 --> n559
+  n56 --> n559
+  n100 --> n559
+  n92 --> n559
+  n85 --> n559
+  n53 --> n559
+  n45 --> n559
+  n89 --> n559
+  n90 --> n559
+  n557 --> n559
+  n82 --> n559
+  n74 --> n559
+  n83 --> n559
+  n76 --> n559
+  n75 --> n559
+  n88 -.-> n559
+  n55 --> n560
+  n559 --> n560
+  n81 --> n560
+  n91 --> n560
+  n84 --> n560
+  n58 --> n560
+  n87 --> n560
+  n73 --> n560
+  n45 --> n560
+  n100 --> n560
+  n44 -.-> n561
+  n50 -.-> n561
+  n11 -.-> n562
+  n1 -.-> n563
+  n5 -.-> n563
+  n6 -.-> n563
+  n8 -.-> n563
+  n37 -.-> n563
+  n562 -.-> n563
+  n38 -.-> n563
+  n30 -.-> n564
+  n32 -.-> n565
+  n34 -.-> n565
+  n39 -.-> n565
+  n42 -.-> n565
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4967,7 +4997,7 @@ A corporation's Canadian manufacturing and processing profits are its adjusted b
 
 Exploration, development and oil and gas property expenses are pooled, less assistance, proceeds and amounts deducted; the exploration pool is deductible in full (for a principal-business corporation, up to its income less intercorporate dividends), the development pool at 30% and the oil and gas property pool at 10%, each after share inventory income and with a bonus for accelerated expenses of the year; a negative oil and gas pool reduces the development pool, and a negative exploration or development pool is income. Proven: a pool is never both positive and negative, the exploration deduction never exceeds the pool and is all of it for others, the plain rates are 10% and 30%, and the cascade.
 
-**Lean:** [`Canteen.ITA.ResourcePools.Pool.balance`](../../Canteen/ITA/S66/ResourcePools.lean#L52), [`Canteen.ITA.ResourcePools.Pool.negative`](../../Canteen/ITA/S66/ResourcePools.lean#L55), [`Canteen.ITA.ResourcePools.Pool.bonus`](../../Canteen/ITA/S66/ResourcePools.lean#L58), [`Canteen.ITA.ResourcePools.ceeLimit`](../../Canteen/ITA/S66/ResourcePools.lean#L115), [`Canteen.ITA.ResourcePools.cdeLimit`](../../Canteen/ITA/S66/ResourcePools.lean#L102), [`Canteen.ITA.ResourcePools.cogpeLimit`](../../Canteen/ITA/S66/ResourcePools.lean#L85), [`Canteen.ITA.ResourcePools.inclusion`](../../Canteen/ITA/S66/ResourcePools.lean#L121), [`Canteen.ITA.ResourcePools.not_both`](../../Canteen/ITA/S66/ResourcePools.lean#L135), [`Canteen.ITA.ResourcePools.cee_whole`](../../Canteen/ITA/S66/ResourcePools.lean#L139), [`Canteen.ITA.ResourcePools.cee_le`](../../Canteen/ITA/S66/ResourcePools.lean#L142), [`Canteen.ITA.ResourcePools.cogpe_ten`](../../Canteen/ITA/S66/ResourcePools.lean#L148), [`Canteen.ITA.ResourcePools.cascade`](../../Canteen/ITA/S66/ResourcePools.lean#L153), [`Canteen.ITA.ResourcePools.cde_thirty`](../../Canteen/ITA/S66/ResourcePools.lean#L156)
+**Lean:** [`Canteen.ITA.ResourcePools.Pool.balance`](../../Canteen/ITA/S66/ResourcePools.lean#L54), [`Canteen.ITA.ResourcePools.Pool.negative`](../../Canteen/ITA/S66/ResourcePools.lean#L57), [`Canteen.ITA.ResourcePools.Pool.bonus`](../../Canteen/ITA/S66/ResourcePools.lean#L60), [`Canteen.ITA.ResourcePools.ceeLimit`](../../Canteen/ITA/S66/ResourcePools.lean#L117), [`Canteen.ITA.ResourcePools.cdeLimit`](../../Canteen/ITA/S66/ResourcePools.lean#L104), [`Canteen.ITA.ResourcePools.cogpeLimit`](../../Canteen/ITA/S66/ResourcePools.lean#L87), [`Canteen.ITA.ResourcePools.inclusion`](../../Canteen/ITA/S66/ResourcePools.lean#L123), [`Canteen.ITA.ResourcePools.not_both`](../../Canteen/ITA/S66/ResourcePools.lean#L137), [`Canteen.ITA.ResourcePools.cee_whole`](../../Canteen/ITA/S66/ResourcePools.lean#L141), [`Canteen.ITA.ResourcePools.cee_le`](../../Canteen/ITA/S66/ResourcePools.lean#L144), [`Canteen.ITA.ResourcePools.cogpe_ten`](../../Canteen/ITA/S66/ResourcePools.lean#L150), [`Canteen.ITA.ResourcePools.cascade`](../../Canteen/ITA/S66/ResourcePools.lean#L155), [`Canteen.ITA.ResourcePools.cde_thirty`](../../Canteen/ITA/S66/ResourcePools.lean#L158)
 
 ### R170. Flow-through shares
 
@@ -5175,7 +5205,7 @@ A money lender's loss on a share or debt held in its lending business, or a trad
 
 A private Canadian corporation is a CCPC unless non-residents and public corporations control it (as a group, in fact, or on aggregating their shares), or a class of its shares is listed (or, for the income pools, it elected out); a private corporation that is not a CCPC but is controlled by Canadian resident individuals (or would be on aggregating their shares) is a substantive CCPC. Proven: a foreign majority or a listing excludes it, the two statuses exclude each other, and the election matters only for the pools.
 
-**Lean:** [`Canteen.ITA.CcpcStatus.votes`](../../Canteen/ITA/S125/CcpcStatus.lean#L51), [`Canteen.ITA.CcpcStatus.ccpc`](../../Canteen/ITA/S125/CcpcStatus.lean#L57), [`Canteen.ITA.CcpcStatus.substantive`](../../Canteen/ITA/S125/CcpcStatus.lean#L62), [`Canteen.ITA.CcpcStatus.foreign_majority`](../../Canteen/ITA/S125/CcpcStatus.lean#L76), [`Canteen.ITA.CcpcStatus.listed_out`](../../Canteen/ITA/S125/CcpcStatus.lean#L79), [`Canteen.ITA.CcpcStatus.exclusive`](../../Canteen/ITA/S125/CcpcStatus.lean#L82), [`Canteen.ITA.CcpcStatus.election_pools_only`](../../Canteen/ITA/S125/CcpcStatus.lean#L85)
+**Lean:** [`Canteen.ITA.CcpcStatus.votes`](../../Canteen/ITA/S125/CcpcStatus.lean#L53), [`Canteen.ITA.CcpcStatus.ccpc`](../../Canteen/ITA/S125/CcpcStatus.lean#L59), [`Canteen.ITA.CcpcStatus.substantive`](../../Canteen/ITA/S125/CcpcStatus.lean#L64), [`Canteen.ITA.CcpcStatus.foreign_majority`](../../Canteen/ITA/S125/CcpcStatus.lean#L78), [`Canteen.ITA.CcpcStatus.listed_out`](../../Canteen/ITA/S125/CcpcStatus.lean#L81), [`Canteen.ITA.CcpcStatus.exclusive`](../../Canteen/ITA/S125/CcpcStatus.lean#L84), [`Canteen.ITA.CcpcStatus.election_pools_only`](../../Canteen/ITA/S125/CcpcStatus.lean#L87)
 
 ### R196. Goodwill and class 14.1
 
@@ -5431,7 +5461,7 @@ A foreign affiliate's income from selling property whose cost is relevant to a C
 
 A business deducts the payments it makes, under allocations in proportion to patronage held out to its customers, within the year or 12 months after; if it does not allocate to all customers at the same rate, only up to its income from member business plus its non-member allocations, the rest carried forward against later member income. It withholds 15% of each payment to a taxable Canadian resident beyond $100 in the calendar year, and the recipient includes the payment unless it relates to consumer goods or services. Proven: the deduction never exceeds the payments, withholding never exceeds 15%, the first $100 is never withheld on, and the carryforward never exceeds what was left undeducted.
 
-**Lean:** [`Canteen.ITA.PatronageDividends.Year.paid`](../../Canteen/ITA/S135/PatronageDividends.lean#L44), [`Canteen.ITA.PatronageDividends.Year.nonMemberPaid`](../../Canteen/ITA/S135/PatronageDividends.lean#L46), [`Canteen.ITA.PatronageDividends.Year.deduction`](../../Canteen/ITA/S135/PatronageDividends.lean#L48), [`Canteen.ITA.PatronageDividends.Year.undeducted`](../../Canteen/ITA/S135/PatronageDividends.lean#L52), [`Canteen.ITA.PatronageDividends.carryforward`](../../Canteen/ITA/S135/PatronageDividends.lean#L56), [`Canteen.ITA.PatronageDividends.withholding`](../../Canteen/ITA/S135/PatronageDividends.lean#L61), [`Canteen.ITA.PatronageDividends.inclusion`](../../Canteen/ITA/S135/PatronageDividends.lean#L65), [`Canteen.ITA.PatronageDividends.deduction_le`](../../Canteen/ITA/S135/PatronageDividends.lean#L74), [`Canteen.ITA.PatronageDividends.withholding_le`](../../Canteen/ITA/S135/PatronageDividends.lean#L82), [`Canteen.ITA.PatronageDividends.first_hundred`](../../Canteen/ITA/S135/PatronageDividends.lean#L88), [`Canteen.ITA.PatronageDividends.carry_le`](../../Canteen/ITA/S135/PatronageDividends.lean#L93)
+**Lean:** [`Canteen.ITA.PatronageDividends.Year.paid`](../../Canteen/ITA/S135/PatronageDividends.lean#L46), [`Canteen.ITA.PatronageDividends.Year.nonMemberPaid`](../../Canteen/ITA/S135/PatronageDividends.lean#L48), [`Canteen.ITA.PatronageDividends.Year.deduction`](../../Canteen/ITA/S135/PatronageDividends.lean#L50), [`Canteen.ITA.PatronageDividends.Year.undeducted`](../../Canteen/ITA/S135/PatronageDividends.lean#L54), [`Canteen.ITA.PatronageDividends.carryforward`](../../Canteen/ITA/S135/PatronageDividends.lean#L58), [`Canteen.ITA.PatronageDividends.withholding`](../../Canteen/ITA/S135/PatronageDividends.lean#L63), [`Canteen.ITA.PatronageDividends.inclusion`](../../Canteen/ITA/S135/PatronageDividends.lean#L67), [`Canteen.ITA.PatronageDividends.deduction_le`](../../Canteen/ITA/S135/PatronageDividends.lean#L76), [`Canteen.ITA.PatronageDividends.withholding_le`](../../Canteen/ITA/S135/PatronageDividends.lean#L84), [`Canteen.ITA.PatronageDividends.first_hundred`](../../Canteen/ITA/S135/PatronageDividends.lean#L90), [`Canteen.ITA.PatronageDividends.carry_le`](../../Canteen/ITA/S135/PatronageDividends.lean#L95)
 
 ### R228. Currency gains and losses on repaying an upstream loan
 
@@ -5647,7 +5677,7 @@ A non-resident insurer pays no ordinary branch tax. It pays 25% of what it elect
 
 A Canadian public corporation investing (or holding real capital property) with at least 95% of its share value redeemable on demand is a mutual fund corporation, unless maintained for non-residents while holding taxable Canadian property and issuing them shares, or held more than 10% by a controlling person or group (except in its first two years with that group's shares worth $5 million or less). Its elected dividends are capital gains dividends to the extent of its capital gains dividend account (late elections cost the lesser of 1% and $500 a year). Each year it adds the least of 28% of taxable income, 28% of taxed capital gains and its Part I tax to its refundable capital gains tax on hand, and recovers 14% of its capital gains dividends and capital gains redemptions (redemptions' share of that account grossed up and of its unrealized gains), up to the account; refunds reduce the dividend account by 100/14. Proven: the refund within the account, the addition within 28% of taxable income, capital gains dividends within the dividend account, refunds plus the account conserved, the late penalty within $500 a year, start-ups exempt from the concentration test, a pro rata portion within the balance.
 
-**Lean:** [`Canteen.ITA.MutualFundCorporations.Corporation.basic`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L60), [`Canteen.ITA.MutualFundCorporations.Corporation.nonResidentTaint`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L63), [`Canteen.ITA.MutualFundCorporations.Corporation.startUp`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L66), [`Canteen.ITA.MutualFundCorporations.Corporation.concentrated`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L69), [`Canteen.ITA.MutualFundCorporations.Corporation.mutualFund`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L72), [`Canteen.ITA.MutualFundCorporations.latePenalty`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L76), [`Canteen.ITA.MutualFundCorporations.Year.addition`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L102), [`Canteen.ITA.MutualFundCorporations.Year.capitalGainsRedemptions`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L106), [`Canteen.ITA.MutualFundCorporations.Year.refund`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L114), [`Canteen.ITA.MutualFundCorporations.step`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L134), [`Canteen.ITA.MutualFundCorporations.run`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L146), [`Canteen.ITA.MutualFundCorporations.tcpApplies`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L152), [`Canteen.ITA.MutualFundCorporations.tcpBalance`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L155), [`Canteen.ITA.MutualFundCorporations.proRata`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L159), [`Canteen.ITA.MutualFundCorporations.refund_le`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L164), [`Canteen.ITA.MutualFundCorporations.addition_le`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L166), [`Canteen.ITA.MutualFundCorporations.dividend_le`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L169), [`Canteen.ITA.MutualFundCorporations.conserved`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L173), [`Canteen.ITA.MutualFundCorporations.refunds_le`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L182), [`Canteen.ITA.MutualFundCorporations.penalty_le`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L187), [`Canteen.ITA.MutualFundCorporations.start_up`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L189), [`Canteen.ITA.MutualFundCorporations.proRata_le`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L193)
+**Lean:** [`Canteen.ITA.MutualFundCorporations.Corporation.basic`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L62), [`Canteen.ITA.MutualFundCorporations.Corporation.nonResidentTaint`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L65), [`Canteen.ITA.MutualFundCorporations.Corporation.startUp`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L68), [`Canteen.ITA.MutualFundCorporations.Corporation.concentrated`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L71), [`Canteen.ITA.MutualFundCorporations.Corporation.mutualFund`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L74), [`Canteen.ITA.MutualFundCorporations.latePenalty`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L78), [`Canteen.ITA.MutualFundCorporations.Year.addition`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L104), [`Canteen.ITA.MutualFundCorporations.Year.capitalGainsRedemptions`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L108), [`Canteen.ITA.MutualFundCorporations.Year.refund`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L116), [`Canteen.ITA.MutualFundCorporations.step`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L136), [`Canteen.ITA.MutualFundCorporations.run`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L148), [`Canteen.ITA.MutualFundCorporations.tcpApplies`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L154), [`Canteen.ITA.MutualFundCorporations.tcpBalance`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L157), [`Canteen.ITA.MutualFundCorporations.proRata`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L161), [`Canteen.ITA.MutualFundCorporations.refund_le`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L166), [`Canteen.ITA.MutualFundCorporations.addition_le`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L168), [`Canteen.ITA.MutualFundCorporations.dividend_le`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L171), [`Canteen.ITA.MutualFundCorporations.conserved`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L175), [`Canteen.ITA.MutualFundCorporations.refunds_le`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L184), [`Canteen.ITA.MutualFundCorporations.penalty_le`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L189), [`Canteen.ITA.MutualFundCorporations.start_up`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L191), [`Canteen.ITA.MutualFundCorporations.proRata_le`](../../Canteen/ITA/S131/MutualFundCorporations.lean#L195)
 
 ### R255. Securities lending arrangements
 
@@ -6055,7 +6085,7 @@ An eligible distribution is not income and 52(2) does not apply. It must be on a
 
 Corporations, partnerships and similar holders include interest on a debt obligation (other than income bonds and debentures, NISA and indexed debt obligations) as it accrues, or earlier when received or receivable, to the extent not included before; other holders include interest accrued on investment contracts to each anniversary day; neither applies to the part of a year an obligation is impaired with a 20(1)(l)(ii) deduction. The cost-recovery part of a strip bond's proceeds is not income; inducements paid to a member for a partnership's activities are the partnership's; NISA Fund No. 2 balances are deemed paid out before an acquisition of control; and a Canadian housing unit held under 365 days, absent a listed life event, is business inventory whose loss is nil. Proven: impaired obligations accrue nothing; received interest is always included by an annual accrual holder; income bonds never accrue; a year's holding is never a flip; and a flip's loss is nil.
 
-**Lean:** [`Canteen.ITA.AccrualRules.Holder`](../../Canteen/ITA/S12/AccrualRules.lean#L48), [`Canteen.ITA.AccrualRules.Kind`](../../Canteen/ITA/S12/AccrualRules.lean#L56), [`Canteen.ITA.AccrualRules.excludedFrom3`](../../Canteen/ITA/S12/AccrualRules.lean#L68), [`Canteen.ITA.AccrualRules.investmentContract`](../../Canteen/ITA/S12/AccrualRules.lean#L73), [`Canteen.ITA.AccrualRules.anniversaries`](../../Canteen/ITA/S12/AccrualRules.lean#L78), [`Canteen.ITA.AccrualRules.Obligation`](../../Canteen/ITA/S12/AccrualRules.lean#L89), [`Canteen.ITA.AccrualRules.Obligation.inclusion`](../../Canteen/ITA/S12/AccrualRules.lean#L108), [`Canteen.ITA.AccrualRules.stripIncome`](../../Canteen/ITA/S12/AccrualRules.lean#L118), [`Canteen.ITA.AccrualRules.inducementRecipient`](../../Canteen/ITA/S12/AccrualRules.lean#L121), [`Canteen.ITA.AccrualRules.nisaPaidOut`](../../Canteen/ITA/S12/AccrualRules.lean#L125), [`Canteen.ITA.AccrualRules.LifeEvent`](../../Canteen/ITA/S12/AccrualRules.lean#L129), [`Canteen.ITA.AccrualRules.Flip`](../../Canteen/ITA/S12/AccrualRules.lean#L134), [`Canteen.ITA.AccrualRules.Flip.excused`](../../Canteen/ITA/S12/AccrualRules.lean#L147), [`Canteen.ITA.AccrualRules.Flip.flipped`](../../Canteen/ITA/S12/AccrualRules.lean#L154), [`Canteen.ITA.AccrualRules.Flip.businessResult`](../../Canteen/ITA/S12/AccrualRules.lean#L158), [`Canteen.ITA.AccrualRules.impaired_nil`](../../Canteen/ITA/S12/AccrualRules.lean#L163), [`Canteen.ITA.AccrualRules.received_included`](../../Canteen/ITA/S12/AccrualRules.lean#L167), [`Canteen.ITA.AccrualRules.income_bond`](../../Canteen/ITA/S12/AccrualRules.lean#L174), [`Canteen.ITA.AccrualRules.year_not_flip`](../../Canteen/ITA/S12/AccrualRules.lean#L178), [`Canteen.ITA.AccrualRules.flip_loss_nil`](../../Canteen/ITA/S12/AccrualRules.lean#L183), [`Canteen.ITA.AccrualRules.explain`](../../Canteen/ITA/S12/AccrualRules.lean#L189)
+**Lean:** [`Canteen.ITA.AccrualRules.Holder`](../../Canteen/ITA/S12/AccrualRules.lean#L50), [`Canteen.ITA.AccrualRules.Kind`](../../Canteen/ITA/S12/AccrualRules.lean#L58), [`Canteen.ITA.AccrualRules.excludedFrom3`](../../Canteen/ITA/S12/AccrualRules.lean#L70), [`Canteen.ITA.AccrualRules.investmentContract`](../../Canteen/ITA/S12/AccrualRules.lean#L75), [`Canteen.ITA.AccrualRules.anniversaries`](../../Canteen/ITA/S12/AccrualRules.lean#L80), [`Canteen.ITA.AccrualRules.Obligation`](../../Canteen/ITA/S12/AccrualRules.lean#L91), [`Canteen.ITA.AccrualRules.Obligation.inclusion`](../../Canteen/ITA/S12/AccrualRules.lean#L110), [`Canteen.ITA.AccrualRules.stripIncome`](../../Canteen/ITA/S12/AccrualRules.lean#L120), [`Canteen.ITA.AccrualRules.inducementRecipient`](../../Canteen/ITA/S12/AccrualRules.lean#L123), [`Canteen.ITA.AccrualRules.nisaPaidOut`](../../Canteen/ITA/S12/AccrualRules.lean#L127), [`Canteen.ITA.AccrualRules.LifeEvent`](../../Canteen/ITA/S12/AccrualRules.lean#L131), [`Canteen.ITA.AccrualRules.Flip`](../../Canteen/ITA/S12/AccrualRules.lean#L136), [`Canteen.ITA.AccrualRules.Flip.excused`](../../Canteen/ITA/S12/AccrualRules.lean#L149), [`Canteen.ITA.AccrualRules.Flip.flipped`](../../Canteen/ITA/S12/AccrualRules.lean#L156), [`Canteen.ITA.AccrualRules.Flip.businessResult`](../../Canteen/ITA/S12/AccrualRules.lean#L160), [`Canteen.ITA.AccrualRules.impaired_nil`](../../Canteen/ITA/S12/AccrualRules.lean#L165), [`Canteen.ITA.AccrualRules.received_included`](../../Canteen/ITA/S12/AccrualRules.lean#L169), [`Canteen.ITA.AccrualRules.income_bond`](../../Canteen/ITA/S12/AccrualRules.lean#L176), [`Canteen.ITA.AccrualRules.year_not_flip`](../../Canteen/ITA/S12/AccrualRules.lean#L180), [`Canteen.ITA.AccrualRules.flip_loss_nil`](../../Canteen/ITA/S12/AccrualRules.lean#L185), [`Canteen.ITA.AccrualRules.explain`](../../Canteen/ITA/S12/AccrualRules.lean#L191)
 
 ### R306. Lenders' reserves and bad debts
 
@@ -6335,7 +6365,7 @@ Insurers' properties are identical only within the same kind of designated insur
 
 Anyone undertaking insurance risks carries on an insurance business; a multinational Canadian life insurer or a non-resident insurer counts only its Canadian business and the revenue and gains of designated insurance property; a foreign business not more than 90% arm's length foreign risk is designated, bringing its specified Canadian risks (including those deemed by 95(2)(a.21) or an avoidance purpose, and ceding income) into the Canadian business and its affiliates' arrangements into non-active income; carrying costs of idle land and construction are capitalized, also through affiliates; interest is deductible only for designated property and policy deposits; and foreign tax on a life insurer's insurance business gets no relief. Proven: undesignated property changes nothing in the Canadian computation, and the interest allowed never exceeds the interest paid.
 
-**Lean:** [`Canteen.ITA.MultinationalInsurers.insuranceBusiness`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L53), [`Canteen.ITA.MultinationalInsurers.Insurer.split`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L66), [`Canteen.ITA.MultinationalInsurers.investmentRevenue`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L79), [`Canteen.ITA.MultinationalInsurers.gains`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L82), [`Canteen.ITA.MultinationalInsurers.markToMarketRules`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L86), [`Canteen.ITA.MultinationalInsurers.undesignated_ignored`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L89), [`Canteen.ITA.MultinationalInsurers.designatedForeign`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L96), [`Canteen.ITA.MultinationalInsurers.InsuredRisk.specifiedCanadian`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L110), [`Canteen.ITA.MultinationalInsurers.treatment`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L122), [`Canteen.ITA.MultinationalInsurers.addedToCanada`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L140), [`Canteen.ITA.MultinationalInsurers.Period.included`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L170), [`Canteen.ITA.MultinationalInsurers.Period.addedTo`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L172), [`Canteen.ITA.MultinationalInsurers.completed`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L179), [`Canteen.ITA.MultinationalInsurers.interestDeductible`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L193), [`Canteen.ITA.MultinationalInsurers.premiumReserveAllowed`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L197), [`Canteen.ITA.MultinationalInsurers.foreignTaxRelief`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L200), [`Canteen.ITA.MultinationalInsurers.interest_le`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L203), [`Canteen.ITA.MultinationalInsurers.explain`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L214)
+**Lean:** [`Canteen.ITA.MultinationalInsurers.insuranceBusiness`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L55), [`Canteen.ITA.MultinationalInsurers.Insurer.split`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L68), [`Canteen.ITA.MultinationalInsurers.investmentRevenue`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L81), [`Canteen.ITA.MultinationalInsurers.gains`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L84), [`Canteen.ITA.MultinationalInsurers.markToMarketRules`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L88), [`Canteen.ITA.MultinationalInsurers.undesignated_ignored`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L91), [`Canteen.ITA.MultinationalInsurers.designatedForeign`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L98), [`Canteen.ITA.MultinationalInsurers.InsuredRisk.specifiedCanadian`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L112), [`Canteen.ITA.MultinationalInsurers.treatment`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L124), [`Canteen.ITA.MultinationalInsurers.addedToCanada`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L142), [`Canteen.ITA.MultinationalInsurers.Period.included`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L172), [`Canteen.ITA.MultinationalInsurers.Period.addedTo`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L174), [`Canteen.ITA.MultinationalInsurers.completed`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L181), [`Canteen.ITA.MultinationalInsurers.interestDeductible`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L195), [`Canteen.ITA.MultinationalInsurers.premiumReserveAllowed`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L199), [`Canteen.ITA.MultinationalInsurers.foreignTaxRelief`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L202), [`Canteen.ITA.MultinationalInsurers.interest_le`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L205), [`Canteen.ITA.MultinationalInsurers.explain`](../../Canteen/ITA/S138/MultinationalInsurers.lean#L216)
 
 ### R341. The IFRS 17 transition: signs, reporting, excluded policies and continuity
 
@@ -7784,6 +7814,46 @@ A vendor selling substantially all of a business's property, receivables include
 An insurance agent or broker reserves for unearned commissions on non-life policies, not under 20(1)(m), but at the lesser of the unexpired part of each commission (by days of the policy after the year) and what 20(1)(m) would allow, and includes last year's reserve. A prospector, or a grubstaker who financed one, receiving shares for a mining property includes nothing on receipt and has a nil cost for them; an individual or a partnership not made up of taxable Canadian corporations includes, when it disposes of the shares (first in, first out), the lesser of their value when received and when disposed of.
 
 **Lean:** [`Canteen.ITA.AgentsAndProspectors.Commission`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L37), [`Canteen.ITA.AgentsAndProspectors.Commission.counts`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L48), [`Canteen.ITA.AgentsAndProspectors.Commission.unexpired`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L50), [`Canteen.ITA.AgentsAndProspectors.reserve`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L54), [`Canteen.ITA.AgentsAndProspectors.net`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L58), [`Canteen.ITA.AgentsAndProspectors.Recipient`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L63), [`Canteen.ITA.AgentsAndProspectors.Recipient.includesOnDisposition`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L73), [`Canteen.ITA.AgentsAndProspectors.Lot`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L79), [`Canteen.ITA.AgentsAndProspectors.dispose`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L85), [`Canteen.ITA.AgentsAndProspectors.inclusion`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L95), [`Canteen.ITA.AgentsAndProspectors.shareCostForProperty`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L99), [`Canteen.ITA.AgentsAndProspectors.propertyCostForShare`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L101), [`Canteen.ITA.AgentsAndProspectors.life_excluded`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L105), [`Canteen.ITA.AgentsAndProspectors.reserve_le_20m`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L108), [`Canteen.ITA.AgentsAndProspectors.corporation_nil`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L111), [`Canteen.ITA.AgentsAndProspectors.explain`](../../Canteen/ITA/S32/AgentsAndProspectors.lean#L113)
+
+### R521. Deemed interest on prescribed debt obligations
+
+**Status:** proven · **Citation:** ITA 12(9); Income Tax Regulations 7000 · **Uses:** R305
+
+A holder of a zero-coupon or stripped debt, a debt with rising interest (other than a government step-up bond with fixed, non-falling rates) or a debt with contingent interest is deemed to accrue interest each year: for zero-coupon and stripped debt, at the greatest compound rate, over every maturity, surrender or retraction circumstance, that makes the present value of the payments equal the cost; for rising interest, the greater of the year's maximum interest and the compound amount (or, with fixed non-falling rates, the compound amount); and for contingent interest, the maximum that could be payable. Bonuses and premiums are interest; foreseeable conversions continue the first interest.
+
+**Lean:** [`Canteen.ITA.PrescribedDebtAccrual.Payment`](../../Canteen/ITA/S12/PrescribedDebtAccrual.lean#L41), [`Canteen.ITA.PrescribedDebtAccrual.discount`](../../Canteen/ITA/S12/PrescribedDebtAccrual.lean#L47), [`Canteen.ITA.PrescribedDebtAccrual.presentValue`](../../Canteen/ITA/S12/PrescribedDebtAccrual.lean#L50), [`Canteen.ITA.PrescribedDebtAccrual.solve`](../../Canteen/ITA/S12/PrescribedDebtAccrual.lean#L52), [`Canteen.ITA.PrescribedDebtAccrual.rateFor`](../../Canteen/ITA/S12/PrescribedDebtAccrual.lean#L61), [`Canteen.ITA.PrescribedDebtAccrual.bestRate`](../../Canteen/ITA/S12/PrescribedDebtAccrual.lean#L64), [`Canteen.ITA.PrescribedDebtAccrual.accrual`](../../Canteen/ITA/S12/PrescribedDebtAccrual.lean#L68), [`Canteen.ITA.PrescribedDebtAccrual.Kind`](../../Canteen/ITA/S12/PrescribedDebtAccrual.lean#L76), [`Canteen.ITA.PrescribedDebtAccrual.Kind.prescribed`](../../Canteen/ITA/S12/PrescribedDebtAccrual.lean#L86), [`Canteen.ITA.PrescribedDebtAccrual.Obligation`](../../Canteen/ITA/S12/PrescribedDebtAccrual.lean#L91), [`Canteen.ITA.PrescribedDebtAccrual.Obligation.prescribed`](../../Canteen/ITA/S12/PrescribedDebtAccrual.lean#L103), [`Canteen.ITA.PrescribedDebtAccrual.Obligation.rate`](../../Canteen/ITA/S12/PrescribedDebtAccrual.lean#L105), [`Canteen.ITA.PrescribedDebtAccrual.Obligation.schedule`](../../Canteen/ITA/S12/PrescribedDebtAccrual.lean#L107), [`Canteen.ITA.PrescribedDebtAccrual.Obligation.deemed`](../../Canteen/ITA/S12/PrescribedDebtAccrual.lean#L111), [`Canteen.ITA.PrescribedDebtAccrual.indexed_nil`](../../Canteen/ITA/S12/PrescribedDebtAccrual.lean#L125), [`Canteen.ITA.PrescribedDebtAccrual.ordinary_nil`](../../Canteen/ITA/S12/PrescribedDebtAccrual.lean#L128), [`Canteen.ITA.PrescribedDebtAccrual.rising_at_least_max`](../../Canteen/ITA/S12/PrescribedDebtAccrual.lean#L131), [`Canteen.ITA.PrescribedDebtAccrual.explain`](../../Canteen/ITA/S12/PrescribedDebtAccrual.lean#L136)
+
+### R522. Investment corporations and cooperative corporations
+
+**Status:** proven · **Citation:** ITA 130, 136 · **Uses:** R254, R227, R136
+
+A Canadian public corporation holding at least 80% securities and cash, earning at least 95% of its income from them, 85% of its revenue in Canada and at most 25% from interest, with no more than 10% in one issuer, no 25% holder, and distributing 85% of 2/3 of its ordinary income and its net intercorporate dividends, is an investment corporation: it deducts 20% of its taxable income over its taxed capital gains and uses the mutual fund corporation rules of 131. A cooperative corporation (patronage payments, one member one vote, 90% qualifying members and shares) is not a private corporation except for a listed set of provisions, the small business deduction among them.
+
+**Lean:** [`Canteen.ITA.SpecialCorporations.Investment`](../../Canteen/ITA/S130/SpecialCorporations.lean#L43), [`Canteen.ITA.SpecialCorporations.Investment.taxedCapitalGains`](../../Canteen/ITA/S130/SpecialCorporations.lean#L69), [`Canteen.ITA.SpecialCorporations.Investment.ordinaryIncome`](../../Canteen/ITA/S130/SpecialCorporations.lean#L73), [`Canteen.ITA.SpecialCorporations.Investment.requiredDistribution`](../../Canteen/ITA/S130/SpecialCorporations.lean#L75), [`Canteen.ITA.SpecialCorporations.Investment.qualifies`](../../Canteen/ITA/S130/SpecialCorporations.lean#L79), [`Canteen.ITA.SpecialCorporations.Investment.deduction`](../../Canteen/ITA/S130/SpecialCorporations.lean#L86), [`Canteen.ITA.SpecialCorporations.Investment.mutualFundRules`](../../Canteen/ITA/S130/SpecialCorporations.lean#L89), [`Canteen.ITA.SpecialCorporations.Purpose`](../../Canteen/ITA/S130/SpecialCorporations.lean#L94), [`Canteen.ITA.SpecialCorporations.Cooperative`](../../Canteen/ITA/S130/SpecialCorporations.lean#L98), [`Canteen.ITA.SpecialCorporations.Cooperative.isCooperative`](../../Canteen/ITA/S130/SpecialCorporations.lean#L112), [`Canteen.ITA.SpecialCorporations.privateProvisions`](../../Canteen/ITA/S130/SpecialCorporations.lean#L117), [`Canteen.ITA.SpecialCorporations.Cooperative.privateFor`](../../Canteen/ITA/S130/SpecialCorporations.lean#L124), [`Canteen.ITA.SpecialCorporations.deduction_le`](../../Canteen/ITA/S130/SpecialCorporations.lean#L130), [`Canteen.ITA.SpecialCorporations.private_not_public`](../../Canteen/ITA/S130/SpecialCorporations.lean#L135), [`Canteen.ITA.SpecialCorporations.one_vote`](../../Canteen/ITA/S130/SpecialCorporations.lean#L138), [`Canteen.ITA.SpecialCorporations.explain`](../../Canteen/ITA/S130/SpecialCorporations.lean#L141)
+
+### R523. Canadian, taxable Canadian, private and public corporations
+
+**Status:** proven · **Citation:** ITA 89(1) "Canadian corporation", "private corporation", "public corporation", "taxable Canadian corporation"; ITR 4800, 4803 · **Uses:** R195, R522
+
+A corporation resident in Canada is Canadian if incorporated in Canada (through a Canadian-law reorganization of Canadian corporations, if formed by one) or resident since June 18, 1971; it is public while listed in Canada, and otherwise from a complying election or designation, or an earlier listing, until it elects or is designated out; it is private if resident, not public and not controlled by public or federal Crown corporations. Electing in needs a class qualified for distribution with 150 (or 300) outside holders of a block and $500, counting the greatest number of groups of small holders, and insiders at 80% or less; electing out needs insiders above 90% and fewer than 50 (or 100) such holders.
+
+**Lean:** [`Canteen.ITA.CorporationClasses.Corporation`](../../Canteen/ITA/S89/CorporationClasses.lean#L64), [`Canteen.ITA.CorporationClasses.Corporation.canadian`](../../Canteen/ITA/S89/CorporationClasses.lean#L80), [`Canteen.ITA.CorporationClasses.Corporation.taxableCanadian`](../../Canteen/ITA/S89/CorporationClasses.lean#L83), [`Canteen.ITA.CorporationClasses.Kind`](../../Canteen/ITA/S89/CorporationClasses.lean#L87), [`Canteen.ITA.CorporationClasses.Event`](../../Canteen/ITA/S89/CorporationClasses.lean#L96), [`Canteen.ITA.CorporationClasses.Event.effective`](../../Canteen/ITA/S89/CorporationClasses.lean#L104), [`Canteen.ITA.CorporationClasses.History`](../../Canteen/ITA/S89/CorporationClasses.lean#L119), [`Canteen.ITA.CorporationClasses.History.listedAt`](../../Canteen/ITA/S89/CorporationClasses.lean#L128), [`Canteen.ITA.CorporationClasses.History.carried`](../../Canteen/ITA/S89/CorporationClasses.lean#L137), [`Canteen.ITA.CorporationClasses.History.firstYearDeemed`](../../Canteen/ITA/S89/CorporationClasses.lean#L147), [`Canteen.ITA.CorporationClasses.History.isPublic`](../../Canteen/ITA/S89/CorporationClasses.lean#L153), [`Canteen.ITA.CorporationClasses.Controller`](../../Canteen/ITA/S89/CorporationClasses.lean#L159), [`Canteen.ITA.CorporationClasses.PrivateFacts`](../../Canteen/ITA/S89/CorporationClasses.lean#L171), [`Canteen.ITA.CorporationClasses.PrivateFacts.isPrivate`](../../Canteen/ITA/S89/CorporationClasses.lean#L183), [`Canteen.ITA.CorporationClasses.lastBecamePrivate`](../../Canteen/ITA/S89/CorporationClasses.lean#L191), [`Canteen.ITA.CorporationClasses.blockSize`](../../Canteen/ITA/S89/CorporationClasses.lean#L200), [`Canteen.ITA.CorporationClasses.meets`](../../Canteen/ITA/S89/CorporationClasses.lean#L204), [`Canteen.ITA.CorporationClasses.Holder`](../../Canteen/ITA/S89/CorporationClasses.lean#L208), [`Canteen.ITA.CorporationClasses.Distribution.qualified`](../../Canteen/ITA/S89/CorporationClasses.lean#L227), [`Canteen.ITA.CorporationClasses.ShareClass`](../../Canteen/ITA/S89/CorporationClasses.lean#L231), [`Canteen.ITA.CorporationClasses.ShareClass.groupsValid`](../../Canteen/ITA/S89/CorporationClasses.lean#L258), [`Canteen.ITA.CorporationClasses.ShareClass.groupBound`](../../Canteen/ITA/S89/CorporationClasses.lean#L269), [`Canteen.ITA.CorporationClasses.ShareClass.groupsGreatest`](../../Canteen/ITA/S89/CorporationClasses.lean#L274), [`Canteen.ITA.CorporationClasses.ShareClass.persons`](../../Canteen/ITA/S89/CorporationClasses.lean#L276), [`Canteen.ITA.CorporationClasses.ShareClass.electInConditions`](../../Canteen/ITA/S89/CorporationClasses.lean#L287), [`Canteen.ITA.CorporationClasses.electOutConditions`](../../Canteen/ITA/S89/CorporationClasses.lean#L294), [`Canteen.ITA.CorporationClasses.Filing.complete`](../../Canteen/ITA/S89/CorporationClasses.lean#L310), [`Canteen.ITA.CorporationClasses.electInComplies`](../../Canteen/ITA/S89/CorporationClasses.lean#L313), [`Canteen.ITA.CorporationClasses.electOutComplies`](../../Canteen/ITA/S89/CorporationClasses.lean#L316), [`Canteen.ITA.CorporationClasses.listed_public`](../../Canteen/ITA/S89/CorporationClasses.lean#L320), [`Canteen.ITA.CorporationClasses.public_not_private`](../../Canteen/ITA/S89/CorporationClasses.lean#L325), [`Canteen.ITA.CorporationClasses.taxable_canadian`](../../Canteen/ITA/S89/CorporationClasses.lean#L329), [`Canteen.ITA.CorporationClasses.groups_le`](../../Canteen/ITA/S89/CorporationClasses.lean#L334), [`Canteen.ITA.CorporationClasses.block_antitone`](../../Canteen/ITA/S89/CorporationClasses.lean#L346), [`Canteen.ITA.CorporationClasses.explain`](../../Canteen/ITA/S89/CorporationClasses.lean#L349)
+
+### R524. Provincial mining taxes
+
+**Status:** proven · **Citation:** ITA 20(1)(v); ITR 3900 · **Uses:** R169, R378
+
+A taxpayer deducts eligible provincial taxes on its income from mining operations (extraction, haulage to the mine's exit, processing to the prime metal or pellet stage) or on non-Crown royalties, paid to the province, its agent, or (for mining income) a municipality in lieu of non-residential property tax: those on the year's income, those paid in the year for an earlier year that was deductible there, not yet deducted and can no longer be reassessed, and interest on them paid to the province. Proven: an ineligible tax adds nothing, nothing is deducted twice, and a late payment waits while the earlier year is open.
+
+**Lean:** [`Canteen.ITA.MiningTaxes.Activity`](../../Canteen/ITA/S20/MiningTaxes.lean#L41), [`Canteen.ITA.MiningTaxes.Activity.mining`](../../Canteen/ITA/S20/MiningTaxes.lean#L52), [`Canteen.ITA.MiningTaxes.Royalty`](../../Canteen/ITA/S20/MiningTaxes.lean#L64), [`Canteen.ITA.MiningTaxes.Royalty.nonCrown`](../../Canteen/ITA/S20/MiningTaxes.lean#L70), [`Canteen.ITA.MiningTaxes.Basis`](../../Canteen/ITA/S20/MiningTaxes.lean#L74), [`Canteen.ITA.MiningTaxes.Payee`](../../Canteen/ITA/S20/MiningTaxes.lean#L81), [`Canteen.ITA.MiningTaxes.Tax`](../../Canteen/ITA/S20/MiningTaxes.lean#L89), [`Canteen.ITA.MiningTaxes.Payee.allowed`](../../Canteen/ITA/S20/MiningTaxes.lean#L99), [`Canteen.ITA.MiningTaxes.Tax.eligible`](../../Canteen/ITA/S20/MiningTaxes.lean#L105), [`Canteen.ITA.MiningTaxes.Liability`](../../Canteen/ITA/S20/MiningTaxes.lean#L109), [`Canteen.ITA.MiningTaxes.EarlierYear`](../../Canteen/ITA/S20/MiningTaxes.lean#L123), [`Canteen.ITA.MiningTaxes.EarlierYear.barred`](../../Canteen/ITA/S20/MiningTaxes.lean#L129), [`Canteen.ITA.MiningTaxes.current`](../../Canteen/ITA/S20/MiningTaxes.lean#L133), [`Canteen.ITA.MiningTaxes.lateEligible`](../../Canteen/ITA/S20/MiningTaxes.lean#L137), [`Canteen.ITA.MiningTaxes.late`](../../Canteen/ITA/S20/MiningTaxes.lean#L143), [`Canteen.ITA.MiningTaxes.InterestPayment`](../../Canteen/ITA/S20/MiningTaxes.lean#L146), [`Canteen.ITA.MiningTaxes.interest`](../../Canteen/ITA/S20/MiningTaxes.lean#L155), [`Canteen.ITA.MiningTaxes.allowed`](../../Canteen/ITA/S20/MiningTaxes.lean#L159), [`Canteen.ITA.MiningTaxes.ineligible_nothing`](../../Canteen/ITA/S20/MiningTaxes.lean#L165), [`Canteen.ITA.MiningTaxes.no_second_deduction`](../../Canteen/ITA/S20/MiningTaxes.lean#L170), [`Canteen.ITA.MiningTaxes.open_year_not_late`](../../Canteen/ITA/S20/MiningTaxes.lean#L175), [`Canteen.ITA.MiningTaxes.crown_royalty`](../../Canteen/ITA/S20/MiningTaxes.lean#L179), [`Canteen.ITA.MiningTaxes.explain`](../../Canteen/ITA/S20/MiningTaxes.lean#L184)
+
+### R525. A life insurer's carrying cost on idle land and construction
+
+**Status:** proven · **Citation:** ITR 2410 · **Uses:** R340, R98
+
+The amount 138(4.4) includes in a life insurer's income for idle land or a building under construction is the average 4301 rate for the period times the excess of the property's average cost over its average fair-rate acquisition debt (expenditures, borrowings and repayments weighted by the days left in the period), times the days over 365, less the property's income for the period. Proven: fully financed property carries nothing, and income reduces the amount dollar for dollar.
+
+**Lean:** [`Canteen.ITA.InsurerCarryingCost.Flow`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L28), [`Canteen.ITA.InsurerCarryingCost.RateSpan`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L34), [`Canteen.ITA.InsurerCarryingCost.Period`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L40), [`Canteen.ITA.InsurerCarryingCost.Period.weighted`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L54), [`Canteen.ITA.InsurerCarryingCost.Period.costDays`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L57), [`Canteen.ITA.InsurerCarryingCost.Period.debtDays`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L60), [`Canteen.ITA.InsurerCarryingCost.Period.excessDays`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L62), [`Canteen.ITA.InsurerCarryingCost.Period.rateDays`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L65), [`Canteen.ITA.InsurerCarryingCost.Period.averageCost`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L68), [`Canteen.ITA.InsurerCarryingCost.Period.averageDebt`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L69), [`Canteen.ITA.InsurerCarryingCost.Period.averageRateBp`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L70), [`Canteen.ITA.InsurerCarryingCost.Period.carrying`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L72), [`Canteen.ITA.InsurerCarryingCost.Period.prescribed`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L76), [`Canteen.ITA.InsurerCarryingCost.Period.toPeriod`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L79), [`Canteen.ITA.InsurerCarryingCost.financed_nil`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L86), [`Canteen.ITA.InsurerCarryingCost.le_carrying`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L90), [`Canteen.ITA.InsurerCarryingCost.income_reduces`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L93), [`Canteen.ITA.InsurerCarryingCost.explain`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L99)
 
 ### R70. A corporation's year, to taxable income and tax
 

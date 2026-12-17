@@ -518,6 +518,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S17/PertinentLoans.lean`: 17.1 with Regulation 4301(b.1): deemed interest on a pertinent loan or indebtedness
 - `S22/CeasingBusiness.lean`: Sections 22, 23 and 25: selling or ceasing a business
 - `S32/AgentsAndProspectors.lean`: Sections 32 and 35: insurance agents' unearned commissions and prospectors' shares
+- `S12/PrescribedDebtAccrual.lean`: 12(9) with Regulation 7000: deemed interest on zero-coupon, stripped, step-up and contingent debt
+- `S130/SpecialCorporations.lean`: Sections 130 and 136: investment corporations and cooperative corporations
+- `S89/CorporationClasses.lean`: Subsection 89(1) and Regulations 4800 and 4803: Canadian, taxable Canadian, private and public corporations
+- `S20/MiningTaxes.lean`: Paragraph 20(1)(v) and Regulation 3900: provincial mining taxes
+- `S138/InsurerCarryingCost.lean`: Regulation 2410: a life insurer's carrying cost on idle land and construction
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

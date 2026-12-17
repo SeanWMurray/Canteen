@@ -519,6 +519,11 @@ import Canteen.ITA.S110_6.PrescribedShares
 import Canteen.ITA.S17.PertinentLoans
 import Canteen.ITA.S22.CeasingBusiness
 import Canteen.ITA.S32.AgentsAndProspectors
+import Canteen.ITA.S12.PrescribedDebtAccrual
+import Canteen.ITA.S130.SpecialCorporations
+import Canteen.ITA.S89.CorporationClasses
+import Canteen.ITA.S20.MiningTaxes
+import Canteen.ITA.S138.InsurerCarryingCost
 import Canteen.ITA.S104.EligibleGains
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
@@ -7850,6 +7855,101 @@ def blueprint : Blueprint where
             ``AgentsAndProspectors.life_excluded, ``AgentsAndProspectors.reserve_le_20m,
             ``AgentsAndProspectors.corporation_nil, ``AgentsAndProspectors.explain],
           uses := ["R78", "R169"] },
+        { id := "R521", kind := .law, title := "Deemed interest on prescribed debt obligations", citation := "ITA 12(9); Income Tax Regulations 7000"
+          statement := "A holder of a zero-coupon or stripped debt, a debt with rising interest (other than a government step-up " ++
+            "bond with fixed, non-falling rates) or a debt with contingent interest is deemed to accrue interest each " ++
+            "year: for zero-coupon and stripped debt, at the greatest compound rate, over every maturity, surrender " ++
+            "or retraction circumstance, that makes the present value of the payments equal the cost; for rising " ++
+            "interest, the greater of the year's maximum interest and the compound amount (or, with fixed non-falling " ++
+            "rates, the compound amount); and for contingent interest, the maximum that could be payable. Bonuses and " ++
+            "premiums are interest; foreseeable conversions continue the first interest."
+          lean := [``PrescribedDebtAccrual.Payment, ``PrescribedDebtAccrual.discount,
+            ``PrescribedDebtAccrual.presentValue, ``PrescribedDebtAccrual.solve,
+            ``PrescribedDebtAccrual.rateFor, ``PrescribedDebtAccrual.bestRate,
+            ``PrescribedDebtAccrual.accrual, ``PrescribedDebtAccrual.Kind,
+            ``PrescribedDebtAccrual.Kind.prescribed, ``PrescribedDebtAccrual.Obligation,
+            ``PrescribedDebtAccrual.Obligation.prescribed, ``PrescribedDebtAccrual.Obligation.rate,
+            ``PrescribedDebtAccrual.Obligation.schedule, ``PrescribedDebtAccrual.Obligation.deemed,
+            ``PrescribedDebtAccrual.indexed_nil, ``PrescribedDebtAccrual.ordinary_nil,
+            ``PrescribedDebtAccrual.rising_at_least_max, ``PrescribedDebtAccrual.explain],
+          uses := ["R305"] },
+        { id := "R522", kind := .law, title := "Investment corporations and cooperative corporations", citation := "ITA 130, 136"
+          statement := "A Canadian public corporation holding at least 80% securities and cash, earning at least 95% of its " ++
+            "income from them, 85% of its revenue in Canada and at most 25% from interest, with no more than 10% in " ++
+            "one issuer, no 25% holder, and distributing 85% of 2/3 of its ordinary income and its net intercorporate " ++
+            "dividends, is an investment corporation: it deducts 20% of its taxable income over its taxed capital " ++
+            "gains and uses the mutual fund corporation rules of 131. A cooperative corporation (patronage payments, " ++
+            "one member one vote, 90% qualifying members and shares) is not a private corporation except for a listed " ++
+            "set of provisions, the small business deduction among them."
+          lean := [``SpecialCorporations.Investment, ``SpecialCorporations.Investment.taxedCapitalGains,
+            ``SpecialCorporations.Investment.ordinaryIncome,
+            ``SpecialCorporations.Investment.requiredDistribution, ``SpecialCorporations.Investment.qualifies,
+            ``SpecialCorporations.Investment.deduction, ``SpecialCorporations.Investment.mutualFundRules,
+            ``SpecialCorporations.Purpose, ``SpecialCorporations.Cooperative,
+            ``SpecialCorporations.Cooperative.isCooperative, ``SpecialCorporations.privateProvisions,
+            ``SpecialCorporations.Cooperative.privateFor, ``SpecialCorporations.deduction_le,
+            ``SpecialCorporations.private_not_public, ``SpecialCorporations.one_vote,
+            ``SpecialCorporations.explain],
+          uses := ["R254", "R227", "R136"] },
+        { id := "R523", kind := .law, title := "Canadian, taxable Canadian, private and public corporations", citation := "ITA 89(1) \"Canadian corporation\", \"private corporation\", \"public corporation\", \"taxable Canadian corporation\"; ITR 4800, 4803"
+          statement := "A corporation resident in Canada is Canadian if incorporated in Canada (through a Canadian-law " ++
+            "reorganization of Canadian corporations, if formed by one) or resident since June 18, 1971; it is public " ++
+            "while listed in Canada, and otherwise from a complying election or designation, or an earlier listing, " ++
+            "until it elects or is designated out; it is private if resident, not public and not controlled by public " ++
+            "or federal Crown corporations. Electing in needs a class qualified for distribution with 150 (or 300) " ++
+            "outside holders of a block and $500, counting the greatest number of groups of small holders, and " ++
+            "insiders at 80% or less; electing out needs insiders above 90% and fewer than 50 (or 100) such holders."
+          lean := [``CorporationClasses.Corporation, ``CorporationClasses.Corporation.canadian,
+            ``CorporationClasses.Corporation.taxableCanadian, ``CorporationClasses.Kind,
+            ``CorporationClasses.Event, ``CorporationClasses.Event.effective, ``CorporationClasses.History,
+            ``CorporationClasses.History.listedAt, ``CorporationClasses.History.carried,
+            ``CorporationClasses.History.firstYearDeemed, ``CorporationClasses.History.isPublic,
+            ``CorporationClasses.Controller, ``CorporationClasses.PrivateFacts,
+            ``CorporationClasses.PrivateFacts.isPrivate, ``CorporationClasses.lastBecamePrivate,
+            ``CorporationClasses.blockSize, ``CorporationClasses.meets, ``CorporationClasses.Holder,
+            ``CorporationClasses.Distribution.qualified, ``CorporationClasses.ShareClass,
+            ``CorporationClasses.ShareClass.groupsValid, ``CorporationClasses.ShareClass.groupBound,
+            ``CorporationClasses.ShareClass.groupsGreatest, ``CorporationClasses.ShareClass.persons,
+            ``CorporationClasses.ShareClass.electInConditions, ``CorporationClasses.electOutConditions,
+            ``CorporationClasses.Filing.complete, ``CorporationClasses.electInComplies,
+            ``CorporationClasses.electOutComplies, ``CorporationClasses.listed_public,
+            ``CorporationClasses.public_not_private, ``CorporationClasses.taxable_canadian,
+            ``CorporationClasses.groups_le, ``CorporationClasses.block_antitone,
+            ``CorporationClasses.explain],
+          uses := ["R195", "R522"] },
+        { id := "R524", kind := .law, title := "Provincial mining taxes", citation := "ITA 20(1)(v); ITR 3900"
+          statement := "A taxpayer deducts eligible provincial taxes on its income from mining operations (extraction, haulage " ++
+            "to the mine's exit, processing to the prime metal or pellet stage) or on non-Crown royalties, paid to " ++
+            "the province, its agent, or (for mining income) a municipality in lieu of non-residential property tax: " ++
+            "those on the year's income, those paid in the year for an earlier year that was deductible there, not " ++
+            "yet deducted and can no longer be reassessed, and interest on them paid to the province. Proven: an " ++
+            "ineligible tax adds nothing, nothing is deducted twice, and a late payment waits while the earlier year " ++
+            "is open."
+          lean := [``MiningTaxes.Activity, ``MiningTaxes.Activity.mining, ``MiningTaxes.Royalty,
+            ``MiningTaxes.Royalty.nonCrown, ``MiningTaxes.Basis, ``MiningTaxes.Payee, ``MiningTaxes.Tax,
+            ``MiningTaxes.Payee.allowed, ``MiningTaxes.Tax.eligible, ``MiningTaxes.Liability,
+            ``MiningTaxes.EarlierYear, ``MiningTaxes.EarlierYear.barred, ``MiningTaxes.current,
+            ``MiningTaxes.lateEligible, ``MiningTaxes.late, ``MiningTaxes.InterestPayment,
+            ``MiningTaxes.interest, ``MiningTaxes.allowed, ``MiningTaxes.ineligible_nothing,
+            ``MiningTaxes.no_second_deduction, ``MiningTaxes.open_year_not_late, ``MiningTaxes.crown_royalty,
+            ``MiningTaxes.explain],
+          uses := ["R169", "R378"] },
+        { id := "R525", kind := .law, title := "A life insurer's carrying cost on idle land and construction", citation := "ITR 2410"
+          statement := "The amount 138(4.4) includes in a life insurer's income for idle land or a building under construction " ++
+            "is the average 4301 rate for the period times the excess of the property's average cost over its average " ++
+            "fair-rate acquisition debt (expenditures, borrowings and repayments weighted by the days left in the " ++
+            "period), times the days over 365, less the property's income for the period. Proven: fully financed " ++
+            "property carries nothing, and income reduces the amount dollar for dollar."
+          lean := [``InsurerCarryingCost.Flow, ``InsurerCarryingCost.RateSpan, ``InsurerCarryingCost.Period,
+            ``InsurerCarryingCost.Period.weighted, ``InsurerCarryingCost.Period.costDays,
+            ``InsurerCarryingCost.Period.debtDays, ``InsurerCarryingCost.Period.excessDays,
+            ``InsurerCarryingCost.Period.rateDays, ``InsurerCarryingCost.Period.averageCost,
+            ``InsurerCarryingCost.Period.averageDebt, ``InsurerCarryingCost.Period.averageRateBp,
+            ``InsurerCarryingCost.Period.carrying, ``InsurerCarryingCost.Period.prescribed,
+            ``InsurerCarryingCost.Period.toPeriod, ``InsurerCarryingCost.financed_nil,
+            ``InsurerCarryingCost.le_carrying, ``InsurerCarryingCost.income_reduces,
+            ``InsurerCarryingCost.explain],
+          uses := ["R340", "R98"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

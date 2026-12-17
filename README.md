@@ -587,6 +587,11 @@ Canteen/
     S17/PertinentLoans.lean       17.1: deemed interest on a pertinent loan or indebtedness
     S22/CeasingBusiness.lean      22, 23, 25: receivables, inventory and the fiscal period on selling a business
     S32/AgentsAndProspectors.lean 32, 35: insurance agents and prospectors
+    S12/PrescribedDebtAccrual.lean12(9), Reg. 7000: deemed interest on prescribed debt obligations
+    S130/SpecialCorporations.lean 130, 136: investment and cooperative corporations
+    S89/CorporationClasses.lean   89(1), ITR 4800, 4803: Canadian, private and public corporations
+    S20/MiningTaxes.lean          20(1)(v), ITR 3900: provincial mining taxes
+    S138/InsurerCarryingCost.lean ITR 2410: life insurers' carrying cost on idle land and construction
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

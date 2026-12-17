@@ -6,7 +6,7 @@ files and module headers, with ranges expanded, and compared them against the Ac
 read. A second pass read every module header's list of what it leaves out, because a subsection can be cited while some
 of its paragraphs are not encoded. A third pass looked for sections with no subsections that no module header sets out,
 since a passing mention ("section 68 does not apply") had hidden them from the first. The gaps the three passes found
-are encoded in R449 to R482, a fourth and a fifth pass (below) added R483 to R520, and the stale "not encoded" notes
+are encoded in R449 to R482, a fourth and a fifth pass (below) added R483 to R525, and the stale "not encoded" notes
 were corrected. What follows is what the passes left out, and why.
 
 ## Obsolete or transitional
@@ -256,6 +256,17 @@ of a long list (12(1), 18(1), 20(1), 53(1), 53(2)) counts only if it is saved or
   business, and a proprietor's election to keep the fiscal period of a business disposed of (`CeasingBusiness`, R519).
 - Sections 32 and 35: insurance agents' and brokers' reserve for unearned commissions, and shares prospectors and
   grubstakers receive for mining properties (`AgentsAndProspectors`, R520).
+- 12(9) with Regulation 7000: the interest deemed to accrue on zero-coupon, stripped, step-up and contingent debt
+  obligations, which `AccrualRules` had left out (`PrescribedDebtAccrual`, R521).
+- Sections 130 and 136: investment corporations (their tests, required distributions and 20% deduction) and cooperative
+  corporations (the definition and the provisions for which they stay private) (`SpecialCorporations`, R522).
+- 89(1) "Canadian corporation", "taxable Canadian corporation", "private corporation" and "public corporation",
+  with the Regulation 4800 conditions for electing to be or not to be public and the 4803 blocks, groups and
+  distribution to the public (`CorporationClasses`, R523).
+- 20(1)(v) with Regulation 3900: provincial taxes on income from mining operations and on non-Crown royalties,
+  including late payments for statute-barred years and interest (`MiningTaxes`, R524).
+- Regulation 2410: the carrying cost a life insurer includes under 138(4.4) for idle land and buildings under
+  construction, which `MultinationalInsurers` had taken as an input (`InsurerCarryingCost`, R525).
 
 The rest of what it listed is employee and personal plans (12(1)(n) to (n.3), 18(1)(h) to (k), (o.1) to (o.3), 20(1)(r),
 (s), (w) to (y), (oo), (pp), (rr), 56(1)), cross-references to modules that encode the rule under its own section

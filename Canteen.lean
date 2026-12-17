@@ -549,6 +549,11 @@ import Canteen.ITA.S110_6.PrescribedShares
 import Canteen.ITA.S17.PertinentLoans
 import Canteen.ITA.S22.CeasingBusiness
 import Canteen.ITA.S32.AgentsAndProspectors
+import Canteen.ITA.S12.PrescribedDebtAccrual
+import Canteen.ITA.S130.SpecialCorporations
+import Canteen.ITA.S89.CorporationClasses
+import Canteen.ITA.S20.MiningTaxes
+import Canteen.ITA.S138.InsurerCarryingCost
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1144,4 +1149,9 @@ import Canteen.Tests.PrescribedShares
 import Canteen.Tests.PertinentLoans
 import Canteen.Tests.CeasingBusiness
 import Canteen.Tests.AgentsAndProspectors
+import Canteen.Tests.PrescribedDebtAccrual
+import Canteen.Tests.SpecialCorporations
+import Canteen.Tests.CorporationClasses
+import Canteen.Tests.MiningTaxes
+import Canteen.Tests.InsurerCarryingCost
 import Canteen.Tests.EligibleGains

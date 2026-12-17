@@ -20,6 +20,8 @@ owned all the shares Canadian resident individuals own. Substantive CCPCs pay th
 
 Each shareholder's votes (in basis points of the votes) and category are given; control by a group, and control in fact,
 are facts or judgment calls.
+
+Whether a corporation is Canadian, private or public (89(1)) is computed in `CorporationClasses`.
 -/
 
 namespace Canteen.ITA.CcpcStatus

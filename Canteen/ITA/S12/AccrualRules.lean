@@ -41,6 +41,8 @@ is nil.
 Accrued, receivable and received interest, the investment contract exclusions, impairment, the cost recovery
 portion, the life events and the NISA balance are given. Days are counted from a fixed origin, with 365-day years for
 anniversary days. (2), (2.01), (2.02) and 12(10.1) (pre-1986 home ownership savings plans) are recorded in the doc only.
+
+The interest deemed to accrue on prescribed debt obligations (12(9), Regulation 7000) is in `PrescribedDebtAccrual`.
 -/
 
 namespace Canteen.ITA.AccrualRules

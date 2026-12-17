@@ -535,8 +535,13 @@ flowchart BT
   v526["Pertinent loans"]:::prov
   v527["Ceasing a business"]:::prov
   v528["Agents and prospectors"]:::prov
-  v529["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v530["50(2) bad personal-use debts"]:::prov
+  v529["Prescribed debt accrual"]:::prov
+  v530["Investment and cooperative corporations"]:::prov
+  v531["Canadian, private and public corporations"]:::prov
+  v532["Provincial mining taxes"]:::prov
+  v533["A life insurer's carrying cost"]:::prov
+  v534["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v535["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -722,13 +727,15 @@ flowchart BT
   v175 --> v518
   v500 --> v521
   v218 --> v524
-  v19 --> v529
-  v20 --> v529
-  v32 --> v529
-  v80 --> v529
-  v71 --> v529
-  v81 --> v529
-  v73 --> v529
-  v35 --> v529
+  v385 --> v532
+  v347 --> v533
+  v19 --> v534
+  v20 --> v534
+  v32 --> v534
+  v80 --> v534
+  v71 --> v534
+  v81 --> v534
+  v73 --> v534
+  v35 --> v534
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

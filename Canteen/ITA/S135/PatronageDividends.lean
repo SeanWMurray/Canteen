@@ -18,6 +18,8 @@ payment (when it receives a share or certificate, not when it is redeemed), unle
 services.
 
 Amounts are given. Withholding is rounded down to the cent.
+
+Whether a cooperative corporation is a private corporation (136) is in `SpecialCorporations`.
 -/
 
 namespace Canteen.ITA.PatronageDividends

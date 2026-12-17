@@ -506,6 +506,11 @@ import Canteen.ITA.S110_6.PrescribedShares
 import Canteen.ITA.S17.PertinentLoans
 import Canteen.ITA.S22.CeasingBusiness
 import Canteen.ITA.S32.AgentsAndProspectors
+import Canteen.ITA.S12.PrescribedDebtAccrual
+import Canteen.ITA.S130.SpecialCorporations
+import Canteen.ITA.S89.CorporationClasses
+import Canteen.ITA.S20.MiningTaxes
+import Canteen.ITA.S138.InsurerCarryingCost
 import Canteen.ITA.S104.EligibleGains
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
@@ -1130,6 +1135,11 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S17.PertinentLoans, "Pertinent loans"),
    (`Canteen.ITA.S22.CeasingBusiness, "Ceasing a business"),
    (`Canteen.ITA.S32.AgentsAndProspectors, "Agents and prospectors"),
+   (`Canteen.ITA.S12.PrescribedDebtAccrual, "Prescribed debt accrual"),
+   (`Canteen.ITA.S130.SpecialCorporations, "Investment and cooperative corporations"),
+   (`Canteen.ITA.S89.CorporationClasses, "Canadian, private and public corporations"),
+   (`Canteen.ITA.S20.MiningTaxes, "Provincial mining taxes"),
+   (`Canteen.ITA.S138.InsurerCarryingCost, "A life insurer's carrying cost"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
