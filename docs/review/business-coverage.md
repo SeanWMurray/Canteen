@@ -6,7 +6,7 @@ files and module headers, with ranges expanded, and compared them against the Ac
 read. A second pass read every module header's list of what it leaves out, because a subsection can be cited while some
 of its paragraphs are not encoded. A third pass looked for sections with no subsections that no module header sets out,
 since a passing mention ("section 68 does not apply") had hidden them from the first. The gaps the three passes found
-are encoded in R449 to R482, a fourth, a fifth and a sixth pass (below) added R483 to R541 and R543 to R571, and the stale "not encoded" notes
+are encoded in R449 to R482, a fourth, a fifth and a sixth pass (below) added R483 to R541 and R543 to R576, and the stale "not encoded" notes
 were corrected. What follows is what the passes left out, and why.
 
 ## Obsolete or transitional
@@ -412,7 +412,22 @@ the given prescribed reserve amount of 20(1)(l)(ii)(C). The deemed trust for unr
 of every security interest; Regulation 2201 now carves out the registered mortgage on land or buildings that 227(4.2)
 puts first, reduced by the lender's other security and post-default collections (`PrescribedSecurityInterest`, R570). For a financial institution's specified debt obligations, Regulation 9103 strips a
 conversion right worth 5% or more out of the cost to be accrued, redetermines the accrual after an amendment, and keeps
-interest from before the institution rules applied from being counted twice (`ConvertibleObligations`, R571).
+interest from before the institution rules applied from being counted twice (`ConvertibleObligations`, R571). The stock option deduction of 110(1)(d) took "prescribed share" as given; Regulation
+6204's conditions on the share's dividend and liquidation entitlements, conversion, puts, calls and paid-up capital,
+the two-year redemption and amendment expectations, and the carve-out for protective puts to arm's length employees
+now decide it (`PrescribedEmployeeShare`, R572). The provincial allocation lacked 402.1, which moves the salaries of a
+related employer's staff serving a corporation into the corporation's wages in the province of service, and 404(2) to
+(4) and 404.1, the monthly averaging of a bank's loans and deposits and the bank formula for federal credit unions
+(`ServiceSalaries`, R573). Of the foreign affiliate surplus rules, 5907(1) was encoded only from given earnings: which
+country's law computes an affiliate's active business earnings, and the 5907(2) adjustments that add back foreign tax,
+accelerated write-offs, carried losses, untaxed revenue and assistance and take out refunds, gains, FAPI amounts and
+non-deductible outlays, are now encoded (`AffiliateEarnings`, R574). The reaccelerated investment incentive read A.1 from one calendar year; 1100(2.011) blends the
+factors of the two calendar years a 2026-27, 2029-30 or 2031-32 taxation year spans, and 1100(2.021) moves pre-2025
+and already-deducted costs of property that qualifies only through 1104(4.01)(b)(i) from D.1 to F
+(`ReacceleratedStraddle`, R575). The immediate expensing limits of 1104(3.5) and (3.6) (short years, multiple years
+in a calendar year, partnerships and individuals as associated corporations) govern property available for use before
+2024 and are spent. The deadlines for the foreign affiliate elections of 88(3.1), (3.3) and (3.5), 95(4) and 90(3), and
+the ten-year window to amend an 88(3.3) election, are in Regulation 5911 (`AffiliateElectionDeadlines`, R576).
 The other Regulations no module cites are withholding and information-return rules,
 elections' forms, registered plans, pensions, spent resource allowances (1201 to 1212) and prescribed lists.
 

@@ -637,6 +637,11 @@ Canteen/
     S125_5/AccreditedProduction.leanITR 9300: accredited productions
     S227/PrescribedSecurityInterest.lean227(4.2), ITR 2201: mortgages ahead of the deemed trust
     S142/ConvertibleObligations.leanITR 9103: convertible and amended debt obligations
+    S7/PrescribedEmployeeShare.leanITR 6204: prescribed shares for stock options
+    Reg400/ServiceSalaries.lean   ITR 402.1, 404.1: service salaries, credit unions
+    Reg5900/AffiliateEarnings.leanITR 5907(2): foreign affiliate earnings
+    S13/ReacceleratedStraddle.leanITR 1100(2.011), (2.021): straddle years
+    S88/AffiliateElectionDeadlines.leanITR 5911: foreign affiliate election deadlines
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

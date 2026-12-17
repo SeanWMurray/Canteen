@@ -570,6 +570,11 @@ import Canteen.ITA.ITCIA.TreatyInterpretation
 import Canteen.ITA.S125_5.AccreditedProduction
 import Canteen.ITA.S227.PrescribedSecurityInterest
 import Canteen.ITA.S142.ConvertibleObligations
+import Canteen.ITA.S7.PrescribedEmployeeShare
+import Canteen.ITA.Reg400.ServiceSalaries
+import Canteen.ITA.Reg5900.AffiliateEarnings
+import Canteen.ITA.S13.ReacceleratedStraddle
+import Canteen.ITA.S88.AffiliateElectionDeadlines
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -8903,6 +8908,107 @@ def blueprint : Blueprint where
             ``ConvertibleObligations.cost_le, ``ConvertibleObligations.amended_total,
             ``ConvertibleObligations.pre_initial_le, ``ConvertibleObligations.explain_sound],
           uses := ["R242"] },
+        { id := "R572", kind := .law, title := "Prescribed shares for the stock option deduction: Regulation 6204", citation := "ITR 6204(1) to (4)"
+          statement := "An employee's share qualifies for the 110(1)(d) deduction only if it is a prescribed share: its dividend " ++
+            "and liquidation entitlements are neither capped nor fixed (entitlements that follow another qualifying " ++
+            "share are not), it converts only into prescribed shares, the holder cannot force a redemption, no one " ++
+            "must reduce its paid-up capital, no one may acquire it for more than its value, no redemption or paid-up " ++
+            "capital reduction is expected within two years except on a wholly-owned amalgamation, an 88(1) " ++
+            "winding-up, an 84(2) distribution or a conversion into a prescribed share, and no change to its terms is " ++
+            "expected within two years. A put or call is disregarded if the holder deals at arm's length, it protects " ++
+            "against loss at no more than cost or gives a market at no more than value, and no part of the price " ++
+            "follows the corporation's profits. Proven: capped dividends, an unprotected put, or an unpermitted " ++
+            "expected redemption each defeat prescribed status; a plain common share is prescribed; and without a " ++
+            "prescribed share 110(1)(d) does not apply."
+          lean := [``PrescribedEmployeeShare.Entitlement, ``PrescribedEmployeeShare.Entitlement.ok,
+            ``PrescribedEmployeeShare.Conversion, ``PrescribedEmployeeShare.Expected,
+            ``PrescribedEmployeeShare.Expected.ok, ``PrescribedEmployeeShare.Protection,
+            ``PrescribedEmployeeShare.Protection.disregarded, ``PrescribedEmployeeShare.Share,
+            ``PrescribedEmployeeShare.Share.rightsDisregarded, ``PrescribedEmployeeShare.Share.termsOk,
+            ``PrescribedEmployeeShare.Share.prescribed, ``PrescribedEmployeeShare.withShare,
+            ``PrescribedEmployeeShare.explain, ``PrescribedEmployeeShare.capped_dividends,
+            ``PrescribedEmployeeShare.retractable_needs_protection,
+            ``PrescribedEmployeeShare.expected_redemption, ``PrescribedEmployeeShare.common_prescribed,
+            ``PrescribedEmployeeShare.no_d, ``PrescribedEmployeeShare.explain_sound],
+          uses := ["R68"] },
+        { id := "R573", kind := .law, title := "Salaries for services to related corporations, and loans and deposits of banks and federal credit unions: Regulations 402.1, 404(2) to (4), 404.1", citation := "ITR 402.1(1) to (5); 404(2) to (4); 404.1"
+          statement := "For allocating taxable income among provinces, the salary of an employee of a non-arm's length employer " ++
+            "(or of an arm's length one, where the Minister finds an arrangement to reduce provincial tax) for a " ++
+            "service in a province where the corporation has an establishment, performed in the normal course of " ++
+            "employment, in the corporation's ordinary business and of a type its own employees would perform, is " ++
+            "deemed paid by the corporation to an employee of its establishment in that province, unless already in " ++
+            "its wages; the employer deducts it from its own. A bank's or federal credit union's loans and deposits " ++
+            "for the year are 1/12 of the month-end amounts, without bonds, stocks, debentures, items in transit and " ++
+            "federal Crown deposits, and a federal credit union allocates as a bank. Proven: moving salaries never " ++
+            "changes gross revenue; an arm's length service is deemed only on the Minister's finding; no salary " ++
+            "already included is added again; and a federal credit union never allocates more than its taxable " ++
+            "income."
+          lean := [``ServiceSalaries.Service, ``ServiceSalaries.Service.deemed, ``ServiceSalaries.adjustWages,
+            ``ServiceSalaries.corporation, ``ServiceSalaries.employer, ``ServiceSalaries.deemedTotal,
+            ``ServiceSalaries.MonthEnd, ``ServiceSalaries.yearAmount, ``ServiceSalaries.federalCreditUnion,
+            ``ServiceSalaries.explain, ``ServiceSalaries.adjust_revenue, ``ServiceSalaries.arms_length,
+            ``ServiceSalaries.no_double, ``ServiceSalaries.credit_union_le, ``ServiceSalaries.explain_sound],
+          uses := ["R278"] },
+        { id := "R574", kind := .law, title := "A foreign affiliate's active business earnings and their adjustment: Regulation 5907(1) \"earnings\" and 5907(2)", citation := "ITR 5907(1) \"earnings\" (a); 5907(2)(a) to (l)"
+          statement := "A foreign affiliate's active business earnings are computed under the tax law of its country of " ++
+            "residence if that law requires a computation, otherwise under the law of the country where the business " ++
+            "is carried on, otherwise under Part I as if it were Canadian. To that amount are added the income tax, " ++
+            "excess write-offs (established by the taxpayer), FAPI losses, capital losses and losses of other years " ++
+            "deducted in it, revenue from the business the law does not tax (unless rolled over to a designated " ++
+            "person) and government assistance; and from it are taken the tax refunds, capital gains and FAPI amounts " ++
+            "included, outlays to earn it the law will not deduct or that relate to the added revenue (not capital " ++
+            "expenditures other than interest, income tax, or designated-person loss deferrals), assistance repaid " ++
+            "and reversed designated-person amounts. Proven: residence-country law governs when it requires a " ++
+            "computation; write-offs after the adjustment never exceed the unclaimed cost; capital outlays and income " ++
+            "tax are never taken out; rolled-over revenue is never added; and earnings do not depend on whether the " ++
+            "foreign law deducts its income tax."
+          lean := [``AffiliateEarnings.Basis, ``AffiliateEarnings.basis, ``AffiliateEarnings.Depreciation,
+            ``AffiliateEarnings.Depreciation.excess, ``AffiliateEarnings.Revenue,
+            ``AffiliateEarnings.Revenue.added, ``AffiliateEarnings.ExpenseKind, ``AffiliateEarnings.Expense,
+            ``AffiliateEarnings.ExpenseKind.allowed, ``AffiliateEarnings.Expense.deducted,
+            ``AffiliateEarnings.Year, ``AffiliateEarnings.Year.additions, ``AffiliateEarnings.Year.deductions,
+            ``AffiliateEarnings.Year.earnings, ``AffiliateEarnings.toSurplus, ``AffiliateEarnings.explain,
+            ``AffiliateEarnings.residence_first, ``AffiliateEarnings.depreciation_capped,
+            ``AffiliateEarnings.capital_ignored, ``AffiliateEarnings.rollover_ignored,
+            ``AffiliateEarnings.tax_neutral, ``AffiliateEarnings.explain_sound],
+          uses := ["R232"] },
+        { id := "R575", kind := .law, title := "Straddle years and excluded expenditures for reaccelerated investment incentive property: Regulation 1100(2.011), (2.021)", citation := "ITR 1100(2.011), (2.021)"
+          statement := "For a taxation year beginning in 2029 and ending in 2030 (classes other than 44, 46 and 50), beginning " ++
+            "in 2026 and ending in 2027 (Classes 44, 46 and 50), or beginning in 2031 and ending in 2032, the A.1 " ++
+            "factor of 1100(2) is the average of the two calendar years' factors weighted by the reaccelerated " ++
+            "additions that became available for use in each. For property that is reaccelerated investment incentive " ++
+            "property only because no one deducted CCA on it before (it was rolled over or previously owned by the " ++
+            "taxpayer or a non-arm's length person), amounts incurred before 2025 (unless bought after 2024 from an " ++
+            "arm's length dealer's inventory) and amounts deemed deducted after 2024 come out of D.1 and go into F. " ++
+            "Proven: outside those years A.1 is the ordinary factor; the parts in D.1 and F add back to the cost; " ++
+            "property meeting the second condition is never split; and with no additions the blended factor is nil."
+          lean := [``ReacceleratedStraddle.Addition, ``ReacceleratedStraddle.Addition.solelyByFirstCondition,
+            ``ReacceleratedStraddle.Addition.excluded, ``ReacceleratedStraddle.Addition.split,
+            ``ReacceleratedStraddle.Straddle, ``ReacceleratedStraddle.Straddle.facts,
+            ``ReacceleratedStraddle.Straddle.whole, ``ReacceleratedStraddle.Straddle.applies,
+            ``ReacceleratedStraddle.blend, ``ReacceleratedStraddle.Straddle.a1Year,
+            ``ReacceleratedStraddle.Straddle.adjusted, ``ReacceleratedStraddle.explain,
+            ``ReacceleratedStraddle.ordinary, ``ReacceleratedStraddle.split_total,
+            ``ReacceleratedStraddle.second_condition, ``ReacceleratedStraddle.blend_empty,
+            ``ReacceleratedStraddle.explain_sound],
+          uses := ["R476"] },
+        { id := "R576", kind := .law, title := "When foreign affiliate elections must be made, and amending an 88(3.3) election: Regulation 5911", citation := "ITR 5911(1) to (6)"
+          statement := "The elections on a foreign affiliate's liquidation and distributions (88(3.1), (3.3) and the joint " ++
+            "88(3.5) election), the 95(4) relevant cost base election and the 90(3) upstream distribution election " ++
+            "are due by the taxpayer's filing-due date for its year that includes the last day of the affiliate's " ++
+            "year in which the event or determination occurs; a partnership's are due by the earliest of its members' " ++
+            "filing-due dates, and a joint 90(3) election by the earliest of the electors'. An 88(3.3) election made " ++
+            "on time may be amended within ten years after that date if the taxpayer made reasonable efforts and the " ++
+            "Minister finds it just and equitable. Proven: a partnership's deadline is never later than any member's; " ++
+            "only an 88(3.3) election can be amended this way; and a late election never can."
+          lean := [``AffiliateElectionDeadlines.Election, ``AffiliateElectionDeadlines.Elector,
+            ``AffiliateElectionDeadlines.earliest, ``AffiliateElectionDeadlines.Elector.deadline,
+            ``AffiliateElectionDeadlines.deadline, ``AffiliateElectionDeadlines.onTime,
+            ``AffiliateElectionDeadlines.amendable, ``AffiliateElectionDeadlines.explain,
+            ``AffiliateElectionDeadlines.earliest_le, ``AffiliateElectionDeadlines.partnership_earliest,
+            ``AffiliateElectionDeadlines.only_distribution, ``AffiliateElectionDeadlines.late_not_amendable,
+            ``AffiliateElectionDeadlines.explain_sound],
+          uses := ["R378"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

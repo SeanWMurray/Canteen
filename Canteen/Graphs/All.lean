@@ -557,6 +557,11 @@ import Canteen.ITA.ITCIA.TreatyInterpretation
 import Canteen.ITA.S125_5.AccreditedProduction
 import Canteen.ITA.S227.PrescribedSecurityInterest
 import Canteen.ITA.S142.ConvertibleObligations
+import Canteen.ITA.S7.PrescribedEmployeeShare
+import Canteen.ITA.Reg400.ServiceSalaries
+import Canteen.ITA.Reg5900.AffiliateEarnings
+import Canteen.ITA.S13.ReacceleratedStraddle
+import Canteen.ITA.S88.AffiliateElectionDeadlines
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1230,6 +1235,11 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S125_5.AccreditedProduction, "Accredited productions"),
    (`Canteen.ITA.S227.PrescribedSecurityInterest, "Mortgages ahead of the deemed trust"),
    (`Canteen.ITA.S142.ConvertibleObligations, "Convertible and amended debt obligations"),
+   (`Canteen.ITA.S7.PrescribedEmployeeShare, "Prescribed employee shares"),
+   (`Canteen.ITA.Reg400.ServiceSalaries, "Service salaries and credit unions"),
+   (`Canteen.ITA.Reg5900.AffiliateEarnings, "Foreign affiliate earnings"),
+   (`Canteen.ITA.S13.ReacceleratedStraddle, "Reaccelerated straddle years"),
+   (`Canteen.ITA.S88.AffiliateElectionDeadlines, "Foreign affiliate election deadlines"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

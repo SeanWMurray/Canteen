@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 611 statements:** 592 proven, 16 encoded, 3 not formalized.
+**Status of the 616 statements:** 597 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -611,16 +611,21 @@ graph TD
   n598["R569 · Accredited productions for the film or video production services credit: Regulation 9300"]:::proven
   n599["R570 · Mortgages that rank ahead of the deemed trust for source deductions: 227(4.2), (4.3) and Regulation 2201"]:::proven
   n600["R571 · Convertible and amended specified debt obligations: Regulation 9103"]:::proven
-  n601["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n602["R87 · The student loan interest credit"]:::proven
-  n603["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n604["R35 · An individual's year, to taxable income and tax"]:::proven
-  n605["R48 · The minimum tax"]:::proven
-  n606["R11 · The principal residence exemption"]:::proven
-  n607["R2 · Cost of the substituted property"]:::proven
-  n608["N1 · Inputs decided by other provisions"]:::notFormalized
-  n609["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n610["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n601["R572 · Prescribed shares for the stock option deduction: Regulation 6204"]:::proven
+  n602["R573 · Salaries for services to related corporations, and loans and deposits of banks and federal credit unions: Regulations 402.1, 404(2) to (4), 404.1"]:::proven
+  n603["R574 · A foreign affiliate's active business earnings and their adjustment: Regulation 5907(1) #quot;earnings#quot; and 5907(2)"]:::proven
+  n604["R575 · Straddle years and excluded expenditures for reaccelerated investment incentive property: Regulation 1100(2.011), (2.021)"]:::proven
+  n605["R576 · When foreign affiliate elections must be made, and amending an 88(3.3) election: Regulation 5911"]:::proven
+  n606["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n607["R87 · The student loan interest credit"]:::proven
+  n608["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n609["R35 · An individual's year, to taxable income and tax"]:::proven
+  n610["R48 · The minimum tax"]:::proven
+  n611["R11 · The principal residence exemption"]:::proven
+  n612["R2 · Cost of the substituted property"]:::proven
+  n613["N1 · Inputs decided by other provisions"]:::notFormalized
+  n614["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n615["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1716,59 +1721,64 @@ graph TD
   n407 --> n598
   n392 --> n599
   n271 --> n600
-  n44 --> n601
-  n45 --> n601
-  n57 --> n601
-  n60 --> n601
-  n77 --> n601
-  n78 --> n601
-  n80 --> n601
-  n101 --> n601
-  n102 --> n601
-  n103 --> n601
-  n44 --> n604
-  n45 --> n604
-  n53 --> n604
-  n55 --> n604
-  n56 --> n604
-  n58 --> n604
-  n73 --> n604
-  n74 --> n604
-  n75 --> n604
-  n76 --> n604
-  n81 --> n604
-  n82 --> n604
-  n83 --> n604
-  n84 --> n604
-  n85 --> n604
-  n87 --> n604
-  n88 --> n604
-  n89 --> n604
-  n90 --> n604
-  n91 --> n604
-  n92 --> n604
-  n93 --> n604
-  n94 --> n604
-  n97 --> n604
-  n100 --> n604
-  n602 --> n604
-  n603 --> n604
-  n604 --> n605
+  n100 --> n601
+  n307 --> n602
+  n261 --> n603
+  n505 --> n604
+  n407 --> n605
   n44 --> n606
-  n50 --> n606
-  n11 --> n607
-  n1 --> n608
-  n5 --> n608
-  n6 --> n608
-  n8 --> n608
-  n37 --> n608
-  n607 --> n608
-  n38 --> n608
-  n30 --> n609
-  n32 --> n610
-  n34 --> n610
-  n39 --> n610
-  n42 --> n610
+  n45 --> n606
+  n57 --> n606
+  n60 --> n606
+  n77 --> n606
+  n78 --> n606
+  n80 --> n606
+  n101 --> n606
+  n102 --> n606
+  n103 --> n606
+  n44 --> n609
+  n45 --> n609
+  n53 --> n609
+  n55 --> n609
+  n56 --> n609
+  n58 --> n609
+  n73 --> n609
+  n74 --> n609
+  n75 --> n609
+  n76 --> n609
+  n81 --> n609
+  n82 --> n609
+  n83 --> n609
+  n84 --> n609
+  n85 --> n609
+  n87 --> n609
+  n88 --> n609
+  n89 --> n609
+  n90 --> n609
+  n91 --> n609
+  n92 --> n609
+  n93 --> n609
+  n94 --> n609
+  n97 --> n609
+  n100 --> n609
+  n607 --> n609
+  n608 --> n609
+  n609 --> n610
+  n44 --> n611
+  n50 --> n611
+  n11 --> n612
+  n1 --> n613
+  n5 --> n613
+  n6 --> n613
+  n8 --> n613
+  n37 --> n613
+  n612 --> n613
+  n38 --> n613
+  n30 --> n614
+  n32 --> n615
+  n34 --> n615
+  n39 --> n615
+  n42 --> n615
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2386,16 +2396,21 @@ graph TD
   n598["R569"]:::proven
   n599["R570"]:::proven
   n600["R571"]:::proven
-  n601["R70"]:::proven
-  n602["R87"]:::proven
-  n603["R94"]:::proven
-  n604["R35"]:::proven
-  n605["R48"]:::proven
-  n606["R11"]:::proven
-  n607["R2"]:::proven
-  n608["N1"]:::notFormalized
-  n609["N2"]:::notFormalized
-  n610["N4"]:::notFormalized
+  n601["R572"]:::proven
+  n602["R573"]:::proven
+  n603["R574"]:::proven
+  n604["R575"]:::proven
+  n605["R576"]:::proven
+  n606["R70"]:::proven
+  n607["R87"]:::proven
+  n608["R94"]:::proven
+  n609["R35"]:::proven
+  n610["R48"]:::proven
+  n611["R11"]:::proven
+  n612["R2"]:::proven
+  n613["N1"]:::notFormalized
+  n614["N2"]:::notFormalized
+  n615["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3579,68 +3594,73 @@ graph TD
   n228 --> n598
   n392 --> n599
   n271 --> n600
-  n44 --> n601
-  n57 --> n601
-  n45 --> n601
-  n101 --> n601
-  n102 --> n601
-  n103 --> n601
-  n78 --> n601
-  n77 --> n601
-  n80 --> n601
-  n60 -.-> n601
-  n93 --> n604
-  n55 --> n604
-  n94 --> n604
-  n81 --> n604
-  n91 --> n604
-  n84 --> n604
-  n58 --> n604
-  n87 --> n604
-  n97 --> n604
-  n603 --> n604
-  n44 --> n604
-  n73 --> n604
-  n56 --> n604
-  n100 --> n604
-  n92 --> n604
-  n85 --> n604
-  n53 --> n604
-  n45 --> n604
-  n89 --> n604
-  n90 --> n604
-  n602 --> n604
-  n82 --> n604
-  n74 --> n604
-  n83 --> n604
-  n76 --> n604
-  n75 --> n604
-  n88 -.-> n604
-  n55 --> n605
-  n604 --> n605
-  n81 --> n605
-  n91 --> n605
-  n84 --> n605
-  n58 --> n605
-  n87 --> n605
-  n73 --> n605
-  n45 --> n605
-  n100 --> n605
-  n44 -.-> n606
-  n50 -.-> n606
-  n11 -.-> n607
-  n1 -.-> n608
-  n5 -.-> n608
-  n6 -.-> n608
-  n8 -.-> n608
-  n37 -.-> n608
-  n607 -.-> n608
-  n38 -.-> n608
-  n30 -.-> n609
-  n32 -.-> n610
-  n34 -.-> n610
-  n39 -.-> n610
-  n42 -.-> n610
+  n100 -.-> n601
+  n307 --> n602
+  n261 -.-> n603
+  n505 --> n604
+  n407 --> n605
+  n44 --> n606
+  n57 --> n606
+  n45 --> n606
+  n101 --> n606
+  n102 --> n606
+  n103 --> n606
+  n78 --> n606
+  n77 --> n606
+  n80 --> n606
+  n60 -.-> n606
+  n93 --> n609
+  n55 --> n609
+  n94 --> n609
+  n81 --> n609
+  n91 --> n609
+  n84 --> n609
+  n58 --> n609
+  n87 --> n609
+  n97 --> n609
+  n608 --> n609
+  n44 --> n609
+  n73 --> n609
+  n56 --> n609
+  n100 --> n609
+  n92 --> n609
+  n85 --> n609
+  n53 --> n609
+  n45 --> n609
+  n89 --> n609
+  n90 --> n609
+  n607 --> n609
+  n82 --> n609
+  n74 --> n609
+  n83 --> n609
+  n76 --> n609
+  n75 --> n609
+  n88 -.-> n609
+  n55 --> n610
+  n609 --> n610
+  n81 --> n610
+  n91 --> n610
+  n84 --> n610
+  n58 --> n610
+  n87 --> n610
+  n73 --> n610
+  n45 --> n610
+  n100 --> n610
+  n44 -.-> n611
+  n50 -.-> n611
+  n11 -.-> n612
+  n1 -.-> n613
+  n5 -.-> n613
+  n6 -.-> n613
+  n8 -.-> n613
+  n37 -.-> n613
+  n612 -.-> n613
+  n38 -.-> n613
+  n30 -.-> n614
+  n32 -.-> n615
+  n34 -.-> n615
+  n39 -.-> n615
+  n42 -.-> n615
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -8467,6 +8487,46 @@ The deemed trust for unremitted source deductions takes priority over every secu
 For a financial institution's accrual of the return on a specified debt obligation, a right to exchange it for shares of the debtor or a related corporation is disregarded, unless 5% or more of the cost is attributable to it, in which case that part comes off the cost. When the terms are amended to change later payments, the accrual is redetermined so that the new payments less the balance at the amendment are spread over the remaining years. For an obligation held when the institution rules first applied, amounts already included in income are not included again, and pre-initial-year interest that would otherwise escape income is included less the cost attributable to it. Proven: a right under 5% leaves the cost unchanged; the cost never rises; after an amendment, the return accrued before plus the return remaining equals the total return on all payments; and the pre-initial-year inclusion never exceeds the interest.
 
 **Lean:** [`Canteen.ITA.ConvertibleObligations.costFor9102`](../../Canteen/ITA/S142/ConvertibleObligations.lean#L31), [`Canteen.ITA.ConvertibleObligations.disregarded`](../../Canteen/ITA/S142/ConvertibleObligations.lean#L34), [`Canteen.ITA.ConvertibleObligations.remainingReturn`](../../Canteen/ITA/S142/ConvertibleObligations.lean#L37), [`Canteen.ITA.ConvertibleObligations.balanceAt`](../../Canteen/ITA/S142/ConvertibleObligations.lean#L41), [`Canteen.ITA.ConvertibleObligations.initialYearReturn`](../../Canteen/ITA/S142/ConvertibleObligations.lean#L44), [`Canteen.ITA.ConvertibleObligations.preInitialInterest`](../../Canteen/ITA/S142/ConvertibleObligations.lean#L47), [`Canteen.ITA.ConvertibleObligations.explain`](../../Canteen/ITA/S142/ConvertibleObligations.lean#L50), [`Canteen.ITA.ConvertibleObligations.small_right`](../../Canteen/ITA/S142/ConvertibleObligations.lean#L59), [`Canteen.ITA.ConvertibleObligations.cost_le`](../../Canteen/ITA/S142/ConvertibleObligations.lean#L63), [`Canteen.ITA.ConvertibleObligations.amended_total`](../../Canteen/ITA/S142/ConvertibleObligations.lean#L71), [`Canteen.ITA.ConvertibleObligations.pre_initial_le`](../../Canteen/ITA/S142/ConvertibleObligations.lean#L78), [`Canteen.ITA.ConvertibleObligations.explain_sound`](../../Canteen/ITA/S142/ConvertibleObligations.lean#L81)
+
+### R572. Prescribed shares for the stock option deduction: Regulation 6204
+
+**Status:** proven · **Citation:** ITR 6204(1) to (4) · **Uses:** R68
+
+An employee's share qualifies for the 110(1)(d) deduction only if it is a prescribed share: its dividend and liquidation entitlements are neither capped nor fixed (entitlements that follow another qualifying share are not), it converts only into prescribed shares, the holder cannot force a redemption, no one must reduce its paid-up capital, no one may acquire it for more than its value, no redemption or paid-up capital reduction is expected within two years except on a wholly-owned amalgamation, an 88(1) winding-up, an 84(2) distribution or a conversion into a prescribed share, and no change to its terms is expected within two years. A put or call is disregarded if the holder deals at arm's length, it protects against loss at no more than cost or gives a market at no more than value, and no part of the price follows the corporation's profits. Proven: capped dividends, an unprotected put, or an unpermitted expected redemption each defeat prescribed status; a plain common share is prescribed; and without a prescribed share 110(1)(d) does not apply.
+
+**Lean:** [`Canteen.ITA.PrescribedEmployeeShare.Entitlement`](../../Canteen/ITA/S7/PrescribedEmployeeShare.lean#L38), [`Canteen.ITA.PrescribedEmployeeShare.Entitlement.ok`](../../Canteen/ITA/S7/PrescribedEmployeeShare.lean#L47), [`Canteen.ITA.PrescribedEmployeeShare.Conversion`](../../Canteen/ITA/S7/PrescribedEmployeeShare.lean#L51), [`Canteen.ITA.PrescribedEmployeeShare.Expected`](../../Canteen/ITA/S7/PrescribedEmployeeShare.lean#L58), [`Canteen.ITA.PrescribedEmployeeShare.Expected.ok`](../../Canteen/ITA/S7/PrescribedEmployeeShare.lean#L68), [`Canteen.ITA.PrescribedEmployeeShare.Protection`](../../Canteen/ITA/S7/PrescribedEmployeeShare.lean#L73), [`Canteen.ITA.PrescribedEmployeeShare.Protection.disregarded`](../../Canteen/ITA/S7/PrescribedEmployeeShare.lean#L82), [`Canteen.ITA.PrescribedEmployeeShare.Share`](../../Canteen/ITA/S7/PrescribedEmployeeShare.lean#L84), [`Canteen.ITA.PrescribedEmployeeShare.Share.rightsDisregarded`](../../Canteen/ITA/S7/PrescribedEmployeeShare.lean#L103), [`Canteen.ITA.PrescribedEmployeeShare.Share.termsOk`](../../Canteen/ITA/S7/PrescribedEmployeeShare.lean#L106), [`Canteen.ITA.PrescribedEmployeeShare.Share.prescribed`](../../Canteen/ITA/S7/PrescribedEmployeeShare.lean#L111), [`Canteen.ITA.PrescribedEmployeeShare.withShare`](../../Canteen/ITA/S7/PrescribedEmployeeShare.lean#L114), [`Canteen.ITA.PrescribedEmployeeShare.explain`](../../Canteen/ITA/S7/PrescribedEmployeeShare.lean#L117), [`Canteen.ITA.PrescribedEmployeeShare.capped_dividends`](../../Canteen/ITA/S7/PrescribedEmployeeShare.lean#L127), [`Canteen.ITA.PrescribedEmployeeShare.retractable_needs_protection`](../../Canteen/ITA/S7/PrescribedEmployeeShare.lean#L131), [`Canteen.ITA.PrescribedEmployeeShare.expected_redemption`](../../Canteen/ITA/S7/PrescribedEmployeeShare.lean#L136), [`Canteen.ITA.PrescribedEmployeeShare.common_prescribed`](../../Canteen/ITA/S7/PrescribedEmployeeShare.lean#L140), [`Canteen.ITA.PrescribedEmployeeShare.no_d`](../../Canteen/ITA/S7/PrescribedEmployeeShare.lean#L143), [`Canteen.ITA.PrescribedEmployeeShare.explain_sound`](../../Canteen/ITA/S7/PrescribedEmployeeShare.lean#L148)
+
+### R573. Salaries for services to related corporations, and loans and deposits of banks and federal credit unions: Regulations 402.1, 404(2) to (4), 404.1
+
+**Status:** proven · **Citation:** ITR 402.1(1) to (5); 404(2) to (4); 404.1 · **Uses:** R278
+
+For allocating taxable income among provinces, the salary of an employee of a non-arm's length employer (or of an arm's length one, where the Minister finds an arrangement to reduce provincial tax) for a service in a province where the corporation has an establishment, performed in the normal course of employment, in the corporation's ordinary business and of a type its own employees would perform, is deemed paid by the corporation to an employee of its establishment in that province, unless already in its wages; the employer deducts it from its own. A bank's or federal credit union's loans and deposits for the year are 1/12 of the month-end amounts, without bonds, stocks, debentures, items in transit and federal Crown deposits, and a federal credit union allocates as a bank. Proven: moving salaries never changes gross revenue; an arm's length service is deemed only on the Minister's finding; no salary already included is added again; and a federal credit union never allocates more than its taxable income.
+
+**Lean:** [`Canteen.ITA.ServiceSalaries.Service`](../../Canteen/ITA/Reg400/ServiceSalaries.lean#L34), [`Canteen.ITA.ServiceSalaries.Service.deemed`](../../Canteen/ITA/Reg400/ServiceSalaries.lean#L54), [`Canteen.ITA.ServiceSalaries.adjustWages`](../../Canteen/ITA/Reg400/ServiceSalaries.lean#L59), [`Canteen.ITA.ServiceSalaries.corporation`](../../Canteen/ITA/Reg400/ServiceSalaries.lean#L66), [`Canteen.ITA.ServiceSalaries.employer`](../../Canteen/ITA/Reg400/ServiceSalaries.lean#L70), [`Canteen.ITA.ServiceSalaries.deemedTotal`](../../Canteen/ITA/Reg400/ServiceSalaries.lean#L74), [`Canteen.ITA.ServiceSalaries.MonthEnd`](../../Canteen/ITA/Reg400/ServiceSalaries.lean#L77), [`Canteen.ITA.ServiceSalaries.yearAmount`](../../Canteen/ITA/Reg400/ServiceSalaries.lean#L84), [`Canteen.ITA.ServiceSalaries.federalCreditUnion`](../../Canteen/ITA/Reg400/ServiceSalaries.lean#L87), [`Canteen.ITA.ServiceSalaries.explain`](../../Canteen/ITA/Reg400/ServiceSalaries.lean#L90), [`Canteen.ITA.ServiceSalaries.adjust_revenue`](../../Canteen/ITA/Reg400/ServiceSalaries.lean#L97), [`Canteen.ITA.ServiceSalaries.arms_length`](../../Canteen/ITA/Reg400/ServiceSalaries.lean#L108), [`Canteen.ITA.ServiceSalaries.no_double`](../../Canteen/ITA/Reg400/ServiceSalaries.lean#L113), [`Canteen.ITA.ServiceSalaries.credit_union_le`](../../Canteen/ITA/Reg400/ServiceSalaries.lean#L117), [`Canteen.ITA.ServiceSalaries.explain_sound`](../../Canteen/ITA/Reg400/ServiceSalaries.lean#L121)
+
+### R574. A foreign affiliate's active business earnings and their adjustment: Regulation 5907(1) "earnings" and 5907(2)
+
+**Status:** proven · **Citation:** ITR 5907(1) "earnings" (a); 5907(2)(a) to (l) · **Uses:** R232
+
+A foreign affiliate's active business earnings are computed under the tax law of its country of residence if that law requires a computation, otherwise under the law of the country where the business is carried on, otherwise under Part I as if it were Canadian. To that amount are added the income tax, excess write-offs (established by the taxpayer), FAPI losses, capital losses and losses of other years deducted in it, revenue from the business the law does not tax (unless rolled over to a designated person) and government assistance; and from it are taken the tax refunds, capital gains and FAPI amounts included, outlays to earn it the law will not deduct or that relate to the added revenue (not capital expenditures other than interest, income tax, or designated-person loss deferrals), assistance repaid and reversed designated-person amounts. Proven: residence-country law governs when it requires a computation; write-offs after the adjustment never exceed the unclaimed cost; capital outlays and income tax are never taken out; rolled-over revenue is never added; and earnings do not depend on whether the foreign law deducts its income tax.
+
+**Lean:** [`Canteen.ITA.AffiliateEarnings.Basis`](../../Canteen/ITA/Reg5900/AffiliateEarnings.lean#L37), [`Canteen.ITA.AffiliateEarnings.basis`](../../Canteen/ITA/Reg5900/AffiliateEarnings.lean#L44), [`Canteen.ITA.AffiliateEarnings.Depreciation`](../../Canteen/ITA/Reg5900/AffiliateEarnings.lean#L47), [`Canteen.ITA.AffiliateEarnings.Depreciation.excess`](../../Canteen/ITA/Reg5900/AffiliateEarnings.lean#L55), [`Canteen.ITA.AffiliateEarnings.Revenue`](../../Canteen/ITA/Reg5900/AffiliateEarnings.lean#L58), [`Canteen.ITA.AffiliateEarnings.Revenue.added`](../../Canteen/ITA/Reg5900/AffiliateEarnings.lean#L67), [`Canteen.ITA.AffiliateEarnings.ExpenseKind`](../../Canteen/ITA/Reg5900/AffiliateEarnings.lean#L69), [`Canteen.ITA.AffiliateEarnings.Expense`](../../Canteen/ITA/Reg5900/AffiliateEarnings.lean#L78), [`Canteen.ITA.AffiliateEarnings.ExpenseKind.allowed`](../../Canteen/ITA/Reg5900/AffiliateEarnings.lean#L89), [`Canteen.ITA.AffiliateEarnings.Expense.deducted`](../../Canteen/ITA/Reg5900/AffiliateEarnings.lean#L93), [`Canteen.ITA.AffiliateEarnings.Year`](../../Canteen/ITA/Reg5900/AffiliateEarnings.lean#L96), [`Canteen.ITA.AffiliateEarnings.Year.additions`](../../Canteen/ITA/Reg5900/AffiliateEarnings.lean#L118), [`Canteen.ITA.AffiliateEarnings.Year.deductions`](../../Canteen/ITA/Reg5900/AffiliateEarnings.lean#L123), [`Canteen.ITA.AffiliateEarnings.Year.earnings`](../../Canteen/ITA/Reg5900/AffiliateEarnings.lean#L128), [`Canteen.ITA.AffiliateEarnings.toSurplus`](../../Canteen/ITA/Reg5900/AffiliateEarnings.lean#L131), [`Canteen.ITA.AffiliateEarnings.explain`](../../Canteen/ITA/Reg5900/AffiliateEarnings.lean#L137), [`Canteen.ITA.AffiliateEarnings.residence_first`](../../Canteen/ITA/Reg5900/AffiliateEarnings.lean#L145), [`Canteen.ITA.AffiliateEarnings.depreciation_capped`](../../Canteen/ITA/Reg5900/AffiliateEarnings.lean#L150), [`Canteen.ITA.AffiliateEarnings.capital_ignored`](../../Canteen/ITA/Reg5900/AffiliateEarnings.lean#L155), [`Canteen.ITA.AffiliateEarnings.rollover_ignored`](../../Canteen/ITA/Reg5900/AffiliateEarnings.lean#L159), [`Canteen.ITA.AffiliateEarnings.tax_neutral`](../../Canteen/ITA/Reg5900/AffiliateEarnings.lean#L165), [`Canteen.ITA.AffiliateEarnings.explain_sound`](../../Canteen/ITA/Reg5900/AffiliateEarnings.lean#L173)
+
+### R575. Straddle years and excluded expenditures for reaccelerated investment incentive property: Regulation 1100(2.011), (2.021)
+
+**Status:** proven · **Citation:** ITR 1100(2.011), (2.021) · **Uses:** R476
+
+For a taxation year beginning in 2029 and ending in 2030 (classes other than 44, 46 and 50), beginning in 2026 and ending in 2027 (Classes 44, 46 and 50), or beginning in 2031 and ending in 2032, the A.1 factor of 1100(2) is the average of the two calendar years' factors weighted by the reaccelerated additions that became available for use in each. For property that is reaccelerated investment incentive property only because no one deducted CCA on it before (it was rolled over or previously owned by the taxpayer or a non-arm's length person), amounts incurred before 2025 (unless bought after 2024 from an arm's length dealer's inventory) and amounts deemed deducted after 2024 come out of D.1 and go into F. Proven: outside those years A.1 is the ordinary factor; the parts in D.1 and F add back to the cost; property meeting the second condition is never split; and with no additions the blended factor is nil.
+
+**Lean:** [`Canteen.ITA.ReacceleratedStraddle.Addition`](../../Canteen/ITA/S13/ReacceleratedStraddle.lean#L34), [`Canteen.ITA.ReacceleratedStraddle.Addition.solelyByFirstCondition`](../../Canteen/ITA/S13/ReacceleratedStraddle.lean#L45), [`Canteen.ITA.ReacceleratedStraddle.Addition.excluded`](../../Canteen/ITA/S13/ReacceleratedStraddle.lean#L48), [`Canteen.ITA.ReacceleratedStraddle.Addition.split`](../../Canteen/ITA/S13/ReacceleratedStraddle.lean#L54), [`Canteen.ITA.ReacceleratedStraddle.Straddle`](../../Canteen/ITA/S13/ReacceleratedStraddle.lean#L63), [`Canteen.ITA.ReacceleratedStraddle.Straddle.facts`](../../Canteen/ITA/S13/ReacceleratedStraddle.lean#L75), [`Canteen.ITA.ReacceleratedStraddle.Straddle.whole`](../../Canteen/ITA/S13/ReacceleratedStraddle.lean#L79), [`Canteen.ITA.ReacceleratedStraddle.Straddle.applies`](../../Canteen/ITA/S13/ReacceleratedStraddle.lean#L82), [`Canteen.ITA.ReacceleratedStraddle.blend`](../../Canteen/ITA/S13/ReacceleratedStraddle.lean#L87), [`Canteen.ITA.ReacceleratedStraddle.Straddle.a1Year`](../../Canteen/ITA/S13/ReacceleratedStraddle.lean#L91), [`Canteen.ITA.ReacceleratedStraddle.Straddle.adjusted`](../../Canteen/ITA/S13/ReacceleratedStraddle.lean#L99), [`Canteen.ITA.ReacceleratedStraddle.explain`](../../Canteen/ITA/S13/ReacceleratedStraddle.lean#L104), [`Canteen.ITA.ReacceleratedStraddle.ordinary`](../../Canteen/ITA/S13/ReacceleratedStraddle.lean#L112), [`Canteen.ITA.ReacceleratedStraddle.split_total`](../../Canteen/ITA/S13/ReacceleratedStraddle.lean#L118), [`Canteen.ITA.ReacceleratedStraddle.second_condition`](../../Canteen/ITA/S13/ReacceleratedStraddle.lean#L129), [`Canteen.ITA.ReacceleratedStraddle.blend_empty`](../../Canteen/ITA/S13/ReacceleratedStraddle.lean#L133), [`Canteen.ITA.ReacceleratedStraddle.explain_sound`](../../Canteen/ITA/S13/ReacceleratedStraddle.lean#L136)
+
+### R576. When foreign affiliate elections must be made, and amending an 88(3.3) election: Regulation 5911
+
+**Status:** proven · **Citation:** ITR 5911(1) to (6) · **Uses:** R378
+
+The elections on a foreign affiliate's liquidation and distributions (88(3.1), (3.3) and the joint 88(3.5) election), the 95(4) relevant cost base election and the 90(3) upstream distribution election are due by the taxpayer's filing-due date for its year that includes the last day of the affiliate's year in which the event or determination occurs; a partnership's are due by the earliest of its members' filing-due dates, and a joint 90(3) election by the earliest of the electors'. An 88(3.3) election made on time may be amended within ten years after that date if the taxpayer made reasonable efforts and the Minister finds it just and equitable. Proven: a partnership's deadline is never later than any member's; only an 88(3.3) election can be amended this way; and a late election never can.
+
+**Lean:** [`Canteen.ITA.AffiliateElectionDeadlines.Election`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L30), [`Canteen.ITA.AffiliateElectionDeadlines.Elector`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L42), [`Canteen.ITA.AffiliateElectionDeadlines.earliest`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L48), [`Canteen.ITA.AffiliateElectionDeadlines.Elector.deadline`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L55), [`Canteen.ITA.AffiliateElectionDeadlines.deadline`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L60), [`Canteen.ITA.AffiliateElectionDeadlines.onTime`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L63), [`Canteen.ITA.AffiliateElectionDeadlines.amendable`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L68), [`Canteen.ITA.AffiliateElectionDeadlines.explain`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L77), [`Canteen.ITA.AffiliateElectionDeadlines.earliest_le`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L93), [`Canteen.ITA.AffiliateElectionDeadlines.partnership_earliest`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L118), [`Canteen.ITA.AffiliateElectionDeadlines.only_distribution`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L122), [`Canteen.ITA.AffiliateElectionDeadlines.late_not_amendable`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L127), [`Canteen.ITA.AffiliateElectionDeadlines.explain_sound`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L132)
 
 ### R70. A corporation's year, to taxable income and tax
 

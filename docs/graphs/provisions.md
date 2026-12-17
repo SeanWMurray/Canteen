@@ -585,8 +585,13 @@ flowchart BT
   v576["Accredited productions"]:::prov
   v577["Mortgages ahead of the deemed trust"]:::prov
   v578["Convertible and amended debt obligations"]:::prov
-  v579["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v580["50(2) bad personal-use debts"]:::prov
+  v579["Prescribed employee shares"]:::prov
+  v580["Service salaries and credit unions"]:::prov
+  v581["Foreign affiliate earnings"]:::prov
+  v582["Reaccelerated straddle years"]:::prov
+  v583["Foreign affiliate election deadlines"]:::prov
+  v584["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v585["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -800,13 +805,18 @@ flowchart BT
   v206 --> v576
   v370 --> v577
   v249 --> v578
-  v19 --> v579
-  v20 --> v579
-  v32 --> v579
-  v80 --> v579
-  v71 --> v579
-  v81 --> v579
-  v73 --> v579
-  v35 --> v579
+  v62 --> v579
+  v285 --> v580
+  v239 --> v581
+  v483 --> v582
+  v385 --> v583
+  v19 --> v584
+  v20 --> v584
+  v32 --> v584
+  v80 --> v584
+  v71 --> v584
+  v81 --> v584
+  v73 --> v584
+  v35 --> v584
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

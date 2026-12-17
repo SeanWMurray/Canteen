@@ -599,6 +599,11 @@ import Canteen.ITA.ITCIA.TreatyInterpretation
 import Canteen.ITA.S125_5.AccreditedProduction
 import Canteen.ITA.S227.PrescribedSecurityInterest
 import Canteen.ITA.S142.ConvertibleObligations
+import Canteen.ITA.S7.PrescribedEmployeeShare
+import Canteen.ITA.Reg400.ServiceSalaries
+import Canteen.ITA.Reg5900.AffiliateEarnings
+import Canteen.ITA.S13.ReacceleratedStraddle
+import Canteen.ITA.S88.AffiliateElectionDeadlines
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1245,3 +1250,8 @@ import Canteen.Tests.TreatyInterpretation
 import Canteen.Tests.AccreditedProduction
 import Canteen.Tests.PrescribedSecurityInterest
 import Canteen.Tests.ConvertibleObligations
+import Canteen.Tests.PrescribedEmployeeShare
+import Canteen.Tests.ServiceSalaries
+import Canteen.Tests.AffiliateEarnings
+import Canteen.Tests.ReacceleratedStraddle
+import Canteen.Tests.AffiliateElectionDeadlines
