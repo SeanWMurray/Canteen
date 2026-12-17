@@ -589,6 +589,11 @@ import Canteen.ITA.S87.ContinuationPurposes
 import Canteen.ITA.S18.EmployerArrangements
 import Canteen.ITA.S40.ObligationExchange
 import Canteen.ITA.Reg5900.AccrualLossCarryover
+import Canteen.ITA.S13.CommonClasses
+import Canteen.ITA.S13.AdditionalAllowances
+import Canteen.ITA.S127.ResearchExclusions
+import Canteen.ITA.S13.CleanEnergyClasses
+import Canteen.ITA.S13.InfrastructureClasses
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1225,3 +1230,8 @@ import Canteen.Tests.ContinuationPurposes
 import Canteen.Tests.EmployerArrangements
 import Canteen.Tests.ObligationExchange
 import Canteen.Tests.AccrualLossCarryover
+import Canteen.Tests.CommonClasses
+import Canteen.Tests.AdditionalAllowances
+import Canteen.Tests.ResearchExclusions
+import Canteen.Tests.CleanEnergyClasses
+import Canteen.Tests.InfrastructureClasses

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 601 statements:** 582 proven, 16 encoded, 3 not formalized.
+**Status of the 606 statements:** 587 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -601,16 +601,21 @@ graph TD
   n588["R559 · Employer arrangements, tax under the Act, lending assets and the hybrid mismatch reversal: 18(1), 20(1), 12(1)"]:::proven
   n589["R560 · A commercial obligation settled with new obligations of the debtor: 40(2)(e.2), (e.3), 53(1)(f.11), (f.12)"]:::proven
   n590["R561 · Foreign accrual property losses and capital losses, and their carryover: Regulations 5903, 5903.1"]:::proven
-  n591["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n592["R87 · The student loan interest credit"]:::proven
-  n593["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n594["R35 · An individual's year, to taxable income and tax"]:::proven
-  n595["R48 · The minimum tax"]:::proven
-  n596["R11 · The principal residence exemption"]:::proven
-  n597["R2 · Cost of the substituted property"]:::proven
-  n598["N1 · Inputs decided by other provisions"]:::notFormalized
-  n599["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n600["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n591["R562 · Which Schedule II class common business property is in: Regulations Schedule II"]:::proven
+  n592["R563 · New purpose-built residential rentals and the Class 29 allowance: Regulations 1100(1)(a.4), (ta), 1101(1ac.1), 1104(2)"]:::proven
+  n593["R564 · What SR&ED expenditures do not qualify: Regulations 2900(2), (3), (11), 2902, 2903; ITA 37(8)(e)"]:::proven
+  n594["R565 · Clean energy generation and conservation equipment: Regulations Schedule II, Classes 43.1 and 43.2"]:::proven
+  n595["R566 · Vessels, aircraft, earth-moving equipment, cables, electrical and pipeline property: Regulations Schedule II"]:::proven
+  n596["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n597["R87 · The student loan interest credit"]:::proven
+  n598["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n599["R35 · An individual's year, to taxable income and tax"]:::proven
+  n600["R48 · The minimum tax"]:::proven
+  n601["R11 · The principal residence exemption"]:::proven
+  n602["R2 · Cost of the substituted property"]:::proven
+  n603["N1 · Inputs decided by other provisions"]:::notFormalized
+  n604["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n605["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1691,59 +1696,66 @@ graph TD
   n41 --> n589
   n166 --> n589
   n202 --> n590
-  n44 --> n591
-  n45 --> n591
-  n57 --> n591
-  n60 --> n591
-  n77 --> n591
-  n78 --> n591
-  n80 --> n591
-  n101 --> n591
-  n102 --> n591
-  n103 --> n591
-  n44 --> n594
-  n45 --> n594
-  n53 --> n594
-  n55 --> n594
-  n56 --> n594
-  n58 --> n594
-  n73 --> n594
-  n74 --> n594
-  n75 --> n594
-  n76 --> n594
-  n81 --> n594
-  n82 --> n594
-  n83 --> n594
-  n84 --> n594
-  n85 --> n594
-  n87 --> n594
-  n88 --> n594
-  n89 --> n594
-  n90 --> n594
-  n91 --> n594
-  n92 --> n594
-  n93 --> n594
-  n94 --> n594
-  n97 --> n594
-  n100 --> n594
-  n592 --> n594
-  n593 --> n594
-  n594 --> n595
+  n125 --> n591
+  n126 --> n591
+  n125 --> n592
+  n262 --> n593
+  n125 --> n594
+  n229 --> n594
+  n125 --> n595
   n44 --> n596
-  n50 --> n596
-  n11 --> n597
-  n1 --> n598
-  n5 --> n598
-  n6 --> n598
-  n8 --> n598
-  n37 --> n598
-  n597 --> n598
-  n38 --> n598
-  n30 --> n599
-  n32 --> n600
-  n34 --> n600
-  n39 --> n600
-  n42 --> n600
+  n45 --> n596
+  n57 --> n596
+  n60 --> n596
+  n77 --> n596
+  n78 --> n596
+  n80 --> n596
+  n101 --> n596
+  n102 --> n596
+  n103 --> n596
+  n44 --> n599
+  n45 --> n599
+  n53 --> n599
+  n55 --> n599
+  n56 --> n599
+  n58 --> n599
+  n73 --> n599
+  n74 --> n599
+  n75 --> n599
+  n76 --> n599
+  n81 --> n599
+  n82 --> n599
+  n83 --> n599
+  n84 --> n599
+  n85 --> n599
+  n87 --> n599
+  n88 --> n599
+  n89 --> n599
+  n90 --> n599
+  n91 --> n599
+  n92 --> n599
+  n93 --> n599
+  n94 --> n599
+  n97 --> n599
+  n100 --> n599
+  n597 --> n599
+  n598 --> n599
+  n599 --> n600
+  n44 --> n601
+  n50 --> n601
+  n11 --> n602
+  n1 --> n603
+  n5 --> n603
+  n6 --> n603
+  n8 --> n603
+  n37 --> n603
+  n602 --> n603
+  n38 --> n603
+  n30 --> n604
+  n32 --> n605
+  n34 --> n605
+  n39 --> n605
+  n42 --> n605
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2351,16 +2363,21 @@ graph TD
   n588["R559"]:::proven
   n589["R560"]:::proven
   n590["R561"]:::proven
-  n591["R70"]:::proven
-  n592["R87"]:::proven
-  n593["R94"]:::proven
-  n594["R35"]:::proven
-  n595["R48"]:::proven
-  n596["R11"]:::proven
-  n597["R2"]:::proven
-  n598["N1"]:::notFormalized
-  n599["N2"]:::notFormalized
-  n600["N4"]:::notFormalized
+  n591["R562"]:::proven
+  n592["R563"]:::proven
+  n593["R564"]:::proven
+  n594["R565"]:::proven
+  n595["R566"]:::proven
+  n596["R70"]:::proven
+  n597["R87"]:::proven
+  n598["R94"]:::proven
+  n599["R35"]:::proven
+  n600["R48"]:::proven
+  n601["R11"]:::proven
+  n602["R2"]:::proven
+  n603["N1"]:::notFormalized
+  n604["N2"]:::notFormalized
+  n605["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3529,68 +3546,75 @@ graph TD
   n41 -.-> n589
   n166 -.-> n589
   n202 --> n590
-  n44 --> n591
-  n57 --> n591
-  n45 --> n591
-  n101 --> n591
-  n102 --> n591
-  n103 --> n591
-  n78 --> n591
-  n77 --> n591
-  n80 --> n591
-  n60 -.-> n591
-  n93 --> n594
-  n55 --> n594
-  n94 --> n594
-  n81 --> n594
-  n91 --> n594
-  n84 --> n594
-  n58 --> n594
-  n87 --> n594
-  n97 --> n594
-  n593 --> n594
-  n44 --> n594
-  n73 --> n594
-  n56 --> n594
-  n100 --> n594
-  n92 --> n594
-  n85 --> n594
-  n53 --> n594
-  n45 --> n594
-  n89 --> n594
-  n90 --> n594
-  n592 --> n594
-  n82 --> n594
-  n74 --> n594
-  n83 --> n594
-  n76 --> n594
-  n75 --> n594
-  n88 -.-> n594
-  n55 --> n595
-  n594 --> n595
-  n81 --> n595
-  n91 --> n595
-  n84 --> n595
-  n58 --> n595
-  n87 --> n595
-  n73 --> n595
-  n45 --> n595
-  n100 --> n595
-  n44 -.-> n596
-  n50 -.-> n596
-  n11 -.-> n597
-  n1 -.-> n598
-  n5 -.-> n598
-  n6 -.-> n598
-  n8 -.-> n598
-  n37 -.-> n598
-  n597 -.-> n598
-  n38 -.-> n598
-  n30 -.-> n599
-  n32 -.-> n600
-  n34 -.-> n600
-  n39 -.-> n600
-  n42 -.-> n600
+  n126 --> n591
+  n125 --> n591
+  n125 -.-> n592
+  n262 -.-> n593
+  n125 -.-> n594
+  n229 -.-> n594
+  n125 --> n595
+  n44 --> n596
+  n57 --> n596
+  n45 --> n596
+  n101 --> n596
+  n102 --> n596
+  n103 --> n596
+  n78 --> n596
+  n77 --> n596
+  n80 --> n596
+  n60 -.-> n596
+  n93 --> n599
+  n55 --> n599
+  n94 --> n599
+  n81 --> n599
+  n91 --> n599
+  n84 --> n599
+  n58 --> n599
+  n87 --> n599
+  n97 --> n599
+  n598 --> n599
+  n44 --> n599
+  n73 --> n599
+  n56 --> n599
+  n100 --> n599
+  n92 --> n599
+  n85 --> n599
+  n53 --> n599
+  n45 --> n599
+  n89 --> n599
+  n90 --> n599
+  n597 --> n599
+  n82 --> n599
+  n74 --> n599
+  n83 --> n599
+  n76 --> n599
+  n75 --> n599
+  n88 -.-> n599
+  n55 --> n600
+  n599 --> n600
+  n81 --> n600
+  n91 --> n600
+  n84 --> n600
+  n58 --> n600
+  n87 --> n600
+  n73 --> n600
+  n45 --> n600
+  n100 --> n600
+  n44 -.-> n601
+  n50 -.-> n601
+  n11 -.-> n602
+  n1 -.-> n603
+  n5 -.-> n603
+  n6 -.-> n603
+  n8 -.-> n603
+  n37 -.-> n603
+  n602 -.-> n603
+  n38 -.-> n603
+  n30 -.-> n604
+  n32 -.-> n605
+  n34 -.-> n605
+  n39 -.-> n605
+  n42 -.-> n605
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -8337,6 +8361,46 @@ Where a debtor settles a commercial obligation partly with new commercial obliga
 A controlled foreign affiliate's foreign accrual property loss for a year is D less the excesses of A over H, of B over E and F.1, C, and of A.1 and A.2 over G (nil where it is not controlled by a relevant person, and for the part a 5907(1.3) payment relates to); its foreign accrual capital loss is its allowable capital losses over E. The taxpayer designates portions of the losses of the 20 years before and 3 after a year as that year's F and F.1, oldest first, only from what remains, a relevant person's designation counting as its own. Proven: an uncontrolled affiliate has no loss; the property loss never exceeds D; a loss over 20 years old is outside the window; and the designation never exceeds the claim.
 
 **Lean:** [`Canteen.ITA.AccrualLossCarryover.offsets`](../../Canteen/ITA/Reg5900/AccrualLossCarryover.lean#L37), [`Canteen.ITA.AccrualLossCarryover.propertyLoss`](../../Canteen/ITA/Reg5900/AccrualLossCarryover.lean#L42), [`Canteen.ITA.AccrualLossCarryover.capitalLoss`](../../Canteen/ITA/Reg5900/AccrualLossCarryover.lean#L46), [`Canteen.ITA.AccrualLossCarryover.LossYear`](../../Canteen/ITA/Reg5900/AccrualLossCarryover.lean#L52), [`Canteen.ITA.AccrualLossCarryover.LossYear.designated`](../../Canteen/ITA/Reg5900/AccrualLossCarryover.lean#L60), [`Canteen.ITA.AccrualLossCarryover.LossYear.unused`](../../Canteen/ITA/Reg5900/AccrualLossCarryover.lean#L63), [`Canteen.ITA.AccrualLossCarryover.inWindow`](../../Canteen/ITA/Reg5900/AccrualLossCarryover.lean#L66), [`Canteen.ITA.AccrualLossCarryover.designate`](../../Canteen/ITA/Reg5900/AccrualLossCarryover.lean#L71), [`Canteen.ITA.AccrualLossCarryover.prescribed`](../../Canteen/ITA/Reg5900/AccrualLossCarryover.lean#L80), [`Canteen.ITA.AccrualLossCarryover.explain`](../../Canteen/ITA/Reg5900/AccrualLossCarryover.lean#L84), [`Canteen.ITA.AccrualLossCarryover.uncontrolled_nil`](../../Canteen/ITA/Reg5900/AccrualLossCarryover.lean#L90), [`Canteen.ITA.AccrualLossCarryover.propertyLoss_le`](../../Canteen/ITA/Reg5900/AccrualLossCarryover.lean#L94), [`Canteen.ITA.AccrualLossCarryover.old_outside`](../../Canteen/ITA/Reg5900/AccrualLossCarryover.lean#L100), [`Canteen.ITA.AccrualLossCarryover.prescribed_le`](../../Canteen/ITA/Reg5900/AccrualLossCarryover.lean#L106), [`Canteen.ITA.AccrualLossCarryover.explain_sound`](../../Canteen/ITA/Reg5900/AccrualLossCarryover.lean#L115)
+
+### R562. Which Schedule II class common business property is in: Regulations Schedule II
+
+**Status:** proven · **Citation:** ITR Schedule II, Classes 1, 3, 6, 8, 10, 10.1, 12, 13, 14, 14.1, 16, 17, 29, 39, 43 to 46, 50, 52 to 56 · **Uses:** R96, R97
+
+A building is in Class 1 (Class 3 if acquired before 1988), a light farm or footless building, fence, greenhouse or storage tank in Class 6, a parking area in Class 17, other tangible capital property in Class 8, a motor vehicle in Class 10, 10.1 (a passenger vehicle over the 7307(1) amount), 16, 54 or 55 (zero-emission), off-road zero-emission equipment in Class 56, a computer in Class 10, 45, 50 or 52 by date, data network equipment in Class 46, software and tools under $500 in Class 12, a leasehold in Class 13, a patent in Class 44, a limited licence in Class 14 and goodwill in Class 14.1; manufacturing use moves Class 8 property, storage tanks and, at some dates, lift trucks and computers into Class 29, 39, 43 or 53. Proven: a building acquired after 1987 is in Class 1 and manufacturing never moves it; a zero-emission vehicle is in Class 54 or 55 whatever it cost; land is in no class; and every class assigned other than 13, 14, 29 and 39 has a 1100(1)(a) rate.
+
+**Lean:** [`Canteen.ITA.CommonClasses.Kind`](../../Canteen/ITA/S13/CommonClasses.lean#L66), [`Canteen.ITA.CommonClasses.Property`](../../Canteen/ITA/S13/CommonClasses.lean#L104), [`Canteen.ITA.CommonClasses.toolLimit`](../../Canteen/ITA/S13/CommonClasses.lean#L132), [`Canteen.ITA.CommonClasses.computerClass`](../../Canteen/ITA/S13/CommonClasses.lean#L136), [`Canteen.ITA.CommonClasses.vehicleClass`](../../Canteen/ITA/S13/CommonClasses.lean#L143), [`Canteen.ITA.CommonClasses.baseClass`](../../Canteen/ITA/S13/CommonClasses.lean#L151), [`Canteen.ITA.CommonClasses.manufacturingClass`](../../Canteen/ITA/S13/CommonClasses.lean#L176), [`Canteen.ITA.CommonClasses.classOf`](../../Canteen/ITA/S13/CommonClasses.lean#L194), [`Canteen.ITA.CommonClasses.rate`](../../Canteen/ITA/S13/CommonClasses.lean#L200), [`Canteen.ITA.CommonClasses.explain`](../../Canteen/ITA/S13/CommonClasses.lean#L204), [`Canteen.ITA.CommonClasses.building_class1`](../../Canteen/ITA/S13/CommonClasses.lean#L216), [`Canteen.ITA.CommonClasses.zev_not_10_1`](../../Canteen/ITA/S13/CommonClasses.lean#L222), [`Canteen.ITA.CommonClasses.land_none`](../../Canteen/ITA/S13/CommonClasses.lean#L228), [`Canteen.ITA.CommonClasses.building_stays`](../../Canteen/ITA/S13/CommonClasses.lean#L231), [`Canteen.ITA.CommonClasses.rated`](../../Canteen/ITA/S13/CommonClasses.lean#L237), [`Canteen.ITA.CommonClasses.explain_sound`](../../Canteen/ITA/S13/CommonClasses.lean#L242)
+
+### R563. New purpose-built residential rentals and the Class 29 allowance: Regulations 1100(1)(a.4), (ta), 1101(1ac.1), 1104(2)
+
+**Status:** proven · **Citation:** ITR 1100(1)(a.4), (ta); 1101(1ac.1); 1104(2) · **Uses:** R96
+
+A building in Canada with four or more self-contained units, or ten or more units, nearly all rented for 28 days or more, is a purpose-built residential rental; it is new if built or converted from commercial property with work begun after April 15, 2024 and before 2031 and available before 2036. Each is a separate class, with an additional allowance of 6% of its undepreciated capital cost in a year it is new throughout. Class 29 is written off at 25%, 50% and 25% (designated property at 50% and 50%) under 1100(1)(ta). Proven: nine rooms without private facilities do not qualify; work begun on or before April 15, 2024 is not new; the rental allowance is at most 6%; and the Class 29 allowance never exceeds the class's undepreciated capital cost.
+
+**Lean:** [`Canteen.ITA.AdditionalAllowances.Rental`](../../Canteen/ITA/S13/AdditionalAllowances.lean#L45), [`Canteen.ITA.AdditionalAllowances.Rental.purposeBuilt`](../../Canteen/ITA/S13/AdditionalAllowances.lean#L60), [`Canteen.ITA.AdditionalAllowances.Rental.new`](../../Canteen/ITA/S13/AdditionalAllowances.lean#L64), [`Canteen.ITA.AdditionalAllowances.rentalAllowance`](../../Canteen/ITA/S13/AdditionalAllowances.lean#L68), [`Canteen.ITA.AdditionalAllowances.Class29Year`](../../Canteen/ITA/S13/AdditionalAllowances.lean#L74), [`Canteen.ITA.AdditionalAllowances.Class29Year.paraIA`](../../Canteen/ITA/S13/AdditionalAllowances.lean#L85), [`Canteen.ITA.AdditionalAllowances.Class29Year.paraIB`](../../Canteen/ITA/S13/AdditionalAllowances.lean#L88), [`Canteen.ITA.AdditionalAllowances.Class29Year.carried`](../../Canteen/ITA/S13/AdditionalAllowances.lean#L92), [`Canteen.ITA.AdditionalAllowances.Class29Year.paraIIB`](../../Canteen/ITA/S13/AdditionalAllowances.lean#L95), [`Canteen.ITA.AdditionalAllowances.Class29Year.maximum`](../../Canteen/ITA/S13/AdditionalAllowances.lean#L101), [`Canteen.ITA.AdditionalAllowances.explain`](../../Canteen/ITA/S13/AdditionalAllowances.lean#L104), [`Canteen.ITA.AdditionalAllowances.nine_bedsits`](../../Canteen/ITA/S13/AdditionalAllowances.lean#L112), [`Canteen.ITA.AdditionalAllowances.early_start`](../../Canteen/ITA/S13/AdditionalAllowances.lean#L116), [`Canteen.ITA.AdditionalAllowances.rental_le`](../../Canteen/ITA/S13/AdditionalAllowances.lean#L121), [`Canteen.ITA.AdditionalAllowances.maximum_le`](../../Canteen/ITA/S13/AdditionalAllowances.lean#L133), [`Canteen.ITA.AdditionalAllowances.explain_sound`](../../Canteen/ITA/S13/AdditionalAllowances.lean#L138)
+
+### R564. What SR&ED expenditures do not qualify: Regulations 2900(2), (3), (11), 2902, 2903; ITA 37(8)(e)
+
+**Status:** proven · **Citation:** ITR 2900(2), (3), (11); 2902; 2903; ITA 37(8)(e) · **Uses:** R233
+
+A prescribed expenditure, which is not a qualified expenditure, is general administration (salary of staff not all or substantially all on SR&ED unless directly attributable, legal and accounting fees, interest and financing costs, entertainment, advertising, conferences, dues and fines), upkeep not attributable to SR&ED, capital spent on property not dedicated to SR&ED, on qualified or used property, or on rights in SR&ED, research deducted as a gift, and whatever a non-government resident, or a non-resident deducting it in Canada, reimburses. A building counts only if it is a special-purpose clean building (displacement of at most 0.02 µm and the particle limits), and buildings, leaseholds and commissioning property are not shared-use equipment. Proven: the prescribed part never exceeds the expenditure; financing costs are always prescribed; a government reimbursement prescribes nothing; an ordinary building is never allowed; and the total is within the expenditures.
+
+**Lean:** [`Canteen.ITA.ResearchExclusions.Current`](../../Canteen/ITA/S127/ResearchExclusions.lean#L48), [`Canteen.ITA.ResearchExclusions.Nature`](../../Canteen/ITA/S127/ResearchExclusions.lean#L68), [`Canteen.ITA.ResearchExclusions.Payer`](../../Canteen/ITA/S127/ResearchExclusions.lean#L76), [`Canteen.ITA.ResearchExclusions.Expenditure`](../../Canteen/ITA/S127/ResearchExclusions.lean#L87), [`Canteen.ITA.ResearchExclusions.adminOrUpkeep`](../../Canteen/ITA/S127/ResearchExclusions.lean#L105), [`Canteen.ITA.ResearchExclusions.wholly`](../../Canteen/ITA/S127/ResearchExclusions.lean#L111), [`Canteen.ITA.ResearchExclusions.Payer.counts`](../../Canteen/ITA/S127/ResearchExclusions.lean#L119), [`Canteen.ITA.ResearchExclusions.prescribed`](../../Canteen/ITA/S127/ResearchExclusions.lean#L124), [`Canteen.ITA.ResearchExclusions.total`](../../Canteen/ITA/S127/ResearchExclusions.lean#L128), [`Canteen.ITA.ResearchExclusions.Building`](../../Canteen/ITA/S127/ResearchExclusions.lean#L133), [`Canteen.ITA.ResearchExclusions.Building.specialPurpose`](../../Canteen/ITA/S127/ResearchExclusions.lean#L142), [`Canteen.ITA.ResearchExclusions.buildingAllowed`](../../Canteen/ITA/S127/ResearchExclusions.lean#L148), [`Canteen.ITA.ResearchExclusions.sharedUseExcluded`](../../Canteen/ITA/S127/ResearchExclusions.lean#L151), [`Canteen.ITA.ResearchExclusions.explain`](../../Canteen/ITA/S127/ResearchExclusions.lean#L157), [`Canteen.ITA.ResearchExclusions.prescribed_le`](../../Canteen/ITA/S127/ResearchExclusions.lean#L165), [`Canteen.ITA.ResearchExclusions.financing_prescribed`](../../Canteen/ITA/S127/ResearchExclusions.lean#L173), [`Canteen.ITA.ResearchExclusions.government_not_prescribed`](../../Canteen/ITA/S127/ResearchExclusions.lean#L177), [`Canteen.ITA.ResearchExclusions.ordinary_building`](../../Canteen/ITA/S127/ResearchExclusions.lean#L183), [`Canteen.ITA.ResearchExclusions.total_le`](../../Canteen/ITA/S127/ResearchExclusions.lean#L188), [`Canteen.ITA.ResearchExclusions.explain_sound`](../../Canteen/ITA/S127/ResearchExclusions.lean#L194)
+
+### R565. Clean energy generation and conservation equipment: Regulations Schedule II, Classes 43.1 and 43.2
+
+**Status:** proven · **Citation:** ITR Schedule II, Classes 43.1, 43.2 · **Uses:** R96, R200
+
+Equipment that is not reconditioned, is in Canada (or its exclusive economic zone for wind and tidal), is for Canadian use and is new (or bought within five years from someone who had it in Class 34, 43.1 or 43.2, at the same site) is in Class 43.1 if it is cogeneration on waste or fossil fuel at most 25% fossil passing the 11,000 BTU heat rate test over 3 MW, thermal waste generation, or one of the paragraph (d) kinds, with hydro limited to 15 MW (1994 to 2001) or 50 MW, chargers over 10 kW and more than 75% dedicated, and storage from clean sources or over 50% efficient; acquired after February 22, 2005 and before 2025 and new to the classes it is in Class 43.2, chargers needing 90 kW and storage a clean source. Proven: nothing acquired after 2024 is in Class 43.2; reconditioned equipment, hydro over 50 MW after 2001 and chargers of 10 kW or less are in neither class.
+
+**Lean:** [`Canteen.ITA.CleanEnergyClasses.Kind`](../../Canteen/ITA/S13/CleanEnergyClasses.lean#L51), [`Canteen.ITA.CleanEnergyClasses.Kind.paragraphD`](../../Canteen/ITA/S13/CleanEnergyClasses.lean#L81), [`Canteen.ITA.CleanEnergyClasses.Equipment`](../../Canteen/ITA/S13/CleanEnergyClasses.lean#L86), [`Canteen.ITA.CleanEnergyClasses.Equipment.heatRate`](../../Canteen/ITA/S13/CleanEnergyClasses.lean#L126), [`Canteen.ITA.CleanEnergyClasses.Equipment.common`](../../Canteen/ITA/S13/CleanEnergyClasses.lean#L131), [`Canteen.ITA.CleanEnergyClasses.hydroLimit`](../../Canteen/ITA/S13/CleanEnergyClasses.lean#L135), [`Canteen.ITA.CleanEnergyClasses.Equipment.specific`](../../Canteen/ITA/S13/CleanEnergyClasses.lean#L140), [`Canteen.ITA.CleanEnergyClasses.Equipment.stricter`](../../Canteen/ITA/S13/CleanEnergyClasses.lean#L151), [`Canteen.ITA.CleanEnergyClasses.Equipment.class43_1`](../../Canteen/ITA/S13/CleanEnergyClasses.lean#L158), [`Canteen.ITA.CleanEnergyClasses.Equipment.classOf`](../../Canteen/ITA/S13/CleanEnergyClasses.lean#L160), [`Canteen.ITA.CleanEnergyClasses.explain`](../../Canteen/ITA/S13/CleanEnergyClasses.lean#L168), [`Canteen.ITA.CleanEnergyClasses.late_not_43_2`](../../Canteen/ITA/S13/CleanEnergyClasses.lean#L176), [`Canteen.ITA.CleanEnergyClasses.reconditioned_none`](../../Canteen/ITA/S13/CleanEnergyClasses.lean#L183), [`Canteen.ITA.CleanEnergyClasses.large_hydro`](../../Canteen/ITA/S13/CleanEnergyClasses.lean#L187), [`Canteen.ITA.CleanEnergyClasses.slow_charger`](../../Canteen/ITA/S13/CleanEnergyClasses.lean#L195), [`Canteen.ITA.CleanEnergyClasses.explain_sound`](../../Canteen/ITA/S13/CleanEnergyClasses.lean#L200)
+
+### R566. Vessels, aircraft, earth-moving equipment, cables, electrical and pipeline property: Regulations Schedule II
+
+**Status:** proven · **Citation:** ITR Schedule II, Classes 1, 2, 3, 7, 8, 9, 17, 22, 38, 42, 47, 48, 49, 51 · **Uses:** R96
+
+A vessel is in Class 7, an aircraft in Class 9, earth-moving equipment in Class 22 (before 1988) or 38, fibre-optic cable in Class 42 and other telecom cable in Class 42 if new after February 22, 2005 (else Class 3); a generator in Class 8 if small, portable or auxiliary, else Class 17 if new after February 27, 2000, a combustion turbine in Class 48 if new after February 22, 2005; electrical transmission equipment in Class 47, oil and gas transmission pipelines in Class 49 and their compressors in Class 7 from February 23, 2005, carbon dioxide pipelines in Class 49 and compressors in Class 7 from February 26, 2008, gas distribution pipelines in Class 51 from March 19, 2007, and otherwise utility plant in Class 1 (Class 2 before 1988). Proven: earth-moving equipment after 1987 is in Class 38; fibre is always in Class 42; small generators are always in Class 8; and transmission equipment is only ever in Class 47, 1 or 2.
+
+**Lean:** [`Canteen.ITA.InfrastructureClasses.Kind`](../../Canteen/ITA/S13/InfrastructureClasses.lean#L49), [`Canteen.ITA.InfrastructureClasses.Property`](../../Canteen/ITA/S13/InfrastructureClasses.lean#L76), [`Canteen.ITA.InfrastructureClasses.utility`](../../Canteen/ITA/S13/InfrastructureClasses.lean#L89), [`Canteen.ITA.InfrastructureClasses.classOf`](../../Canteen/ITA/S13/InfrastructureClasses.lean#L92), [`Canteen.ITA.InfrastructureClasses.rate`](../../Canteen/ITA/S13/InfrastructureClasses.lean#L115), [`Canteen.ITA.InfrastructureClasses.explain`](../../Canteen/ITA/S13/InfrastructureClasses.lean#L117), [`Canteen.ITA.InfrastructureClasses.earthMover_38`](../../Canteen/ITA/S13/InfrastructureClasses.lean#L129), [`Canteen.ITA.InfrastructureClasses.fibre_42`](../../Canteen/ITA/S13/InfrastructureClasses.lean#L136), [`Canteen.ITA.InfrastructureClasses.small_generator`](../../Canteen/ITA/S13/InfrastructureClasses.lean#L139), [`Canteen.ITA.InfrastructureClasses.transmission_classes`](../../Canteen/ITA/S13/InfrastructureClasses.lean#L144), [`Canteen.ITA.InfrastructureClasses.explain_sound`](../../Canteen/ITA/S13/InfrastructureClasses.lean#L152)
 
 ### R70. A corporation's year, to taxable income and tax
 

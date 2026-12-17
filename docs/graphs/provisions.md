@@ -575,8 +575,13 @@ flowchart BT
   v566["Employer arrangements and tax under the Act"]:::prov
   v567["Obligations settled with new obligations"]:::prov
   v568["Foreign accrual losses and their carryover"]:::prov
-  v569["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v570["50(2) bad personal-use debts"]:::prov
+  v569["Schedule II classes of common business property"]:::prov
+  v570["Purpose-built rentals and Class 29"]:::prov
+  v571["SR&ED prescribed expenditures"]:::prov
+  v572["Clean energy equipment classes"]:::prov
+  v573["Infrastructure property classes"]:::prov
+  v574["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v575["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -783,13 +788,16 @@ flowchart BT
   v71 --> v561
   v438 --> v562
   v180 --> v568
-  v19 --> v569
-  v20 --> v569
-  v32 --> v569
-  v80 --> v569
-  v71 --> v569
-  v81 --> v569
-  v73 --> v569
-  v35 --> v569
+  v104 --> v569
+  v103 --> v569
+  v103 --> v573
+  v19 --> v574
+  v20 --> v574
+  v32 --> v574
+  v80 --> v574
+  v71 --> v574
+  v81 --> v574
+  v73 --> v574
+  v35 --> v574
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

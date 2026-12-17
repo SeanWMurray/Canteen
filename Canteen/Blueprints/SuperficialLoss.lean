@@ -560,6 +560,11 @@ import Canteen.ITA.S87.ContinuationPurposes
 import Canteen.ITA.S18.EmployerArrangements
 import Canteen.ITA.S40.ObligationExchange
 import Canteen.ITA.Reg5900.AccrualLossCarryover
+import Canteen.ITA.S13.CommonClasses
+import Canteen.ITA.S13.AdditionalAllowances
+import Canteen.ITA.S127.ResearchExclusions
+import Canteen.ITA.S13.CleanEnergyClasses
+import Canteen.ITA.S13.InfrastructureClasses
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -582,7 +587,7 @@ open Canteen.Blueprint Canteen.ITA Canteen.ITA.SuperficialLoss
 def cite (p : String) : String := s!"ITA 54 \"superficial loss\" {p}"
 
 -- The node list has grown past the default elaboration depth.
-set_option maxRecDepth 32768 in
+set_option maxRecDepth 65536 in
 def blueprint : Blueprint where
   title := "Section 54 \"superficial loss\", paragraph 40(2)(g), and related provisions"
   summary := [
@@ -8703,6 +8708,99 @@ def blueprint : Blueprint where
             ``AccrualLossCarryover.old_outside, ``AccrualLossCarryover.prescribed_le,
             ``AccrualLossCarryover.explain_sound],
           uses := ["R173"] },
+        { id := "R562", kind := .law, title := "Which Schedule II class common business property is in: Regulations Schedule II", citation := "ITR Schedule II, Classes 1, 3, 6, 8, 10, 10.1, 12, 13, 14, 14.1, 16, 17, 29, 39, 43 to 46, 50, 52 to 56"
+          statement := "A building is in Class 1 (Class 3 if acquired before 1988), a light farm or footless building, fence, " ++
+            "greenhouse or storage tank in Class 6, a parking area in Class 17, other tangible capital property in " ++
+            "Class 8, a motor vehicle in Class 10, 10.1 (a passenger vehicle over the 7307(1) amount), 16, 54 or 55 " ++
+            "(zero-emission), off-road zero-emission equipment in Class 56, a computer in Class 10, 45, 50 or 52 by " ++
+            "date, data network equipment in Class 46, software and tools under $500 in Class 12, a leasehold in " ++
+            "Class 13, a patent in Class 44, a limited licence in Class 14 and goodwill in Class 14.1; manufacturing " ++
+            "use moves Class 8 property, storage tanks and, at some dates, lift trucks and computers into Class 29, " ++
+            "39, 43 or 53. Proven: a building acquired after 1987 is in Class 1 and manufacturing never moves it; a " ++
+            "zero-emission vehicle is in Class 54 or 55 whatever it cost; land is in no class; and every class " ++
+            "assigned other than 13, 14, 29 and 39 has a 1100(1)(a) rate."
+          lean := [``CommonClasses.Kind, ``CommonClasses.Property, ``CommonClasses.toolLimit,
+            ``CommonClasses.computerClass, ``CommonClasses.vehicleClass, ``CommonClasses.baseClass,
+            ``CommonClasses.manufacturingClass, ``CommonClasses.classOf, ``CommonClasses.rate,
+            ``CommonClasses.explain, ``CommonClasses.building_class1, ``CommonClasses.zev_not_10_1,
+            ``CommonClasses.land_none, ``CommonClasses.building_stays, ``CommonClasses.rated,
+            ``CommonClasses.explain_sound],
+          uses := ["R96", "R97"] },
+        { id := "R563", kind := .law, title := "New purpose-built residential rentals and the Class 29 allowance: Regulations 1100(1)(a.4), (ta), 1101(1ac.1), 1104(2)", citation := "ITR 1100(1)(a.4), (ta); 1101(1ac.1); 1104(2)"
+          statement := "A building in Canada with four or more self-contained units, or ten or more units, nearly all rented for " ++
+            "28 days or more, is a purpose-built residential rental; it is new if built or converted from commercial " ++
+            "property with work begun after April 15, 2024 and before 2031 and available before 2036. Each is a " ++
+            "separate class, with an additional allowance of 6% of its undepreciated capital cost in a year it is new " ++
+            "throughout. Class 29 is written off at 25%, 50% and 25% (designated property at 50% and 50%) under " ++
+            "1100(1)(ta). Proven: nine rooms without private facilities do not qualify; work begun on or before April " ++
+            "15, 2024 is not new; the rental allowance is at most 6%; and the Class 29 allowance never exceeds the " ++
+            "class's undepreciated capital cost."
+          lean := [``AdditionalAllowances.Rental, ``AdditionalAllowances.Rental.purposeBuilt,
+            ``AdditionalAllowances.Rental.new, ``AdditionalAllowances.rentalAllowance,
+            ``AdditionalAllowances.Class29Year, ``AdditionalAllowances.Class29Year.paraIA,
+            ``AdditionalAllowances.Class29Year.paraIB, ``AdditionalAllowances.Class29Year.carried,
+            ``AdditionalAllowances.Class29Year.paraIIB, ``AdditionalAllowances.Class29Year.maximum,
+            ``AdditionalAllowances.explain, ``AdditionalAllowances.nine_bedsits,
+            ``AdditionalAllowances.early_start, ``AdditionalAllowances.rental_le,
+            ``AdditionalAllowances.maximum_le, ``AdditionalAllowances.explain_sound],
+          uses := ["R96"] },
+        { id := "R564", kind := .law, title := "What SR&ED expenditures do not qualify: Regulations 2900(2), (3), (11), 2902, 2903; ITA 37(8)(e)", citation := "ITR 2900(2), (3), (11); 2902; 2903; ITA 37(8)(e)"
+          statement := "A prescribed expenditure, which is not a qualified expenditure, is general administration (salary of " ++
+            "staff not all or substantially all on SR&ED unless directly attributable, legal and accounting fees, " ++
+            "interest and financing costs, entertainment, advertising, conferences, dues and fines), upkeep not " ++
+            "attributable to SR&ED, capital spent on property not dedicated to SR&ED, on qualified or used property, " ++
+            "or on rights in SR&ED, research deducted as a gift, and whatever a non-government resident, or a " ++
+            "non-resident deducting it in Canada, reimburses. A building counts only if it is a special-purpose clean " ++
+            "building (displacement of at most 0.02 µm and the particle limits), and buildings, leaseholds and " ++
+            "commissioning property are not shared-use equipment. Proven: the prescribed part never exceeds the " ++
+            "expenditure; financing costs are always prescribed; a government reimbursement prescribes nothing; an " ++
+            "ordinary building is never allowed; and the total is within the expenditures."
+          lean := [``ResearchExclusions.Current, ``ResearchExclusions.Nature, ``ResearchExclusions.Payer,
+            ``ResearchExclusions.Expenditure, ``ResearchExclusions.adminOrUpkeep, ``ResearchExclusions.wholly,
+            ``ResearchExclusions.Payer.counts, ``ResearchExclusions.prescribed, ``ResearchExclusions.total,
+            ``ResearchExclusions.Building, ``ResearchExclusions.Building.specialPurpose,
+            ``ResearchExclusions.buildingAllowed, ``ResearchExclusions.sharedUseExcluded,
+            ``ResearchExclusions.explain, ``ResearchExclusions.prescribed_le,
+            ``ResearchExclusions.financing_prescribed, ``ResearchExclusions.government_not_prescribed,
+            ``ResearchExclusions.ordinary_building, ``ResearchExclusions.total_le,
+            ``ResearchExclusions.explain_sound],
+          uses := ["R233"] },
+        { id := "R565", kind := .law, title := "Clean energy generation and conservation equipment: Regulations Schedule II, Classes 43.1 and 43.2", citation := "ITR Schedule II, Classes 43.1, 43.2"
+          statement := "Equipment that is not reconditioned, is in Canada (or its exclusive economic zone for wind and tidal), " ++
+            "is for Canadian use and is new (or bought within five years from someone who had it in Class 34, 43.1 or " ++
+            "43.2, at the same site) is in Class 43.1 if it is cogeneration on waste or fossil fuel at most 25% " ++
+            "fossil passing the 11,000 BTU heat rate test over 3 MW, thermal waste generation, or one of the " ++
+            "paragraph (d) kinds, with hydro limited to 15 MW (1994 to 2001) or 50 MW, chargers over 10 kW and more " ++
+            "than 75% dedicated, and storage from clean sources or over 50% efficient; acquired after February 22, " ++
+            "2005 and before 2025 and new to the classes it is in Class 43.2, chargers needing 90 kW and storage a " ++
+            "clean source. Proven: nothing acquired after 2024 is in Class 43.2; reconditioned equipment, hydro over " ++
+            "50 MW after 2001 and chargers of 10 kW or less are in neither class."
+          lean := [``CleanEnergyClasses.Kind, ``CleanEnergyClasses.Kind.paragraphD,
+            ``CleanEnergyClasses.Equipment, ``CleanEnergyClasses.Equipment.heatRate,
+            ``CleanEnergyClasses.Equipment.common, ``CleanEnergyClasses.hydroLimit,
+            ``CleanEnergyClasses.Equipment.specific, ``CleanEnergyClasses.Equipment.stricter,
+            ``CleanEnergyClasses.Equipment.class43_1, ``CleanEnergyClasses.Equipment.classOf,
+            ``CleanEnergyClasses.explain, ``CleanEnergyClasses.late_not_43_2,
+            ``CleanEnergyClasses.reconditioned_none, ``CleanEnergyClasses.large_hydro,
+            ``CleanEnergyClasses.slow_charger, ``CleanEnergyClasses.explain_sound],
+          uses := ["R96", "R200"] },
+        { id := "R566", kind := .law, title := "Vessels, aircraft, earth-moving equipment, cables, electrical and pipeline property: Regulations Schedule II", citation := "ITR Schedule II, Classes 1, 2, 3, 7, 8, 9, 17, 22, 38, 42, 47, 48, 49, 51"
+          statement := "A vessel is in Class 7, an aircraft in Class 9, earth-moving equipment in Class 22 (before 1988) or 38, " ++
+            "fibre-optic cable in Class 42 and other telecom cable in Class 42 if new after February 22, 2005 (else " ++
+            "Class 3); a generator in Class 8 if small, portable or auxiliary, else Class 17 if new after February " ++
+            "27, 2000, a combustion turbine in Class 48 if new after February 22, 2005; electrical transmission " ++
+            "equipment in Class 47, oil and gas transmission pipelines in Class 49 and their compressors in Class 7 " ++
+            "from February 23, 2005, carbon dioxide pipelines in Class 49 and compressors in Class 7 from February " ++
+            "26, 2008, gas distribution pipelines in Class 51 from March 19, 2007, and otherwise utility plant in " ++
+            "Class 1 (Class 2 before 1988). Proven: earth-moving equipment after 1987 is in Class 38; fibre is always " ++
+            "in Class 42; small generators are always in Class 8; and transmission equipment is only ever in Class " ++
+            "47, 1 or 2."
+          lean := [``InfrastructureClasses.Kind, ``InfrastructureClasses.Property,
+            ``InfrastructureClasses.utility, ``InfrastructureClasses.classOf, ``InfrastructureClasses.rate,
+            ``InfrastructureClasses.explain, ``InfrastructureClasses.earthMover_38,
+            ``InfrastructureClasses.fibre_42, ``InfrastructureClasses.small_generator,
+            ``InfrastructureClasses.transmission_classes, ``InfrastructureClasses.explain_sound],
+          uses := ["R96"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

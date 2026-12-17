@@ -547,6 +547,11 @@ import Canteen.ITA.S87.ContinuationPurposes
 import Canteen.ITA.S18.EmployerArrangements
 import Canteen.ITA.S40.ObligationExchange
 import Canteen.ITA.Reg5900.AccrualLossCarryover
+import Canteen.ITA.S13.CommonClasses
+import Canteen.ITA.S13.AdditionalAllowances
+import Canteen.ITA.S127.ResearchExclusions
+import Canteen.ITA.S13.CleanEnergyClasses
+import Canteen.ITA.S13.InfrastructureClasses
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1210,6 +1215,11 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S18.EmployerArrangements, "Employer arrangements and tax under the Act"),
    (`Canteen.ITA.S40.ObligationExchange, "Obligations settled with new obligations"),
    (`Canteen.ITA.Reg5900.AccrualLossCarryover, "Foreign accrual losses and their carryover"),
+   (`Canteen.ITA.S13.CommonClasses, "Schedule II classes of common business property"),
+   (`Canteen.ITA.S13.AdditionalAllowances, "Purpose-built rentals and Class 29"),
+   (`Canteen.ITA.S127.ResearchExclusions, "SR&ED prescribed expenditures"),
+   (`Canteen.ITA.S13.CleanEnergyClasses, "Clean energy equipment classes"),
+   (`Canteen.ITA.S13.InfrastructureClasses, "Infrastructure property classes"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

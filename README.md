@@ -627,6 +627,11 @@ Canteen/
     S18/EmployerArrangements.lean ITA 18(1)(n), (o.1)-(o.3), (s), (t), 20(1)(r), (oo), (pp), (nn), (yy) and 12(1)(n.1)-(n.3): employer arrangements and tax under the Act
     S40/ObligationExchange.lean   ITA 40(2)(e.2), (e.3) and 53(1)(f.11), (f.12): a commercial obligation settled with new obligations of the debtor
     Reg5900/AccrualLossCarryover.leanITR 5903 and 5903.1: foreign accrual property and capital losses and their carryover
+    S13/CommonClasses.lean        ITR Schedule II: which class common business property is in
+    S13/AdditionalAllowances.lean ITR 1100(1)(a.4), (ta): new purpose-built rentals and the Class 29 allowance
+    S127/ResearchExclusions.lean  ITR 2902, 2903: what SR&ED expenditures do not qualify
+    S13/CleanEnergyClasses.lean   ITR Schedule II, Classes 43.1 and 43.2: clean energy equipment
+    S13/InfrastructureClasses.leanITR Schedule II: vessels, aircraft, construction, telecom, electrical and pipeline classes
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

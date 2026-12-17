@@ -558,6 +558,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S18/EmployerArrangements.lean`: 18(1)(n), (o.1)-(o.3), (s), (t), 20(1)(r), (s), (u), (nn), (oo), (pp), (yy) and 12(1)(n.1)-(n.3), (z.3)
 - `S40/ObligationExchange.lean`: 40(2)(e.2), (e.3) and 53(1)(f.11), (f.12)
 - `Reg5900/AccrualLossCarryover.lean`: Regulations 5903 and 5903.1
+- `S13/CommonClasses.lean`: Regulations Schedule II (common classes)
+- `S13/AdditionalAllowances.lean`: Regulations 1100(1)(a.4), (ta), 1101(1ac.1)
+- `S127/ResearchExclusions.lean`: Regulations 2900(2), (3), (11), 2902, 2903
+- `S13/CleanEnergyClasses.lean`: Regulations Schedule II (Classes 43.1, 43.2)
+- `S13/InfrastructureClasses.lean`: Regulations Schedule II (infrastructure classes)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
