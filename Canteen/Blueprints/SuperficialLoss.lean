@@ -585,6 +585,11 @@ import Canteen.ITA.S253.DeemedBusiness
 import Canteen.ITA.S67.ReasonableOutlays
 import Canteen.ITA.S236.CorporateReturns
 import Canteen.ITA.S139.Mutualization
+import Canteen.ITA.Reg5900.ConsolidatedFat
+import Canteen.ITA.Reg5900.RecharacterizedPayments
+import Canteen.ITA.Reg5900.BookDepreciation
+import Canteen.ITA.Reg5900.SurplusStubPeriods
+import Canteen.ITA.Reg5900.SurplusGenerators
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -9197,6 +9202,97 @@ def blueprint : Blueprint where
             ``Mutualization.no_dividend, ``Mutualization.all_proceeds, ``Mutualization.otherwise_redemption,
             ``Mutualization.no_benefit, ``Mutualization.explain_sound],
           uses := ["R25", "R8"] },
+        { id := "R587", kind := .law, title := "Foreign accrual tax paid through foreign consolidation or loss transfers: Regulations 5907(1.3) to (1.7)", citation := "ITR 5907(1.3)-(1.7)"
+          statement := "Where a foreign affiliate files on a consolidated or combined basis with other corporations in its " ++
+            "country, or deducts another corporation's loss, the amount it pays them for the tax it would otherwise " ++
+            "have paid on FAPI included under 91(1) is foreign accrual tax applicable to that FAPI. The amount is " ++
+            "reduced to the extent it relates to loss portions that would not be a foreign accrual property loss or " ++
+            "capital loss of a Canadian group's controlled affiliate, and to capital loss portions the affiliate " ++
+            "could not have deducted against its FAPI. The first reduction becomes foreign accrual tax in the year " ++
+            "the group's losses are fully absorbed, if that is within five years and the taxpayer shows no other " ++
+            "losses were used. Proven: foreign accrual tax never exceeds the amount paid or the tax otherwise " ++
+            "payable; the loss reduction never exceeds its loss part; what is allowed and what is reduced add up to " ++
+            "the prescribed amount; recovery happens only within the five years; and nothing is recovered without the " ++
+            "taxpayer's showing."
+          lean := [``ConsolidatedFat.Payment.prescribed, ``ConsolidatedFat.Payment.after14,
+            ``ConsolidatedFat.Payment.reduction14, ``ConsolidatedFat.Payment.fatNow,
+            ``ConsolidatedFat.Payment.designatedYear, ``ConsolidatedFat.Payment.fatLater,
+            ``ConsolidatedFat.deductionNow, ``ConsolidatedFat.explain, ``ConsolidatedFat.now_le,
+            ``ConsolidatedFat.reduction_le, ``ConsolidatedFat.split, ``ConsolidatedFat.within_five,
+            ``ConsolidatedFat.needs_showing, ``ConsolidatedFat.explain_sound],
+          uses := ["R173"] },
+        { id := "R588", kind := .law, title := "Recharacterized payments between affiliates, 95(2)(d.1) dispositions and currency conversion: Regulations 5907(2.7), (5.01), (9.1)", citation := "ITR 5907(2.7), (5.01), (9.1)"
+          statement := "Where a foreign affiliate's receipt of an amount paid or payable by another affiliate is active business " ++
+            "income under 95(2)(a)(i) or (ii), the payer deducts the amount in computing its active business earnings " ++
+            "for its earliest year in which it was paid or payable, and in no other year (unless already deducted " ++
+            "under 5907(2)(j)); under 95(2)(a)(ii)(D) the second affiliate deducts it against an active business it " ++
+            "is deemed to carry on in its country that year. Canadian-currency gains and losses are converted into " ++
+            "the calculating currency at the rate on the disposition date, and 95(2)(d.1) governs the earnings and " ++
+            "cost on dispositions it applies to. Proven: the amount is deducted in no year but the earliest, never " ++
+            "before it is paid or payable, never twice, and exactly once over a span of years; and conversion at par " ++
+            "changes nothing."
+          lean := [``RecharacterizedPayments.Payment.earliest, ``RecharacterizedPayments.Payment.deductionIn,
+            ``RecharacterizedPayments.Payment.deemedActive, ``RecharacterizedPayments.Payment.totalOver,
+            ``RecharacterizedPayments.inclusion, ``RecharacterizedPayments.convert,
+            ``RecharacterizedPayments.underD1, ``RecharacterizedPayments.explain,
+            ``RecharacterizedPayments.only_earliest, ``RecharacterizedPayments.not_early,
+            ``RecharacterizedPayments.no_double, ``RecharacterizedPayments.once,
+            ``RecharacterizedPayments.par, ``RecharacterizedPayments.explain_sound],
+          uses := ["R183"] },
+        { id := "R589", kind := .law, title := "Electing book depreciation in a treaty affiliate's earnings: Regulations 5907(2.1) to (2.4), (2.6)", citation := "ITR 5907(2.1)-(2.4), (2.6)"
+          statement := "Where a Canadian corporation and its non-arm's length Canadian group elect for an active business of an " ++
+            "affiliate resident in a designated treaty country, the affiliate's earnings add the excess of each " ++
+            "property's deduction in the earnings computation over its depreciation in the affiliate's financial " ++
+            "statements, deduct the reverse excess, and on a disposition (or merger) reverse the earlier years' " ++
+            "adjustments. A late election catches up the adjustments the earlier years would have produced. A later " ++
+            "non-arm's length holder, including an amalgamated successor or a section 85 transferee, is deemed to " ++
+            "have elected, and the election is due with the earliest Part I return for the following year. Proven: " ++
+            "agreeing deductions change nothing; a disposal leaves only that year's own adjustment over the " ++
+            "property's life; a late election catches up the earlier years exactly, and cancels against a same-year " ++
+            "disposal; with no properties the election is neutral; and an arm's length buyer is not deemed to elect."
+          lean := [``BookDepreciation.Deductions.net, ``BookDepreciation.Property.earlierNet,
+            ``BookDepreciation.Property.adjustment, ``BookDepreciation.earnings,
+            ``BookDepreciation.Successor.deemedElected, ``BookDepreciation.deadline,
+            ``BookDepreciation.explain, ``BookDepreciation.agree, ``BookDepreciation.reverses,
+            ``BookDepreciation.catches_up, ``BookDepreciation.late_disposed, ``BookDepreciation.none_neutral,
+            ``BookDepreciation.arms_length, ``BookDepreciation.explain_sound],
+          uses := ["R574"] },
+        { id := "R590", kind := .law, title := "Foreign mergers and FAPI stub periods in the surplus computations: Regulations 5907(8), (8.1)", citation := "ITR 5907(8), (8.1)"
+          statement := "For the surplus computations, an affiliate formed on a foreign merger starts its first year at the " ++
+            "merger, and a predecessor's year ends just before it. Where 91(1.2) applies at a particular time, the " ++
+            "attributed amounts (FAPI-relevant income, gains and losses for the stub period, other gains and losses " ++
+            "on non-excluded property disposed of in it or at the particular time, and foreign tax on them) are " ++
+            "computed as if the affiliate's year ended at the stub-period end time, with events at the particular " ++
+            "time moved there. The stub period runs from just after the later of the last 91(1.2) time and the last " ++
+            "year end. Proven: without 91(1.2) nothing moves; active business amounts and gains on excluded property " ++
+            "are never attributed; every placed attributed amount falls in the year ending at the stub-period end " ++
+            "time; the stub period never starts before the last year end; and 91(1.2) needs an inclusion."
+          lean := [``SurplusStubPeriods.mergerYears, ``SurplusStubPeriods.stubPeriod,
+            ``SurplusStubPeriods.Amount.attributed, ``SurplusStubPeriods.Amount.placed,
+            ``SurplusStubPeriods.applies, ``SurplusStubPeriods.attributedTotal, ``SurplusStubPeriods.explain,
+            ``SurplusStubPeriods.no_move, ``SurplusStubPeriods.other_not, ``SurplusStubPeriods.excluded_not,
+            ``SurplusStubPeriods.in_stub_year, ``SurplusStubPeriods.after_year_end,
+            ``SurplusStubPeriods.needs_inclusion, ``SurplusStubPeriods.explain_sound],
+          uses := ["R328"] },
+        { id := "R591", kind := .law, title := "Foreign tax credit generators in underlying foreign tax: Regulations 5907(1.03) to (1.09)", citation := "ITR 5907(1.03)-(1.09)"
+          statement := "Income or profits tax on a foreign affiliate's foreign accrual property income does not count toward its " ++
+            "underlying foreign tax for a year if, at any time in the year, a specified owner (the corporation, its " ++
+            "affiliates, their partnerships, or a related Canadian person whose affiliate funded the affiliate as " ++
+            "part of the series other than by arm's length debt or shares) is considered under the foreign law to own " ++
+            "less than all the shares, or a lesser share of the income, of a pertinent person or partnership (the " ++
+            "affiliate, equity-linked affiliates, their partnerships, and the funding chain). Differences solely in " ++
+            "entity classification or in computing or allocating partnership income do not count; shares whose " ++
+            "dividends are deductible abroad always do. Proven: tax on active earnings always counts; " ++
+            "classification-only differences are not generators; deductible dividends are; unrelated holders and " ++
+            "arm's length funding are outside the rule; and the result matches the 91(4.1) rule for foreign accrual " ++
+            "tax on the same chain."
+          lean := [``SurplusGenerators.Owner.specified, ``SurplusGenerators.Entity.pertinent,
+            ``SurplusGenerators.Link.generator, ``SurplusGenerators.counted, ``SurplusGenerators.explain,
+            ``SurplusGenerators.active_counts, ``SurplusGenerators.classification_only,
+            ``SurplusGenerators.deductible_dividends, ``SurplusGenerators.other_owner,
+            ``SurplusGenerators.arms_length_funding, ``SurplusGenerators.parallels_fat,
+            ``SurplusGenerators.explain_sound],
+          uses := ["R328"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 626 statements:** 607 proven, 16 encoded, 3 not formalized.
+**Status of the 631 statements:** 612 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -626,16 +626,21 @@ graph TD
   n613["R584 · The general limitation to reasonable outlays: section 67"]:::proven
   n614["R585 · Corporate returns under Parts I.3, IV.1 and VI, signing, and officers' liability for offences: sections 181.6 to 181.71, 187.5 to 187.61, 190.2 to 190.211, 191.6, 236 and 242"]:::proven
   n615["R586 · Insurers buying their shares on mutualization: section 139"]:::proven
-  n616["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n617["R87 · The student loan interest credit"]:::proven
-  n618["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n619["R35 · An individual's year, to taxable income and tax"]:::proven
-  n620["R48 · The minimum tax"]:::proven
-  n621["R11 · The principal residence exemption"]:::proven
-  n622["R2 · Cost of the substituted property"]:::proven
-  n623["N1 · Inputs decided by other provisions"]:::notFormalized
-  n624["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n625["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n616["R587 · Foreign accrual tax paid through foreign consolidation or loss transfers: Regulations 5907(1.3) to (1.7)"]:::proven
+  n617["R588 · Recharacterized payments between affiliates, 95(2)(d.1) dispositions and currency conversion: Regulations 5907(2.7), (5.01), (9.1)"]:::proven
+  n618["R589 · Electing book depreciation in a treaty affiliate's earnings: Regulations 5907(2.1) to (2.4), (2.6)"]:::proven
+  n619["R590 · Foreign mergers and FAPI stub periods in the surplus computations: Regulations 5907(8), (8.1)"]:::proven
+  n620["R591 · Foreign tax credit generators in underlying foreign tax: Regulations 5907(1.03) to (1.09)"]:::proven
+  n621["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n622["R87 · The student loan interest credit"]:::proven
+  n623["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n624["R35 · An individual's year, to taxable income and tax"]:::proven
+  n625["R48 · The minimum tax"]:::proven
+  n626["R11 · The principal residence exemption"]:::proven
+  n627["R2 · Cost of the substituted property"]:::proven
+  n628["N1 · Inputs decided by other provisions"]:::notFormalized
+  n629["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n630["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1747,59 +1752,64 @@ graph TD
   n439 --> n614
   n59 --> n615
   n44 --> n615
-  n44 --> n616
-  n45 --> n616
-  n57 --> n616
-  n60 --> n616
-  n77 --> n616
-  n78 --> n616
-  n80 --> n616
-  n101 --> n616
-  n102 --> n616
-  n103 --> n616
-  n44 --> n619
-  n45 --> n619
-  n53 --> n619
-  n55 --> n619
-  n56 --> n619
-  n58 --> n619
-  n73 --> n619
-  n74 --> n619
-  n75 --> n619
-  n76 --> n619
-  n81 --> n619
-  n82 --> n619
-  n83 --> n619
-  n84 --> n619
-  n85 --> n619
-  n87 --> n619
-  n88 --> n619
-  n89 --> n619
-  n90 --> n619
-  n91 --> n619
-  n92 --> n619
-  n93 --> n619
-  n94 --> n619
-  n97 --> n619
-  n100 --> n619
-  n617 --> n619
-  n618 --> n619
-  n619 --> n620
+  n202 --> n616
+  n212 --> n617
+  n603 --> n618
+  n357 --> n619
+  n357 --> n620
   n44 --> n621
-  n50 --> n621
-  n11 --> n622
-  n1 --> n623
-  n5 --> n623
-  n6 --> n623
-  n8 --> n623
-  n37 --> n623
-  n622 --> n623
-  n38 --> n623
-  n30 --> n624
-  n32 --> n625
-  n34 --> n625
-  n39 --> n625
-  n42 --> n625
+  n45 --> n621
+  n57 --> n621
+  n60 --> n621
+  n77 --> n621
+  n78 --> n621
+  n80 --> n621
+  n101 --> n621
+  n102 --> n621
+  n103 --> n621
+  n44 --> n624
+  n45 --> n624
+  n53 --> n624
+  n55 --> n624
+  n56 --> n624
+  n58 --> n624
+  n73 --> n624
+  n74 --> n624
+  n75 --> n624
+  n76 --> n624
+  n81 --> n624
+  n82 --> n624
+  n83 --> n624
+  n84 --> n624
+  n85 --> n624
+  n87 --> n624
+  n88 --> n624
+  n89 --> n624
+  n90 --> n624
+  n91 --> n624
+  n92 --> n624
+  n93 --> n624
+  n94 --> n624
+  n97 --> n624
+  n100 --> n624
+  n622 --> n624
+  n623 --> n624
+  n624 --> n625
+  n44 --> n626
+  n50 --> n626
+  n11 --> n627
+  n1 --> n628
+  n5 --> n628
+  n6 --> n628
+  n8 --> n628
+  n37 --> n628
+  n627 --> n628
+  n38 --> n628
+  n30 --> n629
+  n32 --> n630
+  n34 --> n630
+  n39 --> n630
+  n42 --> n630
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2432,16 +2442,21 @@ graph TD
   n613["R584"]:::proven
   n614["R585"]:::proven
   n615["R586"]:::proven
-  n616["R70"]:::proven
-  n617["R87"]:::proven
-  n618["R94"]:::proven
-  n619["R35"]:::proven
-  n620["R48"]:::proven
-  n621["R11"]:::proven
-  n622["R2"]:::proven
-  n623["N1"]:::notFormalized
-  n624["N2"]:::notFormalized
-  n625["N4"]:::notFormalized
+  n616["R587"]:::proven
+  n617["R588"]:::proven
+  n618["R589"]:::proven
+  n619["R590"]:::proven
+  n620["R591"]:::proven
+  n621["R70"]:::proven
+  n622["R87"]:::proven
+  n623["R94"]:::proven
+  n624["R35"]:::proven
+  n625["R48"]:::proven
+  n626["R11"]:::proven
+  n627["R2"]:::proven
+  n628["N1"]:::notFormalized
+  n629["N2"]:::notFormalized
+  n630["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3641,68 +3656,73 @@ graph TD
   n439 --> n614
   n59 --> n615
   n44 -.-> n615
-  n44 --> n616
-  n57 --> n616
-  n45 --> n616
-  n101 --> n616
-  n102 --> n616
-  n103 --> n616
-  n78 --> n616
-  n77 --> n616
-  n80 --> n616
-  n60 -.-> n616
-  n93 --> n619
-  n55 --> n619
-  n94 --> n619
-  n81 --> n619
-  n91 --> n619
-  n84 --> n619
-  n58 --> n619
-  n87 --> n619
-  n97 --> n619
-  n618 --> n619
-  n44 --> n619
-  n73 --> n619
-  n56 --> n619
-  n100 --> n619
-  n92 --> n619
-  n85 --> n619
-  n53 --> n619
-  n45 --> n619
-  n89 --> n619
-  n90 --> n619
-  n617 --> n619
-  n82 --> n619
-  n74 --> n619
-  n83 --> n619
-  n76 --> n619
-  n75 --> n619
-  n88 -.-> n619
-  n55 --> n620
-  n619 --> n620
-  n81 --> n620
-  n91 --> n620
-  n84 --> n620
-  n58 --> n620
-  n87 --> n620
-  n73 --> n620
-  n45 --> n620
-  n100 --> n620
-  n44 -.-> n621
-  n50 -.-> n621
-  n11 -.-> n622
-  n1 -.-> n623
-  n5 -.-> n623
-  n6 -.-> n623
-  n8 -.-> n623
-  n37 -.-> n623
-  n622 -.-> n623
-  n38 -.-> n623
-  n30 -.-> n624
-  n32 -.-> n625
-  n34 -.-> n625
-  n39 -.-> n625
-  n42 -.-> n625
+  n202 --> n616
+  n212 --> n617
+  n603 --> n618
+  n357 --> n619
+  n357 --> n620
+  n44 --> n621
+  n57 --> n621
+  n45 --> n621
+  n101 --> n621
+  n102 --> n621
+  n103 --> n621
+  n78 --> n621
+  n77 --> n621
+  n80 --> n621
+  n60 -.-> n621
+  n93 --> n624
+  n55 --> n624
+  n94 --> n624
+  n81 --> n624
+  n91 --> n624
+  n84 --> n624
+  n58 --> n624
+  n87 --> n624
+  n97 --> n624
+  n623 --> n624
+  n44 --> n624
+  n73 --> n624
+  n56 --> n624
+  n100 --> n624
+  n92 --> n624
+  n85 --> n624
+  n53 --> n624
+  n45 --> n624
+  n89 --> n624
+  n90 --> n624
+  n622 --> n624
+  n82 --> n624
+  n74 --> n624
+  n83 --> n624
+  n76 --> n624
+  n75 --> n624
+  n88 -.-> n624
+  n55 --> n625
+  n624 --> n625
+  n81 --> n625
+  n91 --> n625
+  n84 --> n625
+  n58 --> n625
+  n87 --> n625
+  n73 --> n625
+  n45 --> n625
+  n100 --> n625
+  n44 -.-> n626
+  n50 -.-> n626
+  n11 -.-> n627
+  n1 -.-> n628
+  n5 -.-> n628
+  n6 -.-> n628
+  n8 -.-> n628
+  n37 -.-> n628
+  n627 -.-> n628
+  n38 -.-> n628
+  n30 -.-> n629
+  n32 -.-> n630
+  n34 -.-> n630
+  n39 -.-> n630
+  n42 -.-> n630
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -8649,6 +8669,46 @@ A corporation liable to Part IV.1 tax files a Part IV.1 return by its Part I fil
 When a Canadian insurance corporation applies an amount to buy its own shares under a mutualization proposal under the Insurance Companies Act or a provincial conversion law, section 15 includes nothing in a shareholder's income, and no part of the amount is a 138(7) payment to shareholders or a section 84 dividend, so the whole amount is the shareholder's proceeds of disposition. Proven: on a mutualization there is no deemed dividend and no benefit, and the whole amount received is proceeds; otherwise the proceeds are exactly those of an ordinary 84(3) redemption.
 
 **Lean:** [`Canteen.ITA.Mutualization.Purchase.applies`](../../Canteen/ITA/S139/Mutualization.lean#L34), [`Canteen.ITA.Mutualization.Purchase.dividend`](../../Canteen/ITA/S139/Mutualization.lean#L37), [`Canteen.ITA.Mutualization.Purchase.benefit`](../../Canteen/ITA/S139/Mutualization.lean#L40), [`Canteen.ITA.Mutualization.Purchase.paidToShareholders`](../../Canteen/ITA/S139/Mutualization.lean#L44), [`Canteen.ITA.Mutualization.Purchase.proceeds`](../../Canteen/ITA/S139/Mutualization.lean#L47), [`Canteen.ITA.Mutualization.Purchase.disposition`](../../Canteen/ITA/S139/Mutualization.lean#L50), [`Canteen.ITA.Mutualization.explain`](../../Canteen/ITA/S139/Mutualization.lean#L53), [`Canteen.ITA.Mutualization.no_dividend`](../../Canteen/ITA/S139/Mutualization.lean#L61), [`Canteen.ITA.Mutualization.all_proceeds`](../../Canteen/ITA/S139/Mutualization.lean#L64), [`Canteen.ITA.Mutualization.otherwise_redemption`](../../Canteen/ITA/S139/Mutualization.lean#L68), [`Canteen.ITA.Mutualization.no_benefit`](../../Canteen/ITA/S139/Mutualization.lean#L73), [`Canteen.ITA.Mutualization.explain_sound`](../../Canteen/ITA/S139/Mutualization.lean#L77)
+
+### R587. Foreign accrual tax paid through foreign consolidation or loss transfers: Regulations 5907(1.3) to (1.7)
+
+**Status:** proven · **Citation:** ITR 5907(1.3)-(1.7) · **Uses:** R173
+
+Where a foreign affiliate files on a consolidated or combined basis with other corporations in its country, or deducts another corporation's loss, the amount it pays them for the tax it would otherwise have paid on FAPI included under 91(1) is foreign accrual tax applicable to that FAPI. The amount is reduced to the extent it relates to loss portions that would not be a foreign accrual property loss or capital loss of a Canadian group's controlled affiliate, and to capital loss portions the affiliate could not have deducted against its FAPI. The first reduction becomes foreign accrual tax in the year the group's losses are fully absorbed, if that is within five years and the taxpayer shows no other losses were used. Proven: foreign accrual tax never exceeds the amount paid or the tax otherwise payable; the loss reduction never exceeds its loss part; what is allowed and what is reduced add up to the prescribed amount; recovery happens only within the five years; and nothing is recovered without the taxpayer's showing.
+
+**Lean:** [`Canteen.ITA.ConsolidatedFat.Payment.prescribed`](../../Canteen/ITA/Reg5900/ConsolidatedFat.lean#L63), [`Canteen.ITA.ConsolidatedFat.Payment.after14`](../../Canteen/ITA/Reg5900/ConsolidatedFat.lean#L66), [`Canteen.ITA.ConsolidatedFat.Payment.reduction14`](../../Canteen/ITA/Reg5900/ConsolidatedFat.lean#L69), [`Canteen.ITA.ConsolidatedFat.Payment.fatNow`](../../Canteen/ITA/Reg5900/ConsolidatedFat.lean#L72), [`Canteen.ITA.ConsolidatedFat.Payment.designatedYear`](../../Canteen/ITA/Reg5900/ConsolidatedFat.lean#L75), [`Canteen.ITA.ConsolidatedFat.Payment.fatLater`](../../Canteen/ITA/Reg5900/ConsolidatedFat.lean#L81), [`Canteen.ITA.ConsolidatedFat.deductionNow`](../../Canteen/ITA/Reg5900/ConsolidatedFat.lean#L84), [`Canteen.ITA.ConsolidatedFat.explain`](../../Canteen/ITA/Reg5900/ConsolidatedFat.lean#L89), [`Canteen.ITA.ConsolidatedFat.now_le`](../../Canteen/ITA/Reg5900/ConsolidatedFat.lean#L104), [`Canteen.ITA.ConsolidatedFat.reduction_le`](../../Canteen/ITA/Reg5900/ConsolidatedFat.lean#L111), [`Canteen.ITA.ConsolidatedFat.split`](../../Canteen/ITA/Reg5900/ConsolidatedFat.lean#L114), [`Canteen.ITA.ConsolidatedFat.within_five`](../../Canteen/ITA/Reg5900/ConsolidatedFat.lean#L119), [`Canteen.ITA.ConsolidatedFat.needs_showing`](../../Canteen/ITA/Reg5900/ConsolidatedFat.lean#L135), [`Canteen.ITA.ConsolidatedFat.explain_sound`](../../Canteen/ITA/Reg5900/ConsolidatedFat.lean#L140)
+
+### R588. Recharacterized payments between affiliates, 95(2)(d.1) dispositions and currency conversion: Regulations 5907(2.7), (5.01), (9.1)
+
+**Status:** proven · **Citation:** ITR 5907(2.7), (5.01), (9.1) · **Uses:** R183
+
+Where a foreign affiliate's receipt of an amount paid or payable by another affiliate is active business income under 95(2)(a)(i) or (ii), the payer deducts the amount in computing its active business earnings for its earliest year in which it was paid or payable, and in no other year (unless already deducted under 5907(2)(j)); under 95(2)(a)(ii)(D) the second affiliate deducts it against an active business it is deemed to carry on in its country that year. Canadian-currency gains and losses are converted into the calculating currency at the rate on the disposition date, and 95(2)(d.1) governs the earnings and cost on dispositions it applies to. Proven: the amount is deducted in no year but the earliest, never before it is paid or payable, never twice, and exactly once over a span of years; and conversion at par changes nothing.
+
+**Lean:** [`Canteen.ITA.RecharacterizedPayments.Payment.earliest`](../../Canteen/ITA/Reg5900/RecharacterizedPayments.lean#L48), [`Canteen.ITA.RecharacterizedPayments.Payment.deductionIn`](../../Canteen/ITA/Reg5900/RecharacterizedPayments.lean#L51), [`Canteen.ITA.RecharacterizedPayments.Payment.deemedActive`](../../Canteen/ITA/Reg5900/RecharacterizedPayments.lean#L55), [`Canteen.ITA.RecharacterizedPayments.Payment.totalOver`](../../Canteen/ITA/Reg5900/RecharacterizedPayments.lean#L58), [`Canteen.ITA.RecharacterizedPayments.inclusion`](../../Canteen/ITA/Reg5900/RecharacterizedPayments.lean#L61), [`Canteen.ITA.RecharacterizedPayments.convert`](../../Canteen/ITA/Reg5900/RecharacterizedPayments.lean#L64), [`Canteen.ITA.RecharacterizedPayments.underD1`](../../Canteen/ITA/Reg5900/RecharacterizedPayments.lean#L68), [`Canteen.ITA.RecharacterizedPayments.explain`](../../Canteen/ITA/Reg5900/RecharacterizedPayments.lean#L72), [`Canteen.ITA.RecharacterizedPayments.only_earliest`](../../Canteen/ITA/Reg5900/RecharacterizedPayments.lean#L80), [`Canteen.ITA.RecharacterizedPayments.not_early`](../../Canteen/ITA/Reg5900/RecharacterizedPayments.lean#L84), [`Canteen.ITA.RecharacterizedPayments.no_double`](../../Canteen/ITA/Reg5900/RecharacterizedPayments.lean#L89), [`Canteen.ITA.RecharacterizedPayments.once`](../../Canteen/ITA/Reg5900/RecharacterizedPayments.lean#L93), [`Canteen.ITA.RecharacterizedPayments.par`](../../Canteen/ITA/Reg5900/RecharacterizedPayments.lean#L98), [`Canteen.ITA.RecharacterizedPayments.explain_sound`](../../Canteen/ITA/Reg5900/RecharacterizedPayments.lean#L101)
+
+### R589. Electing book depreciation in a treaty affiliate's earnings: Regulations 5907(2.1) to (2.4), (2.6)
+
+**Status:** proven · **Citation:** ITR 5907(2.1)-(2.4), (2.6) · **Uses:** R574
+
+Where a Canadian corporation and its non-arm's length Canadian group elect for an active business of an affiliate resident in a designated treaty country, the affiliate's earnings add the excess of each property's deduction in the earnings computation over its depreciation in the affiliate's financial statements, deduct the reverse excess, and on a disposition (or merger) reverse the earlier years' adjustments. A late election catches up the adjustments the earlier years would have produced. A later non-arm's length holder, including an amalgamated successor or a section 85 transferee, is deemed to have elected, and the election is due with the earliest Part I return for the following year. Proven: agreeing deductions change nothing; a disposal leaves only that year's own adjustment over the property's life; a late election catches up the earlier years exactly, and cancels against a same-year disposal; with no properties the election is neutral; and an arm's length buyer is not deemed to elect.
+
+**Lean:** [`Canteen.ITA.BookDepreciation.Deductions.net`](../../Canteen/ITA/Reg5900/BookDepreciation.lean#L48), [`Canteen.ITA.BookDepreciation.Property.earlierNet`](../../Canteen/ITA/Reg5900/BookDepreciation.lean#L62), [`Canteen.ITA.BookDepreciation.Property.adjustment`](../../Canteen/ITA/Reg5900/BookDepreciation.lean#L65), [`Canteen.ITA.BookDepreciation.earnings`](../../Canteen/ITA/Reg5900/BookDepreciation.lean#L70), [`Canteen.ITA.BookDepreciation.Successor.deemedElected`](../../Canteen/ITA/Reg5900/BookDepreciation.lean#L79), [`Canteen.ITA.BookDepreciation.deadline`](../../Canteen/ITA/Reg5900/BookDepreciation.lean#L83), [`Canteen.ITA.BookDepreciation.explain`](../../Canteen/ITA/Reg5900/BookDepreciation.lean#L87), [`Canteen.ITA.BookDepreciation.agree`](../../Canteen/ITA/Reg5900/BookDepreciation.lean#L94), [`Canteen.ITA.BookDepreciation.reverses`](../../Canteen/ITA/Reg5900/BookDepreciation.lean#L97), [`Canteen.ITA.BookDepreciation.catches_up`](../../Canteen/ITA/Reg5900/BookDepreciation.lean#L102), [`Canteen.ITA.BookDepreciation.late_disposed`](../../Canteen/ITA/Reg5900/BookDepreciation.lean#L107), [`Canteen.ITA.BookDepreciation.none_neutral`](../../Canteen/ITA/Reg5900/BookDepreciation.lean#L111), [`Canteen.ITA.BookDepreciation.arms_length`](../../Canteen/ITA/Reg5900/BookDepreciation.lean#L115), [`Canteen.ITA.BookDepreciation.explain_sound`](../../Canteen/ITA/Reg5900/BookDepreciation.lean#L118)
+
+### R590. Foreign mergers and FAPI stub periods in the surplus computations: Regulations 5907(8), (8.1)
+
+**Status:** proven · **Citation:** ITR 5907(8), (8.1) · **Uses:** R328
+
+For the surplus computations, an affiliate formed on a foreign merger starts its first year at the merger, and a predecessor's year ends just before it. Where 91(1.2) applies at a particular time, the attributed amounts (FAPI-relevant income, gains and losses for the stub period, other gains and losses on non-excluded property disposed of in it or at the particular time, and foreign tax on them) are computed as if the affiliate's year ended at the stub-period end time, with events at the particular time moved there. The stub period runs from just after the later of the last 91(1.2) time and the last year end. Proven: without 91(1.2) nothing moves; active business amounts and gains on excluded property are never attributed; every placed attributed amount falls in the year ending at the stub-period end time; the stub period never starts before the last year end; and 91(1.2) needs an inclusion.
+
+**Lean:** [`Canteen.ITA.SurplusStubPeriods.mergerYears`](../../Canteen/ITA/Reg5900/SurplusStubPeriods.lean#L31), [`Canteen.ITA.SurplusStubPeriods.stubPeriod`](../../Canteen/ITA/Reg5900/SurplusStubPeriods.lean#L34), [`Canteen.ITA.SurplusStubPeriods.Amount.attributed`](../../Canteen/ITA/Reg5900/SurplusStubPeriods.lean#L58), [`Canteen.ITA.SurplusStubPeriods.Amount.placed`](../../Canteen/ITA/Reg5900/SurplusStubPeriods.lean#L68), [`Canteen.ITA.SurplusStubPeriods.applies`](../../Canteen/ITA/Reg5900/SurplusStubPeriods.lean#L76), [`Canteen.ITA.SurplusStubPeriods.attributedTotal`](../../Canteen/ITA/Reg5900/SurplusStubPeriods.lean#L79), [`Canteen.ITA.SurplusStubPeriods.explain`](../../Canteen/ITA/Reg5900/SurplusStubPeriods.lean#L83), [`Canteen.ITA.SurplusStubPeriods.no_move`](../../Canteen/ITA/Reg5900/SurplusStubPeriods.lean#L90), [`Canteen.ITA.SurplusStubPeriods.other_not`](../../Canteen/ITA/Reg5900/SurplusStubPeriods.lean#L93), [`Canteen.ITA.SurplusStubPeriods.excluded_not`](../../Canteen/ITA/Reg5900/SurplusStubPeriods.lean#L96), [`Canteen.ITA.SurplusStubPeriods.in_stub_year`](../../Canteen/ITA/Reg5900/SurplusStubPeriods.lean#L99), [`Canteen.ITA.SurplusStubPeriods.after_year_end`](../../Canteen/ITA/Reg5900/SurplusStubPeriods.lean#L103), [`Canteen.ITA.SurplusStubPeriods.needs_inclusion`](../../Canteen/ITA/Reg5900/SurplusStubPeriods.lean#L107), [`Canteen.ITA.SurplusStubPeriods.explain_sound`](../../Canteen/ITA/Reg5900/SurplusStubPeriods.lean#L110)
+
+### R591. Foreign tax credit generators in underlying foreign tax: Regulations 5907(1.03) to (1.09)
+
+**Status:** proven · **Citation:** ITR 5907(1.03)-(1.09) · **Uses:** R328
+
+Income or profits tax on a foreign affiliate's foreign accrual property income does not count toward its underlying foreign tax for a year if, at any time in the year, a specified owner (the corporation, its affiliates, their partnerships, or a related Canadian person whose affiliate funded the affiliate as part of the series other than by arm's length debt or shares) is considered under the foreign law to own less than all the shares, or a lesser share of the income, of a pertinent person or partnership (the affiliate, equity-linked affiliates, their partnerships, and the funding chain). Differences solely in entity classification or in computing or allocating partnership income do not count; shares whose dividends are deductible abroad always do. Proven: tax on active earnings always counts; classification-only differences are not generators; deductible dividends are; unrelated holders and arm's length funding are outside the rule; and the result matches the 91(4.1) rule for foreign accrual tax on the same chain.
+
+**Lean:** [`Canteen.ITA.SurplusGenerators.Owner.specified`](../../Canteen/ITA/Reg5900/SurplusGenerators.lean#L51), [`Canteen.ITA.SurplusGenerators.Entity.pertinent`](../../Canteen/ITA/Reg5900/SurplusGenerators.lean#L68), [`Canteen.ITA.SurplusGenerators.Link.generator`](../../Canteen/ITA/Reg5900/SurplusGenerators.lean#L80), [`Canteen.ITA.SurplusGenerators.counted`](../../Canteen/ITA/Reg5900/SurplusGenerators.lean#L90), [`Canteen.ITA.SurplusGenerators.explain`](../../Canteen/ITA/Reg5900/SurplusGenerators.lean#L94), [`Canteen.ITA.SurplusGenerators.active_counts`](../../Canteen/ITA/Reg5900/SurplusGenerators.lean#L101), [`Canteen.ITA.SurplusGenerators.classification_only`](../../Canteen/ITA/Reg5900/SurplusGenerators.lean#L104), [`Canteen.ITA.SurplusGenerators.deductible_dividends`](../../Canteen/ITA/Reg5900/SurplusGenerators.lean#L109), [`Canteen.ITA.SurplusGenerators.other_owner`](../../Canteen/ITA/Reg5900/SurplusGenerators.lean#L113), [`Canteen.ITA.SurplusGenerators.arms_length_funding`](../../Canteen/ITA/Reg5900/SurplusGenerators.lean#L116), [`Canteen.ITA.SurplusGenerators.parallels_fat`](../../Canteen/ITA/Reg5900/SurplusGenerators.lean#L120), [`Canteen.ITA.SurplusGenerators.explain_sound`](../../Canteen/ITA/Reg5900/SurplusGenerators.lean#L129)
 
 ### R70. A corporation's year, to taxable income and tax
 

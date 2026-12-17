@@ -6,7 +6,7 @@ files and module headers, with ranges expanded, and compared them against the Ac
 read. A second pass read every module header's list of what it leaves out, because a subsection can be cited while some
 of its paragraphs are not encoded. A third pass looked for sections with no subsections that no module header sets out,
 since a passing mention ("section 68 does not apply") had hidden them from the first. The gaps the three passes found
-are encoded in R449 to R482, a fourth, a fifth and a sixth pass (below) added R483 to R541 and R543 to R586, and the stale "not encoded" notes
+are encoded in R449 to R482, a fourth, a fifth and a sixth pass (below) added R483 to R541 and R543 to R591, and the stale "not encoded" notes
 were corrected. What follows is what the passes left out, and why.
 
 ## Obsolete or transitional
@@ -455,6 +455,21 @@ Part I surtax shelters the tax), who signs for a corporation (section 236), and 
 are parties to its offences (section 242) are in `CorporateReturns` (R585).
 An insurer's purchase of its own shares on a mutualization gives its shareholders proceeds of disposition rather than
 a section 84 dividend or a section 15 benefit (section 139, `Mutualization`, R586).
+Payments a foreign affiliate makes within a foreign consolidated group or for a transferred loss count as foreign
+accrual tax on its FAPI, reduced for losses that are not foreign accrual losses and recovered once the group's losses
+are absorbed within five years (5907(1.3) to (1.7), `ConsolidatedFat`, R587).
+A payment whose receipt 95(2)(a) makes active business income is deducted by the paying affiliate once, in its
+earliest year paid or payable (5907(2.7)); Canadian-currency gains are converted at the disposition-date rate
+(5907(5.01)); and 95(2)(d.1) governs the earnings on its dispositions (5907(9.1)) (`RecharacterizedPayments`, R588).
+A treaty-country affiliate's group may instead elect to use the depreciation in the affiliate's own financial
+statements, with reversals on disposal, a catch-up for late elections, and successors bound (5907(2.1) to (2.4), (2.6),
+`BookDepreciation`, R589).
+For the surplus accounts, a foreign merger starts a new affiliate's year, and where 91(1.2) ends a FAPI stub period,
+the stub period's FAPI-relevant amounts, gains on non-excluded property and their foreign tax are computed as if the
+affiliate's year ended then (5907(8), (8.1), `SurplusStubPeriods`, R590).
+Tax on an affiliate's FAPI drops out of its underlying foreign tax when a specified owner holds a pertinent entity
+that foreign law treats as less than fully owned, the surplus counterpart of the 91(4.1) generator rule (5907(1.03)
+to (1.09), `SurplusGenerators`, R591).
 The other Regulations no module cites are withholding and information-return rules,
 elections' forms, registered plans, pensions, spent resource allowances (1201 to 1212) and prescribed lists.
 

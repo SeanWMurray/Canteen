@@ -572,6 +572,11 @@ import Canteen.ITA.S253.DeemedBusiness
 import Canteen.ITA.S67.ReasonableOutlays
 import Canteen.ITA.S236.CorporateReturns
 import Canteen.ITA.S139.Mutualization
+import Canteen.ITA.Reg5900.ConsolidatedFat
+import Canteen.ITA.Reg5900.RecharacterizedPayments
+import Canteen.ITA.Reg5900.BookDepreciation
+import Canteen.ITA.Reg5900.SurplusStubPeriods
+import Canteen.ITA.Reg5900.SurplusGenerators
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1260,6 +1265,11 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S67.ReasonableOutlays, "Reasonable outlays"),
    (`Canteen.ITA.S236.CorporateReturns, "Part returns, signing and officers"),
    (`Canteen.ITA.S139.Mutualization, "Insurer mutualization"),
+   (`Canteen.ITA.Reg5900.ConsolidatedFat, "Consolidated foreign accrual tax"),
+   (`Canteen.ITA.Reg5900.RecharacterizedPayments, "Recharacterized affiliate payments"),
+   (`Canteen.ITA.Reg5900.BookDepreciation, "Book depreciation election"),
+   (`Canteen.ITA.Reg5900.SurplusStubPeriods, "Surplus stub periods"),
+   (`Canteen.ITA.Reg5900.SurplusGenerators, "Surplus tax credit generators"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

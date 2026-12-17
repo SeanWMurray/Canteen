@@ -600,8 +600,13 @@ flowchart BT
   v591["Reasonable outlays"]:::prov
   v592["Part returns, signing and officers"]:::prov
   v593["Insurer mutualization"]:::prov
-  v594["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v595["50(2) bad personal-use debts"]:::prov
+  v594["Consolidated foreign accrual tax"]:::prov
+  v595["Recharacterized affiliate payments"]:::prov
+  v596["Book depreciation election"]:::prov
+  v597["Surplus stub periods"]:::prov
+  v598["Surplus tax credit generators"]:::prov
+  v599["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v600["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -827,13 +832,18 @@ flowchart BT
   v83 --> v591
   v417 --> v592
   v34 --> v593
-  v19 --> v594
-  v20 --> v594
-  v32 --> v594
-  v80 --> v594
-  v71 --> v594
-  v81 --> v594
-  v73 --> v594
-  v35 --> v594
+  v180 --> v594
+  v190 --> v595
+  v581 --> v596
+  v335 --> v597
+  v335 --> v598
+  v19 --> v599
+  v20 --> v599
+  v32 --> v599
+  v80 --> v599
+  v71 --> v599
+  v81 --> v599
+  v73 --> v599
+  v35 --> v599
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

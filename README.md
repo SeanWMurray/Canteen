@@ -652,6 +652,11 @@ Canteen/
     S67/ReasonableOutlays.lean    ITA 67: reasonable outlays
     S236/CorporateReturns.lean    ITA 181.6, 187.5, 190.2, 236, 242: corporate returns and officers
     S139/Mutualization.lean       ITA 139: insurer mutualization
+    Reg5900/ConsolidatedFat.lean  ITR 5907(1.3)-(1.7): consolidated foreign accrual tax
+    Reg5900/RecharacterizedPayments.leanITR 5907(2.7), (5.01), (9.1): recharacterized payments
+    Reg5900/BookDepreciation.lean ITR 5907(2.1)-(2.6): book depreciation election
+    Reg5900/SurplusStubPeriods.leanITR 5907(8), (8.1): surplus stub periods
+    Reg5900/SurplusGenerators.leanITR 5907(1.03)-(1.09): surplus tax credit generators
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

@@ -614,6 +614,11 @@ import Canteen.ITA.S253.DeemedBusiness
 import Canteen.ITA.S67.ReasonableOutlays
 import Canteen.ITA.S236.CorporateReturns
 import Canteen.ITA.S139.Mutualization
+import Canteen.ITA.Reg5900.ConsolidatedFat
+import Canteen.ITA.Reg5900.RecharacterizedPayments
+import Canteen.ITA.Reg5900.BookDepreciation
+import Canteen.ITA.Reg5900.SurplusStubPeriods
+import Canteen.ITA.Reg5900.SurplusGenerators
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1275,3 +1280,8 @@ import Canteen.Tests.DeemedBusiness
 import Canteen.Tests.ReasonableOutlays
 import Canteen.Tests.CorporateReturns
 import Canteen.Tests.Mutualization
+import Canteen.Tests.ConsolidatedFat
+import Canteen.Tests.RecharacterizedPayments
+import Canteen.Tests.BookDepreciation
+import Canteen.Tests.SurplusStubPeriods
+import Canteen.Tests.SurplusGenerators

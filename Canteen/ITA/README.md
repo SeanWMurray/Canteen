@@ -583,6 +583,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S67/ReasonableOutlays.lean`: Section 67
 - `S236/CorporateReturns.lean`: Sections 181.6 to 181.71, 187.5 to 187.61, 190.2 to 190.211, 191.6, 236 and 242
 - `S139/Mutualization.lean`: Section 139
+- `Reg5900/ConsolidatedFat.lean`: Regulations 5907(1.3) to (1.7)
+- `Reg5900/RecharacterizedPayments.lean`: Regulations 5907(2.7), (5.01), (9.1)
+- `Reg5900/BookDepreciation.lean`: Regulations 5907(2.1) to (2.4), (2.6)
+- `Reg5900/SurplusStubPeriods.lean`: Regulations 5907(8), (8.1)
+- `Reg5900/SurplusGenerators.lean`: Regulations 5907(1.03) to (1.09)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
