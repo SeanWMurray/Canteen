@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 586 statements:** 567 proven, 16 encoded, 3 not formalized.
+**Status of the 591 statements:** 572 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -586,16 +586,21 @@ graph TD
   n573["R544 · A bankrupt corporation: 128(1)"]:::proven
   n574["R545 · An amalgamation is not an acquisition of control, for the bump: 88(4)"]:::proven
   n575["R546 · A legal representative's liability, and the clearance certificate: 159(1) to (3.1)"]:::proven
-  n576["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n577["R87 · The student loan interest credit"]:::proven
-  n578["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n579["R35 · An individual's year, to taxable income and tax"]:::proven
-  n580["R48 · The minimum tax"]:::proven
-  n581["R11 · The principal residence exemption"]:::proven
-  n582["R2 · Cost of the substituted property"]:::proven
-  n583["N1 · Inputs decided by other provisions"]:::notFormalized
-  n584["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n585["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n576["R547 · Corporations and dividends exempt from Part IV: 186.1, 186.2, Regulations 6703 and 6704"]:::proven
+  n577["R548 · Canadian renewable and conservation expense: Regulations 1219 and 8200.1, 66.1(6) CEE (g.1)"]:::proven
+  n578["R549 · Shares for a business, replaced shares, resource property from exempt persons, Part IV.1 partnerships, flow-through thresholds on rollovers, the bank affiliate deduction and non-residents' years: 38.1, 54.2, 66.6, 125.21, 128.3, 187.4, 250.1"]:::proven
+  n579["R550 · When a debt is settled, and whose debt it is: foreign currency debts, guarantor payments, partnership, joint and estate debts: 80(2)(a), (k), (l), (n) to (p)"]:::proven
+  n580["R551 · Derivatives, suspended losses, Part VI.2, insurers and mark-to-market shares on an amalgamation or a winding-up: 87(2)(e.41), (e.42), (g.3), (xx), 88(1)(g) to (j)"]:::proven
+  n581["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n582["R87 · The student loan interest credit"]:::proven
+  n583["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n584["R35 · An individual's year, to taxable income and tax"]:::proven
+  n585["R48 · The minimum tax"]:::proven
+  n586["R11 · The principal residence exemption"]:::proven
+  n587["R2 · Cost of the substituted property"]:::proven
+  n588["N1 · Inputs decided by other provisions"]:::notFormalized
+  n589["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n590["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1645,59 +1650,73 @@ graph TD
   n66 --> n574
   n303 --> n575
   n417 --> n575
-  n44 --> n576
-  n45 --> n576
-  n57 --> n576
-  n60 --> n576
-  n77 --> n576
   n78 --> n576
-  n80 --> n576
-  n101 --> n576
-  n102 --> n576
-  n103 --> n576
-  n44 --> n579
-  n45 --> n579
-  n53 --> n579
-  n55 --> n579
-  n56 --> n579
-  n58 --> n579
-  n73 --> n579
-  n74 --> n579
-  n75 --> n579
-  n76 --> n579
-  n81 --> n579
-  n82 --> n579
-  n83 --> n579
-  n84 --> n579
-  n85 --> n579
-  n87 --> n579
-  n88 --> n579
-  n89 --> n579
-  n90 --> n579
-  n91 --> n579
-  n92 --> n579
-  n93 --> n579
-  n94 --> n579
-  n97 --> n579
-  n100 --> n579
-  n577 --> n579
-  n578 --> n579
-  n579 --> n580
+  n450 --> n576
+  n573 --> n576
+  n532 --> n577
+  n186 --> n578
+  n319 --> n578
+  n455 --> n578
+  n322 --> n578
+  n166 --> n579
+  n360 --> n580
+  n43 --> n580
+  n140 --> n580
+  n219 --> n580
+  n448 --> n580
   n44 --> n581
-  n50 --> n581
-  n11 --> n582
-  n1 --> n583
-  n5 --> n583
-  n6 --> n583
-  n8 --> n583
-  n37 --> n583
-  n582 --> n583
-  n38 --> n583
-  n30 --> n584
-  n32 --> n585
-  n34 --> n585
-  n39 --> n585
-  n42 --> n585
+  n45 --> n581
+  n57 --> n581
+  n60 --> n581
+  n77 --> n581
+  n78 --> n581
+  n80 --> n581
+  n101 --> n581
+  n102 --> n581
+  n103 --> n581
+  n44 --> n584
+  n45 --> n584
+  n53 --> n584
+  n55 --> n584
+  n56 --> n584
+  n58 --> n584
+  n73 --> n584
+  n74 --> n584
+  n75 --> n584
+  n76 --> n584
+  n81 --> n584
+  n82 --> n584
+  n83 --> n584
+  n84 --> n584
+  n85 --> n584
+  n87 --> n584
+  n88 --> n584
+  n89 --> n584
+  n90 --> n584
+  n91 --> n584
+  n92 --> n584
+  n93 --> n584
+  n94 --> n584
+  n97 --> n584
+  n100 --> n584
+  n582 --> n584
+  n583 --> n584
+  n584 --> n585
+  n44 --> n586
+  n50 --> n586
+  n11 --> n587
+  n1 --> n588
+  n5 --> n588
+  n6 --> n588
+  n8 --> n588
+  n37 --> n588
+  n587 --> n588
+  n38 --> n588
+  n30 --> n589
+  n32 --> n590
+  n34 --> n590
+  n39 --> n590
+  n42 --> n590
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2290,16 +2309,21 @@ graph TD
   n573["R544"]:::proven
   n574["R545"]:::proven
   n575["R546"]:::proven
-  n576["R70"]:::proven
-  n577["R87"]:::proven
-  n578["R94"]:::proven
-  n579["R35"]:::proven
-  n580["R48"]:::proven
-  n581["R11"]:::proven
-  n582["R2"]:::proven
-  n583["N1"]:::notFormalized
-  n584["N2"]:::notFormalized
-  n585["N4"]:::notFormalized
+  n576["R547"]:::proven
+  n577["R548"]:::proven
+  n578["R549"]:::proven
+  n579["R550"]:::proven
+  n580["R551"]:::proven
+  n581["R70"]:::proven
+  n582["R87"]:::proven
+  n583["R94"]:::proven
+  n584["R35"]:::proven
+  n585["R48"]:::proven
+  n586["R11"]:::proven
+  n587["R2"]:::proven
+  n588["N1"]:::notFormalized
+  n589["N2"]:::notFormalized
+  n590["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3436,68 +3460,82 @@ graph TD
   n66 -.-> n574
   n303 -.-> n575
   n417 -.-> n575
-  n44 --> n576
-  n57 --> n576
-  n45 --> n576
-  n101 --> n576
-  n102 --> n576
-  n103 --> n576
-  n78 --> n576
-  n77 --> n576
-  n80 --> n576
-  n60 -.-> n576
-  n93 --> n579
-  n55 --> n579
-  n94 --> n579
-  n81 --> n579
-  n91 --> n579
-  n84 --> n579
-  n58 --> n579
-  n87 --> n579
-  n97 --> n579
-  n578 --> n579
-  n44 --> n579
-  n73 --> n579
-  n56 --> n579
-  n100 --> n579
-  n92 --> n579
-  n85 --> n579
-  n53 --> n579
-  n45 --> n579
-  n89 --> n579
-  n90 --> n579
-  n577 --> n579
-  n82 --> n579
-  n74 --> n579
-  n83 --> n579
-  n76 --> n579
-  n75 --> n579
-  n88 -.-> n579
-  n55 --> n580
-  n579 --> n580
-  n81 --> n580
-  n91 --> n580
-  n84 --> n580
-  n58 --> n580
-  n87 --> n580
-  n73 --> n580
-  n45 --> n580
-  n100 --> n580
-  n44 -.-> n581
-  n50 -.-> n581
-  n11 -.-> n582
-  n1 -.-> n583
-  n5 -.-> n583
-  n6 -.-> n583
-  n8 -.-> n583
-  n37 -.-> n583
-  n582 -.-> n583
-  n38 -.-> n583
-  n30 -.-> n584
-  n32 -.-> n585
-  n34 -.-> n585
-  n39 -.-> n585
-  n42 -.-> n585
+  n78 -.-> n576
+  n450 -.-> n576
+  n573 -.-> n576
+  n532 -.-> n577
+  n186 -.-> n578
+  n319 -.-> n578
+  n455 -.-> n578
+  n322 -.-> n578
+  n166 -.-> n579
+  n360 -.-> n580
+  n43 -.-> n580
+  n140 -.-> n580
+  n219 -.-> n580
+  n448 -.-> n580
+  n44 --> n581
+  n57 --> n581
+  n45 --> n581
+  n101 --> n581
+  n102 --> n581
+  n103 --> n581
+  n78 --> n581
+  n77 --> n581
+  n80 --> n581
+  n60 -.-> n581
+  n93 --> n584
+  n55 --> n584
+  n94 --> n584
+  n81 --> n584
+  n91 --> n584
+  n84 --> n584
+  n58 --> n584
+  n87 --> n584
+  n97 --> n584
+  n583 --> n584
+  n44 --> n584
+  n73 --> n584
+  n56 --> n584
+  n100 --> n584
+  n92 --> n584
+  n85 --> n584
+  n53 --> n584
+  n45 --> n584
+  n89 --> n584
+  n90 --> n584
+  n582 --> n584
+  n82 --> n584
+  n74 --> n584
+  n83 --> n584
+  n76 --> n584
+  n75 --> n584
+  n88 -.-> n584
+  n55 --> n585
+  n584 --> n585
+  n81 --> n585
+  n91 --> n585
+  n84 --> n585
+  n58 --> n585
+  n87 --> n585
+  n73 --> n585
+  n45 --> n585
+  n100 --> n585
+  n44 -.-> n586
+  n50 -.-> n586
+  n11 -.-> n587
+  n1 -.-> n588
+  n5 -.-> n588
+  n6 -.-> n588
+  n8 -.-> n588
+  n37 -.-> n588
+  n587 -.-> n588
+  n38 -.-> n588
+  n30 -.-> n589
+  n32 -.-> n590
+  n34 -.-> n590
+  n39 -.-> n590
+  n42 -.-> n590
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -8124,6 +8162,46 @@ For the bump on a winding-up or amalgamation (88(1)(c) to (d.3)), control is not
 A legal representative (a liquidator, receiver, executor or the like) is jointly liable for the taxpayer's unpaid amounts to the extent of the taxpayer's property it holds, and the Minister may act against the taxpayer in its name; before distributing that property (other than as a trustee in bankruptcy) it must obtain a clearance certificate, and one that distributes or appropriates property without it is personally liable for the amounts owing, to the extent of the value distributed. Proven: with a certificate, or as a trustee in bankruptcy, there is no personal liability; the liability never exceeds what was distributed or what is owed; and the joint liability never exceeds the property held.
 
 **Lean:** [`Canteen.ITA.LegalRepresentatives.Facts`](../../Canteen/ITA/S159/LegalRepresentatives.lean#L34), [`Canteen.ITA.LegalRepresentatives.certifiedAmounts`](../../Canteen/ITA/S159/LegalRepresentatives.lean#L49), [`Canteen.ITA.LegalRepresentatives.jointLiability`](../../Canteen/ITA/S159/LegalRepresentatives.lean#L52), [`Canteen.ITA.LegalRepresentatives.certificateRequired`](../../Canteen/ITA/S159/LegalRepresentatives.lean#L56), [`Canteen.ITA.LegalRepresentatives.personalLiability`](../../Canteen/ITA/S159/LegalRepresentatives.lean#L59), [`Canteen.ITA.LegalRepresentatives.explain`](../../Canteen/ITA/S159/LegalRepresentatives.lean#L63), [`Canteen.ITA.LegalRepresentatives.certified_free`](../../Canteen/ITA/S159/LegalRepresentatives.lean#L78), [`Canteen.ITA.LegalRepresentatives.personal_le`](../../Canteen/ITA/S159/LegalRepresentatives.lean#L82), [`Canteen.ITA.LegalRepresentatives.trustee_exempt`](../../Canteen/ITA/S159/LegalRepresentatives.lean#L88), [`Canteen.ITA.LegalRepresentatives.joint_le`](../../Canteen/ITA/S159/LegalRepresentatives.lean#L92)
+
+### R547. Corporations and dividends exempt from Part IV: 186.1, 186.2, Regulations 6703 and 6704
+
+**Status:** proven · **Citation:** ITA 186.1; 186.2; ITR 6703, 6704 · **Uses:** R45, R421, R544
+
+No Part IV tax is payable by a corporation bankrupt at any time in the year, or one that was throughout the year a bank, trust company, insurer, prescribed labour-sponsored venture capital or investment contract corporation, non-resident-owned investment corporation or exchange-member securities dealer; and dividends a prescribed venture capital corporation receives from a prescribed qualifying corporation (its shares a qualifying investment under the provincial statute when acquired) are not taxable dividends for 186(1). Proven: a bankrupt or exempt corporation pays no Part IV tax, any other pays it as computed, and the dividends counted never exceed those received.
+
+**Lean:** [`Canteen.ITA.PartIVExemptions.Status`](../../Canteen/ITA/S186/PartIVExemptions.lean#L33), [`Canteen.ITA.PartIVExemptions.Facts`](../../Canteen/ITA/S186/PartIVExemptions.lean#L48), [`Canteen.ITA.PartIVExemptions.exempt`](../../Canteen/ITA/S186/PartIVExemptions.lean#L55), [`Canteen.ITA.PartIVExemptions.partIVTax`](../../Canteen/ITA/S186/PartIVExemptions.lean#L58), [`Canteen.ITA.PartIVExemptions.Dividend`](../../Canteen/ITA/S186/PartIVExemptions.lean#L63), [`Canteen.ITA.PartIVExemptions.Dividend.excluded`](../../Canteen/ITA/S186/PartIVExemptions.lean#L71), [`Canteen.ITA.PartIVExemptions.counted`](../../Canteen/ITA/S186/PartIVExemptions.lean#L74), [`Canteen.ITA.PartIVExemptions.explain`](../../Canteen/ITA/S186/PartIVExemptions.lean#L77), [`Canteen.ITA.PartIVExemptions.bankrupt_free`](../../Canteen/ITA/S186/PartIVExemptions.lean#L87), [`Canteen.ITA.PartIVExemptions.status_free`](../../Canteen/ITA/S186/PartIVExemptions.lean#L91), [`Canteen.ITA.PartIVExemptions.otherwise`](../../Canteen/ITA/S186/PartIVExemptions.lean#L95), [`Canteen.ITA.PartIVExemptions.counted_le`](../../Canteen/ITA/S186/PartIVExemptions.lean#L109)
+
+### R548. Canadian renewable and conservation expense: Regulations 1219 and 8200.1, 66.1(6) CEE (g.1)
+
+**Status:** proven · **Citation:** ITR 1219; 8200.1; ITA 66.1(6) "Canadian exploration expense" (g.1) · **Uses:** R502
+
+An arm's length expense of developing a project at least half of whose expected depreciable property is in Class 43.1 or 43.2 (prescribed energy conservation property) is Canadian renewable and conservation expense, and so Canadian exploration expense: including service connections, temporary access roads, access rights, clearing, process engineering, wells, test wind turbines and geothermal drilling, but not financing, land, landscaping, non-resident payees, depreciable or inventory cost, research, development or oil and gas expenses, anything after the project's first use, administration or construction soft costs, except as each kind allows; a wind turbine only as a test turbine, and geothermal only in environmental compliance. Proven: nothing for a project under half clean or a non-arm's length payee, financing never, geothermal not out of compliance, and the CEE addition within the expenses.
+
+**Lean:** [`Canteen.ITA.RenewableConservation.Project`](../../Canteen/ITA/S66/RenewableConservation.lean#L39), [`Canteen.ITA.RenewableConservation.Project.qualifies`](../../Canteen/ITA/S66/RenewableConservation.lean#L50), [`Canteen.ITA.RenewableConservation.Project.geothermal`](../../Canteen/ITA/S66/RenewableConservation.lean#L53), [`Canteen.ITA.RenewableConservation.Turbine`](../../Canteen/ITA/S66/RenewableConservation.lean#L56), [`Canteen.ITA.RenewableConservation.Turbine.capacityOk`](../../Canteen/ITA/S66/RenewableConservation.lean#L73), [`Canteen.ITA.RenewableConservation.Turbine.isTest`](../../Canteen/ITA/S66/RenewableConservation.lean#L77), [`Canteen.ITA.RenewableConservation.Kind`](../../Canteen/ITA/S66/RenewableConservation.lean#L80), [`Canteen.ITA.RenewableConservation.Exclusion`](../../Canteen/ITA/S66/RenewableConservation.lean#L97), [`Canteen.ITA.RenewableConservation.Kind.overrides`](../../Canteen/ITA/S66/RenewableConservation.lean#L103), [`Canteen.ITA.RenewableConservation.Expense`](../../Canteen/ITA/S66/RenewableConservation.lean#L115), [`Canteen.ITA.RenewableConservation.kindOk`](../../Canteen/ITA/S66/RenewableConservation.lean#L123), [`Canteen.ITA.RenewableConservation.excluded`](../../Canteen/ITA/S66/RenewableConservation.lean#L130), [`Canteen.ITA.RenewableConservation.isCrce`](../../Canteen/ITA/S66/RenewableConservation.lean#L133), [`Canteen.ITA.RenewableConservation.ceeAddition`](../../Canteen/ITA/S66/RenewableConservation.lean#L136), [`Canteen.ITA.RenewableConservation.explain`](../../Canteen/ITA/S66/RenewableConservation.lean#L139), [`Canteen.ITA.RenewableConservation.needs_clean`](../../Canteen/ITA/S66/RenewableConservation.lean#L149), [`Canteen.ITA.RenewableConservation.needs_arms_length`](../../Canteen/ITA/S66/RenewableConservation.lean#L153), [`Canteen.ITA.RenewableConservation.financing_excluded`](../../Canteen/ITA/S66/RenewableConservation.lean#L157), [`Canteen.ITA.RenewableConservation.geothermal_compliance`](../../Canteen/ITA/S66/RenewableConservation.lean#L163), [`Canteen.ITA.RenewableConservation.addition_le`](../../Canteen/ITA/S66/RenewableConservation.lean#L168)
+
+### R549. Shares for a business, replaced shares, resource property from exempt persons, Part IV.1 partnerships, flow-through thresholds on rollovers, the bank affiliate deduction and non-residents' years: 38.1, 54.2, 66.6, 125.21, 128.3, 187.4, 250.1
+
+**Status:** proven · **Citation:** ITA 38.1; 54.2; 66.6; 125.21; 128.3; 187.4; 250.1 · **Uses:** R157, R290, R426, R293
+
+Shares received for all or substantially all of an active business's assets are capital property; shares exchanged under 51, 85.1, 86 or 87 stay the same share for the emigrant rules; a corporation acquiring all the resource properties of a tax-exempt person inherits no successor deductions; a partnership's dividends and shares are attributed to members for Part IV.1 by their share of the dividends; on a rollover of flow-through class property to a non-arm's length person or in a gifting arrangement, the unused exemption threshold moves proportionately, and is re-added on listed shares received; an eligible Canadian bank deducts Part XIII tax on upstream deposit interest not creditable abroad; and a non-resident's year is fixed as a resident's. Proven: the deemings hold only on their conditions, a member's dividends and shares stay within the partnership's, the threshold moved stays within the transferor's unused threshold, and the bank deduction within the Part XIII tax.
+
+**Lean:** [`Canteen.ITA.ResidualCorporateRules.sharesAreCapital`](../../Canteen/ITA/S54/ResidualCorporateRules.lean#L49), [`Canteen.ITA.ResidualCorporateRules.Exchange`](../../Canteen/ITA/S54/ResidualCorporateRules.lean#L55), [`Canteen.ITA.ResidualCorporateRules.sameShare`](../../Canteen/ITA/S54/ResidualCorporateRules.lean#L60), [`Canteen.ITA.ResidualCorporateRules.successorRulesApply`](../../Canteen/ITA/S54/ResidualCorporateRules.lean#L67), [`Canteen.ITA.ResidualCorporateRules.PartnershipShares`](../../Canteen/ITA/S54/ResidualCorporateRules.lean#L72), [`Canteen.ITA.ResidualCorporateRules.PartnershipShares.memberDividends`](../../Canteen/ITA/S54/ResidualCorporateRules.lean#L81), [`Canteen.ITA.ResidualCorporateRules.PartnershipShares.memberOwns`](../../Canteen/ITA/S54/ResidualCorporateRules.lean#L84), [`Canteen.ITA.ResidualCorporateRules.ThresholdTransfer`](../../Canteen/ITA/S54/ResidualCorporateRules.lean#L90), [`Canteen.ITA.ResidualCorporateRules.ThresholdTransfer.amount`](../../Canteen/ITA/S54/ResidualCorporateRules.lean#L103), [`Canteen.ITA.ResidualCorporateRules.ThresholdTransfer.moved`](../../Canteen/ITA/S54/ResidualCorporateRules.lean#L107), [`Canteen.ITA.ResidualCorporateRules.ThresholdTransfer.readded`](../../Canteen/ITA/S54/ResidualCorporateRules.lean#L110), [`Canteen.ITA.ResidualCorporateRules.bankAffiliateDeduction`](../../Canteen/ITA/S54/ResidualCorporateRules.lean#L115), [`Canteen.ITA.ResidualCorporateRules.nonResidentYearEnd`](../../Canteen/ITA/S54/ResidualCorporateRules.lean#L121), [`Canteen.ITA.ResidualCorporateRules.explain`](../../Canteen/ITA/S54/ResidualCorporateRules.lean#L126), [`Canteen.ITA.ResidualCorporateRules.part_only`](../../Canteen/ITA/S54/ResidualCorporateRules.lean#L137), [`Canteen.ITA.ResidualCorporateRules.exempt_vendor`](../../Canteen/ITA/S54/ResidualCorporateRules.lean#L140), [`Canteen.ITA.ResidualCorporateRules.member_le`](../../Canteen/ITA/S54/ResidualCorporateRules.lean#L144), [`Canteen.ITA.ResidualCorporateRules.moved_le`](../../Canteen/ITA/S54/ResidualCorporateRules.lean#L151), [`Canteen.ITA.ResidualCorporateRules.bank_le`](../../Canteen/ITA/S54/ResidualCorporateRules.lean#L162)
+
+### R550. When a debt is settled, and whose debt it is: foreign currency debts, guarantor payments, partnership, joint and estate debts: 80(2)(a), (k), (l), (n) to (p)
+
+**Status:** proven · **Citation:** ITA 80(2)(a), (k), (l), (n), (o), (p) · **Uses:** R137
+
+A debt is settled when it is settled or extinguished, not when it passes by bequest or inheritance or is converted into an excluded security share; a foreign currency debt's forgiven amount is computed at the exchange rate on issue; a payment on the principal that leaves the debtor owing the payer (a guarantor) creates a commercial obligation issued when and as the original was; a partner's debt treated under its terms as the partnership's is the partnership's, except that a co-debtor released alone settles its own reasonable share then and never later; and a deceased individual's debt the estate is liable for is the estate's. Proven: a bequest is no settlement, the rate at settlement never changes the forgiven amount, the new obligation keeps the original's issue, a partnership debt is the partnership's unless a co-debtor is released alone, and the parts settled now and left for others make up the whole.
+
+**Lean:** [`Canteen.ITA.SettlementRules.Ending`](../../Canteen/ITA/S80/SettlementRules.lean#L38), [`Canteen.ITA.SettlementRules.Ending.settled`](../../Canteen/ITA/S80/SettlementRules.lean#L49), [`Canteen.ITA.SettlementRules.ForeignObligation`](../../Canteen/ITA/S80/SettlementRules.lean#L56), [`Canteen.ITA.SettlementRules.ForeignObligation.forgiven`](../../Canteen/ITA/S80/SettlementRules.lean#L66), [`Canteen.ITA.SettlementRules.Obligation`](../../Canteen/ITA/S80/SettlementRules.lean#L74), [`Canteen.ITA.SettlementRules.reimbursement`](../../Canteen/ITA/S80/SettlementRules.lean#L82), [`Canteen.ITA.SettlementRules.Facts`](../../Canteen/ITA/S80/SettlementRules.lean#L88), [`Canteen.ITA.SettlementRules.Issuer`](../../Canteen/ITA/S80/SettlementRules.lean#L101), [`Canteen.ITA.SettlementRules.person`](../../Canteen/ITA/S80/SettlementRules.lean#L107), [`Canteen.ITA.SettlementRules.issuer`](../../Canteen/ITA/S80/SettlementRules.lean#L110), [`Canteen.ITA.SettlementRules.settledNow`](../../Canteen/ITA/S80/SettlementRules.lean#L114), [`Canteen.ITA.SettlementRules.leftForOthers`](../../Canteen/ITA/S80/SettlementRules.lean#L117), [`Canteen.ITA.SettlementRules.explain`](../../Canteen/ITA/S80/SettlementRules.lean#L119), [`Canteen.ITA.SettlementRules.bequest_not_settled`](../../Canteen/ITA/S80/SettlementRules.lean#L132), [`Canteen.ITA.SettlementRules.rate_at_issue`](../../Canteen/ITA/S80/SettlementRules.lean#L135), [`Canteen.ITA.SettlementRules.reimbursement_same_issue`](../../Canteen/ITA/S80/SettlementRules.lean#L139), [`Canteen.ITA.SettlementRules.partnership_issues`](../../Canteen/ITA/S80/SettlementRules.lean#L145), [`Canteen.ITA.SettlementRules.released_alone_own`](../../Canteen/ITA/S80/SettlementRules.lean#L150), [`Canteen.ITA.SettlementRules.split_whole`](../../Canteen/ITA/S80/SettlementRules.lean#L154), [`Canteen.ITA.SettlementRules.explain_sound`](../../Canteen/ITA/S80/SettlementRules.lean#L163)
+
+### R551. Derivatives, suspended losses, Part VI.2, insurers and mark-to-market shares on an amalgamation or a winding-up: 87(2)(e.41), (e.42), (g.3), (xx), 88(1)(g) to (j)
+
+**Status:** proven · **Citation:** ITA 87(2)(e.41), (e.42), (g.3), (xx); 88(1)(g), (h), (i), (j) · **Uses:** R331, R6, R111, R190, R419
+
+On an amalgamation, a predecessor's eligible derivatives marked under 10.1(6) are reacquired by the new corporation at their value just before; the new corporation continues each predecessor for the 10.1(7) transition, for losses suspended under 13(21.2), 18(15) and 40(3.4) on property the predecessor disposed of, and for Part VI.2 (and the parent the subsidiary, on an 88(1) winding-up). On an 88(1) winding-up of an insurer, the parent continues it for the insurance provisions and each has an extra year ending just before the transfer; the parent continues the subsidiary for 112(5) to (5.4) and mark-to-market property; and the subsidiary's year ends, for 142.5(2) and 10.1(6), just before the property is distributed. Proven: an amalgamation continues the predecessor for all three, only an insurer is continued for the insurance provisions, the marks before and after add up to the whole change, a suspended loss is continued or released but never lost, and the subsidiary's holding period counts.
+
+**Lean:** [`Canteen.ITA.ContinuityDeemings.Reorg`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L37), [`Canteen.ITA.ContinuityDeemings.Purpose`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L43), [`Canteen.ITA.ContinuityDeemings.continuation`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L56), [`Canteen.ITA.ContinuityDeemings.newCarried`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L73), [`Canteen.ITA.ContinuityDeemings.windUpMark`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L77), [`Canteen.ITA.ContinuityDeemings.inheritedOnDisposition`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L81), [`Canteen.ITA.ContinuityDeemings.Suspended`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L86), [`Canteen.ITA.ContinuityDeemings.Suspended.continued`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L94), [`Canteen.ITA.ContinuityDeemings.Suspended.released`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L97), [`Canteen.ITA.ContinuityDeemings.insurerExtraYears`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L102), [`Canteen.ITA.ContinuityDeemings.DistributedShare`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L107), [`Canteen.ITA.ContinuityDeemings.DistributedShare.heldDays`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L116), [`Canteen.ITA.ContinuityDeemings.DistributedShare.dividends`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L119), [`Canteen.ITA.ContinuityDeemings.DistributedShare.shortHeld`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L122), [`Canteen.ITA.ContinuityDeemings.explain`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L125), [`Canteen.ITA.ContinuityDeemings.amalgamation_continues`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L135), [`Canteen.ITA.ContinuityDeemings.insurer_only`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L140), [`Canteen.ITA.ContinuityDeemings.no_gain_lost`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L143), [`Canteen.ITA.ContinuityDeemings.wind_up_adds`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L149), [`Canteen.ITA.ContinuityDeemings.loss_kept`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L154), [`Canteen.ITA.ContinuityDeemings.held_counts`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L158), [`Canteen.ITA.ContinuityDeemings.explain_sound`](../../Canteen/ITA/S87/ContinuityDeemings.lean#L161)
 
 ### R70. A corporation's year, to taxable income and tax
 

@@ -1,0 +1,17 @@
+Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), paragraphs 80(2)(a), (k), (l) and (n) to (p)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+80(2)(a) an obligation issued by a debtor is settled at any time where the obligation is settled or extinguished at that time (otherwise than by way of a bequest or inheritance or as consideration for the issue of a share described in paragraph (b) of the definition excluded security in subsection 80(1));
+
+80(2)(k) where an obligation is denominated in a currency (other than Canadian currency), the forgiven amount at any time in respect of the obligation shall be determined with reference to the relative value of that currency and Canadian currency at the time the obligation was issued;
+
+80(2)(l) where an amount is paid in satisfaction of the principal amount of a particular commercial obligation issued by a debtor and, as a consequence of the payment, the debtor is legally obliged to pay that amount to another person, the obligation to pay that amount to the other person shall be deemed to be a commercial obligation that was issued by the debtor at the same time and in the same circumstances as the particular obligation;
+
+80(2)(n) except for the purposes of this paragraph, where(i)a commercial debt obligation issued by a debtor is settled at any time,(ii)the debtor is at that time a member of a partnership, and(iii)the obligation was, under the agreement governing the obligation, treated immediately before that time as a debt owed by the partnership,the obligation shall be considered to have been issued by the partnership and not by the debtor;
+
+80(2)(o) notwithstanding paragraph (n), if a commercial debt obligation, for which a particular person is liable with one or more other persons, is settled at any time in respect of the particular person but not in respect of all of the other persons, the portion of the obligation that can reasonably be considered to be the particular person’s share of the obligation shall be considered to have been issued by the particular person and settled at that time and not at any subsequent time;
+
+80(2)(p) a commercial debt obligation issued by an individual that is outstanding at the time of the individual’s death and settled at a subsequent time shall, if the estate of the individual was liable for the obligation immediately before the subsequent time, be deemed to have been issued by the estate at the same time and in the same circumstances as the obligation was issued by the individual; and

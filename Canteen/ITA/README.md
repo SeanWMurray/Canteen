@@ -543,6 +543,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S128/CorporateBankruptcy.lean`: 128(1): a bankrupt corporation: the trustee as agent, the year ended by the bankruptcy, joint liability, no association, and losses after an absolute discharge
 - `S88/AmalgamationControl.lean`: 88(4): an amalgamation is not an acquisition of control for the bump, the amalgamated corporation continues each predecessor, and 87(9) amalgamations
 - `S159/LegalRepresentatives.lean`: 159(1) to (3.1): a legal representative's joint liability, the clearance certificate before distributing, and personal liability without one
+- `S186/PartIVExemptions.lean`: 186.1, 186.2 and Regulations 6703, 6704: corporations exempt from Part IV, and venture capital corporations' exempt dividends
+- `S66/RenewableConservation.lean`: Regulations 1219 and 8200.1, 66.1(6) CEE (g.1): Canadian renewable and conservation expense
+- `S54/ResidualCorporateRules.lean`: 38.1, 54.2, 66.6, 125.21, 128.3, 187.4 and 250.1: shares for a business, replaced shares, resource property from exempt persons, Part IV.1 partnerships, flow-through thresholds, the bank affiliate deduction and non-residents' years
+- `S80/SettlementRules.lean`: 80(2)(a), (k), (l) and (n) to (p): when a debt is settled, foreign currency debts, guarantor payments, and partnership, joint and estate debts
+- `S87/ContinuityDeemings.lean`: 87(2)(e.41), (e.42), (g.3), (xx) and 88(1)(g) to (j): derivatives, suspended losses, Part VI.2, insurers and mark-to-market shares on an amalgamation or a winding-up
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

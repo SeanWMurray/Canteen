@@ -574,6 +574,11 @@ import Canteen.ITA.S110_1.CorporateGiftRules
 import Canteen.ITA.S128.CorporateBankruptcy
 import Canteen.ITA.S88.AmalgamationControl
 import Canteen.ITA.S159.LegalRepresentatives
+import Canteen.ITA.S186.PartIVExemptions
+import Canteen.ITA.S66.RenewableConservation
+import Canteen.ITA.S54.ResidualCorporateRules
+import Canteen.ITA.S80.SettlementRules
+import Canteen.ITA.S87.ContinuityDeemings
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1195,3 +1200,8 @@ import Canteen.Tests.CorporateGiftRules
 import Canteen.Tests.CorporateBankruptcy
 import Canteen.Tests.AmalgamationControl
 import Canteen.Tests.LegalRepresentatives
+import Canteen.Tests.PartIVExemptions
+import Canteen.Tests.RenewableConservation
+import Canteen.Tests.ResidualCorporateRules
+import Canteen.Tests.SettlementRules
+import Canteen.Tests.ContinuityDeemings

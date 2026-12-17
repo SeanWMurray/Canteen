@@ -560,8 +560,13 @@ flowchart BT
   v551["Corporate bankruptcy"]:::prov
   v552["Amalgamation and control"]:::prov
   v553["Legal representatives"]:::prov
-  v554["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v555["50(2) bad personal-use debts"]:::prov
+  v554["Part IV exemptions"]:::prov
+  v555["Renewable and conservation expense"]:::prov
+  v556["Residual corporate rules"]:::prov
+  v557["Debt settlement timing and issuers"]:::prov
+  v558["Amalgamation and winding-up continuity deemings"]:::prov
+  v559["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v560["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -763,13 +768,14 @@ flowchart BT
   v134 --> v550
   v135 --> v550
   v165 --> v552
-  v19 --> v554
-  v20 --> v554
-  v32 --> v554
-  v80 --> v554
-  v71 --> v554
-  v81 --> v554
-  v73 --> v554
-  v35 --> v554
+  v338 --> v558
+  v19 --> v559
+  v20 --> v559
+  v32 --> v559
+  v80 --> v559
+  v71 --> v559
+  v81 --> v559
+  v73 --> v559
+  v35 --> v559
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

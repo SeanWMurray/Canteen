@@ -612,6 +612,11 @@ Canteen/
     S128/CorporateBankruptcy.lean ITA 128(1): a bankrupt corporation
     S88/AmalgamationControl.lean  ITA 88(4): amalgamations and the bump's control time
     S159/LegalRepresentatives.leanITA 159(1)-(3.1): legal representatives and clearance certificates
+    S186/PartIVExemptions.lean    ITA 186.1, 186.2: Part IV exemptions
+    S66/RenewableConservation.leanITR 1219, 8200.1: Canadian renewable and conservation expense
+    S54/ResidualCorporateRules.leanITA 38.1, 54.2, 66.6, 125.21, 128.3, 187.4, 250.1: residual corporate rules
+    S80/SettlementRules.lean      ITA 80(2)(a), (k), (l), (n) to (p): when a debt is settled, and whose debt it is
+    S87/ContinuityDeemings.lean   ITA 87(2)(e.41), (e.42), (g.3), (xx), 88(1)(g) to (j): continuity deemings on an amalgamation or a winding-up
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

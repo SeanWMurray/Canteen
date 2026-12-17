@@ -532,6 +532,11 @@ import Canteen.ITA.S110_1.CorporateGiftRules
 import Canteen.ITA.S128.CorporateBankruptcy
 import Canteen.ITA.S88.AmalgamationControl
 import Canteen.ITA.S159.LegalRepresentatives
+import Canteen.ITA.S186.PartIVExemptions
+import Canteen.ITA.S66.RenewableConservation
+import Canteen.ITA.S54.ResidualCorporateRules
+import Canteen.ITA.S80.SettlementRules
+import Canteen.ITA.S87.ContinuityDeemings
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1180,6 +1185,11 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S128.CorporateBankruptcy, "Corporate bankruptcy"),
    (`Canteen.ITA.S88.AmalgamationControl, "Amalgamation and control"),
    (`Canteen.ITA.S159.LegalRepresentatives, "Legal representatives"),
+   (`Canteen.ITA.S186.PartIVExemptions, "Part IV exemptions"),
+   (`Canteen.ITA.S66.RenewableConservation, "Renewable and conservation expense"),
+   (`Canteen.ITA.S54.ResidualCorporateRules, "Residual corporate rules"),
+   (`Canteen.ITA.S80.SettlementRules, "Debt settlement timing and issuers"),
+   (`Canteen.ITA.S87.ContinuityDeemings, "Amalgamation and winding-up continuity deemings"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

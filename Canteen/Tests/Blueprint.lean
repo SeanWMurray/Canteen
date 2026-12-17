@@ -644,6 +644,11 @@ R543: proven
 R544: proven
 R545: proven
 R546: proven
+R547: proven
+R548: proven
+R549: proven
+R550: proven
+R551: proven
 R70: proven
 R87: proven
 R94: proven

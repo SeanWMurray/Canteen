@@ -545,6 +545,11 @@ import Canteen.ITA.S110_1.CorporateGiftRules
 import Canteen.ITA.S128.CorporateBankruptcy
 import Canteen.ITA.S88.AmalgamationControl
 import Canteen.ITA.S159.LegalRepresentatives
+import Canteen.ITA.S186.PartIVExemptions
+import Canteen.ITA.S66.RenewableConservation
+import Canteen.ITA.S54.ResidualCorporateRules
+import Canteen.ITA.S80.SettlementRules
+import Canteen.ITA.S87.ContinuityDeemings
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -8384,6 +8389,107 @@ def blueprint : Blueprint where
             ``LegalRepresentatives.certified_free, ``LegalRepresentatives.personal_le,
             ``LegalRepresentatives.trustee_exempt, ``LegalRepresentatives.joint_le],
           uses := ["R274", "R388"] },
+        { id := "R547", kind := .law, title := "Corporations and dividends exempt from Part IV: 186.1, 186.2, Regulations 6703 and 6704", citation := "ITA 186.1; 186.2; ITR 6703, 6704"
+          statement := "No Part IV tax is payable by a corporation bankrupt at any time in the year, or one that was throughout " ++
+            "the year a bank, trust company, insurer, prescribed labour-sponsored venture capital or investment " ++
+            "contract corporation, non-resident-owned investment corporation or exchange-member securities dealer; " ++
+            "and dividends a prescribed venture capital corporation receives from a prescribed qualifying corporation " ++
+            "(its shares a qualifying investment under the provincial statute when acquired) are not taxable " ++
+            "dividends for 186(1). Proven: a bankrupt or exempt corporation pays no Part IV tax, any other pays it as " ++
+            "computed, and the dividends counted never exceed those received."
+          lean := [``PartIVExemptions.Status, ``PartIVExemptions.Facts, ``PartIVExemptions.exempt,
+            ``PartIVExemptions.partIVTax, ``PartIVExemptions.Dividend, ``PartIVExemptions.Dividend.excluded,
+            ``PartIVExemptions.counted, ``PartIVExemptions.explain, ``PartIVExemptions.bankrupt_free,
+            ``PartIVExemptions.status_free, ``PartIVExemptions.otherwise, ``PartIVExemptions.counted_le],
+          uses := ["R45", "R421", "R544"] },
+        { id := "R548", kind := .law, title := "Canadian renewable and conservation expense: Regulations 1219 and 8200.1, 66.1(6) CEE (g.1)", citation := "ITR 1219; 8200.1; ITA 66.1(6) \"Canadian exploration expense\" (g.1)"
+          statement := "An arm's length expense of developing a project at least half of whose expected depreciable property is " ++
+            "in Class 43.1 or 43.2 (prescribed energy conservation property) is Canadian renewable and conservation " ++
+            "expense, and so Canadian exploration expense: including service connections, temporary access roads, " ++
+            "access rights, clearing, process engineering, wells, test wind turbines and geothermal drilling, but not " ++
+            "financing, land, landscaping, non-resident payees, depreciable or inventory cost, research, development " ++
+            "or oil and gas expenses, anything after the project's first use, administration or construction soft " ++
+            "costs, except as each kind allows; a wind turbine only as a test turbine, and geothermal only in " ++
+            "environmental compliance. Proven: nothing for a project under half clean or a non-arm's length payee, " ++
+            "financing never, geothermal not out of compliance, and the CEE addition within the expenses."
+          lean := [``RenewableConservation.Project, ``RenewableConservation.Project.qualifies,
+            ``RenewableConservation.Project.geothermal, ``RenewableConservation.Turbine,
+            ``RenewableConservation.Turbine.capacityOk, ``RenewableConservation.Turbine.isTest,
+            ``RenewableConservation.Kind, ``RenewableConservation.Exclusion,
+            ``RenewableConservation.Kind.overrides, ``RenewableConservation.Expense,
+            ``RenewableConservation.kindOk, ``RenewableConservation.excluded, ``RenewableConservation.isCrce,
+            ``RenewableConservation.ceeAddition, ``RenewableConservation.explain,
+            ``RenewableConservation.needs_clean, ``RenewableConservation.needs_arms_length,
+            ``RenewableConservation.financing_excluded, ``RenewableConservation.geothermal_compliance,
+            ``RenewableConservation.addition_le],
+          uses := ["R502"] },
+        { id := "R549", kind := .law, title := "Shares for a business, replaced shares, resource property from exempt persons, Part IV.1 partnerships, flow-through thresholds on rollovers, the bank affiliate deduction and non-residents' years: 38.1, 54.2, 66.6, 125.21, 128.3, 187.4, 250.1", citation := "ITA 38.1; 54.2; 66.6; 125.21; 128.3; 187.4; 250.1"
+          statement := "Shares received for all or substantially all of an active business's assets are capital property; shares " ++
+            "exchanged under 51, 85.1, 86 or 87 stay the same share for the emigrant rules; a corporation acquiring " ++
+            "all the resource properties of a tax-exempt person inherits no successor deductions; a partnership's " ++
+            "dividends and shares are attributed to members for Part IV.1 by their share of the dividends; on a " ++
+            "rollover of flow-through class property to a non-arm's length person or in a gifting arrangement, the " ++
+            "unused exemption threshold moves proportionately, and is re-added on listed shares received; an eligible " ++
+            "Canadian bank deducts Part XIII tax on upstream deposit interest not creditable abroad; and a " ++
+            "non-resident's year is fixed as a resident's. Proven: the deemings hold only on their conditions, a " ++
+            "member's dividends and shares stay within the partnership's, the threshold moved stays within the " ++
+            "transferor's unused threshold, and the bank deduction within the Part XIII tax."
+          lean := [``ResidualCorporateRules.sharesAreCapital, ``ResidualCorporateRules.Exchange,
+            ``ResidualCorporateRules.sameShare, ``ResidualCorporateRules.successorRulesApply,
+            ``ResidualCorporateRules.PartnershipShares,
+            ``ResidualCorporateRules.PartnershipShares.memberDividends,
+            ``ResidualCorporateRules.PartnershipShares.memberOwns, ``ResidualCorporateRules.ThresholdTransfer,
+            ``ResidualCorporateRules.ThresholdTransfer.amount,
+            ``ResidualCorporateRules.ThresholdTransfer.moved,
+            ``ResidualCorporateRules.ThresholdTransfer.readded,
+            ``ResidualCorporateRules.bankAffiliateDeduction, ``ResidualCorporateRules.nonResidentYearEnd,
+            ``ResidualCorporateRules.explain, ``ResidualCorporateRules.part_only,
+            ``ResidualCorporateRules.exempt_vendor, ``ResidualCorporateRules.member_le,
+            ``ResidualCorporateRules.moved_le, ``ResidualCorporateRules.bank_le],
+          uses := ["R157", "R290", "R426", "R293"] },
+        { id := "R550", kind := .law, title := "When a debt is settled, and whose debt it is: foreign currency debts, guarantor payments, partnership, joint and estate debts: 80(2)(a), (k), (l), (n) to (p)", citation := "ITA 80(2)(a), (k), (l), (n), (o), (p)"
+          statement := "A debt is settled when it is settled or extinguished, not when it passes by bequest or inheritance or is " ++
+            "converted into an excluded security share; a foreign currency debt's forgiven amount is computed at the " ++
+            "exchange rate on issue; a payment on the principal that leaves the debtor owing the payer (a guarantor) " ++
+            "creates a commercial obligation issued when and as the original was; a partner's debt treated under its " ++
+            "terms as the partnership's is the partnership's, except that a co-debtor released alone settles its own " ++
+            "reasonable share then and never later; and a deceased individual's debt the estate is liable for is the " ++
+            "estate's. Proven: a bequest is no settlement, the rate at settlement never changes the forgiven amount, " ++
+            "the new obligation keeps the original's issue, a partnership debt is the partnership's unless a " ++
+            "co-debtor is released alone, and the parts settled now and left for others make up the whole."
+          lean := [``SettlementRules.Ending, ``SettlementRules.Ending.settled,
+            ``SettlementRules.ForeignObligation, ``SettlementRules.ForeignObligation.forgiven,
+            ``SettlementRules.Obligation, ``SettlementRules.reimbursement, ``SettlementRules.Facts,
+            ``SettlementRules.Issuer, ``SettlementRules.person, ``SettlementRules.issuer,
+            ``SettlementRules.settledNow, ``SettlementRules.leftForOthers, ``SettlementRules.explain,
+            ``SettlementRules.bequest_not_settled, ``SettlementRules.rate_at_issue,
+            ``SettlementRules.reimbursement_same_issue, ``SettlementRules.partnership_issues,
+            ``SettlementRules.released_alone_own, ``SettlementRules.split_whole,
+            ``SettlementRules.explain_sound],
+          uses := ["R137"] },
+        { id := "R551", kind := .law, title := "Derivatives, suspended losses, Part VI.2, insurers and mark-to-market shares on an amalgamation or a winding-up: 87(2)(e.41), (e.42), (g.3), (xx), 88(1)(g) to (j)", citation := "ITA 87(2)(e.41), (e.42), (g.3), (xx); 88(1)(g), (h), (i), (j)"
+          statement := "On an amalgamation, a predecessor's eligible derivatives marked under 10.1(6) are reacquired by the new " ++
+            "corporation at their value just before; the new corporation continues each predecessor for the 10.1(7) " ++
+            "transition, for losses suspended under 13(21.2), 18(15) and 40(3.4) on property the predecessor disposed " ++
+            "of, and for Part VI.2 (and the parent the subsidiary, on an 88(1) winding-up). On an 88(1) winding-up of " ++
+            "an insurer, the parent continues it for the insurance provisions and each has an extra year ending just " ++
+            "before the transfer; the parent continues the subsidiary for 112(5) to (5.4) and mark-to-market " ++
+            "property; and the subsidiary's year ends, for 142.5(2) and 10.1(6), just before the property is " ++
+            "distributed. Proven: an amalgamation continues the predecessor for all three, only an insurer is " ++
+            "continued for the insurance provisions, the marks before and after add up to the whole change, a " ++
+            "suspended loss is continued or released but never lost, and the subsidiary's holding period counts."
+          lean := [``ContinuityDeemings.Reorg, ``ContinuityDeemings.Purpose,
+            ``ContinuityDeemings.continuation, ``ContinuityDeemings.newCarried,
+            ``ContinuityDeemings.windUpMark, ``ContinuityDeemings.inheritedOnDisposition,
+            ``ContinuityDeemings.Suspended, ``ContinuityDeemings.Suspended.continued,
+            ``ContinuityDeemings.Suspended.released, ``ContinuityDeemings.insurerExtraYears,
+            ``ContinuityDeemings.DistributedShare, ``ContinuityDeemings.DistributedShare.heldDays,
+            ``ContinuityDeemings.DistributedShare.dividends, ``ContinuityDeemings.DistributedShare.shortHeld,
+            ``ContinuityDeemings.explain, ``ContinuityDeemings.amalgamation_continues,
+            ``ContinuityDeemings.insurer_only, ``ContinuityDeemings.no_gain_lost,
+            ``ContinuityDeemings.wind_up_adds, ``ContinuityDeemings.loss_kept,
+            ``ContinuityDeemings.held_counts, ``ContinuityDeemings.explain_sound],
+          uses := ["R331", "R6", "R111", "R190", "R419"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
