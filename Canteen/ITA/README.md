@@ -553,6 +553,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S129/RefundablePortion.lean`: 129(4) "non-eligible refundable dividend tax on hand" (a) and "foreign investment income": the refundable portion of Part I tax with foreign tax credits
 - `S18/EifelLossesAndLeases.lean`: 18.2(1) "specified pre-regime loss", adjusted taxable income (h) and (i), "excluded lease" and "special purpose loss corporation"
 - `S95/NonQualifyingBusiness.lean`: 95(1) "non-qualifying country", "non-qualifying business", "income from a non-qualifying business" and "specified person or partnership"
+- `S52/StockDividendCost.lean`: 248(1) "amount" and "stock dividend", 52(3) and 51.1
+- `S87/ContinuationPurposes.lean`: 87(2)(d.1), (e.5), (g.1) to (g.8), (h.1), (j.1) to (j.97), (l.2) to (l.5), (m.1), (m.2), (o), (q), (s.1), (t), (u), (x), (y), (z.2), (bb) to (cc), (kk), (ll), (nn) to (uu)
+- `S18/EmployerArrangements.lean`: 18(1)(n), (o.1)-(o.3), (s), (t), 20(1)(r), (s), (u), (nn), (oo), (pp), (yy) and 12(1)(n.1)-(n.3), (z.3)
+- `S40/ObligationExchange.lean`: 40(2)(e.2), (e.3) and 53(1)(f.11), (f.12)
+- `Reg5900/AccrualLossCarryover.lean`: Regulations 5903 and 5903.1
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

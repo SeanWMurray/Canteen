@@ -542,6 +542,11 @@ import Canteen.ITA.S125.SpecifiedCorporateIncome
 import Canteen.ITA.S129.RefundablePortion
 import Canteen.ITA.S18.EifelLossesAndLeases
 import Canteen.ITA.S95.NonQualifyingBusiness
+import Canteen.ITA.S52.StockDividendCost
+import Canteen.ITA.S87.ContinuationPurposes
+import Canteen.ITA.S18.EmployerArrangements
+import Canteen.ITA.S40.ObligationExchange
+import Canteen.ITA.Reg5900.AccrualLossCarryover
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1200,6 +1205,11 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S129.RefundablePortion, "Refundable portion with foreign tax credits"),
    (`Canteen.ITA.S18.EifelLossesAndLeases, "EIFEL loss add-backs and excluded leases"),
    (`Canteen.ITA.S95.NonQualifyingBusiness, "Non-qualifying countries and businesses"),
+   (`Canteen.ITA.S52.StockDividendCost, "Stock dividends and converted obligations"),
+   (`Canteen.ITA.S87.ContinuationPurposes, "Amalgamation continuation purposes"),
+   (`Canteen.ITA.S18.EmployerArrangements, "Employer arrangements and tax under the Act"),
+   (`Canteen.ITA.S40.ObligationExchange, "Obligations settled with new obligations"),
+   (`Canteen.ITA.Reg5900.AccrualLossCarryover, "Foreign accrual losses and their carryover"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

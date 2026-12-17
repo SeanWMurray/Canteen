@@ -584,6 +584,11 @@ import Canteen.ITA.S125.SpecifiedCorporateIncome
 import Canteen.ITA.S129.RefundablePortion
 import Canteen.ITA.S18.EifelLossesAndLeases
 import Canteen.ITA.S95.NonQualifyingBusiness
+import Canteen.ITA.S52.StockDividendCost
+import Canteen.ITA.S87.ContinuationPurposes
+import Canteen.ITA.S18.EmployerArrangements
+import Canteen.ITA.S40.ObligationExchange
+import Canteen.ITA.Reg5900.AccrualLossCarryover
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1215,3 +1220,8 @@ import Canteen.Tests.SpecifiedCorporateIncome
 import Canteen.Tests.RefundablePortion
 import Canteen.Tests.EifelLossesAndLeases
 import Canteen.Tests.NonQualifyingBusiness
+import Canteen.Tests.StockDividendCost
+import Canteen.Tests.ContinuationPurposes
+import Canteen.Tests.EmployerArrangements
+import Canteen.Tests.ObligationExchange
+import Canteen.Tests.AccrualLossCarryover

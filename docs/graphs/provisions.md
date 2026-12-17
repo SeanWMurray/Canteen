@@ -570,8 +570,13 @@ flowchart BT
   v561["Refundable portion with foreign tax credits"]:::prov
   v562["EIFEL loss add-backs and excluded leases"]:::prov
   v563["Non-qualifying countries and businesses"]:::prov
-  v564["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v565["50(2) bad personal-use debts"]:::prov
+  v564["Stock dividends and converted obligations"]:::prov
+  v565["Amalgamation continuation purposes"]:::prov
+  v566["Employer arrangements and tax under the Act"]:::prov
+  v567["Obligations settled with new obligations"]:::prov
+  v568["Foreign accrual losses and their carryover"]:::prov
+  v569["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v570["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -777,13 +782,14 @@ flowchart BT
   v143 --> v560
   v71 --> v561
   v438 --> v562
-  v19 --> v564
-  v20 --> v564
-  v32 --> v564
-  v80 --> v564
-  v71 --> v564
-  v81 --> v564
-  v73 --> v564
-  v35 --> v564
+  v180 --> v568
+  v19 --> v569
+  v20 --> v569
+  v32 --> v569
+  v80 --> v569
+  v71 --> v569
+  v81 --> v569
+  v73 --> v569
+  v35 --> v569
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

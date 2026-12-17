@@ -1,0 +1,39 @@
+Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), paragraphs 18(1)(n), (o.1), (o.2), (o.3), (s) and (t), 20(1)(r), (s), (u), (nn), (oo), (pp) and (yy), and 12(1)(n.1), (n.2), (n.3) and (z.3)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+18(1)(n) a political contribution;
+
+18(1)(o.1) except as expressly permitted by paragraphs 20(1)(oo) and 20(1)(pp), an outlay or expense made or incurred under a salary deferral arrangement in respect of another person, other than such an arrangement established primarily for the benefit of one or more non-resident employees in respect of services to be rendered outside Canada;
+
+18(1)(o.2) except as expressly permitted by paragraph 20(1)(r), contributions made under a retirement compensation arrangement;
+
+18(1)(o.3) except as expressly permitted by paragraph 20(1)(s), contributions to an employee life and health trust;
+
+18(1)(s) any loss, depreciation or reduction in a taxation year in the value or amortized cost of a loan or lending asset of a taxpayer made or acquired by the taxpayer in the ordinary course of the taxpayer’s business of insurance or the lending of money and not disposed of by the taxpayer in the year, except as expressly permitted by this Part;
+
+18(1)(t) any amount paid or payable(i)under this Act (other than tax paid or payable under Part XII.2 or Part XII.6),(ii)as interest under Part IX of the Excise Tax Act,(iii)as interest under the Air Travellers Security Charge Act,(iv)as interest under the Underused Housing Tax Act, [2022, c. 10, s. 173](v)as interest under the Select Luxury Items Tax Act, or [2022, c. 10, s. 173](vi)[Repealed, 2026, c. 3, s. 144](vii)as interest under the Global Minimum Tax Act;
+
+20(1)(r) amounts paid by the taxpayer in the year as contributions under a retirement compensation arrangement in respect of services rendered by an employee or former employee of the taxpayer, other than where it is established, by subsequent events or otherwise, that the amounts were paid as part of a series of payments and refunds of contributions under the arrangement;
+
+20(1)(s) such amount in respect of employer contributions paid to a trustee under an employee life and health trust as is permitted by subsections 144.1(4) to (7);
+
+20(1)(u) such amounts in respect of payments made by the taxpayer pursuant to allocations in proportion to patronage as are permitted by section 135;
+
+20(1)(nn) the tax, if any, under Part XII.6 paid in the year or payable in respect of the year by the taxpayer (depending on the method regularly followed by the taxpayer in computing the taxpayer’s income);
+
+20(1)(oo) any deferred amount under a salary deferral arrangement in respect of another person to the extent that it was(i)included under paragraph 6(1)(a) as a benefit in computing the income of the other person for the taxation year of the other person that ends in the taxpayer’s taxation year, and(ii)in respect of services rendered to the taxpayer;
+
+20(1)(pp) any amount under a salary deferral arrangement in respect of another person (other than an arrangement established primarily for the benefit of one or more non-resident employees in respect of services to be rendered outside Canada) to the extent that it was(i)included under paragraph 6(1)(i) in computing the income of the other person for the taxation year of the other person that ends in the taxpayer’s taxation year, and(ii)in respect of services rendered to the taxpayer;
+
+20(1)(yy) if subsection 18.4(4) has applied to deny a taxpayer a deduction, for the year or a preceding taxation year, for all or a portion of an amount in respect of a payment arising under a hybrid mismatch arrangement, and the taxpayer demonstrates that an amount is foreign ordinary income of an entity in respect of the payment (other than any amount of foreign ordinary income already taken into account in determining the amount of the deduction that was previously denied or a deduction under this paragraph) for a foreign taxation year that ends on or before the day that is 12 months after the end of the year,(i)the lesser of(A)the amount by which the deduction that was denied exceeds the total of all amounts already deducted under this paragraph in respect of the payment for the year or any previous year, and(B)the amount of the foreign ordinary income, and(ii)the amount that is deductible under this paragraph is deemed to be deductible in respect of the payment.
+
+12(1)(n.1) the amount, if any, by which the total of amounts received by the taxpayer in the year out of or under an employee benefit plan to which the taxpayer has contributed as an employer (other than amounts included in the income of the taxpayer by virtue of paragraph 12(1)(m)) exceeds the amount, if any, by which the total of all amounts(i)so contributed by the taxpayer to the plan, or(ii)included in computing the taxpayer’s income for any preceding taxation year by virtue of this paragraphexceeds the total of all amounts(iii)deducted by the taxpayer in respect of the taxpayer’s contributions to the plan in computing the taxpayer’s income for the year or any preceding taxation year, or(iv)received by the taxpayer out of or under the plan in any preceding taxation year (other than an amount included in the taxpayer’s income by virtue of paragraph 12(1)(m));
+
+12(1)(n.2) where deferred amounts under a salary deferral arrangement in respect of another person have been deducted under paragraph 20(1)(oo) in computing the taxpayer’s income for preceding taxation years, any amount in respect of the deferred amounts that was deductible under paragraph 8(1)(o) in computing the income of the person for a taxation year ending in the year;
+
+12(1)(n.3) the total of all amounts received by the taxpayer in the year in the course of a business out of or under a retirement compensation arrangement (including amounts received in respect of the arrangement under subsection 207.71(3)) to which the taxpayer, another person who carried on a business that was acquired by the taxpayer, or any person with whom the taxpayer or that other person does not deal at arm’s length, has contributed an amount that was deductible under paragraph 20(1)(r) in computing the contributor’s income for a taxation year;
+
+12(1)(z.3) any amount required because of subsection 80(13) or 80(17) to be included in computing the taxpayer’s income for the year;

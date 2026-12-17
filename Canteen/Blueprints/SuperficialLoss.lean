@@ -555,6 +555,11 @@ import Canteen.ITA.S125.SpecifiedCorporateIncome
 import Canteen.ITA.S129.RefundablePortion
 import Canteen.ITA.S18.EifelLossesAndLeases
 import Canteen.ITA.S95.NonQualifyingBusiness
+import Canteen.ITA.S52.StockDividendCost
+import Canteen.ITA.S87.ContinuationPurposes
+import Canteen.ITA.S18.EmployerArrangements
+import Canteen.ITA.S40.ObligationExchange
+import Canteen.ITA.Reg5900.AccrualLossCarryover
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -8590,6 +8595,114 @@ def blueprint : Blueprint where
             ``NonQualifyingBusiness.investment_not, ``NonQualifyingBusiness.income_le,
             ``NonQualifyingBusiness.explain_sound],
           uses := ["R183"] },
+        { id := "R557", kind := .law, title := "The amount and cost of a stock dividend, and a converted obligation: 248(1), 52(3), 51.1", citation := "ITA 248(1) \"amount\", \"stock dividend\"; 52(3); 51.1"
+          statement := "The amount of a stock dividend is the increase in the payer's paid-up capital, or, where 112(2.1), " ++
+            "(2.2), (2.4), 187.2, 187.3, 258(3) or (5) (or, for Part VI.1, 191.1) applies, the greater of that " ++
+            "increase and the shares' value. An individual's shares received as a stock dividend cost the amount; " ++
+            "another shareholder's cost the lesser of the amount and value less the 112(1) deduction outside safe " ++
+            "income, plus the 55(2)(c) gain and the excess of the 55(2.3)(b) reduction; a stock dividend that is not " ++
+            "a dividend adds nil; and any 15(1.1) inclusion is added. A convertible obligation exchanged under its " ++
+            "terms for one of the same debtor and principal is disposed of, and the new one acquired, at its adjusted " ++
+            "cost base. Proven: the amount is never less than the paid-up capital increase, and is that increase " ++
+            "without a special rule; an individual's cost is the amount; a corporation whose deduction is within safe " ++
+            "income takes the lesser of amount and value; and a 51.1 conversion gives no gain."
+          lean := [``StockDividendCost.Context, ``StockDividendCost.StockDividend,
+            ``StockDividendCost.StockDividend.amount, ``StockDividendCost.Shareholder,
+            ``StockDividendCost.clauseA, ``StockDividendCost.clauseB, ``StockDividendCost.paraA,
+            ``StockDividendCost.cost, ``StockDividendCost.explain, ``StockDividendCost.Conversion,
+            ``StockDividendCost.Conversion.applies, ``StockDividendCost.Conversion.amount,
+            ``StockDividendCost.Conversion.gain, ``StockDividendCost.ordinary_puc, ``StockDividendCost.puc_le,
+            ``StockDividendCost.not_dividend, ``StockDividendCost.individual_amount,
+            ``StockDividendCost.corporate_safe, ``StockDividendCost.clauseA_le,
+            ``StockDividendCost.conversion_no_gain, ``StockDividendCost.explain_sound],
+          uses := ["R54"] },
+        { id := "R558", kind := .law, title := "The purposes for which an amalgamated corporation continues its predecessors: 87(2), (9)(a.1)-(a.5)", citation := "ITA 87(2)(d.1), (e.5), (g.1) to (g.8), (h.1), (j.1) to (j.97), (l.2) to (l.5), (m.1), (m.2), (o), (q), (s.1), (t), (u), (x), (y), (z.2), (bb) to (cc), (kk), (ll), (nn) to (uu); 87(9)(a.1)-(a.5)"
+          statement := "Forty-one paragraphs of 87(2) deem the new corporation the same corporation as, and a continuation of, " ++
+            "its predecessors for named provisions (contributed surplus under 84(1) by (y), the debt forgiveness " ++
+            "terms by (h.1) and (l.21), Parts III, III.1 and VI.1 by (z.2) and (rr), and so on), (g.6) not where a " ++
+            "main purpose is the 125.7 subsidy. For 112(3) to (4.22), a predecessor's dividends on a share and its " ++
+            "period of ownership are the new corporation's (x); for 49(2), a predecessor's option expiring after is " ++
+            "the new corporation's, with the grantee's arm's length standing (o); depreciable property keeps its " ++
+            "actual cost and allowances (d.1); control of a corporation dates from the predecessor's acquisition for " ++
+            "40(2)(h) (kk); and the predecessors' capital gains dividend, refundable and cumulative offset accounts " ++
+            "are added (bb), (cc), (nn), (pp). On a triangular amalgamation, 87(9)(a.1) to (a.5) read the parent for " ++
+            "the new corporation in 87(4.1) to (4.4), (5), (9)(c) and (10). Proven: (y) is the paragraph for 84(1), " ++
+            "(rr) for 191.1(2) and (z.2) for Part III; the subsidy purpose defeats (g.6); the ownership period covers " ++
+            "the predecessor's; an option's proceeds and standing carry over; and the carried-over accounts never " ++
+            "exceed the predecessors' balances."
+          lean := [``ContinuationPurposes.Deeming, ``ContinuationPurposes.table,
+            ``ContinuationPurposes.paragraphsFor, ``ContinuationPurposes.continues,
+            ``ContinuationPurposes.GrantedOption, ``ContinuationPurposes.GrantedOption.continued,
+            ``ContinuationPurposes.HeldShare, ``ContinuationPurposes.HeldShare.days,
+            ``ContinuationPurposes.HeldShare.deductible, ``ContinuationPurposes.HeldShare.other,
+            ``ContinuationPurposes.Depreciable, ``ContinuationPurposes.Depreciable.continued,
+            ``ContinuationPurposes.controlAcquired, ``ContinuationPurposes.triangular,
+            ``ContinuationPurposes.triangularFor, ``ContinuationPurposes.Account,
+            ``ContinuationPurposes.addition, ``ContinuationPurposes.explain,
+            ``ContinuationPurposes.contributed_surplus, ``ContinuationPurposes.preferred_shares,
+            ``ContinuationPurposes.triangular_options, ``ContinuationPurposes.subsidy_purpose,
+            ``ContinuationPurposes.days_ge, ``ContinuationPurposes.option_kept,
+            ``ContinuationPurposes.option_before, ``ContinuationPurposes.addition_le,
+            ``ContinuationPurposes.explain_sound],
+          uses := ["R111", "R63"] },
+        { id := "R559", kind := .law, title := "Employer arrangements, tax under the Act, lending assets and the hybrid mismatch reversal: 18(1), 20(1), 12(1)", citation := "ITA 18(1)(n), (o.1)-(o.3), (s), (t); 20(1)(r), (s), (u), (nn), (oo), (pp), (yy); 12(1)(n.1)-(n.3), (z.3)"
+          statement := "No deduction is made for a political contribution, salary deferral, retirement compensation arrangement " ++
+            "or employee life and health trust outlays (except as 20(1)(oo), (pp), (r) and (s) permit), the " ++
+            "write-down of an unsold loan of a lending or insurance business, or tax, interest and penalties under " ++
+            "this Act (other than Part XII.2 and XII.6 tax) and interest under the Excise Tax Act and similar Acts. " ++
+            "An employer deducts its arrangement contributions (not a series of payments and refunds), deferred " ++
+            "amounts included in the employee's income, Part XII.6 tax and, where 18.4(4) denied a hybrid mismatch " ++
+            "payment, the lesser of the denial not yet reversed and foreign ordinary income shown within 12 months; " ++
+            "it includes benefit plan receipts over its unrecovered contributions and receipts from arrangements it " ++
+            "deducted contributions to. Proven: Part XII.6 tax is not denied, other tax is; an arrangement for " ++
+            "non-residents abroad is outside (o.1); the reversal never exceeds the remaining denial or the foreign " ++
+            "income and is nil once fully reversed; the (n.1) inclusion never exceeds the receipts; and a series of " ++
+            "refunds is never deductible."
+          lean := [``EmployerArrangements.Outlay, ``EmployerArrangements.denial,
+            ``EmployerArrangements.rcaDeduction, ``EmployerArrangements.Deferral,
+            ``EmployerArrangements.deferralDeduction, ``EmployerArrangements.Reversal,
+            ``EmployerArrangements.Reversal.deduction, ``EmployerArrangements.BenefitPlan,
+            ``EmployerArrangements.BenefitPlan.inclusion, ``EmployerArrangements.forfeitedDeferral,
+            ``EmployerArrangements.rcaReceipt, ``EmployerArrangements.explain,
+            ``EmployerArrangements.partXII6, ``EmployerArrangements.abroad_outside,
+            ``EmployerArrangements.reversal_le, ``EmployerArrangements.fully_reversed,
+            ``EmployerArrangements.inclusion_le, ``EmployerArrangements.series_nothing,
+            ``EmployerArrangements.explain_sound],
+          uses := ["R186", "R137"] },
+        { id := "R560", kind := .law, title := "A commercial obligation settled with new obligations of the debtor: 40(2)(e.2), (e.3), 53(1)(f.11), (f.12)", citation := "ITA 40(2)(e.2), (e.3); 53(1)(f.11), (f.12)"
+          statement := "Where a debtor settles a commercial obligation partly with new commercial obligations it issues to the " ++
+            "holder, the holder's loss is the loss otherwise times the part of the consideration that is not new " ++
+            "obligations over all the consideration (not, for a foreign affiliate's surplus accounts, on its excluded " ++
+            "property), and the reduction is added to the new obligations' adjusted cost base by principal amount. " ++
+            "Where a related-party debt loss is nil under 40(2)(e.1) and neither 53(1)(f.1) nor (f.2) restores it, " ++
+            "the acquirer (from a resident, taxable transferor) adds it to its cost. Proven: the loss never exceeds " ++
+            "the loss otherwise, and with the reduction makes it up; settled wholly in new obligations, there is no " ++
+            "loss; excluded property is unchanged; and (f.11) adds nothing where (f.1) applies."
+          lean := [``ObligationExchange.Settlement, ``ObligationExchange.Settlement.applies,
+            ``ObligationExchange.Settlement.loss, ``ObligationExchange.Settlement.reduction,
+            ``ObligationExchange.Settlement.addition, ``ObligationExchange.Transfer,
+            ``ObligationExchange.Transfer.addition, ``ObligationExchange.explain,
+            ``ObligationExchange.loss_le, ``ObligationExchange.split_whole, ``ObligationExchange.all_new,
+            ``ObligationExchange.excluded_unchanged, ``ObligationExchange.f1_first,
+            ``ObligationExchange.explain_sound],
+          uses := ["R10", "R137"] },
+        { id := "R561", kind := .law, title := "Foreign accrual property losses and capital losses, and their carryover: Regulations 5903, 5903.1", citation := "ITR 5903, 5903.1"
+          statement := "A controlled foreign affiliate's foreign accrual property loss for a year is D less the excesses of A " ++
+            "over H, of B over E and F.1, C, and of A.1 and A.2 over G (nil where it is not controlled by a relevant " ++
+            "person, and for the part a 5907(1.3) payment relates to); its foreign accrual capital loss is its " ++
+            "allowable capital losses over E. The taxpayer designates portions of the losses of the 20 years before " ++
+            "and 3 after a year as that year's F and F.1, oldest first, only from what remains, a relevant person's " ++
+            "designation counting as its own. Proven: an uncontrolled affiliate has no loss; the property loss never " ++
+            "exceeds D; a loss over 20 years old is outside the window; and the designation never exceeds the claim."
+          lean := [``AccrualLossCarryover.offsets, ``AccrualLossCarryover.propertyLoss,
+            ``AccrualLossCarryover.capitalLoss, ``AccrualLossCarryover.LossYear,
+            ``AccrualLossCarryover.LossYear.designated, ``AccrualLossCarryover.LossYear.unused,
+            ``AccrualLossCarryover.inWindow, ``AccrualLossCarryover.designate,
+            ``AccrualLossCarryover.prescribed, ``AccrualLossCarryover.explain,
+            ``AccrualLossCarryover.uncontrolled_nil, ``AccrualLossCarryover.propertyLoss_le,
+            ``AccrualLossCarryover.old_outside, ``AccrualLossCarryover.prescribed_le,
+            ``AccrualLossCarryover.explain_sound],
+          uses := ["R173"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

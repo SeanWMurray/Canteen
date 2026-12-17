@@ -622,6 +622,11 @@ Canteen/
     S129/RefundablePortion.lean   ITA 129(4) "non-eligible refundable dividend tax on hand" (a), "foreign investment income": the refundable portion of Part I tax with foreign tax credits
     S18/EifelLossesAndLeases.lean ITA 18.2(1) specified pre-regime losses, the (h) and (i) loss add-backs, excluded leases and special purpose loss corporations
     S95/NonQualifyingBusiness.leanITA 95(1) non-qualifying countries and businesses, and specified persons or partnerships
+    S52/StockDividendCost.lean    ITA 248(1) amount of a stock dividend, 52(3) cost of a stock dividend, and 51.1 convertible obligations
+    S87/ContinuationPurposes.lean ITA 87(2) continuation purposes: the paragraphs deeming an amalgamated corporation to continue its predecessors
+    S18/EmployerArrangements.lean ITA 18(1)(n), (o.1)-(o.3), (s), (t), 20(1)(r), (oo), (pp), (nn), (yy) and 12(1)(n.1)-(n.3): employer arrangements and tax under the Act
+    S40/ObligationExchange.lean   ITA 40(2)(e.2), (e.3) and 53(1)(f.11), (f.12): a commercial obligation settled with new obligations of the debtor
+    Reg5900/AccrualLossCarryover.leanITR 5903 and 5903.1: foreign accrual property and capital losses and their carryover
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not
