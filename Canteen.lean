@@ -624,6 +624,11 @@ import Canteen.ITA.Reg5900.ImmigratingAffiliate
 import Canteen.ITA.Reg5900.GroupTransparency
 import Canteen.ITA.Reg5900.SurplusGeneralRules
 import Canteen.ITA.Reg5900.DesignatedPersonExceptions
+import Canteen.ITA.Reg5900.FreshStartEarnings
+import Canteen.ITA.S149.PensionCorporations
+import Canteen.ITA.S127.LoggingIncome
+import Canteen.ITA.S181.PrescribedProportion
+import Canteen.ITA.S27.CrownCorporations
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1295,3 +1300,8 @@ import Canteen.Tests.ImmigratingAffiliate
 import Canteen.Tests.GroupTransparency
 import Canteen.Tests.SurplusGeneralRules
 import Canteen.Tests.DesignatedPersonExceptions
+import Canteen.Tests.FreshStartEarnings
+import Canteen.Tests.PensionCorporations
+import Canteen.Tests.LoggingIncome
+import Canteen.Tests.PrescribedProportion
+import Canteen.Tests.CrownCorporations

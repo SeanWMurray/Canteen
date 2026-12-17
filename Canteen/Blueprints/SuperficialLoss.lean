@@ -595,6 +595,11 @@ import Canteen.ITA.Reg5900.ImmigratingAffiliate
 import Canteen.ITA.Reg5900.GroupTransparency
 import Canteen.ITA.Reg5900.SurplusGeneralRules
 import Canteen.ITA.Reg5900.DesignatedPersonExceptions
+import Canteen.ITA.Reg5900.FreshStartEarnings
+import Canteen.ITA.S149.PensionCorporations
+import Canteen.ITA.S127.LoggingIncome
+import Canteen.ITA.S181.PrescribedProportion
+import Canteen.ITA.S27.CrownCorporations
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -9391,6 +9396,105 @@ def blueprint : Blueprint where
             ``DesignatedPersonExceptions.excepted_proceeds,
             ``DesignatedPersonExceptions.not_excepted_unchanged, ``DesignatedPersonExceptions.explain_sound],
           uses := ["R574", "R580"] },
+        { id := "R597", kind := .law, title := "A foreign affiliate's earnings when its business is deemed to start in Canada: Regulation 5907(2.9)", citation := "ITR 5907(2.9)"
+          statement := "When 95(2)(k.1) gives a foreign affiliate's business a fresh start in Canada, the affiliate's earnings " ++
+            "for the preceding year from that business are increased by the reserves it actually claimed above those " ++
+            "deemed claimed and, for each property deemed disposed of, its value above its relevant cost base less " ++
+            "the capital gain; its loss is increased by the deemed reserves above the actual ones and each property's " ++
+            "cost above its value; a partnership operator uses the 5908(13) amounts; and the deemed disposition and " ++
+            "reacquisition at fair market value also apply for 5907. Proven: the reserve parts net to actual less " ++
+            "deemed reserves; a property with a gain adds its value above cost less the capital gain; a property with " ++
+            "a loss adds its shortfall to the loss only; without (k.1) the earnings are unchanged; and a business " ++
+            "that stays active never gets a fresh start."
+          lean := [``FreshStartEarnings.pos, ``FreshStartEarnings.Property,
+            ``FreshStartEarnings.Property.toEarnings, ``FreshStartEarnings.Property.toLoss,
+            ``FreshStartEarnings.Property.reacquiredCost, ``FreshStartEarnings.Operator,
+            ``FreshStartEarnings.Operator.earningsAddition, ``FreshStartEarnings.Operator.lossAddition,
+            ``FreshStartEarnings.FreshStart, ``FreshStartEarnings.FreshStart.applies,
+            ``FreshStartEarnings.FreshStart.adjustment, ``FreshStartEarnings.FreshStart.precedingEarnings,
+            ``FreshStartEarnings.explain, ``FreshStartEarnings.pos_sub, ``FreshStartEarnings.reserves_net,
+            ``FreshStartEarnings.property_gain, ``FreshStartEarnings.property_loss,
+            ``FreshStartEarnings.no_fresh_start, ``FreshStartEarnings.active_never,
+            ``FreshStartEarnings.explain_sound],
+          uses := ["R488", "R574"] },
+        { id := "R598", kind := .law, title := "Pension corporations: 149(1)(o.1) to (o.3) and Regulation 4802(1)", citation := "ITA 149(1)(o.1)-(o.3); ITR 4802(1)"
+          statement := "No Part I tax is payable by a corporation that only administers a registered pension plan and is " ++
+            "accepted as its funding medium; by a pension investment corporation that either was incorporated before " ++
+            "November 17, 1978 to administer a plan or has limited itself to real property, Canadian resource " ++
+            "properties or pension-permitted investments (98% of assets and income), with its borrowing limited " ++
+            "accordingly, so long as all its shares are owned by registered pension plans, their trusts or segregated " ++
+            "funds, or persons prescribed by Regulation 4802(1) (or, without share capital, its property is held only " ++
+            "for plans); or by a prescribed small business investment corporation. Proven: one share held by an " ++
+            "outsider ends the exemption; a corporation with no holders does not qualify; an investment corporation " ++
+            "below 98% does not qualify; every pension entity is a qualifying holder; and an (o.1) corporation needs " ++
+            "the Minister's acceptance."
+          lean := [``PensionCorporations.Holder, ``PensionCorporations.Holder.pensionEntity,
+            ``PensionCorporations.Holder.prescribed, ``PensionCorporations.Holder.qualifies,
+            ``PensionCorporations.Kind, ``PensionCorporations.Kind.qualifies, ``PensionCorporations.Ownership,
+            ``PensionCorporations.Ownership.qualifies, ``PensionCorporations.Corporation,
+            ``PensionCorporations.Corporation.o1, ``PensionCorporations.Corporation.o2,
+            ``PensionCorporations.Corporation.o3, ``PensionCorporations.Corporation.exempt,
+            ``PensionCorporations.exemptUnder149, ``PensionCorporations.explain,
+            ``PensionCorporations.outsider_blocks, ``PensionCorporations.no_holders,
+            ``PensionCorporations.below_98, ``PensionCorporations.pension_qualifies,
+            ``PensionCorporations.needs_acceptance, ``PensionCorporations.explain_sound],
+          uses := ["R407"] },
+        { id := "R599", kind := .law, title := "Income from logging operations in a province and the recognized logging taxes: Regulation 700", citation := "ITR 700"
+          statement := "A taxpayer's income from logging operations in a province, for the 127(1) logging tax credit, is its " ++
+            "income from selling logs cut or acquired there before or on delivery to a mill, from selling standing " ++
+            "timber or cutting rights there, and the province's value of exported logs less their costs; if it " ++
+            "processes the logs in Canada, it adds its income from all sources less its unrelated income, those " ++
+            "amounts and a processing allowance of 8% of its Schedule II processing property (kept between 35% and " ++
+            "65% of the remaining income), shared among provinces by the quantity of timber cut or acquired in each. " ++
+            "The British Columbia and Quebec logging taxes are of general application. Proven: the allowance never " ++
+            "exceeds 65% of positive remaining income; without processing only the direct amounts count; a single " ++
+            "province takes all the processing income; and Ontario has no recognized logging tax."
+          lean := [``LoggingIncome.Province, ``LoggingIncome.Province.exports,
+            ``LoggingIncome.Province.direct, ``LoggingIncome.Taxpayer, ``LoggingIncome.Taxpayer.remaining,
+            ``LoggingIncome.allowance, ``LoggingIncome.Taxpayer.processing,
+            ``LoggingIncome.Taxpayer.totalQuantity, ``LoggingIncome.Taxpayer.loggingIncome,
+            ``LoggingIncome.recognizedTax, ``LoggingIncome.Taxpayer.toCredit, ``LoggingIncome.Taxpayer.credit,
+            ``LoggingIncome.explain, ``LoggingIncome.allowance_le, ``LoggingIncome.no_processing,
+            ``LoggingIncome.single_province, ``LoggingIncome.ontario_no_tax, ``LoggingIncome.explain_sound],
+          uses := ["R311"] },
+        { id := "R600", kind := .law, title := "The prescribed proportion of taxable capital employed in Canada: Regulation 8601", citation := "ITR 8601"
+          statement := "A corporation's taxable capital employed in Canada (181.2(1)) is its taxable capital times the taxable " ++
+            "income earned in the provinces under Part IV of the Regulations (or that would be, if all its Canadian " ++
+            "permanent establishments were in a province) over its taxable income, with nil taxable income deemed to " ++
+            "be $1,000 and an airline corporation's numerator computed under its own reading. Proven: the denominator " ++
+            "is never nil; nil taxable income is treated as $1,000; a corporation with a single Canadian " ++
+            "establishment employs all its taxable capital in Canada; the proportion never exceeds the taxable " ++
+            "capital when the numerator is at most the denominator; and a corporation with no Canadian establishment " ++
+            "employs none."
+          lean := [``PrescribedProportion.deemedIncome, ``PrescribedProportion.Facts,
+            ``PrescribedProportion.Facts.c, ``PrescribedProportion.Facts.canadianPlaces,
+            ``PrescribedProportion.Facts.b, ``PrescribedProportion.Facts.proportion,
+            ``PrescribedProportion.Facts.basisPoints, ``PrescribedProportion.withProportion,
+            ``PrescribedProportion.explain, ``PrescribedProportion.c_pos, ``PrescribedProportion.nil_income,
+            ``PrescribedProportion.single_establishment, ``PrescribedProportion.proportion_le,
+            ``PrescribedProportion.no_canadian, ``PrescribedProportion.explain_sound],
+          uses := ["R197", "R278"] },
+        { id := "R601", kind := .law, title := "Federal Crown corporations: section 27, 124(3) and Regulation 7100", citation := "ITA 27, 124(3); ITR 7100"
+          statement := "Part I applies to a federal Crown corporation as if the income, property and debts of the businesses and " ++
+            "Crown property it carries on or administers as agent of Her Majesty were its own. The federal Crown " ++
+            "corporations prescribed by Regulation 7100 (CDIC, Canada Hibernia, Canada Lands, CMHC, Canada Post, the " ++
+            "CBC, Cape Breton Development, Freshwater Fish, the Mint, VIA Rail, Project Deliver II and Build Canada " ++
+            "Homes) and the corporations they control are not private corporations and cannot use 149(1)(d) to (d.4); " ++
+            "Crown land transferred to one for disposition is not business property; and no 124(1) abatement is " ++
+            "allowed on income an Act of Parliament exempts or to a prescribed agent of Her Majesty. Proven: a " ++
+            "prescribed corporation and its subsidiary are never private; a prescribed corporation wholly owned by " ++
+            "the Crown is not exempt under 149(1)(d); a prescribed agent gets no abatement; agency income is the " ++
+            "corporation's own; and an unlisted Crown corporation is not prescribed."
+          lean := [``CrownCorporations.Crown, ``CrownCorporations.Crown.prescribed,
+            ``CrownCorporations.Corporation, ``CrownCorporations.Corporation.prescribed,
+            ``CrownCorporations.Corporation.caught, ``CrownCorporations.Corporation.income,
+            ``CrownCorporations.Corporation.isPrivate, ``CrownCorporations.Corporation.exemptUnder,
+            ``CrownCorporations.Corporation.landOnAccountOfCapital, ``CrownCorporations.Corporation.abatement,
+            ``CrownCorporations.explain, ``CrownCorporations.prescribed_not_private,
+            ``CrownCorporations.subsidiary_not_private, ``CrownCorporations.no_d,
+            ``CrownCorporations.agent_no_abatement, ``CrownCorporations.agency_income,
+            ``CrownCorporations.other_not_prescribed, ``CrownCorporations.explain_sound],
+          uses := ["R523", "R407", "R278"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

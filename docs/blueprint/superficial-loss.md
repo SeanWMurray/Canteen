@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 636 statements:** 617 proven, 16 encoded, 3 not formalized.
+**Status of the 641 statements:** 622 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -636,16 +636,21 @@ graph TD
   n623["R594 · Consolidated groups with related Canadian owners and transparent affiliates: Regulations 5907(1.11) to (1.13), (1.21), (1.22)"]:::proven
   n624["R595 · General rules for the surplus computations: Regulations 5907(1.01), (1.02), (3) to (6), (11.11)"]:::proven
   n625["R596 · Designated-person exceptions for transfers on the way out of the group: Regulations 5907(2.01) and (2.011)"]:::proven
-  n626["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n627["R87 · The student loan interest credit"]:::proven
-  n628["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n629["R35 · An individual's year, to taxable income and tax"]:::proven
-  n630["R48 · The minimum tax"]:::proven
-  n631["R11 · The principal residence exemption"]:::proven
-  n632["R2 · Cost of the substituted property"]:::proven
-  n633["N1 · Inputs decided by other provisions"]:::notFormalized
-  n634["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n635["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n626["R597 · A foreign affiliate's earnings when its business is deemed to start in Canada: Regulation 5907(2.9)"]:::proven
+  n627["R598 · Pension corporations: 149(1)(o.1) to (o.3) and Regulation 4802(1)"]:::proven
+  n628["R599 · Income from logging operations in a province and the recognized logging taxes: Regulation 700"]:::proven
+  n629["R600 · The prescribed proportion of taxable capital employed in Canada: Regulation 8601"]:::proven
+  n630["R601 · Federal Crown corporations: section 27, 124(3) and Regulation 7100"]:::proven
+  n631["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n632["R87 · The student loan interest credit"]:::proven
+  n633["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n634["R35 · An individual's year, to taxable income and tax"]:::proven
+  n635["R48 · The minimum tax"]:::proven
+  n636["R11 · The principal residence exemption"]:::proven
+  n637["R2 · Cost of the substituted property"]:::proven
+  n638["N1 · Inputs decided by other provisions"]:::notFormalized
+  n639["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n640["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1769,59 +1774,68 @@ graph TD
   n513 --> n624
   n603 --> n625
   n609 --> n625
-  n44 --> n626
-  n45 --> n626
-  n57 --> n626
-  n60 --> n626
-  n77 --> n626
-  n78 --> n626
-  n80 --> n626
-  n101 --> n626
-  n102 --> n626
-  n103 --> n626
-  n44 --> n629
-  n45 --> n629
-  n53 --> n629
-  n55 --> n629
-  n56 --> n629
-  n58 --> n629
-  n73 --> n629
-  n74 --> n629
-  n75 --> n629
-  n76 --> n629
-  n81 --> n629
-  n82 --> n629
-  n83 --> n629
-  n84 --> n629
-  n85 --> n629
-  n87 --> n629
-  n88 --> n629
-  n89 --> n629
-  n90 --> n629
-  n91 --> n629
-  n92 --> n629
-  n93 --> n629
-  n94 --> n629
-  n97 --> n629
-  n100 --> n629
-  n627 --> n629
-  n628 --> n629
-  n629 --> n630
+  n517 --> n626
+  n603 --> n626
+  n436 --> n627
+  n340 --> n628
+  n226 --> n629
+  n307 --> n629
+  n553 --> n630
+  n436 --> n630
+  n307 --> n630
   n44 --> n631
-  n50 --> n631
-  n11 --> n632
-  n1 --> n633
-  n5 --> n633
-  n6 --> n633
-  n8 --> n633
-  n37 --> n633
-  n632 --> n633
-  n38 --> n633
-  n30 --> n634
-  n32 --> n635
-  n34 --> n635
-  n39 --> n635
-  n42 --> n635
+  n45 --> n631
+  n57 --> n631
+  n60 --> n631
+  n77 --> n631
+  n78 --> n631
+  n80 --> n631
+  n101 --> n631
+  n102 --> n631
+  n103 --> n631
+  n44 --> n634
+  n45 --> n634
+  n53 --> n634
+  n55 --> n634
+  n56 --> n634
+  n58 --> n634
+  n73 --> n634
+  n74 --> n634
+  n75 --> n634
+  n76 --> n634
+  n81 --> n634
+  n82 --> n634
+  n83 --> n634
+  n84 --> n634
+  n85 --> n634
+  n87 --> n634
+  n88 --> n634
+  n89 --> n634
+  n90 --> n634
+  n91 --> n634
+  n92 --> n634
+  n93 --> n634
+  n94 --> n634
+  n97 --> n634
+  n100 --> n634
+  n632 --> n634
+  n633 --> n634
+  n634 --> n635
+  n44 --> n636
+  n50 --> n636
+  n11 --> n637
+  n1 --> n638
+  n5 --> n638
+  n6 --> n638
+  n8 --> n638
+  n37 --> n638
+  n637 --> n638
+  n38 --> n638
+  n30 --> n639
+  n32 --> n640
+  n34 --> n640
+  n39 --> n640
+  n42 --> n640
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2464,16 +2478,21 @@ graph TD
   n623["R594"]:::proven
   n624["R595"]:::proven
   n625["R596"]:::proven
-  n626["R70"]:::proven
-  n627["R87"]:::proven
-  n628["R94"]:::proven
-  n629["R35"]:::proven
-  n630["R48"]:::proven
-  n631["R11"]:::proven
-  n632["R2"]:::proven
-  n633["N1"]:::notFormalized
-  n634["N2"]:::notFormalized
-  n635["N4"]:::notFormalized
+  n626["R597"]:::proven
+  n627["R598"]:::proven
+  n628["R599"]:::proven
+  n629["R600"]:::proven
+  n630["R601"]:::proven
+  n631["R70"]:::proven
+  n632["R87"]:::proven
+  n633["R94"]:::proven
+  n634["R35"]:::proven
+  n635["R48"]:::proven
+  n636["R11"]:::proven
+  n637["R2"]:::proven
+  n638["N1"]:::notFormalized
+  n639["N2"]:::notFormalized
+  n640["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3685,68 +3704,77 @@ graph TD
   n513 -.-> n624
   n603 --> n625
   n609 --> n625
-  n44 --> n626
-  n57 --> n626
-  n45 --> n626
-  n101 --> n626
-  n102 --> n626
-  n103 --> n626
-  n78 --> n626
-  n77 --> n626
-  n80 --> n626
-  n60 -.-> n626
-  n93 --> n629
-  n55 --> n629
-  n94 --> n629
-  n81 --> n629
-  n91 --> n629
-  n84 --> n629
-  n58 --> n629
-  n87 --> n629
-  n97 --> n629
-  n628 --> n629
-  n44 --> n629
-  n73 --> n629
-  n56 --> n629
-  n100 --> n629
-  n92 --> n629
-  n85 --> n629
-  n53 --> n629
-  n45 --> n629
-  n89 --> n629
-  n90 --> n629
-  n627 --> n629
-  n82 --> n629
-  n74 --> n629
-  n83 --> n629
-  n76 --> n629
-  n75 --> n629
-  n88 -.-> n629
-  n55 --> n630
-  n629 --> n630
-  n81 --> n630
-  n91 --> n630
-  n84 --> n630
-  n58 --> n630
-  n87 --> n630
-  n73 --> n630
-  n45 --> n630
-  n100 --> n630
-  n44 -.-> n631
-  n50 -.-> n631
-  n11 -.-> n632
-  n1 -.-> n633
-  n5 -.-> n633
-  n6 -.-> n633
-  n8 -.-> n633
-  n37 -.-> n633
-  n632 -.-> n633
-  n38 -.-> n633
-  n30 -.-> n634
-  n32 -.-> n635
-  n34 -.-> n635
-  n39 -.-> n635
-  n42 -.-> n635
+  n517 --> n626
+  n603 --> n626
+  n436 --> n627
+  n340 --> n628
+  n307 --> n629
+  n226 -.-> n629
+  n553 --> n630
+  n436 --> n630
+  n307 --> n630
+  n44 --> n631
+  n57 --> n631
+  n45 --> n631
+  n101 --> n631
+  n102 --> n631
+  n103 --> n631
+  n78 --> n631
+  n77 --> n631
+  n80 --> n631
+  n60 -.-> n631
+  n93 --> n634
+  n55 --> n634
+  n94 --> n634
+  n81 --> n634
+  n91 --> n634
+  n84 --> n634
+  n58 --> n634
+  n87 --> n634
+  n97 --> n634
+  n633 --> n634
+  n44 --> n634
+  n73 --> n634
+  n56 --> n634
+  n100 --> n634
+  n92 --> n634
+  n85 --> n634
+  n53 --> n634
+  n45 --> n634
+  n89 --> n634
+  n90 --> n634
+  n632 --> n634
+  n82 --> n634
+  n74 --> n634
+  n83 --> n634
+  n76 --> n634
+  n75 --> n634
+  n88 -.-> n634
+  n55 --> n635
+  n634 --> n635
+  n81 --> n635
+  n91 --> n635
+  n84 --> n635
+  n58 --> n635
+  n87 --> n635
+  n73 --> n635
+  n45 --> n635
+  n100 --> n635
+  n44 -.-> n636
+  n50 -.-> n636
+  n11 -.-> n637
+  n1 -.-> n638
+  n5 -.-> n638
+  n6 -.-> n638
+  n8 -.-> n638
+  n37 -.-> n638
+  n637 -.-> n638
+  n38 -.-> n638
+  n30 -.-> n639
+  n32 -.-> n640
+  n34 -.-> n640
+  n39 -.-> n640
+  n42 -.-> n640
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -8773,6 +8801,46 @@ The surplus definitions apply for section 113. An affiliate acquired in a year o
 The surplus rules that ignore a foreign rollover gain or loss on a transfer to a designated person (5907(2)(f)(ii), (j)(iii)) and deem the proceeds to be cost (5907(5.1)) do not apply to a transfer to another foreign affiliate if the only consideration is its shares (and assumed ordinary-course debts) and all those shares are sold to a non-designated person within 90 days, or if it is a 15(1.5)(c)(i) foreign merger and a non-designated person owns all the transferee's shares within 180 days; in either case the property must not be sold in the series. Proven: a transferee that stays in the group is never excepted; a sale of the property in the series, boot, or a designated buyer blocks the exception; an excepted gain is added to earnings and its proceeds are the ordinary ones; and without the exception nothing changes.
 
 **Lean:** [`Canteen.ITA.DesignatedPersonExceptions.Consideration`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L35), [`Canteen.ITA.DesignatedPersonExceptions.Route`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L49), [`Canteen.ITA.DesignatedPersonExceptions.Transfer`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L61), [`Canteen.ITA.DesignatedPersonExceptions.Transfer.under201`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L68), [`Canteen.ITA.DesignatedPersonExceptions.Transfer.under2011`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L74), [`Canteen.ITA.DesignatedPersonExceptions.Transfer.excepted`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L80), [`Canteen.ITA.DesignatedPersonExceptions.Transfer.revenue`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L83), [`Canteen.ITA.DesignatedPersonExceptions.Transfer.expense`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L87), [`Canteen.ITA.DesignatedPersonExceptions.Transfer.rollover`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L91), [`Canteen.ITA.DesignatedPersonExceptions.explain`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L95), [`Canteen.ITA.DesignatedPersonExceptions.stays_not_excepted`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L105), [`Canteen.ITA.DesignatedPersonExceptions.series_blocks`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L109), [`Canteen.ITA.DesignatedPersonExceptions.designated_buyer`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L114), [`Canteen.ITA.DesignatedPersonExceptions.boot_blocks`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L119), [`Canteen.ITA.DesignatedPersonExceptions.excepted_revenue_added`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L123), [`Canteen.ITA.DesignatedPersonExceptions.excepted_proceeds`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L128), [`Canteen.ITA.DesignatedPersonExceptions.not_excepted_unchanged`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L133), [`Canteen.ITA.DesignatedPersonExceptions.explain_sound`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L138)
+
+### R597. A foreign affiliate's earnings when its business is deemed to start in Canada: Regulation 5907(2.9)
+
+**Status:** proven · **Citation:** ITR 5907(2.9) · **Uses:** R488, R574
+
+When 95(2)(k.1) gives a foreign affiliate's business a fresh start in Canada, the affiliate's earnings for the preceding year from that business are increased by the reserves it actually claimed above those deemed claimed and, for each property deemed disposed of, its value above its relevant cost base less the capital gain; its loss is increased by the deemed reserves above the actual ones and each property's cost above its value; a partnership operator uses the 5908(13) amounts; and the deemed disposition and reacquisition at fair market value also apply for 5907. Proven: the reserve parts net to actual less deemed reserves; a property with a gain adds its value above cost less the capital gain; a property with a loss adds its shortfall to the loss only; without (k.1) the earnings are unchanged; and a business that stays active never gets a fresh start.
+
+**Lean:** [`Canteen.ITA.FreshStartEarnings.pos`](../../Canteen/ITA/Reg5900/FreshStartEarnings.lean#L32), [`Canteen.ITA.FreshStartEarnings.Property`](../../Canteen/ITA/Reg5900/FreshStartEarnings.lean#L35), [`Canteen.ITA.FreshStartEarnings.Property.toEarnings`](../../Canteen/ITA/Reg5900/FreshStartEarnings.lean#L43), [`Canteen.ITA.FreshStartEarnings.Property.toLoss`](../../Canteen/ITA/Reg5900/FreshStartEarnings.lean#L46), [`Canteen.ITA.FreshStartEarnings.Property.reacquiredCost`](../../Canteen/ITA/Reg5900/FreshStartEarnings.lean#L49), [`Canteen.ITA.FreshStartEarnings.Operator`](../../Canteen/ITA/Reg5900/FreshStartEarnings.lean#L52), [`Canteen.ITA.FreshStartEarnings.Operator.earningsAddition`](../../Canteen/ITA/Reg5900/FreshStartEarnings.lean#L59), [`Canteen.ITA.FreshStartEarnings.Operator.lossAddition`](../../Canteen/ITA/Reg5900/FreshStartEarnings.lean#L64), [`Canteen.ITA.FreshStartEarnings.FreshStart`](../../Canteen/ITA/Reg5900/FreshStartEarnings.lean#L69), [`Canteen.ITA.FreshStartEarnings.FreshStart.applies`](../../Canteen/ITA/Reg5900/FreshStartEarnings.lean#L75), [`Canteen.ITA.FreshStartEarnings.FreshStart.adjustment`](../../Canteen/ITA/Reg5900/FreshStartEarnings.lean#L78), [`Canteen.ITA.FreshStartEarnings.FreshStart.precedingEarnings`](../../Canteen/ITA/Reg5900/FreshStartEarnings.lean#L82), [`Canteen.ITA.FreshStartEarnings.explain`](../../Canteen/ITA/Reg5900/FreshStartEarnings.lean#L86), [`Canteen.ITA.FreshStartEarnings.pos_sub`](../../Canteen/ITA/Reg5900/FreshStartEarnings.lean#L95), [`Canteen.ITA.FreshStartEarnings.reserves_net`](../../Canteen/ITA/Reg5900/FreshStartEarnings.lean#L97), [`Canteen.ITA.FreshStartEarnings.property_gain`](../../Canteen/ITA/Reg5900/FreshStartEarnings.lean#L103), [`Canteen.ITA.FreshStartEarnings.property_loss`](../../Canteen/ITA/Reg5900/FreshStartEarnings.lean#L108), [`Canteen.ITA.FreshStartEarnings.no_fresh_start`](../../Canteen/ITA/Reg5900/FreshStartEarnings.lean#L112), [`Canteen.ITA.FreshStartEarnings.active_never`](../../Canteen/ITA/Reg5900/FreshStartEarnings.lean#L117), [`Canteen.ITA.FreshStartEarnings.explain_sound`](../../Canteen/ITA/Reg5900/FreshStartEarnings.lean#L121)
+
+### R598. Pension corporations: 149(1)(o.1) to (o.3) and Regulation 4802(1)
+
+**Status:** proven · **Citation:** ITA 149(1)(o.1)-(o.3); ITR 4802(1) · **Uses:** R407
+
+No Part I tax is payable by a corporation that only administers a registered pension plan and is accepted as its funding medium; by a pension investment corporation that either was incorporated before November 17, 1978 to administer a plan or has limited itself to real property, Canadian resource properties or pension-permitted investments (98% of assets and income), with its borrowing limited accordingly, so long as all its shares are owned by registered pension plans, their trusts or segregated funds, or persons prescribed by Regulation 4802(1) (or, without share capital, its property is held only for plans); or by a prescribed small business investment corporation. Proven: one share held by an outsider ends the exemption; a corporation with no holders does not qualify; an investment corporation below 98% does not qualify; every pension entity is a qualifying holder; and an (o.1) corporation needs the Minister's acceptance.
+
+**Lean:** [`Canteen.ITA.PensionCorporations.Holder`](../../Canteen/ITA/S149/PensionCorporations.lean#L46), [`Canteen.ITA.PensionCorporations.Holder.pensionEntity`](../../Canteen/ITA/S149/PensionCorporations.lean#L75), [`Canteen.ITA.PensionCorporations.Holder.prescribed`](../../Canteen/ITA/S149/PensionCorporations.lean#L80), [`Canteen.ITA.PensionCorporations.Holder.qualifies`](../../Canteen/ITA/S149/PensionCorporations.lean#L87), [`Canteen.ITA.PensionCorporations.Kind`](../../Canteen/ITA/S149/PensionCorporations.lean#L91), [`Canteen.ITA.PensionCorporations.Kind.qualifies`](../../Canteen/ITA/S149/PensionCorporations.lean#L104), [`Canteen.ITA.PensionCorporations.Ownership`](../../Canteen/ITA/S149/PensionCorporations.lean#L110), [`Canteen.ITA.PensionCorporations.Ownership.qualifies`](../../Canteen/ITA/S149/PensionCorporations.lean#L118), [`Canteen.ITA.PensionCorporations.Corporation`](../../Canteen/ITA/S149/PensionCorporations.lean#L122), [`Canteen.ITA.PensionCorporations.Corporation.o1`](../../Canteen/ITA/S149/PensionCorporations.lean#L133), [`Canteen.ITA.PensionCorporations.Corporation.o2`](../../Canteen/ITA/S149/PensionCorporations.lean#L134), [`Canteen.ITA.PensionCorporations.Corporation.o3`](../../Canteen/ITA/S149/PensionCorporations.lean#L135), [`Canteen.ITA.PensionCorporations.Corporation.exempt`](../../Canteen/ITA/S149/PensionCorporations.lean#L137), [`Canteen.ITA.PensionCorporations.exemptUnder149`](../../Canteen/ITA/S149/PensionCorporations.lean#L139), [`Canteen.ITA.PensionCorporations.explain`](../../Canteen/ITA/S149/PensionCorporations.lean#L143), [`Canteen.ITA.PensionCorporations.outsider_blocks`](../../Canteen/ITA/S149/PensionCorporations.lean#L154), [`Canteen.ITA.PensionCorporations.no_holders`](../../Canteen/ITA/S149/PensionCorporations.lean#L161), [`Canteen.ITA.PensionCorporations.below_98`](../../Canteen/ITA/S149/PensionCorporations.lean#L165), [`Canteen.ITA.PensionCorporations.pension_qualifies`](../../Canteen/ITA/S149/PensionCorporations.lean#L169), [`Canteen.ITA.PensionCorporations.needs_acceptance`](../../Canteen/ITA/S149/PensionCorporations.lean#L173), [`Canteen.ITA.PensionCorporations.explain_sound`](../../Canteen/ITA/S149/PensionCorporations.lean#L177)
+
+### R599. Income from logging operations in a province and the recognized logging taxes: Regulation 700
+
+**Status:** proven · **Citation:** ITR 700 · **Uses:** R311
+
+A taxpayer's income from logging operations in a province, for the 127(1) logging tax credit, is its income from selling logs cut or acquired there before or on delivery to a mill, from selling standing timber or cutting rights there, and the province's value of exported logs less their costs; if it processes the logs in Canada, it adds its income from all sources less its unrelated income, those amounts and a processing allowance of 8% of its Schedule II processing property (kept between 35% and 65% of the remaining income), shared among provinces by the quantity of timber cut or acquired in each. The British Columbia and Quebec logging taxes are of general application. Proven: the allowance never exceeds 65% of positive remaining income; without processing only the direct amounts count; a single province takes all the processing income; and Ontario has no recognized logging tax.
+
+**Lean:** [`Canteen.ITA.LoggingIncome.Province`](../../Canteen/ITA/S127/LoggingIncome.lean#L34), [`Canteen.ITA.LoggingIncome.Province.exports`](../../Canteen/ITA/S127/LoggingIncome.lean#L48), [`Canteen.ITA.LoggingIncome.Province.direct`](../../Canteen/ITA/S127/LoggingIncome.lean#L51), [`Canteen.ITA.LoggingIncome.Taxpayer`](../../Canteen/ITA/S127/LoggingIncome.lean#L54), [`Canteen.ITA.LoggingIncome.Taxpayer.remaining`](../../Canteen/ITA/S127/LoggingIncome.lean#L66), [`Canteen.ITA.LoggingIncome.allowance`](../../Canteen/ITA/S127/LoggingIncome.lean#L70), [`Canteen.ITA.LoggingIncome.Taxpayer.processing`](../../Canteen/ITA/S127/LoggingIncome.lean#L76), [`Canteen.ITA.LoggingIncome.Taxpayer.totalQuantity`](../../Canteen/ITA/S127/LoggingIncome.lean#L80), [`Canteen.ITA.LoggingIncome.Taxpayer.loggingIncome`](../../Canteen/ITA/S127/LoggingIncome.lean#L82), [`Canteen.ITA.LoggingIncome.recognizedTax`](../../Canteen/ITA/S127/LoggingIncome.lean#L86), [`Canteen.ITA.LoggingIncome.Taxpayer.toCredit`](../../Canteen/ITA/S127/LoggingIncome.lean#L89), [`Canteen.ITA.LoggingIncome.Taxpayer.credit`](../../Canteen/ITA/S127/LoggingIncome.lean#L93), [`Canteen.ITA.LoggingIncome.explain`](../../Canteen/ITA/S127/LoggingIncome.lean#L97), [`Canteen.ITA.LoggingIncome.allowance_le`](../../Canteen/ITA/S127/LoggingIncome.lean#L106), [`Canteen.ITA.LoggingIncome.no_processing`](../../Canteen/ITA/S127/LoggingIncome.lean#L115), [`Canteen.ITA.LoggingIncome.single_province`](../../Canteen/ITA/S127/LoggingIncome.lean#L119), [`Canteen.ITA.LoggingIncome.ontario_no_tax`](../../Canteen/ITA/S127/LoggingIncome.lean#L126), [`Canteen.ITA.LoggingIncome.explain_sound`](../../Canteen/ITA/S127/LoggingIncome.lean#L129)
+
+### R600. The prescribed proportion of taxable capital employed in Canada: Regulation 8601
+
+**Status:** proven · **Citation:** ITR 8601 · **Uses:** R197, R278
+
+A corporation's taxable capital employed in Canada (181.2(1)) is its taxable capital times the taxable income earned in the provinces under Part IV of the Regulations (or that would be, if all its Canadian permanent establishments were in a province) over its taxable income, with nil taxable income deemed to be $1,000 and an airline corporation's numerator computed under its own reading. Proven: the denominator is never nil; nil taxable income is treated as $1,000; a corporation with a single Canadian establishment employs all its taxable capital in Canada; the proportion never exceeds the taxable capital when the numerator is at most the denominator; and a corporation with no Canadian establishment employs none.
+
+**Lean:** [`Canteen.ITA.PrescribedProportion.deemedIncome`](../../Canteen/ITA/S181/PrescribedProportion.lean#L27), [`Canteen.ITA.PrescribedProportion.Facts`](../../Canteen/ITA/S181/PrescribedProportion.lean#L30), [`Canteen.ITA.PrescribedProportion.Facts.c`](../../Canteen/ITA/S181/PrescribedProportion.lean#L41), [`Canteen.ITA.PrescribedProportion.Facts.canadianPlaces`](../../Canteen/ITA/S181/PrescribedProportion.lean#L44), [`Canteen.ITA.PrescribedProportion.Facts.b`](../../Canteen/ITA/S181/PrescribedProportion.lean#L48), [`Canteen.ITA.PrescribedProportion.Facts.proportion`](../../Canteen/ITA/S181/PrescribedProportion.lean#L54), [`Canteen.ITA.PrescribedProportion.Facts.basisPoints`](../../Canteen/ITA/S181/PrescribedProportion.lean#L57), [`Canteen.ITA.PrescribedProportion.withProportion`](../../Canteen/ITA/S181/PrescribedProportion.lean#L60), [`Canteen.ITA.PrescribedProportion.explain`](../../Canteen/ITA/S181/PrescribedProportion.lean#L64), [`Canteen.ITA.PrescribedProportion.c_pos`](../../Canteen/ITA/S181/PrescribedProportion.lean#L73), [`Canteen.ITA.PrescribedProportion.nil_income`](../../Canteen/ITA/S181/PrescribedProportion.lean#L80), [`Canteen.ITA.PrescribedProportion.single_establishment`](../../Canteen/ITA/S181/PrescribedProportion.lean#L83), [`Canteen.ITA.PrescribedProportion.proportion_le`](../../Canteen/ITA/S181/PrescribedProportion.lean#L93), [`Canteen.ITA.PrescribedProportion.no_canadian`](../../Canteen/ITA/S181/PrescribedProportion.lean#L99), [`Canteen.ITA.PrescribedProportion.explain_sound`](../../Canteen/ITA/S181/PrescribedProportion.lean#L108)
+
+### R601. Federal Crown corporations: section 27, 124(3) and Regulation 7100
+
+**Status:** proven · **Citation:** ITA 27, 124(3); ITR 7100 · **Uses:** R523, R407, R278
+
+Part I applies to a federal Crown corporation as if the income, property and debts of the businesses and Crown property it carries on or administers as agent of Her Majesty were its own. The federal Crown corporations prescribed by Regulation 7100 (CDIC, Canada Hibernia, Canada Lands, CMHC, Canada Post, the CBC, Cape Breton Development, Freshwater Fish, the Mint, VIA Rail, Project Deliver II and Build Canada Homes) and the corporations they control are not private corporations and cannot use 149(1)(d) to (d.4); Crown land transferred to one for disposition is not business property; and no 124(1) abatement is allowed on income an Act of Parliament exempts or to a prescribed agent of Her Majesty. Proven: a prescribed corporation and its subsidiary are never private; a prescribed corporation wholly owned by the Crown is not exempt under 149(1)(d); a prescribed agent gets no abatement; agency income is the corporation's own; and an unlisted Crown corporation is not prescribed.
+
+**Lean:** [`Canteen.ITA.CrownCorporations.Crown`](../../Canteen/ITA/S27/CrownCorporations.lean#L38), [`Canteen.ITA.CrownCorporations.Crown.prescribed`](../../Canteen/ITA/S27/CrownCorporations.lean#L46), [`Canteen.ITA.CrownCorporations.Corporation`](../../Canteen/ITA/S27/CrownCorporations.lean#L50), [`Canteen.ITA.CrownCorporations.Corporation.prescribed`](../../Canteen/ITA/S27/CrownCorporations.lean#L62), [`Canteen.ITA.CrownCorporations.Corporation.caught`](../../Canteen/ITA/S27/CrownCorporations.lean#L64), [`Canteen.ITA.CrownCorporations.Corporation.income`](../../Canteen/ITA/S27/CrownCorporations.lean#L67), [`Canteen.ITA.CrownCorporations.Corporation.isPrivate`](../../Canteen/ITA/S27/CrownCorporations.lean#L71), [`Canteen.ITA.CrownCorporations.Corporation.exemptUnder`](../../Canteen/ITA/S27/CrownCorporations.lean#L74), [`Canteen.ITA.CrownCorporations.Corporation.landOnAccountOfCapital`](../../Canteen/ITA/S27/CrownCorporations.lean#L80), [`Canteen.ITA.CrownCorporations.Corporation.abatement`](../../Canteen/ITA/S27/CrownCorporations.lean#L84), [`Canteen.ITA.CrownCorporations.explain`](../../Canteen/ITA/S27/CrownCorporations.lean#L90), [`Canteen.ITA.CrownCorporations.prescribed_not_private`](../../Canteen/ITA/S27/CrownCorporations.lean#L100), [`Canteen.ITA.CrownCorporations.subsidiary_not_private`](../../Canteen/ITA/S27/CrownCorporations.lean#L105), [`Canteen.ITA.CrownCorporations.no_d`](../../Canteen/ITA/S27/CrownCorporations.lean#L110), [`Canteen.ITA.CrownCorporations.agent_no_abatement`](../../Canteen/ITA/S27/CrownCorporations.lean#L115), [`Canteen.ITA.CrownCorporations.agency_income`](../../Canteen/ITA/S27/CrownCorporations.lean#L120), [`Canteen.ITA.CrownCorporations.other_not_prescribed`](../../Canteen/ITA/S27/CrownCorporations.lean#L124), [`Canteen.ITA.CrownCorporations.explain_sound`](../../Canteen/ITA/S27/CrownCorporations.lean#L127)
 
 ### R70. A corporation's year, to taxable income and tax
 

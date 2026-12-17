@@ -6,7 +6,7 @@ files and module headers, with ranges expanded, and compared them against the Ac
 read. A second pass read every module header's list of what it leaves out, because a subsection can be cited while some
 of its paragraphs are not encoded. A third pass looked for sections with no subsections that no module header sets out,
 since a passing mention ("section 68 does not apply") had hidden them from the first. The gaps the three passes found
-are encoded in R449 to R482, a fourth, a fifth and a sixth pass (below) added R483 to R541 and R543 to R596, and the stale "not encoded" notes
+are encoded in R449 to R482, a fourth, a fifth and a sixth pass (below) added R483 to R541 and R543 to R601, and the stale "not encoded" notes
 were corrected. What follows is what the passes left out, and why.
 
 ## Obsolete or transitional
@@ -455,6 +455,22 @@ Part I surtax shelters the tax), who signs for a corporation (section 236), and 
 are parties to its offences (section 242) are in `CorporateReturns` (R585).
 An insurer's purchase of its own shares on a mutualization gives its shareholders proceeds of disposition rather than
 a section 84 dividend or a section 15 benefit (section 139, `Mutualization`, R586).
+Pension plan funding corporations, pension investment corporations holding real property, resource properties or
+pension-permitted investments and owned only by pension plans, their trusts and the persons prescribed by Regulation
+4802(1) (the CPP and PSP investment boards, provincial pension bodies, workers' compensation boards, provinces), and
+prescribed small business investment corporations are exempt (149(1)(o.1) to (o.3), `PensionCorporations`, R598).
+The income from logging operations in a province on which the 127(1) logging tax credit is measured (log and timber
+sales, exported logs at the province's value less costs, and the processing income left after a Schedule II allowance
+of 8% held between 35% and 65%, split among provinces by quantity), and the British Columbia and Quebec logging taxes
+it credits, are in `LoggingIncome` (Regulation 700, R599).
+The prescribed proportion that turns taxable capital into taxable capital employed in Canada for the business limit
+and expenditure limit grinds (taxable capital times the taxable income allocated to Canadian permanent establishments
+over taxable income, deemed $1,000 when nil) is computed from the Regulation 402 allocation in `PrescribedProportion`
+(Regulation 8601, R600); Regulation 8602 serves the Part I.3 surtax credit of 125.3, which is spent.
+Federal Crown corporations are taxed on their agency income as their own (27(1)); the twelve prescribed by Regulation
+7100 and their subsidiaries are never private corporations and lose 149(1)(d) to (d.4) (27(2)), their Crown land sales
+are on capital account (27(3)), and prescribed agents and statutorily exempt income get no provincial abatement
+(124(3)) (`CrownCorporations`, R601).
 Payments a foreign affiliate makes within a foreign consolidated group or for a transferred loss count as foreign
 accrual tax on its FAPI, reduced for losses that are not foreign accrual losses and recovered once the group's losses
 are absorbed within five years (5907(1.3) to (1.7), `ConsolidatedFat`, R587).
@@ -485,6 +501,9 @@ affiliate's year) are in `SurplusGeneralRules` (5907(1.01), (1.02), (3) to (6), 
 The exceptions that switch off the designated-person exclusions in 5907(2)(f)(ii), (j)(iii) and (5.1) for a transfer to
 a sister affiliate that leaves the group within 90 days (by a share sale) or 180 days (after a foreign merger) are in
 `DesignatedPersonExceptions` (5907(2.01), (2.011), R596).
+The surplus side of the 95(2)(k.1) fresh start (excess reserves and the income part of deemed-disposition gains added
+to the preceding year's earnings, deemed reserves and value shortfalls added to its loss, and the reacquisition at fair
+market value) is in `FreshStartEarnings` (5907(2.9), R597), so every subsection of 5907 in force now has a module ((2.5), (2.8), (7.1) and (12) are repealed).
 The other Regulations no module cites are withholding and information-return rules,
 elections' forms, registered plans, pensions, spent resource allowances (1201 to 1212) and prescribed lists.
 

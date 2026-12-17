@@ -610,8 +610,13 @@ flowchart BT
   v601["Groups and transparent affiliates"]:::prov
   v602["General surplus rules"]:::prov
   v603["Designated-person exceptions"]:::prov
-  v604["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v605["50(2) bad personal-use debts"]:::prov
+  v604["Fresh-start earnings"]:::prov
+  v605["Pension corporations"]:::prov
+  v606["Logging income"]:::prov
+  v607["Prescribed proportion"]:::prov
+  v608["Federal Crown corporations"]:::prov
+  v609["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v610["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -848,13 +853,22 @@ flowchart BT
   v491 --> v602
   v581 --> v603
   v587 --> v603
-  v19 --> v604
-  v20 --> v604
-  v32 --> v604
-  v80 --> v604
-  v71 --> v604
-  v81 --> v604
-  v73 --> v604
-  v35 --> v604
+  v495 --> v604
+  v581 --> v604
+  v414 --> v605
+  v318 --> v606
+  v285 --> v607
+  v204 --> v607
+  v531 --> v608
+  v414 --> v608
+  v285 --> v608
+  v19 --> v609
+  v20 --> v609
+  v32 --> v609
+  v80 --> v609
+  v71 --> v609
+  v81 --> v609
+  v73 --> v609
+  v35 --> v609
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
