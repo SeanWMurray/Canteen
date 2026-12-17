@@ -6,7 +6,7 @@ files and module headers, with ranges expanded, and compared them against the Ac
 read. A second pass read every module header's list of what it leaves out, because a subsection can be cited while some
 of its paragraphs are not encoded. A third pass looked for sections with no subsections that no module header sets out,
 since a passing mention ("section 68 does not apply") had hidden them from the first. The gaps the three passes found
-are encoded in R449 to R482, a fourth and a fifth pass (below) added R483 to R541, and the stale "not encoded" notes
+are encoded in R449 to R482, a fourth, a fifth and a sixth pass (below) added R483 to R541 and R543 to R571, and the stale "not encoded" notes
 were corrected. What follows is what the passes left out, and why.
 
 ## Obsolete or transitional
@@ -309,3 +309,119 @@ The rest of what it listed is employee and personal plans (12(1)(n) to (n.3), 18
 (s), (w) to (y), (oo), (pp), (rr), 56(1)), cross-references to modules that encode the rule under its own section
 (12(1)(k), (l), (z.3) to (z.6), 18(1)(f), (w), (y), 20(1)(u), (yy), 53), and the transitional rules in the table
 above.
+
+## Sixth pass: provisions cited nowhere
+
+A sixth pass searched every module, statute file and review note for each subsection, each section without
+subsections and each regulation section, and read the ones cited nowhere. The earlier passes had counted a section as
+covered when any of it was cited, or had filed it under charities, administration or another Part. It found:
+
+- 110.1(2), (4), (5), (7) and (10) to (18): the receipt and certificates a corporation's gift needs, a corporate
+  partner's share of a partnership's gifts, the Minister of the Environment's value for an ecological gift, a gift
+  counted after the corporation ceased to exist, options granted to a donee, property a donee returns, and cash gifts
+  made early in 2025 (`CorporateGiftRules`, R543).
+- 128(1): a bankrupt corporation, whose trustee acts as its agent, whose year ends on the bankruptcy, which is not
+  associated while bankrupt, and whose losses an absolute discharge wipes out (`CorporateBankruptcy`, R544).
+- 88(4): an amalgamation is not an acquisition of control for the bump, except a triangular one bringing in an outside
+  corporation (`AmalgamationControl`, R545).
+- 159(1) to (3.1): a liquidator's or other legal representative's liability and the clearance certificate before
+  distributing (`LegalRepresentatives`, R546).
+- 186.1, 186.2 and Regulations 6703, 6704: the corporations that pay no Part IV tax, and venture capital corporations'
+  exempt dividends (`PartIVExemptions`, R547).
+- Regulations 1219 and 8200.1: Canadian renewable and conservation expense, which is Canadian exploration expense
+  (`RenewableConservation`, R548).
+- 38.1, 54.2, 66.6, 125.21, 128.3, 187.4 and 250.1: shares received for a business as capital property, replaced shares
+  of former residents, resource property bought from a tax-exempt person, Part IV.1 partnerships, flow-through
+  exemption thresholds on rollovers, the bank affiliate deduction and non-residents' years (`ResidualCorporateRules`,
+  R549).
+
+A paragraph-level reading of the core corporate subsections (53(1), 53(2), 80(2), 84(1), 85(1), 86(1), 87(2), 88(1), 88(1.1), 89(1),
+111(4), 112(1), 113(1), 125(7), 129(4), 186(1), 256(1)) then found paragraphs no module cites:
+
+- 80(2)(a), (k), (l) and (n) to (p): when a debt is settled (not by bequest), foreign currency debts at the issue-time
+  rate, a guarantor's payment as a new commercial obligation, and partnership, joint and estate debts
+  (`SettlementRules`, R550).
+- 87(2)(e.41), (e.42), (g.3), (xx) and 88(1)(g) to (j): eligible derivatives, the 10.1(7) transition, suspended losses
+  and Part VI.2 across an amalgamation, and an insurer's, mark-to-market shares' and derivatives' treatment on an 88(1)
+  winding-up (`ContinuityDeemings`, R551).
+- 53(1)(c), (d.3), (n) and 53(2)(a), (b), (f.1): a share's adjusted cost base, including the allocation of a
+  contribution of capital, which no module computed (`ShareCostBase`, R552).
+
+A reading of every defined term in the corporate definition subsections (53, 55(1), 84.1(2), 87(1.4), 88(3.1), 89(1),
+95(1), 112(6), 125(7), 129(4), 186(3), 251.1(3), 251.2(1), 256(1.1)) for terms no module uses found "specified farming
+or fishing income" and the tests of "specified corporate income" (a)(i), which `SmallBusinessDeduction` took as a given
+total (`SpecifiedCorporateIncome`, R553).
+It also found "foreign investment income" (129(4)), whose absence had left `RefundableTax` assuming no foreign tax
+credits (`RefundablePortion`, R554).
+And it found the 18.2(1) terms "specified pre-regime loss", "excluded lease" and "special purpose loss corporation", with
+the (h) and (i) add-backs for loss carryforwards in adjusted taxable income (`EifelLossesAndLeases`, R555).
+And the 95(1) terms "non-qualifying country", "non-qualifying business", "income from a non-qualifying business" and
+"specified person or partnership", which `AffiliateIncomeCharacter` names but no module defined (`NonQualifyingBusiness`,
+R556). The other unused 95(1) terms ("antecedent corporation", "specified predecessor corporation", "specified
+purchaser", "specified fixed interest") feed provisions whose facts are given where they are used. 95(1.1), which deems
+the British Virgin Islands to have had an exchange agreement in force early in 2014, is in the same module.
+
+A check of every subsection, paragraph and 248(1) definition against the modules' citations, with cited ranges expanded,
+found four more:
+
+- 248(1) "amount" and "stock dividend", 52(3) and 51.1: the amount of a stock dividend (the paid-up capital increase,
+  or the greater of that and value where 112(2.1), 187.2, 258(3) and the like apply), the shareholder's cost of the
+  shares received (for a corporation, net of the 112(1) deduction outside safe income, plus the 55(2) amounts), and a
+  convertible obligation exchanged at its adjusted cost base (`StockDividendCost`, R557).
+- 87(2)'s continuation paragraphs: forty-one paragraphs deeming the new corporation to continue its predecessors for
+  named provisions, with (x) (stop-loss holding periods and dividends), (o) (options), (d.1) (depreciable property),
+  (kk) (control dates) and the carried-over accounts of (bb), (cc), (nn) and (pp), and 87(9)(a.1) to (a.5) for a
+  triangular amalgamation (`ContinuationPurposes`, R558).
+- 18(1)(n), (o.1) to (o.3), (s), (t), 20(1)(r), (s), (u), (nn), (oo), (pp), (yy) and 12(1)(n.1) to (n.3), (z.3):
+  political contributions, employer salary deferral, retirement compensation and health trust arrangements, lending
+  asset write-downs, tax and interest under this and other Acts, and the reversal of a hybrid mismatch denial
+  (`EmployerArrangements`, R559).
+- 40(2)(e.2), (e.3) and 53(1)(f.11), (f.12): a commercial obligation settled partly with new obligations of the same
+  debtor, whose loss is scaled down and the reduction carried into the new obligations' cost, and a related-party debt
+  loss that 40(2)(e.1) nils and no other paragraph restores (`ObligationExchange`, R560).
+
+The same check of the Regulations found that 5903 and 5903.1, which compute a controlled foreign affiliate's foreign
+accrual property losses and capital losses and carry them 20 years forward and 3 back as F and F.1, were taken as given
+(`AccrualLossCarryover`, R561), and that Schedule II itself, which says which class a property is in, was read only as
+a given class. Its classes for common business property are now encoded: buildings (1, 3, 6), parking areas (17), other
+tangible property (8), vehicles (10, 10.1, 16, 54, 55, 56), computers and data networks (10, 45, 46, 50, 52), Class 12
+software and small tools, leaseholds (13), limited-period rights (14), patents (44), goodwill (14.1), and the
+manufacturing and processing classes 29, 39, 43 and 53 (`CommonClasses`, R562). Of the 1100(1) allowances, two more were missing: the 6% additional allowance for each new
+purpose-built residential rental (1100(1)(a.4), 1101(1ac.1), 1104(2)) and the 25-50-25 write-off of Class 29 (1100(1)(ta))
+(`AdditionalAllowances`, R563); the rest are spent or for resource, railway, liquefaction or other specialized classes. Of the SR&ED Regulations, the list of prescribed expenditures that 127(9) excludes from qualified expenditures
+(2902), the directly-attributable tests (2900(2), (3)), the property that is not shared-use equipment (2900(11)) and the
+special-purpose building that 37(8)(e) admits (2903) had been taken as a given total (`ResearchExclusions`, R564). The clean energy classes 43.1 and 43.2, on which the clean technology and other investment
+tax credits rest, now decide which generating, storage, charging, heat pump and biofuel equipment qualifies
+(`CleanEnergyClasses`, R565). Vessels, aircraft, earth-moving equipment, telecom cable, electrical generation and transmission
+equipment and pipelines are assigned to Classes 7, 9, 22, 38, 42, 17, 47, 48, 49, 51, 1 and 2 (`InfrastructureClasses`,
+R566).
+
+The Income Tax Application Rules had not been read at all. Their rules for capital property owned before 1972 still
+govern long-held shares of family corporations: the median cost of 26(3), the 26(7) election, the non-arm's length
+successor of 26(5) (an amalgamation or a section 85 transfer counting as one), and the continuity of 26(21) to (27)
+through amalgamations and 51, 85.1 and 86 exchanges, and the exclusion of pre-1972 gains on depreciable property
+by 20(1) (`ValuationDay`, R567). Nor had the Income Tax Conventions Interpretation Act: its rules that undefined treaty terms take
+their current Income Tax Act meaning, that permanent establishment profits follow domestic inclusion and deduction rules,
+that GAAR reaches treaty benefits, and that gains on taxable Canadian property arise in Canada are now encoded
+(`TreatyInterpretation`, R568).
+The production services credit of 125.5 took "accredited production" as given; Regulation 9300's spending floors ($1
+million, or $100,000 or $200,000 an episode, within 24 or 36 months of principal filming) and its excluded genres are
+now encoded (`AccreditedProduction`, R569). Part LXXX (8000 to 8006), the prescribed reserve for a bank's exposures to
+designated countries under the 1992 OSFI guidelines and the Mexican collateralized bonds that matured in 2019, is left as
+the given prescribed reserve amount of 20(1)(l)(ii)(C). The deemed trust for unremitted source deductions ranked ahead
+of every security interest; Regulation 2201 now carves out the registered mortgage on land or buildings that 227(4.2)
+puts first, reduced by the lender's other security and post-default collections (`PrescribedSecurityInterest`, R570). For a financial institution's specified debt obligations, Regulation 9103 strips a
+conversion right worth 5% or more out of the cost to be accrued, redetermines the accrual after an amendment, and keeps
+interest from before the institution rules applied from being counted twice (`ConvertibleObligations`, R571).
+The other Regulations no module cites are withholding and information-return rules,
+elections' forms, registered plans, pensions, spent resource allowances (1201 to 1212) and prescribed lists.
+
+Every other subsection no module cites is repealed or spent (18(3.4) to (3.7) for construction before 1982, 83(6), (7),
+84.2, 88(1.4), 134.1, 134.2, 137.2, 181.1(1) at a nil rate after 2005), personal (111(2), 126(2.2), (3), 128.1(5) to
+(9), 249(4.1)), or administrative (the return and "provisions applicable" sections of each Part).
+
+The rest it found is spent (66(12) before 1974, 80.2 before 2008, 142.5(8), (9) and 142.6 for 1994, 212(15) before 1975,
+Regulations 4603 and 4604 for property acquired before 1995), personal, registered-plan or charity rules, definitional
+or "for greater certainty" text (112(6), 142.5(4), 190(1.1), (2)), the administrative provisions that apply Divisions I
+and J to each Part, and the prescribed lists and election forms of Regulations 2101 to 2107, 4606 to 4608, 6700 to 6702,
+7100, 7900 and 8603, each read as a given where the Act uses it.

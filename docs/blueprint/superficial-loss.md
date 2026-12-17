@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 606 statements:** 587 proven, 16 encoded, 3 not formalized.
+**Status of the 611 statements:** 592 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -606,16 +606,21 @@ graph TD
   n593["R564 · What SR&ED expenditures do not qualify: Regulations 2900(2), (3), (11), 2902, 2903; ITA 37(8)(e)"]:::proven
   n594["R565 · Clean energy generation and conservation equipment: Regulations Schedule II, Classes 43.1 and 43.2"]:::proven
   n595["R566 · Vessels, aircraft, earth-moving equipment, cables, electrical and pipeline property: Regulations Schedule II"]:::proven
-  n596["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n597["R87 · The student loan interest credit"]:::proven
-  n598["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n599["R35 · An individual's year, to taxable income and tax"]:::proven
-  n600["R48 · The minimum tax"]:::proven
-  n601["R11 · The principal residence exemption"]:::proven
-  n602["R2 · Cost of the substituted property"]:::proven
-  n603["N1 · Inputs decided by other provisions"]:::notFormalized
-  n604["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n605["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n596["R567 · Capital property owned before 1972: Income Tax Application Rules 20(1), 24 and 26"]:::proven
+  n597["R568 · Reading Canada's tax treaties: Income Tax Conventions Interpretation Act 3, 4, 4.1 to 4.3, 5, 6.2, 6.3"]:::proven
+  n598["R569 · Accredited productions for the film or video production services credit: Regulation 9300"]:::proven
+  n599["R570 · Mortgages that rank ahead of the deemed trust for source deductions: 227(4.2), (4.3) and Regulation 2201"]:::proven
+  n600["R571 · Convertible and amended specified debt obligations: Regulation 9103"]:::proven
+  n601["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n602["R87 · The student loan interest credit"]:::proven
+  n603["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n604["R35 · An individual's year, to taxable income and tax"]:::proven
+  n605["R48 · The minimum tax"]:::proven
+  n606["R11 · The principal residence exemption"]:::proven
+  n607["R2 · Cost of the substituted property"]:::proven
+  n608["N1 · Inputs decided by other provisions"]:::notFormalized
+  n609["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n610["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1703,59 +1708,67 @@ graph TD
   n125 --> n594
   n229 --> n594
   n125 --> n595
-  n44 --> n596
-  n45 --> n596
-  n57 --> n596
-  n60 --> n596
-  n77 --> n596
-  n78 --> n596
-  n80 --> n596
-  n101 --> n596
-  n102 --> n596
-  n103 --> n596
-  n44 --> n599
-  n45 --> n599
-  n53 --> n599
-  n55 --> n599
-  n56 --> n599
-  n58 --> n599
-  n73 --> n599
-  n74 --> n599
-  n75 --> n599
-  n76 --> n599
-  n81 --> n599
-  n82 --> n599
-  n83 --> n599
-  n84 --> n599
-  n85 --> n599
-  n87 --> n599
-  n88 --> n599
-  n89 --> n599
-  n90 --> n599
-  n91 --> n599
-  n92 --> n599
-  n93 --> n599
-  n94 --> n599
-  n97 --> n599
-  n100 --> n599
-  n597 --> n599
-  n598 --> n599
-  n599 --> n600
+  n61 --> n596
+  n213 --> n596
+  n206 --> n597
+  n528 --> n597
+  n228 --> n598
+  n407 --> n598
+  n392 --> n599
+  n271 --> n600
   n44 --> n601
-  n50 --> n601
-  n11 --> n602
-  n1 --> n603
-  n5 --> n603
-  n6 --> n603
-  n8 --> n603
-  n37 --> n603
-  n602 --> n603
-  n38 --> n603
-  n30 --> n604
-  n32 --> n605
-  n34 --> n605
-  n39 --> n605
-  n42 --> n605
+  n45 --> n601
+  n57 --> n601
+  n60 --> n601
+  n77 --> n601
+  n78 --> n601
+  n80 --> n601
+  n101 --> n601
+  n102 --> n601
+  n103 --> n601
+  n44 --> n604
+  n45 --> n604
+  n53 --> n604
+  n55 --> n604
+  n56 --> n604
+  n58 --> n604
+  n73 --> n604
+  n74 --> n604
+  n75 --> n604
+  n76 --> n604
+  n81 --> n604
+  n82 --> n604
+  n83 --> n604
+  n84 --> n604
+  n85 --> n604
+  n87 --> n604
+  n88 --> n604
+  n89 --> n604
+  n90 --> n604
+  n91 --> n604
+  n92 --> n604
+  n93 --> n604
+  n94 --> n604
+  n97 --> n604
+  n100 --> n604
+  n602 --> n604
+  n603 --> n604
+  n604 --> n605
+  n44 --> n606
+  n50 --> n606
+  n11 --> n607
+  n1 --> n608
+  n5 --> n608
+  n6 --> n608
+  n8 --> n608
+  n37 --> n608
+  n607 --> n608
+  n38 --> n608
+  n30 --> n609
+  n32 --> n610
+  n34 --> n610
+  n39 --> n610
+  n42 --> n610
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2368,16 +2381,21 @@ graph TD
   n593["R564"]:::proven
   n594["R565"]:::proven
   n595["R566"]:::proven
-  n596["R70"]:::proven
-  n597["R87"]:::proven
-  n598["R94"]:::proven
-  n599["R35"]:::proven
-  n600["R48"]:::proven
-  n601["R11"]:::proven
-  n602["R2"]:::proven
-  n603["N1"]:::notFormalized
-  n604["N2"]:::notFormalized
-  n605["N4"]:::notFormalized
+  n596["R567"]:::proven
+  n597["R568"]:::proven
+  n598["R569"]:::proven
+  n599["R570"]:::proven
+  n600["R571"]:::proven
+  n601["R70"]:::proven
+  n602["R87"]:::proven
+  n603["R94"]:::proven
+  n604["R35"]:::proven
+  n605["R48"]:::proven
+  n606["R11"]:::proven
+  n607["R2"]:::proven
+  n608["N1"]:::notFormalized
+  n609["N2"]:::notFormalized
+  n610["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3553,68 +3571,76 @@ graph TD
   n125 -.-> n594
   n229 -.-> n594
   n125 --> n595
-  n44 --> n596
-  n57 --> n596
-  n45 --> n596
-  n101 --> n596
-  n102 --> n596
-  n103 --> n596
-  n78 --> n596
-  n77 --> n596
-  n80 --> n596
-  n60 -.-> n596
-  n93 --> n599
-  n55 --> n599
-  n94 --> n599
-  n81 --> n599
-  n91 --> n599
-  n84 --> n599
-  n58 --> n599
-  n87 --> n599
-  n97 --> n599
-  n598 --> n599
-  n44 --> n599
-  n73 --> n599
-  n56 --> n599
-  n100 --> n599
-  n92 --> n599
-  n85 --> n599
-  n53 --> n599
-  n45 --> n599
-  n89 --> n599
-  n90 --> n599
-  n597 --> n599
-  n82 --> n599
-  n74 --> n599
-  n83 --> n599
-  n76 --> n599
-  n75 --> n599
-  n88 -.-> n599
-  n55 --> n600
-  n599 --> n600
-  n81 --> n600
-  n91 --> n600
-  n84 --> n600
-  n58 --> n600
-  n87 --> n600
-  n73 --> n600
-  n45 --> n600
-  n100 --> n600
-  n44 -.-> n601
-  n50 -.-> n601
-  n11 -.-> n602
-  n1 -.-> n603
-  n5 -.-> n603
-  n6 -.-> n603
-  n8 -.-> n603
-  n37 -.-> n603
-  n602 -.-> n603
-  n38 -.-> n603
-  n30 -.-> n604
-  n32 -.-> n605
-  n34 -.-> n605
-  n39 -.-> n605
-  n42 -.-> n605
+  n61 -.-> n596
+  n213 -.-> n596
+  n206 -.-> n597
+  n528 -.-> n597
+  n407 --> n598
+  n228 --> n598
+  n392 --> n599
+  n271 --> n600
+  n44 --> n601
+  n57 --> n601
+  n45 --> n601
+  n101 --> n601
+  n102 --> n601
+  n103 --> n601
+  n78 --> n601
+  n77 --> n601
+  n80 --> n601
+  n60 -.-> n601
+  n93 --> n604
+  n55 --> n604
+  n94 --> n604
+  n81 --> n604
+  n91 --> n604
+  n84 --> n604
+  n58 --> n604
+  n87 --> n604
+  n97 --> n604
+  n603 --> n604
+  n44 --> n604
+  n73 --> n604
+  n56 --> n604
+  n100 --> n604
+  n92 --> n604
+  n85 --> n604
+  n53 --> n604
+  n45 --> n604
+  n89 --> n604
+  n90 --> n604
+  n602 --> n604
+  n82 --> n604
+  n74 --> n604
+  n83 --> n604
+  n76 --> n604
+  n75 --> n604
+  n88 -.-> n604
+  n55 --> n605
+  n604 --> n605
+  n81 --> n605
+  n91 --> n605
+  n84 --> n605
+  n58 --> n605
+  n87 --> n605
+  n73 --> n605
+  n45 --> n605
+  n100 --> n605
+  n44 -.-> n606
+  n50 -.-> n606
+  n11 -.-> n607
+  n1 -.-> n608
+  n5 -.-> n608
+  n6 -.-> n608
+  n8 -.-> n608
+  n37 -.-> n608
+  n607 -.-> n608
+  n38 -.-> n608
+  n30 -.-> n609
+  n32 -.-> n610
+  n34 -.-> n610
+  n39 -.-> n610
+  n42 -.-> n610
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -8401,6 +8427,46 @@ Equipment that is not reconditioned, is in Canada (or its exclusive economic zon
 A vessel is in Class 7, an aircraft in Class 9, earth-moving equipment in Class 22 (before 1988) or 38, fibre-optic cable in Class 42 and other telecom cable in Class 42 if new after February 22, 2005 (else Class 3); a generator in Class 8 if small, portable or auxiliary, else Class 17 if new after February 27, 2000, a combustion turbine in Class 48 if new after February 22, 2005; electrical transmission equipment in Class 47, oil and gas transmission pipelines in Class 49 and their compressors in Class 7 from February 23, 2005, carbon dioxide pipelines in Class 49 and compressors in Class 7 from February 26, 2008, gas distribution pipelines in Class 51 from March 19, 2007, and otherwise utility plant in Class 1 (Class 2 before 1988). Proven: earth-moving equipment after 1987 is in Class 38; fibre is always in Class 42; small generators are always in Class 8; and transmission equipment is only ever in Class 47, 1 or 2.
 
 **Lean:** [`Canteen.ITA.InfrastructureClasses.Kind`](../../Canteen/ITA/S13/InfrastructureClasses.lean#L49), [`Canteen.ITA.InfrastructureClasses.Property`](../../Canteen/ITA/S13/InfrastructureClasses.lean#L76), [`Canteen.ITA.InfrastructureClasses.utility`](../../Canteen/ITA/S13/InfrastructureClasses.lean#L89), [`Canteen.ITA.InfrastructureClasses.classOf`](../../Canteen/ITA/S13/InfrastructureClasses.lean#L92), [`Canteen.ITA.InfrastructureClasses.rate`](../../Canteen/ITA/S13/InfrastructureClasses.lean#L115), [`Canteen.ITA.InfrastructureClasses.explain`](../../Canteen/ITA/S13/InfrastructureClasses.lean#L117), [`Canteen.ITA.InfrastructureClasses.earthMover_38`](../../Canteen/ITA/S13/InfrastructureClasses.lean#L129), [`Canteen.ITA.InfrastructureClasses.fibre_42`](../../Canteen/ITA/S13/InfrastructureClasses.lean#L136), [`Canteen.ITA.InfrastructureClasses.small_generator`](../../Canteen/ITA/S13/InfrastructureClasses.lean#L139), [`Canteen.ITA.InfrastructureClasses.transmission_classes`](../../Canteen/ITA/S13/InfrastructureClasses.lean#L144), [`Canteen.ITA.InfrastructureClasses.explain_sound`](../../Canteen/ITA/S13/InfrastructureClasses.lean#L152)
+
+### R567. Capital property owned before 1972: Income Tax Application Rules 20(1), 24 and 26
+
+**Status:** proven · **Citation:** ITAR 20(1)(a), (b); 24; 26(3)-(5.2), (7), (11), (13), (21), (24)-(28) · **Uses:** R27, R184
+
+The cost of capital property owned since 1971 is the median of its actual cost, its value on valuation day (December 22, 1971 for public securities, at least the prescribed price, and December 31 otherwise) and its adjusted proceeds, so that proceeds between the first two give neither gain nor loss; an individual may elect valuation day value instead. A non-arm's length successor, including on an amalgamation or a section 85 transfer, keeps the original owner's position plus the net gains realized in between; and amalgamations, 51, 51.1, 85.1 and 86 exchanges for new shares alone keep the pre-1972 status. A depreciable property owned since 1971 leaves the gain accrued before 1972 out of its proceeds. Proven: the median lies between actual cost and valuation day value and equals any repeated amount; adjusted proceeds within that zone are the cost, giving no gain or loss; an elected cost is the valuation day value; and the depreciable property rule never increases proceeds.
+
+**Lean:** [`Canteen.ITA.ValuationDay.valuationDay`](../../Canteen/ITA/ITAR26/ValuationDay.lean#L53), [`Canteen.ITA.ValuationDay.median`](../../Canteen/ITA/ITAR26/ValuationDay.lean#L56), [`Canteen.ITA.ValuationDay.Holding`](../../Canteen/ITA/ITAR26/ValuationDay.lean#L59), [`Canteen.ITA.ValuationDay.Holding.actualCost`](../../Canteen/ITA/ITAR26/ValuationDay.lean#L74), [`Canteen.ITA.ValuationDay.Holding.vDay`](../../Canteen/ITA/ITAR26/ValuationDay.lean#L77), [`Canteen.ITA.ValuationDay.Holding.adjustedProceeds`](../../Canteen/ITA/ITAR26/ValuationDay.lean#L82), [`Canteen.ITA.ValuationDay.Holding.deemedCost`](../../Canteen/ITA/ITAR26/ValuationDay.lean#L85), [`Canteen.ITA.ValuationDay.Holding.acb`](../../Canteen/ITA/ITAR26/ValuationDay.lean#L90), [`Canteen.ITA.ValuationDay.Holding.gain`](../../Canteen/ITA/ITAR26/ValuationDay.lean#L94), [`Canteen.ITA.ValuationDay.Successor`](../../Canteen/ITA/ITAR26/ValuationDay.lean#L104), [`Canteen.ITA.ValuationDay.Successor.deemedCost`](../../Canteen/ITA/ITAR26/ValuationDay.lean#L113), [`Canteen.ITA.ValuationDay.nonArmsLength`](../../Canteen/ITA/ITAR26/ValuationDay.lean#L118), [`Canteen.ITA.ValuationDay.Exchange`](../../Canteen/ITA/ITAR26/ValuationDay.lean#L125), [`Canteen.ITA.ValuationDay.continues`](../../Canteen/ITA/ITAR26/ValuationDay.lean#L138), [`Canteen.ITA.ValuationDay.explain`](../../Canteen/ITA/ITAR26/ValuationDay.lean#L147), [`Canteen.ITA.ValuationDay.median_between`](../../Canteen/ITA/ITAR26/ValuationDay.lean#L154), [`Canteen.ITA.ValuationDay.median_same`](../../Canteen/ITA/ITAR26/ValuationDay.lean#L158), [`Canteen.ITA.ValuationDay.tax_free_zone`](../../Canteen/ITA/ITAR26/ValuationDay.lean#L162), [`Canteen.ITA.ValuationDay.no_gain_in_zone`](../../Canteen/ITA/ITAR26/ValuationDay.lean#L166), [`Canteen.ITA.ValuationDay.elected_vday`](../../Canteen/ITA/ITAR26/ValuationDay.lean#L172), [`Canteen.ITA.ValuationDay.depreciableProceeds`](../../Canteen/ITA/ITAR26/ValuationDay.lean#L98), [`Canteen.ITA.ValuationDay.depreciable_le`](../../Canteen/ITA/ITAR26/ValuationDay.lean#L178), [`Canteen.ITA.ValuationDay.explain_sound`](../../Canteen/ITA/ITAR26/ValuationDay.lean#L183)
+
+### R568. Reading Canada's tax treaties: Income Tax Conventions Interpretation Act 3, 4, 4.1 to 4.3, 5, 6.2, 6.3
+
+**Status:** proven · **Citation:** ITCIA 3; 4; 4.1; 4.2; 4.3; 5; 6.2; 6.3 · **Uses:** R177, R498
+
+A treaty term not fully defined, or defined by reference to Canadian law, takes its current Income Tax Act meaning unless the context requires otherwise. A permanent establishment's profits include what a Canadian resident would include (unless the treaty expressly excludes it) and exclude what such a resident could not deduct (unless the competent authorities agree). GAAR applies to treaty benefits; prescribed stock exchanges are designated ones; a 94(3) trust is resident in Canada and a partnership with a Canadian member is not resident in the other state; resource rights and production royalties are immovable property in Canada; and gains on taxable Canadian property arise in Canada unless the treaty expressly says otherwise. Proven: an undefined term takes the current meaning; a non-deductible expense never reduces profits without an agreement; a 94(3) trust is never resident in the other state; and resource royalties are immovable property.
+
+**Lean:** [`Canteen.ITA.TreatyInterpretation.Source`](../../Canteen/ITA/ITCIA/TreatyInterpretation.lean#L33), [`Canteen.ITA.TreatyInterpretation.meaning`](../../Canteen/ITA/ITCIA/TreatyInterpretation.lean#L40), [`Canteen.ITA.TreatyInterpretation.Item`](../../Canteen/ITA/ITCIA/TreatyInterpretation.lean#L45), [`Canteen.ITA.TreatyInterpretation.Item.counts`](../../Canteen/ITA/ITCIA/TreatyInterpretation.lean#L56), [`Canteen.ITA.TreatyInterpretation.profits`](../../Canteen/ITA/ITCIA/TreatyInterpretation.lean#L59), [`Canteen.ITA.TreatyInterpretation.gaarApplies`](../../Canteen/ITA/ITCIA/TreatyInterpretation.lean#L64), [`Canteen.ITA.TreatyInterpretation.immovable`](../../Canteen/ITA/ITCIA/TreatyInterpretation.lean#L67), [`Canteen.ITA.TreatyInterpretation.residentOfOtherState`](../../Canteen/ITA/ITCIA/TreatyInterpretation.lean#L72), [`Canteen.ITA.TreatyInterpretation.arisesInCanada`](../../Canteen/ITA/ITCIA/TreatyInterpretation.lean#L77), [`Canteen.ITA.TreatyInterpretation.explain`](../../Canteen/ITA/ITCIA/TreatyInterpretation.lean#L82), [`Canteen.ITA.TreatyInterpretation.undefined_current`](../../Canteen/ITA/ITCIA/TreatyInterpretation.lean#L88), [`Canteen.ITA.TreatyInterpretation.nondeductible_ignored`](../../Canteen/ITA/ITCIA/TreatyInterpretation.lean#L91), [`Canteen.ITA.TreatyInterpretation.deemed_trust`](../../Canteen/ITA/ITCIA/TreatyInterpretation.lean#L96), [`Canteen.ITA.TreatyInterpretation.royalty_immovable`](../../Canteen/ITA/ITCIA/TreatyInterpretation.lean#L99), [`Canteen.ITA.TreatyInterpretation.explain_sound`](../../Canteen/ITA/ITCIA/TreatyInterpretation.lean#L102)
+
+### R569. Accredited productions for the film or video production services credit: Regulation 9300
+
+**Status:** proven · **Citation:** ITR 9300(1), (1.1), (2) · **Uses:** R199, R378
+
+A production is accredited for the 125.5 production services credit if more than $1,000,000 of expenditures included in its cost are made in the 24 months after principal filming or taping begins (36 months for productions with Canadian labour expenditure in taxation years ending in 2020 or 2021), or if it is an episode of a series of two or more episodes, or a pilot, with more than $100,000 (under 30 minutes) or $200,000 (otherwise) in that period; news, talk shows, games and contests, sports, galas and awards, fundraising, reality television, pornography, advertising and industrial, corporate or institutional productions are never accredited. Proven: an excluded genre is never accredited; a single production at or below $1,000,000 is not; a lone episode needs the $1,000,000 floor; the window is 24 or 36 months; and a production that is not accredited earns no credit.
+
+**Lean:** [`Canteen.ITA.AccreditedProduction.Genre`](../../Canteen/ITA/S125_5/AccreditedProduction.lean#L30), [`Canteen.ITA.AccreditedProduction.Genre.excluded`](../../Canteen/ITA/S125_5/AccreditedProduction.lean#L35), [`Canteen.ITA.AccreditedProduction.Format`](../../Canteen/ITA/S125_5/AccreditedProduction.lean#L40), [`Canteen.ITA.AccreditedProduction.Expenditure`](../../Canteen/ITA/S125_5/AccreditedProduction.lean#L47), [`Canteen.ITA.AccreditedProduction.Production`](../../Canteen/ITA/S125_5/AccreditedProduction.lean#L53), [`Canteen.ITA.AccreditedProduction.Production.windowMonths`](../../Canteen/ITA/S125_5/AccreditedProduction.lean#L64), [`Canteen.ITA.AccreditedProduction.Production.windowEnd`](../../Canteen/ITA/S125_5/AccreditedProduction.lean#L67), [`Canteen.ITA.AccreditedProduction.Production.spent`](../../Canteen/ITA/S125_5/AccreditedProduction.lean#L70), [`Canteen.ITA.AccreditedProduction.episodeFloor`](../../Canteen/ITA/S125_5/AccreditedProduction.lean#L74), [`Canteen.ITA.AccreditedProduction.Production.paraA`](../../Canteen/ITA/S125_5/AccreditedProduction.lean#L77), [`Canteen.ITA.AccreditedProduction.Production.paraB`](../../Canteen/ITA/S125_5/AccreditedProduction.lean#L80), [`Canteen.ITA.AccreditedProduction.Production.accredited`](../../Canteen/ITA/S125_5/AccreditedProduction.lean#L86), [`Canteen.ITA.AccreditedProduction.credit`](../../Canteen/ITA/S125_5/AccreditedProduction.lean#L89), [`Canteen.ITA.AccreditedProduction.explain`](../../Canteen/ITA/S125_5/AccreditedProduction.lean#L93), [`Canteen.ITA.AccreditedProduction.excluded_never`](../../Canteen/ITA/S125_5/AccreditedProduction.lean#L102), [`Canteen.ITA.AccreditedProduction.single_floor`](../../Canteen/ITA/S125_5/AccreditedProduction.lean#L106), [`Canteen.ITA.AccreditedProduction.lone_episode`](../../Canteen/ITA/S125_5/AccreditedProduction.lean#L111), [`Canteen.ITA.AccreditedProduction.window_cases`](../../Canteen/ITA/S125_5/AccreditedProduction.lean#L116), [`Canteen.ITA.AccreditedProduction.credit_nil`](../../Canteen/ITA/S125_5/AccreditedProduction.lean#L120), [`Canteen.ITA.AccreditedProduction.explain_sound`](../../Canteen/ITA/S125_5/AccreditedProduction.lean#L124)
+
+### R570. Mortgages that rank ahead of the deemed trust for source deductions: 227(4.2), (4.3) and Regulation 2201
+
+**Status:** proven · **Citation:** ITA 227(4.2), (4.3); ITR 2201(1) to (3) · **Uses:** R363
+
+The deemed trust for unremitted source deductions takes priority over every security interest except a prescribed one: the part of a mortgage on land or a building (or its insurance or expropriation proceeds) registered before the amount was deemed held in trust, limited, for failures after 1999, to the obligation outstanding at the failure less the value of the creditor's other security (guarantees, set-off) and amounts applied on the obligation afterward while trust amounts remain unpaid. Statutory liens, assignments of rents and removable equipment or fixtures never qualify. The proceeds of the mortgaged property go first to the prescribed interest, then to the Crown, then to the rest of the creditor's claim. Proven: a mortgage registered on or after the trust arose, or over anything but land or buildings, is never prescribed; the prescribed amount never exceeds the obligation; and the proceeds are fully accounted for.
+
+**Lean:** [`Canteen.ITA.PrescribedSecurityInterest.Charge`](../../Canteen/ITA/S227/PrescribedSecurityInterest.lean#L34), [`Canteen.ITA.PrescribedSecurityInterest.Mortgage`](../../Canteen/ITA/S227/PrescribedSecurityInterest.lean#L48), [`Canteen.ITA.PrescribedSecurityInterest.Mortgage.qualifies`](../../Canteen/ITA/S227/PrescribedSecurityInterest.lean#L64), [`Canteen.ITA.PrescribedSecurityInterest.Mortgage.prescribed`](../../Canteen/ITA/S227/PrescribedSecurityInterest.lean#L70), [`Canteen.ITA.PrescribedSecurityInterest.distribute`](../../Canteen/ITA/S227/PrescribedSecurityInterest.lean#L76), [`Canteen.ITA.PrescribedSecurityInterest.explain`](../../Canteen/ITA/S227/PrescribedSecurityInterest.lean#L84), [`Canteen.ITA.PrescribedSecurityInterest.late_registration`](../../Canteen/ITA/S227/PrescribedSecurityInterest.lean#L94), [`Canteen.ITA.PrescribedSecurityInterest.not_land`](../../Canteen/ITA/S227/PrescribedSecurityInterest.lean#L99), [`Canteen.ITA.PrescribedSecurityInterest.prescribed_le`](../../Canteen/ITA/S227/PrescribedSecurityInterest.lean#L103), [`Canteen.ITA.PrescribedSecurityInterest.distribute_sums`](../../Canteen/ITA/S227/PrescribedSecurityInterest.lean#L113), [`Canteen.ITA.PrescribedSecurityInterest.explain_sound`](../../Canteen/ITA/S227/PrescribedSecurityInterest.lean#L118)
+
+### R571. Convertible and amended specified debt obligations: Regulation 9103
+
+**Status:** proven · **Citation:** ITR 9103(1), (3), (4) · **Uses:** R242
+
+For a financial institution's accrual of the return on a specified debt obligation, a right to exchange it for shares of the debtor or a related corporation is disregarded, unless 5% or more of the cost is attributable to it, in which case that part comes off the cost. When the terms are amended to change later payments, the accrual is redetermined so that the new payments less the balance at the amendment are spread over the remaining years. For an obligation held when the institution rules first applied, amounts already included in income are not included again, and pre-initial-year interest that would otherwise escape income is included less the cost attributable to it. Proven: a right under 5% leaves the cost unchanged; the cost never rises; after an amendment, the return accrued before plus the return remaining equals the total return on all payments; and the pre-initial-year inclusion never exceeds the interest.
+
+**Lean:** [`Canteen.ITA.ConvertibleObligations.costFor9102`](../../Canteen/ITA/S142/ConvertibleObligations.lean#L31), [`Canteen.ITA.ConvertibleObligations.disregarded`](../../Canteen/ITA/S142/ConvertibleObligations.lean#L34), [`Canteen.ITA.ConvertibleObligations.remainingReturn`](../../Canteen/ITA/S142/ConvertibleObligations.lean#L37), [`Canteen.ITA.ConvertibleObligations.balanceAt`](../../Canteen/ITA/S142/ConvertibleObligations.lean#L41), [`Canteen.ITA.ConvertibleObligations.initialYearReturn`](../../Canteen/ITA/S142/ConvertibleObligations.lean#L44), [`Canteen.ITA.ConvertibleObligations.preInitialInterest`](../../Canteen/ITA/S142/ConvertibleObligations.lean#L47), [`Canteen.ITA.ConvertibleObligations.explain`](../../Canteen/ITA/S142/ConvertibleObligations.lean#L50), [`Canteen.ITA.ConvertibleObligations.small_right`](../../Canteen/ITA/S142/ConvertibleObligations.lean#L59), [`Canteen.ITA.ConvertibleObligations.cost_le`](../../Canteen/ITA/S142/ConvertibleObligations.lean#L63), [`Canteen.ITA.ConvertibleObligations.amended_total`](../../Canteen/ITA/S142/ConvertibleObligations.lean#L71), [`Canteen.ITA.ConvertibleObligations.pre_initial_le`](../../Canteen/ITA/S142/ConvertibleObligations.lean#L78), [`Canteen.ITA.ConvertibleObligations.explain_sound`](../../Canteen/ITA/S142/ConvertibleObligations.lean#L81)
 
 ### R70. A corporation's year, to taxable income and tax
 

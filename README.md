@@ -632,6 +632,11 @@ Canteen/
     S127/ResearchExclusions.lean  ITR 2902, 2903: what SR&ED expenditures do not qualify
     S13/CleanEnergyClasses.lean   ITR Schedule II, Classes 43.1 and 43.2: clean energy equipment
     S13/InfrastructureClasses.leanITR Schedule II: vessels, aircraft, construction, telecom, electrical and pipeline classes
+    ITAR26/ValuationDay.lean      ITAR 20, 24, 26: capital property owned before 1972
+    ITCIA/TreatyInterpretation.leanITCIA: reading Canada's tax treaties
+    S125_5/AccreditedProduction.leanITR 9300: accredited productions
+    S227/PrescribedSecurityInterest.lean227(4.2), ITR 2201: mortgages ahead of the deemed trust
+    S142/ConvertibleObligations.leanITR 9103: convertible and amended debt obligations
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

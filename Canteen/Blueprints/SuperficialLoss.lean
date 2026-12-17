@@ -565,6 +565,11 @@ import Canteen.ITA.S13.AdditionalAllowances
 import Canteen.ITA.S127.ResearchExclusions
 import Canteen.ITA.S13.CleanEnergyClasses
 import Canteen.ITA.S13.InfrastructureClasses
+import Canteen.ITA.ITAR26.ValuationDay
+import Canteen.ITA.ITCIA.TreatyInterpretation
+import Canteen.ITA.S125_5.AccreditedProduction
+import Canteen.ITA.S227.PrescribedSecurityInterest
+import Canteen.ITA.S142.ConvertibleObligations
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -8801,6 +8806,103 @@ def blueprint : Blueprint where
             ``InfrastructureClasses.fibre_42, ``InfrastructureClasses.small_generator,
             ``InfrastructureClasses.transmission_classes, ``InfrastructureClasses.explain_sound],
           uses := ["R96"] },
+        { id := "R567", kind := .law, title := "Capital property owned before 1972: Income Tax Application Rules 20(1), 24 and 26", citation := "ITAR 20(1)(a), (b); 24; 26(3)-(5.2), (7), (11), (13), (21), (24)-(28)"
+          statement := "The cost of capital property owned since 1971 is the median of its actual cost, its value on valuation " ++
+            "day (December 22, 1971 for public securities, at least the prescribed price, and December 31 otherwise) " ++
+            "and its adjusted proceeds, so that proceeds between the first two give neither gain nor loss; an " ++
+            "individual may elect valuation day value instead. A non-arm's length successor, including on an " ++
+            "amalgamation or a section 85 transfer, keeps the original owner's position plus the net gains realized " ++
+            "in between; and amalgamations, 51, 51.1, 85.1 and 86 exchanges for new shares alone keep the pre-1972 " ++
+            "status. A depreciable property owned since 1971 leaves the gain accrued before 1972 out of its proceeds. " ++
+            "Proven: the median lies between actual cost and valuation day value and equals any repeated amount; " ++
+            "adjusted proceeds within that zone are the cost, giving no gain or loss; an elected cost is the " ++
+            "valuation day value; and the depreciable property rule never increases proceeds."
+          lean := [``ValuationDay.valuationDay, ``ValuationDay.median, ``ValuationDay.Holding,
+            ``ValuationDay.Holding.actualCost, ``ValuationDay.Holding.vDay,
+            ``ValuationDay.Holding.adjustedProceeds, ``ValuationDay.Holding.deemedCost,
+            ``ValuationDay.Holding.acb, ``ValuationDay.Holding.gain, ``ValuationDay.Successor,
+            ``ValuationDay.Successor.deemedCost, ``ValuationDay.nonArmsLength, ``ValuationDay.Exchange,
+            ``ValuationDay.continues, ``ValuationDay.explain, ``ValuationDay.median_between,
+            ``ValuationDay.median_same, ``ValuationDay.tax_free_zone, ``ValuationDay.no_gain_in_zone,
+            ``ValuationDay.elected_vday, ``ValuationDay.depreciableProceeds, ``ValuationDay.depreciable_le,
+            ``ValuationDay.explain_sound],
+          uses := ["R27", "R184"] },
+        { id := "R568", kind := .law, title := "Reading Canada's tax treaties: Income Tax Conventions Interpretation Act 3, 4, 4.1 to 4.3, 5, 6.2, 6.3", citation := "ITCIA 3; 4; 4.1; 4.2; 4.3; 5; 6.2; 6.3"
+          statement := "A treaty term not fully defined, or defined by reference to Canadian law, takes its current Income Tax " ++
+            "Act meaning unless the context requires otherwise. A permanent establishment's profits include what a " ++
+            "Canadian resident would include (unless the treaty expressly excludes it) and exclude what such a " ++
+            "resident could not deduct (unless the competent authorities agree). GAAR applies to treaty benefits; " ++
+            "prescribed stock exchanges are designated ones; a 94(3) trust is resident in Canada and a partnership " ++
+            "with a Canadian member is not resident in the other state; resource rights and production royalties are " ++
+            "immovable property in Canada; and gains on taxable Canadian property arise in Canada unless the treaty " ++
+            "expressly says otherwise. Proven: an undefined term takes the current meaning; a non-deductible expense " ++
+            "never reduces profits without an agreement; a 94(3) trust is never resident in the other state; and " ++
+            "resource royalties are immovable property."
+          lean := [``TreatyInterpretation.Source, ``TreatyInterpretation.meaning, ``TreatyInterpretation.Item,
+            ``TreatyInterpretation.Item.counts, ``TreatyInterpretation.profits,
+            ``TreatyInterpretation.gaarApplies, ``TreatyInterpretation.immovable,
+            ``TreatyInterpretation.residentOfOtherState, ``TreatyInterpretation.arisesInCanada,
+            ``TreatyInterpretation.explain, ``TreatyInterpretation.undefined_current,
+            ``TreatyInterpretation.nondeductible_ignored, ``TreatyInterpretation.deemed_trust,
+            ``TreatyInterpretation.royalty_immovable, ``TreatyInterpretation.explain_sound],
+          uses := ["R177", "R498"] },
+        { id := "R569", kind := .law, title := "Accredited productions for the film or video production services credit: Regulation 9300", citation := "ITR 9300(1), (1.1), (2)"
+          statement := "A production is accredited for the 125.5 production services credit if more than $1,000,000 of " ++
+            "expenditures included in its cost are made in the 24 months after principal filming or taping begins (36 " ++
+            "months for productions with Canadian labour expenditure in taxation years ending in 2020 or 2021), or if " ++
+            "it is an episode of a series of two or more episodes, or a pilot, with more than $100,000 (under 30 " ++
+            "minutes) or $200,000 (otherwise) in that period; news, talk shows, games and contests, sports, galas and " ++
+            "awards, fundraising, reality television, pornography, advertising and industrial, corporate or " ++
+            "institutional productions are never accredited. Proven: an excluded genre is never accredited; a single " ++
+            "production at or below $1,000,000 is not; a lone episode needs the $1,000,000 floor; the window is 24 or " ++
+            "36 months; and a production that is not accredited earns no credit."
+          lean := [``AccreditedProduction.Genre, ``AccreditedProduction.Genre.excluded,
+            ``AccreditedProduction.Format, ``AccreditedProduction.Expenditure,
+            ``AccreditedProduction.Production, ``AccreditedProduction.Production.windowMonths,
+            ``AccreditedProduction.Production.windowEnd, ``AccreditedProduction.Production.spent,
+            ``AccreditedProduction.episodeFloor, ``AccreditedProduction.Production.paraA,
+            ``AccreditedProduction.Production.paraB, ``AccreditedProduction.Production.accredited,
+            ``AccreditedProduction.credit, ``AccreditedProduction.explain,
+            ``AccreditedProduction.excluded_never, ``AccreditedProduction.single_floor,
+            ``AccreditedProduction.lone_episode, ``AccreditedProduction.window_cases,
+            ``AccreditedProduction.credit_nil, ``AccreditedProduction.explain_sound],
+          uses := ["R199", "R378"] },
+        { id := "R570", kind := .law, title := "Mortgages that rank ahead of the deemed trust for source deductions: 227(4.2), (4.3) and Regulation 2201", citation := "ITA 227(4.2), (4.3); ITR 2201(1) to (3)"
+          statement := "The deemed trust for unremitted source deductions takes priority over every security interest except a " ++
+            "prescribed one: the part of a mortgage on land or a building (or its insurance or expropriation " ++
+            "proceeds) registered before the amount was deemed held in trust, limited, for failures after 1999, to " ++
+            "the obligation outstanding at the failure less the value of the creditor's other security (guarantees, " ++
+            "set-off) and amounts applied on the obligation afterward while trust amounts remain unpaid. Statutory " ++
+            "liens, assignments of rents and removable equipment or fixtures never qualify. The proceeds of the " ++
+            "mortgaged property go first to the prescribed interest, then to the Crown, then to the rest of the " ++
+            "creditor's claim. Proven: a mortgage registered on or after the trust arose, or over anything but land " ++
+            "or buildings, is never prescribed; the prescribed amount never exceeds the obligation; and the proceeds " ++
+            "are fully accounted for."
+          lean := [``PrescribedSecurityInterest.Charge, ``PrescribedSecurityInterest.Mortgage,
+            ``PrescribedSecurityInterest.Mortgage.qualifies, ``PrescribedSecurityInterest.Mortgage.prescribed,
+            ``PrescribedSecurityInterest.distribute, ``PrescribedSecurityInterest.explain,
+            ``PrescribedSecurityInterest.late_registration, ``PrescribedSecurityInterest.not_land,
+            ``PrescribedSecurityInterest.prescribed_le, ``PrescribedSecurityInterest.distribute_sums,
+            ``PrescribedSecurityInterest.explain_sound],
+          uses := ["R363"] },
+        { id := "R571", kind := .law, title := "Convertible and amended specified debt obligations: Regulation 9103", citation := "ITR 9103(1), (3), (4)"
+          statement := "For a financial institution's accrual of the return on a specified debt obligation, a right to exchange " ++
+            "it for shares of the debtor or a related corporation is disregarded, unless 5% or more of the cost is " ++
+            "attributable to it, in which case that part comes off the cost. When the terms are amended to change " ++
+            "later payments, the accrual is redetermined so that the new payments less the balance at the amendment " ++
+            "are spread over the remaining years. For an obligation held when the institution rules first applied, " ++
+            "amounts already included in income are not included again, and pre-initial-year interest that would " ++
+            "otherwise escape income is included less the cost attributable to it. Proven: a right under 5% leaves " ++
+            "the cost unchanged; the cost never rises; after an amendment, the return accrued before plus the return " ++
+            "remaining equals the total return on all payments; and the pre-initial-year inclusion never exceeds the " ++
+            "interest."
+          lean := [``ConvertibleObligations.costFor9102, ``ConvertibleObligations.disregarded,
+            ``ConvertibleObligations.remainingReturn, ``ConvertibleObligations.balanceAt,
+            ``ConvertibleObligations.initialYearReturn, ``ConvertibleObligations.preInitialInterest,
+            ``ConvertibleObligations.explain, ``ConvertibleObligations.small_right,
+            ``ConvertibleObligations.cost_le, ``ConvertibleObligations.amended_total,
+            ``ConvertibleObligations.pre_initial_le, ``ConvertibleObligations.explain_sound],
+          uses := ["R242"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

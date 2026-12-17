@@ -580,8 +580,13 @@ flowchart BT
   v571["SR&ED prescribed expenditures"]:::prov
   v572["Clean energy equipment classes"]:::prov
   v573["Infrastructure property classes"]:::prov
-  v574["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v575["50(2) bad personal-use debts"]:::prov
+  v574["Capital property owned before 1972"]:::prov
+  v575["Reading tax treaties"]:::prov
+  v576["Accredited productions"]:::prov
+  v577["Mortgages ahead of the deemed trust"]:::prov
+  v578["Convertible and amended debt obligations"]:::prov
+  v579["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v580["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -791,13 +796,17 @@ flowchart BT
   v104 --> v569
   v103 --> v569
   v103 --> v573
-  v19 --> v574
-  v20 --> v574
-  v32 --> v574
-  v80 --> v574
-  v71 --> v574
-  v81 --> v574
-  v73 --> v574
-  v35 --> v574
+  v385 --> v576
+  v206 --> v576
+  v370 --> v577
+  v249 --> v578
+  v19 --> v579
+  v20 --> v579
+  v32 --> v579
+  v80 --> v579
+  v71 --> v579
+  v81 --> v579
+  v73 --> v579
+  v35 --> v579
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
