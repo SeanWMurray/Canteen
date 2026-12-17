@@ -18,7 +18,8 @@ on a notional loan of the property's value when it became specified leasing prop
 prescribed rate (section 4302) compounded semi-annually, repaid by the lease payments received: so the lessor's
 deductions follow a loan's amortization. **(1.12)** None in the year it is acquired if not used before being so leased.
 
-Amounts and the rate are given. Interest is rounded down to the cent each half-year.
+Amounts and the rate are given. Interest is rounded down to the cent each half-year. What is leasing property in
+full (1100(17) to (20)), and computer tax shelter property, are in `LeasingPropertyRules`.
 
 Exempt property and the rest of the rules, 1100(1.13) to (1.2), are in `ExemptLeasingProperty`.
 -/

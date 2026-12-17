@@ -550,8 +550,13 @@ flowchart BT
   v541["A bank's prescribed reserve for designated-country exposures"]:::prov
   v542["The prescribed manner of valuing inventory and livestock"]:::prov
   v543["Computing a foreign affiliate's income"]:::prov
-  v544["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v545["50(2) bad personal-use debts"]:::prov
+  v544["Straddle years and transfers outside the half-year rule"]:::prov
+  v545["Specified energy property"]:::prov
+  v546["Leasing property, computer tax shelters, patents and sidings"]:::prov
+  v547["Leaseholds, limited-life property and Class 14.1"]:::prov
+  v548["Five small business rules"]:::prov
+  v549["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v550["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -749,13 +754,14 @@ flowchart BT
   v313 --> v541
   v155 --> v542
   v235 --> v543
-  v19 --> v544
-  v20 --> v544
-  v32 --> v544
-  v80 --> v544
-  v71 --> v544
-  v81 --> v544
-  v73 --> v544
-  v35 --> v544
+  v483 --> v544
+  v19 --> v549
+  v20 --> v549
+  v32 --> v549
+  v80 --> v549
+  v71 --> v549
+  v81 --> v549
+  v73 --> v549
+  v35 --> v549
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

@@ -521,6 +521,11 @@ import Canteen.ITA.S142.DebtAccrualAdjustments
 import Canteen.ITA.S20.DesignatedCountryReserve
 import Canteen.ITA.S10.PrescribedInventory
 import Canteen.ITA.S95.AffiliateComputation
+import Canteen.ITA.S13.HalfYearTransfers
+import Canteen.ITA.S13.SpecifiedEnergyProperty
+import Canteen.ITA.S13.LeasingPropertyRules
+import Canteen.ITA.S13.LeaseholdsAndLimitedLife
+import Canteen.ITA.S12.ResidualBusinessRules
 import Canteen.ITA.S104.EligibleGains
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
@@ -1160,6 +1165,11 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S20.DesignatedCountryReserve, "A bank's prescribed reserve for designated-country exposures"),
    (`Canteen.ITA.S10.PrescribedInventory, "The prescribed manner of valuing inventory and livestock"),
    (`Canteen.ITA.S95.AffiliateComputation, "Computing a foreign affiliate's income"),
+   (`Canteen.ITA.S13.HalfYearTransfers, "Straddle years and transfers outside the half-year rule"),
+   (`Canteen.ITA.S13.SpecifiedEnergyProperty, "Specified energy property"),
+   (`Canteen.ITA.S13.LeasingPropertyRules, "Leasing property, computer tax shelters, patents and sidings"),
+   (`Canteen.ITA.S13.LeaseholdsAndLimitedLife, "Leaseholds, limited-life property and Class 14.1"),
+   (`Canteen.ITA.S12.ResidualBusinessRules, "Five small business rules"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

@@ -6,7 +6,7 @@ files and module headers, with ranges expanded, and compared them against the Ac
 read. A second pass read every module header's list of what it leaves out, because a subsection can be cited while some
 of its paragraphs are not encoded. A third pass looked for sections with no subsections that no module header sets out,
 since a passing mention ("section 68 does not apply") had hidden them from the first. The gaps the three passes found
-are encoded in R449 to R482, a fourth and a fifth pass (below) added R483 to R535, and the stale "not encoded" notes
+are encoded in R449 to R482, a fourth and a fifth pass (below) added R483 to R540, and the stale "not encoded" notes
 were corrected. What follows is what the passes left out, and why.
 
 ## Obsolete or transitional
@@ -288,6 +288,20 @@ of a long list (12(1), 18(1), 20(1), 53(1), 53(2)) counts only if it is saved or
 - 95(2)(g.04), (g.1), (g.2), (j), (w) and (x): the creditor affiliate's side of an upstream loan's currency gain or loss,
   debt forgiveness in FAPI, foreign spin-off elections, where an active business is carried on, and losses
   (`AffiliateComputation`, R535).
+- Regulations 1100(2.01) to (2.4): the first-year factor in a year straddling a change, amounts incurred before the
+  cutoff left out of the accelerated additions, and property from a non-arm's-length person or a butterfly that skips
+  the half-year rule (`HalfYearTransfers`, R536).
+- Regulations 1100(24) to (29): specified energy property (Classes 34, 43.1, 43.2, 47 and 48 not used in the owner's
+  own business), whose capital cost allowance is limited to the income from it (`SpecifiedEnergyProperty`, R537).
+- Regulations 1100(8), (9), (9.1) and (17) to (20.2): the full definition of leasing property, rent from the use of
+  property, computer tax shelter property and its limit, patents paid for by use, and railway sidings
+  (`LeasingPropertyRules`, R538).
+- Regulation 1100(1)(b), (c), (c.1) and Schedule III: leasehold improvements (Class 13) by 12-month periods to the end
+  of the lease and its first renewal, limited-life property (Class 14) and the Class 14.1 additional allowance
+  (`LeaseholdsAndLimitedLife`, R539).
+- 12.4, 80.5, 139.2, 141.1 and 219.2: written-down inventory sold, deemed interest on 80.4 loans, mutual holding
+  corporation distributions, non-life insurers as not private, and the treaty-limited branch tax rate, found because
+  no module cited them (`ResidualBusinessRules`, R540). 80.2 (Crown charge reimbursements before 2008) is spent.
 
 The rest of what it listed is employee and personal plans (12(1)(n) to (n.3), 18(1)(h) to (k), (o.1) to (o.3), 20(1)(r),
 (s), (w) to (y), (oo), (pp), (rr), 56(1)), cross-references to modules that encode the rule under its own section

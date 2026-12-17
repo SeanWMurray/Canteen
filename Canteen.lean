@@ -564,6 +564,11 @@ import Canteen.ITA.S142.DebtAccrualAdjustments
 import Canteen.ITA.S20.DesignatedCountryReserve
 import Canteen.ITA.S10.PrescribedInventory
 import Canteen.ITA.S95.AffiliateComputation
+import Canteen.ITA.S13.HalfYearTransfers
+import Canteen.ITA.S13.SpecifiedEnergyProperty
+import Canteen.ITA.S13.LeasingPropertyRules
+import Canteen.ITA.S13.LeaseholdsAndLimitedLife
+import Canteen.ITA.S12.ResidualBusinessRules
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1174,4 +1179,9 @@ import Canteen.Tests.DebtAccrualAdjustments
 import Canteen.Tests.DesignatedCountryReserve
 import Canteen.Tests.PrescribedInventory
 import Canteen.Tests.AffiliateComputation
+import Canteen.Tests.HalfYearTransfers
+import Canteen.Tests.SpecifiedEnergyProperty
+import Canteen.Tests.LeasingPropertyRules
+import Canteen.Tests.LeaseholdsAndLimitedLife
+import Canteen.Tests.ResidualBusinessRules
 import Canteen.Tests.EligibleGains

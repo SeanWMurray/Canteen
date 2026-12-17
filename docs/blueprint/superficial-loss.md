@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 576 statements:** 557 proven, 16 encoded, 3 not formalized.
+**Status of the 581 statements:** 562 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -576,16 +576,21 @@ graph TD
   n563["R533 · A bank's prescribed reserve for designated-country exposures"]:::proven
   n564["R534 · The prescribed manner of valuing inventory and livestock"]:::proven
   n565["R535 · Computing a foreign affiliate's income: upstream loans, forgiveness, spin-offs, location and losses"]:::proven
-  n566["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n567["R87 · The student loan interest credit"]:::proven
-  n568["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n569["R35 · An individual's year, to taxable income and tax"]:::proven
-  n570["R48 · The minimum tax"]:::proven
-  n571["R11 · The principal residence exemption"]:::proven
-  n572["R2 · Cost of the substituted property"]:::proven
-  n573["N1 · Inputs decided by other provisions"]:::notFormalized
-  n574["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n575["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n566["R536 · Straddle years, amounts left out of the accelerated additions, and transfers that skip the half-year rule"]:::proven
+  n567["R537 · Specified energy property: capital cost allowance limited to the income from it"]:::proven
+  n568["R538 · What leasing property is, computer tax shelter property, patents paid for by use, and railway sidings"]:::proven
+  n569["R539 · Leasehold interests, limited-life property and the Class 14.1 additional allowance"]:::proven
+  n570["R540 · Inventory bad debts, deemed interest, holding company dividends, non-life insurers and the treaty branch rate"]:::proven
+  n571["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n572["R87 · The student loan interest credit"]:::proven
+  n573["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n574["R35 · An individual's year, to taxable income and tax"]:::proven
+  n575["R48 · The minimum tax"]:::proven
+  n576["R11 · The principal residence exemption"]:::proven
+  n577["R2 · Cost of the substituted property"]:::proven
+  n578["N1 · Inputs decided by other provisions"]:::notFormalized
+  n579["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n580["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1613,59 +1618,69 @@ graph TD
   n177 --> n564
   n257 --> n565
   n202 --> n565
-  n44 --> n566
-  n45 --> n566
-  n57 --> n566
-  n60 --> n566
-  n77 --> n566
-  n78 --> n566
-  n80 --> n566
-  n101 --> n566
-  n102 --> n566
-  n103 --> n566
-  n44 --> n569
-  n45 --> n569
-  n53 --> n569
-  n55 --> n569
-  n56 --> n569
-  n58 --> n569
-  n73 --> n569
-  n74 --> n569
-  n75 --> n569
-  n76 --> n569
-  n81 --> n569
-  n82 --> n569
-  n83 --> n569
-  n84 --> n569
-  n85 --> n569
-  n87 --> n569
-  n88 --> n569
-  n89 --> n569
-  n90 --> n569
-  n91 --> n569
-  n92 --> n569
-  n93 --> n569
-  n94 --> n569
-  n97 --> n569
-  n100 --> n569
-  n567 --> n569
-  n568 --> n569
-  n569 --> n570
+  n505 --> n566
+  n125 --> n567
+  n240 --> n567
+  n240 --> n568
+  n125 --> n568
+  n125 --> n569
+  n505 --> n569
+  n108 --> n570
+  n79 --> n570
+  n207 --> n570
   n44 --> n571
-  n50 --> n571
-  n11 --> n572
-  n1 --> n573
-  n5 --> n573
-  n6 --> n573
-  n8 --> n573
-  n37 --> n573
-  n572 --> n573
-  n38 --> n573
-  n30 --> n574
-  n32 --> n575
-  n34 --> n575
-  n39 --> n575
-  n42 --> n575
+  n45 --> n571
+  n57 --> n571
+  n60 --> n571
+  n77 --> n571
+  n78 --> n571
+  n80 --> n571
+  n101 --> n571
+  n102 --> n571
+  n103 --> n571
+  n44 --> n574
+  n45 --> n574
+  n53 --> n574
+  n55 --> n574
+  n56 --> n574
+  n58 --> n574
+  n73 --> n574
+  n74 --> n574
+  n75 --> n574
+  n76 --> n574
+  n81 --> n574
+  n82 --> n574
+  n83 --> n574
+  n84 --> n574
+  n85 --> n574
+  n87 --> n574
+  n88 --> n574
+  n89 --> n574
+  n90 --> n574
+  n91 --> n574
+  n92 --> n574
+  n93 --> n574
+  n94 --> n574
+  n97 --> n574
+  n100 --> n574
+  n572 --> n574
+  n573 --> n574
+  n574 --> n575
+  n44 --> n576
+  n50 --> n576
+  n11 --> n577
+  n1 --> n578
+  n5 --> n578
+  n6 --> n578
+  n8 --> n578
+  n37 --> n578
+  n577 --> n578
+  n38 --> n578
+  n30 --> n579
+  n32 --> n580
+  n34 --> n580
+  n39 --> n580
+  n42 --> n580
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2248,16 +2263,21 @@ graph TD
   n563["R533"]:::proven
   n564["R534"]:::proven
   n565["R535"]:::proven
-  n566["R70"]:::proven
-  n567["R87"]:::proven
-  n568["R94"]:::proven
-  n569["R35"]:::proven
-  n570["R48"]:::proven
-  n571["R11"]:::proven
-  n572["R2"]:::proven
-  n573["N1"]:::notFormalized
-  n574["N2"]:::notFormalized
-  n575["N4"]:::notFormalized
+  n566["R536"]:::proven
+  n567["R537"]:::proven
+  n568["R538"]:::proven
+  n569["R539"]:::proven
+  n570["R540"]:::proven
+  n571["R70"]:::proven
+  n572["R87"]:::proven
+  n573["R94"]:::proven
+  n574["R35"]:::proven
+  n575["R48"]:::proven
+  n576["R11"]:::proven
+  n577["R2"]:::proven
+  n578["N1"]:::notFormalized
+  n579["N2"]:::notFormalized
+  n580["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3372,68 +3392,78 @@ graph TD
   n177 --> n564
   n257 --> n565
   n202 -.-> n565
-  n44 --> n566
-  n57 --> n566
-  n45 --> n566
-  n101 --> n566
-  n102 --> n566
-  n103 --> n566
-  n78 --> n566
-  n77 --> n566
-  n80 --> n566
-  n60 -.-> n566
-  n93 --> n569
-  n55 --> n569
-  n94 --> n569
-  n81 --> n569
-  n91 --> n569
-  n84 --> n569
-  n58 --> n569
-  n87 --> n569
-  n97 --> n569
-  n568 --> n569
-  n44 --> n569
-  n73 --> n569
-  n56 --> n569
-  n100 --> n569
-  n92 --> n569
-  n85 --> n569
-  n53 --> n569
-  n45 --> n569
-  n89 --> n569
-  n90 --> n569
-  n567 --> n569
-  n82 --> n569
-  n74 --> n569
-  n83 --> n569
-  n76 --> n569
-  n75 --> n569
-  n88 -.-> n569
-  n55 --> n570
-  n569 --> n570
-  n81 --> n570
-  n91 --> n570
-  n84 --> n570
-  n58 --> n570
-  n87 --> n570
-  n73 --> n570
-  n45 --> n570
-  n100 --> n570
-  n44 -.-> n571
-  n50 -.-> n571
-  n11 -.-> n572
-  n1 -.-> n573
-  n5 -.-> n573
-  n6 -.-> n573
-  n8 -.-> n573
-  n37 -.-> n573
-  n572 -.-> n573
-  n38 -.-> n573
-  n30 -.-> n574
-  n32 -.-> n575
-  n34 -.-> n575
-  n39 -.-> n575
-  n42 -.-> n575
+  n505 --> n566
+  n125 -.-> n567
+  n240 -.-> n567
+  n240 -.-> n568
+  n125 -.-> n568
+  n125 -.-> n569
+  n505 -.-> n569
+  n108 -.-> n570
+  n79 -.-> n570
+  n207 -.-> n570
+  n44 --> n571
+  n57 --> n571
+  n45 --> n571
+  n101 --> n571
+  n102 --> n571
+  n103 --> n571
+  n78 --> n571
+  n77 --> n571
+  n80 --> n571
+  n60 -.-> n571
+  n93 --> n574
+  n55 --> n574
+  n94 --> n574
+  n81 --> n574
+  n91 --> n574
+  n84 --> n574
+  n58 --> n574
+  n87 --> n574
+  n97 --> n574
+  n573 --> n574
+  n44 --> n574
+  n73 --> n574
+  n56 --> n574
+  n100 --> n574
+  n92 --> n574
+  n85 --> n574
+  n53 --> n574
+  n45 --> n574
+  n89 --> n574
+  n90 --> n574
+  n572 --> n574
+  n82 --> n574
+  n74 --> n574
+  n83 --> n574
+  n76 --> n574
+  n75 --> n574
+  n88 -.-> n574
+  n55 --> n575
+  n574 --> n575
+  n81 --> n575
+  n91 --> n575
+  n84 --> n575
+  n58 --> n575
+  n87 --> n575
+  n73 --> n575
+  n45 --> n575
+  n100 --> n575
+  n44 -.-> n576
+  n50 -.-> n576
+  n11 -.-> n577
+  n1 -.-> n578
+  n5 -.-> n578
+  n6 -.-> n578
+  n8 -.-> n578
+  n37 -.-> n578
+  n577 -.-> n578
+  n38 -.-> n578
+  n30 -.-> n579
+  n32 -.-> n580
+  n34 -.-> n580
+  n39 -.-> n580
+  n42 -.-> n580
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -5379,7 +5409,7 @@ Capital cost allowance on classes with rental buildings is limited to net rental
 
 Capital cost allowance on leasing property is limited to net leasing income, except for corporations whose principal business (90% of gross revenue) is leasing; and on specified leasing property (leased for over a year at arm's length, worth over $25,000) to the principal that would have been repaid on a notional loan of its value at the prescribed rate, compounded semi-annually, by the lease payments, nil in the year of acquisition if first used by such a lease. Proven: the notional principal never exceeds the loan, the allowance never exceeds the property's value, and a leasing corporation is not limited.
 
-**Lean:** [`Canteen.ITA.LeasingPropertyCca.leasingAllowed`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L30), [`Canteen.ITA.LeasingPropertyCca.leasingCorporation`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L34), [`Canteen.ITA.LeasingPropertyCca.specified`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L39), [`Canteen.ITA.LeasingPropertyCca.amortize`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L43), [`Canteen.ITA.LeasingPropertyCca.specifiedAllowed`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L53), [`Canteen.ITA.LeasingPropertyCca.amortize_le`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L68), [`Canteen.ITA.LeasingPropertyCca.specified_le`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L75), [`Canteen.ITA.LeasingPropertyCca.leasing_corp`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L81)
+**Lean:** [`Canteen.ITA.LeasingPropertyCca.leasingAllowed`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L31), [`Canteen.ITA.LeasingPropertyCca.leasingCorporation`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L35), [`Canteen.ITA.LeasingPropertyCca.specified`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L40), [`Canteen.ITA.LeasingPropertyCca.amortize`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L44), [`Canteen.ITA.LeasingPropertyCca.specifiedAllowed`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L54), [`Canteen.ITA.LeasingPropertyCca.amortize_le`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L69), [`Canteen.ITA.LeasingPropertyCca.specified_le`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L76), [`Canteen.ITA.LeasingPropertyCca.leasing_corp`](../../Canteen/ITA/S13/LeasingPropertyCca.lean#L82)
 
 ### R212. Specified investment business and active business
 
@@ -7499,7 +7529,7 @@ Half of an amount recovered on a debt deducted under 20(4.2) is split: the share
 
 The UCC on which the year's capital cost allowance is computed is adjusted by A(B) + A.1(B.1) − 0.5(C): accelerated and reaccelerated investment incentive property and zero-emission property are enhanced by factors set by class and year, other additions bear the half-year rule unless their class is exempt, and dispositions over other additions reduce both enhanced amounts.
 
-**Lean:** [`Canteen.ITA.ReacceleratedIncentive.Property`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L50), [`Canteen.ITA.ReacceleratedIncentive.Facts`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L69), [`Canteen.ITA.ReacceleratedIncentive.zev`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L82), [`Canteen.ITA.ReacceleratedIncentive.Property.conditions`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L84), [`Canteen.ITA.ReacceleratedIncentive.aiip`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L87), [`Canteen.ITA.ReacceleratedIncentive.riip`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L91), [`Canteen.ITA.ReacceleratedIncentive.inD`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L95), [`Canteen.ITA.ReacceleratedIncentive.inD1`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L98), [`Canteen.ITA.ReacceleratedIncentive.halfYearExemptClass`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L101), [`Canteen.ITA.ReacceleratedIncentive.inF`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L105), [`Canteen.ITA.ReacceleratedIncentive.d`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L111), [`Canteen.ITA.ReacceleratedIncentive.d1`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L112), [`Canteen.ITA.ReacceleratedIncentive.fF`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L113), [`Canteen.ITA.ReacceleratedIncentive.e`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L114), [`Canteen.ITA.ReacceleratedIncentive.b`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L116), [`Canteen.ITA.ReacceleratedIncentive.b1`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L117), [`Canteen.ITA.ReacceleratedIncentive.c`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L118), [`Canteen.ITA.ReacceleratedIncentive.aFactor`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L123), [`Canteen.ITA.ReacceleratedIncentive.a1Factor`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L137), [`Canteen.ITA.ReacceleratedIncentive.a`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L149), [`Canteen.ITA.ReacceleratedIncentive.a1`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L151), [`Canteen.ITA.ReacceleratedIncentive.adjusted`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L155), [`Canteen.ITA.ReacceleratedIncentive.rate`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L158), [`Canteen.ITA.ReacceleratedIncentive.maximum`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L165), [`Canteen.ITA.ReacceleratedIncentive.explain`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L168), [`Canteen.ITA.ReacceleratedIncentive.b_le`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L178), [`Canteen.ITA.ReacceleratedIncentive.b1_le`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L179), [`Canteen.ITA.ReacceleratedIncentive.maximum_le`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L181), [`Canteen.ITA.ReacceleratedIncentive.general_half`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L183), [`Canteen.ITA.ReacceleratedIncentive.related_used_not_riip`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L188)
+**Lean:** [`Canteen.ITA.ReacceleratedIncentive.Property`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L51), [`Canteen.ITA.ReacceleratedIncentive.Facts`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L70), [`Canteen.ITA.ReacceleratedIncentive.zev`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L83), [`Canteen.ITA.ReacceleratedIncentive.Property.conditions`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L85), [`Canteen.ITA.ReacceleratedIncentive.aiip`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L88), [`Canteen.ITA.ReacceleratedIncentive.riip`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L92), [`Canteen.ITA.ReacceleratedIncentive.inD`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L96), [`Canteen.ITA.ReacceleratedIncentive.inD1`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L99), [`Canteen.ITA.ReacceleratedIncentive.halfYearExemptClass`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L102), [`Canteen.ITA.ReacceleratedIncentive.inF`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L106), [`Canteen.ITA.ReacceleratedIncentive.d`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L112), [`Canteen.ITA.ReacceleratedIncentive.d1`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L113), [`Canteen.ITA.ReacceleratedIncentive.fF`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L114), [`Canteen.ITA.ReacceleratedIncentive.e`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L115), [`Canteen.ITA.ReacceleratedIncentive.b`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L117), [`Canteen.ITA.ReacceleratedIncentive.b1`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L118), [`Canteen.ITA.ReacceleratedIncentive.c`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L119), [`Canteen.ITA.ReacceleratedIncentive.aFactor`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L124), [`Canteen.ITA.ReacceleratedIncentive.a1Factor`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L138), [`Canteen.ITA.ReacceleratedIncentive.a`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L150), [`Canteen.ITA.ReacceleratedIncentive.a1`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L152), [`Canteen.ITA.ReacceleratedIncentive.adjusted`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L156), [`Canteen.ITA.ReacceleratedIncentive.rate`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L159), [`Canteen.ITA.ReacceleratedIncentive.maximum`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L166), [`Canteen.ITA.ReacceleratedIncentive.explain`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L169), [`Canteen.ITA.ReacceleratedIncentive.b_le`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L179), [`Canteen.ITA.ReacceleratedIncentive.b1_le`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L180), [`Canteen.ITA.ReacceleratedIncentive.maximum_le`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L182), [`Canteen.ITA.ReacceleratedIncentive.general_half`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L184), [`Canteen.ITA.ReacceleratedIncentive.related_used_not_riip`](../../Canteen/ITA/S13/ReacceleratedIncentive.lean#L189)
 
 ### R477. Passenger vehicles over the cost limit on acquisition from a related person, disposal and transfer
 
@@ -7980,6 +8010,46 @@ A business may value all its inventory at fair market value instead of the lower
 A creditor affiliate's currency gain or loss on an upstream loan's repayment is reduced by the borrowing party's 39(2.1) reduction divided by the qualifying entities' participating percentage (and, for a creditor partnership, the affiliate members' share), so the two sides cancel; in FAPI a forgiven commercial debt reduces nothing and is included in full; a foreign spin-off election is filed by the Canadian shareholder, or jointly by all of them; an active business is carried on in a foreign country only through a permanent establishment there and in Canada only as taxed here; and losses follow the income rules. Proven: the reduction never exceeds the creditor's gain or loss, a wholly-owned creditor's mirror amount is eliminated, a non-commercial debt adds nothing, and an amount is never both income and a loss.
 
 **Lean:** [`Canteen.ITA.AffiliateComputation.Creditor`](../../Canteen/ITA/S95/AffiliateComputation.lean#L43), [`Canteen.ITA.AffiliateComputation.reduction`](../../Canteen/ITA/S95/AffiliateComputation.lean#L52), [`Canteen.ITA.AffiliateComputation.adjusted`](../../Canteen/ITA/S95/AffiliateComputation.lean#L58), [`Canteen.ITA.AffiliateComputation.creditorSide`](../../Canteen/ITA/S95/AffiliateComputation.lean#L61), [`Canteen.ITA.AffiliateComputation.commercial`](../../Canteen/ITA/S95/AffiliateComputation.lean#L67), [`Canteen.ITA.AffiliateComputation.forgivenessAmount`](../../Canteen/ITA/S95/AffiliateComputation.lean#L71), [`Canteen.ITA.AffiliateComputation.fapiA1`](../../Canteen/ITA/S95/AffiliateComputation.lean#L76), [`Canteen.ITA.AffiliateComputation.electionFiled`](../../Canteen/ITA/S95/AffiliateComputation.lean#L82), [`Canteen.ITA.AffiliateComputation.Country`](../../Canteen/ITA/S95/AffiliateComputation.lean#L93), [`Canteen.ITA.AffiliateComputation.Country.share`](../../Canteen/ITA/S95/AffiliateComputation.lean#L103), [`Canteen.ITA.AffiliateComputation.Country.carriesOn`](../../Canteen/ITA/S95/AffiliateComputation.lean#L106), [`Canteen.ITA.AffiliateComputation.carriedOn`](../../Canteen/ITA/S95/AffiliateComputation.lean#L109), [`Canteen.ITA.AffiliateComputation.loss`](../../Canteen/ITA/S95/AffiliateComputation.lean#L114), [`Canteen.ITA.AffiliateComputation.income`](../../Canteen/ITA/S95/AffiliateComputation.lean#L117), [`Canteen.ITA.AffiliateComputation.explain`](../../Canteen/ITA/S95/AffiliateComputation.lean#L120), [`Canteen.ITA.AffiliateComputation.reduction_le`](../../Canteen/ITA/S95/AffiliateComputation.lean#L126), [`Canteen.ITA.AffiliateComputation.wholly_owned`](../../Canteen/ITA/S95/AffiliateComputation.lean#L130), [`Canteen.ITA.AffiliateComputation.not_commercial`](../../Canteen/ITA/S95/AffiliateComputation.lean#L134), [`Canteen.ITA.AffiliateComputation.income_or_loss`](../../Canteen/ITA/S95/AffiliateComputation.lean#L138)
+
+### R536. Straddle years, amounts left out of the accelerated additions, and transfers that skip the half-year rule
+
+**Status:** proven · **Citation:** ITR 1100(2.01), (2.011), (2.02), (2.021), (2.2), (2.21), (2.3), (2.4) · **Uses:** R476
+
+In a taxation year that straddles a change in the first-year factor (2023 into 2024, 2025 into 2026, and for A.1 2029 into 2030, 2031 into 2032, and 2026 into 2027 for Classes 44, 46 and 50), the factor is the average of the two calendar years' factors weighted by what became available for use in each; amounts incurred on property that is accelerated only because no one claimed CCA on it before are left out of D, and go into F, if incurred before the cutoff (unless bought from a dealer's inventory) or deemed deducted later; property acquired from a non-arm's-length person or in a butterfly, which the transferor had owned from at least 364 days before the end of the acquirer's year, is not subject to the half-year rule, becomes available for use when it did for the transferor, and leaves the transferor's G; deemed reacquisitions count as such transfers; and Class 10 property that would be Class 16(e) is disposed of as Class 16. Proven: what is left out never exceeds what was incurred, a property the transfer rule reaches is never in F, the transferor's G is then nil, a 251(5)(b) right alone does not qualify, and outside the straddle years the factor is the year end's.
+
+**Lean:** [`Canteen.ITA.HalfYearTransfers.Year`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L53), [`Canteen.ITA.HalfYearTransfers.blend`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L58), [`Canteen.ITA.HalfYearTransfers.spans`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L62), [`Canteen.ITA.HalfYearTransfers.aStraddle`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L64), [`Canteen.ITA.HalfYearTransfers.a1ce`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L67), [`Canteen.ITA.HalfYearTransfers.a1Straddle`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L70), [`Canteen.ITA.HalfYearTransfers.aFor`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L74), [`Canteen.ITA.HalfYearTransfers.a1For`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L80), [`Canteen.ITA.HalfYearTransfers.Incentive`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L87), [`Canteen.ITA.HalfYearTransfers.cutoff`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L92), [`Canteen.ITA.HalfYearTransfers.Incurred`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L97), [`Canteen.ITA.HalfYearTransfers.leftOut`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L107), [`Canteen.ITA.HalfYearTransfers.total`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L111), [`Canteen.ITA.HalfYearTransfers.leftOutSum`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L115), [`Canteen.ITA.HalfYearTransfers.inD`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L119), [`Canteen.ITA.HalfYearTransfers.toF`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L123), [`Canteen.ITA.HalfYearTransfers.Transfer`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L129), [`Canteen.ITA.HalfYearTransfers.Transfer.ownedLongEnough`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L151), [`Canteen.ITA.HalfYearTransfers.Transfer.applies`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L155), [`Canteen.ITA.HalfYearTransfers.Transfer.availableForUse`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L158), [`Canteen.ITA.HalfYearTransfers.Transfer.property`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L164), [`Canteen.ITA.HalfYearTransfers.deemedReacquisition`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L168), [`Canteen.ITA.HalfYearTransfers.Transfer.transferorG`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L172), [`Canteen.ITA.HalfYearTransfers.proceedsClass`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L175), [`Canteen.ITA.HalfYearTransfers.explain`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L178), [`Canteen.ITA.HalfYearTransfers.leftOut_le`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L187), [`Canteen.ITA.HalfYearTransfers.toF_le`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L196), [`Canteen.ITA.HalfYearTransfers.applies_not_in_F`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L202), [`Canteen.ITA.HalfYearTransfers.transferor_nil`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L207), [`Canteen.ITA.HalfYearTransfers.right_alone`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L211), [`Canteen.ITA.HalfYearTransfers.no_straddle`](../../Canteen/ITA/S13/HalfYearTransfers.lean#L215)
+
+### R537. Specified energy property: capital cost allowance limited to the income from it
+
+**Status:** proven · **Citation:** ITR 1100(24) to (29) · **Uses:** R96, R211
+
+Capital cost allowance on Class 34, 43.1, 43.2, 47 and 48 property that is specified energy property may not exceed the taxpayer's income from those classes (other property of the classes after its maximum allowance, specified energy property before it, with its share of partnerships') less its losses from specified energy property, unless its principal business is manufacturing or processing, mining or energy. Property is specified energy property unless the owner uses it in its own Canadian business or Canadian property, or a leasing or energy equipment corporation with at least 90% of its gross revenue from that business leases it to such a user or an exempt corporation; Class 34 property acquired before February 10, 1988, 1988 and 1989 commitments, transfers from a non-arm's-length person whose property was excluded and replacements of excluded property are outside it. Proven: the allowance never exceeds the amount otherwise allowed or, unless exempt, the limit; an exempt owner claims in full; property used in the owner's own business or outside the five classes is never specified energy property; and an individual's leases never take it out.
+
+**Lean:** [`Canteen.ITA.SpecifiedEnergyProperty.energyClass`](../../Canteen/ITA/S13/SpecifiedEnergyProperty.lean#L48), [`Canteen.ITA.SpecifiedEnergyProperty.Principal`](../../Canteen/ITA/S13/SpecifiedEnergyProperty.lean#L51), [`Canteen.ITA.SpecifiedEnergyProperty.Owner`](../../Canteen/ITA/S13/SpecifiedEnergyProperty.lean#L67), [`Canteen.ITA.SpecifiedEnergyProperty.Owner.exempt`](../../Canteen/ITA/S13/SpecifiedEnergyProperty.lean#L76), [`Canteen.ITA.SpecifiedEnergyProperty.Owner.lessor`](../../Canteen/ITA/S13/SpecifiedEnergyProperty.lean#L82), [`Canteen.ITA.SpecifiedEnergyProperty.Property`](../../Canteen/ITA/S13/SpecifiedEnergyProperty.lean#L89), [`Canteen.ITA.SpecifiedEnergyProperty.specified`](../../Canteen/ITA/S13/SpecifiedEnergyProperty.lean#L107), [`Canteen.ITA.SpecifiedEnergyProperty.Source`](../../Canteen/ITA/S13/SpecifiedEnergyProperty.lean#L112), [`Canteen.ITA.SpecifiedEnergyProperty.incomes`](../../Canteen/ITA/S13/SpecifiedEnergyProperty.lean#L124), [`Canteen.ITA.SpecifiedEnergyProperty.losses`](../../Canteen/ITA/S13/SpecifiedEnergyProperty.lean#L128), [`Canteen.ITA.SpecifiedEnergyProperty.limit`](../../Canteen/ITA/S13/SpecifiedEnergyProperty.lean#L132), [`Canteen.ITA.SpecifiedEnergyProperty.allowed`](../../Canteen/ITA/S13/SpecifiedEnergyProperty.lean#L135), [`Canteen.ITA.SpecifiedEnergyProperty.explain`](../../Canteen/ITA/S13/SpecifiedEnergyProperty.lean#L139), [`Canteen.ITA.SpecifiedEnergyProperty.allowed_le`](../../Canteen/ITA/S13/SpecifiedEnergyProperty.lean#L152), [`Canteen.ITA.SpecifiedEnergyProperty.allowed_le_limit`](../../Canteen/ITA/S13/SpecifiedEnergyProperty.lean#L157), [`Canteen.ITA.SpecifiedEnergyProperty.exempt_full`](../../Canteen/ITA/S13/SpecifiedEnergyProperty.lean#L161), [`Canteen.ITA.SpecifiedEnergyProperty.own_use`](../../Canteen/ITA/S13/SpecifiedEnergyProperty.lean#L164), [`Canteen.ITA.SpecifiedEnergyProperty.other_class`](../../Canteen/ITA/S13/SpecifiedEnergyProperty.lean#L168), [`Canteen.ITA.SpecifiedEnergyProperty.individual_lease`](../../Canteen/ITA/S13/SpecifiedEnergyProperty.lean#L172)
+
+### R538. What leasing property is, computer tax shelter property, patents paid for by use, and railway sidings
+
+**Status:** proven · **Citation:** ITR 1100(8), (9), (9.1), (17) to (20.2) · **Uses:** R211, R96
+
+Leasing property is depreciable property (not rental property, computer tax shelter property or Class 10(w) or 12(n) property) used in the year principally to earn rent, royalty or leasing revenue, an unused year following the first use, but not property leased to a dealer who undertakes to sell the lessor's goods, property committed to before May 26, 1976, or property received from a non-arm's-length person or in a butterfly, or replacing property, that was outside the definition for those reasons; revenue from the use or occupation of property, and ancillary services, is rent unless a corporation, a personally active individual or a partnership two-thirds owned by them uses it in its business. Software and Class 50 and 52 property held as or by a tax shelter investment is computer tax shelter property, whose allowance is limited to the income of the businesses that use it. A patent paid for by use may be deducted at the use-based cost plus the ordinary allowance on the rest, up to the undepreciated capital cost, and a railway siding that does not become the payer's property at 4% a year on the declining balance. Proven: rental and computer tax shelter property are never leasing property, the limits never exceed the amount otherwise allowed or the undepreciated capital cost, a corporation's occupancy revenue from its own business is not rent, and the siding deduction never exceeds what is left.
+
+**Lean:** [`Canteen.ITA.LeasingPropertyRules.Holder`](../../Canteen/ITA/S13/LeasingPropertyRules.lean#L46), [`Canteen.ITA.LeasingPropertyRules.Holder.exempt`](../../Canteen/ITA/S13/LeasingPropertyRules.lean#L57), [`Canteen.ITA.LeasingPropertyRules.Revenue`](../../Canteen/ITA/S13/LeasingPropertyRules.lean#L63), [`Canteen.ITA.LeasingPropertyRules.rentRevenue`](../../Canteen/ITA/S13/LeasingPropertyRules.lean#L71), [`Canteen.ITA.LeasingPropertyRules.principallyRent`](../../Canteen/ITA/S13/LeasingPropertyRules.lean#L74), [`Canteen.ITA.LeasingPropertyRules.Asset`](../../Canteen/ITA/S13/LeasingPropertyRules.lean#L80), [`Canteen.ITA.LeasingPropertyRules.leasing`](../../Canteen/ITA/S13/LeasingPropertyRules.lean#L100), [`Canteen.ITA.LeasingPropertyRules.computerShelter`](../../Canteen/ITA/S13/LeasingPropertyRules.lean#L106), [`Canteen.ITA.LeasingPropertyRules.sum`](../../Canteen/ITA/S13/LeasingPropertyRules.lean#L110), [`Canteen.ITA.LeasingPropertyRules.shelterAllowed`](../../Canteen/ITA/S13/LeasingPropertyRules.lean#L114), [`Canteen.ITA.LeasingPropertyRules.straightLine`](../../Canteen/ITA/S13/LeasingPropertyRules.lean#L121), [`Canteen.ITA.LeasingPropertyRules.class14Patent`](../../Canteen/ITA/S13/LeasingPropertyRules.lean#L124), [`Canteen.ITA.LeasingPropertyRules.class44Patent`](../../Canteen/ITA/S13/LeasingPropertyRules.lean#L129), [`Canteen.ITA.LeasingPropertyRules.siding`](../../Canteen/ITA/S13/LeasingPropertyRules.lean#L134), [`Canteen.ITA.LeasingPropertyRules.explain`](../../Canteen/ITA/S13/LeasingPropertyRules.lean#L138), [`Canteen.ITA.LeasingPropertyRules.rental_not_leasing`](../../Canteen/ITA/S13/LeasingPropertyRules.lean#L146), [`Canteen.ITA.LeasingPropertyRules.shelter_not_leasing`](../../Canteen/ITA/S13/LeasingPropertyRules.lean#L148), [`Canteen.ITA.LeasingPropertyRules.shelterAllowed_le`](../../Canteen/ITA/S13/LeasingPropertyRules.lean#L150), [`Canteen.ITA.LeasingPropertyRules.class14_le`](../../Canteen/ITA/S13/LeasingPropertyRules.lean#L152), [`Canteen.ITA.LeasingPropertyRules.class44_le`](../../Canteen/ITA/S13/LeasingPropertyRules.lean#L154), [`Canteen.ITA.LeasingPropertyRules.corporation_business`](../../Canteen/ITA/S13/LeasingPropertyRules.lean#L156), [`Canteen.ITA.LeasingPropertyRules.siding_le`](../../Canteen/ITA/S13/LeasingPropertyRules.lean#L160)
+
+### R539. Leasehold interests, limited-life property and the Class 14.1 additional allowance
+
+**Status:** proven · **Citation:** ITR 1100(1)(b), (c), (c.1); Schedule III · **Uses:** R96, R476
+
+A tenant's leasehold improvements (Class 13) are written off part by part: each year's cost over the lesser of five years and the number of whole 12-month periods (at most 40) from the start of the year it was incurred to the end of the lease and its first renewal term, never more than what is left, nil once claims and proceeds recover the interest or the class is exhausted, and in the year incurred at half (or 150% for accelerated property), within the class's undepreciated capital cost; limited-life property (Class 14) is written off over its remaining life by days, plus half or a quarter in the first year for accelerated property; and for years ending before 2027 Class 14.1 gets 2% more of the 2017 balance and a top-up to $500. Proven: the Class 13 and 14 deductions never exceed the undepreciated capital cost, a leasehold portion is never more than a fifth of the part or what is left of it, there is always at least one period, and the Class 14.1 addition ends after 2026.
+
+**Lean:** [`Canteen.ITA.LeaseholdsAndLimitedLife.months`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L46), [`Canteen.ITA.LeaseholdsAndLimitedLife.periods`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L51), [`Canteen.ITA.LeaseholdsAndLimitedLife.Kind`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L54), [`Canteen.ITA.LeaseholdsAndLimitedLife.Part`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L63), [`Canteen.ITA.LeaseholdsAndLimitedLife.Part.leaseEnd`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L81), [`Canteen.ITA.LeaseholdsAndLimitedLife.Part.portion`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L84), [`Canteen.ITA.LeaseholdsAndLimitedLife.Part.allowance`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L88), [`Canteen.ITA.LeaseholdsAndLimitedLife.total`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L97), [`Canteen.ITA.LeaseholdsAndLimitedLife.class13`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L101), [`Canteen.ITA.LeaseholdsAndLimitedLife.Incentive`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L108), [`Canteen.ITA.LeaseholdsAndLimitedLife.LimitedLife`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L114), [`Canteen.ITA.LeaseholdsAndLimitedLife.LimitedLife.apportioned`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L125), [`Canteen.ITA.LeaseholdsAndLimitedLife.LimitedLife.quarters`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L128), [`Canteen.ITA.LeaseholdsAndLimitedLife.LimitedLife.amount`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L135), [`Canteen.ITA.LeaseholdsAndLimitedLife.sumLife`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L137), [`Canteen.ITA.LeaseholdsAndLimitedLife.class14`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L141), [`Canteen.ITA.LeaseholdsAndLimitedLife.Goodwill`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L145), [`Canteen.ITA.LeaseholdsAndLimitedLife.Goodwill.twoPercent`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L160), [`Canteen.ITA.LeaseholdsAndLimitedLife.Goodwill.topUp`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L163), [`Canteen.ITA.LeaseholdsAndLimitedLife.Goodwill.additional`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L166), [`Canteen.ITA.LeaseholdsAndLimitedLife.explain`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L168), [`Canteen.ITA.LeaseholdsAndLimitedLife.class13_le`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L177), [`Canteen.ITA.LeaseholdsAndLimitedLife.portion_le_fifth`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L182), [`Canteen.ITA.LeaseholdsAndLimitedLife.portion_le_left`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L187), [`Canteen.ITA.LeaseholdsAndLimitedLife.periods_pos`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L192), [`Canteen.ITA.LeaseholdsAndLimitedLife.class14_le`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L194), [`Canteen.ITA.LeaseholdsAndLimitedLife.goodwill_after_2026`](../../Canteen/ITA/S13/LeaseholdsAndLimitedLife.lean#L196)
+
+### R540. Inventory bad debts, deemed interest, holding company dividends, non-life insurers and the treaty branch rate
+
+**Status:** proven · **Citation:** ITA 12.4, 80.5, 139.2, 141.1, 219.2 · **Uses:** R77, R46, R178
+
+When inventory on which bad debts were deducted under 20(1)(p) is disposed of, the deductions in excess of the 12(1)(i) recoveries come back into income; a benefit deemed by 80.4 is interest paid on borrowed money for 20(1)(c) and 8(1)(j); a mutual holding corporation's distribution to a policyholder is a dividend of the property's value; a non-life insurer is not a private corporation for safe income, the capital dividend account, 123.3 and the dividend refund; and where a treaty limits only the tax on a wholly-owned subsidiary's dividends, the branch tax rate is that limit. Proven: the inventory inclusion never exceeds the deductions, a non-life insurer has no capital dividend account as a private corporation, and a life insurer is unaffected.
+
+**Lean:** [`Canteen.ITA.ResidualBusinessRules.inventoryInclusion`](../../Canteen/ITA/S12/ResidualBusinessRules.lean#L37), [`Canteen.ITA.ResidualBusinessRules.deemedInterest`](../../Canteen/ITA/S12/ResidualBusinessRules.lean#L43), [`Canteen.ITA.ResidualBusinessRules.mhcDividend`](../../Canteen/ITA/S12/ResidualBusinessRules.lean#L49), [`Canteen.ITA.ResidualBusinessRules.Purpose`](../../Canteen/ITA/S12/ResidualBusinessRules.lean#L54), [`Canteen.ITA.ResidualBusinessRules.isPrivate`](../../Canteen/ITA/S12/ResidualBusinessRules.lean#L62), [`Canteen.ITA.ResidualBusinessRules.branchRate`](../../Canteen/ITA/S12/ResidualBusinessRules.lean#L68), [`Canteen.ITA.ResidualBusinessRules.explain`](../../Canteen/ITA/S12/ResidualBusinessRules.lean#L75), [`Canteen.ITA.ResidualBusinessRules.inclusion_le`](../../Canteen/ITA/S12/ResidualBusinessRules.lean#L82), [`Canteen.ITA.ResidualBusinessRules.not_private_cda`](../../Canteen/ITA/S12/ResidualBusinessRules.lean#L87), [`Canteen.ITA.ResidualBusinessRules.life_insurer_unaffected`](../../Canteen/ITA/S12/ResidualBusinessRules.lean#L90)
 
 ### R70. A corporation's year, to taxable income and tax
 

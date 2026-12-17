@@ -533,6 +533,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S20/DesignatedCountryReserve.lean`: Regulations 8000 to 8006: a bank's prescribed reserve for designated-country exposures
 - `S10/PrescribedInventory.lean`: Regulations 1800 to 1802: the prescribed manner of valuing inventory and livestock
 - `S95/AffiliateComputation.lean`: Paragraphs 95(2)(g.04), (g.1), (g.2), (j), (w) and (x): computing a foreign affiliate's income
+- `S13/HalfYearTransfers.lean`: Regulations 1100(2.01) to (2.4): straddle years and transfers outside the half-year rule
+- `S13/SpecifiedEnergyProperty.lean`: Regulations 1100(24) to (29): specified energy property, whose allowance is limited to the income from it
+- `S13/LeasingPropertyRules.lean`: Regulations 1100(8), (9), (9.1) and (17) to (20.2): leasing property, computer tax shelters, patents, sidings
+- `S13/LeaseholdsAndLimitedLife.lean`: Regulation 1100(1)(b), (c), (c.1) and Schedule III: leaseholds, limited-life property and Class 14.1
+- `S12/ResidualBusinessRules.lean`: Sections 12.4, 80.5, 139.2, 141.1 and 219.2: five small business rules
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

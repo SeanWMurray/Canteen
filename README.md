@@ -602,6 +602,11 @@ Canteen/
     S20/DesignatedCountryReserve.leanITR 8000 to 8006: a bank's prescribed reserve for designated-country exposures
     S10/PrescribedInventory.lean  ITR 1800 to 1802: the prescribed manner of valuing inventory and livestock
     S95/AffiliateComputation.lean 95(2)(g.04), (g.1), (g.2), (j), (w), (x): computing a foreign affiliate's income
+    S13/HalfYearTransfers.lean    ITR 1100(2.01) to (2.4): straddle years and transfers outside the half-year rule
+    S13/SpecifiedEnergyProperty.leanITR 1100(24) to (29): specified energy property
+    S13/LeasingPropertyRules.lean ITR 1100(8), (9), (9.1), (17) to (20.2): leasing property, computer tax shelters, patents and sidings
+    S13/LeaseholdsAndLimitedLife.leanITR 1100(1)(b), (c), (c.1) and Schedule III: leaseholds, limited-life property and Class 14.1
+    S12/ResidualBusinessRules.leanITA 12.4, 80.5, 139.2, 141.1, 219.2: five small business rules
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

@@ -40,7 +40,8 @@ The properties listed are the year's additions to the class that became availabl
 `AvailableForUse`, decide when). Where properties of a class have different factors, A or A.1 is taken from the first
 such property (the formula has one factor for the class). Classes 55 and 56 take their 40% and 30% rates here. Amounts
 are rounded down. `CapitalCostAllowance` applies the same formula with A given; immediate expensing is in
-`ImmediateExpensing`.
+`ImmediateExpensing`; straddle years, amounts left out of D and transfers that skip the half-year rule (1100(2.01)
+to (2.4)) are in `HalfYearTransfers`.
 -/
 
 namespace Canteen.ITA.ReacceleratedIncentive

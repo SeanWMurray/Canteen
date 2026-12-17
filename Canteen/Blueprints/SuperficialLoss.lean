@@ -534,6 +534,11 @@ import Canteen.ITA.S142.DebtAccrualAdjustments
 import Canteen.ITA.S20.DesignatedCountryReserve
 import Canteen.ITA.S10.PrescribedInventory
 import Canteen.ITA.S95.AffiliateComputation
+import Canteen.ITA.S13.HalfYearTransfers
+import Canteen.ITA.S13.SpecifiedEnergyProperty
+import Canteen.ITA.S13.LeasingPropertyRules
+import Canteen.ITA.S13.LeaseholdsAndLimitedLife
+import Canteen.ITA.S12.ResidualBusinessRules
 import Canteen.ITA.S104.EligibleGains
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
@@ -8159,6 +8164,125 @@ def blueprint : Blueprint where
             ``AffiliateComputation.reduction_le, ``AffiliateComputation.wholly_owned,
             ``AffiliateComputation.not_commercial, ``AffiliateComputation.income_or_loss],
           uses := ["R228", "R173"] },
+        { id := "R536", kind := .law, title := "Straddle years, amounts left out of the accelerated additions, and transfers that skip the half-year rule", citation := "ITR 1100(2.01), (2.011), (2.02), (2.021), (2.2), (2.21), (2.3), (2.4)"
+          statement := "In a taxation year that straddles a change in the first-year factor (2023 into 2024, 2025 into 2026, and " ++
+            "for A.1 2029 into 2030, 2031 into 2032, and 2026 into 2027 for Classes 44, 46 and 50), the factor is the " ++
+            "average of the two calendar years' factors weighted by what became available for use in each; amounts " ++
+            "incurred on property that is accelerated only because no one claimed CCA on it before are left out of D, " ++
+            "and go into F, if incurred before the cutoff (unless bought from a dealer's inventory) or deemed " ++
+            "deducted later; property acquired from a non-arm's-length person or in a butterfly, which the transferor " ++
+            "had owned from at least 364 days before the end of the acquirer's year, is not subject to the half-year " ++
+            "rule, becomes available for use when it did for the transferor, and leaves the transferor's G; deemed " ++
+            "reacquisitions count as such transfers; and Class 10 property that would be Class 16(e) is disposed of " ++
+            "as Class 16. Proven: what is left out never exceeds what was incurred, a property the transfer rule " ++
+            "reaches is never in F, the transferor's G is then nil, a 251(5)(b) right alone does not qualify, and " ++
+            "outside the straddle years the factor is the year end's."
+          lean := [``HalfYearTransfers.Year, ``HalfYearTransfers.blend, ``HalfYearTransfers.spans,
+            ``HalfYearTransfers.aStraddle, ``HalfYearTransfers.a1ce, ``HalfYearTransfers.a1Straddle,
+            ``HalfYearTransfers.aFor, ``HalfYearTransfers.a1For, ``HalfYearTransfers.Incentive,
+            ``HalfYearTransfers.cutoff, ``HalfYearTransfers.Incurred, ``HalfYearTransfers.leftOut,
+            ``HalfYearTransfers.total, ``HalfYearTransfers.leftOutSum, ``HalfYearTransfers.inD,
+            ``HalfYearTransfers.toF, ``HalfYearTransfers.Transfer,
+            ``HalfYearTransfers.Transfer.ownedLongEnough, ``HalfYearTransfers.Transfer.applies,
+            ``HalfYearTransfers.Transfer.availableForUse, ``HalfYearTransfers.Transfer.property,
+            ``HalfYearTransfers.deemedReacquisition, ``HalfYearTransfers.Transfer.transferorG,
+            ``HalfYearTransfers.proceedsClass, ``HalfYearTransfers.explain, ``HalfYearTransfers.leftOut_le,
+            ``HalfYearTransfers.toF_le, ``HalfYearTransfers.applies_not_in_F,
+            ``HalfYearTransfers.transferor_nil, ``HalfYearTransfers.right_alone,
+            ``HalfYearTransfers.no_straddle],
+          uses := ["R476"] },
+        { id := "R537", kind := .law, title := "Specified energy property: capital cost allowance limited to the income from it", citation := "ITR 1100(24) to (29)"
+          statement := "Capital cost allowance on Class 34, 43.1, 43.2, 47 and 48 property that is specified energy property may " ++
+            "not exceed the taxpayer's income from those classes (other property of the classes after its maximum " ++
+            "allowance, specified energy property before it, with its share of partnerships') less its losses from " ++
+            "specified energy property, unless its principal business is manufacturing or processing, mining or " ++
+            "energy. Property is specified energy property unless the owner uses it in its own Canadian business or " ++
+            "Canadian property, or a leasing or energy equipment corporation with at least 90% of its gross revenue " ++
+            "from that business leases it to such a user or an exempt corporation; Class 34 property acquired before " ++
+            "February 10, 1988, 1988 and 1989 commitments, transfers from a non-arm's-length person whose property " ++
+            "was excluded and replacements of excluded property are outside it. Proven: the allowance never exceeds " ++
+            "the amount otherwise allowed or, unless exempt, the limit; an exempt owner claims in full; property used " ++
+            "in the owner's own business or outside the five classes is never specified energy property; and an " ++
+            "individual's leases never take it out."
+          lean := [``SpecifiedEnergyProperty.energyClass, ``SpecifiedEnergyProperty.Principal,
+            ``SpecifiedEnergyProperty.Owner, ``SpecifiedEnergyProperty.Owner.exempt,
+            ``SpecifiedEnergyProperty.Owner.lessor, ``SpecifiedEnergyProperty.Property,
+            ``SpecifiedEnergyProperty.specified, ``SpecifiedEnergyProperty.Source,
+            ``SpecifiedEnergyProperty.incomes, ``SpecifiedEnergyProperty.losses,
+            ``SpecifiedEnergyProperty.limit, ``SpecifiedEnergyProperty.allowed,
+            ``SpecifiedEnergyProperty.explain, ``SpecifiedEnergyProperty.allowed_le,
+            ``SpecifiedEnergyProperty.allowed_le_limit, ``SpecifiedEnergyProperty.exempt_full,
+            ``SpecifiedEnergyProperty.own_use, ``SpecifiedEnergyProperty.other_class,
+            ``SpecifiedEnergyProperty.individual_lease],
+          uses := ["R96", "R211"] },
+        { id := "R538", kind := .law, title := "What leasing property is, computer tax shelter property, patents paid for by use, and railway sidings", citation := "ITR 1100(8), (9), (9.1), (17) to (20.2)"
+          statement := "Leasing property is depreciable property (not rental property, computer tax shelter property or Class " ++
+            "10(w) or 12(n) property) used in the year principally to earn rent, royalty or leasing revenue, an " ++
+            "unused year following the first use, but not property leased to a dealer who undertakes to sell the " ++
+            "lessor's goods, property committed to before May 26, 1976, or property received from a non-arm's-length " ++
+            "person or in a butterfly, or replacing property, that was outside the definition for those reasons; " ++
+            "revenue from the use or occupation of property, and ancillary services, is rent unless a corporation, a " ++
+            "personally active individual or a partnership two-thirds owned by them uses it in its business. Software " ++
+            "and Class 50 and 52 property held as or by a tax shelter investment is computer tax shelter property, " ++
+            "whose allowance is limited to the income of the businesses that use it. A patent paid for by use may be " ++
+            "deducted at the use-based cost plus the ordinary allowance on the rest, up to the undepreciated capital " ++
+            "cost, and a railway siding that does not become the payer's property at 4% a year on the declining " ++
+            "balance. Proven: rental and computer tax shelter property are never leasing property, the limits never " ++
+            "exceed the amount otherwise allowed or the undepreciated capital cost, a corporation's occupancy revenue " ++
+            "from its own business is not rent, and the siding deduction never exceeds what is left."
+          lean := [``LeasingPropertyRules.Holder, ``LeasingPropertyRules.Holder.exempt,
+            ``LeasingPropertyRules.Revenue, ``LeasingPropertyRules.rentRevenue,
+            ``LeasingPropertyRules.principallyRent, ``LeasingPropertyRules.Asset,
+            ``LeasingPropertyRules.leasing, ``LeasingPropertyRules.computerShelter,
+            ``LeasingPropertyRules.sum, ``LeasingPropertyRules.shelterAllowed,
+            ``LeasingPropertyRules.straightLine, ``LeasingPropertyRules.class14Patent,
+            ``LeasingPropertyRules.class44Patent, ``LeasingPropertyRules.siding,
+            ``LeasingPropertyRules.explain, ``LeasingPropertyRules.rental_not_leasing,
+            ``LeasingPropertyRules.shelter_not_leasing, ``LeasingPropertyRules.shelterAllowed_le,
+            ``LeasingPropertyRules.class14_le, ``LeasingPropertyRules.class44_le,
+            ``LeasingPropertyRules.corporation_business, ``LeasingPropertyRules.siding_le],
+          uses := ["R211", "R96"] },
+        { id := "R539", kind := .law, title := "Leasehold interests, limited-life property and the Class 14.1 additional allowance", citation := "ITR 1100(1)(b), (c), (c.1); Schedule III"
+          statement := "A tenant's leasehold improvements (Class 13) are written off part by part: each year's cost over the " ++
+            "lesser of five years and the number of whole 12-month periods (at most 40) from the start of the year it " ++
+            "was incurred to the end of the lease and its first renewal term, never more than what is left, nil once " ++
+            "claims and proceeds recover the interest or the class is exhausted, and in the year incurred at half (or " ++
+            "150% for accelerated property), within the class's undepreciated capital cost; limited-life property " ++
+            "(Class 14) is written off over its remaining life by days, plus half or a quarter in the first year for " ++
+            "accelerated property; and for years ending before 2027 Class 14.1 gets 2% more of the 2017 balance and a " ++
+            "top-up to $500. Proven: the Class 13 and 14 deductions never exceed the undepreciated capital cost, a " ++
+            "leasehold portion is never more than a fifth of the part or what is left of it, there is always at least " ++
+            "one period, and the Class 14.1 addition ends after 2026."
+          lean := [``LeaseholdsAndLimitedLife.months, ``LeaseholdsAndLimitedLife.periods,
+            ``LeaseholdsAndLimitedLife.Kind, ``LeaseholdsAndLimitedLife.Part,
+            ``LeaseholdsAndLimitedLife.Part.leaseEnd, ``LeaseholdsAndLimitedLife.Part.portion,
+            ``LeaseholdsAndLimitedLife.Part.allowance, ``LeaseholdsAndLimitedLife.total,
+            ``LeaseholdsAndLimitedLife.class13, ``LeaseholdsAndLimitedLife.Incentive,
+            ``LeaseholdsAndLimitedLife.LimitedLife, ``LeaseholdsAndLimitedLife.LimitedLife.apportioned,
+            ``LeaseholdsAndLimitedLife.LimitedLife.quarters, ``LeaseholdsAndLimitedLife.LimitedLife.amount,
+            ``LeaseholdsAndLimitedLife.sumLife, ``LeaseholdsAndLimitedLife.class14,
+            ``LeaseholdsAndLimitedLife.Goodwill, ``LeaseholdsAndLimitedLife.Goodwill.twoPercent,
+            ``LeaseholdsAndLimitedLife.Goodwill.topUp, ``LeaseholdsAndLimitedLife.Goodwill.additional,
+            ``LeaseholdsAndLimitedLife.explain, ``LeaseholdsAndLimitedLife.class13_le,
+            ``LeaseholdsAndLimitedLife.portion_le_fifth, ``LeaseholdsAndLimitedLife.portion_le_left,
+            ``LeaseholdsAndLimitedLife.periods_pos, ``LeaseholdsAndLimitedLife.class14_le,
+            ``LeaseholdsAndLimitedLife.goodwill_after_2026],
+          uses := ["R96", "R476"] },
+        { id := "R540", kind := .law, title := "Inventory bad debts, deemed interest, holding company dividends, non-life insurers and the treaty branch rate", citation := "ITA 12.4, 80.5, 139.2, 141.1, 219.2"
+          statement := "When inventory on which bad debts were deducted under 20(1)(p) is disposed of, the deductions in excess " ++
+            "of the 12(1)(i) recoveries come back into income; a benefit deemed by 80.4 is interest paid on borrowed " ++
+            "money for 20(1)(c) and 8(1)(j); a mutual holding corporation's distribution to a policyholder is a " ++
+            "dividend of the property's value; a non-life insurer is not a private corporation for safe income, the " ++
+            "capital dividend account, 123.3 and the dividend refund; and where a treaty limits only the tax on a " ++
+            "wholly-owned subsidiary's dividends, the branch tax rate is that limit. Proven: the inventory inclusion " ++
+            "never exceeds the deductions, a non-life insurer has no capital dividend account as a private " ++
+            "corporation, and a life insurer is unaffected."
+          lean := [``ResidualBusinessRules.inventoryInclusion, ``ResidualBusinessRules.deemedInterest,
+            ``ResidualBusinessRules.mhcDividend, ``ResidualBusinessRules.Purpose,
+            ``ResidualBusinessRules.isPrivate, ``ResidualBusinessRules.branchRate,
+            ``ResidualBusinessRules.explain, ``ResidualBusinessRules.inclusion_le,
+            ``ResidualBusinessRules.not_private_cda, ``ResidualBusinessRules.life_insurer_unaffected],
+          uses := ["R77", "R46", "R178"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
