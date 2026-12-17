@@ -6,7 +6,7 @@ files and module headers, with ranges expanded, and compared them against the Ac
 read. A second pass read every module header's list of what it leaves out, because a subsection can be cited while some
 of its paragraphs are not encoded. A third pass looked for sections with no subsections that no module header sets out,
 since a passing mention ("section 68 does not apply") had hidden them from the first. The gaps the three passes found
-are encoded in R449 to R482, a fourth, a fifth and a sixth pass (below) added R483 to R541 and R543 to R591, and the stale "not encoded" notes
+are encoded in R449 to R482, a fourth, a fifth and a sixth pass (below) added R483 to R541 and R543 to R596, and the stale "not encoded" notes
 were corrected. What follows is what the passes left out, and why.
 
 ## Obsolete or transitional
@@ -470,6 +470,21 @@ affiliate's year ended then (5907(8), (8.1), `SurplusStubPeriods`, R590).
 Tax on an affiliate's FAPI drops out of its underlying foreign tax when a specified owner holds a pertinent entity
 that foreign law treats as less than fully owned, the surplus counterpart of the 91(4.1) generator rule (5907(1.03)
 to (1.09), `SurplusGenerators`, R591).
+Where a shareholder affiliate pays foreign tax on a transparent affiliate's income, it bears only its own stand-alone
+tax and the transparent affiliate's tax, losses and payments are reflected in its surplus as for a consolidated group
+(5907(1.091), (1.092), `TransparentAffiliates`, R592).
+The FAPI that 128.1(1)(d) adds when a foreign affiliate becomes resident in Canada, previously given, is now
+computed from its taxable and hybrid surplus and underlying taxes under 5907(13) to (15) (`ImmigratingAffiliate`,
+R593).
+Consolidated groups also reach affiliates of related Canadian corporations (5907(1.11)), and a transparent affiliate
+below a group member or a group relief claimant has its income, tax and losses treated as that member's in the same
+kind of surplus (5907(1.12), (1.13), (1.21), (1.22), `GroupTransparency`, R594).
+The general surplus rules (arm's length acquisitions resident in a treaty country all year, the 1972 acquisition date,
+subnational taxes, the calculating currency, and information exchange agreements taking effect from the start of the
+affiliate's year) are in `SurplusGeneralRules` (5907(1.01), (1.02), (3) to (6), (11.11), R595).
+The exceptions that switch off the designated-person exclusions in 5907(2)(f)(ii), (j)(iii) and (5.1) for a transfer to
+a sister affiliate that leaves the group within 90 days (by a share sale) or 180 days (after a foreign merger) are in
+`DesignatedPersonExceptions` (5907(2.01), (2.011), R596).
 The other Regulations no module cites are withholding and information-return rules,
 elections' forms, registered plans, pensions, spent resource allowances (1201 to 1212) and prescribed lists.
 

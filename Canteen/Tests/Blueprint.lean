@@ -689,6 +689,11 @@ R588: proven
 R589: proven
 R590: proven
 R591: proven
+R592: proven
+R593: proven
+R594: proven
+R595: proven
+R596: proven
 R70: proven
 R87: proven
 R94: proven

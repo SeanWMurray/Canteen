@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 631 statements:** 612 proven, 16 encoded, 3 not formalized.
+**Status of the 636 statements:** 617 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -631,16 +631,21 @@ graph TD
   n618["R589 · Electing book depreciation in a treaty affiliate's earnings: Regulations 5907(2.1) to (2.4), (2.6)"]:::proven
   n619["R590 · Foreign mergers and FAPI stub periods in the surplus computations: Regulations 5907(8), (8.1)"]:::proven
   n620["R591 · Foreign tax credit generators in underlying foreign tax: Regulations 5907(1.03) to (1.09)"]:::proven
-  n621["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n622["R87 · The student loan interest credit"]:::proven
-  n623["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n624["R35 · An individual's year, to taxable income and tax"]:::proven
-  n625["R48 · The minimum tax"]:::proven
-  n626["R11 · The principal residence exemption"]:::proven
-  n627["R2 · Cost of the substituted property"]:::proven
-  n628["N1 · Inputs decided by other provisions"]:::notFormalized
-  n629["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n630["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n621["R592 · Tax paid by a shareholder affiliate on a transparent affiliate's income: Regulations 5907(1.091), (1.092)"]:::proven
+  n622["R593 · The FAPI of a foreign affiliate that becomes resident in Canada: Regulations 5907(13) to (15)"]:::proven
+  n623["R594 · Consolidated groups with related Canadian owners and transparent affiliates: Regulations 5907(1.11) to (1.13), (1.21), (1.22)"]:::proven
+  n624["R595 · General rules for the surplus computations: Regulations 5907(1.01), (1.02), (3) to (6), (11.11)"]:::proven
+  n625["R596 · Designated-person exceptions for transfers on the way out of the group: Regulations 5907(2.01) and (2.011)"]:::proven
+  n626["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n627["R87 · The student loan interest credit"]:::proven
+  n628["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n629["R35 · An individual's year, to taxable income and tax"]:::proven
+  n630["R48 · The minimum tax"]:::proven
+  n631["R11 · The principal residence exemption"]:::proven
+  n632["R2 · Cost of the substituted property"]:::proven
+  n633["N1 · Inputs decided by other provisions"]:::notFormalized
+  n634["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n635["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1757,59 +1762,66 @@ graph TD
   n603 --> n618
   n357 --> n619
   n357 --> n620
-  n44 --> n621
-  n45 --> n621
-  n57 --> n621
-  n60 --> n621
-  n77 --> n621
-  n78 --> n621
-  n80 --> n621
-  n101 --> n621
-  n102 --> n621
-  n103 --> n621
-  n44 --> n624
-  n45 --> n624
-  n53 --> n624
-  n55 --> n624
-  n56 --> n624
-  n58 --> n624
-  n73 --> n624
-  n74 --> n624
-  n75 --> n624
-  n76 --> n624
-  n81 --> n624
-  n82 --> n624
-  n83 --> n624
-  n84 --> n624
-  n85 --> n624
-  n87 --> n624
-  n88 --> n624
-  n89 --> n624
-  n90 --> n624
-  n91 --> n624
-  n92 --> n624
-  n93 --> n624
-  n94 --> n624
-  n97 --> n624
-  n100 --> n624
-  n622 --> n624
-  n623 --> n624
-  n624 --> n625
+  n608 --> n621
+  n202 --> n622
+  n347 --> n622
+  n608 --> n623
+  n513 --> n624
+  n603 --> n625
+  n609 --> n625
   n44 --> n626
-  n50 --> n626
-  n11 --> n627
-  n1 --> n628
-  n5 --> n628
-  n6 --> n628
-  n8 --> n628
-  n37 --> n628
-  n627 --> n628
-  n38 --> n628
-  n30 --> n629
-  n32 --> n630
-  n34 --> n630
-  n39 --> n630
-  n42 --> n630
+  n45 --> n626
+  n57 --> n626
+  n60 --> n626
+  n77 --> n626
+  n78 --> n626
+  n80 --> n626
+  n101 --> n626
+  n102 --> n626
+  n103 --> n626
+  n44 --> n629
+  n45 --> n629
+  n53 --> n629
+  n55 --> n629
+  n56 --> n629
+  n58 --> n629
+  n73 --> n629
+  n74 --> n629
+  n75 --> n629
+  n76 --> n629
+  n81 --> n629
+  n82 --> n629
+  n83 --> n629
+  n84 --> n629
+  n85 --> n629
+  n87 --> n629
+  n88 --> n629
+  n89 --> n629
+  n90 --> n629
+  n91 --> n629
+  n92 --> n629
+  n93 --> n629
+  n94 --> n629
+  n97 --> n629
+  n100 --> n629
+  n627 --> n629
+  n628 --> n629
+  n629 --> n630
+  n44 --> n631
+  n50 --> n631
+  n11 --> n632
+  n1 --> n633
+  n5 --> n633
+  n6 --> n633
+  n8 --> n633
+  n37 --> n633
+  n632 --> n633
+  n38 --> n633
+  n30 --> n634
+  n32 --> n635
+  n34 --> n635
+  n39 --> n635
+  n42 --> n635
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2447,16 +2459,21 @@ graph TD
   n618["R589"]:::proven
   n619["R590"]:::proven
   n620["R591"]:::proven
-  n621["R70"]:::proven
-  n622["R87"]:::proven
-  n623["R94"]:::proven
-  n624["R35"]:::proven
-  n625["R48"]:::proven
-  n626["R11"]:::proven
-  n627["R2"]:::proven
-  n628["N1"]:::notFormalized
-  n629["N2"]:::notFormalized
-  n630["N4"]:::notFormalized
+  n621["R592"]:::proven
+  n622["R593"]:::proven
+  n623["R594"]:::proven
+  n624["R595"]:::proven
+  n625["R596"]:::proven
+  n626["R70"]:::proven
+  n627["R87"]:::proven
+  n628["R94"]:::proven
+  n629["R35"]:::proven
+  n630["R48"]:::proven
+  n631["R11"]:::proven
+  n632["R2"]:::proven
+  n633["N1"]:::notFormalized
+  n634["N2"]:::notFormalized
+  n635["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3661,68 +3678,75 @@ graph TD
   n603 --> n618
   n357 --> n619
   n357 --> n620
-  n44 --> n621
-  n57 --> n621
-  n45 --> n621
-  n101 --> n621
-  n102 --> n621
-  n103 --> n621
-  n78 --> n621
-  n77 --> n621
-  n80 --> n621
-  n60 -.-> n621
-  n93 --> n624
-  n55 --> n624
-  n94 --> n624
-  n81 --> n624
-  n91 --> n624
-  n84 --> n624
-  n58 --> n624
-  n87 --> n624
-  n97 --> n624
-  n623 --> n624
-  n44 --> n624
-  n73 --> n624
-  n56 --> n624
-  n100 --> n624
-  n92 --> n624
-  n85 --> n624
-  n53 --> n624
-  n45 --> n624
-  n89 --> n624
-  n90 --> n624
-  n622 --> n624
-  n82 --> n624
-  n74 --> n624
-  n83 --> n624
-  n76 --> n624
-  n75 --> n624
-  n88 -.-> n624
-  n55 --> n625
-  n624 --> n625
-  n81 --> n625
-  n91 --> n625
-  n84 --> n625
-  n58 --> n625
-  n87 --> n625
-  n73 --> n625
-  n45 --> n625
-  n100 --> n625
-  n44 -.-> n626
-  n50 -.-> n626
-  n11 -.-> n627
-  n1 -.-> n628
-  n5 -.-> n628
-  n6 -.-> n628
-  n8 -.-> n628
-  n37 -.-> n628
-  n627 -.-> n628
-  n38 -.-> n628
-  n30 -.-> n629
-  n32 -.-> n630
-  n34 -.-> n630
-  n39 -.-> n630
-  n42 -.-> n630
+  n608 --> n621
+  n202 -.-> n622
+  n347 -.-> n622
+  n608 --> n623
+  n513 -.-> n624
+  n603 --> n625
+  n609 --> n625
+  n44 --> n626
+  n57 --> n626
+  n45 --> n626
+  n101 --> n626
+  n102 --> n626
+  n103 --> n626
+  n78 --> n626
+  n77 --> n626
+  n80 --> n626
+  n60 -.-> n626
+  n93 --> n629
+  n55 --> n629
+  n94 --> n629
+  n81 --> n629
+  n91 --> n629
+  n84 --> n629
+  n58 --> n629
+  n87 --> n629
+  n97 --> n629
+  n628 --> n629
+  n44 --> n629
+  n73 --> n629
+  n56 --> n629
+  n100 --> n629
+  n92 --> n629
+  n85 --> n629
+  n53 --> n629
+  n45 --> n629
+  n89 --> n629
+  n90 --> n629
+  n627 --> n629
+  n82 --> n629
+  n74 --> n629
+  n83 --> n629
+  n76 --> n629
+  n75 --> n629
+  n88 -.-> n629
+  n55 --> n630
+  n629 --> n630
+  n81 --> n630
+  n91 --> n630
+  n84 --> n630
+  n58 --> n630
+  n87 --> n630
+  n73 --> n630
+  n45 --> n630
+  n100 --> n630
+  n44 -.-> n631
+  n50 -.-> n631
+  n11 -.-> n632
+  n1 -.-> n633
+  n5 -.-> n633
+  n6 -.-> n633
+  n8 -.-> n633
+  n37 -.-> n633
+  n632 -.-> n633
+  n38 -.-> n633
+  n30 -.-> n634
+  n32 -.-> n635
+  n34 -.-> n635
+  n39 -.-> n635
+  n42 -.-> n635
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -8709,6 +8733,46 @@ For the surplus computations, an affiliate formed on a foreign merger starts its
 Income or profits tax on a foreign affiliate's foreign accrual property income does not count toward its underlying foreign tax for a year if, at any time in the year, a specified owner (the corporation, its affiliates, their partnerships, or a related Canadian person whose affiliate funded the affiliate as part of the series other than by arm's length debt or shares) is considered under the foreign law to own less than all the shares, or a lesser share of the income, of a pertinent person or partnership (the affiliate, equity-linked affiliates, their partnerships, and the funding chain). Differences solely in entity classification or in computing or allocating partnership income do not count; shares whose dividends are deductible abroad always do. Proven: tax on active earnings always counts; classification-only differences are not generators; deductible dividends are; unrelated holders and arm's length funding are outside the rule; and the result matches the 91(4.1) rule for foreign accrual tax on the same chain.
 
 **Lean:** [`Canteen.ITA.SurplusGenerators.Owner.specified`](../../Canteen/ITA/Reg5900/SurplusGenerators.lean#L51), [`Canteen.ITA.SurplusGenerators.Entity.pertinent`](../../Canteen/ITA/Reg5900/SurplusGenerators.lean#L68), [`Canteen.ITA.SurplusGenerators.Link.generator`](../../Canteen/ITA/Reg5900/SurplusGenerators.lean#L80), [`Canteen.ITA.SurplusGenerators.counted`](../../Canteen/ITA/Reg5900/SurplusGenerators.lean#L90), [`Canteen.ITA.SurplusGenerators.explain`](../../Canteen/ITA/Reg5900/SurplusGenerators.lean#L94), [`Canteen.ITA.SurplusGenerators.active_counts`](../../Canteen/ITA/Reg5900/SurplusGenerators.lean#L101), [`Canteen.ITA.SurplusGenerators.classification_only`](../../Canteen/ITA/Reg5900/SurplusGenerators.lean#L104), [`Canteen.ITA.SurplusGenerators.deductible_dividends`](../../Canteen/ITA/Reg5900/SurplusGenerators.lean#L109), [`Canteen.ITA.SurplusGenerators.other_owner`](../../Canteen/ITA/Reg5900/SurplusGenerators.lean#L113), [`Canteen.ITA.SurplusGenerators.arms_length_funding`](../../Canteen/ITA/Reg5900/SurplusGenerators.lean#L116), [`Canteen.ITA.SurplusGenerators.parallels_fat`](../../Canteen/ITA/Reg5900/SurplusGenerators.lean#L120), [`Canteen.ITA.SurplusGenerators.explain_sound`](../../Canteen/ITA/Reg5900/SurplusGenerators.lean#L129)
+
+### R592. Tax paid by a shareholder affiliate on a transparent affiliate's income: Regulations 5907(1.091), (1.092)
+
+**Status:** proven · **Citation:** ITR 5907(1.091), (1.092) · **Uses:** R579
+
+Where a foreign affiliate with an equity percentage in another affiliate is liable under the foreign law for tax on both its own and the other's income (other than solely as a consolidated group member), the shareholder affiliate is treated as paying only its stand-alone tax; the transparent affiliate's stand-alone tax comes out of the shareholder affiliate's exempt, hybrid or taxable surplus, with the matching underlying tax added; savings from the transparent affiliate's losses go back into the surplus the loss reduced; payments between them for that tax or those losses are the transparent affiliate's tax paid or refund and reverse the shareholder affiliate's adjustments; and payments between transparent affiliates pass through the shareholder affiliate. Proven: consolidated filing alone is outside the rule; the shareholder affiliate bears only its stand-alone tax; a transparent affiliate that settles its own tax and losses leaves the surplus unchanged; and without the rule nothing is adjusted.
+
+**Lean:** [`Canteen.ITA.TransparentAffiliates.Conditions.applies`](../../Canteen/ITA/Reg5900/TransparentAffiliates.lean#L47), [`Canteen.ITA.TransparentAffiliates.shareholderTax`](../../Canteen/ITA/Reg5900/TransparentAffiliates.lean#L50), [`Canteen.ITA.TransparentAffiliates.adjustments`](../../Canteen/ITA/Reg5900/TransparentAffiliates.lean#L54), [`Canteen.ITA.TransparentAffiliates.transparentTax`](../../Canteen/ITA/Reg5900/TransparentAffiliates.lean#L58), [`Canteen.ITA.TransparentAffiliates.transparentRefund`](../../Canteen/ITA/Reg5900/TransparentAffiliates.lean#L60), [`Canteen.ITA.TransparentAffiliates.routed`](../../Canteen/ITA/Reg5900/TransparentAffiliates.lean#L62), [`Canteen.ITA.TransparentAffiliates.explain`](../../Canteen/ITA/Reg5900/TransparentAffiliates.lean#L66), [`Canteen.ITA.TransparentAffiliates.consolidated_excluded`](../../Canteen/ITA/Reg5900/TransparentAffiliates.lean#L74), [`Canteen.ITA.TransparentAffiliates.standalone_only`](../../Canteen/ITA/Reg5900/TransparentAffiliates.lean#L78), [`Canteen.ITA.TransparentAffiliates.settled_neutral`](../../Canteen/ITA/Reg5900/TransparentAffiliates.lean#L82), [`Canteen.ITA.TransparentAffiliates.off_nothing`](../../Canteen/ITA/Reg5900/TransparentAffiliates.lean#L89), [`Canteen.ITA.TransparentAffiliates.explain_sound`](../../Canteen/ITA/Reg5900/TransparentAffiliates.lean#L93)
+
+### R593. The FAPI of a foreign affiliate that becomes resident in Canada: Regulations 5907(13) to (15)
+
+**Status:** proven · **Citation:** ITR 5907(13)-(15); ITA 128.1(1)(d) · **Uses:** R173, R318
+
+When a foreign affiliate of a Canadian taxpayer becomes resident in Canada, 128.1(1)(d) includes a prescribed amount in its FAPI for its last foreign year: X + Y. X is the affiliate's taxable surplus (less FAPI net earnings, adjusted for the foreign tax its deemed dispositions would have attracted or refunded beyond treaty relief) in excess of the grossed-up underlying foreign tax not related to FAPI, times the relevant tax factor less one, plus the net 92(1) additions already taxed. Y is the hybrid surplus, adjusted the same way, in excess of the hybrid underlying tax times the factor less one half, plus half the hybrid surplus. Proven: treaty relief never counts more than the notional tax; with no surplus nothing is prescribed; and a deficit alone never produces a prescribed amount.
+
+**Lean:** [`Canteen.ITA.ImmigratingAffiliate.Notional.excess`](../../Canteen/ITA/Reg5900/ImmigratingAffiliate.lean#L42), [`Canteen.ITA.ImmigratingAffiliate.total`](../../Canteen/ITA/Reg5900/ImmigratingAffiliate.lean#L44), [`Canteen.ITA.ImmigratingAffiliate.Accounts.xa`](../../Canteen/ITA/Reg5900/ImmigratingAffiliate.lean#L73), [`Canteen.ITA.ImmigratingAffiliate.Accounts.g`](../../Canteen/ITA/Reg5900/ImmigratingAffiliate.lean#L78), [`Canteen.ITA.ImmigratingAffiliate.Accounts.xb`](../../Canteen/ITA/Reg5900/ImmigratingAffiliate.lean#L82), [`Canteen.ITA.ImmigratingAffiliate.Accounts.x`](../../Canteen/ITA/Reg5900/ImmigratingAffiliate.lean#L86), [`Canteen.ITA.ImmigratingAffiliate.Accounts.ya`](../../Canteen/ITA/Reg5900/ImmigratingAffiliate.lean#L88), [`Canteen.ITA.ImmigratingAffiliate.Accounts.u`](../../Canteen/ITA/Reg5900/ImmigratingAffiliate.lean#L93), [`Canteen.ITA.ImmigratingAffiliate.Accounts.yb`](../../Canteen/ITA/Reg5900/ImmigratingAffiliate.lean#L98), [`Canteen.ITA.ImmigratingAffiliate.Accounts.y`](../../Canteen/ITA/Reg5900/ImmigratingAffiliate.lean#L101), [`Canteen.ITA.ImmigratingAffiliate.prescribed`](../../Canteen/ITA/Reg5900/ImmigratingAffiliate.lean#L103), [`Canteen.ITA.ImmigratingAffiliate.withPrescribed`](../../Canteen/ITA/Reg5900/ImmigratingAffiliate.lean#L108), [`Canteen.ITA.ImmigratingAffiliate.explain`](../../Canteen/ITA/Reg5900/ImmigratingAffiliate.lean#L113), [`Canteen.ITA.ImmigratingAffiliate.excess_le`](../../Canteen/ITA/Reg5900/ImmigratingAffiliate.lean#L120), [`Canteen.ITA.ImmigratingAffiliate.empty_nil`](../../Canteen/ITA/Reg5900/ImmigratingAffiliate.lean#L123), [`Canteen.ITA.ImmigratingAffiliate.deficit_nil`](../../Canteen/ITA/Reg5900/ImmigratingAffiliate.lean#L127), [`Canteen.ITA.ImmigratingAffiliate.explain_sound`](../../Canteen/ITA/Reg5900/ImmigratingAffiliate.lean#L137)
+
+### R594. Consolidated groups with related Canadian owners and transparent affiliates: Regulations 5907(1.11) to (1.13), (1.21), (1.22)
+
+**Status:** proven · **Citation:** ITR 5907(1.11)-(1.13), (1.21), (1.22) · **Uses:** R579
+
+For the consolidated group rule, a foreign affiliate of a related Canadian corporation (other than one related only through a 251(5)(b) right) counts as the corporation's affiliate. Where a secondary affiliate of a consolidated group is taxed on a transparent affiliate's income, that income is in the secondary affiliate's surplus of the same kind and the added stand-alone tax reduces the primary affiliate's surplus of that kind; the transparent affiliate's losses used by the group, or claimed by a shareholder affiliate under group relief, are the member's own losses, reducing the same kind of surplus. Proven: a 251(5)(b) right alone does not bring an affiliate in; the transparent affiliate's tax reduces the primary affiliate's surplus in the category its income increased; the income enters the member's surplus exactly; and losses keep their category.
+
+**Lean:** [`Canteen.ITA.GroupTransparency.deemedAffiliate`](../../Canteen/ITA/Reg5900/GroupTransparency.lean#L38), [`Canteen.ITA.GroupTransparency.applies13`](../../Canteen/ITA/Reg5900/GroupTransparency.lean#L55), [`Canteen.ITA.GroupTransparency.memberSurplus`](../../Canteen/ITA/Reg5900/GroupTransparency.lean#L59), [`Canteen.ITA.GroupTransparency.asMember`](../../Canteen/ITA/Reg5900/GroupTransparency.lean#L62), [`Canteen.ITA.GroupTransparency.lossSurplus`](../../Canteen/ITA/Reg5900/GroupTransparency.lean#L68), [`Canteen.ITA.GroupTransparency.asReliefLoss`](../../Canteen/ITA/Reg5900/GroupTransparency.lean#L72), [`Canteen.ITA.GroupTransparency.explain`](../../Canteen/ITA/Reg5900/GroupTransparency.lean#L75), [`Canteen.ITA.GroupTransparency.right_only`](../../Canteen/ITA/Reg5900/GroupTransparency.lean#L83), [`Canteen.ITA.GroupTransparency.tax_follows_income`](../../Canteen/ITA/Reg5900/GroupTransparency.lean#L86), [`Canteen.ITA.GroupTransparency.income_in_surplus`](../../Canteen/ITA/Reg5900/GroupTransparency.lean#L92), [`Canteen.ITA.GroupTransparency.loss_same_category`](../../Canteen/ITA/Reg5900/GroupTransparency.lean#L95), [`Canteen.ITA.GroupTransparency.explain_sound`](../../Canteen/ITA/Reg5900/GroupTransparency.lean#L98)
+
+### R595. General rules for the surplus computations: Regulations 5907(1.01), (1.02), (3) to (6), (11.11)
+
+**Status:** proven · **Citation:** ITR 5907(1.01), (1.02), (3)-(6), (11.11) · **Uses:** R484
+
+The surplus definitions apply for section 113. An affiliate acquired in a year other than through a non-arm's length transaction, and resident in a designated treaty country at year end, is treated as resident there all year. An affiliate held on January 1, 1972 is treated as acquired that day. A state, province or other subdivision's government is the country's government. Capital gains and losses follow 95(2), and the surplus amounts are kept consistently in the residence country's currency or another the corporation shows is reasonable. An information exchange agreement takes effect from the first day of the affiliate's year in which it enters into force. Proven: a non-arm's length acquisition does not backdate residence; no affiliate is treated as acquired before 1972; every level of government counts; without a reasonable showing the residence currency is used; and an agreement entering into force mid-year takes effect from the year's start.
+
+**Lean:** [`Canteen.ITA.SurplusGeneralRules.residentThroughout`](../../Canteen/ITA/Reg5900/SurplusGeneralRules.lean#L29), [`Canteen.ITA.SurplusGeneralRules.becameAffiliate`](../../Canteen/ITA/Reg5900/SurplusGeneralRules.lean#L33), [`Canteen.ITA.SurplusGeneralRules.Government.isCountry`](../../Canteen/ITA/Reg5900/SurplusGeneralRules.lean#L42), [`Canteen.ITA.SurplusGeneralRules.calculatingCurrency`](../../Canteen/ITA/Reg5900/SurplusGeneralRules.lean#L44), [`Canteen.ITA.SurplusGeneralRules.tieaEffective`](../../Canteen/ITA/Reg5900/SurplusGeneralRules.lean#L50), [`Canteen.ITA.SurplusGeneralRules.withTiea`](../../Canteen/ITA/Reg5900/SurplusGeneralRules.lean#L54), [`Canteen.ITA.SurplusGeneralRules.explain`](../../Canteen/ITA/Reg5900/SurplusGeneralRules.lean#L58), [`Canteen.ITA.SurplusGeneralRules.non_arms_length`](../../Canteen/ITA/Reg5900/SurplusGeneralRules.lean#L65), [`Canteen.ITA.SurplusGeneralRules.not_before_1972`](../../Canteen/ITA/Reg5900/SurplusGeneralRules.lean#L68), [`Canteen.ITA.SurplusGeneralRules.all_levels`](../../Canteen/ITA/Reg5900/SurplusGeneralRules.lean#L75), [`Canteen.ITA.SurplusGeneralRules.default_currency`](../../Canteen/ITA/Reg5900/SurplusGeneralRules.lean#L78), [`Canteen.ITA.SurplusGeneralRules.from_year_start`](../../Canteen/ITA/Reg5900/SurplusGeneralRules.lean#L82), [`Canteen.ITA.SurplusGeneralRules.explain_sound`](../../Canteen/ITA/Reg5900/SurplusGeneralRules.lean#L85)
+
+### R596. Designated-person exceptions for transfers on the way out of the group: Regulations 5907(2.01) and (2.011)
+
+**Status:** proven · **Citation:** ITR 5907(2.01), (2.011) · **Uses:** R574, R580
+
+The surplus rules that ignore a foreign rollover gain or loss on a transfer to a designated person (5907(2)(f)(ii), (j)(iii)) and deem the proceeds to be cost (5907(5.1)) do not apply to a transfer to another foreign affiliate if the only consideration is its shares (and assumed ordinary-course debts) and all those shares are sold to a non-designated person within 90 days, or if it is a 15(1.5)(c)(i) foreign merger and a non-designated person owns all the transferee's shares within 180 days; in either case the property must not be sold in the series. Proven: a transferee that stays in the group is never excepted; a sale of the property in the series, boot, or a designated buyer blocks the exception; an excepted gain is added to earnings and its proceeds are the ordinary ones; and without the exception nothing changes.
+
+**Lean:** [`Canteen.ITA.DesignatedPersonExceptions.Consideration`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L35), [`Canteen.ITA.DesignatedPersonExceptions.Route`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L49), [`Canteen.ITA.DesignatedPersonExceptions.Transfer`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L61), [`Canteen.ITA.DesignatedPersonExceptions.Transfer.under201`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L68), [`Canteen.ITA.DesignatedPersonExceptions.Transfer.under2011`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L74), [`Canteen.ITA.DesignatedPersonExceptions.Transfer.excepted`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L80), [`Canteen.ITA.DesignatedPersonExceptions.Transfer.revenue`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L83), [`Canteen.ITA.DesignatedPersonExceptions.Transfer.expense`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L87), [`Canteen.ITA.DesignatedPersonExceptions.Transfer.rollover`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L91), [`Canteen.ITA.DesignatedPersonExceptions.explain`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L95), [`Canteen.ITA.DesignatedPersonExceptions.stays_not_excepted`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L105), [`Canteen.ITA.DesignatedPersonExceptions.series_blocks`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L109), [`Canteen.ITA.DesignatedPersonExceptions.designated_buyer`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L114), [`Canteen.ITA.DesignatedPersonExceptions.boot_blocks`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L119), [`Canteen.ITA.DesignatedPersonExceptions.excepted_revenue_added`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L123), [`Canteen.ITA.DesignatedPersonExceptions.excepted_proceeds`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L128), [`Canteen.ITA.DesignatedPersonExceptions.not_excepted_unchanged`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L133), [`Canteen.ITA.DesignatedPersonExceptions.explain_sound`](../../Canteen/ITA/Reg5900/DesignatedPersonExceptions.lean#L138)
 
 ### R70. A corporation's year, to taxable income and tax
 

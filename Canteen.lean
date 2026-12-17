@@ -619,6 +619,11 @@ import Canteen.ITA.Reg5900.RecharacterizedPayments
 import Canteen.ITA.Reg5900.BookDepreciation
 import Canteen.ITA.Reg5900.SurplusStubPeriods
 import Canteen.ITA.Reg5900.SurplusGenerators
+import Canteen.ITA.Reg5900.TransparentAffiliates
+import Canteen.ITA.Reg5900.ImmigratingAffiliate
+import Canteen.ITA.Reg5900.GroupTransparency
+import Canteen.ITA.Reg5900.SurplusGeneralRules
+import Canteen.ITA.Reg5900.DesignatedPersonExceptions
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1285,3 +1290,8 @@ import Canteen.Tests.RecharacterizedPayments
 import Canteen.Tests.BookDepreciation
 import Canteen.Tests.SurplusStubPeriods
 import Canteen.Tests.SurplusGenerators
+import Canteen.Tests.TransparentAffiliates
+import Canteen.Tests.ImmigratingAffiliate
+import Canteen.Tests.GroupTransparency
+import Canteen.Tests.SurplusGeneralRules
+import Canteen.Tests.DesignatedPersonExceptions

@@ -1,0 +1,13 @@
+Income Tax Regulations, C.R.C., c. 945, subsections 5907(1.01), (1.02), (3) to (6) and (11.11)
+
+Source: Justice Canada consolidated regulations (XML), https://github.com/justicecanada/laws-lois-xml, file eng/regulations/C.R.C.,_c._945.xml
+Current to: 2026-11-12. Last amended: 2026-11-04.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+ITR 5907(1.01) For the purposes of section 113 of the Act, exempt surplus, hybrid surplus and taxable surplus have the meanings assigned by subsection (1).
+ITR 5907(1.02) For the purposes of paragraph (d) of the definition exempt earnings and paragraph (c) of the definition exempt loss in subsection (1), if a foreign affiliate of a corporation becomes a foreign affiliate of the corporation in a taxation year of the affiliate, otherwise than as a result of a transaction between persons that do not deal with each other at arm’s length, and the affiliate is resident in a designated treaty country at the end of the year, the affiliate is deemed to be so resident throughout the year.
+ITR 5907(3) For the purposes of this Part, any corporation that was, on January 1, 1972, a foreign affiliate of a taxpayer shall be deemed to have become a foreign affiliate of the taxpayer on that day.
+ITR 5907(4) For the purposes of this Part, government of a country includes the government of a state, province or other political subdivision of that country.
+ITR 5907(5) For the purposes of this section, each capital gain, capital loss, taxable capital gain or allowable capital loss of a foreign affiliate of a taxpayer from the disposition of property is to be computed in accordance with the rules set out in subsection 95(2) of the Act.
+ITR 5907(6) All amounts referred to in subsections (1) and (2) shall be maintained on a consistent basis from year to year in the currency of the country in which the foreign affiliate of the corporation resident in Canada is resident or any currency that the corporation resident in Canada demonstrates to be reasonable in the circumstances.
+ITR 5907(11.11) For the purpose of applying subsection (11) in respect of a foreign affiliate of a corporation, where a comprehensive tax information exchange agreement enters into force on a particular day, the agreement is deemed to enter into force and to come into effect on the first day of the foreign affiliate’s taxation year that includes the particular day.

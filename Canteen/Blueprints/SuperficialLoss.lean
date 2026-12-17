@@ -590,6 +590,11 @@ import Canteen.ITA.Reg5900.RecharacterizedPayments
 import Canteen.ITA.Reg5900.BookDepreciation
 import Canteen.ITA.Reg5900.SurplusStubPeriods
 import Canteen.ITA.Reg5900.SurplusGenerators
+import Canteen.ITA.Reg5900.TransparentAffiliates
+import Canteen.ITA.Reg5900.ImmigratingAffiliate
+import Canteen.ITA.Reg5900.GroupTransparency
+import Canteen.ITA.Reg5900.SurplusGeneralRules
+import Canteen.ITA.Reg5900.DesignatedPersonExceptions
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -9293,6 +9298,99 @@ def blueprint : Blueprint where
             ``SurplusGenerators.arms_length_funding, ``SurplusGenerators.parallels_fat,
             ``SurplusGenerators.explain_sound],
           uses := ["R328"] },
+        { id := "R592", kind := .law, title := "Tax paid by a shareholder affiliate on a transparent affiliate's income: Regulations 5907(1.091), (1.092)", citation := "ITR 5907(1.091), (1.092)"
+          statement := "Where a foreign affiliate with an equity percentage in another affiliate is liable under the foreign law " ++
+            "for tax on both its own and the other's income (other than solely as a consolidated group member), the " ++
+            "shareholder affiliate is treated as paying only its stand-alone tax; the transparent affiliate's " ++
+            "stand-alone tax comes out of the shareholder affiliate's exempt, hybrid or taxable surplus, with the " ++
+            "matching underlying tax added; savings from the transparent affiliate's losses go back into the surplus " ++
+            "the loss reduced; payments between them for that tax or those losses are the transparent affiliate's tax " ++
+            "paid or refund and reverse the shareholder affiliate's adjustments; and payments between transparent " ++
+            "affiliates pass through the shareholder affiliate. Proven: consolidated filing alone is outside the " ++
+            "rule; the shareholder affiliate bears only its stand-alone tax; a transparent affiliate that settles its " ++
+            "own tax and losses leaves the surplus unchanged; and without the rule nothing is adjusted."
+          lean := [``TransparentAffiliates.Conditions.applies, ``TransparentAffiliates.shareholderTax,
+            ``TransparentAffiliates.adjustments, ``TransparentAffiliates.transparentTax,
+            ``TransparentAffiliates.transparentRefund, ``TransparentAffiliates.routed,
+            ``TransparentAffiliates.explain, ``TransparentAffiliates.consolidated_excluded,
+            ``TransparentAffiliates.standalone_only, ``TransparentAffiliates.settled_neutral,
+            ``TransparentAffiliates.off_nothing, ``TransparentAffiliates.explain_sound],
+          uses := ["R579"] },
+        { id := "R593", kind := .law, title := "The FAPI of a foreign affiliate that becomes resident in Canada: Regulations 5907(13) to (15)", citation := "ITR 5907(13)-(15); ITA 128.1(1)(d)"
+          statement := "When a foreign affiliate of a Canadian taxpayer becomes resident in Canada, 128.1(1)(d) includes a " ++
+            "prescribed amount in its FAPI for its last foreign year: X + Y. X is the affiliate's taxable surplus " ++
+            "(less FAPI net earnings, adjusted for the foreign tax its deemed dispositions would have attracted or " ++
+            "refunded beyond treaty relief) in excess of the grossed-up underlying foreign tax not related to FAPI, " ++
+            "times the relevant tax factor less one, plus the net 92(1) additions already taxed. Y is the hybrid " ++
+            "surplus, adjusted the same way, in excess of the hybrid underlying tax times the factor less one half, " ++
+            "plus half the hybrid surplus. Proven: treaty relief never counts more than the notional tax; with no " ++
+            "surplus nothing is prescribed; and a deficit alone never produces a prescribed amount."
+          lean := [``ImmigratingAffiliate.Notional.excess, ``ImmigratingAffiliate.total,
+            ``ImmigratingAffiliate.Accounts.xa, ``ImmigratingAffiliate.Accounts.g,
+            ``ImmigratingAffiliate.Accounts.xb, ``ImmigratingAffiliate.Accounts.x,
+            ``ImmigratingAffiliate.Accounts.ya, ``ImmigratingAffiliate.Accounts.u,
+            ``ImmigratingAffiliate.Accounts.yb, ``ImmigratingAffiliate.Accounts.y,
+            ``ImmigratingAffiliate.prescribed, ``ImmigratingAffiliate.withPrescribed,
+            ``ImmigratingAffiliate.explain, ``ImmigratingAffiliate.excess_le,
+            ``ImmigratingAffiliate.empty_nil, ``ImmigratingAffiliate.deficit_nil,
+            ``ImmigratingAffiliate.explain_sound],
+          uses := ["R173", "R318"] },
+        { id := "R594", kind := .law, title := "Consolidated groups with related Canadian owners and transparent affiliates: Regulations 5907(1.11) to (1.13), (1.21), (1.22)", citation := "ITR 5907(1.11)-(1.13), (1.21), (1.22)"
+          statement := "For the consolidated group rule, a foreign affiliate of a related Canadian corporation (other than one " ++
+            "related only through a 251(5)(b) right) counts as the corporation's affiliate. Where a secondary " ++
+            "affiliate of a consolidated group is taxed on a transparent affiliate's income, that income is in the " ++
+            "secondary affiliate's surplus of the same kind and the added stand-alone tax reduces the primary " ++
+            "affiliate's surplus of that kind; the transparent affiliate's losses used by the group, or claimed by a " ++
+            "shareholder affiliate under group relief, are the member's own losses, reducing the same kind of " ++
+            "surplus. Proven: a 251(5)(b) right alone does not bring an affiliate in; the transparent affiliate's tax " ++
+            "reduces the primary affiliate's surplus in the category its income increased; the income enters the " ++
+            "member's surplus exactly; and losses keep their category."
+          lean := [``GroupTransparency.deemedAffiliate, ``GroupTransparency.applies13,
+            ``GroupTransparency.memberSurplus, ``GroupTransparency.asMember, ``GroupTransparency.lossSurplus,
+            ``GroupTransparency.asReliefLoss, ``GroupTransparency.explain, ``GroupTransparency.right_only,
+            ``GroupTransparency.tax_follows_income, ``GroupTransparency.income_in_surplus,
+            ``GroupTransparency.loss_same_category, ``GroupTransparency.explain_sound],
+          uses := ["R579"] },
+        { id := "R595", kind := .law, title := "General rules for the surplus computations: Regulations 5907(1.01), (1.02), (3) to (6), (11.11)", citation := "ITR 5907(1.01), (1.02), (3)-(6), (11.11)"
+          statement := "The surplus definitions apply for section 113. An affiliate acquired in a year other than through a " ++
+            "non-arm's length transaction, and resident in a designated treaty country at year end, is treated as " ++
+            "resident there all year. An affiliate held on January 1, 1972 is treated as acquired that day. A state, " ++
+            "province or other subdivision's government is the country's government. Capital gains and losses follow " ++
+            "95(2), and the surplus amounts are kept consistently in the residence country's currency or another the " ++
+            "corporation shows is reasonable. An information exchange agreement takes effect from the first day of " ++
+            "the affiliate's year in which it enters into force. Proven: a non-arm's length acquisition does not " ++
+            "backdate residence; no affiliate is treated as acquired before 1972; every level of government counts; " ++
+            "without a reasonable showing the residence currency is used; and an agreement entering into force " ++
+            "mid-year takes effect from the year's start."
+          lean := [``SurplusGeneralRules.residentThroughout, ``SurplusGeneralRules.becameAffiliate,
+            ``SurplusGeneralRules.Government.isCountry, ``SurplusGeneralRules.calculatingCurrency,
+            ``SurplusGeneralRules.tieaEffective, ``SurplusGeneralRules.withTiea,
+            ``SurplusGeneralRules.explain, ``SurplusGeneralRules.non_arms_length,
+            ``SurplusGeneralRules.not_before_1972, ``SurplusGeneralRules.all_levels,
+            ``SurplusGeneralRules.default_currency, ``SurplusGeneralRules.from_year_start,
+            ``SurplusGeneralRules.explain_sound],
+          uses := ["R484"] },
+        { id := "R596", kind := .law, title := "Designated-person exceptions for transfers on the way out of the group: Regulations 5907(2.01) and (2.011)", citation := "ITR 5907(2.01), (2.011)"
+          statement := "The surplus rules that ignore a foreign rollover gain or loss on a transfer to a designated person " ++
+            "(5907(2)(f)(ii), (j)(iii)) and deem the proceeds to be cost (5907(5.1)) do not apply to a transfer to " ++
+            "another foreign affiliate if the only consideration is its shares (and assumed ordinary-course debts) " ++
+            "and all those shares are sold to a non-designated person within 90 days, or if it is a 15(1.5)(c)(i) " ++
+            "foreign merger and a non-designated person owns all the transferee's shares within 180 days; in either " ++
+            "case the property must not be sold in the series. Proven: a transferee that stays in the group is never " ++
+            "excepted; a sale of the property in the series, boot, or a designated buyer blocks the exception; an " ++
+            "excepted gain is added to earnings and its proceeds are the ordinary ones; and without the exception " ++
+            "nothing changes."
+          lean := [``DesignatedPersonExceptions.Consideration, ``DesignatedPersonExceptions.Route,
+            ``DesignatedPersonExceptions.Transfer, ``DesignatedPersonExceptions.Transfer.under201,
+            ``DesignatedPersonExceptions.Transfer.under2011, ``DesignatedPersonExceptions.Transfer.excepted,
+            ``DesignatedPersonExceptions.Transfer.revenue, ``DesignatedPersonExceptions.Transfer.expense,
+            ``DesignatedPersonExceptions.Transfer.rollover, ``DesignatedPersonExceptions.explain,
+            ``DesignatedPersonExceptions.stays_not_excepted, ``DesignatedPersonExceptions.series_blocks,
+            ``DesignatedPersonExceptions.designated_buyer, ``DesignatedPersonExceptions.boot_blocks,
+            ``DesignatedPersonExceptions.excepted_revenue_added,
+            ``DesignatedPersonExceptions.excepted_proceeds,
+            ``DesignatedPersonExceptions.not_excepted_unchanged, ``DesignatedPersonExceptions.explain_sound],
+          uses := ["R574", "R580"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

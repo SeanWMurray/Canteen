@@ -605,8 +605,13 @@ flowchart BT
   v596["Book depreciation election"]:::prov
   v597["Surplus stub periods"]:::prov
   v598["Surplus tax credit generators"]:::prov
-  v599["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v600["50(2) bad personal-use debts"]:::prov
+  v599["Transparent affiliates"]:::prov
+  v600["Immigrating affiliate FAPI"]:::prov
+  v601["Groups and transparent affiliates"]:::prov
+  v602["General surplus rules"]:::prov
+  v603["Designated-person exceptions"]:::prov
+  v604["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v605["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -837,13 +842,19 @@ flowchart BT
   v581 --> v596
   v335 --> v597
   v335 --> v598
-  v19 --> v599
-  v20 --> v599
-  v32 --> v599
-  v80 --> v599
-  v71 --> v599
-  v81 --> v599
-  v73 --> v599
-  v35 --> v599
+  v586 --> v599
+  v180 --> v600
+  v586 --> v601
+  v491 --> v602
+  v581 --> v603
+  v587 --> v603
+  v19 --> v604
+  v20 --> v604
+  v32 --> v604
+  v80 --> v604
+  v71 --> v604
+  v81 --> v604
+  v73 --> v604
+  v35 --> v604
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

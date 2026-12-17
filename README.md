@@ -657,6 +657,11 @@ Canteen/
     Reg5900/BookDepreciation.lean ITR 5907(2.1)-(2.6): book depreciation election
     Reg5900/SurplusStubPeriods.leanITR 5907(8), (8.1): surplus stub periods
     Reg5900/SurplusGenerators.leanITR 5907(1.03)-(1.09): surplus tax credit generators
+    Reg5900/TransparentAffiliates.leanITR 5907(1.091), (1.092): transparent affiliates
+    Reg5900/ImmigratingAffiliate.leanITR 5907(13)-(15): immigrating affiliate FAPI
+    Reg5900/GroupTransparency.leanITR 5907(1.11)-(1.22): groups and transparent affiliates
+    Reg5900/SurplusGeneralRules.leanITR 5907(1.02), (3)-(6), (11.11): general surplus rules
+    Reg5900/DesignatedPersonExceptions.leanITR 5907(2.01), (2.011): designated-person exceptions
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

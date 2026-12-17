@@ -588,6 +588,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `Reg5900/BookDepreciation.lean`: Regulations 5907(2.1) to (2.4), (2.6)
 - `Reg5900/SurplusStubPeriods.lean`: Regulations 5907(8), (8.1)
 - `Reg5900/SurplusGenerators.lean`: Regulations 5907(1.03) to (1.09)
+- `Reg5900/TransparentAffiliates.lean`: Regulations 5907(1.091), (1.092)
+- `Reg5900/ImmigratingAffiliate.lean`: Regulations 5907(13) to (15)
+- `Reg5900/GroupTransparency.lean`: Regulations 5907(1.11) to (1.13), (1.21), (1.22)
+- `Reg5900/SurplusGeneralRules.lean`: Regulations 5907(1.01), (1.02), (3) to (6), (11.11)
+- `Reg5900/DesignatedPersonExceptions.lean`: Regulations 5907(2.01), (2.011)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
