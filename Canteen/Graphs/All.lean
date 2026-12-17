@@ -587,6 +587,9 @@ import Canteen.ITA.S149.PensionCorporations
 import Canteen.ITA.S127.LoggingIncome
 import Canteen.ITA.S181.PrescribedProportion
 import Canteen.ITA.S27.CrownCorporations
+import Canteen.ITA.S20.AccessibilityOutlays
+import Canteen.ITA.S12.PrescribedInducements
+import Canteen.ITA.S13.ExpensingGroups
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1290,6 +1293,9 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S127.LoggingIncome, "Logging income"),
    (`Canteen.ITA.S181.PrescribedProportion, "Prescribed proportion"),
    (`Canteen.ITA.S27.CrownCorporations, "Federal Crown corporations"),
+   (`Canteen.ITA.S20.AccessibilityOutlays, "Accessibility outlays"),
+   (`Canteen.ITA.S12.PrescribedInducements, "Prescribed inducements"),
+   (`Canteen.ITA.S13.ExpensingGroups, "Immediate expensing groups"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

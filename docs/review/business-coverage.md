@@ -6,7 +6,7 @@ files and module headers, with ranges expanded, and compared them against the Ac
 read. A second pass read every module header's list of what it leaves out, because a subsection can be cited while some
 of its paragraphs are not encoded. A third pass looked for sections with no subsections that no module header sets out,
 since a passing mention ("section 68 does not apply") had hidden them from the first. The gaps the three passes found
-are encoded in R449 to R482, a fourth, a fifth and a sixth pass (below) added R483 to R541 and R543 to R601, and the stale "not encoded" notes
+are encoded in R449 to R482, a fourth, a fifth and a sixth pass (below) added R483 to R541 and R543 to R604, and the stale "not encoded" notes
 were corrected. What follows is what the passes left out, and why.
 
 ## Obsolete or transitional
@@ -471,6 +471,25 @@ Federal Crown corporations are taxed on their agency income as their own (27(1))
 7100 and their subsidiaries are never private corporations and lose 149(1)(d) to (d.4) (27(2)), their Crown land sales
 are on capital account (27(3)), and prescribed agents and statutorily exempt income get no provincial abatement
 (124(3)) (`CrownCorporations`, R601).
+Ramps, door openers and wheelchair modifications to income-earning buildings, and the prescribed devices for sight and
+hearing impairments and disability-specific software and hardware, are deducted in full when paid (20(1)(qq), (rr),
+Regulations 8800 and 8801), and a refunded countervailing or anti-dumping duty that was deducted is income again
+(12(1)(z.6)) (`AccessibilityOutlays`, R602).
+The amounts prescribed out of 12(1)(x) (Aboriginal capital corporation funding, provincial venture capital share
+assistance, forgiven student loans, emissions allowances and two 2023 battery production contributions) are in
+`PrescribedInducements` (Regulation 7300, R603).
+For associated groups, the Minister's allocation of the immediate expensing limit when no agreement is filed, the limit
+for later years ending in the same calendar year and for short years, and the deemed corporations that partnerships and
+individuals become for association, are in `ExpensingGroups` (Regulations 1104(3.4) to (3.6), R604).
+
+The last scans of the Regulations (every section and every Part XI, Part IV and Part LIX subsection that no module or
+statute extract cites) left only these, judged spent, definitional or lists read as givens: Regulations 4601 to 4605
+and 4607 (for 127(9) definitions repealed in 1996), 6202 (prescribed shares for pre-1987 flow-through rules; 6202.1
+governs), 6700 to 6705 (the venture capital and stock savings plan lists, which `CorporationClasses` and
+`CapitalLossRules` take as givens), 8602 (the spent Part I.3 surtax credit), 1102(14.2) and (14.3) (the prescribed
+property `CcaAcquisitions` takes as given for 13(7.5)), 13(10) and 1102(15), (16) (1970 to 1972 acquisitions), 87(2.3)
+(Quebec credit union investment deposits on a Desjardins amalgamation), and 88(2)(a)(i.1) and (ii) (investment
+corporation and non-resident-owned investment corporation capital gains dividend accounts on a winding-up).
 Payments a foreign affiliate makes within a foreign consolidated group or for a transferred loss count as foreign
 accrual tax on its FAPI, reduced for losses that are not foreign accrual losses and recovered once the group's losses
 are absorbed within five years (5907(1.3) to (1.7), `ConsolidatedFat`, R587).

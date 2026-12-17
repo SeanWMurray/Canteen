@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 641 statements:** 622 proven, 16 encoded, 3 not formalized.
+**Status of the 644 statements:** 625 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -641,16 +641,19 @@ graph TD
   n628["R599 · Income from logging operations in a province and the recognized logging taxes: Regulation 700"]:::proven
   n629["R600 · The prescribed proportion of taxable capital employed in Canada: Regulation 8601"]:::proven
   n630["R601 · Federal Crown corporations: section 27, 124(3) and Regulation 7100"]:::proven
-  n631["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n632["R87 · The student loan interest credit"]:::proven
-  n633["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n634["R35 · An individual's year, to taxable income and tax"]:::proven
-  n635["R48 · The minimum tax"]:::proven
-  n636["R11 · The principal residence exemption"]:::proven
-  n637["R2 · Cost of the substituted property"]:::proven
-  n638["N1 · Inputs decided by other provisions"]:::notFormalized
-  n639["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n640["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n631["R602 · Accessibility renovations and devices, and refunded duties: 20(1)(qq), (rr), 12(1)(z.6) and Regulations 8800, 8801"]:::proven
+  n632["R603 · Amounts prescribed out of 12(1)(x): Regulation 7300"]:::proven
+  n633["R604 · Immediate expensing for associated groups: Regulations 1104(3.4) to (3.6)"]:::proven
+  n634["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n635["R87 · The student loan interest credit"]:::proven
+  n636["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n637["R35 · An individual's year, to taxable income and tax"]:::proven
+  n638["R48 · The minimum tax"]:::proven
+  n639["R11 · The principal residence exemption"]:::proven
+  n640["R2 · Cost of the substituted property"]:::proven
+  n641["N1 · Inputs decided by other provisions"]:::notFormalized
+  n642["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n643["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1783,59 +1786,62 @@ graph TD
   n553 --> n630
   n436 --> n630
   n307 --> n630
-  n44 --> n631
-  n45 --> n631
-  n57 --> n631
-  n60 --> n631
-  n77 --> n631
-  n78 --> n631
-  n80 --> n631
-  n101 --> n631
-  n102 --> n631
-  n103 --> n631
+  n525 --> n631
+  n180 --> n632
+  n238 --> n633
   n44 --> n634
   n45 --> n634
-  n53 --> n634
-  n55 --> n634
-  n56 --> n634
-  n58 --> n634
-  n73 --> n634
-  n74 --> n634
-  n75 --> n634
-  n76 --> n634
-  n81 --> n634
-  n82 --> n634
-  n83 --> n634
-  n84 --> n634
-  n85 --> n634
-  n87 --> n634
-  n88 --> n634
-  n89 --> n634
-  n90 --> n634
-  n91 --> n634
-  n92 --> n634
-  n93 --> n634
-  n94 --> n634
-  n97 --> n634
-  n100 --> n634
-  n632 --> n634
-  n633 --> n634
-  n634 --> n635
-  n44 --> n636
-  n50 --> n636
-  n11 --> n637
-  n1 --> n638
-  n5 --> n638
-  n6 --> n638
-  n8 --> n638
-  n37 --> n638
+  n57 --> n634
+  n60 --> n634
+  n77 --> n634
+  n78 --> n634
+  n80 --> n634
+  n101 --> n634
+  n102 --> n634
+  n103 --> n634
+  n44 --> n637
+  n45 --> n637
+  n53 --> n637
+  n55 --> n637
+  n56 --> n637
+  n58 --> n637
+  n73 --> n637
+  n74 --> n637
+  n75 --> n637
+  n76 --> n637
+  n81 --> n637
+  n82 --> n637
+  n83 --> n637
+  n84 --> n637
+  n85 --> n637
+  n87 --> n637
+  n88 --> n637
+  n89 --> n637
+  n90 --> n637
+  n91 --> n637
+  n92 --> n637
+  n93 --> n637
+  n94 --> n637
+  n97 --> n637
+  n100 --> n637
+  n635 --> n637
+  n636 --> n637
   n637 --> n638
-  n38 --> n638
-  n30 --> n639
-  n32 --> n640
-  n34 --> n640
-  n39 --> n640
-  n42 --> n640
+  n44 --> n639
+  n50 --> n639
+  n11 --> n640
+  n1 --> n641
+  n5 --> n641
+  n6 --> n641
+  n8 --> n641
+  n37 --> n641
+  n640 --> n641
+  n38 --> n641
+  n30 --> n642
+  n32 --> n643
+  n34 --> n643
+  n39 --> n643
+  n42 --> n643
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2483,16 +2489,19 @@ graph TD
   n628["R599"]:::proven
   n629["R600"]:::proven
   n630["R601"]:::proven
-  n631["R70"]:::proven
-  n632["R87"]:::proven
-  n633["R94"]:::proven
-  n634["R35"]:::proven
-  n635["R48"]:::proven
-  n636["R11"]:::proven
-  n637["R2"]:::proven
-  n638["N1"]:::notFormalized
-  n639["N2"]:::notFormalized
-  n640["N4"]:::notFormalized
+  n631["R602"]:::proven
+  n632["R603"]:::proven
+  n633["R604"]:::proven
+  n634["R70"]:::proven
+  n635["R87"]:::proven
+  n636["R94"]:::proven
+  n637["R35"]:::proven
+  n638["R48"]:::proven
+  n639["R11"]:::proven
+  n640["R2"]:::proven
+  n641["N1"]:::notFormalized
+  n642["N2"]:::notFormalized
+  n643["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3713,68 +3722,71 @@ graph TD
   n553 --> n630
   n436 --> n630
   n307 --> n630
-  n44 --> n631
-  n57 --> n631
-  n45 --> n631
-  n101 --> n631
-  n102 --> n631
-  n103 --> n631
-  n78 --> n631
-  n77 --> n631
-  n80 --> n631
-  n60 -.-> n631
-  n93 --> n634
-  n55 --> n634
-  n94 --> n634
-  n81 --> n634
-  n91 --> n634
-  n84 --> n634
-  n58 --> n634
-  n87 --> n634
-  n97 --> n634
-  n633 --> n634
+  n525 --> n631
+  n180 --> n632
+  n238 --> n633
   n44 --> n634
-  n73 --> n634
-  n56 --> n634
-  n100 --> n634
-  n92 --> n634
-  n85 --> n634
-  n53 --> n634
+  n57 --> n634
   n45 --> n634
-  n89 --> n634
-  n90 --> n634
-  n632 --> n634
-  n82 --> n634
-  n74 --> n634
-  n83 --> n634
-  n76 --> n634
-  n75 --> n634
-  n88 -.-> n634
-  n55 --> n635
-  n634 --> n635
-  n81 --> n635
-  n91 --> n635
-  n84 --> n635
-  n58 --> n635
-  n87 --> n635
-  n73 --> n635
-  n45 --> n635
-  n100 --> n635
-  n44 -.-> n636
-  n50 -.-> n636
-  n11 -.-> n637
-  n1 -.-> n638
-  n5 -.-> n638
-  n6 -.-> n638
-  n8 -.-> n638
-  n37 -.-> n638
-  n637 -.-> n638
-  n38 -.-> n638
-  n30 -.-> n639
-  n32 -.-> n640
-  n34 -.-> n640
-  n39 -.-> n640
-  n42 -.-> n640
+  n101 --> n634
+  n102 --> n634
+  n103 --> n634
+  n78 --> n634
+  n77 --> n634
+  n80 --> n634
+  n60 -.-> n634
+  n93 --> n637
+  n55 --> n637
+  n94 --> n637
+  n81 --> n637
+  n91 --> n637
+  n84 --> n637
+  n58 --> n637
+  n87 --> n637
+  n97 --> n637
+  n636 --> n637
+  n44 --> n637
+  n73 --> n637
+  n56 --> n637
+  n100 --> n637
+  n92 --> n637
+  n85 --> n637
+  n53 --> n637
+  n45 --> n637
+  n89 --> n637
+  n90 --> n637
+  n635 --> n637
+  n82 --> n637
+  n74 --> n637
+  n83 --> n637
+  n76 --> n637
+  n75 --> n637
+  n88 -.-> n637
+  n55 --> n638
+  n637 --> n638
+  n81 --> n638
+  n91 --> n638
+  n84 --> n638
+  n58 --> n638
+  n87 --> n638
+  n73 --> n638
+  n45 --> n638
+  n100 --> n638
+  n44 -.-> n639
+  n50 -.-> n639
+  n11 -.-> n640
+  n1 -.-> n641
+  n5 -.-> n641
+  n6 -.-> n641
+  n8 -.-> n641
+  n37 -.-> n641
+  n640 -.-> n641
+  n38 -.-> n641
+  n30 -.-> n642
+  n32 -.-> n643
+  n34 -.-> n643
+  n39 -.-> n643
+  n42 -.-> n643
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -8841,6 +8853,30 @@ A corporation's taxable capital employed in Canada (181.2(1)) is its taxable cap
 Part I applies to a federal Crown corporation as if the income, property and debts of the businesses and Crown property it carries on or administers as agent of Her Majesty were its own. The federal Crown corporations prescribed by Regulation 7100 (CDIC, Canada Hibernia, Canada Lands, CMHC, Canada Post, the CBC, Cape Breton Development, Freshwater Fish, the Mint, VIA Rail, Project Deliver II and Build Canada Homes) and the corporations they control are not private corporations and cannot use 149(1)(d) to (d.4); Crown land transferred to one for disposition is not business property; and no 124(1) abatement is allowed on income an Act of Parliament exempts or to a prescribed agent of Her Majesty. Proven: a prescribed corporation and its subsidiary are never private; a prescribed corporation wholly owned by the Crown is not exempt under 149(1)(d); a prescribed agent gets no abatement; agency income is the corporation's own; and an unlisted Crown corporation is not prescribed.
 
 **Lean:** [`Canteen.ITA.CrownCorporations.Crown`](../../Canteen/ITA/S27/CrownCorporations.lean#L38), [`Canteen.ITA.CrownCorporations.Crown.prescribed`](../../Canteen/ITA/S27/CrownCorporations.lean#L46), [`Canteen.ITA.CrownCorporations.Corporation`](../../Canteen/ITA/S27/CrownCorporations.lean#L50), [`Canteen.ITA.CrownCorporations.Corporation.prescribed`](../../Canteen/ITA/S27/CrownCorporations.lean#L62), [`Canteen.ITA.CrownCorporations.Corporation.caught`](../../Canteen/ITA/S27/CrownCorporations.lean#L64), [`Canteen.ITA.CrownCorporations.Corporation.income`](../../Canteen/ITA/S27/CrownCorporations.lean#L67), [`Canteen.ITA.CrownCorporations.Corporation.isPrivate`](../../Canteen/ITA/S27/CrownCorporations.lean#L71), [`Canteen.ITA.CrownCorporations.Corporation.exemptUnder`](../../Canteen/ITA/S27/CrownCorporations.lean#L74), [`Canteen.ITA.CrownCorporations.Corporation.landOnAccountOfCapital`](../../Canteen/ITA/S27/CrownCorporations.lean#L80), [`Canteen.ITA.CrownCorporations.Corporation.abatement`](../../Canteen/ITA/S27/CrownCorporations.lean#L84), [`Canteen.ITA.CrownCorporations.explain`](../../Canteen/ITA/S27/CrownCorporations.lean#L90), [`Canteen.ITA.CrownCorporations.prescribed_not_private`](../../Canteen/ITA/S27/CrownCorporations.lean#L100), [`Canteen.ITA.CrownCorporations.subsidiary_not_private`](../../Canteen/ITA/S27/CrownCorporations.lean#L105), [`Canteen.ITA.CrownCorporations.no_d`](../../Canteen/ITA/S27/CrownCorporations.lean#L110), [`Canteen.ITA.CrownCorporations.agent_no_abatement`](../../Canteen/ITA/S27/CrownCorporations.lean#L115), [`Canteen.ITA.CrownCorporations.agency_income`](../../Canteen/ITA/S27/CrownCorporations.lean#L120), [`Canteen.ITA.CrownCorporations.other_not_prescribed`](../../Canteen/ITA/S27/CrownCorporations.lean#L124), [`Canteen.ITA.CrownCorporations.explain_sound`](../../Canteen/ITA/S27/CrownCorporations.lean#L127)
+
+### R602. Accessibility renovations and devices, and refunded duties: 20(1)(qq), (rr), 12(1)(z.6) and Regulations 8800, 8801
+
+**Status:** proven · **Citation:** ITA 20(1)(qq), (rr), 12(1)(z.6); ITR 8800, 8801 · **Uses:** R495
+
+A taxpayer deducts in full, despite the capital and personal expense prohibitions, amounts paid for prescribed renovations to a building it uses primarily to earn income (ramps, hand-activated door openers, and bathroom, elevator or doorway modifications for wheelchairs) made so mobility-impaired individuals can enter and move within it, and for prescribed disability-specific devices (elevator position indicators, visual fire alarms, listening and telephone devices, and disability-specific software and hardware attachments). A refund of a countervailing or anti-dumping duty deducted under 20(1)(vv) is income. Proven: every outlay is either deducted or capitalized; a ramp at a building not used to earn income is not deductible; and a refund of duty on depreciable property is not included.
+
+**Lean:** [`Canteen.ITA.AccessibilityOutlays.Renovation`](../../Canteen/ITA/S20/AccessibilityOutlays.lean#L34), [`Canteen.ITA.AccessibilityOutlays.Device`](../../Canteen/ITA/S20/AccessibilityOutlays.lean#L43), [`Canteen.ITA.AccessibilityOutlays.Renovation.prescribed`](../../Canteen/ITA/S20/AccessibilityOutlays.lean#L54), [`Canteen.ITA.AccessibilityOutlays.Device.prescribed`](../../Canteen/ITA/S20/AccessibilityOutlays.lean#L58), [`Canteen.ITA.AccessibilityOutlays.Outlay`](../../Canteen/ITA/S20/AccessibilityOutlays.lean#L62), [`Canteen.ITA.AccessibilityOutlays.Outlay.deductible`](../../Canteen/ITA/S20/AccessibilityOutlays.lean#L70), [`Canteen.ITA.AccessibilityOutlays.deduction`](../../Canteen/ITA/S20/AccessibilityOutlays.lean#L74), [`Canteen.ITA.AccessibilityOutlays.capitalized`](../../Canteen/ITA/S20/AccessibilityOutlays.lean#L78), [`Canteen.ITA.AccessibilityOutlays.dutyRefund`](../../Canteen/ITA/S20/AccessibilityOutlays.lean#L82), [`Canteen.ITA.AccessibilityOutlays.explain`](../../Canteen/ITA/S20/AccessibilityOutlays.lean#L86), [`Canteen.ITA.AccessibilityOutlays.split`](../../Canteen/ITA/S20/AccessibilityOutlays.lean#L95), [`Canteen.ITA.AccessibilityOutlays.personal_ramp`](../../Canteen/ITA/S20/AccessibilityOutlays.lean#L108), [`Canteen.ITA.AccessibilityOutlays.depreciable_refund`](../../Canteen/ITA/S20/AccessibilityOutlays.lean#L111), [`Canteen.ITA.AccessibilityOutlays.explain_sound`](../../Canteen/ITA/S20/AccessibilityOutlays.lean#L114)
+
+### R603. Amounts prescribed out of 12(1)(x): Regulation 7300
+
+**Status:** proven · **Citation:** ITR 7300 · **Uses:** R151
+
+These amounts are prescribed, so 12(1)(x) does not include them: Native Economic Development Board and Aboriginal Capital Corporation Program funding to a corporation wholly owned by or for aboriginal individuals whose purpose is financing aboriginal enterprises; Regulation 6702 venture capital assistance; forgiven federal (and matching provincial) student loans; emissions allowances issued under federal or provincial law; and the battery production contributions under the two 2023 special contribution agreements. Proven: a prescribed amount is never included; funding to a corporation with other owners is not prescribed; and other amounts are left unchanged.
+
+**Lean:** [`Canteen.ITA.PrescribedInducements.Owners`](../../Canteen/ITA/S12/PrescribedInducements.lean#L29), [`Canteen.ITA.PrescribedInducements.Kind`](../../Canteen/ITA/S12/PrescribedInducements.lean#L36), [`Canteen.ITA.PrescribedInducements.Kind.prescribed`](../../Canteen/ITA/S12/PrescribedInducements.lean#L51), [`Canteen.ITA.PrescribedInducements.withPrescribed`](../../Canteen/ITA/S12/PrescribedInducements.lean#L57), [`Canteen.ITA.PrescribedInducements.explain`](../../Canteen/ITA/S12/PrescribedInducements.lean#L61), [`Canteen.ITA.PrescribedInducements.prescribed_excluded`](../../Canteen/ITA/S12/PrescribedInducements.lean#L69), [`Canteen.ITA.PrescribedInducements.other_owners`](../../Canteen/ITA/S12/PrescribedInducements.lean#L77), [`Canteen.ITA.PrescribedInducements.other_unchanged`](../../Canteen/ITA/S12/PrescribedInducements.lean#L80), [`Canteen.ITA.PrescribedInducements.explain_sound`](../../Canteen/ITA/S12/PrescribedInducements.lean#L83)
+
+### R604. Immediate expensing for associated groups: Regulations 1104(3.4) to (3.6)
+
+**Status:** proven · **Citation:** ITR 1104(3.4)-(3.6) · **Uses:** R209
+
+If associated eligible persons do not file the agreement sharing the $1,500,000 immediate expensing limit within 30 days of the Minister's notice, the Minister allocates it. A person with several taxation years ending in one calendar year, associated in two or more with the same person, is limited in each later year to the lesser of that year's limit and the first year's; a year under 51 weeks prorates the limit by days over 365. For association, a partnership is a corporation with 100 shares held by its members in their specified proportions (or by value), and an individual is a corporation the individual controls. Proven: an unassociated person with a full year has $1,500,000; a short year never raises the limit; a later full-length year never exceeds the first year's; an associated person with no agreement or allocation has nil; and a half-interest member holds 50 shares.
+
+**Lean:** [`Canteen.ITA.ExpensingGroups.Basis`](../../Canteen/ITA/S13/ExpensingGroups.lean#L29), [`Canteen.ITA.ExpensingGroups.Basis.limit`](../../Canteen/ITA/S13/ExpensingGroups.lean#L41), [`Canteen.ITA.ExpensingGroups.Year`](../../Canteen/ITA/S13/ExpensingGroups.lean#L47), [`Canteen.ITA.ExpensingGroups.Year.limit`](../../Canteen/ITA/S13/ExpensingGroups.lean#L56), [`Canteen.ITA.ExpensingGroups.withLimit`](../../Canteen/ITA/S13/ExpensingGroups.lean#L63), [`Canteen.ITA.ExpensingGroups.deemedShares`](../../Canteen/ITA/S13/ExpensingGroups.lean#L66), [`Canteen.ITA.ExpensingGroups.explain`](../../Canteen/ITA/S13/ExpensingGroups.lean#L71), [`Canteen.ITA.ExpensingGroups.unassociated_full`](../../Canteen/ITA/S13/ExpensingGroups.lean#L78), [`Canteen.ITA.ExpensingGroups.short_le`](../../Canteen/ITA/S13/ExpensingGroups.lean#L81), [`Canteen.ITA.ExpensingGroups.later_le_first`](../../Canteen/ITA/S13/ExpensingGroups.lean#L89), [`Canteen.ITA.ExpensingGroups.no_agreement_nil`](../../Canteen/ITA/S13/ExpensingGroups.lean#L94), [`Canteen.ITA.ExpensingGroups.half_member`](../../Canteen/ITA/S13/ExpensingGroups.lean#L99), [`Canteen.ITA.ExpensingGroups.explain_sound`](../../Canteen/ITA/S13/ExpensingGroups.lean#L102)
 
 ### R70. A corporation's year, to taxable income and tax
 

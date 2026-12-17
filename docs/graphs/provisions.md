@@ -615,8 +615,11 @@ flowchart BT
   v606["Logging income"]:::prov
   v607["Prescribed proportion"]:::prov
   v608["Federal Crown corporations"]:::prov
-  v609["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v610["50(2) bad personal-use debts"]:::prov
+  v609["Accessibility outlays"]:::prov
+  v610["Prescribed inducements"]:::prov
+  v611["Immediate expensing groups"]:::prov
+  v612["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v613["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -862,13 +865,16 @@ flowchart BT
   v531 --> v608
   v414 --> v608
   v285 --> v608
-  v19 --> v609
-  v20 --> v609
-  v32 --> v609
-  v80 --> v609
-  v71 --> v609
-  v81 --> v609
-  v73 --> v609
-  v35 --> v609
+  v503 --> v609
+  v158 --> v610
+  v216 --> v611
+  v19 --> v612
+  v20 --> v612
+  v32 --> v612
+  v80 --> v612
+  v71 --> v612
+  v81 --> v612
+  v73 --> v612
+  v35 --> v612
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

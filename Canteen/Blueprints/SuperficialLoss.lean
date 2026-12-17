@@ -600,6 +600,9 @@ import Canteen.ITA.S149.PensionCorporations
 import Canteen.ITA.S127.LoggingIncome
 import Canteen.ITA.S181.PrescribedProportion
 import Canteen.ITA.S27.CrownCorporations
+import Canteen.ITA.S20.AccessibilityOutlays
+import Canteen.ITA.S12.PrescribedInducements
+import Canteen.ITA.S13.ExpensingGroups
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -9495,6 +9498,53 @@ def blueprint : Blueprint where
             ``CrownCorporations.agent_no_abatement, ``CrownCorporations.agency_income,
             ``CrownCorporations.other_not_prescribed, ``CrownCorporations.explain_sound],
           uses := ["R523", "R407", "R278"] },
+        { id := "R602", kind := .law, title := "Accessibility renovations and devices, and refunded duties: 20(1)(qq), (rr), 12(1)(z.6) and Regulations 8800, 8801", citation := "ITA 20(1)(qq), (rr), 12(1)(z.6); ITR 8800, 8801"
+          statement := "A taxpayer deducts in full, despite the capital and personal expense prohibitions, amounts paid for " ++
+            "prescribed renovations to a building it uses primarily to earn income (ramps, hand-activated door " ++
+            "openers, and bathroom, elevator or doorway modifications for wheelchairs) made so mobility-impaired " ++
+            "individuals can enter and move within it, and for prescribed disability-specific devices (elevator " ++
+            "position indicators, visual fire alarms, listening and telephone devices, and disability-specific " ++
+            "software and hardware attachments). A refund of a countervailing or anti-dumping duty deducted under " ++
+            "20(1)(vv) is income. Proven: every outlay is either deducted or capitalized; a ramp at a building not " ++
+            "used to earn income is not deductible; and a refund of duty on depreciable property is not included."
+          lean := [``AccessibilityOutlays.Renovation, ``AccessibilityOutlays.Device,
+            ``AccessibilityOutlays.Renovation.prescribed, ``AccessibilityOutlays.Device.prescribed,
+            ``AccessibilityOutlays.Outlay, ``AccessibilityOutlays.Outlay.deductible,
+            ``AccessibilityOutlays.deduction, ``AccessibilityOutlays.capitalized,
+            ``AccessibilityOutlays.dutyRefund, ``AccessibilityOutlays.explain, ``AccessibilityOutlays.split,
+            ``AccessibilityOutlays.personal_ramp, ``AccessibilityOutlays.depreciable_refund,
+            ``AccessibilityOutlays.explain_sound],
+          uses := ["R495"] },
+        { id := "R603", kind := .law, title := "Amounts prescribed out of 12(1)(x): Regulation 7300", citation := "ITR 7300"
+          statement := "These amounts are prescribed, so 12(1)(x) does not include them: Native Economic Development Board and " ++
+            "Aboriginal Capital Corporation Program funding to a corporation wholly owned by or for aboriginal " ++
+            "individuals whose purpose is financing aboriginal enterprises; Regulation 6702 venture capital " ++
+            "assistance; forgiven federal (and matching provincial) student loans; emissions allowances issued under " ++
+            "federal or provincial law; and the battery production contributions under the two 2023 special " ++
+            "contribution agreements. Proven: a prescribed amount is never included; funding to a corporation with " ++
+            "other owners is not prescribed; and other amounts are left unchanged."
+          lean := [``PrescribedInducements.Owners, ``PrescribedInducements.Kind,
+            ``PrescribedInducements.Kind.prescribed, ``PrescribedInducements.withPrescribed,
+            ``PrescribedInducements.explain, ``PrescribedInducements.prescribed_excluded,
+            ``PrescribedInducements.other_owners, ``PrescribedInducements.other_unchanged,
+            ``PrescribedInducements.explain_sound],
+          uses := ["R151"] },
+        { id := "R604", kind := .law, title := "Immediate expensing for associated groups: Regulations 1104(3.4) to (3.6)", citation := "ITR 1104(3.4)-(3.6)"
+          statement := "If associated eligible persons do not file the agreement sharing the $1,500,000 immediate expensing " ++
+            "limit within 30 days of the Minister's notice, the Minister allocates it. A person with several taxation " ++
+            "years ending in one calendar year, associated in two or more with the same person, is limited in each " ++
+            "later year to the lesser of that year's limit and the first year's; a year under 51 weeks prorates the " ++
+            "limit by days over 365. For association, a partnership is a corporation with 100 shares held by its " ++
+            "members in their specified proportions (or by value), and an individual is a corporation the individual " ++
+            "controls. Proven: an unassociated person with a full year has $1,500,000; a short year never raises the " ++
+            "limit; a later full-length year never exceeds the first year's; an associated person with no agreement " ++
+            "or allocation has nil; and a half-interest member holds 50 shares."
+          lean := [``ExpensingGroups.Basis, ``ExpensingGroups.Basis.limit, ``ExpensingGroups.Year,
+            ``ExpensingGroups.Year.limit, ``ExpensingGroups.withLimit, ``ExpensingGroups.deemedShares,
+            ``ExpensingGroups.explain, ``ExpensingGroups.unassociated_full, ``ExpensingGroups.short_le,
+            ``ExpensingGroups.later_le_first, ``ExpensingGroups.no_agreement_nil,
+            ``ExpensingGroups.half_member, ``ExpensingGroups.explain_sound],
+          uses := ["R209"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -629,6 +629,9 @@ import Canteen.ITA.S149.PensionCorporations
 import Canteen.ITA.S127.LoggingIncome
 import Canteen.ITA.S181.PrescribedProportion
 import Canteen.ITA.S27.CrownCorporations
+import Canteen.ITA.S20.AccessibilityOutlays
+import Canteen.ITA.S12.PrescribedInducements
+import Canteen.ITA.S13.ExpensingGroups
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1305,3 +1308,6 @@ import Canteen.Tests.PensionCorporations
 import Canteen.Tests.LoggingIncome
 import Canteen.Tests.PrescribedProportion
 import Canteen.Tests.CrownCorporations
+import Canteen.Tests.AccessibilityOutlays
+import Canteen.Tests.PrescribedInducements
+import Canteen.Tests.ExpensingGroups

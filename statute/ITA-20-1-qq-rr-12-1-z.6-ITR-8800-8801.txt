@@ -1,0 +1,11 @@
+Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), paragraphs 20(1)(qq), (rr) and 12(1)(z.6); Income Tax Regulations, C.R.C., c. 945, sections 8800 and 8801
+
+Source: Justice Canada consolidated Act and regulations (XML), https://github.com/justicecanada/laws-lois-xml, files eng/acts/I-3.3.xml and eng/regulations/C.R.C.,_c._945.xml
+Current to: Act 2026-10-29 (last amended 2026-06-18); Regulations 2026-11-12 (last amended 2026-11-04).
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+ITA 20(1)(qq) an amount paid by the taxpayer in the year for prescribed renovations or alterations to a building used by the taxpayer primarily for the purpose of gaining or producing income from the building or from a business that are made to enable individuals who have a mobility impairment to gain access to the building or to be mobile within it;
+ITA 20(1)(rr) an amount paid by the taxpayer in the year for any prescribed disability-specific device or equipment;
+ITA 12(1)(z.6) any amount received by the taxpayer in the year in respect of a refund of an amount that was deducted under paragraph 20(1)(vv) in computing income for any taxation year; and
+ITR 8800 The renovations and alterations that are prescribed for the purposes of paragraph 20(1)(qq) of the Act are (a) the installation of (i) an interior or exterior ramp, or (ii) a hand-activated electric door opener; and (b) a modification to a bathroom, elevator or doorway to accommodate its use by a person in a wheelchair.
+ITR 8801 The devices and equipment that are prescribed for the purposes of paragraph 20(1)(rr) of the Act are (a) an elevator car position indicator, such as a braille panel or an audio signal, for individuals having a sight impairment; (b) a visual fire alarm indicator, a listening device for group meetings or a telephone device, for individuals having a hearing impairment; and (c) a disability-specific computer software or hardware attachment.
