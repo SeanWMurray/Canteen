@@ -526,7 +526,12 @@ import Canteen.ITA.S13.SpecifiedEnergyProperty
 import Canteen.ITA.S13.LeasingPropertyRules
 import Canteen.ITA.S13.LeaseholdsAndLimitedLife
 import Canteen.ITA.S12.ResidualBusinessRules
+import Canteen.ITA.S13.UnitsOfProduction
 import Canteen.ITA.S104.EligibleGains
+import Canteen.ITA.S110_1.CorporateGiftRules
+import Canteen.ITA.S128.CorporateBankruptcy
+import Canteen.ITA.S88.AmalgamationControl
+import Canteen.ITA.S159.LegalRepresentatives
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1170,6 +1175,11 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S13.LeasingPropertyRules, "Leasing property, computer tax shelters, patents and sidings"),
    (`Canteen.ITA.S13.LeaseholdsAndLimitedLife, "Leaseholds, limited-life property and Class 14.1"),
    (`Canteen.ITA.S12.ResidualBusinessRules, "Five small business rules"),
+   (`Canteen.ITA.S13.UnitsOfProduction, "Units-of-production allowances"),
+   (`Canteen.ITA.S110_1.CorporateGiftRules, "Corporate gift rules"),
+   (`Canteen.ITA.S128.CorporateBankruptcy, "Corporate bankruptcy"),
+   (`Canteen.ITA.S88.AmalgamationControl, "Amalgamation and control"),
+   (`Canteen.ITA.S159.LegalRepresentatives, "Legal representatives"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

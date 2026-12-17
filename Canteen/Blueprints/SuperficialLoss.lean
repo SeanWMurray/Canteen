@@ -539,7 +539,12 @@ import Canteen.ITA.S13.SpecifiedEnergyProperty
 import Canteen.ITA.S13.LeasingPropertyRules
 import Canteen.ITA.S13.LeaseholdsAndLimitedLife
 import Canteen.ITA.S12.ResidualBusinessRules
+import Canteen.ITA.S13.UnitsOfProduction
 import Canteen.ITA.S104.EligibleGains
+import Canteen.ITA.S110_1.CorporateGiftRules
+import Canteen.ITA.S128.CorporateBankruptcy
+import Canteen.ITA.S88.AmalgamationControl
+import Canteen.ITA.S159.LegalRepresentatives
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -8283,6 +8288,102 @@ def blueprint : Blueprint where
             ``ResidualBusinessRules.explain, ``ResidualBusinessRules.inclusion_le,
             ``ResidualBusinessRules.not_private_cda, ``ResidualBusinessRules.life_insurer_unaffected],
           uses := ["R77", "R46", "R178"] },
+        { id := "R541", kind := .law, title := "Units-of-production allowances on timber limits, woods assets and industrial mineral mines", citation := "ITR 1100(1)(e), (f), (g); Schedules IV, V, VI"
+          statement := "An industrial mineral mine or right, and a timber limit or cutting right, are written off by the units " ++
+            "mined or cut at a rate: in the first year the capital cost less the residual value (and, for timber, " ++
+            "less the survey costs) over the units in the mine or limit, times 1.5 or 1.25 for accelerated or " ++
+            "reaccelerated property; afterwards that rate without the enhancement, the last rate used, or, where the " ++
+            "estimates prove wrong, the undepreciated capital cost less the residual value over the units remaining; " ++
+            "plus, for timber, a tenth of the survey costs; with an election to deduct the lesser of $100 and the " ++
+            "year's sales instead. Class 15 woods assets are written off by the timber cut over the timber left on " ++
+            "each limit, enhanced in the year of acquisition. Proven: each allowance is within the undepreciated " ++
+            "capital cost, the election never exceeds $100, the survey part never exceeds what is left, and without " ++
+            "an incentive the first year's rate is the plain one."
+          lean := [``UnitsOfProduction.Incentive, ``UnitsOfProduction.Incentive.quarters,
+            ``UnitsOfProduction.Rate, ``UnitsOfProduction.Rate.apply, ``UnitsOfProduction.Later,
+            ``UnitsOfProduction.Mine, ``UnitsOfProduction.rateFor, ``UnitsOfProduction.Mine.rate,
+            ``UnitsOfProduction.Mine.allowance, ``UnitsOfProduction.Limit, ``UnitsOfProduction.Limit.rate,
+            ``UnitsOfProduction.Limit.surveyPart, ``UnitsOfProduction.Limit.allowance,
+            ``UnitsOfProduction.WoodsPart, ``UnitsOfProduction.WoodsPart.amount, ``UnitsOfProduction.class15,
+            ``UnitsOfProduction.explain, ``UnitsOfProduction.mine_le, ``UnitsOfProduction.limit_le,
+            ``UnitsOfProduction.election_le, ``UnitsOfProduction.woods_le, ``UnitsOfProduction.survey_le,
+            ``UnitsOfProduction.plain_first],
+          uses := ["R96", "R476"] },
+        { id := "R543", kind := .law, title := "The rest of a corporation's gifts: receipts, partnership gifts, ecological values, options, returned property: 110.1(2), (4), (5), (7), (10) to (18)", citation := "ITA 110.1(2), (4), (5), (7), (10) to (18)"
+          statement := "A corporation's gift counts only with a filed receipt (and, for cultural and ecological gifts, their " ++
+            "certificates); a corporate partner is deemed to give its share of a partnership's gifts in its year in " ++
+            "which the fiscal period ends; an ecological gift is valued as the Minister of the Environment " ++
+            "determines, a covenant at no less than the reduction in the land's value; a gift 118.1(13) would place " ++
+            "after the corporation ceased to exist counts in its last year, unless it was amalgamated or wound up; " ++
+            "options granted to a donee and property returned by a donee follow the individual's rules, the amounts " ++
+            "going to the 110.1(1)(a) total; and a cash gift made by February 2025 after a year ending between " ++
+            "November 15 and December 31, 2024 may count in that year. Proven: no receipt, no deduction; an " ++
+            "ecological gift needs its certificates; a partner's share is within the gift; a covenant is never valued " ++
+            "below the land's loss; and the option and returned-property amounts stay within the values."
+          lean := [``CorporateGiftRules.Kind, ``CorporateGiftRules.Evidence,
+            ``CorporateGiftRules.Evidence.evidenced, ``CorporateGiftRules.counted,
+            ``CorporateGiftRules.PartnershipGift, ``CorporateGiftRules.PartnershipGift.share,
+            ``CorporateGiftRules.Ecological, ``CorporateGiftRules.Ecological.value,
+            ``CorporateGiftRules.Ceased, ``CorporateGiftRules.Ceased.year, ``CorporateGiftRules.grantAmount,
+            ``CorporateGiftRules.exercisedAmount, ``CorporateGiftRules.exercisedProceeds,
+            ``CorporateGiftRules.soldAmount, ``CorporateGiftRules.returnedGift,
+            ``CorporateGiftRules.returnedProceeds, ``CorporateGiftRules.informationReturn,
+            ``CorporateGiftRules.Form, ``CorporateGiftRules.Extension, ``CorporateGiftRules.Extension.applies,
+            ``CorporateGiftRules.Extension.year, ``CorporateGiftRules.explain,
+            ``CorporateGiftRules.no_receipt, ``CorporateGiftRules.ecological_needs_certificates,
+            ``CorporateGiftRules.partnership_share_le, ``CorporateGiftRules.covenant_ge,
+            ``CorporateGiftRules.amalgamated_keeps, ``CorporateGiftRules.exercised_split,
+            ``CorporateGiftRules.sold_le, ``CorporateGiftRules.same_returned,
+            ``CorporateGiftRules.other_form],
+          uses := ["R69", "R127", "R128"] },
+        { id := "R544", kind := .law, title := "A bankrupt corporation: 128(1)", citation := "ITA 128(1)"
+          statement := "When a corporation becomes a bankrupt, the trustee is its agent and the estate is not a trust; its " ++
+            "income is computed as if its property had stayed its own and the trustee's dealings were its own; a " ++
+            "taxation year ends the day before the bankruptcy and a new one begins that day; unpaid tax for years " ++
+            "ending while it is bankrupt is owed jointly by the corporation and the trustee, the trustee only up to " ++
+            "the property it holds; it is not associated with any corporation in those years; and after an absolute " ++
+            "discharge its losses of earlier years are no longer deductible. Proven: the trustee never owes more than " ++
+            "it holds or than the corporation owes; no association in a bankrupt year; an absolute discharge wipes " ++
+            "out all earlier losses; and the estate's income is the corporation's."
+          lean := [``CorporateBankruptcy.Years, ``CorporateBankruptcy.Years.endOfCurrent,
+            ``CorporateBankruptcy.Years.nextStart, ``CorporateBankruptcy.Years.cutShort,
+            ``CorporateBankruptcy.Liability, ``CorporateBankruptcy.Liability.corporation,
+            ``CorporateBankruptcy.Liability.trustee, ``CorporateBankruptcy.canBeAssociated,
+            ``CorporateBankruptcy.Loss, ``CorporateBankruptcy.Discharge,
+            ``CorporateBankruptcy.Discharge.deductible, ``CorporateBankruptcy.Discharge.available,
+            ``CorporateBankruptcy.Income, ``CorporateBankruptcy.Income.corporation,
+            ``CorporateBankruptcy.Income.trustee, ``CorporateBankruptcy.estateIsTrust,
+            ``CorporateBankruptcy.explain, ``CorporateBankruptcy.trustee_le,
+            ``CorporateBankruptcy.not_associated, ``CorporateBankruptcy.discharge_wipes,
+            ``CorporateBankruptcy.no_discharge, ``CorporateBankruptcy.income_is_corporations],
+          uses := ["R71", "R73", "R215"] },
+        { id := "R545", kind := .law, title := "An amalgamation is not an acquisition of control, for the bump: 88(4)", citation := "ITA 88(4)"
+          statement := "For the bump on a winding-up or amalgamation (88(1)(c) to (d.3)), control is not acquired because of an " ++
+            "amalgamation and the amalgamated corporation continues each predecessor, so the time control was last " ++
+            "acquired carries through; but on a triangular (87(9)) amalgamation, control of a predecessor the parent " ++
+            "did not control is deemed acquired immediately before it. Proven: an ordinary amalgamation, or a " ++
+            "triangular one of a controlled predecessor, changes nothing; a triangular one bringing in an outside " ++
+            "corporation sets the time to the amalgamation."
+          lean := [``AmalgamationControl.Event, ``AmalgamationControl.deemedAcquisition,
+            ``AmalgamationControl.step, ``AmalgamationControl.lastAcquired,
+            ``AmalgamationControl.isAcquisition, ``AmalgamationControl.explain,
+            ``AmalgamationControl.ordinary_keeps, ``AmalgamationControl.controlled_keeps,
+            ``AmalgamationControl.triangular_new, ``AmalgamationControl.append_ordinary],
+          uses := ["R158", "R32"] },
+        { id := "R546", kind := .law, title := "A legal representative's liability, and the clearance certificate: 159(1) to (3.1)", citation := "ITA 159(1), (2), (3), (3.1)"
+          statement := "A legal representative (a liquidator, receiver, executor or the like) is jointly liable for the " ++
+            "taxpayer's unpaid amounts to the extent of the taxpayer's property it holds, and the Minister may act " ++
+            "against the taxpayer in its name; before distributing that property (other than as a trustee in " ++
+            "bankruptcy) it must obtain a clearance certificate, and one that distributes or appropriates property " ++
+            "without it is personally liable for the amounts owing, to the extent of the value distributed. Proven: " ++
+            "with a certificate, or as a trustee in bankruptcy, there is no personal liability; the liability never " ++
+            "exceeds what was distributed or what is owed; and the joint liability never exceeds the property held."
+          lean := [``LegalRepresentatives.Facts, ``LegalRepresentatives.certifiedAmounts,
+            ``LegalRepresentatives.jointLiability, ``LegalRepresentatives.certificateRequired,
+            ``LegalRepresentatives.personalLiability, ``LegalRepresentatives.explain,
+            ``LegalRepresentatives.certified_free, ``LegalRepresentatives.personal_le,
+            ``LegalRepresentatives.trustee_exempt, ``LegalRepresentatives.joint_le],
+          uses := ["R274", "R388"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

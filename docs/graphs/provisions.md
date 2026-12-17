@@ -555,8 +555,13 @@ flowchart BT
   v546["Leasing property, computer tax shelters, patents and sidings"]:::prov
   v547["Leaseholds, limited-life property and Class 14.1"]:::prov
   v548["Five small business rules"]:::prov
-  v549["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v550["50(2) bad personal-use debts"]:::prov
+  v549["Units-of-production allowances"]:::prov
+  v550["Corporate gift rules"]:::prov
+  v551["Corporate bankruptcy"]:::prov
+  v552["Amalgamation and control"]:::prov
+  v553["Legal representatives"]:::prov
+  v554["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v555["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -755,13 +760,16 @@ flowchart BT
   v155 --> v542
   v235 --> v543
   v483 --> v544
-  v19 --> v549
-  v20 --> v549
-  v32 --> v549
-  v80 --> v549
-  v71 --> v549
-  v81 --> v549
-  v73 --> v549
-  v35 --> v549
+  v134 --> v550
+  v135 --> v550
+  v165 --> v552
+  v19 --> v554
+  v20 --> v554
+  v32 --> v554
+  v80 --> v554
+  v71 --> v554
+  v81 --> v554
+  v73 --> v554
+  v35 --> v554
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

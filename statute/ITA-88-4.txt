@@ -1,0 +1,7 @@
+Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), subsection 88(4)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+88(4) For the purposes of paragraphs (1)(c), (c.2), (d) and (d.2) and, for greater certainty, paragraphs (c.3) to (c.8) and (d.3),(a)subject to paragraph 88(4)(c), control of any corporation shall be deemed not to have been acquired because of an amalgamation;(b)any corporation formed as a result of an amalgamation shall be deemed to be the same corporation as, and a continuation of, each predecessor corporation; and(c)in the case of an amalgamation described in subsection 87(9), control of a predecessor corporation that was not controlled by the parent before the amalgamation shall be deemed to have been acquired by the parent immediately before the amalgamation.

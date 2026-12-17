@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 581 statements:** 562 proven, 16 encoded, 3 not formalized.
+**Status of the 586 statements:** 567 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -581,16 +581,21 @@ graph TD
   n568["R538 · What leasing property is, computer tax shelter property, patents paid for by use, and railway sidings"]:::proven
   n569["R539 · Leasehold interests, limited-life property and the Class 14.1 additional allowance"]:::proven
   n570["R540 · Inventory bad debts, deemed interest, holding company dividends, non-life insurers and the treaty branch rate"]:::proven
-  n571["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n572["R87 · The student loan interest credit"]:::proven
-  n573["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n574["R35 · An individual's year, to taxable income and tax"]:::proven
-  n575["R48 · The minimum tax"]:::proven
-  n576["R11 · The principal residence exemption"]:::proven
-  n577["R2 · Cost of the substituted property"]:::proven
-  n578["N1 · Inputs decided by other provisions"]:::notFormalized
-  n579["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n580["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n571["R541 · Units-of-production allowances on timber limits, woods assets and industrial mineral mines"]:::proven
+  n572["R543 · The rest of a corporation's gifts: receipts, partnership gifts, ecological values, options, returned property: 110.1(2), (4), (5), (7), (10) to (18)"]:::proven
+  n573["R544 · A bankrupt corporation: 128(1)"]:::proven
+  n574["R545 · An amalgamation is not an acquisition of control, for the bump: 88(4)"]:::proven
+  n575["R546 · A legal representative's liability, and the clearance certificate: 159(1) to (3.1)"]:::proven
+  n576["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n577["R87 · The student loan interest credit"]:::proven
+  n578["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n579["R35 · An individual's year, to taxable income and tax"]:::proven
+  n580["R48 · The minimum tax"]:::proven
+  n581["R11 · The principal residence exemption"]:::proven
+  n582["R2 · Cost of the substituted property"]:::proven
+  n583["N1 · Inputs decided by other provisions"]:::notFormalized
+  n584["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n585["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1628,59 +1633,71 @@ graph TD
   n108 --> n570
   n79 --> n570
   n207 --> n570
-  n44 --> n571
-  n45 --> n571
-  n57 --> n571
-  n60 --> n571
-  n77 --> n571
-  n78 --> n571
-  n80 --> n571
-  n101 --> n571
-  n102 --> n571
-  n103 --> n571
-  n44 --> n574
-  n45 --> n574
-  n53 --> n574
-  n55 --> n574
-  n56 --> n574
-  n58 --> n574
-  n73 --> n574
-  n74 --> n574
-  n75 --> n574
-  n76 --> n574
-  n81 --> n574
-  n82 --> n574
-  n83 --> n574
-  n84 --> n574
-  n85 --> n574
-  n87 --> n574
-  n88 --> n574
-  n89 --> n574
-  n90 --> n574
-  n91 --> n574
-  n92 --> n574
-  n93 --> n574
-  n94 --> n574
-  n97 --> n574
-  n100 --> n574
-  n572 --> n574
-  n573 --> n574
-  n574 --> n575
+  n125 --> n571
+  n505 --> n571
+  n101 --> n572
+  n156 --> n572
+  n157 --> n572
+  n102 --> n573
+  n104 --> n573
+  n244 --> n573
+  n187 --> n574
+  n66 --> n574
+  n303 --> n575
+  n417 --> n575
   n44 --> n576
-  n50 --> n576
-  n11 --> n577
-  n1 --> n578
-  n5 --> n578
-  n6 --> n578
-  n8 --> n578
-  n37 --> n578
-  n577 --> n578
-  n38 --> n578
-  n30 --> n579
-  n32 --> n580
-  n34 --> n580
-  n39 --> n580
-  n42 --> n580
+  n45 --> n576
+  n57 --> n576
+  n60 --> n576
+  n77 --> n576
+  n78 --> n576
+  n80 --> n576
+  n101 --> n576
+  n102 --> n576
+  n103 --> n576
+  n44 --> n579
+  n45 --> n579
+  n53 --> n579
+  n55 --> n579
+  n56 --> n579
+  n58 --> n579
+  n73 --> n579
+  n74 --> n579
+  n75 --> n579
+  n76 --> n579
+  n81 --> n579
+  n82 --> n579
+  n83 --> n579
+  n84 --> n579
+  n85 --> n579
+  n87 --> n579
+  n88 --> n579
+  n89 --> n579
+  n90 --> n579
+  n91 --> n579
+  n92 --> n579
+  n93 --> n579
+  n94 --> n579
+  n97 --> n579
+  n100 --> n579
+  n577 --> n579
+  n578 --> n579
+  n579 --> n580
+  n44 --> n581
+  n50 --> n581
+  n11 --> n582
+  n1 --> n583
+  n5 --> n583
+  n6 --> n583
+  n8 --> n583
+  n37 --> n583
+  n582 --> n583
+  n38 --> n583
+  n30 --> n584
+  n32 --> n585
+  n34 --> n585
+  n39 --> n585
+  n42 --> n585
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2268,16 +2285,21 @@ graph TD
   n568["R538"]:::proven
   n569["R539"]:::proven
   n570["R540"]:::proven
-  n571["R70"]:::proven
-  n572["R87"]:::proven
-  n573["R94"]:::proven
-  n574["R35"]:::proven
-  n575["R48"]:::proven
-  n576["R11"]:::proven
-  n577["R2"]:::proven
-  n578["N1"]:::notFormalized
-  n579["N2"]:::notFormalized
-  n580["N4"]:::notFormalized
+  n571["R541"]:::proven
+  n572["R543"]:::proven
+  n573["R544"]:::proven
+  n574["R545"]:::proven
+  n575["R546"]:::proven
+  n576["R70"]:::proven
+  n577["R87"]:::proven
+  n578["R94"]:::proven
+  n579["R35"]:::proven
+  n580["R48"]:::proven
+  n581["R11"]:::proven
+  n582["R2"]:::proven
+  n583["N1"]:::notFormalized
+  n584["N2"]:::notFormalized
+  n585["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3402,68 +3424,80 @@ graph TD
   n108 -.-> n570
   n79 -.-> n570
   n207 -.-> n570
-  n44 --> n571
-  n57 --> n571
-  n45 --> n571
-  n101 --> n571
-  n102 --> n571
-  n103 --> n571
-  n78 --> n571
-  n77 --> n571
-  n80 --> n571
-  n60 -.-> n571
-  n93 --> n574
-  n55 --> n574
-  n94 --> n574
-  n81 --> n574
-  n91 --> n574
-  n84 --> n574
-  n58 --> n574
-  n87 --> n574
-  n97 --> n574
-  n573 --> n574
-  n44 --> n574
-  n73 --> n574
-  n56 --> n574
-  n100 --> n574
-  n92 --> n574
-  n85 --> n574
-  n53 --> n574
-  n45 --> n574
-  n89 --> n574
-  n90 --> n574
-  n572 --> n574
-  n82 --> n574
-  n74 --> n574
-  n83 --> n574
-  n76 --> n574
-  n75 --> n574
-  n88 -.-> n574
-  n55 --> n575
-  n574 --> n575
-  n81 --> n575
-  n91 --> n575
-  n84 --> n575
-  n58 --> n575
-  n87 --> n575
-  n73 --> n575
-  n45 --> n575
-  n100 --> n575
-  n44 -.-> n576
-  n50 -.-> n576
-  n11 -.-> n577
-  n1 -.-> n578
-  n5 -.-> n578
-  n6 -.-> n578
-  n8 -.-> n578
-  n37 -.-> n578
-  n577 -.-> n578
-  n38 -.-> n578
-  n30 -.-> n579
-  n32 -.-> n580
-  n34 -.-> n580
-  n39 -.-> n580
-  n42 -.-> n580
+  n125 -.-> n571
+  n505 -.-> n571
+  n156 --> n572
+  n157 --> n572
+  n101 -.-> n572
+  n102 -.-> n573
+  n104 -.-> n573
+  n244 -.-> n573
+  n187 --> n574
+  n66 -.-> n574
+  n303 -.-> n575
+  n417 -.-> n575
+  n44 --> n576
+  n57 --> n576
+  n45 --> n576
+  n101 --> n576
+  n102 --> n576
+  n103 --> n576
+  n78 --> n576
+  n77 --> n576
+  n80 --> n576
+  n60 -.-> n576
+  n93 --> n579
+  n55 --> n579
+  n94 --> n579
+  n81 --> n579
+  n91 --> n579
+  n84 --> n579
+  n58 --> n579
+  n87 --> n579
+  n97 --> n579
+  n578 --> n579
+  n44 --> n579
+  n73 --> n579
+  n56 --> n579
+  n100 --> n579
+  n92 --> n579
+  n85 --> n579
+  n53 --> n579
+  n45 --> n579
+  n89 --> n579
+  n90 --> n579
+  n577 --> n579
+  n82 --> n579
+  n74 --> n579
+  n83 --> n579
+  n76 --> n579
+  n75 --> n579
+  n88 -.-> n579
+  n55 --> n580
+  n579 --> n580
+  n81 --> n580
+  n91 --> n580
+  n84 --> n580
+  n58 --> n580
+  n87 --> n580
+  n73 --> n580
+  n45 --> n580
+  n100 --> n580
+  n44 -.-> n581
+  n50 -.-> n581
+  n11 -.-> n582
+  n1 -.-> n583
+  n5 -.-> n583
+  n6 -.-> n583
+  n8 -.-> n583
+  n37 -.-> n583
+  n582 -.-> n583
+  n38 -.-> n583
+  n30 -.-> n584
+  n32 -.-> n585
+  n34 -.-> n585
+  n39 -.-> n585
+  n42 -.-> n585
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4297,7 +4331,7 @@ Securities acquired under an employee option are a benefit of their value less w
 
 A corporation deducts its gifts of the year and the five before, up to the lesser of its income and 75% of it plus 25% of the gains on gifts (and recapture on gifted property); the rest carries forward. Proven: never more than income, no more than 75% of it without gains on gifts, and deducted plus carried is what was available.
 
-**Lean:** [`Canteen.ITA.CorporateDonations.limit`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L77), [`Canteen.ITA.CorporateDonations.deduction`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L84), [`Canteen.ITA.CorporateDonations.carriedForward`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L87), [`Canteen.ITA.CorporateDonations.deduction_le_income`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L103), [`Canteen.ITA.CorporateDonations.three_quarters`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L110), [`Canteen.ITA.CorporateDonations.uncapped`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L72), [`Canteen.ITA.CorporateDonations.uncapped_le`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L107), [`Canteen.ITA.CorporateDonations.charitable_le_income`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L99), [`Canteen.ITA.CorporateDonations.afterControl`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L58), [`Canteen.ITA.CorporateDonations.control_cuts_off`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L122), [`Canteen.ITA.CorporateDonations.deducted_plus_carried`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L118)
+**Lean:** [`Canteen.ITA.CorporateDonations.limit`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L78), [`Canteen.ITA.CorporateDonations.deduction`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L85), [`Canteen.ITA.CorporateDonations.carriedForward`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L88), [`Canteen.ITA.CorporateDonations.deduction_le_income`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L104), [`Canteen.ITA.CorporateDonations.three_quarters`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L111), [`Canteen.ITA.CorporateDonations.uncapped`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L73), [`Canteen.ITA.CorporateDonations.uncapped_le`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L108), [`Canteen.ITA.CorporateDonations.charitable_le_income`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L100), [`Canteen.ITA.CorporateDonations.afterControl`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L59), [`Canteen.ITA.CorporateDonations.control_cuts_off`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L123), [`Canteen.ITA.CorporateDonations.deducted_plus_carried`](../../Canteen/ITA/S110_1/CorporateDonations.lean#L119)
 
 ### R71. Non-capital losses
 
@@ -4985,7 +5019,7 @@ A corporation receiving deductible dividends on taxable preferred shares (unless
 
 Control acquired from a non-arm's length vendor is deemed acquired when the vendor (or its own related vendor) last acquired it; control acquired on a death is acquired afresh just after the death; and an 88(1) winding-up gives no 84(2) dividend. Proven: an arm's length acquisition is its own time, a death starts afresh, and the deemed time is never later than the actual one.
 
-**Lean:** [`Canteen.ITA.ControlTime.deemedTime`](../../Canteen/ITA/S88/ControlTime.lean#L32), [`Canteen.ITA.ControlTime.lastAcquired`](../../Canteen/ITA/S88/ControlTime.lean#L37), [`Canteen.ITA.ControlTime.windingUpDividend`](../../Canteen/ITA/S88/ControlTime.lean#L41), [`Canteen.ITA.ControlTime.arms_length`](../../Canteen/ITA/S88/ControlTime.lean#L46), [`Canteen.ITA.ControlTime.death`](../../Canteen/ITA/S88/ControlTime.lean#L50), [`Canteen.ITA.ControlTime.not_later`](../../Canteen/ITA/S88/ControlTime.lean#L54)
+**Lean:** [`Canteen.ITA.ControlTime.deemedTime`](../../Canteen/ITA/S88/ControlTime.lean#L33), [`Canteen.ITA.ControlTime.lastAcquired`](../../Canteen/ITA/S88/ControlTime.lean#L38), [`Canteen.ITA.ControlTime.windingUpDividend`](../../Canteen/ITA/S88/ControlTime.lean#L42), [`Canteen.ITA.ControlTime.arms_length`](../../Canteen/ITA/S88/ControlTime.lean#L47), [`Canteen.ITA.ControlTime.death`](../../Canteen/ITA/S88/ControlTime.lean#L51), [`Canteen.ITA.ControlTime.not_later`](../../Canteen/ITA/S88/ControlTime.lean#L55)
 
 ### R159. Additions to the general rate income pool
 
@@ -8050,6 +8084,46 @@ A tenant's leasehold improvements (Class 13) are written off part by part: each 
 When inventory on which bad debts were deducted under 20(1)(p) is disposed of, the deductions in excess of the 12(1)(i) recoveries come back into income; a benefit deemed by 80.4 is interest paid on borrowed money for 20(1)(c) and 8(1)(j); a mutual holding corporation's distribution to a policyholder is a dividend of the property's value; a non-life insurer is not a private corporation for safe income, the capital dividend account, 123.3 and the dividend refund; and where a treaty limits only the tax on a wholly-owned subsidiary's dividends, the branch tax rate is that limit. Proven: the inventory inclusion never exceeds the deductions, a non-life insurer has no capital dividend account as a private corporation, and a life insurer is unaffected.
 
 **Lean:** [`Canteen.ITA.ResidualBusinessRules.inventoryInclusion`](../../Canteen/ITA/S12/ResidualBusinessRules.lean#L37), [`Canteen.ITA.ResidualBusinessRules.deemedInterest`](../../Canteen/ITA/S12/ResidualBusinessRules.lean#L43), [`Canteen.ITA.ResidualBusinessRules.mhcDividend`](../../Canteen/ITA/S12/ResidualBusinessRules.lean#L49), [`Canteen.ITA.ResidualBusinessRules.Purpose`](../../Canteen/ITA/S12/ResidualBusinessRules.lean#L54), [`Canteen.ITA.ResidualBusinessRules.isPrivate`](../../Canteen/ITA/S12/ResidualBusinessRules.lean#L62), [`Canteen.ITA.ResidualBusinessRules.branchRate`](../../Canteen/ITA/S12/ResidualBusinessRules.lean#L68), [`Canteen.ITA.ResidualBusinessRules.explain`](../../Canteen/ITA/S12/ResidualBusinessRules.lean#L75), [`Canteen.ITA.ResidualBusinessRules.inclusion_le`](../../Canteen/ITA/S12/ResidualBusinessRules.lean#L82), [`Canteen.ITA.ResidualBusinessRules.not_private_cda`](../../Canteen/ITA/S12/ResidualBusinessRules.lean#L87), [`Canteen.ITA.ResidualBusinessRules.life_insurer_unaffected`](../../Canteen/ITA/S12/ResidualBusinessRules.lean#L90)
+
+### R541. Units-of-production allowances on timber limits, woods assets and industrial mineral mines
+
+**Status:** proven · **Citation:** ITR 1100(1)(e), (f), (g); Schedules IV, V, VI · **Uses:** R96, R476
+
+An industrial mineral mine or right, and a timber limit or cutting right, are written off by the units mined or cut at a rate: in the first year the capital cost less the residual value (and, for timber, less the survey costs) over the units in the mine or limit, times 1.5 or 1.25 for accelerated or reaccelerated property; afterwards that rate without the enhancement, the last rate used, or, where the estimates prove wrong, the undepreciated capital cost less the residual value over the units remaining; plus, for timber, a tenth of the survey costs; with an election to deduct the lesser of $100 and the year's sales instead. Class 15 woods assets are written off by the timber cut over the timber left on each limit, enhanced in the year of acquisition. Proven: each allowance is within the undepreciated capital cost, the election never exceeds $100, the survey part never exceeds what is left, and without an incentive the first year's rate is the plain one.
+
+**Lean:** [`Canteen.ITA.UnitsOfProduction.Incentive`](../../Canteen/ITA/S13/UnitsOfProduction.lean#L42), [`Canteen.ITA.UnitsOfProduction.Incentive.quarters`](../../Canteen/ITA/S13/UnitsOfProduction.lean#L48), [`Canteen.ITA.UnitsOfProduction.Rate`](../../Canteen/ITA/S13/UnitsOfProduction.lean#L54), [`Canteen.ITA.UnitsOfProduction.Rate.apply`](../../Canteen/ITA/S13/UnitsOfProduction.lean#L60), [`Canteen.ITA.UnitsOfProduction.Later`](../../Canteen/ITA/S13/UnitsOfProduction.lean#L62), [`Canteen.ITA.UnitsOfProduction.Mine`](../../Canteen/ITA/S13/UnitsOfProduction.lean#L75), [`Canteen.ITA.UnitsOfProduction.rateFor`](../../Canteen/ITA/S13/UnitsOfProduction.lean#L88), [`Canteen.ITA.UnitsOfProduction.Mine.rate`](../../Canteen/ITA/S13/UnitsOfProduction.lean#L95), [`Canteen.ITA.UnitsOfProduction.Mine.allowance`](../../Canteen/ITA/S13/UnitsOfProduction.lean#L97), [`Canteen.ITA.UnitsOfProduction.Limit`](../../Canteen/ITA/S13/UnitsOfProduction.lean#L103), [`Canteen.ITA.UnitsOfProduction.Limit.rate`](../../Canteen/ITA/S13/UnitsOfProduction.lean#L118), [`Canteen.ITA.UnitsOfProduction.Limit.surveyPart`](../../Canteen/ITA/S13/UnitsOfProduction.lean#L120), [`Canteen.ITA.UnitsOfProduction.Limit.allowance`](../../Canteen/ITA/S13/UnitsOfProduction.lean#L123), [`Canteen.ITA.UnitsOfProduction.WoodsPart`](../../Canteen/ITA/S13/UnitsOfProduction.lean#L128), [`Canteen.ITA.UnitsOfProduction.WoodsPart.amount`](../../Canteen/ITA/S13/UnitsOfProduction.lean#L140), [`Canteen.ITA.UnitsOfProduction.class15`](../../Canteen/ITA/S13/UnitsOfProduction.lean#L143), [`Canteen.ITA.UnitsOfProduction.explain`](../../Canteen/ITA/S13/UnitsOfProduction.lean#L147), [`Canteen.ITA.UnitsOfProduction.mine_le`](../../Canteen/ITA/S13/UnitsOfProduction.lean#L153), [`Canteen.ITA.UnitsOfProduction.limit_le`](../../Canteen/ITA/S13/UnitsOfProduction.lean#L155), [`Canteen.ITA.UnitsOfProduction.election_le`](../../Canteen/ITA/S13/UnitsOfProduction.lean#L157), [`Canteen.ITA.UnitsOfProduction.woods_le`](../../Canteen/ITA/S13/UnitsOfProduction.lean#L160), [`Canteen.ITA.UnitsOfProduction.survey_le`](../../Canteen/ITA/S13/UnitsOfProduction.lean#L162), [`Canteen.ITA.UnitsOfProduction.plain_first`](../../Canteen/ITA/S13/UnitsOfProduction.lean#L164)
+
+### R543. The rest of a corporation's gifts: receipts, partnership gifts, ecological values, options, returned property: 110.1(2), (4), (5), (7), (10) to (18)
+
+**Status:** proven · **Citation:** ITA 110.1(2), (4), (5), (7), (10) to (18) · **Uses:** R69, R127, R128
+
+A corporation's gift counts only with a filed receipt (and, for cultural and ecological gifts, their certificates); a corporate partner is deemed to give its share of a partnership's gifts in its year in which the fiscal period ends; an ecological gift is valued as the Minister of the Environment determines, a covenant at no less than the reduction in the land's value; a gift 118.1(13) would place after the corporation ceased to exist counts in its last year, unless it was amalgamated or wound up; options granted to a donee and property returned by a donee follow the individual's rules, the amounts going to the 110.1(1)(a) total; and a cash gift made by February 2025 after a year ending between November 15 and December 31, 2024 may count in that year. Proven: no receipt, no deduction; an ecological gift needs its certificates; a partner's share is within the gift; a covenant is never valued below the land's loss; and the option and returned-property amounts stay within the values.
+
+**Lean:** [`Canteen.ITA.CorporateGiftRules.Kind`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L65), [`Canteen.ITA.CorporateGiftRules.Evidence`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L74), [`Canteen.ITA.CorporateGiftRules.Evidence.evidenced`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L84), [`Canteen.ITA.CorporateGiftRules.counted`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L91), [`Canteen.ITA.CorporateGiftRules.PartnershipGift`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L96), [`Canteen.ITA.CorporateGiftRules.PartnershipGift.share`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L108), [`Canteen.ITA.CorporateGiftRules.Ecological`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L114), [`Canteen.ITA.CorporateGiftRules.Ecological.value`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L122), [`Canteen.ITA.CorporateGiftRules.Ceased`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L129), [`Canteen.ITA.CorporateGiftRules.Ceased.year`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L138), [`Canteen.ITA.CorporateGiftRules.grantAmount`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L143), [`Canteen.ITA.CorporateGiftRules.exercisedAmount`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L146), [`Canteen.ITA.CorporateGiftRules.exercisedProceeds`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L149), [`Canteen.ITA.CorporateGiftRules.soldAmount`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L152), [`Canteen.ITA.CorporateGiftRules.returnedGift`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L157), [`Canteen.ITA.CorporateGiftRules.returnedProceeds`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L160), [`Canteen.ITA.CorporateGiftRules.informationReturn`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L163), [`Canteen.ITA.CorporateGiftRules.Form`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L168), [`Canteen.ITA.CorporateGiftRules.Extension`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L173), [`Canteen.ITA.CorporateGiftRules.Extension.applies`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L185), [`Canteen.ITA.CorporateGiftRules.Extension.year`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L191), [`Canteen.ITA.CorporateGiftRules.explain`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L194), [`Canteen.ITA.CorporateGiftRules.no_receipt`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L205), [`Canteen.ITA.CorporateGiftRules.ecological_needs_certificates`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L209), [`Canteen.ITA.CorporateGiftRules.partnership_share_le`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L214), [`Canteen.ITA.CorporateGiftRules.covenant_ge`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L223), [`Canteen.ITA.CorporateGiftRules.amalgamated_keeps`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L226), [`Canteen.ITA.CorporateGiftRules.exercised_split`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L230), [`Canteen.ITA.CorporateGiftRules.sold_le`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L236), [`Canteen.ITA.CorporateGiftRules.same_returned`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L239), [`Canteen.ITA.CorporateGiftRules.other_form`](../../Canteen/ITA/S110_1/CorporateGiftRules.lean#L244)
+
+### R544. A bankrupt corporation: 128(1)
+
+**Status:** proven · **Citation:** ITA 128(1) · **Uses:** R71, R73, R215
+
+When a corporation becomes a bankrupt, the trustee is its agent and the estate is not a trust; its income is computed as if its property had stayed its own and the trustee's dealings were its own; a taxation year ends the day before the bankruptcy and a new one begins that day; unpaid tax for years ending while it is bankrupt is owed jointly by the corporation and the trustee, the trustee only up to the property it holds; it is not associated with any corporation in those years; and after an absolute discharge its losses of earlier years are no longer deductible. Proven: the trustee never owes more than it holds or than the corporation owes; no association in a bankrupt year; an absolute discharge wipes out all earlier losses; and the estate's income is the corporation's.
+
+**Lean:** [`Canteen.ITA.CorporateBankruptcy.Years`](../../Canteen/ITA/S128/CorporateBankruptcy.lean#L37), [`Canteen.ITA.CorporateBankruptcy.Years.endOfCurrent`](../../Canteen/ITA/S128/CorporateBankruptcy.lean#L46), [`Canteen.ITA.CorporateBankruptcy.Years.nextStart`](../../Canteen/ITA/S128/CorporateBankruptcy.lean#L50), [`Canteen.ITA.CorporateBankruptcy.Years.cutShort`](../../Canteen/ITA/S128/CorporateBankruptcy.lean#L53), [`Canteen.ITA.CorporateBankruptcy.Liability`](../../Canteen/ITA/S128/CorporateBankruptcy.lean#L58), [`Canteen.ITA.CorporateBankruptcy.Liability.corporation`](../../Canteen/ITA/S128/CorporateBankruptcy.lean#L67), [`Canteen.ITA.CorporateBankruptcy.Liability.trustee`](../../Canteen/ITA/S128/CorporateBankruptcy.lean#L70), [`Canteen.ITA.CorporateBankruptcy.canBeAssociated`](../../Canteen/ITA/S128/CorporateBankruptcy.lean#L75), [`Canteen.ITA.CorporateBankruptcy.Loss`](../../Canteen/ITA/S128/CorporateBankruptcy.lean#L80), [`Canteen.ITA.CorporateBankruptcy.Discharge`](../../Canteen/ITA/S128/CorporateBankruptcy.lean#L86), [`Canteen.ITA.CorporateBankruptcy.Discharge.deductible`](../../Canteen/ITA/S128/CorporateBankruptcy.lean#L92), [`Canteen.ITA.CorporateBankruptcy.Discharge.available`](../../Canteen/ITA/S128/CorporateBankruptcy.lean#L97), [`Canteen.ITA.CorporateBankruptcy.Income`](../../Canteen/ITA/S128/CorporateBankruptcy.lean#L103), [`Canteen.ITA.CorporateBankruptcy.Income.corporation`](../../Canteen/ITA/S128/CorporateBankruptcy.lean#L110), [`Canteen.ITA.CorporateBankruptcy.Income.trustee`](../../Canteen/ITA/S128/CorporateBankruptcy.lean#L113), [`Canteen.ITA.CorporateBankruptcy.estateIsTrust`](../../Canteen/ITA/S128/CorporateBankruptcy.lean#L116), [`Canteen.ITA.CorporateBankruptcy.explain`](../../Canteen/ITA/S128/CorporateBankruptcy.lean#L119), [`Canteen.ITA.CorporateBankruptcy.trustee_le`](../../Canteen/ITA/S128/CorporateBankruptcy.lean#L133), [`Canteen.ITA.CorporateBankruptcy.not_associated`](../../Canteen/ITA/S128/CorporateBankruptcy.lean#L137), [`Canteen.ITA.CorporateBankruptcy.discharge_wipes`](../../Canteen/ITA/S128/CorporateBankruptcy.lean#L140), [`Canteen.ITA.CorporateBankruptcy.no_discharge`](../../Canteen/ITA/S128/CorporateBankruptcy.lean#L147), [`Canteen.ITA.CorporateBankruptcy.income_is_corporations`](../../Canteen/ITA/S128/CorporateBankruptcy.lean#L151)
+
+### R545. An amalgamation is not an acquisition of control, for the bump: 88(4)
+
+**Status:** proven · **Citation:** ITA 88(4) · **Uses:** R158, R32
+
+For the bump on a winding-up or amalgamation (88(1)(c) to (d.3)), control is not acquired because of an amalgamation and the amalgamated corporation continues each predecessor, so the time control was last acquired carries through; but on a triangular (87(9)) amalgamation, control of a predecessor the parent did not control is deemed acquired immediately before it. Proven: an ordinary amalgamation, or a triangular one of a controlled predecessor, changes nothing; a triangular one bringing in an outside corporation sets the time to the amalgamation.
+
+**Lean:** [`Canteen.ITA.AmalgamationControl.Event`](../../Canteen/ITA/S88/AmalgamationControl.lean#L28), [`Canteen.ITA.AmalgamationControl.deemedAcquisition`](../../Canteen/ITA/S88/AmalgamationControl.lean#L37), [`Canteen.ITA.AmalgamationControl.step`](../../Canteen/ITA/S88/AmalgamationControl.lean#L40), [`Canteen.ITA.AmalgamationControl.lastAcquired`](../../Canteen/ITA/S88/AmalgamationControl.lean#L46), [`Canteen.ITA.AmalgamationControl.isAcquisition`](../../Canteen/ITA/S88/AmalgamationControl.lean#L49), [`Canteen.ITA.AmalgamationControl.explain`](../../Canteen/ITA/S88/AmalgamationControl.lean#L54), [`Canteen.ITA.AmalgamationControl.ordinary_keeps`](../../Canteen/ITA/S88/AmalgamationControl.lean#L62), [`Canteen.ITA.AmalgamationControl.controlled_keeps`](../../Canteen/ITA/S88/AmalgamationControl.lean#L66), [`Canteen.ITA.AmalgamationControl.triangular_new`](../../Canteen/ITA/S88/AmalgamationControl.lean#L70), [`Canteen.ITA.AmalgamationControl.append_ordinary`](../../Canteen/ITA/S88/AmalgamationControl.lean#L74)
+
+### R546. A legal representative's liability, and the clearance certificate: 159(1) to (3.1)
+
+**Status:** proven · **Citation:** ITA 159(1), (2), (3), (3.1) · **Uses:** R274, R388
+
+A legal representative (a liquidator, receiver, executor or the like) is jointly liable for the taxpayer's unpaid amounts to the extent of the taxpayer's property it holds, and the Minister may act against the taxpayer in its name; before distributing that property (other than as a trustee in bankruptcy) it must obtain a clearance certificate, and one that distributes or appropriates property without it is personally liable for the amounts owing, to the extent of the value distributed. Proven: with a certificate, or as a trustee in bankruptcy, there is no personal liability; the liability never exceeds what was distributed or what is owed; and the joint liability never exceeds the property held.
+
+**Lean:** [`Canteen.ITA.LegalRepresentatives.Facts`](../../Canteen/ITA/S159/LegalRepresentatives.lean#L34), [`Canteen.ITA.LegalRepresentatives.certifiedAmounts`](../../Canteen/ITA/S159/LegalRepresentatives.lean#L49), [`Canteen.ITA.LegalRepresentatives.jointLiability`](../../Canteen/ITA/S159/LegalRepresentatives.lean#L52), [`Canteen.ITA.LegalRepresentatives.certificateRequired`](../../Canteen/ITA/S159/LegalRepresentatives.lean#L56), [`Canteen.ITA.LegalRepresentatives.personalLiability`](../../Canteen/ITA/S159/LegalRepresentatives.lean#L59), [`Canteen.ITA.LegalRepresentatives.explain`](../../Canteen/ITA/S159/LegalRepresentatives.lean#L63), [`Canteen.ITA.LegalRepresentatives.certified_free`](../../Canteen/ITA/S159/LegalRepresentatives.lean#L78), [`Canteen.ITA.LegalRepresentatives.personal_le`](../../Canteen/ITA/S159/LegalRepresentatives.lean#L82), [`Canteen.ITA.LegalRepresentatives.trustee_exempt`](../../Canteen/ITA/S159/LegalRepresentatives.lean#L88), [`Canteen.ITA.LegalRepresentatives.joint_le`](../../Canteen/ITA/S159/LegalRepresentatives.lean#L92)
 
 ### R70. A corporation's year, to taxable income and tax
 

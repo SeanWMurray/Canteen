@@ -569,6 +569,11 @@ import Canteen.ITA.S13.SpecifiedEnergyProperty
 import Canteen.ITA.S13.LeasingPropertyRules
 import Canteen.ITA.S13.LeaseholdsAndLimitedLife
 import Canteen.ITA.S12.ResidualBusinessRules
+import Canteen.ITA.S13.UnitsOfProduction
+import Canteen.ITA.S110_1.CorporateGiftRules
+import Canteen.ITA.S128.CorporateBankruptcy
+import Canteen.ITA.S88.AmalgamationControl
+import Canteen.ITA.S159.LegalRepresentatives
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1184,4 +1189,9 @@ import Canteen.Tests.SpecifiedEnergyProperty
 import Canteen.Tests.LeasingPropertyRules
 import Canteen.Tests.LeaseholdsAndLimitedLife
 import Canteen.Tests.ResidualBusinessRules
+import Canteen.Tests.UnitsOfProduction
 import Canteen.Tests.EligibleGains
+import Canteen.Tests.CorporateGiftRules
+import Canteen.Tests.CorporateBankruptcy
+import Canteen.Tests.AmalgamationControl
+import Canteen.Tests.LegalRepresentatives

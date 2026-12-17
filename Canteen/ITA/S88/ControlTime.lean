@@ -13,7 +13,8 @@ person) and the time the vendor is deemed by (d.2) to have. **(d.3)** Control ac
 individual's death is deemed acquired immediately after the death from an arm's length person.
 
 So, for the bump (the property's value when control was last acquired, and whether it was held since), control passes
-down a chain of related owners from the first arm's length acquisition, or from a death.
+down a chain of related owners from the first arm's length acquisition, or from a death. Amalgamations (88(4)) are in
+`AmalgamationControl`.
 -/
 
 namespace Canteen.ITA.ControlTime

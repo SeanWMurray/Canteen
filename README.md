@@ -607,6 +607,11 @@ Canteen/
     S13/LeasingPropertyRules.lean ITR 1100(8), (9), (9.1), (17) to (20.2): leasing property, computer tax shelters, patents and sidings
     S13/LeaseholdsAndLimitedLife.leanITR 1100(1)(b), (c), (c.1) and Schedule III: leaseholds, limited-life property and Class 14.1
     S12/ResidualBusinessRules.leanITA 12.4, 80.5, 139.2, 141.1, 219.2: five small business rules
+    S13/UnitsOfProduction.lean    ITR 1100(1)(e), (f), (g) and Schedules IV to VI: units-of-production allowances
+    S110_1/CorporateGiftRules.leanITA 110.1(2), (4), (5), (7), (10)-(18): the rest of a corporation's gifts
+    S128/CorporateBankruptcy.lean ITA 128(1): a bankrupt corporation
+    S88/AmalgamationControl.lean  ITA 88(4): amalgamations and the bump's control time
+    S159/LegalRepresentatives.leanITA 159(1)-(3.1): legal representatives and clearance certificates
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

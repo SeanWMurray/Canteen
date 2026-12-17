@@ -538,6 +538,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S13/LeasingPropertyRules.lean`: Regulations 1100(8), (9), (9.1) and (17) to (20.2): leasing property, computer tax shelters, patents, sidings
 - `S13/LeaseholdsAndLimitedLife.lean`: Regulation 1100(1)(b), (c), (c.1) and Schedule III: leaseholds, limited-life property and Class 14.1
 - `S12/ResidualBusinessRules.lean`: Sections 12.4, 80.5, 139.2, 141.1 and 219.2: five small business rules
+- `S13/UnitsOfProduction.lean`: Regulation 1100(1)(e), (f), (g) and Schedules IV to VI: timber limits, woods assets and industrial mineral mines
+- `S110_1/CorporateGiftRules.lean`: 110.1(2), (4), (5), (7), (10) to (18): receipts and certificates, partnership gifts, ecological gift values, a corporation that ceased to exist, options granted to donees, returned property and gifts early in 2025
+- `S128/CorporateBankruptcy.lean`: 128(1): a bankrupt corporation: the trustee as agent, the year ended by the bankruptcy, joint liability, no association, and losses after an absolute discharge
+- `S88/AmalgamationControl.lean`: 88(4): an amalgamation is not an acquisition of control for the bump, the amalgamated corporation continues each predecessor, and 87(9) amalgamations
+- `S159/LegalRepresentatives.lean`: 159(1) to (3.1): a legal representative's joint liability, the clearance certificate before distributing, and personal liability without one
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

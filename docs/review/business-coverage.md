@@ -6,7 +6,7 @@ files and module headers, with ranges expanded, and compared them against the Ac
 read. A second pass read every module header's list of what it leaves out, because a subsection can be cited while some
 of its paragraphs are not encoded. A third pass looked for sections with no subsections that no module header sets out,
 since a passing mention ("section 68 does not apply") had hidden them from the first. The gaps the three passes found
-are encoded in R449 to R482, a fourth and a fifth pass (below) added R483 to R540, and the stale "not encoded" notes
+are encoded in R449 to R482, a fourth and a fifth pass (below) added R483 to R541, and the stale "not encoded" notes
 were corrected. What follows is what the passes left out, and why.
 
 ## Obsolete or transitional
@@ -302,6 +302,8 @@ of a long list (12(1), 18(1), 20(1), 53(1), 53(2)) counts only if it is saved or
 - 12.4, 80.5, 139.2, 141.1 and 219.2: written-down inventory sold, deemed interest on 80.4 loans, mutual holding
   corporation distributions, non-life insurers as not private, and the treaty-limited branch tax rate, found because
   no module cited them (`ResidualBusinessRules`, R540). 80.2 (Crown charge reimbursements before 2008) is spent.
+- Regulation 1100(1)(e), (f), (g) and Schedules IV to VI: units-of-production allowances on timber limits, Class 15
+  woods assets and industrial mineral mines (`UnitsOfProduction`, R541).
 
 The rest of what it listed is employee and personal plans (12(1)(n) to (n.3), 18(1)(h) to (k), (o.1) to (o.3), 20(1)(r),
 (s), (w) to (y), (oo), (pp), (rr), 56(1)), cross-references to modules that encode the rule under its own section

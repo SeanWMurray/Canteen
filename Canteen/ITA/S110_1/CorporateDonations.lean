@@ -26,7 +26,8 @@ gift: a fact). **110.1(2.1), (3)** The designation of proceeds of a gift of capi
 securities (`NonQualifyingSecurities`, `OptionsToDonees`).
 
 The certifications are facts. Control acquired is given as a taxation year: gifts of earlier years are cut off, and a gift
-of that year is the caller's to place before or after. (b) is repealed.
+of that year is the caller's to place before or after. (b) is repealed. 110.1(2), (4), (5), (7) and (10) to (18)
+(receipts, partnership gifts, ecological values, options, returned property) are in `CorporateGiftRules`.
 -/
 
 namespace Canteen.ITA.CorporateDonations
