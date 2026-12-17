@@ -562,6 +562,11 @@ import Canteen.ITA.Reg400.ServiceSalaries
 import Canteen.ITA.Reg5900.AffiliateEarnings
 import Canteen.ITA.S13.ReacceleratedStraddle
 import Canteen.ITA.S88.AffiliateElectionDeadlines
+import Canteen.ITA.S13.CleanEnergyCompliance
+import Canteen.ITA.Reg5900.LiquidationSurplus
+import Canteen.ITA.Reg5900.GroupTaxation
+import Canteen.ITA.Reg5900.AffiliateEarningsRules
+import Canteen.ITA.Reg5900.TaxableDesignation
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1240,6 +1245,11 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.Reg5900.AffiliateEarnings, "Foreign affiliate earnings"),
    (`Canteen.ITA.S13.ReacceleratedStraddle, "Reaccelerated straddle years"),
    (`Canteen.ITA.S88.AffiliateElectionDeadlines, "Foreign affiliate election deadlines"),
+   (`Canteen.ITA.S13.CleanEnergyCompliance, "Clean energy compliance"),
+   (`Canteen.ITA.Reg5900.LiquidationSurplus, "Foreign affiliate liquidations"),
+   (`Canteen.ITA.Reg5900.GroupTaxation, "Foreign consolidated groups"),
+   (`Canteen.ITA.Reg5900.AffiliateEarningsRules, "Foreign affiliate earnings rules"),
+   (`Canteen.ITA.Reg5900.TaxableDesignation, "Taxable surplus designations"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

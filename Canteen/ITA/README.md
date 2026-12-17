@@ -573,6 +573,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `Reg5900/AffiliateEarnings.lean`: Regulation 5907(1) "earnings", 5907(2)
 - `S13/ReacceleratedStraddle.lean`: Regulation 1100(2.011), (2.021)
 - `S88/AffiliateElectionDeadlines.lean`: Regulation 5911
+- `S13/CleanEnergyCompliance.lean`: Regulations 1102(21), (22), 1104(14) to (17)
+- `Reg5900/LiquidationSurplus.lean`: Regulation 5907(7), (9), (10)
+- `Reg5900/GroupTaxation.lean`: Regulation 5907(1.1), (1.2)
+- `Reg5900/AffiliateEarningsRules.lean`: Regulation 5907(2.02), (2.03), (5.1)
+- `Reg5900/TaxableDesignation.lean`: Regulations 5900(2), (3), 5901(2.2), (3)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

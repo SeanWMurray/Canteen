@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 616 statements:** 597 proven, 16 encoded, 3 not formalized.
+**Status of the 621 statements:** 602 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -616,16 +616,21 @@ graph TD
   n603["R574 · A foreign affiliate's active business earnings and their adjustment: Regulation 5907(1) #quot;earnings#quot; and 5907(2)"]:::proven
   n604["R575 · Straddle years and excluded expenditures for reaccelerated investment incentive property: Regulation 1100(2.011), (2.021)"]:::proven
   n605["R576 · When foreign affiliate elections must be made, and amending an 88(3.3) election: Regulation 5911"]:::proven
-  n606["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n607["R87 · The student loan interest credit"]:::proven
-  n608["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n609["R35 · An individual's year, to taxable income and tax"]:::proven
-  n610["R48 · The minimum tax"]:::proven
-  n611["R11 · The principal residence exemption"]:::proven
-  n612["R2 · Cost of the substituted property"]:::proven
-  n613["N1 · Inputs decided by other provisions"]:::notFormalized
-  n614["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n615["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n606["R577 · Clean energy equipment: used property bought within the classes, shutdowns and environmental compliance: Regulations 1102(21), (22), 1104(14) to (17)"]:::proven
+  n607["R578 · A foreign affiliate's liquidation, stock dividends and grandfathered development incentives in surplus: Regulation 5907(7), (9), (10)"]:::proven
+  n608["R579 · Foreign consolidated returns and group loss relief in surplus: Regulation 5907(1.1), (1.2)"]:::proven
+  n609["R580 · Designated-person dispositions, maximum deductions and foreign rollovers in a foreign affiliate's surplus: Regulation 5907(2.02), (2.03), (5.1)"]:::proven
+  n610["R581 · Designating exempt surplus dividends as taxable, individuals' dividends and late surplus elections: Regulations 5900(2), (3), 5901(2.2), (3)"]:::proven
+  n611["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n612["R87 · The student loan interest credit"]:::proven
+  n613["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n614["R35 · An individual's year, to taxable income and tax"]:::proven
+  n615["R48 · The minimum tax"]:::proven
+  n616["R11 · The principal residence exemption"]:::proven
+  n617["R2 · Cost of the substituted property"]:::proven
+  n618["N1 · Inputs decided by other provisions"]:::notFormalized
+  n619["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n620["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1726,59 +1731,64 @@ graph TD
   n261 --> n603
   n505 --> n604
   n407 --> n605
-  n44 --> n606
-  n45 --> n606
-  n57 --> n606
-  n60 --> n606
-  n77 --> n606
-  n78 --> n606
-  n80 --> n606
-  n101 --> n606
-  n102 --> n606
-  n103 --> n606
-  n44 --> n609
-  n45 --> n609
-  n53 --> n609
-  n55 --> n609
-  n56 --> n609
-  n58 --> n609
-  n73 --> n609
-  n74 --> n609
-  n75 --> n609
-  n76 --> n609
-  n81 --> n609
-  n82 --> n609
-  n83 --> n609
-  n84 --> n609
-  n85 --> n609
-  n87 --> n609
-  n88 --> n609
-  n89 --> n609
-  n90 --> n609
-  n91 --> n609
-  n92 --> n609
-  n93 --> n609
-  n94 --> n609
-  n97 --> n609
-  n100 --> n609
-  n607 --> n609
-  n608 --> n609
-  n609 --> n610
+  n594 --> n606
+  n261 --> n607
+  n261 --> n608
+  n603 --> n609
+  n250 --> n610
   n44 --> n611
-  n50 --> n611
-  n11 --> n612
-  n1 --> n613
-  n5 --> n613
-  n6 --> n613
-  n8 --> n613
-  n37 --> n613
-  n612 --> n613
-  n38 --> n613
-  n30 --> n614
-  n32 --> n615
-  n34 --> n615
-  n39 --> n615
-  n42 --> n615
+  n45 --> n611
+  n57 --> n611
+  n60 --> n611
+  n77 --> n611
+  n78 --> n611
+  n80 --> n611
+  n101 --> n611
+  n102 --> n611
+  n103 --> n611
+  n44 --> n614
+  n45 --> n614
+  n53 --> n614
+  n55 --> n614
+  n56 --> n614
+  n58 --> n614
+  n73 --> n614
+  n74 --> n614
+  n75 --> n614
+  n76 --> n614
+  n81 --> n614
+  n82 --> n614
+  n83 --> n614
+  n84 --> n614
+  n85 --> n614
+  n87 --> n614
+  n88 --> n614
+  n89 --> n614
+  n90 --> n614
+  n91 --> n614
+  n92 --> n614
+  n93 --> n614
+  n94 --> n614
+  n97 --> n614
+  n100 --> n614
+  n612 --> n614
+  n613 --> n614
+  n614 --> n615
+  n44 --> n616
+  n50 --> n616
+  n11 --> n617
+  n1 --> n618
+  n5 --> n618
+  n6 --> n618
+  n8 --> n618
+  n37 --> n618
+  n617 --> n618
+  n38 --> n618
+  n30 --> n619
+  n32 --> n620
+  n34 --> n620
+  n39 --> n620
+  n42 --> n620
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2401,16 +2411,21 @@ graph TD
   n603["R574"]:::proven
   n604["R575"]:::proven
   n605["R576"]:::proven
-  n606["R70"]:::proven
-  n607["R87"]:::proven
-  n608["R94"]:::proven
-  n609["R35"]:::proven
-  n610["R48"]:::proven
-  n611["R11"]:::proven
-  n612["R2"]:::proven
-  n613["N1"]:::notFormalized
-  n614["N2"]:::notFormalized
-  n615["N4"]:::notFormalized
+  n606["R577"]:::proven
+  n607["R578"]:::proven
+  n608["R579"]:::proven
+  n609["R580"]:::proven
+  n610["R581"]:::proven
+  n611["R70"]:::proven
+  n612["R87"]:::proven
+  n613["R94"]:::proven
+  n614["R35"]:::proven
+  n615["R48"]:::proven
+  n616["R11"]:::proven
+  n617["R2"]:::proven
+  n618["N1"]:::notFormalized
+  n619["N2"]:::notFormalized
+  n620["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3599,68 +3614,73 @@ graph TD
   n261 -.-> n603
   n505 --> n604
   n407 --> n605
-  n44 --> n606
-  n57 --> n606
-  n45 --> n606
-  n101 --> n606
-  n102 --> n606
-  n103 --> n606
-  n78 --> n606
-  n77 --> n606
-  n80 --> n606
-  n60 -.-> n606
-  n93 --> n609
-  n55 --> n609
-  n94 --> n609
-  n81 --> n609
-  n91 --> n609
-  n84 --> n609
-  n58 --> n609
-  n87 --> n609
-  n97 --> n609
-  n608 --> n609
-  n44 --> n609
-  n73 --> n609
-  n56 --> n609
-  n100 --> n609
-  n92 --> n609
-  n85 --> n609
-  n53 --> n609
-  n45 --> n609
-  n89 --> n609
-  n90 --> n609
-  n607 --> n609
-  n82 --> n609
-  n74 --> n609
-  n83 --> n609
-  n76 --> n609
-  n75 --> n609
-  n88 -.-> n609
-  n55 --> n610
-  n609 --> n610
-  n81 --> n610
-  n91 --> n610
-  n84 --> n610
-  n58 --> n610
-  n87 --> n610
-  n73 --> n610
-  n45 --> n610
-  n100 --> n610
-  n44 -.-> n611
-  n50 -.-> n611
-  n11 -.-> n612
-  n1 -.-> n613
-  n5 -.-> n613
-  n6 -.-> n613
-  n8 -.-> n613
-  n37 -.-> n613
-  n612 -.-> n613
-  n38 -.-> n613
-  n30 -.-> n614
-  n32 -.-> n615
-  n34 -.-> n615
-  n39 -.-> n615
-  n42 -.-> n615
+  n594 --> n606
+  n261 -.-> n607
+  n261 -.-> n608
+  n603 -.-> n609
+  n250 -.-> n610
+  n44 --> n611
+  n57 --> n611
+  n45 --> n611
+  n101 --> n611
+  n102 --> n611
+  n103 --> n611
+  n78 --> n611
+  n77 --> n611
+  n80 --> n611
+  n60 -.-> n611
+  n93 --> n614
+  n55 --> n614
+  n94 --> n614
+  n81 --> n614
+  n91 --> n614
+  n84 --> n614
+  n58 --> n614
+  n87 --> n614
+  n97 --> n614
+  n613 --> n614
+  n44 --> n614
+  n73 --> n614
+  n56 --> n614
+  n100 --> n614
+  n92 --> n614
+  n85 --> n614
+  n53 --> n614
+  n45 --> n614
+  n89 --> n614
+  n90 --> n614
+  n612 --> n614
+  n82 --> n614
+  n74 --> n614
+  n83 --> n614
+  n76 --> n614
+  n75 --> n614
+  n88 -.-> n614
+  n55 --> n615
+  n614 --> n615
+  n81 --> n615
+  n91 --> n615
+  n84 --> n615
+  n58 --> n615
+  n87 --> n615
+  n73 --> n615
+  n45 --> n615
+  n100 --> n615
+  n44 -.-> n616
+  n50 -.-> n616
+  n11 -.-> n617
+  n1 -.-> n618
+  n5 -.-> n618
+  n6 -.-> n618
+  n8 -.-> n618
+  n37 -.-> n618
+  n617 -.-> n618
+  n38 -.-> n618
+  n30 -.-> n619
+  n32 -.-> n620
+  n34 -.-> n620
+  n39 -.-> n620
+  n42 -.-> n620
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -8527,6 +8547,46 @@ For a taxation year beginning in 2029 and ending in 2030 (classes other than 44,
 The elections on a foreign affiliate's liquidation and distributions (88(3.1), (3.3) and the joint 88(3.5) election), the 95(4) relevant cost base election and the 90(3) upstream distribution election are due by the taxpayer's filing-due date for its year that includes the last day of the affiliate's year in which the event or determination occurs; a partnership's are due by the earliest of its members' filing-due dates, and a joint 90(3) election by the earliest of the electors'. An 88(3.3) election made on time may be amended within ten years after that date if the taxpayer made reasonable efforts and the Minister finds it just and equitable. Proven: a partnership's deadline is never later than any member's; only an 88(3.3) election can be amended this way; and a late election never can.
 
 **Lean:** [`Canteen.ITA.AffiliateElectionDeadlines.Election`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L30), [`Canteen.ITA.AffiliateElectionDeadlines.Elector`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L42), [`Canteen.ITA.AffiliateElectionDeadlines.earliest`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L48), [`Canteen.ITA.AffiliateElectionDeadlines.Elector.deadline`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L55), [`Canteen.ITA.AffiliateElectionDeadlines.deadline`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L60), [`Canteen.ITA.AffiliateElectionDeadlines.onTime`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L63), [`Canteen.ITA.AffiliateElectionDeadlines.amendable`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L68), [`Canteen.ITA.AffiliateElectionDeadlines.explain`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L77), [`Canteen.ITA.AffiliateElectionDeadlines.earliest_le`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L93), [`Canteen.ITA.AffiliateElectionDeadlines.partnership_earliest`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L118), [`Canteen.ITA.AffiliateElectionDeadlines.only_distribution`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L122), [`Canteen.ITA.AffiliateElectionDeadlines.late_not_amendable`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L127), [`Canteen.ITA.AffiliateElectionDeadlines.explain_sound`](../../Canteen/ITA/S88/AffiliateElectionDeadlines.lean#L132)
+
+### R577. Clean energy equipment: used property bought within the classes, shutdowns and environmental compliance: Regulations 1102(21), (22), 1104(14) to (17)
+
+**Status:** proven · **Citation:** ITR 1102(21), (22); 1104(14) to (17) · **Uses:** R565
+
+Used Class 43.1 or 43.2 property bought within five years from a person who had it in Class 34, 43.1 or 43.2 is in the class only up to that person's capital cost; the excess is not. A cogeneration or thermal waste system (and the district energy system it supplies) that fails its operating test solely because of a deficiency, failing or shutdown beyond the taxpayer's control, after having met it, is deemed to meet it while the taxpayer makes all reasonable efforts to rectify it; another person's property counts as part of the system if it would be if owned, uses the system's heat, is necessary to it, and its failure was not foreseeable within five years. Property is in neither class if the taxpayer is in substantial non-compliance with applicable environmental law when it becomes available for use. Proven: non-compliance always excludes; without a shutdown the class is the ordinary one; a shutdown within the taxpayer's control or without reasonable efforts never helps; and a transfer's parts add up to its cost, the part in the class never above the seller's cost.
+
+**Lean:** [`Canteen.ITA.CleanEnergyCompliance.Cause`](../../Canteen/ITA/S13/CleanEnergyCompliance.lean#L35), [`Canteen.ITA.CleanEnergyCompliance.Shutdown`](../../Canteen/ITA/S13/CleanEnergyCompliance.lean#L43), [`Canteen.ITA.CleanEnergyCompliance.Cause.counts`](../../Canteen/ITA/S13/CleanEnergyCompliance.lean#L51), [`Canteen.ITA.CleanEnergyCompliance.Shutdown.deemed`](../../Canteen/ITA/S13/CleanEnergyCompliance.lean#L55), [`Canteen.ITA.CleanEnergyCompliance.relieved`](../../Canteen/ITA/S13/CleanEnergyCompliance.lean#L58), [`Canteen.ITA.CleanEnergyCompliance.classWith`](../../Canteen/ITA/S13/CleanEnergyCompliance.lean#L63), [`Canteen.ITA.CleanEnergyCompliance.transferSplit`](../../Canteen/ITA/S13/CleanEnergyCompliance.lean#L74), [`Canteen.ITA.CleanEnergyCompliance.explain`](../../Canteen/ITA/S13/CleanEnergyCompliance.lean#L77), [`Canteen.ITA.CleanEnergyCompliance.noncompliant_none`](../../Canteen/ITA/S13/CleanEnergyCompliance.lean#L84), [`Canteen.ITA.CleanEnergyCompliance.no_shutdown`](../../Canteen/ITA/S13/CleanEnergyCompliance.lean#L87), [`Canteen.ITA.CleanEnergyCompliance.within_control`](../../Canteen/ITA/S13/CleanEnergyCompliance.lean#L91), [`Canteen.ITA.CleanEnergyCompliance.needs_efforts`](../../Canteen/ITA/S13/CleanEnergyCompliance.lean#L95), [`Canteen.ITA.CleanEnergyCompliance.split_total`](../../Canteen/ITA/S13/CleanEnergyCompliance.lean#L101), [`Canteen.ITA.CleanEnergyCompliance.in_class_le`](../../Canteen/ITA/S13/CleanEnergyCompliance.lean#L104), [`Canteen.ITA.CleanEnergyCompliance.explain_sound`](../../Canteen/ITA/S13/CleanEnergyCompliance.lean#L107)
+
+### R578. A foreign affiliate's liquidation, stock dividends and grandfathered development incentives in surplus: Regulation 5907(7), (9), (10)
+
+**Status:** proven · **Citation:** ITR 5907(7), (9), (10) · **Uses:** R232
+
+When a foreign affiliate is liquidated and dissolved (other than by a foreign merger), its surplus year ends immediately before the distribution that brings the property disposed of in the liquidation to 90% of the value of all its property before the liquidation began; each property it distributes is disposed of for the 88(3) amount (ignoring 88(3.3)), the 95(2)(e) amount, or otherwise its fair market value, and acquired by the recipient at that cost. Stock dividends of a foreign affiliate are nil for the surplus rules, and active business earnings taxed at a reduced rate under a development incentive (not an export incentive) for an investment or agreement before 1976 are exempt earnings. Proven: the recipient's cost is always the deemed proceeds; without an 88(3) or 95(2)(e) amount the proceeds are market value; stock dividends are nil; export incentives never make earnings exempt; and nothing distributed means no early year-end.
+
+**Lean:** [`Canteen.ITA.LiquidationSurplus.Regime`](../../Canteen/ITA/Reg5900/LiquidationSurplus.lean#L32), [`Canteen.ITA.LiquidationSurplus.Distribution`](../../Canteen/ITA/Reg5900/LiquidationSurplus.lean#L39), [`Canteen.ITA.LiquidationSurplus.Distribution.proceeds`](../../Canteen/ITA/Reg5900/LiquidationSurplus.lean#L45), [`Canteen.ITA.LiquidationSurplus.Distribution.cost`](../../Canteen/ITA/Reg5900/LiquidationSurplus.lean#L51), [`Canteen.ITA.LiquidationSurplus.stubEnd`](../../Canteen/ITA/Reg5900/LiquidationSurplus.lean#L54), [`Canteen.ITA.LiquidationSurplus.yearEndsBefore`](../../Canteen/ITA/Reg5900/LiquidationSurplus.lean#L61), [`Canteen.ITA.LiquidationSurplus.dividendAmount`](../../Canteen/ITA/Reg5900/LiquidationSurplus.lean#L64), [`Canteen.ITA.LiquidationSurplus.exempt`](../../Canteen/ITA/Reg5900/LiquidationSurplus.lean#L67), [`Canteen.ITA.LiquidationSurplus.explain`](../../Canteen/ITA/Reg5900/LiquidationSurplus.lean#L71), [`Canteen.ITA.LiquidationSurplus.cost_is_proceeds`](../../Canteen/ITA/Reg5900/LiquidationSurplus.lean#L79), [`Canteen.ITA.LiquidationSurplus.other_at_value`](../../Canteen/ITA/Reg5900/LiquidationSurplus.lean#L82), [`Canteen.ITA.LiquidationSurplus.stock_dividend_nil`](../../Canteen/ITA/Reg5900/LiquidationSurplus.lean#L85), [`Canteen.ITA.LiquidationSurplus.export_not_exempt`](../../Canteen/ITA/Reg5900/LiquidationSurplus.lean#L88), [`Canteen.ITA.LiquidationSurplus.nothing_distributed`](../../Canteen/ITA/Reg5900/LiquidationSurplus.lean#L91), [`Canteen.ITA.LiquidationSurplus.explain_sound`](../../Canteen/ITA/Reg5900/LiquidationSurplus.lean#L94)
+
+### R579. Foreign consolidated returns and group loss relief in surplus: Regulation 5907(1.1), (1.2)
+
+**Status:** proven · **Citation:** ITR 5907(1.1), (1.2) · **Uses:** R232
+
+Where foreign affiliates file a consolidated or combined return through a primary affiliate, each is treated as paying the tax it would have paid alone: a secondary affiliate's stand-alone tax comes out of the primary's surplus of the kind it would have reduced (and is added to its underlying foreign tax for taxable or hybrid surplus), the group's savings from a secondary's loss go into the primary's surplus of the kind the loss reduced (and come off its underlying tax), and payments between them reverse those amounts, a secondary's payment being its tax and the primary's payment for a loss a refund to the secondary. Group relief under foreign law is treated the same way between the taxpaying and the loss affiliate. Proven: exempt surplus carries no underlying tax; for taxable and hybrid surplus the underlying tax moves opposite to the surplus; and a member that pays its stand-alone tax and is paid for its loss, or a loss paid for in full under group relief, leaves the other affiliate's surplus unchanged.
+
+**Lean:** [`Canteen.ITA.GroupTaxation.Category`](../../Canteen/ITA/Reg5900/GroupTaxation.lean#L32), [`Canteen.ITA.GroupTaxation.Adj`](../../Canteen/ITA/Reg5900/GroupTaxation.lean#L36), [`Canteen.ITA.GroupTaxation.adj`](../../Canteen/ITA/Reg5900/GroupTaxation.lean#L44), [`Canteen.ITA.GroupTaxation.Member`](../../Canteen/ITA/Reg5900/GroupTaxation.lean#L46), [`Canteen.ITA.GroupTaxation.primaryAdjustments`](../../Canteen/ITA/Reg5900/GroupTaxation.lean#L61), [`Canteen.ITA.GroupTaxation.reliefAdjustments`](../../Canteen/ITA/Reg5900/GroupTaxation.lean#L66), [`Canteen.ITA.GroupTaxation.memberTaxPaid`](../../Canteen/ITA/Reg5900/GroupTaxation.lean#L70), [`Canteen.ITA.GroupTaxation.memberRefund`](../../Canteen/ITA/Reg5900/GroupTaxation.lean#L72), [`Canteen.ITA.GroupTaxation.net`](../../Canteen/ITA/Reg5900/GroupTaxation.lean#L74), [`Canteen.ITA.GroupTaxation.explain`](../../Canteen/ITA/Reg5900/GroupTaxation.lean#L77), [`Canteen.ITA.GroupTaxation.exempt_no_tax`](../../Canteen/ITA/Reg5900/GroupTaxation.lean#L85), [`Canteen.ITA.GroupTaxation.mirror`](../../Canteen/ITA/Reg5900/GroupTaxation.lean#L88), [`Canteen.ITA.GroupTaxation.settled_neutral`](../../Canteen/ITA/Reg5900/GroupTaxation.lean#L94), [`Canteen.ITA.GroupTaxation.relief_paid_neutral`](../../Canteen/ITA/Reg5900/GroupTaxation.lean#L101), [`Canteen.ITA.GroupTaxation.explain_sound`](../../Canteen/ITA/Reg5900/GroupTaxation.lean#L106)
+
+### R580. Designated-person dispositions, maximum deductions and foreign rollovers in a foreign affiliate's surplus: Regulation 5907(2.02), (2.03), (5.1)
+
+**Status:** proven · **Citation:** ITR 5907(2.02), (2.03), (5.1) · **Uses:** R574
+
+An amount that would be exempt earnings or loss of a foreign affiliate, arising from a disposition of property to a designated person or partnership that is an avoidance transaction, is taxable earnings instead, with its tax. Earnings computed under Part I rules take every deduction at its maximum for years ending after August 19, 2011, and as actually claimed before. When the foreign law recognizes no gain or loss on a disposition of active business capital property to a designated person, the proceeds are its adjusted cost base plus disposition costs, the transferee's cost is the same, and the transferee is deemed to have acquired it when the affiliate did. Proven: moving an amount to taxable earnings never changes the total; without avoidance nothing moves; later years' deductions are at least those claimed; such a rollover produces no gain; and the transferee's cost is the proceeds.
+
+**Lean:** [`Canteen.ITA.AffiliateEarningsRules.ExemptItem`](../../Canteen/ITA/Reg5900/AffiliateEarningsRules.lean#L36), [`Canteen.ITA.AffiliateEarningsRules.ExemptItem.moved`](../../Canteen/ITA/Reg5900/AffiliateEarningsRules.lean#L46), [`Canteen.ITA.AffiliateEarningsRules.ExemptItem.split`](../../Canteen/ITA/Reg5900/AffiliateEarningsRules.lean#L48), [`Canteen.ITA.AffiliateEarningsRules.maxYear`](../../Canteen/ITA/Reg5900/AffiliateEarningsRules.lean#L54), [`Canteen.ITA.AffiliateEarningsRules.deduction`](../../Canteen/ITA/Reg5900/AffiliateEarningsRules.lean#L57), [`Canteen.ITA.AffiliateEarningsRules.Rollover`](../../Canteen/ITA/Reg5900/AffiliateEarningsRules.lean#L64), [`Canteen.ITA.AffiliateEarningsRules.Rollover.proceeds`](../../Canteen/ITA/Reg5900/AffiliateEarningsRules.lean#L75), [`Canteen.ITA.AffiliateEarningsRules.Rollover.transfereeCost`](../../Canteen/ITA/Reg5900/AffiliateEarningsRules.lean#L76), [`Canteen.ITA.AffiliateEarningsRules.Rollover.transfereeAcquired`](../../Canteen/ITA/Reg5900/AffiliateEarningsRules.lean#L77), [`Canteen.ITA.AffiliateEarningsRules.Rollover.gain`](../../Canteen/ITA/Reg5900/AffiliateEarningsRules.lean#L78), [`Canteen.ITA.AffiliateEarningsRules.explain`](../../Canteen/ITA/Reg5900/AffiliateEarningsRules.lean#L80), [`Canteen.ITA.AffiliateEarningsRules.split_total`](../../Canteen/ITA/Reg5900/AffiliateEarningsRules.lean#L85), [`Canteen.ITA.AffiliateEarningsRules.no_avoidance`](../../Canteen/ITA/Reg5900/AffiliateEarningsRules.lean#L89), [`Canteen.ITA.AffiliateEarningsRules.later_at_least`](../../Canteen/ITA/Reg5900/AffiliateEarningsRules.lean#L93), [`Canteen.ITA.AffiliateEarningsRules.rollover_no_gain`](../../Canteen/ITA/Reg5900/AffiliateEarningsRules.lean#L97), [`Canteen.ITA.AffiliateEarningsRules.cost_continuity`](../../Canteen/ITA/Reg5900/AffiliateEarningsRules.lean#L101), [`Canteen.ITA.AffiliateEarningsRules.explain_sound`](../../Canteen/ITA/Reg5900/AffiliateEarningsRules.lean#L104)
+
+### R581. Designating exempt surplus dividends as taxable, individuals' dividends and late surplus elections: Regulations 5900(2), (3), 5901(2.2), (3)
+
+**Status:** proven · **Citation:** ITR 5900(2), (3); 5901(2.2), (3) · **Uses:** R221
+
+A Canadian corporation receiving a dividend from a foreign affiliate (other than on a share with a 93(1) election) may designate in its return up to the part otherwise paid out of exempt surplus as paid out of taxable surplus instead, as a separate whole dividend paid immediately after, which moves that amount from the exempt to the taxable part. A dividend an individual receives from its foreign affiliate is paid out of taxable surplus. A late 5901(2.1) election is deemed filed on time if the Minister considers it just and equitable. Proven: a designation never changes the dividend's total; the taxable part never exceeds the original taxable and exempt parts together; a 93(1) share is unchanged; and an individual's dividend is never from exempt surplus.
+
+**Lean:** [`Canteen.ITA.TaxableDesignation.designate`](../../Canteen/ITA/Reg5900/TaxableDesignation.lean#L31), [`Canteen.ITA.TaxableDesignation.individual`](../../Canteen/ITA/Reg5900/TaxableDesignation.lean#L38), [`Canteen.ITA.TaxableDesignation.lateElectionCounts`](../../Canteen/ITA/Reg5900/TaxableDesignation.lean#L41), [`Canteen.ITA.TaxableDesignation.explain`](../../Canteen/ITA/Reg5900/TaxableDesignation.lean#L44), [`Canteen.ITA.TaxableDesignation.total_same`](../../Canteen/ITA/Reg5900/TaxableDesignation.lean#L54), [`Canteen.ITA.TaxableDesignation.capped`](../../Canteen/ITA/Reg5900/TaxableDesignation.lean#L60), [`Canteen.ITA.TaxableDesignation.elected_unchanged`](../../Canteen/ITA/Reg5900/TaxableDesignation.lean#L65), [`Canteen.ITA.TaxableDesignation.individual_not_exempt`](../../Canteen/ITA/Reg5900/TaxableDesignation.lean#L68), [`Canteen.ITA.TaxableDesignation.explain_sound`](../../Canteen/ITA/Reg5900/TaxableDesignation.lean#L71)
 
 ### R70. A corporation's year, to taxable income and tax
 

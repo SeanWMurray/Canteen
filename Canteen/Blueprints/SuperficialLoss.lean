@@ -575,6 +575,11 @@ import Canteen.ITA.Reg400.ServiceSalaries
 import Canteen.ITA.Reg5900.AffiliateEarnings
 import Canteen.ITA.S13.ReacceleratedStraddle
 import Canteen.ITA.S88.AffiliateElectionDeadlines
+import Canteen.ITA.S13.CleanEnergyCompliance
+import Canteen.ITA.Reg5900.LiquidationSurplus
+import Canteen.ITA.Reg5900.GroupTaxation
+import Canteen.ITA.Reg5900.AffiliateEarningsRules
+import Canteen.ITA.Reg5900.TaxableDesignation
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -9009,6 +9014,99 @@ def blueprint : Blueprint where
             ``AffiliateElectionDeadlines.only_distribution, ``AffiliateElectionDeadlines.late_not_amendable,
             ``AffiliateElectionDeadlines.explain_sound],
           uses := ["R378"] },
+        { id := "R577", kind := .law, title := "Clean energy equipment: used property bought within the classes, shutdowns and environmental compliance: Regulations 1102(21), (22), 1104(14) to (17)", citation := "ITR 1102(21), (22); 1104(14) to (17)"
+          statement := "Used Class 43.1 or 43.2 property bought within five years from a person who had it in Class 34, 43.1 or " ++
+            "43.2 is in the class only up to that person's capital cost; the excess is not. A cogeneration or thermal " ++
+            "waste system (and the district energy system it supplies) that fails its operating test solely because " ++
+            "of a deficiency, failing or shutdown beyond the taxpayer's control, after having met it, is deemed to " ++
+            "meet it while the taxpayer makes all reasonable efforts to rectify it; another person's property counts " ++
+            "as part of the system if it would be if owned, uses the system's heat, is necessary to it, and its " ++
+            "failure was not foreseeable within five years. Property is in neither class if the taxpayer is in " ++
+            "substantial non-compliance with applicable environmental law when it becomes available for use. Proven: " ++
+            "non-compliance always excludes; without a shutdown the class is the ordinary one; a shutdown within the " ++
+            "taxpayer's control or without reasonable efforts never helps; and a transfer's parts add up to its cost, " ++
+            "the part in the class never above the seller's cost."
+          lean := [``CleanEnergyCompliance.Cause, ``CleanEnergyCompliance.Shutdown,
+            ``CleanEnergyCompliance.Cause.counts, ``CleanEnergyCompliance.Shutdown.deemed,
+            ``CleanEnergyCompliance.relieved, ``CleanEnergyCompliance.classWith,
+            ``CleanEnergyCompliance.transferSplit, ``CleanEnergyCompliance.explain,
+            ``CleanEnergyCompliance.noncompliant_none, ``CleanEnergyCompliance.no_shutdown,
+            ``CleanEnergyCompliance.within_control, ``CleanEnergyCompliance.needs_efforts,
+            ``CleanEnergyCompliance.split_total, ``CleanEnergyCompliance.in_class_le,
+            ``CleanEnergyCompliance.explain_sound],
+          uses := ["R565"] },
+        { id := "R578", kind := .law, title := "A foreign affiliate's liquidation, stock dividends and grandfathered development incentives in surplus: Regulation 5907(7), (9), (10)", citation := "ITR 5907(7), (9), (10)"
+          statement := "When a foreign affiliate is liquidated and dissolved (other than by a foreign merger), its surplus year " ++
+            "ends immediately before the distribution that brings the property disposed of in the liquidation to 90% " ++
+            "of the value of all its property before the liquidation began; each property it distributes is disposed " ++
+            "of for the 88(3) amount (ignoring 88(3.3)), the 95(2)(e) amount, or otherwise its fair market value, and " ++
+            "acquired by the recipient at that cost. Stock dividends of a foreign affiliate are nil for the surplus " ++
+            "rules, and active business earnings taxed at a reduced rate under a development incentive (not an export " ++
+            "incentive) for an investment or agreement before 1976 are exempt earnings. Proven: the recipient's cost " ++
+            "is always the deemed proceeds; without an 88(3) or 95(2)(e) amount the proceeds are market value; stock " ++
+            "dividends are nil; export incentives never make earnings exempt; and nothing distributed means no early " ++
+            "year-end."
+          lean := [``LiquidationSurplus.Regime, ``LiquidationSurplus.Distribution,
+            ``LiquidationSurplus.Distribution.proceeds, ``LiquidationSurplus.Distribution.cost,
+            ``LiquidationSurplus.stubEnd, ``LiquidationSurplus.yearEndsBefore,
+            ``LiquidationSurplus.dividendAmount, ``LiquidationSurplus.exempt, ``LiquidationSurplus.explain,
+            ``LiquidationSurplus.cost_is_proceeds, ``LiquidationSurplus.other_at_value,
+            ``LiquidationSurplus.stock_dividend_nil, ``LiquidationSurplus.export_not_exempt,
+            ``LiquidationSurplus.nothing_distributed, ``LiquidationSurplus.explain_sound],
+          uses := ["R232"] },
+        { id := "R579", kind := .law, title := "Foreign consolidated returns and group loss relief in surplus: Regulation 5907(1.1), (1.2)", citation := "ITR 5907(1.1), (1.2)"
+          statement := "Where foreign affiliates file a consolidated or combined return through a primary affiliate, each is " ++
+            "treated as paying the tax it would have paid alone: a secondary affiliate's stand-alone tax comes out of " ++
+            "the primary's surplus of the kind it would have reduced (and is added to its underlying foreign tax for " ++
+            "taxable or hybrid surplus), the group's savings from a secondary's loss go into the primary's surplus of " ++
+            "the kind the loss reduced (and come off its underlying tax), and payments between them reverse those " ++
+            "amounts, a secondary's payment being its tax and the primary's payment for a loss a refund to the " ++
+            "secondary. Group relief under foreign law is treated the same way between the taxpaying and the loss " ++
+            "affiliate. Proven: exempt surplus carries no underlying tax; for taxable and hybrid surplus the " ++
+            "underlying tax moves opposite to the surplus; and a member that pays its stand-alone tax and is paid for " ++
+            "its loss, or a loss paid for in full under group relief, leaves the other affiliate's surplus unchanged."
+          lean := [``GroupTaxation.Category, ``GroupTaxation.Adj, ``GroupTaxation.adj, ``GroupTaxation.Member,
+            ``GroupTaxation.primaryAdjustments, ``GroupTaxation.reliefAdjustments,
+            ``GroupTaxation.memberTaxPaid, ``GroupTaxation.memberRefund, ``GroupTaxation.net,
+            ``GroupTaxation.explain, ``GroupTaxation.exempt_no_tax, ``GroupTaxation.mirror,
+            ``GroupTaxation.settled_neutral, ``GroupTaxation.relief_paid_neutral,
+            ``GroupTaxation.explain_sound],
+          uses := ["R232"] },
+        { id := "R580", kind := .law, title := "Designated-person dispositions, maximum deductions and foreign rollovers in a foreign affiliate's surplus: Regulation 5907(2.02), (2.03), (5.1)", citation := "ITR 5907(2.02), (2.03), (5.1)"
+          statement := "An amount that would be exempt earnings or loss of a foreign affiliate, arising from a disposition of " ++
+            "property to a designated person or partnership that is an avoidance transaction, is taxable earnings " ++
+            "instead, with its tax. Earnings computed under Part I rules take every deduction at its maximum for " ++
+            "years ending after August 19, 2011, and as actually claimed before. When the foreign law recognizes no " ++
+            "gain or loss on a disposition of active business capital property to a designated person, the proceeds " ++
+            "are its adjusted cost base plus disposition costs, the transferee's cost is the same, and the transferee " ++
+            "is deemed to have acquired it when the affiliate did. Proven: moving an amount to taxable earnings never " ++
+            "changes the total; without avoidance nothing moves; later years' deductions are at least those claimed; " ++
+            "such a rollover produces no gain; and the transferee's cost is the proceeds."
+          lean := [``AffiliateEarningsRules.ExemptItem, ``AffiliateEarningsRules.ExemptItem.moved,
+            ``AffiliateEarningsRules.ExemptItem.split, ``AffiliateEarningsRules.maxYear,
+            ``AffiliateEarningsRules.deduction, ``AffiliateEarningsRules.Rollover,
+            ``AffiliateEarningsRules.Rollover.proceeds, ``AffiliateEarningsRules.Rollover.transfereeCost,
+            ``AffiliateEarningsRules.Rollover.transfereeAcquired, ``AffiliateEarningsRules.Rollover.gain,
+            ``AffiliateEarningsRules.explain, ``AffiliateEarningsRules.split_total,
+            ``AffiliateEarningsRules.no_avoidance, ``AffiliateEarningsRules.later_at_least,
+            ``AffiliateEarningsRules.rollover_no_gain, ``AffiliateEarningsRules.cost_continuity,
+            ``AffiliateEarningsRules.explain_sound],
+          uses := ["R574"] },
+        { id := "R581", kind := .law, title := "Designating exempt surplus dividends as taxable, individuals' dividends and late surplus elections: Regulations 5900(2), (3), 5901(2.2), (3)", citation := "ITR 5900(2), (3); 5901(2.2), (3)"
+          statement := "A Canadian corporation receiving a dividend from a foreign affiliate (other than on a share with a 93(1) " ++
+            "election) may designate in its return up to the part otherwise paid out of exempt surplus as paid out of " ++
+            "taxable surplus instead, as a separate whole dividend paid immediately after, which moves that amount " ++
+            "from the exempt to the taxable part. A dividend an individual receives from its foreign affiliate is " ++
+            "paid out of taxable surplus. A late 5901(2.1) election is deemed filed on time if the Minister considers " ++
+            "it just and equitable. Proven: a designation never changes the dividend's total; the taxable part never " ++
+            "exceeds the original taxable and exempt parts together; a 93(1) share is unchanged; and an individual's " ++
+            "dividend is never from exempt surplus."
+          lean := [``TaxableDesignation.designate, ``TaxableDesignation.individual,
+            ``TaxableDesignation.lateElectionCounts, ``TaxableDesignation.explain,
+            ``TaxableDesignation.total_same, ``TaxableDesignation.capped,
+            ``TaxableDesignation.elected_unchanged, ``TaxableDesignation.individual_not_exempt,
+            ``TaxableDesignation.explain_sound],
+          uses := ["R221"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

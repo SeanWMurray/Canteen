@@ -6,7 +6,7 @@ files and module headers, with ranges expanded, and compared them against the Ac
 read. A second pass read every module header's list of what it leaves out, because a subsection can be cited while some
 of its paragraphs are not encoded. A third pass looked for sections with no subsections that no module header sets out,
 since a passing mention ("section 68 does not apply") had hidden them from the first. The gaps the three passes found
-are encoded in R449 to R482, a fourth, a fifth and a sixth pass (below) added R483 to R541 and R543 to R576, and the stale "not encoded" notes
+are encoded in R449 to R482, a fourth, a fifth and a sixth pass (below) added R483 to R541 and R543 to R581, and the stale "not encoded" notes
 were corrected. What follows is what the passes left out, and why.
 
 ## Obsolete or transitional
@@ -427,7 +427,20 @@ and already-deducted costs of property that qualifies only through 1104(4.01)(b)
 (`ReacceleratedStraddle`, R575). The immediate expensing limits of 1104(3.5) and (3.6) (short years, multiple years
 in a calendar year, partnerships and individuals as associated corporations) govern property available for use before
 2024 and are spent. The deadlines for the foreign affiliate elections of 88(3.1), (3.3) and (3.5), 95(4) and 90(3), and
-the ten-year window to amend an 88(3.3) election, are in Regulation 5911 (`AffiliateElectionDeadlines`, R576).
+the ten-year window to amend an 88(3.3) election, are in Regulation 5911 (`AffiliateElectionDeadlines`, R576). The clean energy classes now also limit used property bought within them to the
+seller's capital cost (1102(21), (22)), keep a cogeneration system that fails its operating test through a shutdown
+beyond the taxpayer's control in the class (1104(14) to (16)), and exclude property placed in service in substantial
+breach of environmental law (1104(17)) (`CleanEnergyCompliance`, R577). A foreign affiliate's liquidation now ends its surplus year once 90% of its property by
+value has been distributed, with each property disposed of at its 88(3), 95(2)(e) or market proceeds and acquired at
+that cost; stock dividends are nil, and pre-1976 development incentive earnings stay exempt (5907(7), (9), (10),
+`LiquidationSurplus`, R578). Where affiliates file a foreign consolidated return, or one deducts another's loss
+under group relief, 5907(1.1) and (1.2) put each member's stand-alone tax, its loss savings and the payments between
+them into the right affiliate's surplus and underlying foreign tax (`GroupTaxation`, R579). Three more 5907 rules shape the earnings themselves: avoidance dispositions to designated persons
+are taxable rather than exempt (2.02), Part I computations take every deduction at its maximum for years after August
+19, 2011 (2.03), and a disposition the foreign law rolls over to a designated person is at cost, with the cost and
+acquisition date carried over (5.1) (`AffiliateEarningsRules`, R580). The designation by which a Canadian corporation treats part of an exempt surplus
+dividend as paid out of taxable surplus (5900(2), 5901(3)), the taxable surplus rule for individuals' dividends
+(5900(3)), and the Minister's acceptance of late 5901(2.1) elections (5901(2.2)) are in `TaxableDesignation` (R581).
 The other Regulations no module cites are withholding and information-return rules,
 elections' forms, registered plans, pensions, spent resource allowances (1201 to 1212) and prescribed lists.
 

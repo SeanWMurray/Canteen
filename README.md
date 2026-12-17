@@ -642,6 +642,11 @@ Canteen/
     Reg5900/AffiliateEarnings.leanITR 5907(2): foreign affiliate earnings
     S13/ReacceleratedStraddle.leanITR 1100(2.011), (2.021): straddle years
     S88/AffiliateElectionDeadlines.leanITR 5911: foreign affiliate election deadlines
+    S13/CleanEnergyCompliance.leanITR 1102(21), 1104(14)-(17): clean energy compliance
+    Reg5900/LiquidationSurplus.leanITR 5907(9): foreign affiliate liquidations
+    Reg5900/GroupTaxation.lean    ITR 5907(1.1), (1.2): consolidated groups
+    Reg5900/AffiliateEarningsRules.leanITR 5907(2.02), (2.03), (5.1): affiliate earnings rules
+    Reg5900/TaxableDesignation.leanITR 5900(2): taxable surplus designations
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

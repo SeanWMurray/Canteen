@@ -604,6 +604,11 @@ import Canteen.ITA.Reg400.ServiceSalaries
 import Canteen.ITA.Reg5900.AffiliateEarnings
 import Canteen.ITA.S13.ReacceleratedStraddle
 import Canteen.ITA.S88.AffiliateElectionDeadlines
+import Canteen.ITA.S13.CleanEnergyCompliance
+import Canteen.ITA.Reg5900.LiquidationSurplus
+import Canteen.ITA.Reg5900.GroupTaxation
+import Canteen.ITA.Reg5900.AffiliateEarningsRules
+import Canteen.ITA.Reg5900.TaxableDesignation
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1255,3 +1260,8 @@ import Canteen.Tests.ServiceSalaries
 import Canteen.Tests.AffiliateEarnings
 import Canteen.Tests.ReacceleratedStraddle
 import Canteen.Tests.AffiliateElectionDeadlines
+import Canteen.Tests.CleanEnergyCompliance
+import Canteen.Tests.LiquidationSurplus
+import Canteen.Tests.GroupTaxation
+import Canteen.Tests.AffiliateEarningsRules
+import Canteen.Tests.TaxableDesignation

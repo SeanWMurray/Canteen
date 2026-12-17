@@ -590,8 +590,13 @@ flowchart BT
   v581["Foreign affiliate earnings"]:::prov
   v582["Reaccelerated straddle years"]:::prov
   v583["Foreign affiliate election deadlines"]:::prov
-  v584["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v585["50(2) bad personal-use debts"]:::prov
+  v584["Clean energy compliance"]:::prov
+  v585["Foreign affiliate liquidations"]:::prov
+  v586["Foreign consolidated groups"]:::prov
+  v587["Foreign affiliate earnings rules"]:::prov
+  v588["Taxable surplus designations"]:::prov
+  v589["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v590["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -810,13 +815,15 @@ flowchart BT
   v239 --> v581
   v483 --> v582
   v385 --> v583
-  v19 --> v584
-  v20 --> v584
-  v32 --> v584
-  v80 --> v584
-  v71 --> v584
-  v81 --> v584
-  v73 --> v584
-  v35 --> v584
+  v572 --> v584
+  v228 --> v588
+  v19 --> v589
+  v20 --> v589
+  v32 --> v589
+  v80 --> v589
+  v71 --> v589
+  v81 --> v589
+  v73 --> v589
+  v35 --> v589
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
