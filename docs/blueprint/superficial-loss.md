@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 566 statements:** 547 proven, 16 encoded, 3 not formalized.
+**Status of the 571 statements:** 552 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -566,16 +566,21 @@ graph TD
   n553["R523 · Canadian, taxable Canadian, private and public corporations"]:::proven
   n554["R524 · Provincial mining taxes"]:::proven
   n555["R525 · A life insurer's carrying cost on idle land and construction"]:::proven
-  n556["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n557["R87 · The student loan interest credit"]:::proven
-  n558["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n559["R35 · An individual's year, to taxable income and tax"]:::proven
-  n560["R48 · The minimum tax"]:::proven
-  n561["R11 · The principal residence exemption"]:::proven
-  n562["R2 · Cost of the substituted property"]:::proven
-  n563["N1 · Inputs decided by other provisions"]:::notFormalized
-  n564["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n565["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n556["R526 · Automobile allowances"]:::proven
+  n557["R527 · The reserve for vessels' quadrennial surveys"]:::proven
+  n558["R528 · Insurance swaps and specified Canadian risks"]:::proven
+  n559["R529 · Foreign oil and gas production taxes"]:::proven
+  n560["R530 · Spreading a financial institution's residual gain or loss"]:::proven
+  n561["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n562["R87 · The student loan interest credit"]:::proven
+  n563["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n564["R35 · An individual's year, to taxable income and tax"]:::proven
+  n565["R48 · The minimum tax"]:::proven
+  n566["R11 · The principal residence exemption"]:::proven
+  n567["R2 · Cost of the substituted property"]:::proven
+  n568["N1 · Inputs decided by other provisions"]:::notFormalized
+  n569["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n570["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1590,59 +1595,65 @@ graph TD
   n407 --> n554
   n369 --> n555
   n127 --> n555
-  n44 --> n556
-  n45 --> n556
-  n57 --> n556
-  n60 --> n556
-  n77 --> n556
-  n78 --> n556
-  n80 --> n556
-  n101 --> n556
-  n102 --> n556
-  n103 --> n556
-  n44 --> n559
-  n45 --> n559
-  n53 --> n559
-  n55 --> n559
-  n56 --> n559
-  n58 --> n559
-  n73 --> n559
-  n74 --> n559
-  n75 --> n559
-  n76 --> n559
-  n81 --> n559
-  n82 --> n559
-  n83 --> n559
-  n84 --> n559
-  n85 --> n559
-  n87 --> n559
-  n88 --> n559
-  n89 --> n559
-  n90 --> n559
-  n91 --> n559
-  n92 --> n559
-  n93 --> n559
-  n94 --> n559
-  n97 --> n559
-  n100 --> n559
-  n557 --> n559
-  n558 --> n559
-  n559 --> n560
+  n126 --> n556
+  n109 --> n557
+  n255 --> n558
+  n203 --> n559
+  n270 --> n560
+  n407 --> n560
   n44 --> n561
-  n50 --> n561
-  n11 --> n562
-  n1 --> n563
-  n5 --> n563
-  n6 --> n563
-  n8 --> n563
-  n37 --> n563
-  n562 --> n563
-  n38 --> n563
-  n30 --> n564
-  n32 --> n565
-  n34 --> n565
-  n39 --> n565
-  n42 --> n565
+  n45 --> n561
+  n57 --> n561
+  n60 --> n561
+  n77 --> n561
+  n78 --> n561
+  n80 --> n561
+  n101 --> n561
+  n102 --> n561
+  n103 --> n561
+  n44 --> n564
+  n45 --> n564
+  n53 --> n564
+  n55 --> n564
+  n56 --> n564
+  n58 --> n564
+  n73 --> n564
+  n74 --> n564
+  n75 --> n564
+  n76 --> n564
+  n81 --> n564
+  n82 --> n564
+  n83 --> n564
+  n84 --> n564
+  n85 --> n564
+  n87 --> n564
+  n88 --> n564
+  n89 --> n564
+  n90 --> n564
+  n91 --> n564
+  n92 --> n564
+  n93 --> n564
+  n94 --> n564
+  n97 --> n564
+  n100 --> n564
+  n562 --> n564
+  n563 --> n564
+  n564 --> n565
+  n44 --> n566
+  n50 --> n566
+  n11 --> n567
+  n1 --> n568
+  n5 --> n568
+  n6 --> n568
+  n8 --> n568
+  n37 --> n568
+  n567 --> n568
+  n38 --> n568
+  n30 --> n569
+  n32 --> n570
+  n34 --> n570
+  n39 --> n570
+  n42 --> n570
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2215,16 +2226,21 @@ graph TD
   n553["R523"]:::proven
   n554["R524"]:::proven
   n555["R525"]:::proven
-  n556["R70"]:::proven
-  n557["R87"]:::proven
-  n558["R94"]:::proven
-  n559["R35"]:::proven
-  n560["R48"]:::proven
-  n561["R11"]:::proven
-  n562["R2"]:::proven
-  n563["N1"]:::notFormalized
-  n564["N2"]:::notFormalized
-  n565["N4"]:::notFormalized
+  n556["R526"]:::proven
+  n557["R527"]:::proven
+  n558["R528"]:::proven
+  n559["R529"]:::proven
+  n560["R530"]:::proven
+  n561["R70"]:::proven
+  n562["R87"]:::proven
+  n563["R94"]:::proven
+  n564["R35"]:::proven
+  n565["R48"]:::proven
+  n566["R11"]:::proven
+  n567["R2"]:::proven
+  n568["N1"]:::notFormalized
+  n569["N2"]:::notFormalized
+  n570["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3326,68 +3342,74 @@ graph TD
   n198 -.-> n554
   n369 -.-> n555
   n127 -.-> n555
-  n44 --> n556
-  n57 --> n556
-  n45 --> n556
-  n101 --> n556
-  n102 --> n556
-  n103 --> n556
-  n78 --> n556
-  n77 --> n556
-  n80 --> n556
-  n60 -.-> n556
-  n93 --> n559
-  n55 --> n559
-  n94 --> n559
-  n81 --> n559
-  n91 --> n559
-  n84 --> n559
-  n58 --> n559
-  n87 --> n559
-  n97 --> n559
-  n558 --> n559
-  n44 --> n559
-  n73 --> n559
-  n56 --> n559
-  n100 --> n559
-  n92 --> n559
-  n85 --> n559
-  n53 --> n559
-  n45 --> n559
-  n89 --> n559
-  n90 --> n559
-  n557 --> n559
-  n82 --> n559
-  n74 --> n559
-  n83 --> n559
-  n76 --> n559
-  n75 --> n559
-  n88 -.-> n559
-  n55 --> n560
-  n559 --> n560
-  n81 --> n560
-  n91 --> n560
-  n84 --> n560
-  n58 --> n560
-  n87 --> n560
-  n73 --> n560
-  n45 --> n560
-  n100 --> n560
-  n44 -.-> n561
-  n50 -.-> n561
-  n11 -.-> n562
-  n1 -.-> n563
-  n5 -.-> n563
-  n6 -.-> n563
-  n8 -.-> n563
-  n37 -.-> n563
-  n562 -.-> n563
-  n38 -.-> n563
-  n30 -.-> n564
-  n32 -.-> n565
-  n34 -.-> n565
-  n39 -.-> n565
-  n42 -.-> n565
+  n126 -.-> n556
+  n109 -.-> n557
+  n255 --> n558
+  n203 -.-> n559
+  n407 --> n560
+  n270 --> n560
+  n44 --> n561
+  n57 --> n561
+  n45 --> n561
+  n101 --> n561
+  n102 --> n561
+  n103 --> n561
+  n78 --> n561
+  n77 --> n561
+  n80 --> n561
+  n60 -.-> n561
+  n93 --> n564
+  n55 --> n564
+  n94 --> n564
+  n81 --> n564
+  n91 --> n564
+  n84 --> n564
+  n58 --> n564
+  n87 --> n564
+  n97 --> n564
+  n563 --> n564
+  n44 --> n564
+  n73 --> n564
+  n56 --> n564
+  n100 --> n564
+  n92 --> n564
+  n85 --> n564
+  n53 --> n564
+  n45 --> n564
+  n89 --> n564
+  n90 --> n564
+  n562 --> n564
+  n82 --> n564
+  n74 --> n564
+  n83 --> n564
+  n76 --> n564
+  n75 --> n564
+  n88 -.-> n564
+  n55 --> n565
+  n564 --> n565
+  n81 --> n565
+  n91 --> n565
+  n84 --> n565
+  n58 --> n565
+  n87 --> n565
+  n73 --> n565
+  n45 --> n565
+  n100 --> n565
+  n44 -.-> n566
+  n50 -.-> n566
+  n11 -.-> n567
+  n1 -.-> n568
+  n5 -.-> n568
+  n6 -.-> n568
+  n8 -.-> n568
+  n37 -.-> n568
+  n567 -.-> n568
+  n38 -.-> n568
+  n30 -.-> n569
+  n32 -.-> n570
+  n34 -.-> n570
+  n39 -.-> n570
+  n42 -.-> n570
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -4285,7 +4307,7 @@ A business deducts a reasonable reserve for doubtful debts it has included in in
 
 Amounts received for goods or services not yet delivered are income when received, less a reasonable reserve for what remains after the year, which comes back into income the next year. Proven: the reserve never exceeds the advances, and over the two years an advance is income exactly once.
 
-**Lean:** [`Canteen.ITA.AdvancePayments.included`](../../Canteen/ITA/S20/AdvancePayments.lean#L56), [`Canteen.ITA.AdvancePayments.reserve`](../../Canteen/ITA/S20/AdvancePayments.lean#L58), [`Canteen.ITA.AdvancePayments.net`](../../Canteen/ITA/S20/AdvancePayments.lean#L60), [`Canteen.ITA.AdvancePayments.Advance.reserve_le`](../../Canteen/ITA/S20/AdvancePayments.lean#L73), [`Canteen.ITA.AdvancePayments.reserve_le`](../../Canteen/ITA/S20/AdvancePayments.lean#L78), [`Canteen.ITA.AdvancePayments.two_years`](../../Canteen/ITA/S20/AdvancePayments.lean#L85)
+**Lean:** [`Canteen.ITA.AdvancePayments.included`](../../Canteen/ITA/S20/AdvancePayments.lean#L58), [`Canteen.ITA.AdvancePayments.reserve`](../../Canteen/ITA/S20/AdvancePayments.lean#L60), [`Canteen.ITA.AdvancePayments.net`](../../Canteen/ITA/S20/AdvancePayments.lean#L62), [`Canteen.ITA.AdvancePayments.Advance.reserve_le`](../../Canteen/ITA/S20/AdvancePayments.lean#L75), [`Canteen.ITA.AdvancePayments.reserve_le`](../../Canteen/ITA/S20/AdvancePayments.lean#L80), [`Canteen.ITA.AdvancePayments.two_years`](../../Canteen/ITA/S20/AdvancePayments.lean#L87)
 
 ### R79. The reserve for unpaid amounts on property sold
 
@@ -4421,7 +4443,7 @@ The most a taxpayer may claim for a class is its rate of the undepreciated capit
 
 A passenger vehicle's capital cost is capped at the prescribed amount for its year ($38,000 after 2024, $61,000 for a zero-emission vehicle, each plus sales taxes); interest on the loan at $300 or $350 per 30 days; lease charges at the lesser of the monthly limit and the charges scaled by the cost limit over 85% of the list price. Proven: never more than the cost or the charges, and a vehicle under the limit keeps its cost.
 
-**Lean:** [`Canteen.ITA.PassengerVehicles.costA`](../../Canteen/ITA/S13/PassengerVehicles.lean#L33), [`Canteen.ITA.PassengerVehicles.capitalCost`](../../Canteen/ITA/S13/PassengerVehicles.lean#L52), [`Canteen.ITA.PassengerVehicles.interest`](../../Canteen/ITA/S13/PassengerVehicles.lean#L56), [`Canteen.ITA.PassengerVehicles.Lease.paraC`](../../Canteen/ITA/S13/PassengerVehicles.lean#L79), [`Canteen.ITA.PassengerVehicles.Lease.paraD`](../../Canteen/ITA/S13/PassengerVehicles.lean#L83), [`Canteen.ITA.PassengerVehicles.Lease.deductible`](../../Canteen/ITA/S13/PassengerVehicles.lean#L89), [`Canteen.ITA.PassengerVehicles.capitalCost_le`](../../Canteen/ITA/S13/PassengerVehicles.lean#L100), [`Canteen.ITA.PassengerVehicles.Lease.deductible_le`](../../Canteen/ITA/S13/PassengerVehicles.lean#L102), [`Canteen.ITA.PassengerVehicles.under_limit`](../../Canteen/ITA/S13/PassengerVehicles.lean#L104)
+**Lean:** [`Canteen.ITA.PassengerVehicles.costA`](../../Canteen/ITA/S13/PassengerVehicles.lean#L35), [`Canteen.ITA.PassengerVehicles.capitalCost`](../../Canteen/ITA/S13/PassengerVehicles.lean#L54), [`Canteen.ITA.PassengerVehicles.interest`](../../Canteen/ITA/S13/PassengerVehicles.lean#L58), [`Canteen.ITA.PassengerVehicles.Lease.paraC`](../../Canteen/ITA/S13/PassengerVehicles.lean#L81), [`Canteen.ITA.PassengerVehicles.Lease.paraD`](../../Canteen/ITA/S13/PassengerVehicles.lean#L85), [`Canteen.ITA.PassengerVehicles.Lease.deductible`](../../Canteen/ITA/S13/PassengerVehicles.lean#L91), [`Canteen.ITA.PassengerVehicles.capitalCost_le`](../../Canteen/ITA/S13/PassengerVehicles.lean#L102), [`Canteen.ITA.PassengerVehicles.Lease.deductible_le`](../../Canteen/ITA/S13/PassengerVehicles.lean#L104), [`Canteen.ITA.PassengerVehicles.under_limit`](../../Canteen/ITA/S13/PassengerVehicles.lean#L106)
 
 ### R98. The prescribed rate of interest
 
@@ -5037,7 +5059,7 @@ A controlled foreign affiliate's passive income and gains, less its losses (capi
 
 Foreign non-business-income tax is credited up to the Canadian tax on the income from that country; foreign business-income tax, with unused credits of the 10 preceding and 3 following years, up to the Canadian tax on the business income there and the tax left after the non-business credit, this year's tax first, then the oldest; the rest is carried. Proven: the non-business credit is within the tax paid and the limit, the limit within the tax, the business credit within the tax left, this year's tax is split between used and carried, and claiming nothing leaves the carried credits.
 
-**Lean:** [`Canteen.ITA.ForeignTaxCredit.nonBusinessLimit`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L57), [`Canteen.ITA.ForeignTaxCredit.nonBusinessCredit`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L61), [`Canteen.ITA.ForeignTaxCredit.businessLimit`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L64), [`Canteen.ITA.ForeignTaxCredit.businessCredit`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L70), [`Canteen.ITA.ForeignTaxCredit.unusedThisYear`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L78), [`Canteen.ITA.ForeignTaxCredit.unusedAfter`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L86), [`Canteen.ITA.ForeignTaxCredit.nonBusiness_le`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L98), [`Canteen.ITA.ForeignTaxCredit.limit_le_tax`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L102), [`Canteen.ITA.ForeignTaxCredit.business_le`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L108), [`Canteen.ITA.ForeignTaxCredit.current_split`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L112), [`Canteen.ITA.ForeignTaxCredit.consume_zero`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L116)
+**Lean:** [`Canteen.ITA.ForeignTaxCredit.nonBusinessLimit`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L59), [`Canteen.ITA.ForeignTaxCredit.nonBusinessCredit`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L63), [`Canteen.ITA.ForeignTaxCredit.businessLimit`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L66), [`Canteen.ITA.ForeignTaxCredit.businessCredit`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L72), [`Canteen.ITA.ForeignTaxCredit.unusedThisYear`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L80), [`Canteen.ITA.ForeignTaxCredit.unusedAfter`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L88), [`Canteen.ITA.ForeignTaxCredit.nonBusiness_le`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L100), [`Canteen.ITA.ForeignTaxCredit.limit_le_tax`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L104), [`Canteen.ITA.ForeignTaxCredit.business_le`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L110), [`Canteen.ITA.ForeignTaxCredit.current_split`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L114), [`Canteen.ITA.ForeignTaxCredit.consume_zero`](../../Canteen/ITA/S126/ForeignTaxCredit.lean#L118)
 
 ### R175. Transfer pricing
 
@@ -5453,7 +5475,7 @@ A currency gain or loss not on income account is a capital gain or loss from dis
 
 A foreign affiliate's income from selling property whose cost is relevant to a Canadian business (not made or located in its own country), from insuring Canadian risks, from Canadian debts and leases, and from services deductible in Canada or performed by Canadians, is income from a business other than an active business, unless (for sales, insurance and debts) more than 90% of the revenue is from arm's length (foreign) persons. Proven: never more than the sales or services income is caught, and goods made in the affiliate's own country never are.
 
-**Lean:** [`Canteen.ITA.BaseErosion.Sale.tainted`](../../Canteen/ITA/S95/BaseErosion.lean#L46), [`Canteen.ITA.BaseErosion.salesExcepted`](../../Canteen/ITA/S95/BaseErosion.lean#L48), [`Canteen.ITA.BaseErosion.salesIncluded`](../../Canteen/ITA/S95/BaseErosion.lean#L55), [`Canteen.ITA.BaseErosion.insuranceIncluded`](../../Canteen/ITA/S95/BaseErosion.lean#L61), [`Canteen.ITA.BaseErosion.debtIncluded`](../../Canteen/ITA/S95/BaseErosion.lean#L68), [`Canteen.ITA.BaseErosion.partnershipDebtIncluded`](../../Canteen/ITA/S95/BaseErosion.lean#L73), [`Canteen.ITA.BaseErosion.servicesIncluded`](../../Canteen/ITA/S95/BaseErosion.lean#L87), [`Canteen.ITA.BaseErosion.sales_le`](../../Canteen/ITA/S95/BaseErosion.lean#L108), [`Canteen.ITA.BaseErosion.local_goods`](../../Canteen/ITA/S95/BaseErosion.lean#L114), [`Canteen.ITA.BaseErosion.services_le`](../../Canteen/ITA/S95/BaseErosion.lean#L121)
+**Lean:** [`Canteen.ITA.BaseErosion.Sale.tainted`](../../Canteen/ITA/S95/BaseErosion.lean#L49), [`Canteen.ITA.BaseErosion.salesExcepted`](../../Canteen/ITA/S95/BaseErosion.lean#L51), [`Canteen.ITA.BaseErosion.salesIncluded`](../../Canteen/ITA/S95/BaseErosion.lean#L58), [`Canteen.ITA.BaseErosion.insuranceIncluded`](../../Canteen/ITA/S95/BaseErosion.lean#L64), [`Canteen.ITA.BaseErosion.debtIncluded`](../../Canteen/ITA/S95/BaseErosion.lean#L71), [`Canteen.ITA.BaseErosion.partnershipDebtIncluded`](../../Canteen/ITA/S95/BaseErosion.lean#L76), [`Canteen.ITA.BaseErosion.servicesIncluded`](../../Canteen/ITA/S95/BaseErosion.lean#L90), [`Canteen.ITA.BaseErosion.sales_le`](../../Canteen/ITA/S95/BaseErosion.lean#L111), [`Canteen.ITA.BaseErosion.local_goods`](../../Canteen/ITA/S95/BaseErosion.lean#L117), [`Canteen.ITA.BaseErosion.services_le`](../../Canteen/ITA/S95/BaseErosion.lean#L124)
 
 ### R227. Patronage dividends
 
@@ -5573,7 +5595,7 @@ A qualified expenditure for SR&ED services or property bought from a non-arm's l
 
 A financial institution's mark-to-market property is on income account and revalued each year end. A gain or loss on its other specified debt obligations (proceeds less tax basis and transition amount) is recognized now only for the part due to a change in the debtor's credit; the residual is spread by days over the period to the obligation's amortization date (at most 20 years), accelerated when it stops the business or being a financial institution; indexed obligations and business transfers recognize it all at once. Proven: mark-to-market income over any run of years is the final value less cost; the allocations add up to the residual exactly; acceleration recognizes all of it.
 
-**Lean:** [`Canteen.ITA.FinancialInstitutionDebt.markToMarket`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L35), [`Canteen.ITA.FinancialInstitutionDebt.taxBasis`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L43), [`Canteen.ITA.FinancialInstitutionDebt.gainOrLoss`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L46), [`Canteen.ITA.FinancialInstitutionDebt.residual`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L49), [`Canteen.ITA.FinancialInstitutionDebt.allocate`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L55), [`Canteen.ITA.FinancialInstitutionDebt.accelerate`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L66), [`Canteen.ITA.FinancialInstitutionDebt.recognized`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L71), [`Canteen.ITA.FinancialInstitutionDebt.mark_total`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L84), [`Canteen.ITA.FinancialInstitutionDebt.allocate_go_sum`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L95), [`Canteen.ITA.FinancialInstitutionDebt.allocate_sum`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L113), [`Canteen.ITA.FinancialInstitutionDebt.accelerate_total`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L122), [`Canteen.ITA.FinancialInstitutionDebt.whole_now`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L126)
+**Lean:** [`Canteen.ITA.FinancialInstitutionDebt.markToMarket`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L37), [`Canteen.ITA.FinancialInstitutionDebt.taxBasis`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L45), [`Canteen.ITA.FinancialInstitutionDebt.gainOrLoss`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L48), [`Canteen.ITA.FinancialInstitutionDebt.residual`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L51), [`Canteen.ITA.FinancialInstitutionDebt.allocate`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L57), [`Canteen.ITA.FinancialInstitutionDebt.accelerate`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L68), [`Canteen.ITA.FinancialInstitutionDebt.recognized`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L73), [`Canteen.ITA.FinancialInstitutionDebt.mark_total`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L86), [`Canteen.ITA.FinancialInstitutionDebt.allocate_go_sum`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L97), [`Canteen.ITA.FinancialInstitutionDebt.allocate_sum`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L115), [`Canteen.ITA.FinancialInstitutionDebt.accelerate_total`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L124), [`Canteen.ITA.FinancialInstitutionDebt.whole_now`](../../Canteen/ITA/S142/FinancialInstitutionDebt.lean#L128)
 
 ### R242. Accruing a financial institution's return on debt
 
@@ -7854,6 +7876,46 @@ A taxpayer deducts eligible provincial taxes on its income from mining operation
 The amount 138(4.4) includes in a life insurer's income for idle land or a building under construction is the average 4301 rate for the period times the excess of the property's average cost over its average fair-rate acquisition debt (expenditures, borrowings and repayments weighted by the days left in the period), times the days over 365, less the property's income for the period. Proven: fully financed property carries nothing, and income reduces the amount dollar for dollar.
 
 **Lean:** [`Canteen.ITA.InsurerCarryingCost.Flow`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L28), [`Canteen.ITA.InsurerCarryingCost.RateSpan`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L34), [`Canteen.ITA.InsurerCarryingCost.Period`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L40), [`Canteen.ITA.InsurerCarryingCost.Period.weighted`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L54), [`Canteen.ITA.InsurerCarryingCost.Period.costDays`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L57), [`Canteen.ITA.InsurerCarryingCost.Period.debtDays`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L60), [`Canteen.ITA.InsurerCarryingCost.Period.excessDays`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L62), [`Canteen.ITA.InsurerCarryingCost.Period.rateDays`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L65), [`Canteen.ITA.InsurerCarryingCost.Period.averageCost`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L68), [`Canteen.ITA.InsurerCarryingCost.Period.averageDebt`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L69), [`Canteen.ITA.InsurerCarryingCost.Period.averageRateBp`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L70), [`Canteen.ITA.InsurerCarryingCost.Period.carrying`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L72), [`Canteen.ITA.InsurerCarryingCost.Period.prescribed`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L76), [`Canteen.ITA.InsurerCarryingCost.Period.toPeriod`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L79), [`Canteen.ITA.InsurerCarryingCost.financed_nil`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L86), [`Canteen.ITA.InsurerCarryingCost.le_carrying`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L90), [`Canteen.ITA.InsurerCarryingCost.income_reduces`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L93), [`Canteen.ITA.InsurerCarryingCost.explain`](../../Canteen/ITA/S138/InsurerCarryingCost.lean#L99)
+
+### R526. Automobile allowances
+
+**Status:** proven · **Citation:** ITA 18(1)(r); 6(1)(b)(v), (vii.1), (x), (xi); ITR 7306 · **Uses:** R97
+
+An employee's motor vehicle allowance is tax-free only if reasonable, measured solely by kilometres driven for the employment, and not paired with a reimbursement of the same costs; a payer deducts tax-free allowances to an individual only up to 72 cents for each of the first 5,000 income-earning kilometres and 66 cents after (4 cents more in the territories), and allowances taxed to the individual in full. Proven: the deduction and the denial add up to the allowances, flat allowances are taxed and fully deductible, and taxed allowances are never limited.
+
+**Lean:** [`Canteen.ITA.AutomobileAllowances.prescribed`](../../Canteen/ITA/S18/AutomobileAllowances.lean#L34), [`Canteen.ITA.AutomobileAllowances.Allowance`](../../Canteen/ITA/S18/AutomobileAllowances.lean#L39), [`Canteen.ITA.AutomobileAllowances.Allowance.reasonable`](../../Canteen/ITA/S18/AutomobileAllowances.lean#L54), [`Canteen.ITA.AutomobileAllowances.Allowance.included`](../../Canteen/ITA/S18/AutomobileAllowances.lean#L57), [`Canteen.ITA.AutomobileAllowances.Individual`](../../Canteen/ITA/S18/AutomobileAllowances.lean#L62), [`Canteen.ITA.AutomobileAllowances.Individual.includedTotal`](../../Canteen/ITA/S18/AutomobileAllowances.lean#L69), [`Canteen.ITA.AutomobileAllowances.Individual.excludedTotal`](../../Canteen/ITA/S18/AutomobileAllowances.lean#L70), [`Canteen.ITA.AutomobileAllowances.Individual.limit`](../../Canteen/ITA/S18/AutomobileAllowances.lean#L73), [`Canteen.ITA.AutomobileAllowances.Individual.deductible`](../../Canteen/ITA/S18/AutomobileAllowances.lean#L75), [`Canteen.ITA.AutomobileAllowances.Individual.denied`](../../Canteen/ITA/S18/AutomobileAllowances.lean#L78), [`Canteen.ITA.AutomobileAllowances.deductible_add_denied`](../../Canteen/ITA/S18/AutomobileAllowances.lean#L83), [`Canteen.ITA.AutomobileAllowances.flat_included`](../../Canteen/ITA/S18/AutomobileAllowances.lean#L90), [`Canteen.ITA.AutomobileAllowances.included_full`](../../Canteen/ITA/S18/AutomobileAllowances.lean#L94), [`Canteen.ITA.AutomobileAllowances.rates`](../../Canteen/ITA/S18/AutomobileAllowances.lean#L99), [`Canteen.ITA.AutomobileAllowances.explain`](../../Canteen/ITA/S18/AutomobileAllowances.lean#L102)
+
+### R527. The reserve for vessels' quadrennial surveys
+
+**Status:** proven · **Citation:** ITA 20(1)(o), 12(1)(h); ITR 3600 · **Uses:** R78
+
+A vessel owner reserves 1/4, 1/2 and 3/4 of its estimate of a quadrennial or special survey's expenses in the three years before the year it is scheduled for, and, if at the end of that year the vessel cannot yet sail, the estimate less the expenses incurred; each reserve is included in the next year's income. Proven: annual surveys have none, nothing is reserved once the vessel can sail, and the reserve never exceeds the estimate.
+
+**Lean:** [`Canteen.ITA.SurveyReserve.Kind`](../../Canteen/ITA/S20/SurveyReserve.lean#L30), [`Canteen.ITA.SurveyReserve.Kind.qualifies`](../../Canteen/ITA/S20/SurveyReserve.lean#L38), [`Canteen.ITA.SurveyReserve.Survey`](../../Canteen/ITA/S20/SurveyReserve.lean#L42), [`Canteen.ITA.SurveyReserve.Survey.reserve`](../../Canteen/ITA/S20/SurveyReserve.lean#L53), [`Canteen.ITA.SurveyReserve.deduction`](../../Canteen/ITA/S20/SurveyReserve.lean#L62), [`Canteen.ITA.SurveyReserve.inclusion`](../../Canteen/ITA/S20/SurveyReserve.lean#L65), [`Canteen.ITA.SurveyReserve.net`](../../Canteen/ITA/S20/SurveyReserve.lean#L68), [`Canteen.ITA.SurveyReserve.annual_none`](../../Canteen/ITA/S20/SurveyReserve.lean#L73), [`Canteen.ITA.SurveyReserve.completed_nil`](../../Canteen/ITA/S20/SurveyReserve.lean#L77), [`Canteen.ITA.SurveyReserve.reserve_le`](../../Canteen/ITA/S20/SurveyReserve.lean#L82), [`Canteen.ITA.SurveyReserve.explain`](../../Canteen/ITA/S20/SurveyReserve.lean#L97)
+
+### R528. Insurance swaps and specified Canadian risks
+
+**Status:** proven · **Citation:** ITA 95(2)(a.21) to (a.24) · **Uses:** R226
+
+A foreign affiliate's foreign insurance risks are deemed specified Canadian risks when the affiliate or a non-arm's length party enters into arrangements tying the pool's results to another insurer's policies that are 10% or more Canadian; risks insured in a series meant to avoid the rules are deemed specified too; and the activities under those arrangements are a separate non-active business. The (a.2) inclusion then follows on the risks so classified. Proven: tracking under 10% Canadian deems nothing, Canadian risks are always specified, and without a swap or avoidance only ordinary Canadian risks count.
+
+**Lean:** [`Canteen.ITA.InsuranceSwaps.Subject`](../../Canteen/ITA/S95/InsuranceSwaps.lean#L35), [`Canteen.ITA.InsuranceSwaps.InsuredRisk`](../../Canteen/ITA/S95/InsuranceSwaps.lean#L42), [`Canteen.ITA.InsuranceSwaps.Subject.specified`](../../Canteen/ITA/S95/InsuranceSwaps.lean#L54), [`Canteen.ITA.InsuranceSwaps.Swap`](../../Canteen/ITA/S95/InsuranceSwaps.lean#L59), [`Canteen.ITA.InsuranceSwaps.Swap.deems`](../../Canteen/ITA/S95/InsuranceSwaps.lean#L73), [`Canteen.ITA.InsuranceSwaps.Affiliate`](../../Canteen/ITA/S95/InsuranceSwaps.lean#L79), [`Canteen.ITA.InsuranceSwaps.Affiliate.swapDeems`](../../Canteen/ITA/S95/InsuranceSwaps.lean#L88), [`Canteen.ITA.InsuranceSwaps.Affiliate.specified`](../../Canteen/ITA/S95/InsuranceSwaps.lean#L93), [`Canteen.ITA.InsuranceSwaps.Affiliate.specifiedIncome`](../../Canteen/ITA/S95/InsuranceSwaps.lean#L97), [`Canteen.ITA.InsuranceSwaps.Affiliate.premiums`](../../Canteen/ITA/S95/InsuranceSwaps.lean#L99), [`Canteen.ITA.InsuranceSwaps.Affiliate.armsLengthForeignPremiums`](../../Canteen/ITA/S95/InsuranceSwaps.lean#L101), [`Canteen.ITA.InsuranceSwaps.Affiliate.separateBusinessIncome`](../../Canteen/ITA/S95/InsuranceSwaps.lean#L105), [`Canteen.ITA.InsuranceSwaps.Affiliate.included`](../../Canteen/ITA/S95/InsuranceSwaps.lean#L112), [`Canteen.ITA.InsuranceSwaps.under_ten`](../../Canteen/ITA/S95/InsuranceSwaps.lean#L120), [`Canteen.ITA.InsuranceSwaps.canadian_specified`](../../Canteen/ITA/S95/InsuranceSwaps.lean#L125), [`Canteen.ITA.InsuranceSwaps.plain_risks`](../../Canteen/ITA/S95/InsuranceSwaps.lean#L129), [`Canteen.ITA.InsuranceSwaps.explain`](../../Canteen/ITA/S95/InsuranceSwaps.lean#L134)
+
+### R529. Foreign oil and gas production taxes
+
+**Status:** proven · **Citation:** ITA 12(1)(o.1); 126(5); 126(7) "foreign oil and gas business", "production tax amount", "taxing country" · **Uses:** R174
+
+A resident carrying on an oil and gas extraction business in a country with a general income tax includes in income the government's take under a production sharing arrangement (computed on production over a cost allowance, not an income tax and not called a royalty), and is deemed to have paid foreign income tax of the lesser of that amount and 25% (26.5% for 2011 days) of its income from the business less the income tax it paid there. Proven: the deemed tax never exceeds the production tax amount, nothing is deemed once taxes reach the notional rate, and royalties never count.
+
+**Lean:** [`Canteen.ITA.ForeignOilGas.Levy`](../../Canteen/ITA/S126/ForeignOilGas.lean#L35), [`Canteen.ITA.ForeignOilGas.Levy.production`](../../Canteen/ITA/S126/ForeignOilGas.lean#L49), [`Canteen.ITA.ForeignOilGas.Business`](../../Canteen/ITA/S126/ForeignOilGas.lean#L52), [`Canteen.ITA.ForeignOilGas.Business.foreignOilGas`](../../Canteen/ITA/S126/ForeignOilGas.lean#L68), [`Canteen.ITA.ForeignOilGas.Business.productionTaxAmount`](../../Canteen/ITA/S126/ForeignOilGas.lean#L71), [`Canteen.ITA.ForeignOilGas.Business.inclusion`](../../Canteen/ITA/S126/ForeignOilGas.lean#L75), [`Canteen.ITA.ForeignOilGas.Business.income`](../../Canteen/ITA/S126/ForeignOilGas.lean#L78), [`Canteen.ITA.ForeignOilGas.Business.notionalTax`](../../Canteen/ITA/S126/ForeignOilGas.lean#L80), [`Canteen.ITA.ForeignOilGas.Business.deemedTax`](../../Canteen/ITA/S126/ForeignOilGas.lean#L85), [`Canteen.ITA.ForeignOilGas.Business.businessIncomeTax`](../../Canteen/ITA/S126/ForeignOilGas.lean#L89), [`Canteen.ITA.ForeignOilGas.Business.withDeemed`](../../Canteen/ITA/S126/ForeignOilGas.lean#L92), [`Canteen.ITA.ForeignOilGas.deemed_le`](../../Canteen/ITA/S126/ForeignOilGas.lean#L98), [`Canteen.ITA.ForeignOilGas.taxed_enough`](../../Canteen/ITA/S126/ForeignOilGas.lean#L105), [`Canteen.ITA.ForeignOilGas.royalty_out`](../../Canteen/ITA/S126/ForeignOilGas.lean#L109), [`Canteen.ITA.ForeignOilGas.explain`](../../Canteen/ITA/S126/ForeignOilGas.lean#L113)
+
+### R530. Spreading a financial institution's residual gain or loss
+
+**Status:** proven · **Citation:** ITR 9200(1), (2), 9201, 9202(1) to (5), 9203(1), (3), (4), 9204(1) to (4), (5.1) · **Uses:** R241, R378
+
+A financial institution spreads the residual portion of its gain or loss on a specified debt obligation from the disposition to the amortization date (the financial statements' period, the next rate reset of a floating-rate note, or the final payment), at most 20 years, or to the weighted average date of a block of 50 or more; recognizes it at once if the obligation is prescribed (amortizing within two years unless it elected out under GAAP, de minimis by election, or extinguished or settleable at any time); and on a winding-up, partnership continuation or insurance transfer the predecessor's year is taken to end at the transfer. Proven: the allocations add up to the residual portion, the split between predecessor and successor loses nothing, and a debtor's settlement right always makes the obligation prescribed.
+
+**Lean:** [`Canteen.ITA.ResidualAmortization.Obligation`](../../Canteen/ITA/S142/ResidualAmortization.lean#L62), [`Canteen.ITA.ResidualAmortization.later`](../../Canteen/ITA/S142/ResidualAmortization.lean#L81), [`Canteen.ITA.ResidualAmortization.earlier`](../../Canteen/ITA/S142/ResidualAmortization.lean#L84), [`Canteen.ITA.ResidualAmortization.Obligation.floating`](../../Canteen/ITA/S142/ResidualAmortization.lean#L87), [`Canteen.ITA.ResidualAmortization.Obligation.amortizationDate`](../../Canteen/ITA/S142/ResidualAmortization.lean#L90), [`Canteen.ITA.ResidualAmortization.Legacy`](../../Canteen/ITA/S142/ResidualAmortization.lean#L104), [`Canteen.ITA.ResidualAmortization.Legacy.transition`](../../Canteen/ITA/S142/ResidualAmortization.lean#L119), [`Canteen.ITA.ResidualAmortization.Election`](../../Canteen/ITA/S142/ResidualAmortization.lean#L129), [`Canteen.ITA.ResidualAmortization.Election.onTime`](../../Canteen/ITA/S142/ResidualAmortization.lean#L142), [`Canteen.ITA.ResidualAmortization.Election.applies`](../../Canteen/ITA/S142/ResidualAmortization.lean#L145), [`Canteen.ITA.ResidualAmortization.Year`](../../Canteen/ITA/S142/ResidualAmortization.lean#L152), [`Canteen.ITA.ResidualAmortization.Disposition`](../../Canteen/ITA/S142/ResidualAmortization.lean#L165), [`Canteen.ITA.ResidualAmortization.Disposition.shortTerm`](../../Canteen/ITA/S142/ResidualAmortization.lean#L181), [`Canteen.ITA.ResidualAmortization.Year.optedOut`](../../Canteen/ITA/S142/ResidualAmortization.lean#L185), [`Canteen.ITA.ResidualAmortization.Year.threshold`](../../Canteen/ITA/S142/ResidualAmortization.lean#L192), [`Canteen.ITA.ResidualAmortization.Disposition.deMinimis`](../../Canteen/ITA/S142/ResidualAmortization.lean#L198), [`Canteen.ITA.ResidualAmortization.Disposition.settleable`](../../Canteen/ITA/S142/ResidualAmortization.lean#L206), [`Canteen.ITA.ResidualAmortization.Disposition.prescribed`](../../Canteen/ITA/S142/ResidualAmortization.lean#L210), [`Canteen.ITA.ResidualAmortization.Method`](../../Canteen/ITA/S142/ResidualAmortization.lean#L217), [`Canteen.ITA.ResidualAmortization.Method.allowed`](../../Canteen/ITA/S142/ResidualAmortization.lean#L227), [`Canteen.ITA.ResidualAmortization.Obligation.periodEnd`](../../Canteen/ITA/S142/ResidualAmortization.lean#L232), [`Canteen.ITA.ResidualAmortization.Obligation.periodDays`](../../Canteen/ITA/S142/ResidualAmortization.lean#L235), [`Canteen.ITA.ResidualAmortization.Batch`](../../Canteen/ITA/S142/ResidualAmortization.lean#L238), [`Canteen.ITA.ResidualAmortization.Group`](../../Canteen/ITA/S142/ResidualAmortization.lean#L246), [`Canteen.ITA.ResidualAmortization.Group.count`](../../Canteen/ITA/S142/ResidualAmortization.lean#L257), [`Canteen.ITA.ResidualAmortization.Group.qualifies`](../../Canteen/ITA/S142/ResidualAmortization.lean#L260), [`Canteen.ITA.ResidualAmortization.Group.weightedDays`](../../Canteen/ITA/S142/ResidualAmortization.lean#L263), [`Canteen.ITA.ResidualAmortization.periodDays`](../../Canteen/ITA/S142/ResidualAmortization.lean#L272), [`Canteen.ITA.ResidualAmortization.daysIn`](../../Canteen/ITA/S142/ResidualAmortization.lean#L278), [`Canteen.ITA.ResidualAmortization.spread`](../../Canteen/ITA/S142/ResidualAmortization.lean#L286), [`Canteen.ITA.ResidualAmortization.schedule`](../../Canteen/ITA/S142/ResidualAmortization.lean#L290), [`Canteen.ITA.ResidualAmortization.Succession`](../../Canteen/ITA/S142/ResidualAmortization.lean#L298), [`Canteen.ITA.ResidualAmortization.successionYearEnds`](../../Canteen/ITA/S142/ResidualAmortization.lean#L309), [`Canteen.ITA.ResidualAmortization.split`](../../Canteen/ITA/S142/ResidualAmortization.lean#L316), [`Canteen.ITA.ResidualAmortization.Cessation`](../../Canteen/ITA/S142/ResidualAmortization.lean#L322), [`Canteen.ITA.ResidualAmortization.Cessation.accelerates`](../../Canteen/ITA/S142/ResidualAmortization.lean#L333), [`Canteen.ITA.ResidualAmortization.explain`](../../Canteen/ITA/S142/ResidualAmortization.lean#L340), [`Canteen.ITA.ResidualAmortization.book_governs`](../../Canteen/ITA/S142/ResidualAmortization.lean#L350), [`Canteen.ITA.ResidualAmortization.settleable_prescribed`](../../Canteen/ITA/S142/ResidualAmortization.lean#L354), [`Canteen.ITA.ResidualAmortization.par_no_transition`](../../Canteen/ITA/S142/ResidualAmortization.lean#L358), [`Canteen.ITA.ResidualAmortization.spread_sum`](../../Canteen/ITA/S142/ResidualAmortization.lean#L362), [`Canteen.ITA.ResidualAmortization.split_total`](../../Canteen/ITA/S142/ResidualAmortization.lean#L369), [`Canteen.ITA.ResidualAmortization.reorganization_spreads`](../../Canteen/ITA/S142/ResidualAmortization.lean#L375)
 
 ### R70. A corporation's year, to taxable income and tax
 

@@ -21,6 +21,8 @@ transportation tickets and the like), 20(1)(m.1) and 20(7) are in `WarrantyReser
 `InstalmentSales`.
 
 Insurance agents and brokers reserve for unearned commissions under 32 instead (`AgentsAndProspectors`).
+
+The reserve for vessels' quadrennial surveys (20(1)(o), 12(1)(h)) is `SurveyReserve`.
 -/
 
 namespace Canteen.ITA.AdvancePayments

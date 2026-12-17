@@ -26,6 +26,8 @@ reimbursements.
 The sales tax rate (for the B elements of 7307) and D are given. Acquisitions and leases before 2001 are not encoded;
 13(2), 13(7)(h), 20(4), 20(16.1)(a), 85(1)(e.4) and the proceeds of zero-emission and designated immediate expensing
 vehicles over the limit are in `VehicleDisposition`.
+
+What a payer deducts for allowances paid for the use of an automobile (18(1)(r)) is `AutomobileAllowances`.
 -/
 
 namespace Canteen.ITA.PassengerVehicles

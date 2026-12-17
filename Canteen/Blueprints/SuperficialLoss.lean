@@ -524,6 +524,11 @@ import Canteen.ITA.S130.SpecialCorporations
 import Canteen.ITA.S89.CorporationClasses
 import Canteen.ITA.S20.MiningTaxes
 import Canteen.ITA.S138.InsurerCarryingCost
+import Canteen.ITA.S18.AutomobileAllowances
+import Canteen.ITA.S20.SurveyReserve
+import Canteen.ITA.S95.InsuranceSwaps
+import Canteen.ITA.S126.ForeignOilGas
+import Canteen.ITA.S142.ResidualAmortization
 import Canteen.ITA.S104.EligibleGains
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
@@ -7950,6 +7955,96 @@ def blueprint : Blueprint where
             ``InsurerCarryingCost.le_carrying, ``InsurerCarryingCost.income_reduces,
             ``InsurerCarryingCost.explain],
           uses := ["R340", "R98"] },
+        { id := "R526", kind := .law, title := "Automobile allowances", citation := "ITA 18(1)(r); 6(1)(b)(v), (vii.1), (x), (xi); ITR 7306"
+          statement := "An employee's motor vehicle allowance is tax-free only if reasonable, measured solely by kilometres " ++
+            "driven for the employment, and not paired with a reimbursement of the same costs; a payer deducts " ++
+            "tax-free allowances to an individual only up to 72 cents for each of the first 5,000 income-earning " ++
+            "kilometres and 66 cents after (4 cents more in the territories), and allowances taxed to the individual " ++
+            "in full. Proven: the deduction and the denial add up to the allowances, flat allowances are taxed and " ++
+            "fully deductible, and taxed allowances are never limited."
+          lean := [``AutomobileAllowances.prescribed, ``AutomobileAllowances.Allowance,
+            ``AutomobileAllowances.Allowance.reasonable, ``AutomobileAllowances.Allowance.included,
+            ``AutomobileAllowances.Individual, ``AutomobileAllowances.Individual.includedTotal,
+            ``AutomobileAllowances.Individual.excludedTotal, ``AutomobileAllowances.Individual.limit,
+            ``AutomobileAllowances.Individual.deductible, ``AutomobileAllowances.Individual.denied,
+            ``AutomobileAllowances.deductible_add_denied, ``AutomobileAllowances.flat_included,
+            ``AutomobileAllowances.included_full, ``AutomobileAllowances.rates,
+            ``AutomobileAllowances.explain],
+          uses := ["R97"] },
+        { id := "R527", kind := .law, title := "The reserve for vessels' quadrennial surveys", citation := "ITA 20(1)(o), 12(1)(h); ITR 3600"
+          statement := "A vessel owner reserves 1/4, 1/2 and 3/4 of its estimate of a quadrennial or special survey's expenses " ++
+            "in the three years before the year it is scheduled for, and, if at the end of that year the vessel " ++
+            "cannot yet sail, the estimate less the expenses incurred; each reserve is included in the next year's " ++
+            "income. Proven: annual surveys have none, nothing is reserved once the vessel can sail, and the reserve " ++
+            "never exceeds the estimate."
+          lean := [``SurveyReserve.Kind, ``SurveyReserve.Kind.qualifies, ``SurveyReserve.Survey,
+            ``SurveyReserve.Survey.reserve, ``SurveyReserve.deduction, ``SurveyReserve.inclusion,
+            ``SurveyReserve.net, ``SurveyReserve.annual_none, ``SurveyReserve.completed_nil,
+            ``SurveyReserve.reserve_le, ``SurveyReserve.explain],
+          uses := ["R78"] },
+        { id := "R528", kind := .law, title := "Insurance swaps and specified Canadian risks", citation := "ITA 95(2)(a.21) to (a.24)"
+          statement := "A foreign affiliate's foreign insurance risks are deemed specified Canadian risks when the affiliate or " ++
+            "a non-arm's length party enters into arrangements tying the pool's results to another insurer's policies " ++
+            "that are 10% or more Canadian; risks insured in a series meant to avoid the rules are deemed specified " ++
+            "too; and the activities under those arrangements are a separate non-active business. The (a.2) inclusion " ++
+            "then follows on the risks so classified. Proven: tracking under 10% Canadian deems nothing, Canadian " ++
+            "risks are always specified, and without a swap or avoidance only ordinary Canadian risks count."
+          lean := [``InsuranceSwaps.Subject, ``InsuranceSwaps.InsuredRisk, ``InsuranceSwaps.Subject.specified,
+            ``InsuranceSwaps.Swap, ``InsuranceSwaps.Swap.deems, ``InsuranceSwaps.Affiliate,
+            ``InsuranceSwaps.Affiliate.swapDeems, ``InsuranceSwaps.Affiliate.specified,
+            ``InsuranceSwaps.Affiliate.specifiedIncome, ``InsuranceSwaps.Affiliate.premiums,
+            ``InsuranceSwaps.Affiliate.armsLengthForeignPremiums,
+            ``InsuranceSwaps.Affiliate.separateBusinessIncome, ``InsuranceSwaps.Affiliate.included,
+            ``InsuranceSwaps.under_ten, ``InsuranceSwaps.canadian_specified, ``InsuranceSwaps.plain_risks,
+            ``InsuranceSwaps.explain],
+          uses := ["R226"] },
+        { id := "R529", kind := .law, title := "Foreign oil and gas production taxes", citation := "ITA 12(1)(o.1); 126(5); 126(7) \"foreign oil and gas business\", \"production tax amount\", \"taxing country\""
+          statement := "A resident carrying on an oil and gas extraction business in a country with a general income tax " ++
+            "includes in income the government's take under a production sharing arrangement (computed on production " ++
+            "over a cost allowance, not an income tax and not called a royalty), and is deemed to have paid foreign " ++
+            "income tax of the lesser of that amount and 25% (26.5% for 2011 days) of its income from the business " ++
+            "less the income tax it paid there. Proven: the deemed tax never exceeds the production tax amount, " ++
+            "nothing is deemed once taxes reach the notional rate, and royalties never count."
+          lean := [``ForeignOilGas.Levy, ``ForeignOilGas.Levy.production, ``ForeignOilGas.Business,
+            ``ForeignOilGas.Business.foreignOilGas, ``ForeignOilGas.Business.productionTaxAmount,
+            ``ForeignOilGas.Business.inclusion, ``ForeignOilGas.Business.income,
+            ``ForeignOilGas.Business.notionalTax, ``ForeignOilGas.Business.deemedTax,
+            ``ForeignOilGas.Business.businessIncomeTax, ``ForeignOilGas.Business.withDeemed,
+            ``ForeignOilGas.deemed_le, ``ForeignOilGas.taxed_enough, ``ForeignOilGas.royalty_out,
+            ``ForeignOilGas.explain],
+          uses := ["R174"] },
+        { id := "R530", kind := .law, title := "Spreading a financial institution's residual gain or loss", citation := "ITR 9200(1), (2), 9201, 9202(1) to (5), 9203(1), (3), (4), 9204(1) to (4), (5.1)"
+          statement := "A financial institution spreads the residual portion of its gain or loss on a specified debt obligation " ++
+            "from the disposition to the amortization date (the financial statements' period, the next rate reset of " ++
+            "a floating-rate note, or the final payment), at most 20 years, or to the weighted average date of a " ++
+            "block of 50 or more; recognizes it at once if the obligation is prescribed (amortizing within two years " ++
+            "unless it elected out under GAAP, de minimis by election, or extinguished or settleable at any time); " ++
+            "and on a winding-up, partnership continuation or insurance transfer the predecessor's year is taken to " ++
+            "end at the transfer. Proven: the allocations add up to the residual portion, the split between " ++
+            "predecessor and successor loses nothing, and a debtor's settlement right always makes the obligation " ++
+            "prescribed."
+          lean := [``ResidualAmortization.Obligation, ``ResidualAmortization.later,
+            ``ResidualAmortization.earlier, ``ResidualAmortization.Obligation.floating,
+            ``ResidualAmortization.Obligation.amortizationDate, ``ResidualAmortization.Legacy,
+            ``ResidualAmortization.Legacy.transition, ``ResidualAmortization.Election,
+            ``ResidualAmortization.Election.onTime, ``ResidualAmortization.Election.applies,
+            ``ResidualAmortization.Year, ``ResidualAmortization.Disposition,
+            ``ResidualAmortization.Disposition.shortTerm, ``ResidualAmortization.Year.optedOut,
+            ``ResidualAmortization.Year.threshold, ``ResidualAmortization.Disposition.deMinimis,
+            ``ResidualAmortization.Disposition.settleable, ``ResidualAmortization.Disposition.prescribed,
+            ``ResidualAmortization.Method, ``ResidualAmortization.Method.allowed,
+            ``ResidualAmortization.Obligation.periodEnd, ``ResidualAmortization.Obligation.periodDays,
+            ``ResidualAmortization.Batch, ``ResidualAmortization.Group, ``ResidualAmortization.Group.count,
+            ``ResidualAmortization.Group.qualifies, ``ResidualAmortization.Group.weightedDays,
+            ``ResidualAmortization.periodDays, ``ResidualAmortization.daysIn, ``ResidualAmortization.spread,
+            ``ResidualAmortization.schedule, ``ResidualAmortization.Succession,
+            ``ResidualAmortization.successionYearEnds, ``ResidualAmortization.split,
+            ``ResidualAmortization.Cessation, ``ResidualAmortization.Cessation.accelerates,
+            ``ResidualAmortization.explain, ``ResidualAmortization.book_governs,
+            ``ResidualAmortization.settleable_prescribed, ``ResidualAmortization.par_no_transition,
+            ``ResidualAmortization.spread_sum, ``ResidualAmortization.split_total,
+            ``ResidualAmortization.reorganization_spreads],
+          uses := ["R241", "R378"] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

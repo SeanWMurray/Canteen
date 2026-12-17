@@ -592,6 +592,11 @@ Canteen/
     S89/CorporationClasses.lean   89(1), ITR 4800, 4803: Canadian, private and public corporations
     S20/MiningTaxes.lean          20(1)(v), ITR 3900: provincial mining taxes
     S138/InsurerCarryingCost.lean ITR 2410: life insurers' carrying cost on idle land and construction
+    S18/AutomobileAllowances.lean 18(1)(r), 6(1)(b), ITR 7306: automobile allowances
+    S20/SurveyReserve.lean        20(1)(o), 12(1)(h), ITR 3600: vessels' survey reserves
+    S95/InsuranceSwaps.lean       95(2)(a.21) to (a.24): insurance swaps and specified Canadian risks
+    S126/ForeignOilGas.lean       12(1)(o.1), 126(5): foreign oil and gas production taxes
+    S142/ResidualAmortization.leanITR 9200 to 9204: spreading a financial institution's residual gain or loss
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

@@ -26,6 +26,8 @@ institution.
 
 Amounts are signed (losses negative). The allocations are cumulative proportions less the proportion to the year
 before, so they add up to the residual exactly. Integer division rounds toward zero.
+
+The amortization date, prescribed obligations and the rest of Part XCII are `ResidualAmortization`.
 -/
 
 namespace Canteen.ITA.FinancialInstitutionDebt

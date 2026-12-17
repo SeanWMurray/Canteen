@@ -624,6 +624,11 @@ R522: proven
 R523: proven
 R524: proven
 R525: proven
+R526: proven
+R527: proven
+R528: proven
+R529: proven
+R530: proven
 R70: proven
 R87: proven
 R94: proven

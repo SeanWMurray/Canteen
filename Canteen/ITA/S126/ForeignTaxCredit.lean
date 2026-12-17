@@ -24,6 +24,8 @@ for the year otherwise payable"** three variants: (a) for (1)(b), (b) for (2)(c)
 
 One country at a time; the taxes, incomes and the three tax amounts are given; whether an amount is business-income or
 non-business-income tax, and the 20(11), (12) deductions, are the caller's. Proportions are rounded down to the cent.
+
+The income or profits tax 126(5) deems paid on a foreign oil and gas business is `ForeignOilGas`.
 -/
 
 namespace Canteen.ITA.ForeignTaxCredit

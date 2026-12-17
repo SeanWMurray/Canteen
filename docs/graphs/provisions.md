@@ -540,8 +540,13 @@ flowchart BT
   v531["Canadian, private and public corporations"]:::prov
   v532["Provincial mining taxes"]:::prov
   v533["A life insurer's carrying cost"]:::prov
-  v534["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v535["50(2) bad personal-use debts"]:::prov
+  v534["Automobile allowances"]:::prov
+  v535["Survey reserves"]:::prov
+  v536["Insurance swaps"]:::prov
+  v537["Foreign oil and gas production taxes"]:::prov
+  v538["Spreading a financial institution's residual gain or loss"]:::prov
+  v539["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v540["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -729,13 +734,17 @@ flowchart BT
   v218 --> v524
   v385 --> v532
   v347 --> v533
-  v19 --> v534
-  v20 --> v534
-  v32 --> v534
-  v80 --> v534
-  v71 --> v534
-  v81 --> v534
-  v73 --> v534
-  v35 --> v534
+  v233 --> v536
+  v181 --> v537
+  v385 --> v538
+  v248 --> v538
+  v19 --> v539
+  v20 --> v539
+  v32 --> v539
+  v80 --> v539
+  v71 --> v539
+  v81 --> v539
+  v73 --> v539
+  v35 --> v539
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

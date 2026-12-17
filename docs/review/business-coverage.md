@@ -6,7 +6,7 @@ files and module headers, with ranges expanded, and compared them against the Ac
 read. A second pass read every module header's list of what it leaves out, because a subsection can be cited while some
 of its paragraphs are not encoded. A third pass looked for sections with no subsections that no module header sets out,
 since a passing mention ("section 68 does not apply") had hidden them from the first. The gaps the three passes found
-are encoded in R449 to R482, a fourth and a fifth pass (below) added R483 to R525, and the stale "not encoded" notes
+are encoded in R449 to R482, a fourth and a fifth pass (below) added R483 to R530, and the stale "not encoded" notes
 were corrected. What follows is what the passes left out, and why.
 
 ## Obsolete or transitional
@@ -267,8 +267,18 @@ of a long list (12(1), 18(1), 20(1), 53(1), 53(2)) counts only if it is saved or
   including late payments for statute-barred years and interest (`MiningTaxes`, R524).
 - Regulation 2410: the carrying cost a life insurer includes under 138(4.4) for idle land and buildings under
   construction, which `MultinationalInsurers` had taken as an input (`InsurerCarryingCost`, R525).
+- 18(1)(r) with Regulation 7306 and the 6(1)(b) motor vehicle allowance rules: the limit on a payer's deduction for
+  tax-free automobile allowances (`AutomobileAllowances`, R526).
+- 20(1)(o) and 12(1)(h) with Regulation 3600: the reserve for vessels' quadrennial surveys (`SurveyReserve`, R527).
+- 95(2)(a.21) to (a.24): insurance swaps and the anti-avoidance rules deeming specified Canadian risks
+  (`InsuranceSwaps`, R528).
+- 12(1)(o.1) and 126(5) with the 126(7) definitions: foreign oil and gas production taxes, included in income and
+  deemed foreign income tax (`ForeignOilGas`, R529).
+- Regulations 9200 to 9204: the amortization date, the transition amount, the obligations whose gain or loss is
+  recognized at once, the weighted average amortization date and the reorganization rules for spreading a financial
+  institution's residual portion under 142.4(4) (`ResidualAmortization`, R530).
 
 The rest of what it listed is employee and personal plans (12(1)(n) to (n.3), 18(1)(h) to (k), (o.1) to (o.3), 20(1)(r),
 (s), (w) to (y), (oo), (pp), (rr), 56(1)), cross-references to modules that encode the rule under its own section
-(12(1)(k), (l), (z.3) to (z.6), 18(1)(f), (w), (y), 20(1)(u), (yy), 53), the transitional rules in the table above, and
-20(1)(o), (v) and 12(1)(h), (o.1), whose amounts the regulations or 126(7) prescribe.
+(12(1)(k), (l), (z.3) to (z.6), 18(1)(f), (w), (y), 20(1)(u), (yy), 53), and the transitional rules in the table
+above.

@@ -554,6 +554,11 @@ import Canteen.ITA.S130.SpecialCorporations
 import Canteen.ITA.S89.CorporationClasses
 import Canteen.ITA.S20.MiningTaxes
 import Canteen.ITA.S138.InsurerCarryingCost
+import Canteen.ITA.S18.AutomobileAllowances
+import Canteen.ITA.S20.SurveyReserve
+import Canteen.ITA.S95.InsuranceSwaps
+import Canteen.ITA.S126.ForeignOilGas
+import Canteen.ITA.S142.ResidualAmortization
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1154,4 +1159,9 @@ import Canteen.Tests.SpecialCorporations
 import Canteen.Tests.CorporationClasses
 import Canteen.Tests.MiningTaxes
 import Canteen.Tests.InsurerCarryingCost
+import Canteen.Tests.AutomobileAllowances
+import Canteen.Tests.SurveyReserve
+import Canteen.Tests.InsuranceSwaps
+import Canteen.Tests.ForeignOilGas
+import Canteen.Tests.ResidualAmortization
 import Canteen.Tests.EligibleGains

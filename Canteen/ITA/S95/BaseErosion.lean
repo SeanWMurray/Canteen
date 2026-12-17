@@ -26,6 +26,9 @@ partnership of them.
 
 Each item's facts are given; the reasonable-relevance tests are often judgment calls. Shares are in basis points;
 amounts are rounded down to the cent.
+
+Which risks are specified Canadian risks for (a.2), with the swap and avoidance rules of (a.21) to
+(a.24), is `InsuranceSwaps`.
 -/
 
 namespace Canteen.ITA.BaseErosion
