@@ -601,6 +601,8 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S20/AccessibilityOutlays.lean`: 20(1)(qq), (rr), 12(1)(z.6); Regulations 8800, 8801
 - `S12/PrescribedInducements.lean`: Regulation 7300
 - `S13/ExpensingGroups.lean`: Regulations 1104(3.4) to (3.6)
+- `S146_2/TaxFreeSavings.lean`: TFSA room, excess and tax (146.2, 207.01 to 207.03)
+- `S146_1/EducationSavings.lean`: RESP payments, Part X.5 tax and excess contributions (146.1, 204.9 to 204.94)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

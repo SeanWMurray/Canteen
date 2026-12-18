@@ -702,6 +702,8 @@ R601: proven
 R602: proven
 R603: proven
 R604: proven
+R605: proven
+R606: proven
 R70: proven
 R87: proven
 R94: proven

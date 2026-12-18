@@ -603,6 +603,8 @@ import Canteen.ITA.S27.CrownCorporations
 import Canteen.ITA.S20.AccessibilityOutlays
 import Canteen.ITA.S12.PrescribedInducements
 import Canteen.ITA.S13.ExpensingGroups
+import Canteen.ITA.S146_2.TaxFreeSavings
+import Canteen.ITA.S146_1.EducationSavings
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -9545,6 +9547,48 @@ def blueprint : Blueprint where
             ``ExpensingGroups.later_le_first, ``ExpensingGroups.no_agreement_nil,
             ``ExpensingGroups.half_member, ``ExpensingGroups.explain_sound],
           uses := ["R209"] },
+        { id := "R605", kind := .law, title := "The TFSA: contribution room, the excess TFSA amount and its tax", citation := "ITA 146.2(6), (9); 207.01(1); 207.02; 207.03"
+          statement := "Unused TFSA contribution room at the end of a year is last year's room, plus last year's distributions, " ++
+            "plus the dollar limit if the individual was 18 or older and resident, less the year's contributions " ++
+            "(qualifying transfers, exempt contributions and specified distributions left out). The excess TFSA " ++
+            "amount at any time is the year's contributions less last year's room, last year's distributions, the " ++
+            "dollar limit if resident and the qualifying portions of this year's withdrawals; 207.02 taxes 1% of the " ++
+            "highest excess in each month, and 207.03 1% a month of a non-resident's contribution. A TFSA trust is " ++
+            "taxed only on business and non-qualified investment income, and after the holder's death only growth " ++
+            "over the value at death is income. Proven: no room before 2009; a year's withdrawals come back as room " ++
+            "the next year; a non-resident gets no new room; contributions within the allowance give no excess; a " ++
+            "withdrawal at least as large as the excess clears it and none increases it; a trust with only other " ++
+            "income has nothing taxable; and a payment within the value at death is not income."
+          lean := [``TaxFreeSavings.dollarLimit, ``TaxFreeSavings.roomAtEnd, ``TaxFreeSavings.excess,
+            ``TaxFreeSavings.apply, ``TaxFreeSavings.monthlyExcess, ``TaxFreeSavings.tax,
+            ``TaxFreeSavings.nonResidentTax, ``TaxFreeSavings.TrustYear.taxable, ``TaxFreeSavings.afterDeath,
+            ``TaxFreeSavings.explain, ``TaxFreeSavings.round_halfway, ``TaxFreeSavings.no_room_before,
+            ``TaxFreeSavings.distributions_restored, ``TaxFreeSavings.nonresident_no_new_room,
+            ``TaxFreeSavings.within_allowance, ``TaxFreeSavings.distribution_clears,
+            ``TaxFreeSavings.distribution_reduces, ``TaxFreeSavings.trust_exempt,
+            ``TaxFreeSavings.within_value_at_death, ``TaxFreeSavings.explain_sound],
+          uses := [] },
+        { id := "R606", kind := .law, title := "The RESP: payments out, accumulated income payments and excess contributions", citation := "ITA 146.1(5) to (7.2); 204.9(1); 204.91(1); 204.94(2)"
+          statement := "Educational assistance payments and accumulated income payments are income, less excluded amounts; " ++
+            "refunds of contributions are not. Accumulated income payments also bear Part X.5 tax of 20% (12% where " ++
+            "Quebec taxes them too) after an offset for RRSP deductions limited to $50,000 over a lifetime. A " ++
+            "beneficiary's contributions from all subscribers above the lifetime limit ($50,000 after 2006) are an " ++
+            "excess amount, shared among subscribers in proportion to their contributions, and each subscriber pays " ++
+            "1% a month on the unwithdrawn excess. An RESP trust is taxed only on non-qualified investments. Proven: " ++
+            "a refund of contributions is not income; educational assistance payments carry no Part X.5 tax; a " ++
+            "payment rolled into an RDSP is neither; the offset is bounded by the RRSP deduction and what is left of " ++
+            "$50,000; contributions within the limit give no excess; a share never exceeds the excess; withdrawing " ++
+            "the excess stops the tax."
+          lean := [``EducationSavings.Payment, ``EducationSavings.Recipient, ``EducationSavings.inclusion,
+            ``EducationSavings.includedAips, ``EducationSavings.offset, ``EducationSavings.rate,
+            ``EducationSavings.partX5, ``EducationSavings.lifetimeLimit, ``EducationSavings.excessAmount,
+            ``EducationSavings.share, ``EducationSavings.monthTax, ``EducationSavings.TrustYear.taxable,
+            ``EducationSavings.explain, ``EducationSavings.refund_not_income,
+            ``EducationSavings.eap_no_partX5, ``EducationSavings.rdsp_transfer, ``EducationSavings.offset_le,
+            ``EducationSavings.offset_le_rrsp, ``EducationSavings.limit_after_2006,
+            ``EducationSavings.within_limit, ``EducationSavings.share_le, ``EducationSavings.withdrawn_no_tax,
+            ``EducationSavings.trust_exempt, ``EducationSavings.explain_sound],
+          uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 644 statements:** 625 proven, 16 encoded, 3 not formalized.
+**Status of the 646 statements:** 627 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -644,16 +644,18 @@ graph TD
   n631["R602 · Accessibility renovations and devices, and refunded duties: 20(1)(qq), (rr), 12(1)(z.6) and Regulations 8800, 8801"]:::proven
   n632["R603 · Amounts prescribed out of 12(1)(x): Regulation 7300"]:::proven
   n633["R604 · Immediate expensing for associated groups: Regulations 1104(3.4) to (3.6)"]:::proven
-  n634["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n635["R87 · The student loan interest credit"]:::proven
-  n636["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n637["R35 · An individual's year, to taxable income and tax"]:::proven
-  n638["R48 · The minimum tax"]:::proven
-  n639["R11 · The principal residence exemption"]:::proven
-  n640["R2 · Cost of the substituted property"]:::proven
-  n641["N1 · Inputs decided by other provisions"]:::notFormalized
-  n642["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n643["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n634["R605 · The TFSA: contribution room, the excess TFSA amount and its tax"]:::proven
+  n635["R606 · The RESP: payments out, accumulated income payments and excess contributions"]:::proven
+  n636["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n637["R87 · The student loan interest credit"]:::proven
+  n638["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n639["R35 · An individual's year, to taxable income and tax"]:::proven
+  n640["R48 · The minimum tax"]:::proven
+  n641["R11 · The principal residence exemption"]:::proven
+  n642["R2 · Cost of the substituted property"]:::proven
+  n643["N1 · Inputs decided by other provisions"]:::notFormalized
+  n644["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n645["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1789,59 +1791,59 @@ graph TD
   n525 --> n631
   n180 --> n632
   n238 --> n633
-  n44 --> n634
-  n45 --> n634
-  n57 --> n634
-  n60 --> n634
-  n77 --> n634
-  n78 --> n634
-  n80 --> n634
-  n101 --> n634
-  n102 --> n634
-  n103 --> n634
-  n44 --> n637
-  n45 --> n637
-  n53 --> n637
-  n55 --> n637
-  n56 --> n637
-  n58 --> n637
-  n73 --> n637
-  n74 --> n637
-  n75 --> n637
-  n76 --> n637
-  n81 --> n637
-  n82 --> n637
-  n83 --> n637
-  n84 --> n637
-  n85 --> n637
-  n87 --> n637
-  n88 --> n637
-  n89 --> n637
-  n90 --> n637
-  n91 --> n637
-  n92 --> n637
-  n93 --> n637
-  n94 --> n637
-  n97 --> n637
-  n100 --> n637
-  n635 --> n637
-  n636 --> n637
-  n637 --> n638
+  n44 --> n636
+  n45 --> n636
+  n57 --> n636
+  n60 --> n636
+  n77 --> n636
+  n78 --> n636
+  n80 --> n636
+  n101 --> n636
+  n102 --> n636
+  n103 --> n636
   n44 --> n639
-  n50 --> n639
-  n11 --> n640
-  n1 --> n641
-  n5 --> n641
-  n6 --> n641
-  n8 --> n641
-  n37 --> n641
-  n640 --> n641
-  n38 --> n641
-  n30 --> n642
-  n32 --> n643
-  n34 --> n643
-  n39 --> n643
-  n42 --> n643
+  n45 --> n639
+  n53 --> n639
+  n55 --> n639
+  n56 --> n639
+  n58 --> n639
+  n73 --> n639
+  n74 --> n639
+  n75 --> n639
+  n76 --> n639
+  n81 --> n639
+  n82 --> n639
+  n83 --> n639
+  n84 --> n639
+  n85 --> n639
+  n87 --> n639
+  n88 --> n639
+  n89 --> n639
+  n90 --> n639
+  n91 --> n639
+  n92 --> n639
+  n93 --> n639
+  n94 --> n639
+  n97 --> n639
+  n100 --> n639
+  n637 --> n639
+  n638 --> n639
+  n639 --> n640
+  n44 --> n641
+  n50 --> n641
+  n11 --> n642
+  n1 --> n643
+  n5 --> n643
+  n6 --> n643
+  n8 --> n643
+  n37 --> n643
+  n642 --> n643
+  n38 --> n643
+  n30 --> n644
+  n32 --> n645
+  n34 --> n645
+  n39 --> n645
+  n42 --> n645
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2492,16 +2494,18 @@ graph TD
   n631["R602"]:::proven
   n632["R603"]:::proven
   n633["R604"]:::proven
-  n634["R70"]:::proven
-  n635["R87"]:::proven
-  n636["R94"]:::proven
-  n637["R35"]:::proven
-  n638["R48"]:::proven
-  n639["R11"]:::proven
-  n640["R2"]:::proven
-  n641["N1"]:::notFormalized
-  n642["N2"]:::notFormalized
-  n643["N4"]:::notFormalized
+  n634["R605"]:::proven
+  n635["R606"]:::proven
+  n636["R70"]:::proven
+  n637["R87"]:::proven
+  n638["R94"]:::proven
+  n639["R35"]:::proven
+  n640["R48"]:::proven
+  n641["R11"]:::proven
+  n642["R2"]:::proven
+  n643["N1"]:::notFormalized
+  n644["N2"]:::notFormalized
+  n645["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3725,68 +3729,68 @@ graph TD
   n525 --> n631
   n180 --> n632
   n238 --> n633
-  n44 --> n634
-  n57 --> n634
-  n45 --> n634
-  n101 --> n634
-  n102 --> n634
-  n103 --> n634
-  n78 --> n634
-  n77 --> n634
-  n80 --> n634
-  n60 -.-> n634
-  n93 --> n637
-  n55 --> n637
-  n94 --> n637
-  n81 --> n637
-  n91 --> n637
-  n84 --> n637
-  n58 --> n637
-  n87 --> n637
-  n97 --> n637
-  n636 --> n637
-  n44 --> n637
-  n73 --> n637
-  n56 --> n637
-  n100 --> n637
-  n92 --> n637
-  n85 --> n637
-  n53 --> n637
-  n45 --> n637
-  n89 --> n637
-  n90 --> n637
-  n635 --> n637
-  n82 --> n637
-  n74 --> n637
-  n83 --> n637
-  n76 --> n637
-  n75 --> n637
-  n88 -.-> n637
-  n55 --> n638
-  n637 --> n638
-  n81 --> n638
-  n91 --> n638
-  n84 --> n638
-  n58 --> n638
-  n87 --> n638
-  n73 --> n638
-  n45 --> n638
-  n100 --> n638
-  n44 -.-> n639
-  n50 -.-> n639
-  n11 -.-> n640
-  n1 -.-> n641
-  n5 -.-> n641
-  n6 -.-> n641
-  n8 -.-> n641
-  n37 -.-> n641
-  n640 -.-> n641
-  n38 -.-> n641
-  n30 -.-> n642
-  n32 -.-> n643
-  n34 -.-> n643
-  n39 -.-> n643
-  n42 -.-> n643
+  n44 --> n636
+  n57 --> n636
+  n45 --> n636
+  n101 --> n636
+  n102 --> n636
+  n103 --> n636
+  n78 --> n636
+  n77 --> n636
+  n80 --> n636
+  n60 -.-> n636
+  n93 --> n639
+  n55 --> n639
+  n94 --> n639
+  n81 --> n639
+  n91 --> n639
+  n84 --> n639
+  n58 --> n639
+  n87 --> n639
+  n97 --> n639
+  n638 --> n639
+  n44 --> n639
+  n73 --> n639
+  n56 --> n639
+  n100 --> n639
+  n92 --> n639
+  n85 --> n639
+  n53 --> n639
+  n45 --> n639
+  n89 --> n639
+  n90 --> n639
+  n637 --> n639
+  n82 --> n639
+  n74 --> n639
+  n83 --> n639
+  n76 --> n639
+  n75 --> n639
+  n88 -.-> n639
+  n55 --> n640
+  n639 --> n640
+  n81 --> n640
+  n91 --> n640
+  n84 --> n640
+  n58 --> n640
+  n87 --> n640
+  n73 --> n640
+  n45 --> n640
+  n100 --> n640
+  n44 -.-> n641
+  n50 -.-> n641
+  n11 -.-> n642
+  n1 -.-> n643
+  n5 -.-> n643
+  n6 -.-> n643
+  n8 -.-> n643
+  n37 -.-> n643
+  n642 -.-> n643
+  n38 -.-> n643
+  n30 -.-> n644
+  n32 -.-> n645
+  n34 -.-> n645
+  n39 -.-> n645
+  n42 -.-> n645
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -8877,6 +8881,22 @@ These amounts are prescribed, so 12(1)(x) does not include them: Native Economic
 If associated eligible persons do not file the agreement sharing the $1,500,000 immediate expensing limit within 30 days of the Minister's notice, the Minister allocates it. A person with several taxation years ending in one calendar year, associated in two or more with the same person, is limited in each later year to the lesser of that year's limit and the first year's; a year under 51 weeks prorates the limit by days over 365. For association, a partnership is a corporation with 100 shares held by its members in their specified proportions (or by value), and an individual is a corporation the individual controls. Proven: an unassociated person with a full year has $1,500,000; a short year never raises the limit; a later full-length year never exceeds the first year's; an associated person with no agreement or allocation has nil; and a half-interest member holds 50 shares.
 
 **Lean:** [`Canteen.ITA.ExpensingGroups.Basis`](../../Canteen/ITA/S13/ExpensingGroups.lean#L29), [`Canteen.ITA.ExpensingGroups.Basis.limit`](../../Canteen/ITA/S13/ExpensingGroups.lean#L41), [`Canteen.ITA.ExpensingGroups.Year`](../../Canteen/ITA/S13/ExpensingGroups.lean#L47), [`Canteen.ITA.ExpensingGroups.Year.limit`](../../Canteen/ITA/S13/ExpensingGroups.lean#L56), [`Canteen.ITA.ExpensingGroups.withLimit`](../../Canteen/ITA/S13/ExpensingGroups.lean#L63), [`Canteen.ITA.ExpensingGroups.deemedShares`](../../Canteen/ITA/S13/ExpensingGroups.lean#L66), [`Canteen.ITA.ExpensingGroups.explain`](../../Canteen/ITA/S13/ExpensingGroups.lean#L71), [`Canteen.ITA.ExpensingGroups.unassociated_full`](../../Canteen/ITA/S13/ExpensingGroups.lean#L78), [`Canteen.ITA.ExpensingGroups.short_le`](../../Canteen/ITA/S13/ExpensingGroups.lean#L81), [`Canteen.ITA.ExpensingGroups.later_le_first`](../../Canteen/ITA/S13/ExpensingGroups.lean#L89), [`Canteen.ITA.ExpensingGroups.no_agreement_nil`](../../Canteen/ITA/S13/ExpensingGroups.lean#L94), [`Canteen.ITA.ExpensingGroups.half_member`](../../Canteen/ITA/S13/ExpensingGroups.lean#L99), [`Canteen.ITA.ExpensingGroups.explain_sound`](../../Canteen/ITA/S13/ExpensingGroups.lean#L102)
+
+### R605. The TFSA: contribution room, the excess TFSA amount and its tax
+
+**Status:** proven · **Citation:** ITA 146.2(6), (9); 207.01(1); 207.02; 207.03
+
+Unused TFSA contribution room at the end of a year is last year's room, plus last year's distributions, plus the dollar limit if the individual was 18 or older and resident, less the year's contributions (qualifying transfers, exempt contributions and specified distributions left out). The excess TFSA amount at any time is the year's contributions less last year's room, last year's distributions, the dollar limit if resident and the qualifying portions of this year's withdrawals; 207.02 taxes 1% of the highest excess in each month, and 207.03 1% a month of a non-resident's contribution. A TFSA trust is taxed only on business and non-qualified investment income, and after the holder's death only growth over the value at death is income. Proven: no room before 2009; a year's withdrawals come back as room the next year; a non-resident gets no new room; contributions within the allowance give no excess; a withdrawal at least as large as the excess clears it and none increases it; a trust with only other income has nothing taxable; and a payment within the value at death is not income.
+
+**Lean:** [`Canteen.ITA.TaxFreeSavings.dollarLimit`](../../Canteen/ITA/S146_2/TaxFreeSavings.lean#L52), [`Canteen.ITA.TaxFreeSavings.roomAtEnd`](../../Canteen/ITA/S146_2/TaxFreeSavings.lean#L105), [`Canteen.ITA.TaxFreeSavings.excess`](../../Canteen/ITA/S146_2/TaxFreeSavings.lean#L127), [`Canteen.ITA.TaxFreeSavings.apply`](../../Canteen/ITA/S146_2/TaxFreeSavings.lean#L131), [`Canteen.ITA.TaxFreeSavings.monthlyExcess`](../../Canteen/ITA/S146_2/TaxFreeSavings.lean#L141), [`Canteen.ITA.TaxFreeSavings.tax`](../../Canteen/ITA/S146_2/TaxFreeSavings.lean#L146), [`Canteen.ITA.TaxFreeSavings.nonResidentTax`](../../Canteen/ITA/S146_2/TaxFreeSavings.lean#L149), [`Canteen.ITA.TaxFreeSavings.TrustYear.taxable`](../../Canteen/ITA/S146_2/TaxFreeSavings.lean#L167), [`Canteen.ITA.TaxFreeSavings.afterDeath`](../../Canteen/ITA/S146_2/TaxFreeSavings.lean#L176), [`Canteen.ITA.TaxFreeSavings.explain`](../../Canteen/ITA/S146_2/TaxFreeSavings.lean#L181), [`Canteen.ITA.TaxFreeSavings.round_halfway`](../../Canteen/ITA/S146_2/TaxFreeSavings.lean#L197), [`Canteen.ITA.TaxFreeSavings.no_room_before`](../../Canteen/ITA/S146_2/TaxFreeSavings.lean#L200), [`Canteen.ITA.TaxFreeSavings.distributions_restored`](../../Canteen/ITA/S146_2/TaxFreeSavings.lean#L204), [`Canteen.ITA.TaxFreeSavings.nonresident_no_new_room`](../../Canteen/ITA/S146_2/TaxFreeSavings.lean#L209), [`Canteen.ITA.TaxFreeSavings.within_allowance`](../../Canteen/ITA/S146_2/TaxFreeSavings.lean#L213), [`Canteen.ITA.TaxFreeSavings.distribution_clears`](../../Canteen/ITA/S146_2/TaxFreeSavings.lean#L218), [`Canteen.ITA.TaxFreeSavings.distribution_reduces`](../../Canteen/ITA/S146_2/TaxFreeSavings.lean#L226), [`Canteen.ITA.TaxFreeSavings.trust_exempt`](../../Canteen/ITA/S146_2/TaxFreeSavings.lean#L233), [`Canteen.ITA.TaxFreeSavings.within_value_at_death`](../../Canteen/ITA/S146_2/TaxFreeSavings.lean#L237), [`Canteen.ITA.TaxFreeSavings.explain_sound`](../../Canteen/ITA/S146_2/TaxFreeSavings.lean#L242)
+
+### R606. The RESP: payments out, accumulated income payments and excess contributions
+
+**Status:** proven · **Citation:** ITA 146.1(5) to (7.2); 204.9(1); 204.91(1); 204.94(2)
+
+Educational assistance payments and accumulated income payments are income, less excluded amounts; refunds of contributions are not. Accumulated income payments also bear Part X.5 tax of 20% (12% where Quebec taxes them too) after an offset for RRSP deductions limited to $50,000 over a lifetime. A beneficiary's contributions from all subscribers above the lifetime limit ($50,000 after 2006) are an excess amount, shared among subscribers in proportion to their contributions, and each subscriber pays 1% a month on the unwithdrawn excess. An RESP trust is taxed only on non-qualified investments. Proven: a refund of contributions is not income; educational assistance payments carry no Part X.5 tax; a payment rolled into an RDSP is neither; the offset is bounded by the RRSP deduction and what is left of $50,000; contributions within the limit give no excess; a share never exceeds the excess; withdrawing the excess stops the tax.
+
+**Lean:** [`Canteen.ITA.EducationSavings.Payment`](../../Canteen/ITA/S146_1/EducationSavings.lean#L40), [`Canteen.ITA.EducationSavings.Recipient`](../../Canteen/ITA/S146_1/EducationSavings.lean#L53), [`Canteen.ITA.EducationSavings.inclusion`](../../Canteen/ITA/S146_1/EducationSavings.lean#L83), [`Canteen.ITA.EducationSavings.includedAips`](../../Canteen/ITA/S146_1/EducationSavings.lean#L90), [`Canteen.ITA.EducationSavings.offset`](../../Canteen/ITA/S146_1/EducationSavings.lean#L96), [`Canteen.ITA.EducationSavings.rate`](../../Canteen/ITA/S146_1/EducationSavings.lean#L99), [`Canteen.ITA.EducationSavings.partX5`](../../Canteen/ITA/S146_1/EducationSavings.lean#L102), [`Canteen.ITA.EducationSavings.lifetimeLimit`](../../Canteen/ITA/S146_1/EducationSavings.lean#L109), [`Canteen.ITA.EducationSavings.excessAmount`](../../Canteen/ITA/S146_1/EducationSavings.lean#L113), [`Canteen.ITA.EducationSavings.share`](../../Canteen/ITA/S146_1/EducationSavings.lean#L116), [`Canteen.ITA.EducationSavings.monthTax`](../../Canteen/ITA/S146_1/EducationSavings.lean#L119), [`Canteen.ITA.EducationSavings.TrustYear.taxable`](../../Canteen/ITA/S146_1/EducationSavings.lean#L132), [`Canteen.ITA.EducationSavings.explain`](../../Canteen/ITA/S146_1/EducationSavings.lean#L134), [`Canteen.ITA.EducationSavings.refund_not_income`](../../Canteen/ITA/S146_1/EducationSavings.lean#L143), [`Canteen.ITA.EducationSavings.eap_no_partX5`](../../Canteen/ITA/S146_1/EducationSavings.lean#L147), [`Canteen.ITA.EducationSavings.rdsp_transfer`](../../Canteen/ITA/S146_1/EducationSavings.lean#L151), [`Canteen.ITA.EducationSavings.offset_le`](../../Canteen/ITA/S146_1/EducationSavings.lean#L158), [`Canteen.ITA.EducationSavings.offset_le_rrsp`](../../Canteen/ITA/S146_1/EducationSavings.lean#L161), [`Canteen.ITA.EducationSavings.limit_after_2006`](../../Canteen/ITA/S146_1/EducationSavings.lean#L165), [`Canteen.ITA.EducationSavings.within_limit`](../../Canteen/ITA/S146_1/EducationSavings.lean#L170), [`Canteen.ITA.EducationSavings.share_le`](../../Canteen/ITA/S146_1/EducationSavings.lean#L175), [`Canteen.ITA.EducationSavings.withdrawn_no_tax`](../../Canteen/ITA/S146_1/EducationSavings.lean#L179), [`Canteen.ITA.EducationSavings.trust_exempt`](../../Canteen/ITA/S146_1/EducationSavings.lean#L183), [`Canteen.ITA.EducationSavings.explain_sound`](../../Canteen/ITA/S146_1/EducationSavings.lean#L186)
 
 ### R70. A corporation's year, to taxable income and tax
 

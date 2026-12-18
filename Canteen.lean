@@ -632,6 +632,8 @@ import Canteen.ITA.S27.CrownCorporations
 import Canteen.ITA.S20.AccessibilityOutlays
 import Canteen.ITA.S12.PrescribedInducements
 import Canteen.ITA.S13.ExpensingGroups
+import Canteen.ITA.S146_2.TaxFreeSavings
+import Canteen.ITA.S146_1.EducationSavings
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1311,3 +1313,5 @@ import Canteen.Tests.CrownCorporations
 import Canteen.Tests.AccessibilityOutlays
 import Canteen.Tests.PrescribedInducements
 import Canteen.Tests.ExpensingGroups
+import Canteen.Tests.TaxFreeSavings
+import Canteen.Tests.EducationSavings
