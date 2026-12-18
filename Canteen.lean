@@ -644,6 +644,11 @@ import Canteen.ITA.S146_02.LifelongLearning
 import Canteen.ITA.S105.TrustBenefits
 import Canteen.ITA.S110_7.NorthernResidents
 import Canteen.ITA.S122_91.TrainingCredit
+import Canteen.ITA.S74.AttributionLimits
+import Canteen.ITA.S118_02.DigitalNews
+import Canteen.ITA.S122_9.SchoolSupplies
+import Canteen.ITA.S122_92.Multigenerational
+import Canteen.ITA.S118_041.HomeAccessibility
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1335,3 +1340,8 @@ import Canteen.Tests.LifelongLearning
 import Canteen.Tests.TrustBenefits
 import Canteen.Tests.NorthernResidents
 import Canteen.Tests.TrainingCredit
+import Canteen.Tests.AttributionLimits
+import Canteen.Tests.DigitalNews
+import Canteen.Tests.SchoolSupplies
+import Canteen.Tests.Multigenerational
+import Canteen.Tests.HomeAccessibility

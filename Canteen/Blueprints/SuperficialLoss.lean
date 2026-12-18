@@ -615,6 +615,11 @@ import Canteen.ITA.S146_02.LifelongLearning
 import Canteen.ITA.S105.TrustBenefits
 import Canteen.ITA.S110_7.NorthernResidents
 import Canteen.ITA.S122_91.TrainingCredit
+import Canteen.ITA.S74.AttributionLimits
+import Canteen.ITA.S118_02.DigitalNews
+import Canteen.ITA.S122_9.SchoolSupplies
+import Canteen.ITA.S122_92.Multigenerational
+import Canteen.ITA.S118_041.HomeAccessibility
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -9756,6 +9761,88 @@ def blueprint : Blueprint where
             ``TrainingCredit.explain, ``TrainingCredit.credit_le_half, ``TrainingCredit.credit_le_lifetime,
             ``TrainingCredit.lifetime, ``TrainingCredit.too_old, ``TrainingCredit.accrual_le,
             ``TrainingCredit.explain_sound],
+          uses := [] },
+        { id := "R617", kind := .law, title := "Reaching and limiting attribution", citation := "ITA 74.5(6) to (9), (11) to (13)"
+          statement := "Attribution reaches property that passes through a third party to a specified person (a designated " ++
+            "person, or a corporation other than a small business corporation in which one would be a specified " ++
+            "shareholder), loans by others that the individual guarantees, and transfers to a trust, deemed made to " ++
+            "its beneficiaries. It does not apply to deductible spousal RRSP premiums, RDSP contributions, deductible " ++
+            "support, or gifts to a spouse held in a TFSA or FHSA within room; nor where it is sought to reduce tax; " ++
+            "nor to split income. Proven: a guaranteed loan to a spouse may be attributed; a small business " ++
+            "corporation is not reached through a third party; a TFSA gift within room is not attributed but one over " ++
+            "it may be; split income and reverse attribution are never attributed; and interest paid by the guarantor " ++
+            "does not count."
+          lean := [``AttributionLimits.Recipient, ``AttributionLimits.Recipient.specified,
+            ``AttributionLimits.Route, ``AttributionLimits.Kind, ``AttributionLimits.Transfer,
+            ``AttributionLimits.reached, ``AttributionLimits.Kind.excepted, ``AttributionLimits.mayAttribute,
+            ``AttributionLimits.interestPaid, ``AttributionLimits.explain,
+            ``AttributionLimits.guarantee_to_spouse, ``AttributionLimits.small_business_not_reached,
+            ``AttributionLimits.tfsa_gift, ``AttributionLimits.split_income, ``AttributionLimits.reverse,
+            ``AttributionLimits.guarantor_interest, ``AttributionLimits.explain_sound],
+          uses := [] },
+        { id := "R618", kind := .law, title := "The digital news subscription credit", citation := "ITA 118.02(1) to (4)"
+          statement := "For years before 2025 an individual may deduct 15% of the lesser of $500 and the year's qualifying " ++
+            "subscription expenses: amounts paid for digital access to primarily written news of a qualified Canadian " ++
+            "journalism organization without a broadcasting licence, a bundle counting at most the price of a " ++
+            "comparable digital-only subscription or, if none, half of what was paid. Several individuals share one " ++
+            "maximum; a subscription that stops qualifying while listed by the Minister keeps qualifying to the end " ++
+            "of the year it is delisted. Proven: the credit is at most $75 and nil after 2024; never more is counted " ++
+            "than was paid; a bundle without a comparable offer counts at half; and nothing counts after the year of " ++
+            "delisting."
+          lean := [``DigitalNews.Subscription, ``DigitalNews.deemed, ``DigitalNews.expense,
+            ``DigitalNews.total, ``DigitalNews.credit, ``DigitalNews.sharedOk, ``DigitalNews.explain,
+            ``DigitalNews.credit_le, ``DigitalNews.after_2024, ``DigitalNews.expense_le,
+            ``DigitalNews.bundled_half, ``DigitalNews.delisted, ``DigitalNews.explain_sound],
+          uses := [] },
+        { id := "R619", kind := .law, title := "The eligible educator school supply tax credit", citation := "ITA 122.9(1) to (6)"
+          statement := "A certified teacher or early childhood educator is deemed to have paid on account of tax 25% of the " ++
+            "lesser of $1,000 and the year's eligible supplies expenses: consumable supplies and prescribed durable " ++
+            "goods bought for teaching and used in the employment, not claimed elsewhere, less any assistance " ++
+            "receivable; nil without the employer's certificate when asked. A part-year resident gets the lesser of " ++
+            "the credits for each period and the full-year credit; a non-resident gets it only if substantially all " ++
+            "income is taxed in Canada. Proven: the credit is at most $250; a part-year resident gets no more than a " ++
+            "full-year one; no certificate means no credit; and a fully reimbursed purchase counts for nothing."
+          lean := [``SchoolSupplies.Purchase, ``SchoolSupplies.expense, ``SchoolSupplies.total,
+            ``SchoolSupplies.rate, ``SchoolSupplies.Residence, ``SchoolSupplies.Year, ``SchoolSupplies.credit,
+            ``SchoolSupplies.explain, ``SchoolSupplies.credit_le, ``SchoolSupplies.part_year_le,
+            ``SchoolSupplies.uncertified, ``SchoolSupplies.reimbursed, ``SchoolSupplies.expense_le,
+            ``SchoolSupplies.explain_sound],
+          uses := [] },
+        { id := "R620", kind := .law, title := "The multigenerational home renovation tax credit", citation := "ITA 122.92(1) to (6)"
+          statement := "An eligible individual is deemed to have paid on account of tax, for the year a qualifying renovation " ++
+            "ends, the appropriate percentage of the lesser of $50,000 and the qualifying expenditures, nil if not " ++
+            "resident throughout the year. The renovation must create a secondary unit so that a senior, or an adult " ++
+            "eligible for the disability credit, can live with a relation; appliances, financing, routine repairs, " ++
+            "services from unregistered related persons and reimbursed amounts do not qualify, and a trust's outlays " ++
+            "count once notified. There is one renovation per qualifying individual and $50,000 for everyone. Proven: " ++
+            "the credit is at most $7,500, and $7,000 from 2026; a second renovation gets nothing; an adult without " ++
+            "the disability credit does not qualify; and excluded outlays count for nothing."
+          lean := [``Multigenerational.appropriate, ``Multigenerational.qualifying, ``Multigenerational.Kind,
+            ``Multigenerational.Outlay, ``Multigenerational.qualifyingExpenditure, ``Multigenerational.Claim,
+            ``Multigenerational.total, ``Multigenerational.Claim.allowed, ``Multigenerational.credit,
+            ``Multigenerational.sharedOk, ``Multigenerational.explain, ``Multigenerational.credit_le,
+            ``Multigenerational.credit_le_2026, ``Multigenerational.once,
+            ``Multigenerational.adult_needs_disability, ``Multigenerational.excluded,
+            ``Multigenerational.explain_sound],
+          uses := [] },
+        { id := "R621", kind := .law, title := "The home accessibility tax credit: who, what and how much", citation := "ITA 118.041(1) to (3), (5) to (7)"
+          statement := "A qualifying individual (65 or older, or eligible for the disability credit), or an eligible individual " ++
+            "for them (a spouse, someone entitled to the disability credit transfer, or a caregiver of one 65 or " ++
+            "older), may deduct the appropriate percentage of the lesser of $20,000 and the qualifying expenditures " ++
+            "on an eligible dwelling: outlays on an enduring renovation for access, mobility or safety, excluding " ++
+            "appliances, independently usable property, routine repairs, financing, value-raising or income-earning " ++
+            "outlays, unregistered related suppliers, private reimbursements and medical expense claims, but " ++
+            "including notified condominium and trust shares. Everyone together may claim $20,000 a year for one " ++
+            "qualifying individual or dwelling. Proven: the credit is at most $3,000; government assistance does not " ++
+            "reduce it; excluded outlays count for nothing; a relative's home does not qualify while the qualifying " ++
+            "individual keeps their own; and a renovation not for access or safety gets nothing."
+          lean := [``HomeAccessibility.appropriate, ``HomeAccessibility.qualifying, ``HomeAccessibility.Kind,
+            ``HomeAccessibility.Outlay, ``HomeAccessibility.qualifyingExpenditure, ``HomeAccessibility.Claim,
+            ``HomeAccessibility.Claim.eligibleDwelling, ``HomeAccessibility.Claim.allowed,
+            ``HomeAccessibility.total, ``HomeAccessibility.credit, ``HomeAccessibility.sharedOk,
+            ``HomeAccessibility.explain, ``HomeAccessibility.credit_le, ``HomeAccessibility.grant_ignored,
+            ``HomeAccessibility.excluded, ``HomeAccessibility.own_home, ``HomeAccessibility.not_accessibility,
+            ``HomeAccessibility.explain_sound],
           uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

@@ -682,6 +682,11 @@ Canteen/
     S105/TrustBenefits.lean       ITA 105, 106: trust benefits and income interests
     S110_7/NorthernResidents.lean ITA 110.7: northern residents deduction
     S122_91/TrainingCredit.lean   ITA 122.91: the Canada training credit
+    S74/AttributionLimits.lean    ITA 74.5(6) to (13): reaching and limiting attribution
+    S118_02/DigitalNews.lean      ITA 118.02: the digital news subscription credit
+    S122_9/SchoolSupplies.lean    ITA 122.9: the eligible educator school supply tax credit
+    S122_92/Multigenerational.leanITA 122.92: the multigenerational home renovation tax credit
+    S118_041/HomeAccessibility.leanITA 118.041: the home accessibility credit, definitions and caps
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

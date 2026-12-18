@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 656 statements:** 637 proven, 16 encoded, 3 not formalized.
+**Status of the 661 statements:** 642 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -655,17 +655,22 @@ graph TD
   n642["R614 · Benefits from a trust and income interests"]:::proven
   n643["R615 · The northern residents deduction"]:::proven
   n644["R616 · The Canada training credit"]:::proven
-  n645["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n646["R87 · The student loan interest credit"]:::proven
-  n647["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n648["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
-  n649["R35 · An individual's year, to taxable income and tax"]:::proven
-  n650["R48 · The minimum tax"]:::proven
-  n651["R11 · The principal residence exemption"]:::proven
-  n652["R2 · Cost of the substituted property"]:::proven
-  n653["N1 · Inputs decided by other provisions"]:::notFormalized
-  n654["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n655["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n645["R617 · Reaching and limiting attribution"]:::proven
+  n646["R618 · The digital news subscription credit"]:::proven
+  n647["R619 · The eligible educator school supply tax credit"]:::proven
+  n648["R620 · The multigenerational home renovation tax credit"]:::proven
+  n649["R621 · The home accessibility tax credit: who, what and how much"]:::proven
+  n650["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n651["R87 · The student loan interest credit"]:::proven
+  n652["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n653["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
+  n654["R35 · An individual's year, to taxable income and tax"]:::proven
+  n655["R48 · The minimum tax"]:::proven
+  n656["R11 · The principal residence exemption"]:::proven
+  n657["R2 · Cost of the substituted property"]:::proven
+  n658["N1 · Inputs decided by other provisions"]:::notFormalized
+  n659["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n660["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1802,60 +1807,60 @@ graph TD
   n180 --> n632
   n238 --> n633
   n637 --> n640
-  n44 --> n645
-  n45 --> n645
-  n57 --> n645
-  n60 --> n645
-  n77 --> n645
-  n78 --> n645
-  n80 --> n645
-  n101 --> n645
-  n102 --> n645
-  n103 --> n645
-  n647 --> n648
-  n44 --> n649
-  n45 --> n649
-  n53 --> n649
-  n55 --> n649
-  n56 --> n649
-  n58 --> n649
-  n73 --> n649
-  n74 --> n649
-  n75 --> n649
-  n76 --> n649
-  n81 --> n649
-  n82 --> n649
-  n83 --> n649
-  n84 --> n649
-  n85 --> n649
-  n87 --> n649
-  n88 --> n649
-  n89 --> n649
-  n90 --> n649
-  n91 --> n649
-  n92 --> n649
-  n93 --> n649
-  n94 --> n649
-  n97 --> n649
-  n100 --> n649
-  n646 --> n649
-  n647 --> n649
-  n649 --> n650
-  n44 --> n651
-  n50 --> n651
-  n11 --> n652
-  n1 --> n653
-  n5 --> n653
-  n6 --> n653
-  n8 --> n653
-  n37 --> n653
+  n44 --> n650
+  n45 --> n650
+  n57 --> n650
+  n60 --> n650
+  n77 --> n650
+  n78 --> n650
+  n80 --> n650
+  n101 --> n650
+  n102 --> n650
+  n103 --> n650
   n652 --> n653
-  n38 --> n653
-  n30 --> n654
-  n32 --> n655
-  n34 --> n655
-  n39 --> n655
-  n42 --> n655
+  n44 --> n654
+  n45 --> n654
+  n53 --> n654
+  n55 --> n654
+  n56 --> n654
+  n58 --> n654
+  n73 --> n654
+  n74 --> n654
+  n75 --> n654
+  n76 --> n654
+  n81 --> n654
+  n82 --> n654
+  n83 --> n654
+  n84 --> n654
+  n85 --> n654
+  n87 --> n654
+  n88 --> n654
+  n89 --> n654
+  n90 --> n654
+  n91 --> n654
+  n92 --> n654
+  n93 --> n654
+  n94 --> n654
+  n97 --> n654
+  n100 --> n654
+  n651 --> n654
+  n652 --> n654
+  n654 --> n655
+  n44 --> n656
+  n50 --> n656
+  n11 --> n657
+  n1 --> n658
+  n5 --> n658
+  n6 --> n658
+  n8 --> n658
+  n37 --> n658
+  n657 --> n658
+  n38 --> n658
+  n30 --> n659
+  n32 --> n660
+  n34 --> n660
+  n39 --> n660
+  n42 --> n660
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2517,17 +2522,22 @@ graph TD
   n642["R614"]:::proven
   n643["R615"]:::proven
   n644["R616"]:::proven
-  n645["R70"]:::proven
-  n646["R87"]:::proven
-  n647["R94"]:::proven
-  n648["R609"]:::proven
-  n649["R35"]:::proven
-  n650["R48"]:::proven
-  n651["R11"]:::proven
-  n652["R2"]:::proven
-  n653["N1"]:::notFormalized
-  n654["N2"]:::notFormalized
-  n655["N4"]:::notFormalized
+  n645["R617"]:::proven
+  n646["R618"]:::proven
+  n647["R619"]:::proven
+  n648["R620"]:::proven
+  n649["R621"]:::proven
+  n650["R70"]:::proven
+  n651["R87"]:::proven
+  n652["R94"]:::proven
+  n653["R609"]:::proven
+  n654["R35"]:::proven
+  n655["R48"]:::proven
+  n656["R11"]:::proven
+  n657["R2"]:::proven
+  n658["N1"]:::notFormalized
+  n659["N2"]:::notFormalized
+  n660["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3752,69 +3762,69 @@ graph TD
   n180 --> n632
   n238 --> n633
   n637 --> n640
-  n44 --> n645
-  n57 --> n645
-  n45 --> n645
-  n101 --> n645
-  n102 --> n645
-  n103 --> n645
-  n78 --> n645
-  n77 --> n645
-  n80 --> n645
-  n60 -.-> n645
-  n647 --> n648
-  n93 --> n649
-  n55 --> n649
-  n94 --> n649
-  n81 --> n649
-  n91 --> n649
-  n84 --> n649
-  n58 --> n649
-  n87 --> n649
-  n97 --> n649
-  n647 --> n649
-  n44 --> n649
-  n73 --> n649
-  n56 --> n649
-  n100 --> n649
-  n92 --> n649
-  n85 --> n649
-  n53 --> n649
-  n45 --> n649
-  n89 --> n649
-  n90 --> n649
-  n646 --> n649
-  n82 --> n649
-  n74 --> n649
-  n83 --> n649
-  n76 --> n649
-  n75 --> n649
-  n88 -.-> n649
-  n55 --> n650
-  n649 --> n650
-  n81 --> n650
-  n91 --> n650
-  n84 --> n650
-  n58 --> n650
-  n87 --> n650
-  n73 --> n650
+  n44 --> n650
+  n57 --> n650
   n45 --> n650
-  n100 --> n650
-  n44 -.-> n651
-  n50 -.-> n651
-  n11 -.-> n652
-  n1 -.-> n653
-  n5 -.-> n653
-  n6 -.-> n653
-  n8 -.-> n653
-  n37 -.-> n653
-  n652 -.-> n653
-  n38 -.-> n653
-  n30 -.-> n654
-  n32 -.-> n655
-  n34 -.-> n655
-  n39 -.-> n655
-  n42 -.-> n655
+  n101 --> n650
+  n102 --> n650
+  n103 --> n650
+  n78 --> n650
+  n77 --> n650
+  n80 --> n650
+  n60 -.-> n650
+  n652 --> n653
+  n93 --> n654
+  n55 --> n654
+  n94 --> n654
+  n81 --> n654
+  n91 --> n654
+  n84 --> n654
+  n58 --> n654
+  n87 --> n654
+  n97 --> n654
+  n652 --> n654
+  n44 --> n654
+  n73 --> n654
+  n56 --> n654
+  n100 --> n654
+  n92 --> n654
+  n85 --> n654
+  n53 --> n654
+  n45 --> n654
+  n89 --> n654
+  n90 --> n654
+  n651 --> n654
+  n82 --> n654
+  n74 --> n654
+  n83 --> n654
+  n76 --> n654
+  n75 --> n654
+  n88 -.-> n654
+  n55 --> n655
+  n654 --> n655
+  n81 --> n655
+  n91 --> n655
+  n84 --> n655
+  n58 --> n655
+  n87 --> n655
+  n73 --> n655
+  n45 --> n655
+  n100 --> n655
+  n44 -.-> n656
+  n50 -.-> n656
+  n11 -.-> n657
+  n1 -.-> n658
+  n5 -.-> n658
+  n6 -.-> n658
+  n8 -.-> n658
+  n37 -.-> n658
+  n657 -.-> n658
+  n38 -.-> n658
+  n30 -.-> n659
+  n32 -.-> n660
+  n34 -.-> n660
+  n39 -.-> n660
+  n42 -.-> n660
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -8993,6 +9003,46 @@ Someone who lives at least six consecutive months in prescribed northern or inte
 From 2020, someone aged 26 to 65 accrues $250 of training amount limit for each year after one in which they filed, were resident, earned at least $10,000 and had income within the third tax bracket, up to $5,000 for life. They may claim a refundable credit of the lesser of the limit and half of the year's tuition and examination fees; the claim comes off the limit, and 15% of it off the tuition credit. Proven: the credit never exceeds half the tuition or what is left of $5,000, so claims never pass $5,000 in total; at 66 there is no limit; and at most $250 accrues a year.
 
 **Lean:** [`Canteen.ITA.TrainingCredit.Year`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L27), [`Canteen.ITA.TrainingCredit.State`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L46), [`Canteen.ITA.TrainingCredit.accrual`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L56), [`Canteen.ITA.TrainingCredit.Year.inAge`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L61), [`Canteen.ITA.TrainingCredit.limit`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L63), [`Canteen.ITA.TrainingCredit.credit`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L67), [`Canteen.ITA.TrainingCredit.step`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L74), [`Canteen.ITA.TrainingCredit.credits`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L77), [`Canteen.ITA.TrainingCredit.tuitionCredit`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L82), [`Canteen.ITA.TrainingCredit.explain`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L85), [`Canteen.ITA.TrainingCredit.credit_le_half`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L94), [`Canteen.ITA.TrainingCredit.credit_le_lifetime`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L100), [`Canteen.ITA.TrainingCredit.lifetime`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L109), [`Canteen.ITA.TrainingCredit.too_old`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L114), [`Canteen.ITA.TrainingCredit.accrual_le`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L119), [`Canteen.ITA.TrainingCredit.explain_sound`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L125)
+
+### R617. Reaching and limiting attribution
+
+**Status:** proven · **Citation:** ITA 74.5(6) to (9), (11) to (13)
+
+Attribution reaches property that passes through a third party to a specified person (a designated person, or a corporation other than a small business corporation in which one would be a specified shareholder), loans by others that the individual guarantees, and transfers to a trust, deemed made to its beneficiaries. It does not apply to deductible spousal RRSP premiums, RDSP contributions, deductible support, or gifts to a spouse held in a TFSA or FHSA within room; nor where it is sought to reduce tax; nor to split income. Proven: a guaranteed loan to a spouse may be attributed; a small business corporation is not reached through a third party; a TFSA gift within room is not attributed but one over it may be; split income and reverse attribution are never attributed; and interest paid by the guarantor does not count.
+
+**Lean:** [`Canteen.ITA.AttributionLimits.Recipient`](../../Canteen/ITA/S74/AttributionLimits.lean#L35), [`Canteen.ITA.AttributionLimits.Recipient.specified`](../../Canteen/ITA/S74/AttributionLimits.lean#L44), [`Canteen.ITA.AttributionLimits.Route`](../../Canteen/ITA/S74/AttributionLimits.lean#L50), [`Canteen.ITA.AttributionLimits.Kind`](../../Canteen/ITA/S74/AttributionLimits.lean#L61), [`Canteen.ITA.AttributionLimits.Transfer`](../../Canteen/ITA/S74/AttributionLimits.lean#L74), [`Canteen.ITA.AttributionLimits.reached`](../../Canteen/ITA/S74/AttributionLimits.lean#L84), [`Canteen.ITA.AttributionLimits.Kind.excepted`](../../Canteen/ITA/S74/AttributionLimits.lean#L91), [`Canteen.ITA.AttributionLimits.mayAttribute`](../../Canteen/ITA/S74/AttributionLimits.lean#L97), [`Canteen.ITA.AttributionLimits.interestPaid`](../../Canteen/ITA/S74/AttributionLimits.lean#L100), [`Canteen.ITA.AttributionLimits.explain`](../../Canteen/ITA/S74/AttributionLimits.lean#L103), [`Canteen.ITA.AttributionLimits.guarantee_to_spouse`](../../Canteen/ITA/S74/AttributionLimits.lean#L112), [`Canteen.ITA.AttributionLimits.small_business_not_reached`](../../Canteen/ITA/S74/AttributionLimits.lean#L115), [`Canteen.ITA.AttributionLimits.tfsa_gift`](../../Canteen/ITA/S74/AttributionLimits.lean#L119), [`Canteen.ITA.AttributionLimits.split_income`](../../Canteen/ITA/S74/AttributionLimits.lean#L123), [`Canteen.ITA.AttributionLimits.reverse`](../../Canteen/ITA/S74/AttributionLimits.lean#L127), [`Canteen.ITA.AttributionLimits.guarantor_interest`](../../Canteen/ITA/S74/AttributionLimits.lean#L131), [`Canteen.ITA.AttributionLimits.explain_sound`](../../Canteen/ITA/S74/AttributionLimits.lean#L134)
+
+### R618. The digital news subscription credit
+
+**Status:** proven · **Citation:** ITA 118.02(1) to (4)
+
+For years before 2025 an individual may deduct 15% of the lesser of $500 and the year's qualifying subscription expenses: amounts paid for digital access to primarily written news of a qualified Canadian journalism organization without a broadcasting licence, a bundle counting at most the price of a comparable digital-only subscription or, if none, half of what was paid. Several individuals share one maximum; a subscription that stops qualifying while listed by the Minister keeps qualifying to the end of the year it is delisted. Proven: the credit is at most $75 and nil after 2024; never more is counted than was paid; a bundle without a comparable offer counts at half; and nothing counts after the year of delisting.
+
+**Lean:** [`Canteen.ITA.DigitalNews.Subscription`](../../Canteen/ITA/S118_02/DigitalNews.lean#L28), [`Canteen.ITA.DigitalNews.deemed`](../../Canteen/ITA/S118_02/DigitalNews.lean#L43), [`Canteen.ITA.DigitalNews.expense`](../../Canteen/ITA/S118_02/DigitalNews.lean#L49), [`Canteen.ITA.DigitalNews.total`](../../Canteen/ITA/S118_02/DigitalNews.lean#L59), [`Canteen.ITA.DigitalNews.credit`](../../Canteen/ITA/S118_02/DigitalNews.lean#L61), [`Canteen.ITA.DigitalNews.sharedOk`](../../Canteen/ITA/S118_02/DigitalNews.lean#L65), [`Canteen.ITA.DigitalNews.explain`](../../Canteen/ITA/S118_02/DigitalNews.lean#L68), [`Canteen.ITA.DigitalNews.credit_le`](../../Canteen/ITA/S118_02/DigitalNews.lean#L77), [`Canteen.ITA.DigitalNews.after_2024`](../../Canteen/ITA/S118_02/DigitalNews.lean#L84), [`Canteen.ITA.DigitalNews.expense_le`](../../Canteen/ITA/S118_02/DigitalNews.lean#L88), [`Canteen.ITA.DigitalNews.bundled_half`](../../Canteen/ITA/S118_02/DigitalNews.lean#L98), [`Canteen.ITA.DigitalNews.delisted`](../../Canteen/ITA/S118_02/DigitalNews.lean#L103), [`Canteen.ITA.DigitalNews.explain_sound`](../../Canteen/ITA/S118_02/DigitalNews.lean#L108)
+
+### R619. The eligible educator school supply tax credit
+
+**Status:** proven · **Citation:** ITA 122.9(1) to (6)
+
+A certified teacher or early childhood educator is deemed to have paid on account of tax 25% of the lesser of $1,000 and the year's eligible supplies expenses: consumable supplies and prescribed durable goods bought for teaching and used in the employment, not claimed elsewhere, less any assistance receivable; nil without the employer's certificate when asked. A part-year resident gets the lesser of the credits for each period and the full-year credit; a non-resident gets it only if substantially all income is taxed in Canada. Proven: the credit is at most $250; a part-year resident gets no more than a full-year one; no certificate means no credit; and a fully reimbursed purchase counts for nothing.
+
+**Lean:** [`Canteen.ITA.SchoolSupplies.Purchase`](../../Canteen/ITA/S122_9/SchoolSupplies.lean#L32), [`Canteen.ITA.SchoolSupplies.expense`](../../Canteen/ITA/S122_9/SchoolSupplies.lean#L47), [`Canteen.ITA.SchoolSupplies.total`](../../Canteen/ITA/S122_9/SchoolSupplies.lean#L51), [`Canteen.ITA.SchoolSupplies.rate`](../../Canteen/ITA/S122_9/SchoolSupplies.lean#L53), [`Canteen.ITA.SchoolSupplies.Residence`](../../Canteen/ITA/S122_9/SchoolSupplies.lean#L56), [`Canteen.ITA.SchoolSupplies.Year`](../../Canteen/ITA/S122_9/SchoolSupplies.lean#L65), [`Canteen.ITA.SchoolSupplies.credit`](../../Canteen/ITA/S122_9/SchoolSupplies.lean#L74), [`Canteen.ITA.SchoolSupplies.explain`](../../Canteen/ITA/S122_9/SchoolSupplies.lean#L84), [`Canteen.ITA.SchoolSupplies.credit_le`](../../Canteen/ITA/S122_9/SchoolSupplies.lean#L93), [`Canteen.ITA.SchoolSupplies.part_year_le`](../../Canteen/ITA/S122_9/SchoolSupplies.lean#L105), [`Canteen.ITA.SchoolSupplies.uncertified`](../../Canteen/ITA/S122_9/SchoolSupplies.lean#L112), [`Canteen.ITA.SchoolSupplies.reimbursed`](../../Canteen/ITA/S122_9/SchoolSupplies.lean#L116), [`Canteen.ITA.SchoolSupplies.expense_le`](../../Canteen/ITA/S122_9/SchoolSupplies.lean#L122), [`Canteen.ITA.SchoolSupplies.explain_sound`](../../Canteen/ITA/S122_9/SchoolSupplies.lean#L128)
+
+### R620. The multigenerational home renovation tax credit
+
+**Status:** proven · **Citation:** ITA 122.92(1) to (6)
+
+An eligible individual is deemed to have paid on account of tax, for the year a qualifying renovation ends, the appropriate percentage of the lesser of $50,000 and the qualifying expenditures, nil if not resident throughout the year. The renovation must create a secondary unit so that a senior, or an adult eligible for the disability credit, can live with a relation; appliances, financing, routine repairs, services from unregistered related persons and reimbursed amounts do not qualify, and a trust's outlays count once notified. There is one renovation per qualifying individual and $50,000 for everyone. Proven: the credit is at most $7,500, and $7,000 from 2026; a second renovation gets nothing; an adult without the disability credit does not qualify; and excluded outlays count for nothing.
+
+**Lean:** [`Canteen.ITA.Multigenerational.appropriate`](../../Canteen/ITA/S122_92/Multigenerational.lean#L39), [`Canteen.ITA.Multigenerational.qualifying`](../../Canteen/ITA/S122_92/Multigenerational.lean#L42), [`Canteen.ITA.Multigenerational.Kind`](../../Canteen/ITA/S122_92/Multigenerational.lean#L45), [`Canteen.ITA.Multigenerational.Outlay`](../../Canteen/ITA/S122_92/Multigenerational.lean#L58), [`Canteen.ITA.Multigenerational.qualifyingExpenditure`](../../Canteen/ITA/S122_92/Multigenerational.lean#L68), [`Canteen.ITA.Multigenerational.Claim`](../../Canteen/ITA/S122_92/Multigenerational.lean#L72), [`Canteen.ITA.Multigenerational.total`](../../Canteen/ITA/S122_92/Multigenerational.lean#L91), [`Canteen.ITA.Multigenerational.Claim.allowed`](../../Canteen/ITA/S122_92/Multigenerational.lean#L93), [`Canteen.ITA.Multigenerational.credit`](../../Canteen/ITA/S122_92/Multigenerational.lean#L97), [`Canteen.ITA.Multigenerational.sharedOk`](../../Canteen/ITA/S122_92/Multigenerational.lean#L101), [`Canteen.ITA.Multigenerational.explain`](../../Canteen/ITA/S122_92/Multigenerational.lean#L104), [`Canteen.ITA.Multigenerational.credit_le`](../../Canteen/ITA/S122_92/Multigenerational.lean#L114), [`Canteen.ITA.Multigenerational.credit_le_2026`](../../Canteen/ITA/S122_92/Multigenerational.lean#L124), [`Canteen.ITA.Multigenerational.once`](../../Canteen/ITA/S122_92/Multigenerational.lean#L132), [`Canteen.ITA.Multigenerational.adult_needs_disability`](../../Canteen/ITA/S122_92/Multigenerational.lean#L136), [`Canteen.ITA.Multigenerational.excluded`](../../Canteen/ITA/S122_92/Multigenerational.lean#L139), [`Canteen.ITA.Multigenerational.explain_sound`](../../Canteen/ITA/S122_92/Multigenerational.lean#L143)
+
+### R621. The home accessibility tax credit: who, what and how much
+
+**Status:** proven · **Citation:** ITA 118.041(1) to (3), (5) to (7)
+
+A qualifying individual (65 or older, or eligible for the disability credit), or an eligible individual for them (a spouse, someone entitled to the disability credit transfer, or a caregiver of one 65 or older), may deduct the appropriate percentage of the lesser of $20,000 and the qualifying expenditures on an eligible dwelling: outlays on an enduring renovation for access, mobility or safety, excluding appliances, independently usable property, routine repairs, financing, value-raising or income-earning outlays, unregistered related suppliers, private reimbursements and medical expense claims, but including notified condominium and trust shares. Everyone together may claim $20,000 a year for one qualifying individual or dwelling. Proven: the credit is at most $3,000; government assistance does not reduce it; excluded outlays count for nothing; a relative's home does not qualify while the qualifying individual keeps their own; and a renovation not for access or safety gets nothing.
+
+**Lean:** [`Canteen.ITA.HomeAccessibility.appropriate`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L38), [`Canteen.ITA.HomeAccessibility.qualifying`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L41), [`Canteen.ITA.HomeAccessibility.Kind`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L44), [`Canteen.ITA.HomeAccessibility.Outlay`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L59), [`Canteen.ITA.HomeAccessibility.qualifyingExpenditure`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L71), [`Canteen.ITA.HomeAccessibility.Claim`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L75), [`Canteen.ITA.HomeAccessibility.Claim.eligibleDwelling`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L96), [`Canteen.ITA.HomeAccessibility.Claim.allowed`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L100), [`Canteen.ITA.HomeAccessibility.total`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L103), [`Canteen.ITA.HomeAccessibility.credit`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L105), [`Canteen.ITA.HomeAccessibility.sharedOk`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L109), [`Canteen.ITA.HomeAccessibility.explain`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L112), [`Canteen.ITA.HomeAccessibility.credit_le`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L122), [`Canteen.ITA.HomeAccessibility.grant_ignored`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L132), [`Canteen.ITA.HomeAccessibility.excluded`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L136), [`Canteen.ITA.HomeAccessibility.own_home`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L140), [`Canteen.ITA.HomeAccessibility.not_accessibility`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L144), [`Canteen.ITA.HomeAccessibility.explain_sound`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L148)
 
 ### R70. A corporation's year, to taxable income and tax
 

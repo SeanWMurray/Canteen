@@ -35,11 +35,21 @@ The northern residents deduction (`NorthernResidents`, R615): the six-month test
 
 The Canada training credit (`TrainingCredit`, R616): the $250 yearly accrual for workers aged 26 to 65, the training amount limit within $5,000 for life, the refundable credit of half of tuition fees (122.91), and the matching reduction of the tuition credit (118.5(1.2)).
 
+Reaching and limiting attribution (`AttributionLimits`, R617): back-to-back transfers and guaranteed loans to specified persons, transfers through trusts, the exceptions for spousal RRSP premiums, RDSP contributions, support and TFSA and FHSA gifts within room, reverse attribution and split income (74.5(6) to (13)).
+
+The digital news subscription credit (`DigitalNews`, R618): the definitions, bundles counted at a comparable digital-only price or half, 15% of up to $500 for years before 2025, the shared maximum, and continued qualification until delisting (118.02).
+
+The eligible educator school supply credit (`SchoolSupplies`, R619): eligible educators and supplies, 25% of up to $1,000, the employer's certificate, part-year residents and non-residents (122.9).
+
+The multigenerational home renovation credit (`Multigenerational`, R620): qualifying individuals, renovations, secondary units and expenditures, trust outlays, the credit at the appropriate percentage of up to $50,000, one renovation per lifetime and the shared cap (122.92).
+
+The home accessibility credit (`HomeAccessibility`, R621): qualifying and eligible individuals, eligible dwellings, qualifying renovations and the eleven exclusions from qualifying expenditures, condominium and trust shares, the credit, and the $20,000 caps per person and per dwelling (118.041).
+
 ## Still to encode
 
 | Area | Provisions |
 |---|---|
 | Registered plans | DPSPs (147), PRPPs (147.5), transfers between plans (147.3), rollovers on death (60.011 to 60.022), the other Part XI.01 taxes (207.04 to 207.07) |
-| Benefits and credits | The GST credit's special payments and shared custody (122.5), the eligible educator school supply credit (122.9), the multigenerational home renovation credit (122.92), the digital news subscription credit (118.02), the home accessibility credit (118.041) |
+| Benefits and credits | The GST credit's special payments and shared custody (122.5) |
 | Trusts | Foreign source income (104(22) to (22.4)), definitions (108) |
-| Other | Attribution anti-avoidance (74.5(6) to (13)), the year of death (70(1), (7)), the minimum tax foreign tax credit (127.54) |
+| Other | the year of death (70(1), (7)), the minimum tax foreign tax credit (127.54) |

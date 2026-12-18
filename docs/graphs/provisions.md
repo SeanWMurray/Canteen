@@ -630,8 +630,13 @@ flowchart BT
   v621["Trust benefits"]:::prov
   v622["Northern residents"]:::prov
   v623["Canada training credit"]:::prov
-  v624["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v625["50(2) bad personal-use debts"]:::prov
+  v624["Attribution limits"]:::prov
+  v625["Digital news credit"]:::prov
+  v626["School supply credit"]:::prov
+  v627["Multigenerational renovation credit"]:::prov
+  v628["Home accessibility credit"]:::prov
+  v629["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v630["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -882,13 +887,13 @@ flowchart BT
   v216 --> v611
   v64 --> v616
   v615 --> v619
-  v19 --> v624
-  v20 --> v624
-  v32 --> v624
-  v80 --> v624
-  v71 --> v624
-  v81 --> v624
-  v73 --> v624
-  v35 --> v624
+  v19 --> v629
+  v20 --> v629
+  v32 --> v629
+  v80 --> v629
+  v71 --> v629
+  v81 --> v629
+  v73 --> v629
+  v35 --> v629
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

@@ -613,6 +613,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S105/TrustBenefits.lean`: Benefits from a trust and income interests (105, 106)
 - `S110_7/NorthernResidents.lean`: The northern residents deduction (110.7)
 - `S122_91/TrainingCredit.lean`: The Canada training credit (122.91, 118.5(1.2))
+- `S74/AttributionLimits.lean`: Attribution through third parties, guarantees and trusts, and its exceptions (74.5(6) to (13))
+- `S118_02/DigitalNews.lean`: The digital news subscription credit (118.02)
+- `S122_9/SchoolSupplies.lean`: The eligible educator school supply tax credit (122.9)
+- `S122_92/Multigenerational.lean`: The multigenerational home renovation tax credit (122.92)
+- `S118_041/HomeAccessibility.lean`: The home accessibility tax credit: definitions, expenditures and shared caps (118.041)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

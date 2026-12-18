@@ -713,6 +713,11 @@ R613: proven
 R614: proven
 R615: proven
 R616: proven
+R617: proven
+R618: proven
+R619: proven
+R620: proven
+R621: proven
 R70: proven
 R87: proven
 R94: proven
