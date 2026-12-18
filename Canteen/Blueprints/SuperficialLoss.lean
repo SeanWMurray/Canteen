@@ -625,6 +625,11 @@ import Canteen.ITA.S207_04.PlanInvestments
 import Canteen.ITA.S70.DeathIncome
 import Canteen.ITA.S127_54.SpecialForeignCredit
 import Canteen.ITA.S104.TrustForeignIncome
+import Canteen.ITA.S60_02.RDSPRollover
+import Canteen.ITA.S147_3.PensionTransfers
+import Canteen.ITA.S147.DeferredProfitSharing
+import Canteen.ITA.S147_5.PooledPension
+import Canteen.ITA.S122_3.OverseasEmployment
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -9933,6 +9938,90 @@ def blueprint : Blueprint where
             ``TrustForeignIncome.explain, ``TrustForeignIncome.non_resident,
             ``TrustForeignIncome.over_designated, ``TrustForeignIncome.tax_le,
             ``TrustForeignIncome.all_to_one, ``TrustForeignIncome.explain_sound],
+          uses := [] },
+        { id := "R627", kind := .law, title := "Rolling a parent's registered savings into an RDSP or a trust annuity", citation := "ITA 60.011, 60.02(1), (2)"
+          statement := "A child or grandchild who depended on a deceased parent or grandparent because of infirmity may deduct " ++
+            "the lesser of the specified RDSP payments made for them in the year or within 60 days after, and the " ++
+            "eligible proceeds (a refund of premiums, an RRIF eligible amount, or a non-periodic pension payment) " ++
+            "included in their income. A lifetime benefit trust for a mentally infirm spouse or dependent child may " ++
+            "buy a qualifying trust annuity for their life or to 90, and a sole-beneficiary trust for a minor one " ++
+            "ending by 18. Proven: the deduction never exceeds the eligible proceeds or the RDSP payments; periodic " ++
+            "pension payments are not eligible proceeds; a spouse is not an eligible individual; and a minor's term " ++
+            "annuity must end by 18."
+          lean := [``RDSPRollover.Relation, ``RDSPRollover.eligible, ``RDSPRollover.ProceedsKind,
+            ``RDSPRollover.Proceeds, ``RDSPRollover.eligibleProceeds, ``RDSPRollover.Payment,
+            ``RDSPRollover.specified, ``RDSPRollover.deduction, ``RDSPRollover.lifetimeBenefitTrust,
+            ``RDSPRollover.Term, ``RDSPRollover.qualifyingAnnuity, ``RDSPRollover.explain,
+            ``RDSPRollover.le_proceeds, ``RDSPRollover.le_payments, ``RDSPRollover.periodic,
+            ``RDSPRollover.spouse_not_eligible, ``RDSPRollover.to_eighteen, ``RDSPRollover.explain_sound],
+          uses := [] },
+        { id := "R628", kind := .law, title := "Transfers out of a registered pension plan", citation := "ITA 147.3(1), (4), (5), (9) to (11), (13.1)"
+          statement := "A single direct transfer from a money purchase provision to another money purchase provision, the " ++
+            "member's RRSP or RRIF or an advanced life deferred annuity, from a defined benefit provision to those " ++
+            "(up to the prescribed amount, without surplus), or to a former spouse's plan on a division of property, " ++
+            "is not income and not deductible. Any other transfer, or the part over the limit, is deemed paid to the " ++
+            "individual and contributed by them, to an RRSP or RRIF as an RRSP premium; withdrawing it later is " ++
+            "offset by a deduction. Proven: the sheltered part never exceeds the amount and with the excess makes it " ++
+            "up; a defined benefit transfer is sheltered only to the prescribed amount; a money purchase account " ++
+            "moved to an RRSP is wholly sheltered; an indirect transfer is wholly income; and the offsetting " ++
+            "deduction never exceeds the excess not yet deducted."
+          lean := [``PensionTransfers.Provision, ``PensionTransfers.Dest, ``PensionTransfers.Transfer,
+            ``PensionTransfers.sheltered, ``PensionTransfers.excess, ``PensionTransfers.rrspPremium,
+            ``PensionTransfers.deduction, ``PensionTransfers.explain, ``PensionTransfers.sheltered_le,
+            ``PensionTransfers.parts, ``PensionTransfers.db_capped, ``PensionTransfers.money_purchase_rrsp,
+            ``PensionTransfers.indirect, ``PensionTransfers.deduction_le, ``PensionTransfers.explain_sound],
+          uses := [] },
+        { id := "R629", kind := .law, title := "Deferred profit sharing plans: limits, deductions, receipts and transfers", citation := "ITA 147(5.1), (8), (10) to (10.2), (19) to (22)"
+          statement := "A DPSP's allocations to a beneficiary from an employer may not exceed the lesser of half the money " ++
+            "purchase limit and 18% of compensation (half the limit across related employers, and pension adjustments " ++
+            "within the limit and 18%); the employer deducts contributions paid within 120 days of year end. A " ++
+            "beneficiary includes what is received, less, on an elected single payment of employer shares, their " ++
+            "growth over the plan's cost, which becomes the beneficiary's cost spread by value. Lump sums moved " ++
+            "directly to an RPP, RRSP, RRIF, a DPSP with five beneficiaries or an ALDA for the employee or an " ++
+            "entitled spouse are not income, except the part from allocations in a year the limits were broken. " ++
+            "Proven: credits within the limits are at most half the money purchase limit; the election never excludes " ++
+            "more than the shares' value; the inclusion never exceeds the receipts; periodic payments and transfers " ++
+            "to small DPSPs are not sheltered; and the tainted part never is."
+          lean := [``DeferredProfitSharing.Limits, ``DeferredProfitSharing.withinLimits,
+            ``DeferredProfitSharing.employerDeduction, ``DeferredProfitSharing.SharePayment,
+            ``DeferredProfitSharing.excluded, ``DeferredProfitSharing.inclusion,
+            ``DeferredProfitSharing.shareCost, ``DeferredProfitSharing.Dest, ``DeferredProfitSharing.Transfer,
+            ``DeferredProfitSharing.Dest.allowed, ``DeferredProfitSharing.sheltered,
+            ``DeferredProfitSharing.explain, ``DeferredProfitSharing.credits_half,
+            ``DeferredProfitSharing.excluded_le, ``DeferredProfitSharing.inclusion_le,
+            ``DeferredProfitSharing.periodic_not, ``DeferredProfitSharing.tainted_out,
+            ``DeferredProfitSharing.small_dpsp, ``DeferredProfitSharing.explain_sound],
+          uses := [] },
+        { id := "R630", kind := .law, title := "Pooled registered pension plans: contributions, distributions, death and transfers", citation := "ITA 147.5(8), (10), (11), (13) to (22)"
+          statement := "A PRPP's trust is exempt; employers deduct contributions made within 120 days of year end, and a " ++
+            "member's own contributions are RRSP premiums. Distributions are income of the member. On death without a " ++
+            "successor member, the account's value less what goes to a qualifying survivor is deemed distributed to " ++
+            "the member; a successor member simply takes over; survivors include what they receive; others include " ++
+            "distributions less an amount the administrator designates out of the value at death; and the estate " ++
+            "deducts any fall in value after death. Direct transfers for the member, a former spouse or a surviving " ++
+            "spouse to another registered plan are tax-free. Proven: a successor member means no deemed distribution; " ++
+            "survivors' amounts reduce it; the designation never exceeds the distribution and a full one leaves " ++
+            "nothing taxable; only the member may transfer to an ALDA; and cash is never a tax-free transfer."
+          lean := [``PooledPension.employerDeduction, ``PooledPension.rrspPremium,
+            ``PooledPension.deemedOnDeath, ``PooledPension.maxDesignation,
+            ``PooledPension.nonSurvivorInclusion, ``PooledPension.postDeathDeduction,
+            ``PooledPension.Recipient, ``PooledPension.Dest, ``PooledPension.taxFree, ``PooledPension.explain,
+            ``PooledPension.successor_none, ``PooledPension.survivors_reduce, ``PooledPension.designation_le,
+            ``PooledPension.full_designation, ``PooledPension.alda_member, ``PooledPension.cash_taxed,
+            ``PooledPension.explain_sound],
+          uses := [] },
+        { id := "R631", kind := .law, title := "The overseas employment tax credit", citation := "ITA 122.3"
+          statement := "A resident employed for more than six months by a specified employer on a foreign resource, " ++
+            "construction, installation, agricultural or engineering contract deducts the proportion of tax that the " ++
+            "lesser of the specified amount prorated by qualifying days and the specified percentage of the " ++
+            "employment income is of net income. For 2013 to 2015 the amount and percentage blend $80,000 and 80% for " ++
+            "contracts committed before March 29, 2012 with $60,000 and 60%, $40,000 and 40%, or $20,000 and 20%; " ++
+            "from 2016 they are nil. Proven: from 2016 there is no credit, and the credit never exceeds the tax."
+          lean := [``OverseasEmployment.Facts, ``OverseasEmployment.phase, ``OverseasEmployment.employment,
+            ``OverseasEmployment.specifiedAmount, ``OverseasEmployment.specifiedBp,
+            ``OverseasEmployment.eligible, ``OverseasEmployment.credit, ``OverseasEmployment.explain,
+            ``OverseasEmployment.after_2015, ``OverseasEmployment.credit_le,
+            ``OverseasEmployment.explain_sound],
           uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

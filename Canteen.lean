@@ -654,6 +654,11 @@ import Canteen.ITA.S207_04.PlanInvestments
 import Canteen.ITA.S70.DeathIncome
 import Canteen.ITA.S127_54.SpecialForeignCredit
 import Canteen.ITA.S104.TrustForeignIncome
+import Canteen.ITA.S60_02.RDSPRollover
+import Canteen.ITA.S147_3.PensionTransfers
+import Canteen.ITA.S147.DeferredProfitSharing
+import Canteen.ITA.S147_5.PooledPension
+import Canteen.ITA.S122_3.OverseasEmployment
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1355,3 +1360,8 @@ import Canteen.Tests.PlanInvestments
 import Canteen.Tests.DeathIncome
 import Canteen.Tests.SpecialForeignCredit
 import Canteen.Tests.TrustForeignIncome
+import Canteen.Tests.RDSPRollover
+import Canteen.Tests.PensionTransfers
+import Canteen.Tests.DeferredProfitSharing
+import Canteen.Tests.PooledPension
+import Canteen.Tests.OverseasEmployment

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 666 statements:** 647 proven, 16 encoded, 3 not formalized.
+**Status of the 671 statements:** 652 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -665,17 +665,22 @@ graph TD
   n652["R624 · Income in the year of death: accruals, rights or things, and testamentary debts"]:::proven
   n653["R625 · The minimum tax special foreign tax credit"]:::proven
   n654["R626 · Flowing a trust's foreign income and tax to beneficiaries"]:::proven
-  n655["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n656["R87 · The student loan interest credit"]:::proven
-  n657["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n658["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
-  n659["R35 · An individual's year, to taxable income and tax"]:::proven
-  n660["R48 · The minimum tax"]:::proven
-  n661["R11 · The principal residence exemption"]:::proven
-  n662["R2 · Cost of the substituted property"]:::proven
-  n663["N1 · Inputs decided by other provisions"]:::notFormalized
-  n664["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n665["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n655["R627 · Rolling a parent's registered savings into an RDSP or a trust annuity"]:::proven
+  n656["R628 · Transfers out of a registered pension plan"]:::proven
+  n657["R629 · Deferred profit sharing plans: limits, deductions, receipts and transfers"]:::proven
+  n658["R630 · Pooled registered pension plans: contributions, distributions, death and transfers"]:::proven
+  n659["R631 · The overseas employment tax credit"]:::proven
+  n660["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n661["R87 · The student loan interest credit"]:::proven
+  n662["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n663["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
+  n664["R35 · An individual's year, to taxable income and tax"]:::proven
+  n665["R48 · The minimum tax"]:::proven
+  n666["R11 · The principal residence exemption"]:::proven
+  n667["R2 · Cost of the substituted property"]:::proven
+  n668["N1 · Inputs decided by other provisions"]:::notFormalized
+  n669["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n670["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1813,60 +1818,60 @@ graph TD
   n238 --> n633
   n637 --> n640
   n129 --> n650
-  n44 --> n655
-  n45 --> n655
-  n57 --> n655
-  n60 --> n655
-  n77 --> n655
-  n78 --> n655
-  n80 --> n655
-  n101 --> n655
-  n102 --> n655
-  n103 --> n655
-  n657 --> n658
-  n44 --> n659
-  n45 --> n659
-  n53 --> n659
-  n55 --> n659
-  n56 --> n659
-  n58 --> n659
-  n73 --> n659
-  n74 --> n659
-  n75 --> n659
-  n76 --> n659
-  n81 --> n659
-  n82 --> n659
-  n83 --> n659
-  n84 --> n659
-  n85 --> n659
-  n87 --> n659
-  n88 --> n659
-  n89 --> n659
-  n90 --> n659
-  n91 --> n659
-  n92 --> n659
-  n93 --> n659
-  n94 --> n659
-  n97 --> n659
-  n100 --> n659
-  n656 --> n659
-  n657 --> n659
-  n659 --> n660
-  n44 --> n661
-  n50 --> n661
-  n11 --> n662
-  n1 --> n663
-  n5 --> n663
-  n6 --> n663
-  n8 --> n663
-  n37 --> n663
+  n44 --> n660
+  n45 --> n660
+  n57 --> n660
+  n60 --> n660
+  n77 --> n660
+  n78 --> n660
+  n80 --> n660
+  n101 --> n660
+  n102 --> n660
+  n103 --> n660
   n662 --> n663
-  n38 --> n663
-  n30 --> n664
-  n32 --> n665
-  n34 --> n665
-  n39 --> n665
-  n42 --> n665
+  n44 --> n664
+  n45 --> n664
+  n53 --> n664
+  n55 --> n664
+  n56 --> n664
+  n58 --> n664
+  n73 --> n664
+  n74 --> n664
+  n75 --> n664
+  n76 --> n664
+  n81 --> n664
+  n82 --> n664
+  n83 --> n664
+  n84 --> n664
+  n85 --> n664
+  n87 --> n664
+  n88 --> n664
+  n89 --> n664
+  n90 --> n664
+  n91 --> n664
+  n92 --> n664
+  n93 --> n664
+  n94 --> n664
+  n97 --> n664
+  n100 --> n664
+  n661 --> n664
+  n662 --> n664
+  n664 --> n665
+  n44 --> n666
+  n50 --> n666
+  n11 --> n667
+  n1 --> n668
+  n5 --> n668
+  n6 --> n668
+  n8 --> n668
+  n37 --> n668
+  n667 --> n668
+  n38 --> n668
+  n30 --> n669
+  n32 --> n670
+  n34 --> n670
+  n39 --> n670
+  n42 --> n670
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2538,17 +2543,22 @@ graph TD
   n652["R624"]:::proven
   n653["R625"]:::proven
   n654["R626"]:::proven
-  n655["R70"]:::proven
-  n656["R87"]:::proven
-  n657["R94"]:::proven
-  n658["R609"]:::proven
-  n659["R35"]:::proven
-  n660["R48"]:::proven
-  n661["R11"]:::proven
-  n662["R2"]:::proven
-  n663["N1"]:::notFormalized
-  n664["N2"]:::notFormalized
-  n665["N4"]:::notFormalized
+  n655["R627"]:::proven
+  n656["R628"]:::proven
+  n657["R629"]:::proven
+  n658["R630"]:::proven
+  n659["R631"]:::proven
+  n660["R70"]:::proven
+  n661["R87"]:::proven
+  n662["R94"]:::proven
+  n663["R609"]:::proven
+  n664["R35"]:::proven
+  n665["R48"]:::proven
+  n666["R11"]:::proven
+  n667["R2"]:::proven
+  n668["N1"]:::notFormalized
+  n669["N2"]:::notFormalized
+  n670["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3774,69 +3784,69 @@ graph TD
   n238 --> n633
   n637 --> n640
   n129 --> n650
-  n44 --> n655
-  n57 --> n655
-  n45 --> n655
-  n101 --> n655
-  n102 --> n655
-  n103 --> n655
-  n78 --> n655
-  n77 --> n655
-  n80 --> n655
-  n60 -.-> n655
-  n657 --> n658
-  n93 --> n659
-  n55 --> n659
-  n94 --> n659
-  n81 --> n659
-  n91 --> n659
-  n84 --> n659
-  n58 --> n659
-  n87 --> n659
-  n97 --> n659
-  n657 --> n659
-  n44 --> n659
-  n73 --> n659
-  n56 --> n659
-  n100 --> n659
-  n92 --> n659
-  n85 --> n659
-  n53 --> n659
-  n45 --> n659
-  n89 --> n659
-  n90 --> n659
-  n656 --> n659
-  n82 --> n659
-  n74 --> n659
-  n83 --> n659
-  n76 --> n659
-  n75 --> n659
-  n88 -.-> n659
-  n55 --> n660
-  n659 --> n660
-  n81 --> n660
-  n91 --> n660
-  n84 --> n660
-  n58 --> n660
-  n87 --> n660
-  n73 --> n660
+  n44 --> n660
+  n57 --> n660
   n45 --> n660
-  n100 --> n660
-  n44 -.-> n661
-  n50 -.-> n661
-  n11 -.-> n662
-  n1 -.-> n663
-  n5 -.-> n663
-  n6 -.-> n663
-  n8 -.-> n663
-  n37 -.-> n663
-  n662 -.-> n663
-  n38 -.-> n663
-  n30 -.-> n664
-  n32 -.-> n665
-  n34 -.-> n665
-  n39 -.-> n665
-  n42 -.-> n665
+  n101 --> n660
+  n102 --> n660
+  n103 --> n660
+  n78 --> n660
+  n77 --> n660
+  n80 --> n660
+  n60 -.-> n660
+  n662 --> n663
+  n93 --> n664
+  n55 --> n664
+  n94 --> n664
+  n81 --> n664
+  n91 --> n664
+  n84 --> n664
+  n58 --> n664
+  n87 --> n664
+  n97 --> n664
+  n662 --> n664
+  n44 --> n664
+  n73 --> n664
+  n56 --> n664
+  n100 --> n664
+  n92 --> n664
+  n85 --> n664
+  n53 --> n664
+  n45 --> n664
+  n89 --> n664
+  n90 --> n664
+  n661 --> n664
+  n82 --> n664
+  n74 --> n664
+  n83 --> n664
+  n76 --> n664
+  n75 --> n664
+  n88 -.-> n664
+  n55 --> n665
+  n664 --> n665
+  n81 --> n665
+  n91 --> n665
+  n84 --> n665
+  n58 --> n665
+  n87 --> n665
+  n73 --> n665
+  n45 --> n665
+  n100 --> n665
+  n44 -.-> n666
+  n50 -.-> n666
+  n11 -.-> n667
+  n1 -.-> n668
+  n5 -.-> n668
+  n6 -.-> n668
+  n8 -.-> n668
+  n37 -.-> n668
+  n667 -.-> n668
+  n38 -.-> n668
+  n30 -.-> n669
+  n32 -.-> n670
+  n34 -.-> n670
+  n39 -.-> n670
+  n42 -.-> n670
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -9095,6 +9105,46 @@ Under the minimum tax an individual deducts a special foreign tax credit: the gr
 A trust resident in Canada throughout the year may designate, in respect of a beneficiary, part of its income from a foreign source that was included in the beneficiary's income, if its designations for the source do not exceed its income from it; for the foreign tax credit the amount is then the beneficiary's income from that source, and the beneficiary is deemed to have paid the trust's foreign tax on it in proportion. The trust deducts what it designates from its own income and tax for the source. Proven: a non-resident trust, or one that over-designates, flows nothing; each beneficiary's tax is at most the trust's; and a beneficiary taking all the income takes all the tax.
 
 **Lean:** [`Canteen.ITA.TrustForeignIncome.Source`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L26), [`Canteen.ITA.TrustForeignIncome.Designation`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L36), [`Canteen.ITA.TrustForeignIncome.withinIncome`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L46), [`Canteen.ITA.TrustForeignIncome.flowedIncome`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L49), [`Canteen.ITA.TrustForeignIncome.flowedTax`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L53), [`Canteen.ITA.TrustForeignIncome.trustIncome`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L57), [`Canteen.ITA.TrustForeignIncome.trustTax`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L60), [`Canteen.ITA.TrustForeignIncome.explain`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L63), [`Canteen.ITA.TrustForeignIncome.non_resident`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L73), [`Canteen.ITA.TrustForeignIncome.over_designated`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L78), [`Canteen.ITA.TrustForeignIncome.tax_le`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L83), [`Canteen.ITA.TrustForeignIncome.all_to_one`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L90), [`Canteen.ITA.TrustForeignIncome.explain_sound`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L97)
+
+### R627. Rolling a parent's registered savings into an RDSP or a trust annuity
+
+**Status:** proven · **Citation:** ITA 60.011, 60.02(1), (2)
+
+A child or grandchild who depended on a deceased parent or grandparent because of infirmity may deduct the lesser of the specified RDSP payments made for them in the year or within 60 days after, and the eligible proceeds (a refund of premiums, an RRIF eligible amount, or a non-periodic pension payment) included in their income. A lifetime benefit trust for a mentally infirm spouse or dependent child may buy a qualifying trust annuity for their life or to 90, and a sole-beneficiary trust for a minor one ending by 18. Proven: the deduction never exceeds the eligible proceeds or the RDSP payments; periodic pension payments are not eligible proceeds; a spouse is not an eligible individual; and a minor's term annuity must end by 18.
+
+**Lean:** [`Canteen.ITA.RDSPRollover.Relation`](../../Canteen/ITA/S60_02/RDSPRollover.lean#L37), [`Canteen.ITA.RDSPRollover.eligible`](../../Canteen/ITA/S60_02/RDSPRollover.lean#L41), [`Canteen.ITA.RDSPRollover.ProceedsKind`](../../Canteen/ITA/S60_02/RDSPRollover.lean#L45), [`Canteen.ITA.RDSPRollover.Proceeds`](../../Canteen/ITA/S60_02/RDSPRollover.lean#L49), [`Canteen.ITA.RDSPRollover.eligibleProceeds`](../../Canteen/ITA/S60_02/RDSPRollover.lean#L58), [`Canteen.ITA.RDSPRollover.Payment`](../../Canteen/ITA/S60_02/RDSPRollover.lean#L64), [`Canteen.ITA.RDSPRollover.specified`](../../Canteen/ITA/S60_02/RDSPRollover.lean#L74), [`Canteen.ITA.RDSPRollover.deduction`](../../Canteen/ITA/S60_02/RDSPRollover.lean#L77), [`Canteen.ITA.RDSPRollover.lifetimeBenefitTrust`](../../Canteen/ITA/S60_02/RDSPRollover.lean#L81), [`Canteen.ITA.RDSPRollover.Term`](../../Canteen/ITA/S60_02/RDSPRollover.lean#L87), [`Canteen.ITA.RDSPRollover.qualifyingAnnuity`](../../Canteen/ITA/S60_02/RDSPRollover.lean#L92), [`Canteen.ITA.RDSPRollover.explain`](../../Canteen/ITA/S60_02/RDSPRollover.lean#L100), [`Canteen.ITA.RDSPRollover.le_proceeds`](../../Canteen/ITA/S60_02/RDSPRollover.lean#L110), [`Canteen.ITA.RDSPRollover.le_payments`](../../Canteen/ITA/S60_02/RDSPRollover.lean#L117), [`Canteen.ITA.RDSPRollover.periodic`](../../Canteen/ITA/S60_02/RDSPRollover.lean#L124), [`Canteen.ITA.RDSPRollover.spouse_not_eligible`](../../Canteen/ITA/S60_02/RDSPRollover.lean#L128), [`Canteen.ITA.RDSPRollover.to_eighteen`](../../Canteen/ITA/S60_02/RDSPRollover.lean#L131), [`Canteen.ITA.RDSPRollover.explain_sound`](../../Canteen/ITA/S60_02/RDSPRollover.lean#L136)
+
+### R628. Transfers out of a registered pension plan
+
+**Status:** proven · **Citation:** ITA 147.3(1), (4), (5), (9) to (11), (13.1)
+
+A single direct transfer from a money purchase provision to another money purchase provision, the member's RRSP or RRIF or an advanced life deferred annuity, from a defined benefit provision to those (up to the prescribed amount, without surplus), or to a former spouse's plan on a division of property, is not income and not deductible. Any other transfer, or the part over the limit, is deemed paid to the individual and contributed by them, to an RRSP or RRIF as an RRSP premium; withdrawing it later is offset by a deduction. Proven: the sheltered part never exceeds the amount and with the excess makes it up; a defined benefit transfer is sheltered only to the prescribed amount; a money purchase account moved to an RRSP is wholly sheltered; an indirect transfer is wholly income; and the offsetting deduction never exceeds the excess not yet deducted.
+
+**Lean:** [`Canteen.ITA.PensionTransfers.Provision`](../../Canteen/ITA/S147_3/PensionTransfers.lean#L31), [`Canteen.ITA.PensionTransfers.Dest`](../../Canteen/ITA/S147_3/PensionTransfers.lean#L35), [`Canteen.ITA.PensionTransfers.Transfer`](../../Canteen/ITA/S147_3/PensionTransfers.lean#L39), [`Canteen.ITA.PensionTransfers.sheltered`](../../Canteen/ITA/S147_3/PensionTransfers.lean#L53), [`Canteen.ITA.PensionTransfers.excess`](../../Canteen/ITA/S147_3/PensionTransfers.lean#L62), [`Canteen.ITA.PensionTransfers.rrspPremium`](../../Canteen/ITA/S147_3/PensionTransfers.lean#L65), [`Canteen.ITA.PensionTransfers.deduction`](../../Canteen/ITA/S147_3/PensionTransfers.lean#L68), [`Canteen.ITA.PensionTransfers.explain`](../../Canteen/ITA/S147_3/PensionTransfers.lean#L72), [`Canteen.ITA.PensionTransfers.sheltered_le`](../../Canteen/ITA/S147_3/PensionTransfers.lean#L82), [`Canteen.ITA.PensionTransfers.parts`](../../Canteen/ITA/S147_3/PensionTransfers.lean#L97), [`Canteen.ITA.PensionTransfers.db_capped`](../../Canteen/ITA/S147_3/PensionTransfers.lean#L102), [`Canteen.ITA.PensionTransfers.money_purchase_rrsp`](../../Canteen/ITA/S147_3/PensionTransfers.lean#L110), [`Canteen.ITA.PensionTransfers.indirect`](../../Canteen/ITA/S147_3/PensionTransfers.lean#L114), [`Canteen.ITA.PensionTransfers.deduction_le`](../../Canteen/ITA/S147_3/PensionTransfers.lean#L118), [`Canteen.ITA.PensionTransfers.explain_sound`](../../Canteen/ITA/S147_3/PensionTransfers.lean#L121)
+
+### R629. Deferred profit sharing plans: limits, deductions, receipts and transfers
+
+**Status:** proven · **Citation:** ITA 147(5.1), (8), (10) to (10.2), (19) to (22)
+
+A DPSP's allocations to a beneficiary from an employer may not exceed the lesser of half the money purchase limit and 18% of compensation (half the limit across related employers, and pension adjustments within the limit and 18%); the employer deducts contributions paid within 120 days of year end. A beneficiary includes what is received, less, on an elected single payment of employer shares, their growth over the plan's cost, which becomes the beneficiary's cost spread by value. Lump sums moved directly to an RPP, RRSP, RRIF, a DPSP with five beneficiaries or an ALDA for the employee or an entitled spouse are not income, except the part from allocations in a year the limits were broken. Proven: credits within the limits are at most half the money purchase limit; the election never excludes more than the shares' value; the inclusion never exceeds the receipts; periodic payments and transfers to small DPSPs are not sheltered; and the tainted part never is.
+
+**Lean:** [`Canteen.ITA.DeferredProfitSharing.Limits`](../../Canteen/ITA/S147/DeferredProfitSharing.lean#L33), [`Canteen.ITA.DeferredProfitSharing.withinLimits`](../../Canteen/ITA/S147/DeferredProfitSharing.lean#L45), [`Canteen.ITA.DeferredProfitSharing.employerDeduction`](../../Canteen/ITA/S147/DeferredProfitSharing.lean#L51), [`Canteen.ITA.DeferredProfitSharing.SharePayment`](../../Canteen/ITA/S147/DeferredProfitSharing.lean#L55), [`Canteen.ITA.DeferredProfitSharing.excluded`](../../Canteen/ITA/S147/DeferredProfitSharing.lean#L64), [`Canteen.ITA.DeferredProfitSharing.inclusion`](../../Canteen/ITA/S147/DeferredProfitSharing.lean#L67), [`Canteen.ITA.DeferredProfitSharing.shareCost`](../../Canteen/ITA/S147/DeferredProfitSharing.lean#L71), [`Canteen.ITA.DeferredProfitSharing.Dest`](../../Canteen/ITA/S147/DeferredProfitSharing.lean#L74), [`Canteen.ITA.DeferredProfitSharing.Transfer`](../../Canteen/ITA/S147/DeferredProfitSharing.lean#L78), [`Canteen.ITA.DeferredProfitSharing.Dest.allowed`](../../Canteen/ITA/S147/DeferredProfitSharing.lean#L90), [`Canteen.ITA.DeferredProfitSharing.sheltered`](../../Canteen/ITA/S147/DeferredProfitSharing.lean#L95), [`Canteen.ITA.DeferredProfitSharing.explain`](../../Canteen/ITA/S147/DeferredProfitSharing.lean#L99), [`Canteen.ITA.DeferredProfitSharing.credits_half`](../../Canteen/ITA/S147/DeferredProfitSharing.lean#L107), [`Canteen.ITA.DeferredProfitSharing.excluded_le`](../../Canteen/ITA/S147/DeferredProfitSharing.lean#L111), [`Canteen.ITA.DeferredProfitSharing.inclusion_le`](../../Canteen/ITA/S147/DeferredProfitSharing.lean#L117), [`Canteen.ITA.DeferredProfitSharing.periodic_not`](../../Canteen/ITA/S147/DeferredProfitSharing.lean#L120), [`Canteen.ITA.DeferredProfitSharing.tainted_out`](../../Canteen/ITA/S147/DeferredProfitSharing.lean#L123), [`Canteen.ITA.DeferredProfitSharing.small_dpsp`](../../Canteen/ITA/S147/DeferredProfitSharing.lean#L129), [`Canteen.ITA.DeferredProfitSharing.explain_sound`](../../Canteen/ITA/S147/DeferredProfitSharing.lean#L133)
+
+### R630. Pooled registered pension plans: contributions, distributions, death and transfers
+
+**Status:** proven · **Citation:** ITA 147.5(8), (10), (11), (13) to (22)
+
+A PRPP's trust is exempt; employers deduct contributions made within 120 days of year end, and a member's own contributions are RRSP premiums. Distributions are income of the member. On death without a successor member, the account's value less what goes to a qualifying survivor is deemed distributed to the member; a successor member simply takes over; survivors include what they receive; others include distributions less an amount the administrator designates out of the value at death; and the estate deducts any fall in value after death. Direct transfers for the member, a former spouse or a surviving spouse to another registered plan are tax-free. Proven: a successor member means no deemed distribution; survivors' amounts reduce it; the designation never exceeds the distribution and a full one leaves nothing taxable; only the member may transfer to an ALDA; and cash is never a tax-free transfer.
+
+**Lean:** [`Canteen.ITA.PooledPension.employerDeduction`](../../Canteen/ITA/S147_5/PooledPension.lean#L32), [`Canteen.ITA.PooledPension.rrspPremium`](../../Canteen/ITA/S147_5/PooledPension.lean#L36), [`Canteen.ITA.PooledPension.deemedOnDeath`](../../Canteen/ITA/S147_5/PooledPension.lean#L39), [`Canteen.ITA.PooledPension.maxDesignation`](../../Canteen/ITA/S147_5/PooledPension.lean#L43), [`Canteen.ITA.PooledPension.nonSurvivorInclusion`](../../Canteen/ITA/S147_5/PooledPension.lean#L47), [`Canteen.ITA.PooledPension.postDeathDeduction`](../../Canteen/ITA/S147_5/PooledPension.lean#L50), [`Canteen.ITA.PooledPension.Recipient`](../../Canteen/ITA/S147_5/PooledPension.lean#L53), [`Canteen.ITA.PooledPension.Dest`](../../Canteen/ITA/S147_5/PooledPension.lean#L57), [`Canteen.ITA.PooledPension.taxFree`](../../Canteen/ITA/S147_5/PooledPension.lean#L61), [`Canteen.ITA.PooledPension.explain`](../../Canteen/ITA/S147_5/PooledPension.lean#L65), [`Canteen.ITA.PooledPension.successor_none`](../../Canteen/ITA/S147_5/PooledPension.lean#L74), [`Canteen.ITA.PooledPension.survivors_reduce`](../../Canteen/ITA/S147_5/PooledPension.lean#L77), [`Canteen.ITA.PooledPension.designation_le`](../../Canteen/ITA/S147_5/PooledPension.lean#L80), [`Canteen.ITA.PooledPension.full_designation`](../../Canteen/ITA/S147_5/PooledPension.lean#L83), [`Canteen.ITA.PooledPension.alda_member`](../../Canteen/ITA/S147_5/PooledPension.lean#L86), [`Canteen.ITA.PooledPension.cash_taxed`](../../Canteen/ITA/S147_5/PooledPension.lean#L90), [`Canteen.ITA.PooledPension.explain_sound`](../../Canteen/ITA/S147_5/PooledPension.lean#L93)
+
+### R631. The overseas employment tax credit
+
+**Status:** proven · **Citation:** ITA 122.3
+
+A resident employed for more than six months by a specified employer on a foreign resource, construction, installation, agricultural or engineering contract deducts the proportion of tax that the lesser of the specified amount prorated by qualifying days and the specified percentage of the employment income is of net income. For 2013 to 2015 the amount and percentage blend $80,000 and 80% for contracts committed before March 29, 2012 with $60,000 and 60%, $40,000 and 40%, or $20,000 and 20%; from 2016 they are nil. Proven: from 2016 there is no credit, and the credit never exceeds the tax.
+
+**Lean:** [`Canteen.ITA.OverseasEmployment.Facts`](../../Canteen/ITA/S122_3/OverseasEmployment.lean#L32), [`Canteen.ITA.OverseasEmployment.phase`](../../Canteen/ITA/S122_3/OverseasEmployment.lean#L47), [`Canteen.ITA.OverseasEmployment.employment`](../../Canteen/ITA/S122_3/OverseasEmployment.lean#L52), [`Canteen.ITA.OverseasEmployment.specifiedAmount`](../../Canteen/ITA/S122_3/OverseasEmployment.lean#L54), [`Canteen.ITA.OverseasEmployment.specifiedBp`](../../Canteen/ITA/S122_3/OverseasEmployment.lean#L60), [`Canteen.ITA.OverseasEmployment.eligible`](../../Canteen/ITA/S122_3/OverseasEmployment.lean#L66), [`Canteen.ITA.OverseasEmployment.credit`](../../Canteen/ITA/S122_3/OverseasEmployment.lean#L69), [`Canteen.ITA.OverseasEmployment.explain`](../../Canteen/ITA/S122_3/OverseasEmployment.lean#L73), [`Canteen.ITA.OverseasEmployment.after_2015`](../../Canteen/ITA/S122_3/OverseasEmployment.lean#L82), [`Canteen.ITA.OverseasEmployment.credit_le`](../../Canteen/ITA/S122_3/OverseasEmployment.lean#L88), [`Canteen.ITA.OverseasEmployment.explain_sound`](../../Canteen/ITA/S122_3/OverseasEmployment.lean#L94)
 
 ### R70. A corporation's year, to taxable income and tax
 

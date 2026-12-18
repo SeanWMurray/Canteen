@@ -640,8 +640,13 @@ flowchart BT
   v631["Year of death income"]:::prov
   v632["Minimum tax foreign credit"]:::prov
   v633["Trust foreign income"]:::prov
-  v634["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v635["50(2) bad personal-use debts"]:::prov
+  v634["RDSP rollover"]:::prov
+  v635["Pension transfers"]:::prov
+  v636["Deferred profit sharing plans"]:::prov
+  v637["Pooled pension plans"]:::prov
+  v638["Overseas employment credit"]:::prov
+  v639["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v640["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -893,13 +898,13 @@ flowchart BT
   v64 --> v616
   v615 --> v619
   v107 --> v629
-  v19 --> v634
-  v20 --> v634
-  v32 --> v634
-  v80 --> v634
-  v71 --> v634
-  v81 --> v634
-  v73 --> v634
-  v35 --> v634
+  v19 --> v639
+  v20 --> v639
+  v32 --> v639
+  v80 --> v639
+  v71 --> v639
+  v81 --> v639
+  v73 --> v639
+  v35 --> v639
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

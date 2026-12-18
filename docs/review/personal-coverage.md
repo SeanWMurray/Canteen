@@ -55,10 +55,21 @@ The minimum tax special foreign tax credit (`SpecialForeignCredit`, R625): forei
 
 Flowing a trust's foreign income and tax (`TrustForeignIncome`, R626): designations within the income from each source, the beneficiary's share of foreign tax, and the trust's deductions (104(22) to (22.4)).
 
+RDSP rollovers and trust annuities (`RDSPRollover`, R627): eligible individuals, eligible proceeds and specified RDSP payments, the deduction, lifetime benefit trusts and qualifying trust annuities (60.011, 60.02(1), (2)); the transitional rules (60.02(3) to (6), 60.021, 60.022) remain.
+
+Transfers out of a registered pension plan (`PensionTransfers`, R628): money purchase, defined benefit (to the prescribed amount) and marriage breakdown transfers, the excess deemed paid and contributed, and the offsetting deduction (147.3(1), (4), (5), (9) to (11), (13.1)); the other transfers and revocation rules remain.
+
+Deferred profit sharing plans (`DeferredProfitSharing`, R629): the contribution limits, the employer's deduction, receipts and the employer share election, and tax-free transfers and their taint (147(5.1), (8), (10) to (10.2), (19) to (22)); the registration conditions (147(2)) remain.
+
+Pooled registered pension plans (`PooledPension`, R630): the exempt trust, employer and member contributions, distributions, death with and without a successor member, survivors and others with the administrator's designation, the post-death deduction, and tax-free transfers (147.5(8), (10), (11), (13) to (22)); registration, revocation and exempt-income contributions remain.
+
+The overseas employment tax credit (`OverseasEmployment`, R631): qualifying employment abroad, the specified amount and percentage and their 2013 to 2015 phase-out, and the credit as a proportion of tax (122.3).
+
 ## Still to encode
 
 | Area | Provisions |
 |---|---|
-| Registered plans | DPSPs (147), PRPPs (147.5), transfers between plans (147.3), rollovers on death (60.011 to 60.022) |
+| Registered plans | DPSP registration conditions (147(2)), PRPP registration, revocation and exempt-income contributions (147.5(2) to (7), (9), (12), (20), (23) to (35)), other transfers between plans (147.3(2), (3), (4.1), (6) to (8), (12) to (14.1)), the transitional rollover rules (60.02(3) to (6), 60.021, 60.022) |
 | Benefits and credits | The GST credit's one-time payments of 2020 and 2022-23 (122.5(3.001) to (3.03), (4.1) to (4.3)) |
 | Trusts | Definitions (108) |
+| Income and deductions | Annuity capital elements (58), retroactive lump-sum averaging (110.2, 120.31), commuter child care (63(4)), the support restriction on personal credits (118(5), (5.1)), fertility and surrogacy medical expenses (118.2(2.2), (2.21)), therapy time for the disability credit (118.3(1.1), (1.2)) |

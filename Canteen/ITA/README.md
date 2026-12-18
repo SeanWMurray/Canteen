@@ -623,6 +623,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S70/DeathIncome.lean`: Income in the year of death: accruals, rights or things, and testamentary debts (70(1) to (4), (7), (8))
 - `S127_54/SpecialForeignCredit.lean`: The minimum tax special foreign tax credit (127.5, 127.54)
 - `S104/TrustForeignIncome.lean`: Flowing a trust's foreign income and tax to beneficiaries (104(22) to (22.4))
+- `S60_02/RDSPRollover.lean`: Rolling registered savings into an RDSP or a qualifying trust annuity (60.011, 60.02(1), (2))
+- `S147_3/PensionTransfers.lean`: Transfers out of a registered pension plan (147.3(1), (4), (5), (9) to (11), (13.1))
+- `S147/DeferredProfitSharing.lean`: Deferred profit sharing plans: limits, deductions, receipts and transfers (147(5.1), (8), (10) to (10.2), (19) to (22))
+- `S147_5/PooledPension.lean`: Pooled registered pension plans: contributions, distributions, death and transfers (147.5(8), (10), (11), (13) to (22))
+- `S122_3/OverseasEmployment.lean`: The overseas employment tax credit (122.3)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
