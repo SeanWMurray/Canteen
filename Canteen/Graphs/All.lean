@@ -607,6 +607,11 @@ import Canteen.ITA.S118_02.DigitalNews
 import Canteen.ITA.S122_9.SchoolSupplies
 import Canteen.ITA.S122_92.Multigenerational
 import Canteen.ITA.S118_041.HomeAccessibility
+import Canteen.ITA.S122_5.GstSpecial
+import Canteen.ITA.S207_04.PlanInvestments
+import Canteen.ITA.S70.DeathIncome
+import Canteen.ITA.S127_54.SpecialForeignCredit
+import Canteen.ITA.S104.TrustForeignIncome
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1330,6 +1335,11 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S122_9.SchoolSupplies, "School supply credit"),
    (`Canteen.ITA.S122_92.Multigenerational, "Multigenerational renovation credit"),
    (`Canteen.ITA.S118_041.HomeAccessibility, "Home accessibility credit"),
+   (`Canteen.ITA.S122_5.GstSpecial, "GST credit special rules"),
+   (`Canteen.ITA.S207_04.PlanInvestments, "Plan investment taxes"),
+   (`Canteen.ITA.S70.DeathIncome, "Year of death income"),
+   (`Canteen.ITA.S127_54.SpecialForeignCredit, "Minimum tax foreign credit"),
+   (`Canteen.ITA.S104.TrustForeignIncome, "Trust foreign income"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

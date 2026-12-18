@@ -718,6 +718,11 @@ R618: proven
 R619: proven
 R620: proven
 R621: proven
+R622: proven
+R623: proven
+R624: proven
+R625: proven
+R626: proven
 R70: proven
 R87: proven
 R94: proven

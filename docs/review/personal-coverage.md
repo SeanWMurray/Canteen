@@ -45,11 +45,20 @@ The multigenerational home renovation credit (`Multigenerational`, R620): qualif
 
 The home accessibility credit (`HomeAccessibility`, R621): qualifying and eligible individuals, eligible dwellings, qualifying renovations and the eleven exclusions from qualifying expenditures, condominium and trust shares, the credit, and the $20,000 caps per person and per dwelling (118.041).
 
+The GST/HST credit's special rules (`GstSpecial`, R622): the January 2026 top-up, the enhanced credit paid from July 2026 to April 2031 in place of the regular one, shared custody, payments under $50 paid at once, the designated spouse and dependants claimed by several (122.5(3.004) to (6)); the 2020 and 2022-23 one-time payments remain.
+
+Prohibited and non-qualified investments and advantages (`PlanInvestments`, R623): the 50% tax and its refund, joint liability, the advantage tax and who pays it, waivers, the income on waived excess, and the return (207.04 to 207.07).
+
+Income in the year of death (`DeathIncome`, R624): periodic amounts accrued to death, rights or things and the separate return, distributions to beneficiaries, the election deadline, and spouse trusts with testamentary debts, the 18-month return and the listed value excess (70(1) to (4), (7), (8)).
+
+The minimum tax special foreign tax credit (`SpecialForeignCredit`, R625): foreign income and taxes, the credit as the greater of the section 126 credits and the lesser of foreign taxes and 20.5% of foreign income, and the minimum amount less the credit (127.5, 127.54).
+
+Flowing a trust's foreign income and tax (`TrustForeignIncome`, R626): designations within the income from each source, the beneficiary's share of foreign tax, and the trust's deductions (104(22) to (22.4)).
+
 ## Still to encode
 
 | Area | Provisions |
 |---|---|
-| Registered plans | DPSPs (147), PRPPs (147.5), transfers between plans (147.3), rollovers on death (60.011 to 60.022), the other Part XI.01 taxes (207.04 to 207.07) |
-| Benefits and credits | The GST credit's special payments and shared custody (122.5) |
-| Trusts | Foreign source income (104(22) to (22.4)), definitions (108) |
-| Other | the year of death (70(1), (7)), the minimum tax foreign tax credit (127.54) |
+| Registered plans | DPSPs (147), PRPPs (147.5), transfers between plans (147.3), rollovers on death (60.011 to 60.022) |
+| Benefits and credits | The GST credit's one-time payments of 2020 and 2022-23 (122.5(3.001) to (3.03), (4.1) to (4.3)) |
+| Trusts | Definitions (108) |

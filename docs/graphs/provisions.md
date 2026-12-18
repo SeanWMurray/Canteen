@@ -635,8 +635,13 @@ flowchart BT
   v626["School supply credit"]:::prov
   v627["Multigenerational renovation credit"]:::prov
   v628["Home accessibility credit"]:::prov
-  v629["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v630["50(2) bad personal-use debts"]:::prov
+  v629["GST credit special rules"]:::prov
+  v630["Plan investment taxes"]:::prov
+  v631["Year of death income"]:::prov
+  v632["Minimum tax foreign credit"]:::prov
+  v633["Trust foreign income"]:::prov
+  v634["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v635["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -887,13 +892,14 @@ flowchart BT
   v216 --> v611
   v64 --> v616
   v615 --> v619
-  v19 --> v629
-  v20 --> v629
-  v32 --> v629
-  v80 --> v629
-  v71 --> v629
-  v81 --> v629
-  v73 --> v629
-  v35 --> v629
+  v107 --> v629
+  v19 --> v634
+  v20 --> v634
+  v32 --> v634
+  v80 --> v634
+  v71 --> v634
+  v81 --> v634
+  v73 --> v634
+  v35 --> v634
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

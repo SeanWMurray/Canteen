@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 661 statements:** 642 proven, 16 encoded, 3 not formalized.
+**Status of the 666 statements:** 647 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -660,17 +660,22 @@ graph TD
   n647["R619 · The eligible educator school supply tax credit"]:::proven
   n648["R620 · The multigenerational home renovation tax credit"]:::proven
   n649["R621 · The home accessibility tax credit: who, what and how much"]:::proven
-  n650["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n651["R87 · The student loan interest credit"]:::proven
-  n652["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n653["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
-  n654["R35 · An individual's year, to taxable income and tax"]:::proven
-  n655["R48 · The minimum tax"]:::proven
-  n656["R11 · The principal residence exemption"]:::proven
-  n657["R2 · Cost of the substituted property"]:::proven
-  n658["N1 · Inputs decided by other provisions"]:::notFormalized
-  n659["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n660["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n650["R622 · The GST/HST credit: the 2026 top-up, the enhanced credit, shared custody and lump sums"]:::proven
+  n651["R623 · Registered plans: prohibited and non-qualified investments and advantages"]:::proven
+  n652["R624 · Income in the year of death: accruals, rights or things, and testamentary debts"]:::proven
+  n653["R625 · The minimum tax special foreign tax credit"]:::proven
+  n654["R626 · Flowing a trust's foreign income and tax to beneficiaries"]:::proven
+  n655["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n656["R87 · The student loan interest credit"]:::proven
+  n657["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n658["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
+  n659["R35 · An individual's year, to taxable income and tax"]:::proven
+  n660["R48 · The minimum tax"]:::proven
+  n661["R11 · The principal residence exemption"]:::proven
+  n662["R2 · Cost of the substituted property"]:::proven
+  n663["N1 · Inputs decided by other provisions"]:::notFormalized
+  n664["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n665["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1807,60 +1812,61 @@ graph TD
   n180 --> n632
   n238 --> n633
   n637 --> n640
-  n44 --> n650
-  n45 --> n650
-  n57 --> n650
-  n60 --> n650
-  n77 --> n650
-  n78 --> n650
-  n80 --> n650
-  n101 --> n650
-  n102 --> n650
-  n103 --> n650
-  n652 --> n653
-  n44 --> n654
-  n45 --> n654
-  n53 --> n654
-  n55 --> n654
-  n56 --> n654
-  n58 --> n654
-  n73 --> n654
-  n74 --> n654
-  n75 --> n654
-  n76 --> n654
-  n81 --> n654
-  n82 --> n654
-  n83 --> n654
-  n84 --> n654
-  n85 --> n654
-  n87 --> n654
-  n88 --> n654
-  n89 --> n654
-  n90 --> n654
-  n91 --> n654
-  n92 --> n654
-  n93 --> n654
-  n94 --> n654
-  n97 --> n654
-  n100 --> n654
-  n651 --> n654
-  n652 --> n654
-  n654 --> n655
-  n44 --> n656
-  n50 --> n656
-  n11 --> n657
-  n1 --> n658
-  n5 --> n658
-  n6 --> n658
-  n8 --> n658
-  n37 --> n658
+  n129 --> n650
+  n44 --> n655
+  n45 --> n655
+  n57 --> n655
+  n60 --> n655
+  n77 --> n655
+  n78 --> n655
+  n80 --> n655
+  n101 --> n655
+  n102 --> n655
+  n103 --> n655
   n657 --> n658
-  n38 --> n658
-  n30 --> n659
-  n32 --> n660
-  n34 --> n660
-  n39 --> n660
-  n42 --> n660
+  n44 --> n659
+  n45 --> n659
+  n53 --> n659
+  n55 --> n659
+  n56 --> n659
+  n58 --> n659
+  n73 --> n659
+  n74 --> n659
+  n75 --> n659
+  n76 --> n659
+  n81 --> n659
+  n82 --> n659
+  n83 --> n659
+  n84 --> n659
+  n85 --> n659
+  n87 --> n659
+  n88 --> n659
+  n89 --> n659
+  n90 --> n659
+  n91 --> n659
+  n92 --> n659
+  n93 --> n659
+  n94 --> n659
+  n97 --> n659
+  n100 --> n659
+  n656 --> n659
+  n657 --> n659
+  n659 --> n660
+  n44 --> n661
+  n50 --> n661
+  n11 --> n662
+  n1 --> n663
+  n5 --> n663
+  n6 --> n663
+  n8 --> n663
+  n37 --> n663
+  n662 --> n663
+  n38 --> n663
+  n30 --> n664
+  n32 --> n665
+  n34 --> n665
+  n39 --> n665
+  n42 --> n665
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2527,17 +2533,22 @@ graph TD
   n647["R619"]:::proven
   n648["R620"]:::proven
   n649["R621"]:::proven
-  n650["R70"]:::proven
-  n651["R87"]:::proven
-  n652["R94"]:::proven
-  n653["R609"]:::proven
-  n654["R35"]:::proven
-  n655["R48"]:::proven
-  n656["R11"]:::proven
-  n657["R2"]:::proven
-  n658["N1"]:::notFormalized
-  n659["N2"]:::notFormalized
-  n660["N4"]:::notFormalized
+  n650["R622"]:::proven
+  n651["R623"]:::proven
+  n652["R624"]:::proven
+  n653["R625"]:::proven
+  n654["R626"]:::proven
+  n655["R70"]:::proven
+  n656["R87"]:::proven
+  n657["R94"]:::proven
+  n658["R609"]:::proven
+  n659["R35"]:::proven
+  n660["R48"]:::proven
+  n661["R11"]:::proven
+  n662["R2"]:::proven
+  n663["N1"]:::notFormalized
+  n664["N2"]:::notFormalized
+  n665["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3762,69 +3773,70 @@ graph TD
   n180 --> n632
   n238 --> n633
   n637 --> n640
-  n44 --> n650
-  n57 --> n650
-  n45 --> n650
-  n101 --> n650
-  n102 --> n650
-  n103 --> n650
-  n78 --> n650
-  n77 --> n650
-  n80 --> n650
-  n60 -.-> n650
-  n652 --> n653
-  n93 --> n654
-  n55 --> n654
-  n94 --> n654
-  n81 --> n654
-  n91 --> n654
-  n84 --> n654
-  n58 --> n654
-  n87 --> n654
-  n97 --> n654
-  n652 --> n654
-  n44 --> n654
-  n73 --> n654
-  n56 --> n654
-  n100 --> n654
-  n92 --> n654
-  n85 --> n654
-  n53 --> n654
-  n45 --> n654
-  n89 --> n654
-  n90 --> n654
-  n651 --> n654
-  n82 --> n654
-  n74 --> n654
-  n83 --> n654
-  n76 --> n654
-  n75 --> n654
-  n88 -.-> n654
-  n55 --> n655
-  n654 --> n655
-  n81 --> n655
-  n91 --> n655
-  n84 --> n655
-  n58 --> n655
-  n87 --> n655
-  n73 --> n655
+  n129 --> n650
+  n44 --> n655
+  n57 --> n655
   n45 --> n655
-  n100 --> n655
-  n44 -.-> n656
-  n50 -.-> n656
-  n11 -.-> n657
-  n1 -.-> n658
-  n5 -.-> n658
-  n6 -.-> n658
-  n8 -.-> n658
-  n37 -.-> n658
-  n657 -.-> n658
-  n38 -.-> n658
-  n30 -.-> n659
-  n32 -.-> n660
-  n34 -.-> n660
-  n39 -.-> n660
-  n42 -.-> n660
+  n101 --> n655
+  n102 --> n655
+  n103 --> n655
+  n78 --> n655
+  n77 --> n655
+  n80 --> n655
+  n60 -.-> n655
+  n657 --> n658
+  n93 --> n659
+  n55 --> n659
+  n94 --> n659
+  n81 --> n659
+  n91 --> n659
+  n84 --> n659
+  n58 --> n659
+  n87 --> n659
+  n97 --> n659
+  n657 --> n659
+  n44 --> n659
+  n73 --> n659
+  n56 --> n659
+  n100 --> n659
+  n92 --> n659
+  n85 --> n659
+  n53 --> n659
+  n45 --> n659
+  n89 --> n659
+  n90 --> n659
+  n656 --> n659
+  n82 --> n659
+  n74 --> n659
+  n83 --> n659
+  n76 --> n659
+  n75 --> n659
+  n88 -.-> n659
+  n55 --> n660
+  n659 --> n660
+  n81 --> n660
+  n91 --> n660
+  n84 --> n660
+  n58 --> n660
+  n87 --> n660
+  n73 --> n660
+  n45 --> n660
+  n100 --> n660
+  n44 -.-> n661
+  n50 -.-> n661
+  n11 -.-> n662
+  n1 -.-> n663
+  n5 -.-> n663
+  n6 -.-> n663
+  n8 -.-> n663
+  n37 -.-> n663
+  n662 -.-> n663
+  n38 -.-> n663
+  n30 -.-> n664
+  n32 -.-> n665
+  n34 -.-> n665
+  n39 -.-> n665
+  n42 -.-> n665
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -9043,6 +9055,46 @@ An eligible individual is deemed to have paid on account of tax, for the year a 
 A qualifying individual (65 or older, or eligible for the disability credit), or an eligible individual for them (a spouse, someone entitled to the disability credit transfer, or a caregiver of one 65 or older), may deduct the appropriate percentage of the lesser of $20,000 and the qualifying expenditures on an eligible dwelling: outlays on an enduring renovation for access, mobility or safety, excluding appliances, independently usable property, routine repairs, financing, value-raising or income-earning outlays, unregistered related suppliers, private reimbursements and medical expense claims, but including notified condominium and trust shares. Everyone together may claim $20,000 a year for one qualifying individual or dwelling. Proven: the credit is at most $3,000; government assistance does not reduce it; excluded outlays count for nothing; a relative's home does not qualify while the qualifying individual keeps their own; and a renovation not for access or safety gets nothing.
 
 **Lean:** [`Canteen.ITA.HomeAccessibility.appropriate`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L38), [`Canteen.ITA.HomeAccessibility.qualifying`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L41), [`Canteen.ITA.HomeAccessibility.Kind`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L44), [`Canteen.ITA.HomeAccessibility.Outlay`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L59), [`Canteen.ITA.HomeAccessibility.qualifyingExpenditure`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L71), [`Canteen.ITA.HomeAccessibility.Claim`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L75), [`Canteen.ITA.HomeAccessibility.Claim.eligibleDwelling`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L96), [`Canteen.ITA.HomeAccessibility.Claim.allowed`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L100), [`Canteen.ITA.HomeAccessibility.total`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L103), [`Canteen.ITA.HomeAccessibility.credit`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L105), [`Canteen.ITA.HomeAccessibility.sharedOk`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L109), [`Canteen.ITA.HomeAccessibility.explain`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L112), [`Canteen.ITA.HomeAccessibility.credit_le`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L122), [`Canteen.ITA.HomeAccessibility.grant_ignored`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L132), [`Canteen.ITA.HomeAccessibility.excluded`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L136), [`Canteen.ITA.HomeAccessibility.own_home`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L140), [`Canteen.ITA.HomeAccessibility.not_accessibility`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L144), [`Canteen.ITA.HomeAccessibility.explain_sound`](../../Canteen/ITA/S118_041/HomeAccessibility.lean#L148)
+
+### R622. The GST/HST credit: the 2026 top-up, the enhanced credit, shared custody and lump sums
+
+**Status:** proven · **Citation:** ITA 122.5(3.004), (3.005), (3.01), (3.06), (3.1), (3.2), (4.4) to (4.6), (5), (6) · **Uses:** R100
+
+In January 2026 an eligible individual receives a one-time top-up on the 2024 taxation year of a quarter of the credit computed at three times the amounts and rates, less the regular quarterly payment, which is half the year's credit. From July 2026 to April 2031 the regular payments are nil and an enhanced credit of $445, $234, 2% of income over $11,564 and 5% of adjusted income over $46,432 is paid instead. A shared-custody parent receives the average of the payments with and without the shared children; payments that will all be under $50 are paid at once; one spouse is designated; and a child claimed by several is the dependant of the one agreed, the child benefit recipients, or the one the Minister designates. Proven: lumping changes neither the total nor the number of payments; in the enhanced years the regular payment gives way; without shared custody the shared formula gives the ordinary payment; the top-up is for 2024 only; and an agreement settles whose dependant a child is.
+
+**Lean:** [`Canteen.ITA.GstSpecial.Amounts`](../../Canteen/ITA/S122_5/GstSpecial.lean#L32), [`Canteen.ITA.GstSpecial.topUpAmounts`](../../Canteen/ITA/S122_5/GstSpecial.lean#L42), [`Canteen.ITA.GstSpecial.enhancedAmounts`](../../Canteen/ITA/S122_5/GstSpecial.lean#L45), [`Canteen.ITA.GstSpecial.annualWith`](../../Canteen/ITA/S122_5/GstSpecial.lean#L48), [`Canteen.ITA.GstSpecial.enhancedYear`](../../Canteen/ITA/S122_5/GstSpecial.lean#L57), [`Canteen.ITA.GstSpecial.payment`](../../Canteen/ITA/S122_5/GstSpecial.lean#L60), [`Canteen.ITA.GstSpecial.without`](../../Canteen/ITA/S122_5/GstSpecial.lean#L64), [`Canteen.ITA.GstSpecial.sharedPayment`](../../Canteen/ITA/S122_5/GstSpecial.lean#L69), [`Canteen.ITA.GstSpecial.topUp`](../../Canteen/ITA/S122_5/GstSpecial.lean#L72), [`Canteen.ITA.GstSpecial.lump`](../../Canteen/ITA/S122_5/GstSpecial.lean#L76), [`Canteen.ITA.GstSpecial.schedule`](../../Canteen/ITA/S122_5/GstSpecial.lean#L81), [`Canteen.ITA.GstSpecial.dependantOf`](../../Canteen/ITA/S122_5/GstSpecial.lean#L86), [`Canteen.ITA.GstSpecial.explain`](../../Canteen/ITA/S122_5/GstSpecial.lean#L93), [`Canteen.ITA.GstSpecial.zeros_sum`](../../Canteen/ITA/S122_5/GstSpecial.lean#L104), [`Canteen.ITA.GstSpecial.lump_sum`](../../Canteen/ITA/S122_5/GstSpecial.lean#L109), [`Canteen.ITA.GstSpecial.lump_length`](../../Canteen/ITA/S122_5/GstSpecial.lean#L118), [`Canteen.ITA.GstSpecial.enhanced_replaces`](../../Canteen/ITA/S122_5/GstSpecial.lean#L127), [`Canteen.ITA.GstSpecial.shared_none`](../../Canteen/ITA/S122_5/GstSpecial.lean#L132), [`Canteen.ITA.GstSpecial.top_up_once`](../../Canteen/ITA/S122_5/GstSpecial.lean#L137), [`Canteen.ITA.GstSpecial.agreement_settles`](../../Canteen/ITA/S122_5/GstSpecial.lean#L141)
+
+### R623. Registered plans: prohibited and non-qualified investments and advantages
+
+**Status:** proven · **Citation:** ITA 207.04(1) to (6), 207.05(1) to (3), 207.06, 207.061, 207.07
+
+When the trust of a TFSA, RRSP, RRIF, RESP, RDSP or FHSA acquires a prohibited or non-qualified investment (both counting as prohibited), the controlling individual pays 50% of its value, refunded on a disposition by the end of the next year unless they knew or ought to have known; RESP subscribers and RDSP holders are jointly liable. An advantage is taxed at the benefit's value, the loan's amount or the strip's amount, payable by the issuer if it extended the advantage. The Minister may waive TFSA and FHSA excess taxes on reasonable error and prompt withdrawal, and the others where just and equitable; the return and balance are due by the end of June. Proven: both is prohibited; the tax never exceeds the value; the refund never exceeds the tax, and is nil if they knew or held on too long; an issuer's advantage is the issuer's tax; and the balance due never exceeds the tax.
+
+**Lean:** [`Canteen.ITA.PlanInvestments.Plan`](../../Canteen/ITA/S207_04/PlanInvestments.lean#L34), [`Canteen.ITA.PlanInvestments.Status`](../../Canteen/ITA/S207_04/PlanInvestments.lean#L38), [`Canteen.ITA.PlanInvestments.status`](../../Canteen/ITA/S207_04/PlanInvestments.lean#L43), [`Canteen.ITA.PlanInvestments.Acquisition`](../../Canteen/ITA/S207_04/PlanInvestments.lean#L47), [`Canteen.ITA.PlanInvestments.tax`](../../Canteen/ITA/S207_04/PlanInvestments.lean#L62), [`Canteen.ITA.PlanInvestments.refund`](../../Canteen/ITA/S207_04/PlanInvestments.lean#L66), [`Canteen.ITA.PlanInvestments.jointlyLiable`](../../Canteen/ITA/S207_04/PlanInvestments.lean#L72), [`Canteen.ITA.PlanInvestments.Advantage`](../../Canteen/ITA/S207_04/PlanInvestments.lean#L75), [`Canteen.ITA.PlanInvestments.advantageTax`](../../Canteen/ITA/S207_04/PlanInvestments.lean#L82), [`Canteen.ITA.PlanInvestments.Payer`](../../Canteen/ITA/S207_04/PlanInvestments.lean#L86), [`Canteen.ITA.PlanInvestments.advantagePayer`](../../Canteen/ITA/S207_04/PlanInvestments.lean#L90), [`Canteen.ITA.PlanInvestments.mayWaiveExcess`](../../Canteen/ITA/S207_04/PlanInvestments.lean#L93), [`Canteen.ITA.PlanInvestments.balanceDue`](../../Canteen/ITA/S207_04/PlanInvestments.lean#L98), [`Canteen.ITA.PlanInvestments.dueYear`](../../Canteen/ITA/S207_04/PlanInvestments.lean#L101), [`Canteen.ITA.PlanInvestments.refundable`](../../Canteen/ITA/S207_04/PlanInvestments.lean#L104), [`Canteen.ITA.PlanInvestments.explain`](../../Canteen/ITA/S207_04/PlanInvestments.lean#L107), [`Canteen.ITA.PlanInvestments.both_prohibited`](../../Canteen/ITA/S207_04/PlanInvestments.lean#L117), [`Canteen.ITA.PlanInvestments.tax_le`](../../Canteen/ITA/S207_04/PlanInvestments.lean#L120), [`Canteen.ITA.PlanInvestments.refund_le`](../../Canteen/ITA/S207_04/PlanInvestments.lean#L127), [`Canteen.ITA.PlanInvestments.knew_no_refund`](../../Canteen/ITA/S207_04/PlanInvestments.lean#L135), [`Canteen.ITA.PlanInvestments.late_no_refund`](../../Canteen/ITA/S207_04/PlanInvestments.lean#L139), [`Canteen.ITA.PlanInvestments.issuer_pays`](../../Canteen/ITA/S207_04/PlanInvestments.lean#L144), [`Canteen.ITA.PlanInvestments.balance_le`](../../Canteen/ITA/S207_04/PlanInvestments.lean#L147), [`Canteen.ITA.PlanInvestments.explain_sound`](../../Canteen/ITA/S207_04/PlanInvestments.lean#L150)
+
+### R624. Income in the year of death: accruals, rights or things, and testamentary debts
+
+**Status:** proven · **Citation:** ITA 70(1) to (4), (7), (8)
+
+Periodic amounts unpaid at death are income of the year of death to the extent accrued day by day. Rights or things (amounts that would have been income when realized, other than capital property, life insurance, inventory land and resource property) are income of that year at their value, unless the legal representative elects, within a year of death or 90 days of assessment, a separate return; those distributed to beneficiaries in time are theirs. Where testamentary debts would taint a spouse trust, the return is due in 18 months and properties covering the non-qualifying debts may be listed out of the rollover, a designated property bearing a proportional gain or loss. Proven: no more accrues than the amount; capital property is never a right or thing; distributions go to the beneficiary; without the election nothing is on a separate return; the deadline is at least a year after death; and the designated property bears at most its gain, all of it with no excess.
+
+**Lean:** [`Canteen.ITA.DeathIncome.accrued`](../../Canteen/ITA/S70/DeathIncome.lean#L33), [`Canteen.ITA.DeathIncome.Kind`](../../Canteen/ITA/S70/DeathIncome.lean#L37), [`Canteen.ITA.DeathIncome.rightOrThing`](../../Canteen/ITA/S70/DeathIncome.lean#L48), [`Canteen.ITA.DeathIncome.Right`](../../Canteen/ITA/S70/DeathIncome.lean#L51), [`Canteen.ITA.DeathIncome.Where`](../../Canteen/ITA/S70/DeathIncome.lean#L58), [`Canteen.ITA.DeathIncome.placement`](../../Canteen/ITA/S70/DeathIncome.lean#L63), [`Canteen.ITA.DeathIncome.electionDeadline`](../../Canteen/ITA/S70/DeathIncome.lean#L70), [`Canteen.ITA.DeathIncome.separateIncome`](../../Canteen/ITA/S70/DeathIncome.lean#L74), [`Canteen.ITA.DeathIncome.filingMonths`](../../Canteen/ITA/S70/DeathIncome.lean#L78), [`Canteen.ITA.DeathIncome.validListing`](../../Canteen/ITA/S70/DeathIncome.lean#L81), [`Canteen.ITA.DeathIncome.designatedAmount`](../../Canteen/ITA/S70/DeathIncome.lean#L84), [`Canteen.ITA.DeathIncome.trustCost`](../../Canteen/ITA/S70/DeathIncome.lean#L89), [`Canteen.ITA.DeathIncome.explain`](../../Canteen/ITA/S70/DeathIncome.lean#L93), [`Canteen.ITA.DeathIncome.accrued_le`](../../Canteen/ITA/S70/DeathIncome.lean#L102), [`Canteen.ITA.DeathIncome.capital_elsewhere`](../../Canteen/ITA/S70/DeathIncome.lean#L110), [`Canteen.ITA.DeathIncome.distributed_to_beneficiary`](../../Canteen/ITA/S70/DeathIncome.lean#L114), [`Canteen.ITA.DeathIncome.no_election`](../../Canteen/ITA/S70/DeathIncome.lean#L119), [`Canteen.ITA.DeathIncome.deadline_ge`](../../Canteen/ITA/S70/DeathIncome.lean#L126), [`Canteen.ITA.DeathIncome.designated_le`](../../Canteen/ITA/S70/DeathIncome.lean#L129), [`Canteen.ITA.DeathIncome.no_excess`](../../Canteen/ITA/S70/DeathIncome.lean#L135), [`Canteen.ITA.DeathIncome.explain_sound`](../../Canteen/ITA/S70/DeathIncome.lean#L139)
+
+### R625. The minimum tax special foreign tax credit
+
+**Status:** proven · **Citation:** ITA 127.5, 127.54
+
+Under the minimum tax an individual deducts a special foreign tax credit: the greater of the section 126 credits and the lesser of foreign taxes (business-income taxes plus 2/3 of non-business-income taxes) and 20.5% of foreign income (foreign business income plus foreign-source income taxed abroad, gains at 1/1). The tax payable is the greater of the regular tax and the minimum amount less that credit. Proven: the credit is at least the section 126 credits and at least the lesser of foreign taxes and 20.5% of foreign income; it can only lower the minimum tax; and the regular tax is always payable.
+
+**Lean:** [`Canteen.ITA.SpecialForeignCredit.Facts`](../../Canteen/ITA/S127_54/SpecialForeignCredit.lean#L25), [`Canteen.ITA.SpecialForeignCredit.foreignIncome`](../../Canteen/ITA/S127_54/SpecialForeignCredit.lean#L36), [`Canteen.ITA.SpecialForeignCredit.foreignTaxes`](../../Canteen/ITA/S127_54/SpecialForeignCredit.lean#L38), [`Canteen.ITA.SpecialForeignCredit.credit`](../../Canteen/ITA/S127_54/SpecialForeignCredit.lean#L40), [`Canteen.ITA.SpecialForeignCredit.taxPayable`](../../Canteen/ITA/S127_54/SpecialForeignCredit.lean#L43), [`Canteen.ITA.SpecialForeignCredit.explain`](../../Canteen/ITA/S127_54/SpecialForeignCredit.lean#L46), [`Canteen.ITA.SpecialForeignCredit.credit_ge_126`](../../Canteen/ITA/S127_54/SpecialForeignCredit.lean#L56), [`Canteen.ITA.SpecialForeignCredit.credit_ge_special`](../../Canteen/ITA/S127_54/SpecialForeignCredit.lean#L59), [`Canteen.ITA.SpecialForeignCredit.payable_le`](../../Canteen/ITA/S127_54/SpecialForeignCredit.lean#L63), [`Canteen.ITA.SpecialForeignCredit.regular_le`](../../Canteen/ITA/S127_54/SpecialForeignCredit.lean#L67), [`Canteen.ITA.SpecialForeignCredit.explain_sound`](../../Canteen/ITA/S127_54/SpecialForeignCredit.lean#L70)
+
+### R626. Flowing a trust's foreign income and tax to beneficiaries
+
+**Status:** proven · **Citation:** ITA 104(22) to (22.4)
+
+A trust resident in Canada throughout the year may designate, in respect of a beneficiary, part of its income from a foreign source that was included in the beneficiary's income, if its designations for the source do not exceed its income from it; for the foreign tax credit the amount is then the beneficiary's income from that source, and the beneficiary is deemed to have paid the trust's foreign tax on it in proportion. The trust deducts what it designates from its own income and tax for the source. Proven: a non-resident trust, or one that over-designates, flows nothing; each beneficiary's tax is at most the trust's; and a beneficiary taking all the income takes all the tax.
+
+**Lean:** [`Canteen.ITA.TrustForeignIncome.Source`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L26), [`Canteen.ITA.TrustForeignIncome.Designation`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L36), [`Canteen.ITA.TrustForeignIncome.withinIncome`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L46), [`Canteen.ITA.TrustForeignIncome.flowedIncome`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L49), [`Canteen.ITA.TrustForeignIncome.flowedTax`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L53), [`Canteen.ITA.TrustForeignIncome.trustIncome`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L57), [`Canteen.ITA.TrustForeignIncome.trustTax`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L60), [`Canteen.ITA.TrustForeignIncome.explain`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L63), [`Canteen.ITA.TrustForeignIncome.non_resident`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L73), [`Canteen.ITA.TrustForeignIncome.over_designated`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L78), [`Canteen.ITA.TrustForeignIncome.tax_le`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L83), [`Canteen.ITA.TrustForeignIncome.all_to_one`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L90), [`Canteen.ITA.TrustForeignIncome.explain_sound`](../../Canteen/ITA/S104/TrustForeignIncome.lean#L97)
 
 ### R70. A corporation's year, to taxable income and tax
 

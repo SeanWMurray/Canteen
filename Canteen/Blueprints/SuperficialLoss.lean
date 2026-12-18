@@ -620,6 +620,11 @@ import Canteen.ITA.S118_02.DigitalNews
 import Canteen.ITA.S122_9.SchoolSupplies
 import Canteen.ITA.S122_92.Multigenerational
 import Canteen.ITA.S118_041.HomeAccessibility
+import Canteen.ITA.S122_5.GstSpecial
+import Canteen.ITA.S207_04.PlanInvestments
+import Canteen.ITA.S70.DeathIncome
+import Canteen.ITA.S127_54.SpecialForeignCredit
+import Canteen.ITA.S104.TrustForeignIncome
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -9843,6 +9848,91 @@ def blueprint : Blueprint where
             ``HomeAccessibility.explain, ``HomeAccessibility.credit_le, ``HomeAccessibility.grant_ignored,
             ``HomeAccessibility.excluded, ``HomeAccessibility.own_home, ``HomeAccessibility.not_accessibility,
             ``HomeAccessibility.explain_sound],
+          uses := [] },
+        { id := "R622", kind := .law, title := "The GST/HST credit: the 2026 top-up, the enhanced credit, shared custody and lump sums", citation := "ITA 122.5(3.004), (3.005), (3.01), (3.06), (3.1), (3.2), (4.4) to (4.6), (5), (6)"
+          statement := "In January 2026 an eligible individual receives a one-time top-up on the 2024 taxation year of a quarter " ++
+            "of the credit computed at three times the amounts and rates, less the regular quarterly payment, which " ++
+            "is half the year's credit. From July 2026 to April 2031 the regular payments are nil and an enhanced " ++
+            "credit of $445, $234, 2% of income over $11,564 and 5% of adjusted income over $46,432 is paid instead. " ++
+            "A shared-custody parent receives the average of the payments with and without the shared children; " ++
+            "payments that will all be under $50 are paid at once; one spouse is designated; and a child claimed by " ++
+            "several is the dependant of the one agreed, the child benefit recipients, or the one the Minister " ++
+            "designates. Proven: lumping changes neither the total nor the number of payments; in the enhanced years " ++
+            "the regular payment gives way; without shared custody the shared formula gives the ordinary payment; the " ++
+            "top-up is for 2024 only; and an agreement settles whose dependant a child is."
+          lean := [``GstSpecial.Amounts, ``GstSpecial.topUpAmounts, ``GstSpecial.enhancedAmounts,
+            ``GstSpecial.annualWith, ``GstSpecial.enhancedYear, ``GstSpecial.payment, ``GstSpecial.without,
+            ``GstSpecial.sharedPayment, ``GstSpecial.topUp, ``GstSpecial.lump, ``GstSpecial.schedule,
+            ``GstSpecial.dependantOf, ``GstSpecial.explain, ``GstSpecial.zeros_sum, ``GstSpecial.lump_sum,
+            ``GstSpecial.lump_length, ``GstSpecial.enhanced_replaces, ``GstSpecial.shared_none,
+            ``GstSpecial.top_up_once, ``GstSpecial.agreement_settles],
+          uses := ["R100"] },
+        { id := "R623", kind := .law, title := "Registered plans: prohibited and non-qualified investments and advantages", citation := "ITA 207.04(1) to (6), 207.05(1) to (3), 207.06, 207.061, 207.07"
+          statement := "When the trust of a TFSA, RRSP, RRIF, RESP, RDSP or FHSA acquires a prohibited or non-qualified " ++
+            "investment (both counting as prohibited), the controlling individual pays 50% of its value, refunded on " ++
+            "a disposition by the end of the next year unless they knew or ought to have known; RESP subscribers and " ++
+            "RDSP holders are jointly liable. An advantage is taxed at the benefit's value, the loan's amount or the " ++
+            "strip's amount, payable by the issuer if it extended the advantage. The Minister may waive TFSA and FHSA " ++
+            "excess taxes on reasonable error and prompt withdrawal, and the others where just and equitable; the " ++
+            "return and balance are due by the end of June. Proven: both is prohibited; the tax never exceeds the " ++
+            "value; the refund never exceeds the tax, and is nil if they knew or held on too long; an issuer's " ++
+            "advantage is the issuer's tax; and the balance due never exceeds the tax."
+          lean := [``PlanInvestments.Plan, ``PlanInvestments.Status, ``PlanInvestments.status,
+            ``PlanInvestments.Acquisition, ``PlanInvestments.tax, ``PlanInvestments.refund,
+            ``PlanInvestments.jointlyLiable, ``PlanInvestments.Advantage, ``PlanInvestments.advantageTax,
+            ``PlanInvestments.Payer, ``PlanInvestments.advantagePayer, ``PlanInvestments.mayWaiveExcess,
+            ``PlanInvestments.balanceDue, ``PlanInvestments.dueYear, ``PlanInvestments.refundable,
+            ``PlanInvestments.explain, ``PlanInvestments.both_prohibited, ``PlanInvestments.tax_le,
+            ``PlanInvestments.refund_le, ``PlanInvestments.knew_no_refund, ``PlanInvestments.late_no_refund,
+            ``PlanInvestments.issuer_pays, ``PlanInvestments.balance_le, ``PlanInvestments.explain_sound],
+          uses := [] },
+        { id := "R624", kind := .law, title := "Income in the year of death: accruals, rights or things, and testamentary debts", citation := "ITA 70(1) to (4), (7), (8)"
+          statement := "Periodic amounts unpaid at death are income of the year of death to the extent accrued day by day. " ++
+            "Rights or things (amounts that would have been income when realized, other than capital property, life " ++
+            "insurance, inventory land and resource property) are income of that year at their value, unless the " ++
+            "legal representative elects, within a year of death or 90 days of assessment, a separate return; those " ++
+            "distributed to beneficiaries in time are theirs. Where testamentary debts would taint a spouse trust, " ++
+            "the return is due in 18 months and properties covering the non-qualifying debts may be listed out of the " ++
+            "rollover, a designated property bearing a proportional gain or loss. Proven: no more accrues than the " ++
+            "amount; capital property is never a right or thing; distributions go to the beneficiary; without the " ++
+            "election nothing is on a separate return; the deadline is at least a year after death; and the " ++
+            "designated property bears at most its gain, all of it with no excess."
+          lean := [``DeathIncome.accrued, ``DeathIncome.Kind, ``DeathIncome.rightOrThing, ``DeathIncome.Right,
+            ``DeathIncome.Where, ``DeathIncome.placement, ``DeathIncome.electionDeadline,
+            ``DeathIncome.separateIncome, ``DeathIncome.filingMonths, ``DeathIncome.validListing,
+            ``DeathIncome.designatedAmount, ``DeathIncome.trustCost, ``DeathIncome.explain,
+            ``DeathIncome.accrued_le, ``DeathIncome.capital_elsewhere,
+            ``DeathIncome.distributed_to_beneficiary, ``DeathIncome.no_election, ``DeathIncome.deadline_ge,
+            ``DeathIncome.designated_le, ``DeathIncome.no_excess, ``DeathIncome.explain_sound],
+          uses := [] },
+        { id := "R625", kind := .law, title := "The minimum tax special foreign tax credit", citation := "ITA 127.5, 127.54"
+          statement := "Under the minimum tax an individual deducts a special foreign tax credit: the greater of the section 126 " ++
+            "credits and the lesser of foreign taxes (business-income taxes plus 2/3 of non-business-income taxes) " ++
+            "and 20.5% of foreign income (foreign business income plus foreign-source income taxed abroad, gains at " ++
+            "1/1). The tax payable is the greater of the regular tax and the minimum amount less that credit. Proven: " ++
+            "the credit is at least the section 126 credits and at least the lesser of foreign taxes and 20.5% of " ++
+            "foreign income; it can only lower the minimum tax; and the regular tax is always payable."
+          lean := [``SpecialForeignCredit.Facts, ``SpecialForeignCredit.foreignIncome,
+            ``SpecialForeignCredit.foreignTaxes, ``SpecialForeignCredit.credit,
+            ``SpecialForeignCredit.taxPayable, ``SpecialForeignCredit.explain,
+            ``SpecialForeignCredit.credit_ge_126, ``SpecialForeignCredit.credit_ge_special,
+            ``SpecialForeignCredit.payable_le, ``SpecialForeignCredit.regular_le,
+            ``SpecialForeignCredit.explain_sound],
+          uses := [] },
+        { id := "R626", kind := .law, title := "Flowing a trust's foreign income and tax to beneficiaries", citation := "ITA 104(22) to (22.4)"
+          statement := "A trust resident in Canada throughout the year may designate, in respect of a beneficiary, part of its " ++
+            "income from a foreign source that was included in the beneficiary's income, if its designations for the " ++
+            "source do not exceed its income from it; for the foreign tax credit the amount is then the beneficiary's " ++
+            "income from that source, and the beneficiary is deemed to have paid the trust's foreign tax on it in " ++
+            "proportion. The trust deducts what it designates from its own income and tax for the source. Proven: a " ++
+            "non-resident trust, or one that over-designates, flows nothing; each beneficiary's tax is at most the " ++
+            "trust's; and a beneficiary taking all the income takes all the tax."
+          lean := [``TrustForeignIncome.Source, ``TrustForeignIncome.Designation,
+            ``TrustForeignIncome.withinIncome, ``TrustForeignIncome.flowedIncome,
+            ``TrustForeignIncome.flowedTax, ``TrustForeignIncome.trustIncome, ``TrustForeignIncome.trustTax,
+            ``TrustForeignIncome.explain, ``TrustForeignIncome.non_resident,
+            ``TrustForeignIncome.over_designated, ``TrustForeignIncome.tax_le,
+            ``TrustForeignIncome.all_to_one, ``TrustForeignIncome.explain_sound],
           uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

@@ -649,6 +649,11 @@ import Canteen.ITA.S118_02.DigitalNews
 import Canteen.ITA.S122_9.SchoolSupplies
 import Canteen.ITA.S122_92.Multigenerational
 import Canteen.ITA.S118_041.HomeAccessibility
+import Canteen.ITA.S122_5.GstSpecial
+import Canteen.ITA.S207_04.PlanInvestments
+import Canteen.ITA.S70.DeathIncome
+import Canteen.ITA.S127_54.SpecialForeignCredit
+import Canteen.ITA.S104.TrustForeignIncome
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1345,3 +1350,8 @@ import Canteen.Tests.DigitalNews
 import Canteen.Tests.SchoolSupplies
 import Canteen.Tests.Multigenerational
 import Canteen.Tests.HomeAccessibility
+import Canteen.Tests.GstSpecial
+import Canteen.Tests.PlanInvestments
+import Canteen.Tests.DeathIncome
+import Canteen.Tests.SpecialForeignCredit
+import Canteen.Tests.TrustForeignIncome

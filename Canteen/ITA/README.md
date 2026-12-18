@@ -618,6 +618,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S122_9/SchoolSupplies.lean`: The eligible educator school supply tax credit (122.9)
 - `S122_92/Multigenerational.lean`: The multigenerational home renovation tax credit (122.92)
 - `S118_041/HomeAccessibility.lean`: The home accessibility tax credit: definitions, expenditures and shared caps (118.041)
+- `S122_5/GstSpecial.lean`: The GST/HST credit: the January 2026 top-up, the enhanced credit from July 2026, shared custody and lump sums (122.5(3.004) to (6))
+- `S207_04/PlanInvestments.lean`: Prohibited and non-qualified investments and advantages in registered plans (207.04 to 207.07)
+- `S70/DeathIncome.lean`: Income in the year of death: accruals, rights or things, and testamentary debts (70(1) to (4), (7), (8))
+- `S127_54/SpecialForeignCredit.lean`: The minimum tax special foreign tax credit (127.5, 127.54)
+- `S104/TrustForeignIncome.lean`: Flowing a trust's foreign income and tax to beneficiaries (104(22) to (22.4))
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

@@ -687,6 +687,11 @@ Canteen/
     S122_9/SchoolSupplies.lean    ITA 122.9: the eligible educator school supply tax credit
     S122_92/Multigenerational.leanITA 122.92: the multigenerational home renovation tax credit
     S118_041/HomeAccessibility.leanITA 118.041: the home accessibility credit, definitions and caps
+    S122_5/GstSpecial.lean        ITA 122.5(3.004) to (6): GST/HST credit top-up, enhanced credit, shared custody
+    S207_04/PlanInvestments.lean  ITA 207.04 to 207.07: registered plan investment and advantage taxes
+    S70/DeathIncome.lean          ITA 70(1) to (4), (7), (8): income in the year of death
+    S127_54/SpecialForeignCredit.leanITA 127.54: the minimum tax special foreign tax credit
+    S104/TrustForeignIncome.lean  ITA 104(22) to (22.4): trust foreign income and tax designations
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not
