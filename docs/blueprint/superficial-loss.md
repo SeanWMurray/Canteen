@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 646 statements:** 627 proven, 16 encoded, 3 not formalized.
+**Status of the 651 statements:** 632 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -646,16 +646,21 @@ graph TD
   n633["R604 · Immediate expensing for associated groups: Regulations 1104(3.4) to (3.6)"]:::proven
   n634["R605 · The TFSA: contribution room, the excess TFSA amount and its tax"]:::proven
   n635["R606 · The RESP: payments out, accumulated income payments and excess contributions"]:::proven
-  n636["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n637["R87 · The student loan interest credit"]:::proven
-  n638["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n639["R35 · An individual's year, to taxable income and tax"]:::proven
-  n640["R48 · The minimum tax"]:::proven
-  n641["R11 · The principal residence exemption"]:::proven
-  n642["R2 · Cost of the substituted property"]:::proven
-  n643["N1 · Inputs decided by other provisions"]:::notFormalized
-  n644["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n645["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n636["R607 · The RDSP: taxing disability assistance payments, the payment cap and the trust"]:::proven
+  n637["R608 · RRIF payments: income, spousal attribution, and the fund on death"]:::proven
+  n638["R610 · The Canada child benefit and child disability benefit"]:::proven
+  n639["R611 · Keeping income in a trust, the preferred beneficiary election and trusts for minors"]:::proven
+  n640["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n641["R87 · The student loan interest credit"]:::proven
+  n642["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n643["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
+  n644["R35 · An individual's year, to taxable income and tax"]:::proven
+  n645["R48 · The minimum tax"]:::proven
+  n646["R11 · The principal residence exemption"]:::proven
+  n647["R2 · Cost of the substituted property"]:::proven
+  n648["N1 · Inputs decided by other provisions"]:::notFormalized
+  n649["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n650["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1791,59 +1796,60 @@ graph TD
   n525 --> n631
   n180 --> n632
   n238 --> n633
-  n44 --> n636
-  n45 --> n636
-  n57 --> n636
-  n60 --> n636
-  n77 --> n636
-  n78 --> n636
-  n80 --> n636
-  n101 --> n636
-  n102 --> n636
-  n103 --> n636
-  n44 --> n639
-  n45 --> n639
-  n53 --> n639
-  n55 --> n639
-  n56 --> n639
-  n58 --> n639
-  n73 --> n639
-  n74 --> n639
-  n75 --> n639
-  n76 --> n639
-  n81 --> n639
-  n82 --> n639
-  n83 --> n639
-  n84 --> n639
-  n85 --> n639
-  n87 --> n639
-  n88 --> n639
-  n89 --> n639
-  n90 --> n639
-  n91 --> n639
-  n92 --> n639
-  n93 --> n639
-  n94 --> n639
-  n97 --> n639
-  n100 --> n639
-  n637 --> n639
-  n638 --> n639
-  n639 --> n640
-  n44 --> n641
-  n50 --> n641
-  n11 --> n642
-  n1 --> n643
-  n5 --> n643
-  n6 --> n643
-  n8 --> n643
-  n37 --> n643
+  n44 --> n640
+  n45 --> n640
+  n57 --> n640
+  n60 --> n640
+  n77 --> n640
+  n78 --> n640
+  n80 --> n640
+  n101 --> n640
+  n102 --> n640
+  n103 --> n640
   n642 --> n643
-  n38 --> n643
-  n30 --> n644
-  n32 --> n645
-  n34 --> n645
-  n39 --> n645
-  n42 --> n645
+  n44 --> n644
+  n45 --> n644
+  n53 --> n644
+  n55 --> n644
+  n56 --> n644
+  n58 --> n644
+  n73 --> n644
+  n74 --> n644
+  n75 --> n644
+  n76 --> n644
+  n81 --> n644
+  n82 --> n644
+  n83 --> n644
+  n84 --> n644
+  n85 --> n644
+  n87 --> n644
+  n88 --> n644
+  n89 --> n644
+  n90 --> n644
+  n91 --> n644
+  n92 --> n644
+  n93 --> n644
+  n94 --> n644
+  n97 --> n644
+  n100 --> n644
+  n641 --> n644
+  n642 --> n644
+  n644 --> n645
+  n44 --> n646
+  n50 --> n646
+  n11 --> n647
+  n1 --> n648
+  n5 --> n648
+  n6 --> n648
+  n8 --> n648
+  n37 --> n648
+  n647 --> n648
+  n38 --> n648
+  n30 --> n649
+  n32 --> n650
+  n34 --> n650
+  n39 --> n650
+  n42 --> n650
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2496,16 +2502,21 @@ graph TD
   n633["R604"]:::proven
   n634["R605"]:::proven
   n635["R606"]:::proven
-  n636["R70"]:::proven
-  n637["R87"]:::proven
-  n638["R94"]:::proven
-  n639["R35"]:::proven
-  n640["R48"]:::proven
-  n641["R11"]:::proven
-  n642["R2"]:::proven
-  n643["N1"]:::notFormalized
-  n644["N2"]:::notFormalized
-  n645["N4"]:::notFormalized
+  n636["R607"]:::proven
+  n637["R608"]:::proven
+  n638["R610"]:::proven
+  n639["R611"]:::proven
+  n640["R70"]:::proven
+  n641["R87"]:::proven
+  n642["R94"]:::proven
+  n643["R609"]:::proven
+  n644["R35"]:::proven
+  n645["R48"]:::proven
+  n646["R11"]:::proven
+  n647["R2"]:::proven
+  n648["N1"]:::notFormalized
+  n649["N2"]:::notFormalized
+  n650["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3729,68 +3740,69 @@ graph TD
   n525 --> n631
   n180 --> n632
   n238 --> n633
-  n44 --> n636
-  n57 --> n636
-  n45 --> n636
-  n101 --> n636
-  n102 --> n636
-  n103 --> n636
-  n78 --> n636
-  n77 --> n636
-  n80 --> n636
-  n60 -.-> n636
-  n93 --> n639
-  n55 --> n639
-  n94 --> n639
-  n81 --> n639
-  n91 --> n639
-  n84 --> n639
-  n58 --> n639
-  n87 --> n639
-  n97 --> n639
-  n638 --> n639
-  n44 --> n639
-  n73 --> n639
-  n56 --> n639
-  n100 --> n639
-  n92 --> n639
-  n85 --> n639
-  n53 --> n639
-  n45 --> n639
-  n89 --> n639
-  n90 --> n639
-  n637 --> n639
-  n82 --> n639
-  n74 --> n639
-  n83 --> n639
-  n76 --> n639
-  n75 --> n639
-  n88 -.-> n639
-  n55 --> n640
-  n639 --> n640
-  n81 --> n640
-  n91 --> n640
-  n84 --> n640
-  n58 --> n640
-  n87 --> n640
-  n73 --> n640
+  n44 --> n640
+  n57 --> n640
   n45 --> n640
-  n100 --> n640
-  n44 -.-> n641
-  n50 -.-> n641
-  n11 -.-> n642
-  n1 -.-> n643
-  n5 -.-> n643
-  n6 -.-> n643
-  n8 -.-> n643
-  n37 -.-> n643
-  n642 -.-> n643
-  n38 -.-> n643
-  n30 -.-> n644
-  n32 -.-> n645
-  n34 -.-> n645
-  n39 -.-> n645
-  n42 -.-> n645
+  n101 --> n640
+  n102 --> n640
+  n103 --> n640
+  n78 --> n640
+  n77 --> n640
+  n80 --> n640
+  n60 -.-> n640
+  n642 --> n643
+  n93 --> n644
+  n55 --> n644
+  n94 --> n644
+  n81 --> n644
+  n91 --> n644
+  n84 --> n644
+  n58 --> n644
+  n87 --> n644
+  n97 --> n644
+  n642 --> n644
+  n44 --> n644
+  n73 --> n644
+  n56 --> n644
+  n100 --> n644
+  n92 --> n644
+  n85 --> n644
+  n53 --> n644
+  n45 --> n644
+  n89 --> n644
+  n90 --> n644
+  n641 --> n644
+  n82 --> n644
+  n74 --> n644
+  n83 --> n644
+  n76 --> n644
+  n75 --> n644
+  n88 -.-> n644
+  n55 --> n645
+  n644 --> n645
+  n81 --> n645
+  n91 --> n645
+  n84 --> n645
+  n58 --> n645
+  n87 --> n645
+  n73 --> n645
+  n45 --> n645
+  n100 --> n645
+  n44 -.-> n646
+  n50 -.-> n646
+  n11 -.-> n647
+  n1 -.-> n648
+  n5 -.-> n648
+  n6 -.-> n648
+  n8 -.-> n648
+  n37 -.-> n648
+  n647 -.-> n648
+  n38 -.-> n648
+  n30 -.-> n649
+  n32 -.-> n650
+  n34 -.-> n650
+  n39 -.-> n650
+  n42 -.-> n650
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -8898,6 +8910,38 @@ Educational assistance payments and accumulated income payments are income, less
 
 **Lean:** [`Canteen.ITA.EducationSavings.Payment`](../../Canteen/ITA/S146_1/EducationSavings.lean#L40), [`Canteen.ITA.EducationSavings.Recipient`](../../Canteen/ITA/S146_1/EducationSavings.lean#L53), [`Canteen.ITA.EducationSavings.inclusion`](../../Canteen/ITA/S146_1/EducationSavings.lean#L83), [`Canteen.ITA.EducationSavings.includedAips`](../../Canteen/ITA/S146_1/EducationSavings.lean#L90), [`Canteen.ITA.EducationSavings.offset`](../../Canteen/ITA/S146_1/EducationSavings.lean#L96), [`Canteen.ITA.EducationSavings.rate`](../../Canteen/ITA/S146_1/EducationSavings.lean#L99), [`Canteen.ITA.EducationSavings.partX5`](../../Canteen/ITA/S146_1/EducationSavings.lean#L102), [`Canteen.ITA.EducationSavings.lifetimeLimit`](../../Canteen/ITA/S146_1/EducationSavings.lean#L109), [`Canteen.ITA.EducationSavings.excessAmount`](../../Canteen/ITA/S146_1/EducationSavings.lean#L113), [`Canteen.ITA.EducationSavings.share`](../../Canteen/ITA/S146_1/EducationSavings.lean#L116), [`Canteen.ITA.EducationSavings.monthTax`](../../Canteen/ITA/S146_1/EducationSavings.lean#L119), [`Canteen.ITA.EducationSavings.TrustYear.taxable`](../../Canteen/ITA/S146_1/EducationSavings.lean#L132), [`Canteen.ITA.EducationSavings.explain`](../../Canteen/ITA/S146_1/EducationSavings.lean#L134), [`Canteen.ITA.EducationSavings.refund_not_income`](../../Canteen/ITA/S146_1/EducationSavings.lean#L143), [`Canteen.ITA.EducationSavings.eap_no_partX5`](../../Canteen/ITA/S146_1/EducationSavings.lean#L147), [`Canteen.ITA.EducationSavings.rdsp_transfer`](../../Canteen/ITA/S146_1/EducationSavings.lean#L151), [`Canteen.ITA.EducationSavings.offset_le`](../../Canteen/ITA/S146_1/EducationSavings.lean#L158), [`Canteen.ITA.EducationSavings.offset_le_rrsp`](../../Canteen/ITA/S146_1/EducationSavings.lean#L161), [`Canteen.ITA.EducationSavings.limit_after_2006`](../../Canteen/ITA/S146_1/EducationSavings.lean#L165), [`Canteen.ITA.EducationSavings.within_limit`](../../Canteen/ITA/S146_1/EducationSavings.lean#L170), [`Canteen.ITA.EducationSavings.share_le`](../../Canteen/ITA/S146_1/EducationSavings.lean#L175), [`Canteen.ITA.EducationSavings.withdrawn_no_tax`](../../Canteen/ITA/S146_1/EducationSavings.lean#L179), [`Canteen.ITA.EducationSavings.trust_exempt`](../../Canteen/ITA/S146_1/EducationSavings.lean#L183), [`Canteen.ITA.EducationSavings.explain_sound`](../../Canteen/ITA/S146_1/EducationSavings.lean#L186)
 
+### R607. The RDSP: taxing disability assistance payments, the payment cap and the trust
+
+**Status:** proven · **Citation:** ITA 146.4(4)(g), (l), (5) to (7), (9)
+
+A disability assistance payment is income except for its non-taxable portion: the lesser of the payment and the payment times unrecovered contributions over the plan's value net of the assistance holdback amount, plus unused 207.05 tax. Grants, bonds and growth are therefore what is taxed. Contributions are capped at $200,000 for life, and lifetime disability assistance payments in a year at the plan's value over (the greater of 80 and the beneficiary's age, plus 3, less the age), plus annuity payments. The trust is exempt except on businesses and non-qualified investments, or on everything once it borrows. Proven: the non-taxable portion never exceeds the payment and the two parts add up to it; a plan with no contributions pays out only income; a plan worth no more than its unrecovered contributions pays out none; from 80 a third of the plan may be paid each year; a contribution past $200,000 is refused; and a trust that borrowed is taxed on all its income.
+
+**Lean:** [`Canteen.ITA.DisabilitySavings.lifetimeContributions`](../../Canteen/ITA/S146_4/DisabilitySavings.lean#L35), [`Canteen.ITA.DisabilitySavings.contributionAllowed`](../../Canteen/ITA/S146_4/DisabilitySavings.lean#L38), [`Canteen.ITA.DisabilitySavings.ldapCap`](../../Canteen/ITA/S146_4/DisabilitySavings.lean#L41), [`Canteen.ITA.DisabilitySavings.Payment`](../../Canteen/ITA/S146_4/DisabilitySavings.lean#L45), [`Canteen.ITA.DisabilitySavings.withoutD`](../../Canteen/ITA/S146_4/DisabilitySavings.lean#L58), [`Canteen.ITA.DisabilitySavings.nonTaxable`](../../Canteen/ITA/S146_4/DisabilitySavings.lean#L62), [`Canteen.ITA.DisabilitySavings.taxable`](../../Canteen/ITA/S146_4/DisabilitySavings.lean#L65), [`Canteen.ITA.DisabilitySavings.run`](../../Canteen/ITA/S146_4/DisabilitySavings.lean#L68), [`Canteen.ITA.DisabilitySavings.TrustYear.taxable`](../../Canteen/ITA/S146_4/DisabilitySavings.lean#L83), [`Canteen.ITA.DisabilitySavings.explain`](../../Canteen/ITA/S146_4/DisabilitySavings.lean#L86), [`Canteen.ITA.DisabilitySavings.nonTaxable_le`](../../Canteen/ITA/S146_4/DisabilitySavings.lean#L95), [`Canteen.ITA.DisabilitySavings.split`](../../Canteen/ITA/S146_4/DisabilitySavings.lean#L98), [`Canteen.ITA.DisabilitySavings.no_contributions`](../../Canteen/ITA/S146_4/DisabilitySavings.lean#L102), [`Canteen.ITA.DisabilitySavings.all_contributions`](../../Canteen/ITA/S146_4/DisabilitySavings.lean#L108), [`Canteen.ITA.DisabilitySavings.cap_from_80`](../../Canteen/ITA/S146_4/DisabilitySavings.lean#L117), [`Canteen.ITA.DisabilitySavings.over_cap`](../../Canteen/ITA/S146_4/DisabilitySavings.lean#L123), [`Canteen.ITA.DisabilitySavings.trust_exempt`](../../Canteen/ITA/S146_4/DisabilitySavings.lean#L127), [`Canteen.ITA.DisabilitySavings.trust_borrowed`](../../Canteen/ITA/S146_4/DisabilitySavings.lean#L130), [`Canteen.ITA.DisabilitySavings.explain_sound`](../../Canteen/ITA/S146_4/DisabilitySavings.lean#L134)
+
+### R608. RRIF payments: income, spousal attribution, and the fund on death
+
+**Status:** proven · **Citation:** ITA 146.3(5), (5.1), (5.4), (5.5), (6) to (6.3)
+
+Amounts out of a RRIF are income. From a spousal RRIF, the withdrawals over the year's minimum amount are the contributing spouse's income, up to the spousal RRSP premiums that spouse paid in the year and the two before, unless they are separated, either is non-resident, or the contributor died in the year; the annuitant deducts what is attributed. On the last annuitant's death the fund's value is deemed received; designated benefits come off it in the proportion that the value at death bears to the later value plus amounts paid out, and a fall in value after death is deductible once all is paid. Proven: attribution never exceeds the payment or the premiums, and the two inclusions add up to the payment; withdrawals within the minimum attribute nothing; separated spouses attribute nothing; the designated benefit deduction never exceeds the benefits, and equals them if the fund has not grown; and paying out exactly the deemed amount leaves no loss.
+
+**Lean:** [`Canteen.ITA.RRIFPayments.Payment`](../../Canteen/ITA/S146_3/RRIFPayments.lean#L36), [`Canteen.ITA.RRIFPayments.attributed`](../../Canteen/ITA/S146_3/RRIFPayments.lean#L52), [`Canteen.ITA.RRIFPayments.annuitant`](../../Canteen/ITA/S146_3/RRIFPayments.lean#L57), [`Canteen.ITA.RRIFPayments.Death`](../../Canteen/ITA/S146_3/RRIFPayments.lean#L62), [`Canteen.ITA.RRIFPayments.designatedDeduction`](../../Canteen/ITA/S146_3/RRIFPayments.lean#L74), [`Canteen.ITA.RRIFPayments.deathInclusion`](../../Canteen/ITA/S146_3/RRIFPayments.lean#L78), [`Canteen.ITA.RRIFPayments.postDeathLoss`](../../Canteen/ITA/S146_3/RRIFPayments.lean#L81), [`Canteen.ITA.RRIFPayments.explain`](../../Canteen/ITA/S146_3/RRIFPayments.lean#L84), [`Canteen.ITA.RRIFPayments.attributed_le`](../../Canteen/ITA/S146_3/RRIFPayments.lean#L93), [`Canteen.ITA.RRIFPayments.split`](../../Canteen/ITA/S146_3/RRIFPayments.lean#L99), [`Canteen.ITA.RRIFPayments.within_minimum`](../../Canteen/ITA/S146_3/RRIFPayments.lean#L102), [`Canteen.ITA.RRIFPayments.attributed_le_premiums`](../../Canteen/ITA/S146_3/RRIFPayments.lean#L108), [`Canteen.ITA.RRIFPayments.separated_none`](../../Canteen/ITA/S146_3/RRIFPayments.lean#L114), [`Canteen.ITA.RRIFPayments.designated_le`](../../Canteen/ITA/S146_3/RRIFPayments.lean#L117), [`Canteen.ITA.RRIFPayments.no_growth`](../../Canteen/ITA/S146_3/RRIFPayments.lean#L121), [`Canteen.ITA.RRIFPayments.no_loss`](../../Canteen/ITA/S146_3/RRIFPayments.lean#L127), [`Canteen.ITA.RRIFPayments.explain_sound`](../../Canteen/ITA/S146_3/RRIFPayments.lean#L130)
+
+### R610. The Canada child benefit and child disability benefit
+
+**Status:** proven · **Citation:** ITA 122.61(1), (1.1), (5)
+
+Each month the Canada child benefit pays one twelfth of A + M. A is $6,400 for each child under six and $5,400 for each older child, reduced above $30,000 of family adjusted income by 7%, 13.5%, 19% or 23% (one, two, three or more children) and above $65,000 by the amount reached there plus 3.2%, 5.7%, 8% or 9.5%. M is $2,730 for each child eligible for the disability tax credit, reduced above $65,000 by 3.2% (one) or 5.7% (more). A shared-custody parent receives half of the amount with and the amount without the shared children. Every dollar amount is indexed. Proven: no children, no benefit; at or below the first threshold the full amounts are paid; in the Act's amounts the reduction is continuous at $65,000; a parent sharing every child receives half; and the disability amount never exceeds its maximum.
+
+**Lean:** [`Canteen.ITA.ChildBenefit.Amounts`](../../Canteen/ITA/S122_61/ChildBenefit.lean#L30), [`Canteen.ITA.ChildBenefit.Children`](../../Canteen/ITA/S122_61/ChildBenefit.lean#L44), [`Canteen.ITA.ChildBenefit.lowerRate`](../../Canteen/ITA/S122_61/ChildBenefit.lean#L54), [`Canteen.ITA.ChildBenefit.upperRate`](../../Canteen/ITA/S122_61/ChildBenefit.lean#L58), [`Canteen.ITA.ChildBenefit.e`](../../Canteen/ITA/S122_61/ChildBenefit.lean#L64), [`Canteen.ITA.ChildBenefit.q`](../../Canteen/ITA/S122_61/ChildBenefit.lean#L67), [`Canteen.ITA.ChildBenefit.m`](../../Canteen/ITA/S122_61/ChildBenefit.lean#L73), [`Canteen.ITA.ChildBenefit.monthly`](../../Canteen/ITA/S122_61/ChildBenefit.lean#L79), [`Canteen.ITA.ChildBenefit.sharedMonthly`](../../Canteen/ITA/S122_61/ChildBenefit.lean#L82), [`Canteen.ITA.ChildBenefit.explain`](../../Canteen/ITA/S122_61/ChildBenefit.lean#L86), [`Canteen.ITA.ChildBenefit.no_children`](../../Canteen/ITA/S122_61/ChildBenefit.lean#L96), [`Canteen.ITA.ChildBenefit.full_below`](../../Canteen/ITA/S122_61/ChildBenefit.lean#L100), [`Canteen.ITA.ChildBenefit.continuous_at_second`](../../Canteen/ITA/S122_61/ChildBenefit.lean#L106), [`Canteen.ITA.ChildBenefit.all_shared`](../../Canteen/ITA/S122_61/ChildBenefit.lean#L110), [`Canteen.ITA.ChildBenefit.m_le`](../../Canteen/ITA/S122_61/ChildBenefit.lean#L114), [`Canteen.ITA.ChildBenefit.explain_sound`](../../Canteen/ITA/S122_61/ChildBenefit.lean#L117)
+
+### R611. Keeping income in a trust, the preferred beneficiary election and trusts for minors
+
+**Status:** proven · **Citation:** ITA 104(12), (13.1) to (13.3), (14), (15), (18); 108(1)
+
+A trust with losses to use may designate income payable to a beneficiary as not payable, up to the beneficiary's share of what the trust did not deduct under 104(6), and capital gains likewise; both designations fail if the trust still has taxable income. A preferred beneficiary (resident, eligible for the disability tax credit or an infirm adult dependant with low income, and the settlor or close family) may elect with the trust to include accumulating income up to the allocable amount, which in a spousal or alter ego trust is only the life beneficiary's; the trust deducts the amounts elected. Income held for someone under 21 whose right vested other than by discretion and without conditions beyond surviving to 40 is deemed payable. Proven: a trust with taxable income cannot designate; a designation stays within its cap and request; a sole beneficiary may designate all that was not deducted; elections stay within the allocable amount and the deduction within accumulating income; a beneficiary who is not preferred, or another beneficiary of a living spouse's trust, cannot elect; and income for an adult, or vested by discretion, is not deemed payable.
+
+**Lean:** [`Canteen.ITA.TrustDesignations.Year`](../../Canteen/ITA/S104/TrustDesignations.lean#L47), [`Canteen.ITA.TrustDesignations.Year.valid`](../../Canteen/ITA/S104/TrustDesignations.lean#L61), [`Canteen.ITA.TrustDesignations.cap131`](../../Canteen/ITA/S104/TrustDesignations.lean#L64), [`Canteen.ITA.TrustDesignations.cap132`](../../Canteen/ITA/S104/TrustDesignations.lean#L71), [`Canteen.ITA.TrustDesignations.designation`](../../Canteen/ITA/S104/TrustDesignations.lean#L74), [`Canteen.ITA.TrustDesignations.beneficiaryInclusion`](../../Canteen/ITA/S104/TrustDesignations.lean#L77), [`Canteen.ITA.TrustDesignations.Beneficiary.preferred`](../../Canteen/ITA/S104/TrustDesignations.lean#L96), [`Canteen.ITA.TrustDesignations.Kind`](../../Canteen/ITA/S104/TrustDesignations.lean#L98), [`Canteen.ITA.TrustDesignations.accumulatingIncome`](../../Canteen/ITA/S104/TrustDesignations.lean#L105), [`Canteen.ITA.TrustDesignations.allocable`](../../Canteen/ITA/S104/TrustDesignations.lean#L108), [`Canteen.ITA.TrustDesignations.elected`](../../Canteen/ITA/S104/TrustDesignations.lean#L115), [`Canteen.ITA.TrustDesignations.deduction104_12`](../../Canteen/ITA/S104/TrustDesignations.lean#L119), [`Canteen.ITA.TrustDesignations.Minor.applies`](../../Canteen/ITA/S104/TrustDesignations.lean#L135), [`Canteen.ITA.TrustDesignations.deemedPayable`](../../Canteen/ITA/S104/TrustDesignations.lean#L137), [`Canteen.ITA.TrustDesignations.explain`](../../Canteen/ITA/S104/TrustDesignations.lean#L140), [`Canteen.ITA.TrustDesignations.taxable_invalid`](../../Canteen/ITA/S104/TrustDesignations.lean#L150), [`Canteen.ITA.TrustDesignations.designation_le`](../../Canteen/ITA/S104/TrustDesignations.lean#L155), [`Canteen.ITA.TrustDesignations.sole_beneficiary`](../../Canteen/ITA/S104/TrustDesignations.lean#L161), [`Canteen.ITA.TrustDesignations.elected_le`](../../Canteen/ITA/S104/TrustDesignations.lean#L166), [`Canteen.ITA.TrustDesignations.deduction_le`](../../Canteen/ITA/S104/TrustDesignations.lean#L168), [`Canteen.ITA.TrustDesignations.not_preferred`](../../Canteen/ITA/S104/TrustDesignations.lean#L170), [`Canteen.ITA.TrustDesignations.life_trust_others`](../../Canteen/ITA/S104/TrustDesignations.lean#L174), [`Canteen.ITA.TrustDesignations.adult_not_deemed`](../../Canteen/ITA/S104/TrustDesignations.lean#L179), [`Canteen.ITA.TrustDesignations.discretionary_not_deemed`](../../Canteen/ITA/S104/TrustDesignations.lean#L183), [`Canteen.ITA.TrustDesignations.explain_sound`](../../Canteen/ITA/S104/TrustDesignations.lean#L188)
+
 ### R70. A corporation's year, to taxable income and tax
 
 **Status:** proven · **Citation:** ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4) · **Uses:** R8, R9, R23, R26, R44, R45, R47, R69, R71, R72
@@ -8921,6 +8965,14 @@ Interest paid on government student loans in the year, or in the five years befo
 The RRSP deduction limit is the unused room, plus the lesser of the year's dollar limit and 18% of last year's earned income less the pension adjustment, plus the PAR, less the PSPA; premiums to one's own and to spousal plans are deducted within it as claimed, the rest carried forward. Withdrawals are income, and from a spousal plan the contributor's to the extent of three years' contributions. Proven: never more than the premiums, nor than the limit.
 
 **Lean:** [`Canteen.ITA.RRSP.EarnedIncome.amount`](../../Canteen/ITA/S146/RRSP.lean#L98), [`Canteen.ITA.RRSP.nextRoom`](../../Canteen/ITA/S146/RRSP.lean#L101), [`Canteen.ITA.RRSP.no_earned_income`](../../Canteen/ITA/S146/RRSP.lean#L138), [`Canteen.ITA.RRSP.newRoom`](../../Canteen/ITA/S146/RRSP.lean#L55), [`Canteen.ITA.RRSP.limit`](../../Canteen/ITA/S146/RRSP.lean#L58), [`Canteen.ITA.RRSP.available`](../../Canteen/ITA/S146/RRSP.lean#L61), [`Canteen.ITA.RRSP.deduction`](../../Canteen/ITA/S146/RRSP.lean#L64), [`Canteen.ITA.RRSP.unusedAtEnd`](../../Canteen/ITA/S146/RRSP.lean#L66), [`Canteen.ITA.RRSP.undeducted`](../../Canteen/ITA/S146/RRSP.lean#L69), [`Canteen.ITA.RRSP.deduction_le_premiums`](../../Canteen/ITA/S146/RRSP.lean#L131), [`Canteen.ITA.RRSP.deduction_le_limit`](../../Canteen/ITA/S146/RRSP.lean#L134), [`Canteen.ITA.RRSP.Withdrawal.included`](../../Canteen/ITA/S146/RRSP.lean#L120), [`Canteen.ITA.RRSP.Withdrawal.attributed`](../../Canteen/ITA/S146/RRSP.lean#L123), [`Canteen.ITA.RRSP.Withdrawal.annuitant`](../../Canteen/ITA/S146/RRSP.lean#L126), [`Canteen.ITA.RRSP.Withdrawal.split`](../../Canteen/ITA/S146/RRSP.lean#L141)
+
+### R609. RRSP over-contributions: the cumulative excess amount and the Part X.1 tax
+
+**Status:** proven · **Citation:** ITA 204.1(2.1), (4); 204.2(1.1), (1.2) · **Uses:** R94
+
+Undeducted RRSP premiums at any time are last year's undeducted premiums less what was deducted for last year, plus this year's premiums so far, less RRSP, RRIF and PRPP receipts included in income. The cumulative excess amount is what they exceed: last year's unused room, plus new room (the lesser of the dollar limit and 18% of last year's earned income, less pension adjustments), plus the pension adjustment reversal, plus $2,000 for someone who was 18 by last year. Each month-end excess is taxed at 1%. Proven: premiums within the allowance are no excess; the excess is exactly the shortfall or nil; someone not yet 18 has no cushion; and the net past service adjustment does not reduce the allowance.
+
+**Lean:** [`Canteen.ITA.RRSPExcess.Event`](../../Canteen/ITA/S204_1/RRSPExcess.lean#L33), [`Canteen.ITA.RRSPExcess.Year`](../../Canteen/ITA/S204_1/RRSPExcess.lean#L47), [`Canteen.ITA.RRSPExcess.Year.cushion`](../../Canteen/ITA/S204_1/RRSPExcess.lean#L61), [`Canteen.ITA.RRSPExcess.Year.allowance`](../../Canteen/ITA/S204_1/RRSPExcess.lean#L64), [`Canteen.ITA.RRSPExcess.undeducted`](../../Canteen/ITA/S204_1/RRSPExcess.lean#L68), [`Canteen.ITA.RRSPExcess.cumulativeExcess`](../../Canteen/ITA/S204_1/RRSPExcess.lean#L73), [`Canteen.ITA.RRSPExcess.monthlyExcess`](../../Canteen/ITA/S204_1/RRSPExcess.lean#L76), [`Canteen.ITA.RRSPExcess.tax`](../../Canteen/ITA/S204_1/RRSPExcess.lean#L79), [`Canteen.ITA.RRSPExcess.explain`](../../Canteen/ITA/S204_1/RRSPExcess.lean#L82), [`Canteen.ITA.RRSPExcess.within_allowance`](../../Canteen/ITA/S204_1/RRSPExcess.lean#L90), [`Canteen.ITA.RRSPExcess.excess_eq`](../../Canteen/ITA/S204_1/RRSPExcess.lean#L94), [`Canteen.ITA.RRSPExcess.minor_no_cushion`](../../Canteen/ITA/S204_1/RRSPExcess.lean#L98), [`Canteen.ITA.RRSPExcess.pspa_ignored`](../../Canteen/ITA/S204_1/RRSPExcess.lean#L101), [`Canteen.ITA.RRSPExcess.explain_sound`](../../Canteen/ITA/S204_1/RRSPExcess.lean#L105)
 
 ### R35. An individual's year, to taxable income and tax
 

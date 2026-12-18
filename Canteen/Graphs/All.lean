@@ -592,6 +592,11 @@ import Canteen.ITA.S12.PrescribedInducements
 import Canteen.ITA.S13.ExpensingGroups
 import Canteen.ITA.S146_2.TaxFreeSavings
 import Canteen.ITA.S146_1.EducationSavings
+import Canteen.ITA.S146_4.DisabilitySavings
+import Canteen.ITA.S146_3.RRIFPayments
+import Canteen.ITA.S204_1.RRSPExcess
+import Canteen.ITA.S122_61.ChildBenefit
+import Canteen.ITA.S104.TrustDesignations
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1300,6 +1305,11 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S13.ExpensingGroups, "Immediate expensing groups"),
    (`Canteen.ITA.S146_2.TaxFreeSavings, "The TFSA"),
    (`Canteen.ITA.S146_1.EducationSavings, "The RESP"),
+   (`Canteen.ITA.S146_4.DisabilitySavings, "The RDSP"),
+   (`Canteen.ITA.S146_3.RRIFPayments, "RRIF payments"),
+   (`Canteen.ITA.S204_1.RRSPExcess, "RRSP over-contributions"),
+   (`Canteen.ITA.S122_61.ChildBenefit, "Canada child benefit"),
+   (`Canteen.ITA.S104.TrustDesignations, "Trust designations"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

@@ -634,6 +634,11 @@ import Canteen.ITA.S12.PrescribedInducements
 import Canteen.ITA.S13.ExpensingGroups
 import Canteen.ITA.S146_2.TaxFreeSavings
 import Canteen.ITA.S146_1.EducationSavings
+import Canteen.ITA.S146_4.DisabilitySavings
+import Canteen.ITA.S146_3.RRIFPayments
+import Canteen.ITA.S204_1.RRSPExcess
+import Canteen.ITA.S122_61.ChildBenefit
+import Canteen.ITA.S104.TrustDesignations
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1315,3 +1320,8 @@ import Canteen.Tests.PrescribedInducements
 import Canteen.Tests.ExpensingGroups
 import Canteen.Tests.TaxFreeSavings
 import Canteen.Tests.EducationSavings
+import Canteen.Tests.DisabilitySavings
+import Canteen.Tests.RRIFPayments
+import Canteen.Tests.RRSPExcess
+import Canteen.Tests.ChildBenefit
+import Canteen.Tests.TrustDesignations

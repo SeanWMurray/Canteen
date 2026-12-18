@@ -704,9 +704,14 @@ R603: proven
 R604: proven
 R605: proven
 R606: proven
+R607: proven
+R608: proven
+R610: proven
+R611: proven
 R70: proven
 R87: proven
 R94: proven
+R609: proven
 R35: proven
 R48: proven
 R11: proven

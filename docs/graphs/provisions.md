@@ -620,8 +620,13 @@ flowchart BT
   v611["Immediate expensing groups"]:::prov
   v612["The TFSA"]:::prov
   v613["The RESP"]:::prov
-  v614["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v615["50(2) bad personal-use debts"]:::prov
+  v614["The RDSP"]:::prov
+  v615["RRIF payments"]:::prov
+  v616["RRSP over-contributions"]:::prov
+  v617["Canada child benefit"]:::prov
+  v618["Trust designations"]:::prov
+  v619["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v620["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -870,13 +875,14 @@ flowchart BT
   v503 --> v609
   v158 --> v610
   v216 --> v611
-  v19 --> v614
-  v20 --> v614
-  v32 --> v614
-  v80 --> v614
-  v71 --> v614
-  v81 --> v614
-  v73 --> v614
-  v35 --> v614
+  v64 --> v616
+  v19 --> v619
+  v20 --> v619
+  v32 --> v619
+  v80 --> v619
+  v71 --> v619
+  v81 --> v619
+  v73 --> v619
+  v35 --> v619
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

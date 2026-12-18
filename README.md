@@ -672,6 +672,11 @@ Canteen/
     S13/ExpensingGroups.lean      ITR 1104(3.4)-(3.6): immediate expensing for associated groups
     S146_2/TaxFreeSavings.lean    ITA 146.2, 207.01 to 207.03: the TFSA
     S146_1/EducationSavings.lean  ITA 146.1, Parts X.4 and X.5: the RESP
+    S146_4/DisabilitySavings.lean ITA 146.4: the RDSP
+    S146_3/RRIFPayments.lean      ITA 146.3(5) to (6.3): RRIF payments and death
+    S204_1/RRSPExcess.lean        ITA 204.1, 204.2: RRSP over-contributions
+    S122_61/ChildBenefit.lean     ITA 122.61: the Canada child benefit
+    S104/TrustDesignations.lean   ITA 104(12) to (18): designations, preferred beneficiaries, minors
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

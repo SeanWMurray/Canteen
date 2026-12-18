@@ -603,6 +603,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S13/ExpensingGroups.lean`: Regulations 1104(3.4) to (3.6)
 - `S146_2/TaxFreeSavings.lean`: TFSA room, excess and tax (146.2, 207.01 to 207.03)
 - `S146_1/EducationSavings.lean`: RESP payments, Part X.5 tax and excess contributions (146.1, 204.9 to 204.94)
+- `S146_4/DisabilitySavings.lean`: RDSP payments, the payment cap and the trust (146.4)
+- `S146_3/RRIFPayments.lean`: RRIF payments, spousal attribution and death (146.3(5) to (6.3))
+- `S204_1/RRSPExcess.lean`: RRSP cumulative excess and the Part X.1 tax (204.1, 204.2)
+- `S122_61/ChildBenefit.lean`: The Canada child benefit and child disability benefit (122.61)
+- `S104/TrustDesignations.lean`: Trust designations, the preferred beneficiary election and trusts for minors (104(12) to (18))
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

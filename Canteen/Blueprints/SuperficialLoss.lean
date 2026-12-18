@@ -605,6 +605,11 @@ import Canteen.ITA.S12.PrescribedInducements
 import Canteen.ITA.S13.ExpensingGroups
 import Canteen.ITA.S146_2.TaxFreeSavings
 import Canteen.ITA.S146_1.EducationSavings
+import Canteen.ITA.S146_4.DisabilitySavings
+import Canteen.ITA.S146_3.RRIFPayments
+import Canteen.ITA.S204_1.RRSPExcess
+import Canteen.ITA.S122_61.ChildBenefit
+import Canteen.ITA.S104.TrustDesignations
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -9589,6 +9594,84 @@ def blueprint : Blueprint where
             ``EducationSavings.within_limit, ``EducationSavings.share_le, ``EducationSavings.withdrawn_no_tax,
             ``EducationSavings.trust_exempt, ``EducationSavings.explain_sound],
           uses := [] },
+        { id := "R607", kind := .law, title := "The RDSP: taxing disability assistance payments, the payment cap and the trust", citation := "ITA 146.4(4)(g), (l), (5) to (7), (9)"
+          statement := "A disability assistance payment is income except for its non-taxable portion: the lesser of the payment " ++
+            "and the payment times unrecovered contributions over the plan's value net of the assistance holdback " ++
+            "amount, plus unused 207.05 tax. Grants, bonds and growth are therefore what is taxed. Contributions are " ++
+            "capped at $200,000 for life, and lifetime disability assistance payments in a year at the plan's value " ++
+            "over (the greater of 80 and the beneficiary's age, plus 3, less the age), plus annuity payments. The " ++
+            "trust is exempt except on businesses and non-qualified investments, or on everything once it borrows. " ++
+            "Proven: the non-taxable portion never exceeds the payment and the two parts add up to it; a plan with no " ++
+            "contributions pays out only income; a plan worth no more than its unrecovered contributions pays out " ++
+            "none; from 80 a third of the plan may be paid each year; a contribution past $200,000 is refused; and a " ++
+            "trust that borrowed is taxed on all its income."
+          lean := [``DisabilitySavings.lifetimeContributions, ``DisabilitySavings.contributionAllowed,
+            ``DisabilitySavings.ldapCap, ``DisabilitySavings.Payment, ``DisabilitySavings.withoutD,
+            ``DisabilitySavings.nonTaxable, ``DisabilitySavings.taxable, ``DisabilitySavings.run,
+            ``DisabilitySavings.TrustYear.taxable, ``DisabilitySavings.explain,
+            ``DisabilitySavings.nonTaxable_le, ``DisabilitySavings.split,
+            ``DisabilitySavings.no_contributions, ``DisabilitySavings.all_contributions,
+            ``DisabilitySavings.cap_from_80, ``DisabilitySavings.over_cap, ``DisabilitySavings.trust_exempt,
+            ``DisabilitySavings.trust_borrowed, ``DisabilitySavings.explain_sound],
+          uses := [] },
+        { id := "R608", kind := .law, title := "RRIF payments: income, spousal attribution, and the fund on death", citation := "ITA 146.3(5), (5.1), (5.4), (5.5), (6) to (6.3)"
+          statement := "Amounts out of a RRIF are income. From a spousal RRIF, the withdrawals over the year's minimum amount " ++
+            "are the contributing spouse's income, up to the spousal RRSP premiums that spouse paid in the year and " ++
+            "the two before, unless they are separated, either is non-resident, or the contributor died in the year; " ++
+            "the annuitant deducts what is attributed. On the last annuitant's death the fund's value is deemed " ++
+            "received; designated benefits come off it in the proportion that the value at death bears to the later " ++
+            "value plus amounts paid out, and a fall in value after death is deductible once all is paid. Proven: " ++
+            "attribution never exceeds the payment or the premiums, and the two inclusions add up to the payment; " ++
+            "withdrawals within the minimum attribute nothing; separated spouses attribute nothing; the designated " ++
+            "benefit deduction never exceeds the benefits, and equals them if the fund has not grown; and paying out " ++
+            "exactly the deemed amount leaves no loss."
+          lean := [``RRIFPayments.Payment, ``RRIFPayments.attributed, ``RRIFPayments.annuitant,
+            ``RRIFPayments.Death, ``RRIFPayments.designatedDeduction, ``RRIFPayments.deathInclusion,
+            ``RRIFPayments.postDeathLoss, ``RRIFPayments.explain, ``RRIFPayments.attributed_le,
+            ``RRIFPayments.split, ``RRIFPayments.within_minimum, ``RRIFPayments.attributed_le_premiums,
+            ``RRIFPayments.separated_none, ``RRIFPayments.designated_le, ``RRIFPayments.no_growth,
+            ``RRIFPayments.no_loss, ``RRIFPayments.explain_sound],
+          uses := [] },
+        { id := "R610", kind := .law, title := "The Canada child benefit and child disability benefit", citation := "ITA 122.61(1), (1.1), (5)"
+          statement := "Each month the Canada child benefit pays one twelfth of A + M. A is $6,400 for each child under six and " ++
+            "$5,400 for each older child, reduced above $30,000 of family adjusted income by 7%, 13.5%, 19% or 23% " ++
+            "(one, two, three or more children) and above $65,000 by the amount reached there plus 3.2%, 5.7%, 8% or " ++
+            "9.5%. M is $2,730 for each child eligible for the disability tax credit, reduced above $65,000 by 3.2% " ++
+            "(one) or 5.7% (more). A shared-custody parent receives half of the amount with and the amount without " ++
+            "the shared children. Every dollar amount is indexed. Proven: no children, no benefit; at or below the " ++
+            "first threshold the full amounts are paid; in the Act's amounts the reduction is continuous at $65,000; " ++
+            "a parent sharing every child receives half; and the disability amount never exceeds its maximum."
+          lean := [``ChildBenefit.Amounts, ``ChildBenefit.Children, ``ChildBenefit.lowerRate,
+            ``ChildBenefit.upperRate, ``ChildBenefit.e, ``ChildBenefit.q, ``ChildBenefit.m,
+            ``ChildBenefit.monthly, ``ChildBenefit.sharedMonthly, ``ChildBenefit.explain,
+            ``ChildBenefit.no_children, ``ChildBenefit.full_below, ``ChildBenefit.continuous_at_second,
+            ``ChildBenefit.all_shared, ``ChildBenefit.m_le, ``ChildBenefit.explain_sound],
+          uses := [] },
+        { id := "R611", kind := .law, title := "Keeping income in a trust, the preferred beneficiary election and trusts for minors", citation := "ITA 104(12), (13.1) to (13.3), (14), (15), (18); 108(1)"
+          statement := "A trust with losses to use may designate income payable to a beneficiary as not payable, up to the " ++
+            "beneficiary's share of what the trust did not deduct under 104(6), and capital gains likewise; both " ++
+            "designations fail if the trust still has taxable income. A preferred beneficiary (resident, eligible for " ++
+            "the disability tax credit or an infirm adult dependant with low income, and the settlor or close family) " ++
+            "may elect with the trust to include accumulating income up to the allocable amount, which in a spousal " ++
+            "or alter ego trust is only the life beneficiary's; the trust deducts the amounts elected. Income held " ++
+            "for someone under 21 whose right vested other than by discretion and without conditions beyond surviving " ++
+            "to 40 is deemed payable. Proven: a trust with taxable income cannot designate; a designation stays " ++
+            "within its cap and request; a sole beneficiary may designate all that was not deducted; elections stay " ++
+            "within the allocable amount and the deduction within accumulating income; a beneficiary who is not " ++
+            "preferred, or another beneficiary of a living spouse's trust, cannot elect; and income for an adult, or " ++
+            "vested by discretion, is not deemed payable."
+          lean := [``TrustDesignations.Year, ``TrustDesignations.Year.valid, ``TrustDesignations.cap131,
+            ``TrustDesignations.cap132, ``TrustDesignations.designation,
+            ``TrustDesignations.beneficiaryInclusion, ``TrustDesignations.Beneficiary.preferred,
+            ``TrustDesignations.Kind, ``TrustDesignations.accumulatingIncome, ``TrustDesignations.allocable,
+            ``TrustDesignations.elected, ``TrustDesignations.deduction104_12,
+            ``TrustDesignations.Minor.applies, ``TrustDesignations.deemedPayable, ``TrustDesignations.explain,
+            ``TrustDesignations.taxable_invalid, ``TrustDesignations.designation_le,
+            ``TrustDesignations.sole_beneficiary, ``TrustDesignations.elected_le,
+            ``TrustDesignations.deduction_le, ``TrustDesignations.not_preferred,
+            ``TrustDesignations.life_trust_others, ``TrustDesignations.adult_not_deemed,
+            ``TrustDesignations.discretionary_not_deemed, ``TrustDesignations.explain_sound],
+          uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++
             "received, with its net taxable capital gains (a 55(2) dividend as a gain); taxable income after gifts, the " ++
@@ -9623,6 +9706,20 @@ def blueprint : Blueprint where
           lean := [``RRSP.EarnedIncome.amount, ``RRSP.nextRoom, ``RRSP.no_earned_income, ``RRSP.newRoom, ``RRSP.limit, ``RRSP.available, ``RRSP.deduction, ``RRSP.unusedAtEnd, ``RRSP.undeducted,
             ``RRSP.deduction_le_premiums, ``RRSP.deduction_le_limit, ``RRSP.Withdrawal.included, ``RRSP.Withdrawal.attributed,
             ``RRSP.Withdrawal.annuitant, ``RRSP.Withdrawal.split] },
+        { id := "R609", kind := .law, title := "RRSP over-contributions: the cumulative excess amount and the Part X.1 tax", citation := "ITA 204.1(2.1), (4); 204.2(1.1), (1.2)"
+          statement := "Undeducted RRSP premiums at any time are last year's undeducted premiums less what was deducted for last " ++
+            "year, plus this year's premiums so far, less RRSP, RRIF and PRPP receipts included in income. The " ++
+            "cumulative excess amount is what they exceed: last year's unused room, plus new room (the lesser of the " ++
+            "dollar limit and 18% of last year's earned income, less pension adjustments), plus the pension " ++
+            "adjustment reversal, plus $2,000 for someone who was 18 by last year. Each month-end excess is taxed at " ++
+            "1%. Proven: premiums within the allowance are no excess; the excess is exactly the shortfall or nil; " ++
+            "someone not yet 18 has no cushion; and the net past service adjustment does not reduce the allowance."
+          lean := [``RRSPExcess.Event, ``RRSPExcess.Year, ``RRSPExcess.Year.cushion,
+            ``RRSPExcess.Year.allowance, ``RRSPExcess.undeducted, ``RRSPExcess.cumulativeExcess,
+            ``RRSPExcess.monthlyExcess, ``RRSPExcess.tax, ``RRSPExcess.explain, ``RRSPExcess.within_allowance,
+            ``RRSPExcess.excess_eq, ``RRSPExcess.minor_no_cushion, ``RRSPExcess.pspa_ignored,
+            ``RRSPExcess.explain_sound],
+          uses := ["R94"] },
         { id := "R35", kind := .law, title := "An individual's year, to taxable income and tax", citation := "ITA 2(2); 3; 111(1)(b); 110.6; 117(2)"
           statement := "Income from sources (employment and business, dividends with the gross-up, recapture, attributed " ++
             "income), net taxable capital gains, less terminal and other losses; then taxable income, after the net capital " ++
