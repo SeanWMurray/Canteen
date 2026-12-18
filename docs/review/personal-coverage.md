@@ -25,10 +25,21 @@ The Canada child benefit (`ChildBenefit`, R610): the monthly benefit (A + M) / 1
 
 Keeping income in a trust (`TrustDesignations`, R611): designations that keep income and gains in the trust to absorb its losses, and their invalidity when the trust has taxable income (104(13.1) to (13.3)); the preferred beneficiary, accumulating income, the allocable amount, the joint election and the trust's deduction (104(12), (14), (15), 108(1)); and income deemed payable to a minor (104(18)).
 
+The RRSP on death (`RRSPDeath`, R612): the amount deemed received and the spouse's portion of a matured plan (146(8.8), (8.91)), the refund of premiums deduction and the post-death loss (146(8.9), (8.92), with the formulas of `RRIFPayments`), and the deduction for withdrawn undeducted premiums (146(8.2)).
+
+The Lifelong Learning Plan (`LifelongLearning`, R613): the $10,000 and $20,000 limits, when the repayment period begins, the tenth-a-year repayment schedule, and inclusions on emigration and death with the spouse's takeover (146.02).
+
+Benefits from a trust and income interests (`TrustBenefits`, R614): the value of benefits in income (105(1)), upkeep for a life tenant (105(2)), the cost of an income interest and its deduction (106(1), (1.1)), and disposing of an income interest (106(2), (3)).
+
+The northern residents deduction (`NorthernResidents`, R615): the six-month test, the residency deduction at $11 and $22 a day by zone within 20% of income less tax-free board and lodging, and the travel deduction with the two-trip limit, medical trips and the $1,200 standard amount (110.7).
+
+The Canada training credit (`TrainingCredit`, R616): the $250 yearly accrual for workers aged 26 to 65, the training amount limit within $5,000 for life, the refundable credit of half of tuition fees (122.91), and the matching reduction of the tuition credit (118.5(1.2)).
+
 ## Still to encode
 
 | Area | Provisions |
 |---|---|
 | Registered plans | DPSPs (147), PRPPs (147.5), transfers between plans (147.3), rollovers on death (60.011 to 60.022), the other Part XI.01 taxes (207.04 to 207.07) |
-| Benefits and credits | the GST credit's special payments and shared custody (122.5), the Canada training credit (122.91), the northern residents deduction (110.7) |
-| Trusts | foreign source income (104(22) to (22.4)), benefits and income interests (105, 106), definitions (108) |
+| Benefits and credits | The GST credit's special payments and shared custody (122.5), the eligible educator school supply credit (122.9), the multigenerational home renovation credit (122.92), the digital news subscription credit (118.02), the home accessibility credit (118.041) |
+| Trusts | Foreign source income (104(22) to (22.4)), definitions (108) |
+| Other | Attribution anti-avoidance (74.5(6) to (13)), the year of death (70(1), (7)), the minimum tax foreign tax credit (127.54) |

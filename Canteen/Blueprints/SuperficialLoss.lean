@@ -610,6 +610,11 @@ import Canteen.ITA.S146_3.RRIFPayments
 import Canteen.ITA.S204_1.RRSPExcess
 import Canteen.ITA.S122_61.ChildBenefit
 import Canteen.ITA.S104.TrustDesignations
+import Canteen.ITA.S146.RRSPDeath
+import Canteen.ITA.S146_02.LifelongLearning
+import Canteen.ITA.S105.TrustBenefits
+import Canteen.ITA.S110_7.NorthernResidents
+import Canteen.ITA.S122_91.TrainingCredit
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -9671,6 +9676,86 @@ def blueprint : Blueprint where
             ``TrustDesignations.deduction_le, ``TrustDesignations.not_preferred,
             ``TrustDesignations.life_trust_others, ``TrustDesignations.adult_not_deemed,
             ``TrustDesignations.discretionary_not_deemed, ``TrustDesignations.explain_sound],
+          uses := [] },
+        { id := "R612", kind := .law, title := "The RRSP on death, and withdrawing undeducted premiums", citation := "ITA 146(8.2), (8.8) to (8.92)"
+          statement := "When an RRSP annuitant dies, the plan's value is deemed received (less, for a matured plan, what passes " ++
+            "to the surviving spouse). Refunds of premiums to a spouse or dependent child or grandchild come off in " ++
+            "the proportion that the value at death bears to the later value plus amounts paid out, and a fall in " ++
+            "value after death is deductible for an unmatured plan once all is paid. Premiums never deducted and " ++
+            "withdrawn by the end of the year after they were paid (or assessed) are deductible to offset their " ++
+            "inclusion, unless they were paid with no expectation of deducting them and to be withdrawn. Proven: a " ++
+            "plan refunded in full to the spouse with no growth leaves nothing in the final return; the refund " ++
+            "deduction never exceeds the refunds; a matured plan passing to the spouse is not deemed received and has " ++
+            "no post-death loss; the undeducted premium deduction stays within the withdrawal and the premiums, and " ++
+            "is denied when abusive."
+          lean := [``RRSPDeath.Death, ``RRSPDeath.deemed, ``RRSPDeath.refundDeduction,
+            ``RRSPDeath.finalReturn, ``RRSPDeath.postDeathLoss, ``RRSPDeath.Withdrawal,
+            ``RRSPDeath.undeductedDeduction, ``RRSPDeath.explain, ``RRSPDeath.full_refund,
+            ``RRSPDeath.refund_le, ``RRSPDeath.matured_to_spouse, ``RRSPDeath.matured_no_loss,
+            ``RRSPDeath.undeducted_le, ``RRSPDeath.abusive_none, ``RRSPDeath.explain_sound],
+          uses := ["R608"] },
+        { id := "R613", kind := .law, title := "The Lifelong Learning Plan", citation := "ITA 146.02(1), (3) to (7)"
+          statement := "RRSP withdrawals to fund full-time education for the individual or a spouse are eligible amounts up to " ++
+            "$10,000 a year and $20,000 a participation period. Repayment begins in the third to sixth year of the " ++
+            "period, depending on when the student stops studying, and each year a tenth of what remains (the balance " ++
+            "over the years left) must be repaid or included in income. The balance is income on emigration (less " ++
+            "repayments within 60 days) and on death, unless the surviving spouse takes it over. Proven: repaying " ++
+            "what is required leaves nothing in income; the whole balance is required in the tenth year; a tenth in " ++
+            "the first; repayment starts between the third and sixth years, and in the sixth for someone always " ++
+            "studying; and a spouse who takes over leaves nothing in the deceased's income."
+          lean := [``LifelongLearning.withinLimits, ``LifelongLearning.repaymentStart,
+            ``LifelongLearning.required, ``LifelongLearning.inclusion, ``LifelongLearning.schedule,
+            ``LifelongLearning.onEmigration, ``LifelongLearning.onDeath, ``LifelongLearning.explain,
+            ``LifelongLearning.repaid, ``LifelongLearning.last_year, ``LifelongLearning.first_year,
+            ``LifelongLearning.start_bounds, ``LifelongLearning.always_student,
+            ``LifelongLearning.spouse_takes_over, ``LifelongLearning.explain_sound],
+          uses := [] },
+        { id := "R614", kind := .law, title := "Benefits from a trust and income interests", citation := "ITA 105(1), (2); 106(1) to (3)"
+          statement := "The value of a benefit from a trust is income unless it is otherwise included or reduces the cost base " ++
+            "of the interest, and a reasonable part of upkeep, maintenance or taxes paid out of income for property " ++
+            "kept for a life tenant is the tenant's income. An income interest bought from its holder has a cost that " ++
+            "is deducted against the income it produces; one created for the beneficiary costs nothing. Selling an " ++
+            "income interest gives income, not a capital gain, less what was already included for amounts payable. " ++
+            "Proven: a benefit already taxed is not taxed again; the inclusion never exceeds the value; an original " ++
+            "interest has nothing to deduct; deductions never exceed the cost left; and a distribution in " ++
+            "satisfaction of the interest is not a disposition giving income."
+          lean := [``TrustBenefits.Benefit, ``TrustBenefits.inclusion, ``TrustBenefits.upkeep,
+            ``TrustBenefits.Acquisition, ``TrustBenefits.Acquisition.cost, ``TrustBenefits.deduction,
+            ``TrustBenefits.deductions, ``TrustBenefits.onDisposition, ``TrustBenefits.explain,
+            ``TrustBenefits.no_double_count, ``TrustBenefits.inclusion_le,
+            ``TrustBenefits.original_no_deduction, ``TrustBenefits.deduction_le_cost,
+            ``TrustBenefits.distribution_not_income, ``TrustBenefits.explain_sound],
+          uses := [] },
+        { id := "R615", kind := .law, title := "The northern residents deduction", citation := "ITA 110.7"
+          statement := "Someone who lives at least six consecutive months in prescribed northern or intermediate zones deducts " ++
+            "$11 a day, and $11 more for days keeping a household there, at 100% in a northern zone and 50% in an " ++
+            "intermediate one, up to 20% of income and less tax-free board and lodging; plus the same percentage of " ++
+            "the costs of up to two trips per person a year (medical trips unlimited), held to the $1,200 standard " ++
+            "amount for a traveller with no employer travel benefit. Proven: under six months there is no deduction; " ++
+            "the residency deduction never exceeds 20% of income; an intermediate zone gives at most half of a " ++
+            "northern one; a full year with a household in a northern zone is $8,030; and only two ordinary trips " ++
+            "count."
+          lean := [``NorthernResidents.Zone, ``NorthernResidents.Zone.percent, ``NorthernResidents.Period,
+            ``NorthernResidents.Trip, ``NorthernResidents.Facts, ``NorthernResidents.Period.amount,
+            ``NorthernResidents.residency, ``NorthernResidents.countable, ``NorthernResidents.travellerCosts,
+            ``NorthernResidents.travel, ``NorthernResidents.deduction, ``NorthernResidents.explain,
+            ``NorthernResidents.short_stay, ``NorthernResidents.residency_le,
+            ``NorthernResidents.intermediate_half, ``NorthernResidents.full_year_northern,
+            ``NorthernResidents.two_trips, ``NorthernResidents.explain_sound],
+          uses := [] },
+        { id := "R616", kind := .law, title := "The Canada training credit", citation := "ITA 122.91(1), (2), (4); 118.5(1.2)"
+          statement := "From 2020, someone aged 26 to 65 accrues $250 of training amount limit for each year after one in which " ++
+            "they filed, were resident, earned at least $10,000 and had income within the third tax bracket, up to " ++
+            "$5,000 for life. They may claim a refundable credit of the lesser of the limit and half of the year's " ++
+            "tuition and examination fees; the claim comes off the limit, and 15% of it off the tuition credit. " ++
+            "Proven: the credit never exceeds half the tuition or what is left of $5,000, so claims never pass $5,000 " ++
+            "in total; at 66 there is no limit; and at most $250 accrues a year."
+          lean := [``TrainingCredit.Year, ``TrainingCredit.State, ``TrainingCredit.accrual,
+            ``TrainingCredit.Year.inAge, ``TrainingCredit.limit, ``TrainingCredit.credit,
+            ``TrainingCredit.step, ``TrainingCredit.credits, ``TrainingCredit.tuitionCredit,
+            ``TrainingCredit.explain, ``TrainingCredit.credit_le_half, ``TrainingCredit.credit_le_lifetime,
+            ``TrainingCredit.lifetime, ``TrainingCredit.too_old, ``TrainingCredit.accrual_le,
+            ``TrainingCredit.explain_sound],
           uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

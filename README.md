@@ -677,6 +677,11 @@ Canteen/
     S204_1/RRSPExcess.lean        ITA 204.1, 204.2: RRSP over-contributions
     S122_61/ChildBenefit.lean     ITA 122.61: the Canada child benefit
     S104/TrustDesignations.lean   ITA 104(12) to (18): designations, preferred beneficiaries, minors
+    S146/RRSPDeath.lean           ITA 146(8.2), (8.8) to (8.92): the RRSP on death
+    S146_02/LifelongLearning.lean ITA 146.02: the Lifelong Learning Plan
+    S105/TrustBenefits.lean       ITA 105, 106: trust benefits and income interests
+    S110_7/NorthernResidents.lean ITA 110.7: northern residents deduction
+    S122_91/TrainingCredit.lean   ITA 122.91: the Canada training credit
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

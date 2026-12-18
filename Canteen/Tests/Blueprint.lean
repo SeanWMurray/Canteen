@@ -708,6 +708,11 @@ R607: proven
 R608: proven
 R610: proven
 R611: proven
+R612: proven
+R613: proven
+R614: proven
+R615: proven
+R616: proven
 R70: proven
 R87: proven
 R94: proven

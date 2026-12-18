@@ -639,6 +639,11 @@ import Canteen.ITA.S146_3.RRIFPayments
 import Canteen.ITA.S204_1.RRSPExcess
 import Canteen.ITA.S122_61.ChildBenefit
 import Canteen.ITA.S104.TrustDesignations
+import Canteen.ITA.S146.RRSPDeath
+import Canteen.ITA.S146_02.LifelongLearning
+import Canteen.ITA.S105.TrustBenefits
+import Canteen.ITA.S110_7.NorthernResidents
+import Canteen.ITA.S122_91.TrainingCredit
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1325,3 +1330,8 @@ import Canteen.Tests.RRIFPayments
 import Canteen.Tests.RRSPExcess
 import Canteen.Tests.ChildBenefit
 import Canteen.Tests.TrustDesignations
+import Canteen.Tests.RRSPDeath
+import Canteen.Tests.LifelongLearning
+import Canteen.Tests.TrustBenefits
+import Canteen.Tests.NorthernResidents
+import Canteen.Tests.TrainingCredit

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 651 statements:** 632 proven, 16 encoded, 3 not formalized.
+**Status of the 656 statements:** 637 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -650,17 +650,22 @@ graph TD
   n637["R608 · RRIF payments: income, spousal attribution, and the fund on death"]:::proven
   n638["R610 · The Canada child benefit and child disability benefit"]:::proven
   n639["R611 · Keeping income in a trust, the preferred beneficiary election and trusts for minors"]:::proven
-  n640["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n641["R87 · The student loan interest credit"]:::proven
-  n642["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n643["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
-  n644["R35 · An individual's year, to taxable income and tax"]:::proven
-  n645["R48 · The minimum tax"]:::proven
-  n646["R11 · The principal residence exemption"]:::proven
-  n647["R2 · Cost of the substituted property"]:::proven
-  n648["N1 · Inputs decided by other provisions"]:::notFormalized
-  n649["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n650["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n640["R612 · The RRSP on death, and withdrawing undeducted premiums"]:::proven
+  n641["R613 · The Lifelong Learning Plan"]:::proven
+  n642["R614 · Benefits from a trust and income interests"]:::proven
+  n643["R615 · The northern residents deduction"]:::proven
+  n644["R616 · The Canada training credit"]:::proven
+  n645["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n646["R87 · The student loan interest credit"]:::proven
+  n647["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n648["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
+  n649["R35 · An individual's year, to taxable income and tax"]:::proven
+  n650["R48 · The minimum tax"]:::proven
+  n651["R11 · The principal residence exemption"]:::proven
+  n652["R2 · Cost of the substituted property"]:::proven
+  n653["N1 · Inputs decided by other provisions"]:::notFormalized
+  n654["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n655["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1796,60 +1801,61 @@ graph TD
   n525 --> n631
   n180 --> n632
   n238 --> n633
-  n44 --> n640
-  n45 --> n640
-  n57 --> n640
-  n60 --> n640
-  n77 --> n640
-  n78 --> n640
-  n80 --> n640
-  n101 --> n640
-  n102 --> n640
-  n103 --> n640
-  n642 --> n643
-  n44 --> n644
-  n45 --> n644
-  n53 --> n644
-  n55 --> n644
-  n56 --> n644
-  n58 --> n644
-  n73 --> n644
-  n74 --> n644
-  n75 --> n644
-  n76 --> n644
-  n81 --> n644
-  n82 --> n644
-  n83 --> n644
-  n84 --> n644
-  n85 --> n644
-  n87 --> n644
-  n88 --> n644
-  n89 --> n644
-  n90 --> n644
-  n91 --> n644
-  n92 --> n644
-  n93 --> n644
-  n94 --> n644
-  n97 --> n644
-  n100 --> n644
-  n641 --> n644
-  n642 --> n644
-  n644 --> n645
-  n44 --> n646
-  n50 --> n646
-  n11 --> n647
-  n1 --> n648
-  n5 --> n648
-  n6 --> n648
-  n8 --> n648
-  n37 --> n648
+  n637 --> n640
+  n44 --> n645
+  n45 --> n645
+  n57 --> n645
+  n60 --> n645
+  n77 --> n645
+  n78 --> n645
+  n80 --> n645
+  n101 --> n645
+  n102 --> n645
+  n103 --> n645
   n647 --> n648
-  n38 --> n648
-  n30 --> n649
-  n32 --> n650
-  n34 --> n650
-  n39 --> n650
-  n42 --> n650
+  n44 --> n649
+  n45 --> n649
+  n53 --> n649
+  n55 --> n649
+  n56 --> n649
+  n58 --> n649
+  n73 --> n649
+  n74 --> n649
+  n75 --> n649
+  n76 --> n649
+  n81 --> n649
+  n82 --> n649
+  n83 --> n649
+  n84 --> n649
+  n85 --> n649
+  n87 --> n649
+  n88 --> n649
+  n89 --> n649
+  n90 --> n649
+  n91 --> n649
+  n92 --> n649
+  n93 --> n649
+  n94 --> n649
+  n97 --> n649
+  n100 --> n649
+  n646 --> n649
+  n647 --> n649
+  n649 --> n650
+  n44 --> n651
+  n50 --> n651
+  n11 --> n652
+  n1 --> n653
+  n5 --> n653
+  n6 --> n653
+  n8 --> n653
+  n37 --> n653
+  n652 --> n653
+  n38 --> n653
+  n30 --> n654
+  n32 --> n655
+  n34 --> n655
+  n39 --> n655
+  n42 --> n655
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2506,17 +2512,22 @@ graph TD
   n637["R608"]:::proven
   n638["R610"]:::proven
   n639["R611"]:::proven
-  n640["R70"]:::proven
-  n641["R87"]:::proven
-  n642["R94"]:::proven
-  n643["R609"]:::proven
-  n644["R35"]:::proven
-  n645["R48"]:::proven
-  n646["R11"]:::proven
-  n647["R2"]:::proven
-  n648["N1"]:::notFormalized
-  n649["N2"]:::notFormalized
-  n650["N4"]:::notFormalized
+  n640["R612"]:::proven
+  n641["R613"]:::proven
+  n642["R614"]:::proven
+  n643["R615"]:::proven
+  n644["R616"]:::proven
+  n645["R70"]:::proven
+  n646["R87"]:::proven
+  n647["R94"]:::proven
+  n648["R609"]:::proven
+  n649["R35"]:::proven
+  n650["R48"]:::proven
+  n651["R11"]:::proven
+  n652["R2"]:::proven
+  n653["N1"]:::notFormalized
+  n654["N2"]:::notFormalized
+  n655["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3740,69 +3751,70 @@ graph TD
   n525 --> n631
   n180 --> n632
   n238 --> n633
-  n44 --> n640
-  n57 --> n640
-  n45 --> n640
-  n101 --> n640
-  n102 --> n640
-  n103 --> n640
-  n78 --> n640
-  n77 --> n640
-  n80 --> n640
-  n60 -.-> n640
-  n642 --> n643
-  n93 --> n644
-  n55 --> n644
-  n94 --> n644
-  n81 --> n644
-  n91 --> n644
-  n84 --> n644
-  n58 --> n644
-  n87 --> n644
-  n97 --> n644
-  n642 --> n644
-  n44 --> n644
-  n73 --> n644
-  n56 --> n644
-  n100 --> n644
-  n92 --> n644
-  n85 --> n644
-  n53 --> n644
-  n45 --> n644
-  n89 --> n644
-  n90 --> n644
-  n641 --> n644
-  n82 --> n644
-  n74 --> n644
-  n83 --> n644
-  n76 --> n644
-  n75 --> n644
-  n88 -.-> n644
-  n55 --> n645
-  n644 --> n645
-  n81 --> n645
-  n91 --> n645
-  n84 --> n645
-  n58 --> n645
-  n87 --> n645
-  n73 --> n645
+  n637 --> n640
+  n44 --> n645
+  n57 --> n645
   n45 --> n645
-  n100 --> n645
-  n44 -.-> n646
-  n50 -.-> n646
-  n11 -.-> n647
-  n1 -.-> n648
-  n5 -.-> n648
-  n6 -.-> n648
-  n8 -.-> n648
-  n37 -.-> n648
-  n647 -.-> n648
-  n38 -.-> n648
-  n30 -.-> n649
-  n32 -.-> n650
-  n34 -.-> n650
-  n39 -.-> n650
-  n42 -.-> n650
+  n101 --> n645
+  n102 --> n645
+  n103 --> n645
+  n78 --> n645
+  n77 --> n645
+  n80 --> n645
+  n60 -.-> n645
+  n647 --> n648
+  n93 --> n649
+  n55 --> n649
+  n94 --> n649
+  n81 --> n649
+  n91 --> n649
+  n84 --> n649
+  n58 --> n649
+  n87 --> n649
+  n97 --> n649
+  n647 --> n649
+  n44 --> n649
+  n73 --> n649
+  n56 --> n649
+  n100 --> n649
+  n92 --> n649
+  n85 --> n649
+  n53 --> n649
+  n45 --> n649
+  n89 --> n649
+  n90 --> n649
+  n646 --> n649
+  n82 --> n649
+  n74 --> n649
+  n83 --> n649
+  n76 --> n649
+  n75 --> n649
+  n88 -.-> n649
+  n55 --> n650
+  n649 --> n650
+  n81 --> n650
+  n91 --> n650
+  n84 --> n650
+  n58 --> n650
+  n87 --> n650
+  n73 --> n650
+  n45 --> n650
+  n100 --> n650
+  n44 -.-> n651
+  n50 -.-> n651
+  n11 -.-> n652
+  n1 -.-> n653
+  n5 -.-> n653
+  n6 -.-> n653
+  n8 -.-> n653
+  n37 -.-> n653
+  n652 -.-> n653
+  n38 -.-> n653
+  n30 -.-> n654
+  n32 -.-> n655
+  n34 -.-> n655
+  n39 -.-> n655
+  n42 -.-> n655
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -8941,6 +8953,46 @@ Each month the Canada child benefit pays one twelfth of A + M. A is $6,400 for e
 A trust with losses to use may designate income payable to a beneficiary as not payable, up to the beneficiary's share of what the trust did not deduct under 104(6), and capital gains likewise; both designations fail if the trust still has taxable income. A preferred beneficiary (resident, eligible for the disability tax credit or an infirm adult dependant with low income, and the settlor or close family) may elect with the trust to include accumulating income up to the allocable amount, which in a spousal or alter ego trust is only the life beneficiary's; the trust deducts the amounts elected. Income held for someone under 21 whose right vested other than by discretion and without conditions beyond surviving to 40 is deemed payable. Proven: a trust with taxable income cannot designate; a designation stays within its cap and request; a sole beneficiary may designate all that was not deducted; elections stay within the allocable amount and the deduction within accumulating income; a beneficiary who is not preferred, or another beneficiary of a living spouse's trust, cannot elect; and income for an adult, or vested by discretion, is not deemed payable.
 
 **Lean:** [`Canteen.ITA.TrustDesignations.Year`](../../Canteen/ITA/S104/TrustDesignations.lean#L47), [`Canteen.ITA.TrustDesignations.Year.valid`](../../Canteen/ITA/S104/TrustDesignations.lean#L61), [`Canteen.ITA.TrustDesignations.cap131`](../../Canteen/ITA/S104/TrustDesignations.lean#L64), [`Canteen.ITA.TrustDesignations.cap132`](../../Canteen/ITA/S104/TrustDesignations.lean#L71), [`Canteen.ITA.TrustDesignations.designation`](../../Canteen/ITA/S104/TrustDesignations.lean#L74), [`Canteen.ITA.TrustDesignations.beneficiaryInclusion`](../../Canteen/ITA/S104/TrustDesignations.lean#L77), [`Canteen.ITA.TrustDesignations.Beneficiary.preferred`](../../Canteen/ITA/S104/TrustDesignations.lean#L96), [`Canteen.ITA.TrustDesignations.Kind`](../../Canteen/ITA/S104/TrustDesignations.lean#L98), [`Canteen.ITA.TrustDesignations.accumulatingIncome`](../../Canteen/ITA/S104/TrustDesignations.lean#L105), [`Canteen.ITA.TrustDesignations.allocable`](../../Canteen/ITA/S104/TrustDesignations.lean#L108), [`Canteen.ITA.TrustDesignations.elected`](../../Canteen/ITA/S104/TrustDesignations.lean#L115), [`Canteen.ITA.TrustDesignations.deduction104_12`](../../Canteen/ITA/S104/TrustDesignations.lean#L119), [`Canteen.ITA.TrustDesignations.Minor.applies`](../../Canteen/ITA/S104/TrustDesignations.lean#L135), [`Canteen.ITA.TrustDesignations.deemedPayable`](../../Canteen/ITA/S104/TrustDesignations.lean#L137), [`Canteen.ITA.TrustDesignations.explain`](../../Canteen/ITA/S104/TrustDesignations.lean#L140), [`Canteen.ITA.TrustDesignations.taxable_invalid`](../../Canteen/ITA/S104/TrustDesignations.lean#L150), [`Canteen.ITA.TrustDesignations.designation_le`](../../Canteen/ITA/S104/TrustDesignations.lean#L155), [`Canteen.ITA.TrustDesignations.sole_beneficiary`](../../Canteen/ITA/S104/TrustDesignations.lean#L161), [`Canteen.ITA.TrustDesignations.elected_le`](../../Canteen/ITA/S104/TrustDesignations.lean#L166), [`Canteen.ITA.TrustDesignations.deduction_le`](../../Canteen/ITA/S104/TrustDesignations.lean#L168), [`Canteen.ITA.TrustDesignations.not_preferred`](../../Canteen/ITA/S104/TrustDesignations.lean#L170), [`Canteen.ITA.TrustDesignations.life_trust_others`](../../Canteen/ITA/S104/TrustDesignations.lean#L174), [`Canteen.ITA.TrustDesignations.adult_not_deemed`](../../Canteen/ITA/S104/TrustDesignations.lean#L179), [`Canteen.ITA.TrustDesignations.discretionary_not_deemed`](../../Canteen/ITA/S104/TrustDesignations.lean#L183), [`Canteen.ITA.TrustDesignations.explain_sound`](../../Canteen/ITA/S104/TrustDesignations.lean#L188)
+
+### R612. The RRSP on death, and withdrawing undeducted premiums
+
+**Status:** proven · **Citation:** ITA 146(8.2), (8.8) to (8.92) · **Uses:** R608
+
+When an RRSP annuitant dies, the plan's value is deemed received (less, for a matured plan, what passes to the surviving spouse). Refunds of premiums to a spouse or dependent child or grandchild come off in the proportion that the value at death bears to the later value plus amounts paid out, and a fall in value after death is deductible for an unmatured plan once all is paid. Premiums never deducted and withdrawn by the end of the year after they were paid (or assessed) are deductible to offset their inclusion, unless they were paid with no expectation of deducting them and to be withdrawn. Proven: a plan refunded in full to the spouse with no growth leaves nothing in the final return; the refund deduction never exceeds the refunds; a matured plan passing to the spouse is not deemed received and has no post-death loss; the undeducted premium deduction stays within the withdrawal and the premiums, and is denied when abusive.
+
+**Lean:** [`Canteen.ITA.RRSPDeath.Death`](../../Canteen/ITA/S146/RRSPDeath.lean#L32), [`Canteen.ITA.RRSPDeath.deemed`](../../Canteen/ITA/S146/RRSPDeath.lean#L47), [`Canteen.ITA.RRSPDeath.refundDeduction`](../../Canteen/ITA/S146/RRSPDeath.lean#L50), [`Canteen.ITA.RRSPDeath.finalReturn`](../../Canteen/ITA/S146/RRSPDeath.lean#L55), [`Canteen.ITA.RRSPDeath.postDeathLoss`](../../Canteen/ITA/S146/RRSPDeath.lean#L58), [`Canteen.ITA.RRSPDeath.Withdrawal`](../../Canteen/ITA/S146/RRSPDeath.lean#L64), [`Canteen.ITA.RRSPDeath.undeductedDeduction`](../../Canteen/ITA/S146/RRSPDeath.lean#L77), [`Canteen.ITA.RRSPDeath.explain`](../../Canteen/ITA/S146/RRSPDeath.lean#L81), [`Canteen.ITA.RRSPDeath.full_refund`](../../Canteen/ITA/S146/RRSPDeath.lean#L91), [`Canteen.ITA.RRSPDeath.refund_le`](../../Canteen/ITA/S146/RRSPDeath.lean#L98), [`Canteen.ITA.RRSPDeath.matured_to_spouse`](../../Canteen/ITA/S146/RRSPDeath.lean#L101), [`Canteen.ITA.RRSPDeath.matured_no_loss`](../../Canteen/ITA/S146/RRSPDeath.lean#L105), [`Canteen.ITA.RRSPDeath.undeducted_le`](../../Canteen/ITA/S146/RRSPDeath.lean#L109), [`Canteen.ITA.RRSPDeath.abusive_none`](../../Canteen/ITA/S146/RRSPDeath.lean#L115), [`Canteen.ITA.RRSPDeath.explain_sound`](../../Canteen/ITA/S146/RRSPDeath.lean#L119)
+
+### R613. The Lifelong Learning Plan
+
+**Status:** proven · **Citation:** ITA 146.02(1), (3) to (7)
+
+RRSP withdrawals to fund full-time education for the individual or a spouse are eligible amounts up to $10,000 a year and $20,000 a participation period. Repayment begins in the third to sixth year of the period, depending on when the student stops studying, and each year a tenth of what remains (the balance over the years left) must be repaid or included in income. The balance is income on emigration (less repayments within 60 days) and on death, unless the surviving spouse takes it over. Proven: repaying what is required leaves nothing in income; the whole balance is required in the tenth year; a tenth in the first; repayment starts between the third and sixth years, and in the sixth for someone always studying; and a spouse who takes over leaves nothing in the deceased's income.
+
+**Lean:** [`Canteen.ITA.LifelongLearning.withinLimits`](../../Canteen/ITA/S146_02/LifelongLearning.lean#L33), [`Canteen.ITA.LifelongLearning.repaymentStart`](../../Canteen/ITA/S146_02/LifelongLearning.lean#L37), [`Canteen.ITA.LifelongLearning.required`](../../Canteen/ITA/S146_02/LifelongLearning.lean#L45), [`Canteen.ITA.LifelongLearning.inclusion`](../../Canteen/ITA/S146_02/LifelongLearning.lean#L49), [`Canteen.ITA.LifelongLearning.schedule`](../../Canteen/ITA/S146_02/LifelongLearning.lean#L51), [`Canteen.ITA.LifelongLearning.onEmigration`](../../Canteen/ITA/S146_02/LifelongLearning.lean#L58), [`Canteen.ITA.LifelongLearning.onDeath`](../../Canteen/ITA/S146_02/LifelongLearning.lean#L61), [`Canteen.ITA.LifelongLearning.explain`](../../Canteen/ITA/S146_02/LifelongLearning.lean#L65), [`Canteen.ITA.LifelongLearning.repaid`](../../Canteen/ITA/S146_02/LifelongLearning.lean#L74), [`Canteen.ITA.LifelongLearning.last_year`](../../Canteen/ITA/S146_02/LifelongLearning.lean#L77), [`Canteen.ITA.LifelongLearning.first_year`](../../Canteen/ITA/S146_02/LifelongLearning.lean#L81), [`Canteen.ITA.LifelongLearning.start_bounds`](../../Canteen/ITA/S146_02/LifelongLearning.lean#L84), [`Canteen.ITA.LifelongLearning.always_student`](../../Canteen/ITA/S146_02/LifelongLearning.lean#L88), [`Canteen.ITA.LifelongLearning.spouse_takes_over`](../../Canteen/ITA/S146_02/LifelongLearning.lean#L91), [`Canteen.ITA.LifelongLearning.explain_sound`](../../Canteen/ITA/S146_02/LifelongLearning.lean#L94)
+
+### R614. Benefits from a trust and income interests
+
+**Status:** proven · **Citation:** ITA 105(1), (2); 106(1) to (3)
+
+The value of a benefit from a trust is income unless it is otherwise included or reduces the cost base of the interest, and a reasonable part of upkeep, maintenance or taxes paid out of income for property kept for a life tenant is the tenant's income. An income interest bought from its holder has a cost that is deducted against the income it produces; one created for the beneficiary costs nothing. Selling an income interest gives income, not a capital gain, less what was already included for amounts payable. Proven: a benefit already taxed is not taxed again; the inclusion never exceeds the value; an original interest has nothing to deduct; deductions never exceed the cost left; and a distribution in satisfaction of the interest is not a disposition giving income.
+
+**Lean:** [`Canteen.ITA.TrustBenefits.Benefit`](../../Canteen/ITA/S105/TrustBenefits.lean#L30), [`Canteen.ITA.TrustBenefits.inclusion`](../../Canteen/ITA/S105/TrustBenefits.lean#L39), [`Canteen.ITA.TrustBenefits.upkeep`](../../Canteen/ITA/S105/TrustBenefits.lean#L42), [`Canteen.ITA.TrustBenefits.Acquisition`](../../Canteen/ITA/S105/TrustBenefits.lean#L45), [`Canteen.ITA.TrustBenefits.Acquisition.cost`](../../Canteen/ITA/S105/TrustBenefits.lean#L55), [`Canteen.ITA.TrustBenefits.deduction`](../../Canteen/ITA/S105/TrustBenefits.lean#L61), [`Canteen.ITA.TrustBenefits.deductions`](../../Canteen/ITA/S105/TrustBenefits.lean#L64), [`Canteen.ITA.TrustBenefits.onDisposition`](../../Canteen/ITA/S105/TrustBenefits.lean#L69), [`Canteen.ITA.TrustBenefits.explain`](../../Canteen/ITA/S105/TrustBenefits.lean#L73), [`Canteen.ITA.TrustBenefits.no_double_count`](../../Canteen/ITA/S105/TrustBenefits.lean#L81), [`Canteen.ITA.TrustBenefits.inclusion_le`](../../Canteen/ITA/S105/TrustBenefits.lean#L84), [`Canteen.ITA.TrustBenefits.original_no_deduction`](../../Canteen/ITA/S105/TrustBenefits.lean#L88), [`Canteen.ITA.TrustBenefits.deduction_le_cost`](../../Canteen/ITA/S105/TrustBenefits.lean#L91), [`Canteen.ITA.TrustBenefits.distribution_not_income`](../../Canteen/ITA/S105/TrustBenefits.lean#L94), [`Canteen.ITA.TrustBenefits.explain_sound`](../../Canteen/ITA/S105/TrustBenefits.lean#L97)
+
+### R615. The northern residents deduction
+
+**Status:** proven · **Citation:** ITA 110.7
+
+Someone who lives at least six consecutive months in prescribed northern or intermediate zones deducts $11 a day, and $11 more for days keeping a household there, at 100% in a northern zone and 50% in an intermediate one, up to 20% of income and less tax-free board and lodging; plus the same percentage of the costs of up to two trips per person a year (medical trips unlimited), held to the $1,200 standard amount for a traveller with no employer travel benefit. Proven: under six months there is no deduction; the residency deduction never exceeds 20% of income; an intermediate zone gives at most half of a northern one; a full year with a household in a northern zone is $8,030; and only two ordinary trips count.
+
+**Lean:** [`Canteen.ITA.NorthernResidents.Zone`](../../Canteen/ITA/S110_7/NorthernResidents.lean#L32), [`Canteen.ITA.NorthernResidents.Zone.percent`](../../Canteen/ITA/S110_7/NorthernResidents.lean#L37), [`Canteen.ITA.NorthernResidents.Period`](../../Canteen/ITA/S110_7/NorthernResidents.lean#L42), [`Canteen.ITA.NorthernResidents.Trip`](../../Canteen/ITA/S110_7/NorthernResidents.lean#L50), [`Canteen.ITA.NorthernResidents.Facts`](../../Canteen/ITA/S110_7/NorthernResidents.lean#L60), [`Canteen.ITA.NorthernResidents.Period.amount`](../../Canteen/ITA/S110_7/NorthernResidents.lean#L76), [`Canteen.ITA.NorthernResidents.residency`](../../Canteen/ITA/S110_7/NorthernResidents.lean#L79), [`Canteen.ITA.NorthernResidents.countable`](../../Canteen/ITA/S110_7/NorthernResidents.lean#L83), [`Canteen.ITA.NorthernResidents.travellerCosts`](../../Canteen/ITA/S110_7/NorthernResidents.lean#L87), [`Canteen.ITA.NorthernResidents.travel`](../../Canteen/ITA/S110_7/NorthernResidents.lean#L92), [`Canteen.ITA.NorthernResidents.deduction`](../../Canteen/ITA/S110_7/NorthernResidents.lean#L98), [`Canteen.ITA.NorthernResidents.explain`](../../Canteen/ITA/S110_7/NorthernResidents.lean#L100), [`Canteen.ITA.NorthernResidents.short_stay`](../../Canteen/ITA/S110_7/NorthernResidents.lean#L110), [`Canteen.ITA.NorthernResidents.residency_le`](../../Canteen/ITA/S110_7/NorthernResidents.lean#L115), [`Canteen.ITA.NorthernResidents.intermediate_half`](../../Canteen/ITA/S110_7/NorthernResidents.lean#L121), [`Canteen.ITA.NorthernResidents.full_year_northern`](../../Canteen/ITA/S110_7/NorthernResidents.lean#L128), [`Canteen.ITA.NorthernResidents.two_trips`](../../Canteen/ITA/S110_7/NorthernResidents.lean#L131), [`Canteen.ITA.NorthernResidents.explain_sound`](../../Canteen/ITA/S110_7/NorthernResidents.lean#L134)
+
+### R616. The Canada training credit
+
+**Status:** proven · **Citation:** ITA 122.91(1), (2), (4); 118.5(1.2)
+
+From 2020, someone aged 26 to 65 accrues $250 of training amount limit for each year after one in which they filed, were resident, earned at least $10,000 and had income within the third tax bracket, up to $5,000 for life. They may claim a refundable credit of the lesser of the limit and half of the year's tuition and examination fees; the claim comes off the limit, and 15% of it off the tuition credit. Proven: the credit never exceeds half the tuition or what is left of $5,000, so claims never pass $5,000 in total; at 66 there is no limit; and at most $250 accrues a year.
+
+**Lean:** [`Canteen.ITA.TrainingCredit.Year`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L27), [`Canteen.ITA.TrainingCredit.State`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L46), [`Canteen.ITA.TrainingCredit.accrual`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L56), [`Canteen.ITA.TrainingCredit.Year.inAge`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L61), [`Canteen.ITA.TrainingCredit.limit`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L63), [`Canteen.ITA.TrainingCredit.credit`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L67), [`Canteen.ITA.TrainingCredit.step`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L74), [`Canteen.ITA.TrainingCredit.credits`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L77), [`Canteen.ITA.TrainingCredit.tuitionCredit`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L82), [`Canteen.ITA.TrainingCredit.explain`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L85), [`Canteen.ITA.TrainingCredit.credit_le_half`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L94), [`Canteen.ITA.TrainingCredit.credit_le_lifetime`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L100), [`Canteen.ITA.TrainingCredit.lifetime`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L109), [`Canteen.ITA.TrainingCredit.too_old`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L114), [`Canteen.ITA.TrainingCredit.accrual_le`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L119), [`Canteen.ITA.TrainingCredit.explain_sound`](../../Canteen/ITA/S122_91/TrainingCredit.lean#L125)
 
 ### R70. A corporation's year, to taxable income and tax
 

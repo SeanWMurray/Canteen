@@ -625,8 +625,13 @@ flowchart BT
   v616["RRSP over-contributions"]:::prov
   v617["Canada child benefit"]:::prov
   v618["Trust designations"]:::prov
-  v619["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v620["50(2) bad personal-use debts"]:::prov
+  v619["The RRSP on death"]:::prov
+  v620["Lifelong Learning Plan"]:::prov
+  v621["Trust benefits"]:::prov
+  v622["Northern residents"]:::prov
+  v623["Canada training credit"]:::prov
+  v624["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v625["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -876,13 +881,14 @@ flowchart BT
   v158 --> v610
   v216 --> v611
   v64 --> v616
-  v19 --> v619
-  v20 --> v619
-  v32 --> v619
-  v80 --> v619
-  v71 --> v619
-  v81 --> v619
-  v73 --> v619
-  v35 --> v619
+  v615 --> v619
+  v19 --> v624
+  v20 --> v624
+  v32 --> v624
+  v80 --> v624
+  v71 --> v624
+  v81 --> v624
+  v73 --> v624
+  v35 --> v624
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
