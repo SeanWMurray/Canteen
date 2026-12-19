@@ -1,0 +1,8 @@
+Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), sections 118.92 and 118.95
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+118.92 In computing an individual’s tax payable under this Part, the following provisions shall be applied in the following order: subsections 118(1) and (2), section 118.7, subsections 118(3) and (10) and sections 118.01, 118.02, 118.04, 118.041, 118.05, 118.06, 118.07, 118.3, 118.61, 118.5, 118.9, 118.8, 118.2, 118.1, 118.62 and 121.
+118.95 Notwithstanding sections 118 to 118.9, for the purpose of computing an individual’s tax payable under this Part for a taxation year that ends in a calendar year in which the individual becomes bankrupt, the individual shall be allowed only(a)such of the deductions as the individual is entitled to under any of subsections 118(3) and (10) and sections 118.01 to 118.2, 118.5, 118.62 and 118.7, as can reasonably be considered wholly applicable to the taxation year, and(b)such part of the deductions as the individual is entitled to under any of sections 118 (other than subsections 118(3) and (10)), 118.3, 118.8 and 118.9 as can reasonably be considered applicable to the taxation year,except that the total of the amounts so deductible for all taxation years of the individual in the calendar year under any of those provisions shall not exceed the amount that would have been deductible under that provision in respect of the calendar year if the individual had not become bankrupt.

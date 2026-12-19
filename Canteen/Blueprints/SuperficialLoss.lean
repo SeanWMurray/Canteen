@@ -650,6 +650,11 @@ import Canteen.ITA.S147_2.EmployeePensionContributions
 import Canteen.ITA.S114.PartYearResidents
 import Canteen.ITA.S56.PensionIncome
 import Canteen.ITA.S110.SocialAssistance
+import Canteen.ITA.S81.VolunteerAndTravel
+import Canteen.ITA.S118_8.SpousalTransfer
+import Canteen.ITA.S118_95.CreditOrder
+import Canteen.ITA.S104.DeemedResidentTrusts
+import Canteen.ITA.S108.TestamentaryTrust
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -10321,6 +10326,72 @@ def blueprint : Blueprint where
             ``SocialAssistance.explain, ``SocialAssistance.washes, ``SocialAssistance.mission_le,
             ``SocialAssistance.single, ``SocialAssistance.higher_income, ``SocialAssistance.relative,
             ``SocialAssistance.explain_sound],
+          uses := [] },
+        { id := "R652", kind := .law, title := "Part-time employees' travel allowances and emergency volunteers' exemption", citation := "ITA 81(3.1), (4)"
+          statement := "A reasonable travel allowance from an arm's length employer for part-time work at least 80 km from home " ++
+            "(and from the employee's other work) is tax-free if the employee has other employment or a business, or " ++
+            "teaches for a designated educational institution; and up to $1,000 paid to a volunteer firefighter, " ++
+            "ambulance technician or search and rescue volunteer is tax-free unless the volunteer credit is claimed. " ++
+            "Proven: at most $1,000 is excluded; claiming the credit gives up the exclusion; and part-time work " ++
+            "within 80 km of home never qualifies."
+          lean := [``VolunteerAndTravel.Basis, ``VolunteerAndTravel.PartTimeTravel,
+            ``VolunteerAndTravel.travelExcluded, ``VolunteerAndTravel.travelIncluded,
+            ``VolunteerAndTravel.Volunteer, ``VolunteerAndTravel.volunteerExclusion,
+            ``VolunteerAndTravel.explain, ``VolunteerAndTravel.volunteer_le,
+            ``VolunteerAndTravel.credit_instead, ``VolunteerAndTravel.near_home,
+            ``VolunteerAndTravel.explain_sound],
+          uses := [] },
+        { id := "R653", kind := .law, title := "Transfer of unused credits from a spouse or common-law partner", citation := "ITA 118.8"
+          statement := "A spouse's or common-law partner's tuition transfer and age, pension, disability and infirm child " ++
+            "credits pass to the other partner to the extent the spouse cannot use them, measured as the spouse's tax " ++
+            "after the basic credits less any of the spouse's own tuition credit; nothing passes after a breakdown " ++
+            "separation at year end. Proven: never more than the transferable credits; a spouse with no tax transfers " ++
+            "everything; and the more tax the spouse has, the less is transferred."
+          lean := [``SpousalTransfer.Spouse, ``SpousalTransfer.spouseUse, ``SpousalTransfer.transfer,
+            ``SpousalTransfer.explain, ``SpousalTransfer.transfer_le, ``SpousalTransfer.no_tax,
+            ``SpousalTransfer.antitone, ``SpousalTransfer.explain_sound],
+          uses := [] },
+        { id := "R654", kind := .law, title := "The order of the personal credits, and credits in the year of bankruptcy", citation := "ITA 118.92, 118.95"
+          statement := "The non-refundable credits are applied in a fixed order, basic and age credits first and the dividend " ++
+            "credit last, so that when tax runs out the credits that carry forward (tuition, donations, student loan " ++
+            "interest) are the ones left over; and in the year an individual goes bankrupt, the credits are split " ++
+            "between the two taxation years without exceeding the calendar-year amounts. Proven: the credits never " ++
+            "use more than the tax; each uses no more than its amount; a spouse's transferred credits come before " ++
+            "medical expenses and donations; and the two bankruptcy years together never exceed the calendar-year " ++
+            "amount."
+          lean := [``CreditOrder.order, ``CreditOrder.rank, ``CreditOrder.carriesForward,
+            ``CreditOrder.Credit, ``CreditOrder.apply, ``CreditOrder.insert, ``CreditOrder.sorted,
+            ``CreditOrder.taxAfter, ``CreditOrder.carried, ``CreditOrder.bankruptcyCredit,
+            ``CreditOrder.explain, ``CreditOrder.apply_le, ``CreditOrder.used_le, ``CreditOrder.spouse_before,
+            ``CreditOrder.bankruptcy_le, ``CreditOrder.explain_sound],
+          uses := [] },
+        { id := "R655", kind := .law, title := "The trust deduction of a trust deemed resident in Canada", citation := "ITA 104(7.01)"
+          statement := "A foreign trust deemed resident in Canada by 94(3) cannot fully deduct income paid out to non-resident " ++
+            "beneficiaries: its deduction is reduced by its designated income payable to them and by 35% (treaty " ++
+            "beneficiaries) or 60% (others) of Canadian-source amounts that would have borne Part XIII tax and flow " ++
+            "to them. Proven: the deduction is never more than it would otherwise be; a treaty beneficiary's flow " ++
+            "reduces it less; and with no non-resident beneficiaries nothing changes."
+          lean := [``DeemedResidentTrusts.Flow, ``DeemedResidentTrusts.grossUp,
+            ``DeemedResidentTrusts.reduction, ``DeemedResidentTrusts.maxDeduction,
+            ``DeemedResidentTrusts.explain, ``DeemedResidentTrusts.le_otherwise,
+            ``DeemedResidentTrusts.treaty_le, ``DeemedResidentTrusts.no_non_residents,
+            ``DeemedResidentTrusts.explain_sound],
+          uses := [] },
+        { id := "R656", kind := .law, title := "Testamentary and inter vivos trusts, and a trust's eligible taxable capital gains", citation := "ITA 108(1)"
+          statement := "A trust is testamentary only if it arose on an individual's death from that individual's property alone: " ++
+            "a trust created by someone else, one that receives other contributions, a pre-1981 trust whose later " ++
+            "property outweighs the death property, or one that borrows from or has debts guaranteed by a beneficiary " ++
+            "or a person not at arm's length with one (other than for distributions, services or promptly repaid " ++
+            "payments) is inter vivos. A trust's eligible taxable capital gains are the lesser of its annual gains " ++
+            "limit and its cumulative gains limit less earlier designations. Proven: a trust not arising on a death " ++
+            "is inter vivos; a loan from a beneficiary taints the trust; arm's length debts and distributions owed " ++
+            "never taint; and eligible gains never exceed the annual gains limit."
+          lean := [``TestamentaryTrust.DebtKind, ``TestamentaryTrust.Debt, ``TestamentaryTrust.taints,
+            ``TestamentaryTrust.Trust, ``TestamentaryTrust.testamentary, ``TestamentaryTrust.interVivos,
+            ``TestamentaryTrust.eligibleGains, ``TestamentaryTrust.explain, ``TestamentaryTrust.not_on_death,
+            ``TestamentaryTrust.beneficiary_loan, ``TestamentaryTrust.arms_length,
+            ``TestamentaryTrust.entitlement_ok, ``TestamentaryTrust.gains_le,
+            ``TestamentaryTrust.explain_sound],
           uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

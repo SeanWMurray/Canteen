@@ -717,6 +717,11 @@ Canteen/
     S114/PartYearResidents.lean   ITA 114, 118.91, 118.94: part-year residents
     S56/PensionIncome.lean        ITA 56(1)(a), 60(j.1): pensions and retiring allowances
     S110/SocialAssistance.lean    ITA 56(1)(u), (v), 110(1)(f): social assistance
+    S81/VolunteerAndTravel.lean   ITA 81(3.1), (4): part-time travel and volunteers
+    S118_8/SpousalTransfer.lean   ITA 118.8: transfer of a spouse's unused credits
+    S118_95/CreditOrder.lean      ITA 118.92, 118.95: credit order and bankruptcy
+    S104/DeemedResidentTrusts.leanITA 104(7.01): deemed resident trusts
+    S108/TestamentaryTrust.lean   ITA 108(1): testamentary trusts
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

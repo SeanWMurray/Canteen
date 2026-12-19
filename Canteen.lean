@@ -679,6 +679,11 @@ import Canteen.ITA.S147_2.EmployeePensionContributions
 import Canteen.ITA.S114.PartYearResidents
 import Canteen.ITA.S56.PensionIncome
 import Canteen.ITA.S110.SocialAssistance
+import Canteen.ITA.S81.VolunteerAndTravel
+import Canteen.ITA.S118_8.SpousalTransfer
+import Canteen.ITA.S118_95.CreditOrder
+import Canteen.ITA.S104.DeemedResidentTrusts
+import Canteen.ITA.S108.TestamentaryTrust
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1405,3 +1410,8 @@ import Canteen.Tests.EmployeePensionContributions
 import Canteen.Tests.PartYearResidents
 import Canteen.Tests.PensionIncome
 import Canteen.Tests.SocialAssistance
+import Canteen.Tests.VolunteerAndTravel
+import Canteen.Tests.SpousalTransfer
+import Canteen.Tests.CreditOrder
+import Canteen.Tests.DeemedResidentTrusts
+import Canteen.Tests.TestamentaryTrust

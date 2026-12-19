@@ -648,6 +648,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S114/PartYearResidents.lean`: Part-year residents and non-residents: taxable income and personal credits (114, 118.91, 118.94)
 - `S56/PensionIncome.lean`: Pensions, benefits, retiring allowances and death benefits (56(1)(a), 60(j.1), 248(1))
 - `S110/SocialAssistance.lean`: Social assistance, workers' compensation and other amounts included then deducted (56(1)(u), (v), 81(1)(h), 110(1)(f))
+- `S81/VolunteerAndTravel.lean`: Part-time employees' travel allowances and emergency volunteers' exemption (81(3.1), (4))
+- `S118_8/SpousalTransfer.lean`: Transfer of unused credits from a spouse or common-law partner (118.8)
+- `S118_95/CreditOrder.lean`: The order of the personal credits, and credits in the year of bankruptcy (118.92, 118.95)
+- `S104/DeemedResidentTrusts.lean`: The trust deduction of a trust deemed resident in Canada (104(7.01))
+- `S108/TestamentaryTrust.lean`: Testamentary and inter vivos trusts, and a trust's eligible taxable capital gains (108(1))
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

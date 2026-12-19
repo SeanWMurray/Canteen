@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 691 statements:** 672 proven, 16 encoded, 3 not formalized.
+**Status of the 696 statements:** 677 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -690,17 +690,22 @@ graph TD
   n677["R649 · Part-year residents and non-residents: taxable income and personal credits"]:::proven
   n678["R650 · Pensions, benefits, retiring allowances and death benefits"]:::proven
   n679["R651 · Social assistance, workers' compensation and other amounts included then deducted"]:::proven
-  n680["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n681["R87 · The student loan interest credit"]:::proven
-  n682["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n683["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
-  n684["R35 · An individual's year, to taxable income and tax"]:::proven
-  n685["R48 · The minimum tax"]:::proven
-  n686["R11 · The principal residence exemption"]:::proven
-  n687["R2 · Cost of the substituted property"]:::proven
-  n688["N1 · Inputs decided by other provisions"]:::notFormalized
-  n689["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n690["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n680["R652 · Part-time employees' travel allowances and emergency volunteers' exemption"]:::proven
+  n681["R653 · Transfer of unused credits from a spouse or common-law partner"]:::proven
+  n682["R654 · The order of the personal credits, and credits in the year of bankruptcy"]:::proven
+  n683["R655 · The trust deduction of a trust deemed resident in Canada"]:::proven
+  n684["R656 · Testamentary and inter vivos trusts, and a trust's eligible taxable capital gains"]:::proven
+  n685["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n686["R87 · The student loan interest credit"]:::proven
+  n687["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n688["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
+  n689["R35 · An individual's year, to taxable income and tax"]:::proven
+  n690["R48 · The minimum tax"]:::proven
+  n691["R11 · The principal residence exemption"]:::proven
+  n692["R2 · Cost of the substituted property"]:::proven
+  n693["N1 · Inputs decided by other provisions"]:::notFormalized
+  n694["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n695["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1838,60 +1843,60 @@ graph TD
   n238 --> n633
   n637 --> n640
   n129 --> n650
-  n44 --> n680
-  n45 --> n680
-  n57 --> n680
-  n60 --> n680
-  n77 --> n680
-  n78 --> n680
-  n80 --> n680
-  n101 --> n680
-  n102 --> n680
-  n103 --> n680
-  n682 --> n683
-  n44 --> n684
-  n45 --> n684
-  n53 --> n684
-  n55 --> n684
-  n56 --> n684
-  n58 --> n684
-  n73 --> n684
-  n74 --> n684
-  n75 --> n684
-  n76 --> n684
-  n81 --> n684
-  n82 --> n684
-  n83 --> n684
-  n84 --> n684
-  n85 --> n684
-  n87 --> n684
-  n88 --> n684
-  n89 --> n684
-  n90 --> n684
-  n91 --> n684
-  n92 --> n684
-  n93 --> n684
-  n94 --> n684
-  n97 --> n684
-  n100 --> n684
-  n681 --> n684
-  n682 --> n684
-  n684 --> n685
-  n44 --> n686
-  n50 --> n686
-  n11 --> n687
-  n1 --> n688
-  n5 --> n688
-  n6 --> n688
-  n8 --> n688
-  n37 --> n688
+  n44 --> n685
+  n45 --> n685
+  n57 --> n685
+  n60 --> n685
+  n77 --> n685
+  n78 --> n685
+  n80 --> n685
+  n101 --> n685
+  n102 --> n685
+  n103 --> n685
   n687 --> n688
-  n38 --> n688
-  n30 --> n689
-  n32 --> n690
-  n34 --> n690
-  n39 --> n690
-  n42 --> n690
+  n44 --> n689
+  n45 --> n689
+  n53 --> n689
+  n55 --> n689
+  n56 --> n689
+  n58 --> n689
+  n73 --> n689
+  n74 --> n689
+  n75 --> n689
+  n76 --> n689
+  n81 --> n689
+  n82 --> n689
+  n83 --> n689
+  n84 --> n689
+  n85 --> n689
+  n87 --> n689
+  n88 --> n689
+  n89 --> n689
+  n90 --> n689
+  n91 --> n689
+  n92 --> n689
+  n93 --> n689
+  n94 --> n689
+  n97 --> n689
+  n100 --> n689
+  n686 --> n689
+  n687 --> n689
+  n689 --> n690
+  n44 --> n691
+  n50 --> n691
+  n11 --> n692
+  n1 --> n693
+  n5 --> n693
+  n6 --> n693
+  n8 --> n693
+  n37 --> n693
+  n692 --> n693
+  n38 --> n693
+  n30 --> n694
+  n32 --> n695
+  n34 --> n695
+  n39 --> n695
+  n42 --> n695
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2588,17 +2593,22 @@ graph TD
   n677["R649"]:::proven
   n678["R650"]:::proven
   n679["R651"]:::proven
-  n680["R70"]:::proven
-  n681["R87"]:::proven
-  n682["R94"]:::proven
-  n683["R609"]:::proven
-  n684["R35"]:::proven
-  n685["R48"]:::proven
-  n686["R11"]:::proven
-  n687["R2"]:::proven
-  n688["N1"]:::notFormalized
-  n689["N2"]:::notFormalized
-  n690["N4"]:::notFormalized
+  n680["R652"]:::proven
+  n681["R653"]:::proven
+  n682["R654"]:::proven
+  n683["R655"]:::proven
+  n684["R656"]:::proven
+  n685["R70"]:::proven
+  n686["R87"]:::proven
+  n687["R94"]:::proven
+  n688["R609"]:::proven
+  n689["R35"]:::proven
+  n690["R48"]:::proven
+  n691["R11"]:::proven
+  n692["R2"]:::proven
+  n693["N1"]:::notFormalized
+  n694["N2"]:::notFormalized
+  n695["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3824,69 +3834,69 @@ graph TD
   n238 --> n633
   n637 --> n640
   n129 --> n650
-  n44 --> n680
-  n57 --> n680
-  n45 --> n680
-  n101 --> n680
-  n102 --> n680
-  n103 --> n680
-  n78 --> n680
-  n77 --> n680
-  n80 --> n680
-  n60 -.-> n680
-  n682 --> n683
-  n93 --> n684
-  n55 --> n684
-  n94 --> n684
-  n81 --> n684
-  n91 --> n684
-  n84 --> n684
-  n58 --> n684
-  n87 --> n684
-  n97 --> n684
-  n682 --> n684
-  n44 --> n684
-  n73 --> n684
-  n56 --> n684
-  n100 --> n684
-  n92 --> n684
-  n85 --> n684
-  n53 --> n684
-  n45 --> n684
-  n89 --> n684
-  n90 --> n684
-  n681 --> n684
-  n82 --> n684
-  n74 --> n684
-  n83 --> n684
-  n76 --> n684
-  n75 --> n684
-  n88 -.-> n684
-  n55 --> n685
-  n684 --> n685
-  n81 --> n685
-  n91 --> n685
-  n84 --> n685
-  n58 --> n685
-  n87 --> n685
-  n73 --> n685
+  n44 --> n685
+  n57 --> n685
   n45 --> n685
-  n100 --> n685
-  n44 -.-> n686
-  n50 -.-> n686
-  n11 -.-> n687
-  n1 -.-> n688
-  n5 -.-> n688
-  n6 -.-> n688
-  n8 -.-> n688
-  n37 -.-> n688
-  n687 -.-> n688
-  n38 -.-> n688
-  n30 -.-> n689
-  n32 -.-> n690
-  n34 -.-> n690
-  n39 -.-> n690
-  n42 -.-> n690
+  n101 --> n685
+  n102 --> n685
+  n103 --> n685
+  n78 --> n685
+  n77 --> n685
+  n80 --> n685
+  n60 -.-> n685
+  n687 --> n688
+  n93 --> n689
+  n55 --> n689
+  n94 --> n689
+  n81 --> n689
+  n91 --> n689
+  n84 --> n689
+  n58 --> n689
+  n87 --> n689
+  n97 --> n689
+  n687 --> n689
+  n44 --> n689
+  n73 --> n689
+  n56 --> n689
+  n100 --> n689
+  n92 --> n689
+  n85 --> n689
+  n53 --> n689
+  n45 --> n689
+  n89 --> n689
+  n90 --> n689
+  n686 --> n689
+  n82 --> n689
+  n74 --> n689
+  n83 --> n689
+  n76 --> n689
+  n75 --> n689
+  n88 -.-> n689
+  n55 --> n690
+  n689 --> n690
+  n81 --> n690
+  n91 --> n690
+  n84 --> n690
+  n58 --> n690
+  n87 --> n690
+  n73 --> n690
+  n45 --> n690
+  n100 --> n690
+  n44 -.-> n691
+  n50 -.-> n691
+  n11 -.-> n692
+  n1 -.-> n693
+  n5 -.-> n693
+  n6 -.-> n693
+  n8 -.-> n693
+  n37 -.-> n693
+  n692 -.-> n693
+  n38 -.-> n693
+  n30 -.-> n694
+  n32 -.-> n695
+  n34 -.-> n695
+  n39 -.-> n695
+  n42 -.-> n695
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -9345,6 +9355,46 @@ Pensions, Old Age Security, CPP, foreign retirement payments a resident there wo
 Social assistance is income of the higher-income cohabiting partner, and workers' compensation of the recipient, but both are deducted again in computing taxable income, as are treaty-exempt amounts, international organization pay and deployed mission pay up to a Lieutenant-Colonel's; kinship and foster care payments for an unrelated person living in the home are exempt outright. Proven: social assistance and workers' compensation add nothing to taxable income; mission pay is deducted only to the Lieutenant-Colonel cap; a single recipient always includes the payment; a lower-income cohabiting recipient does not; and care for a relative is never exempt.
 
 **Lean:** [`Canteen.ITA.SocialAssistance.recipientIncludes`](../../Canteen/ITA/S110/SocialAssistance.lean#L29), [`Canteen.ITA.SocialAssistance.Care`](../../Canteen/ITA/S110/SocialAssistance.lean#L33), [`Canteen.ITA.SocialAssistance.careExempt`](../../Canteen/ITA/S110/SocialAssistance.lean#L42), [`Canteen.ITA.SocialAssistance.Year`](../../Canteen/ITA/S110/SocialAssistance.lean#L45), [`Canteen.ITA.SocialAssistance.deduction`](../../Canteen/ITA/S110/SocialAssistance.lean#L58), [`Canteen.ITA.SocialAssistance.explain`](../../Canteen/ITA/S110/SocialAssistance.lean#L62), [`Canteen.ITA.SocialAssistance.washes`](../../Canteen/ITA/S110/SocialAssistance.lean#L72), [`Canteen.ITA.SocialAssistance.mission_le`](../../Canteen/ITA/S110/SocialAssistance.lean#L77), [`Canteen.ITA.SocialAssistance.single`](../../Canteen/ITA/S110/SocialAssistance.lean#L81), [`Canteen.ITA.SocialAssistance.higher_income`](../../Canteen/ITA/S110/SocialAssistance.lean#L84), [`Canteen.ITA.SocialAssistance.relative`](../../Canteen/ITA/S110/SocialAssistance.lean#L88), [`Canteen.ITA.SocialAssistance.explain_sound`](../../Canteen/ITA/S110/SocialAssistance.lean#L91)
+
+### R652. Part-time employees' travel allowances and emergency volunteers' exemption
+
+**Status:** proven · **Citation:** ITA 81(3.1), (4)
+
+A reasonable travel allowance from an arm's length employer for part-time work at least 80 km from home (and from the employee's other work) is tax-free if the employee has other employment or a business, or teaches for a designated educational institution; and up to $1,000 paid to a volunteer firefighter, ambulance technician or search and rescue volunteer is tax-free unless the volunteer credit is claimed. Proven: at most $1,000 is excluded; claiming the credit gives up the exclusion; and part-time work within 80 km of home never qualifies.
+
+**Lean:** [`Canteen.ITA.VolunteerAndTravel.Basis`](../../Canteen/ITA/S81/VolunteerAndTravel.lean#L26), [`Canteen.ITA.VolunteerAndTravel.PartTimeTravel`](../../Canteen/ITA/S81/VolunteerAndTravel.lean#L35), [`Canteen.ITA.VolunteerAndTravel.travelExcluded`](../../Canteen/ITA/S81/VolunteerAndTravel.lean#L44), [`Canteen.ITA.VolunteerAndTravel.travelIncluded`](../../Canteen/ITA/S81/VolunteerAndTravel.lean#L52), [`Canteen.ITA.VolunteerAndTravel.Volunteer`](../../Canteen/ITA/S81/VolunteerAndTravel.lean#L55), [`Canteen.ITA.VolunteerAndTravel.volunteerExclusion`](../../Canteen/ITA/S81/VolunteerAndTravel.lean#L64), [`Canteen.ITA.VolunteerAndTravel.explain`](../../Canteen/ITA/S81/VolunteerAndTravel.lean#L68), [`Canteen.ITA.VolunteerAndTravel.volunteer_le`](../../Canteen/ITA/S81/VolunteerAndTravel.lean#L77), [`Canteen.ITA.VolunteerAndTravel.credit_instead`](../../Canteen/ITA/S81/VolunteerAndTravel.lean#L83), [`Canteen.ITA.VolunteerAndTravel.near_home`](../../Canteen/ITA/S81/VolunteerAndTravel.lean#L87), [`Canteen.ITA.VolunteerAndTravel.explain_sound`](../../Canteen/ITA/S81/VolunteerAndTravel.lean#L92)
+
+### R653. Transfer of unused credits from a spouse or common-law partner
+
+**Status:** proven · **Citation:** ITA 118.8
+
+A spouse's or common-law partner's tuition transfer and age, pension, disability and infirm child credits pass to the other partner to the extent the spouse cannot use them, measured as the spouse's tax after the basic credits less any of the spouse's own tuition credit; nothing passes after a breakdown separation at year end. Proven: never more than the transferable credits; a spouse with no tax transfers everything; and the more tax the spouse has, the less is transferred.
+
+**Lean:** [`Canteen.ITA.SpousalTransfer.Spouse`](../../Canteen/ITA/S118_8/SpousalTransfer.lean#L25), [`Canteen.ITA.SpousalTransfer.spouseUse`](../../Canteen/ITA/S118_8/SpousalTransfer.lean#L38), [`Canteen.ITA.SpousalTransfer.transfer`](../../Canteen/ITA/S118_8/SpousalTransfer.lean#L41), [`Canteen.ITA.SpousalTransfer.explain`](../../Canteen/ITA/S118_8/SpousalTransfer.lean#L45), [`Canteen.ITA.SpousalTransfer.transfer_le`](../../Canteen/ITA/S118_8/SpousalTransfer.lean#L55), [`Canteen.ITA.SpousalTransfer.no_tax`](../../Canteen/ITA/S118_8/SpousalTransfer.lean#L61), [`Canteen.ITA.SpousalTransfer.antitone`](../../Canteen/ITA/S118_8/SpousalTransfer.lean#L65), [`Canteen.ITA.SpousalTransfer.explain_sound`](../../Canteen/ITA/S118_8/SpousalTransfer.lean#L72)
+
+### R654. The order of the personal credits, and credits in the year of bankruptcy
+
+**Status:** proven · **Citation:** ITA 118.92, 118.95
+
+The non-refundable credits are applied in a fixed order, basic and age credits first and the dividend credit last, so that when tax runs out the credits that carry forward (tuition, donations, student loan interest) are the ones left over; and in the year an individual goes bankrupt, the credits are split between the two taxation years without exceeding the calendar-year amounts. Proven: the credits never use more than the tax; each uses no more than its amount; a spouse's transferred credits come before medical expenses and donations; and the two bankruptcy years together never exceed the calendar-year amount.
+
+**Lean:** [`Canteen.ITA.CreditOrder.order`](../../Canteen/ITA/S118_95/CreditOrder.lean#L26), [`Canteen.ITA.CreditOrder.rank`](../../Canteen/ITA/S118_95/CreditOrder.lean#L31), [`Canteen.ITA.CreditOrder.carriesForward`](../../Canteen/ITA/S118_95/CreditOrder.lean#L34), [`Canteen.ITA.CreditOrder.Credit`](../../Canteen/ITA/S118_95/CreditOrder.lean#L37), [`Canteen.ITA.CreditOrder.apply`](../../Canteen/ITA/S118_95/CreditOrder.lean#L42), [`Canteen.ITA.CreditOrder.insert`](../../Canteen/ITA/S118_95/CreditOrder.lean#L47), [`Canteen.ITA.CreditOrder.sorted`](../../Canteen/ITA/S118_95/CreditOrder.lean#L52), [`Canteen.ITA.CreditOrder.taxAfter`](../../Canteen/ITA/S118_95/CreditOrder.lean#L57), [`Canteen.ITA.CreditOrder.carried`](../../Canteen/ITA/S118_95/CreditOrder.lean#L60), [`Canteen.ITA.CreditOrder.bankruptcyCredit`](../../Canteen/ITA/S118_95/CreditOrder.lean#L65), [`Canteen.ITA.CreditOrder.explain`](../../Canteen/ITA/S118_95/CreditOrder.lean#L69), [`Canteen.ITA.CreditOrder.apply_le`](../../Canteen/ITA/S118_95/CreditOrder.lean#L78), [`Canteen.ITA.CreditOrder.used_le`](../../Canteen/ITA/S118_95/CreditOrder.lean#L87), [`Canteen.ITA.CreditOrder.spouse_before`](../../Canteen/ITA/S118_95/CreditOrder.lean#L96), [`Canteen.ITA.CreditOrder.bankruptcy_le`](../../Canteen/ITA/S118_95/CreditOrder.lean#L100), [`Canteen.ITA.CreditOrder.explain_sound`](../../Canteen/ITA/S118_95/CreditOrder.lean#L105)
+
+### R655. The trust deduction of a trust deemed resident in Canada
+
+**Status:** proven · **Citation:** ITA 104(7.01)
+
+A foreign trust deemed resident in Canada by 94(3) cannot fully deduct income paid out to non-resident beneficiaries: its deduction is reduced by its designated income payable to them and by 35% (treaty beneficiaries) or 60% (others) of Canadian-source amounts that would have borne Part XIII tax and flow to them. Proven: the deduction is never more than it would otherwise be; a treaty beneficiary's flow reduces it less; and with no non-resident beneficiaries nothing changes.
+
+**Lean:** [`Canteen.ITA.DeemedResidentTrusts.Flow`](../../Canteen/ITA/S104/DeemedResidentTrusts.lean#L22), [`Canteen.ITA.DeemedResidentTrusts.grossUp`](../../Canteen/ITA/S104/DeemedResidentTrusts.lean#L29), [`Canteen.ITA.DeemedResidentTrusts.reduction`](../../Canteen/ITA/S104/DeemedResidentTrusts.lean#L32), [`Canteen.ITA.DeemedResidentTrusts.maxDeduction`](../../Canteen/ITA/S104/DeemedResidentTrusts.lean#L36), [`Canteen.ITA.DeemedResidentTrusts.explain`](../../Canteen/ITA/S104/DeemedResidentTrusts.lean#L40), [`Canteen.ITA.DeemedResidentTrusts.le_otherwise`](../../Canteen/ITA/S104/DeemedResidentTrusts.lean#L50), [`Canteen.ITA.DeemedResidentTrusts.treaty_le`](../../Canteen/ITA/S104/DeemedResidentTrusts.lean#L53), [`Canteen.ITA.DeemedResidentTrusts.no_non_residents`](../../Canteen/ITA/S104/DeemedResidentTrusts.lean#L58), [`Canteen.ITA.DeemedResidentTrusts.explain_sound`](../../Canteen/ITA/S104/DeemedResidentTrusts.lean#L61)
+
+### R656. Testamentary and inter vivos trusts, and a trust's eligible taxable capital gains
+
+**Status:** proven · **Citation:** ITA 108(1)
+
+A trust is testamentary only if it arose on an individual's death from that individual's property alone: a trust created by someone else, one that receives other contributions, a pre-1981 trust whose later property outweighs the death property, or one that borrows from or has debts guaranteed by a beneficiary or a person not at arm's length with one (other than for distributions, services or promptly repaid payments) is inter vivos. A trust's eligible taxable capital gains are the lesser of its annual gains limit and its cumulative gains limit less earlier designations. Proven: a trust not arising on a death is inter vivos; a loan from a beneficiary taints the trust; arm's length debts and distributions owed never taint; and eligible gains never exceed the annual gains limit.
+
+**Lean:** [`Canteen.ITA.TestamentaryTrust.DebtKind`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L31), [`Canteen.ITA.TestamentaryTrust.Debt`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L46), [`Canteen.ITA.TestamentaryTrust.taints`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L52), [`Canteen.ITA.TestamentaryTrust.Trust`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L60), [`Canteen.ITA.TestamentaryTrust.testamentary`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L77), [`Canteen.ITA.TestamentaryTrust.interVivos`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L82), [`Canteen.ITA.TestamentaryTrust.eligibleGains`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L85), [`Canteen.ITA.TestamentaryTrust.explain`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L89), [`Canteen.ITA.TestamentaryTrust.not_on_death`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L101), [`Canteen.ITA.TestamentaryTrust.beneficiary_loan`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L105), [`Canteen.ITA.TestamentaryTrust.arms_length`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L110), [`Canteen.ITA.TestamentaryTrust.entitlement_ok`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L113), [`Canteen.ITA.TestamentaryTrust.gains_le`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L116), [`Canteen.ITA.TestamentaryTrust.explain_sound`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L119)
 
 ### R70. A corporation's year, to taxable income and tax
 

@@ -105,6 +105,16 @@ Pensions and retiring allowances (`PensionIncome`, R650): pension, OAS, CPP, for
 
 Social assistance and workers' compensation (`SocialAssistance`, R651): who includes social assistance, workers' compensation, the offsetting taxable income deduction for these, treaty-exempt, international organization and deployed mission pay, and kinship and foster care payments (56(1)(u), (v), 81(1)(h), 110(1)(f)).
 
+Part-time travel and emergency volunteers (`VolunteerAndTravel`, R652): tax-free travel allowances for distant part-time work and the $1,000 exemption for volunteer emergency workers (81(3.1), (4)).
+
+Transfer of a spouse's unused credits (`SpousalTransfer`, R653): the tuition transfer and the age, pension, disability and infirm child credits the spouse cannot use (118.8).
+
+The order of the credits and the bankruptcy year (`CreditOrder`, R654): the 118.92 order, which unused credits carry forward, and the split of credits around a bankruptcy (118.92, 118.95).
+
+Deemed resident trusts (`DeemedResidentTrusts`, R655): the limit on the trust deduction for income flowing to non-resident beneficiaries (104(7.01)).
+
+Testamentary and inter vivos trusts (`TestamentaryTrust`, R656): the testamentary trust tests on creation, contributions and non-arm's length debts, and a trust's eligible taxable capital gains (108(1)).
+
 ## Still to encode
 
 | Area | Provisions |
@@ -112,6 +122,5 @@ Social assistance and workers' compensation (`SocialAssistance`, R651): who incl
 | Registered plans | DPSP registration conditions (147(2)), PRPP registration, revocation and exempt-income contributions (147.5(2) to (7), (9), (12), (20), (23) to (35)), other transfers between plans (147.3(2), (3), (4.1), (6) to (8), (12) to (14.1)), the transitional rollover rules (60.02(3) to (6), 60.021, 60.022) |
 | Benefits and credits | The GST credit's one-time payments of 2020 and 2022-23 (122.5(3.001) to (3.03), (4.1) to (4.3)) |
 | Employment | Employee benefit plans and employee trusts (6(1)(g), (h)), GST in benefits and rebates (6(7), (8)), top-up disability payments (6(17), (18)), railway and transport employees (8(1)(e), (g)), the apprentice mechanic tool deduction (8(1)(r), 8(6), (7)), RCA contributions (8(1)(m.2)), dues limits (8(5)), aircraft costs (8(9)), forfeited employee securities (8(12)) |
-| Trusts | The remaining definitions (108(1)), the 1994 late designations (104(21.01) to (21.03)), trusts deemed resident (104(7.01)) |
 
-Section 58 (annuity contracts made before June 25, 1940) is obsolete and is left out.
+Section 58 (annuity contracts made before June 25, 1940) is obsolete and is left out, as are the late designations for trusts' 1994 capital gains elections (104(21.01) to (21.03)), whose filing deadlines have long passed.
