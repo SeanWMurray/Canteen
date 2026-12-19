@@ -627,6 +627,11 @@ import Canteen.ITA.S56.Scholarships
 import Canteen.ITA.S6.HousingLoss
 import Canteen.ITA.S6.WageLoss
 import Canteen.ITA.S6.BenefitsInKind
+import Canteen.ITA.S8.EmploymentExpenses
+import Canteen.ITA.S8.CommissionExpenses
+import Canteen.ITA.S8.Tradespeople
+import Canteen.ITA.S8.SpecialDeductions
+import Canteen.ITA.S6.WorkSiteBenefits
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1370,6 +1375,11 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S6.HousingLoss, "HousingLoss"),
    (`Canteen.ITA.S6.WageLoss, "WageLoss"),
    (`Canteen.ITA.S6.BenefitsInKind, "BenefitsInKind"),
+   (`Canteen.ITA.S8.EmploymentExpenses, "EmploymentExpenses"),
+   (`Canteen.ITA.S8.CommissionExpenses, "CommissionExpenses"),
+   (`Canteen.ITA.S8.Tradespeople, "Tradespeople"),
+   (`Canteen.ITA.S8.SpecialDeductions, "SpecialDeductions"),
+   (`Canteen.ITA.S6.WorkSiteBenefits, "WorkSiteBenefits"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

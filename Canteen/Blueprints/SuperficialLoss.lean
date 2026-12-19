@@ -640,6 +640,11 @@ import Canteen.ITA.S56.Scholarships
 import Canteen.ITA.S6.HousingLoss
 import Canteen.ITA.S6.WageLoss
 import Canteen.ITA.S6.BenefitsInKind
+import Canteen.ITA.S8.EmploymentExpenses
+import Canteen.ITA.S8.CommissionExpenses
+import Canteen.ITA.S8.Tradespeople
+import Canteen.ITA.S8.SpecialDeductions
+import Canteen.ITA.S6.WorkSiteBenefits
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -10169,6 +10174,75 @@ def blueprint : Blueprint where
           lean := [``BenefitsInKind.Kind, ``BenefitsInKind.Benefit, ``BenefitsInKind.included,
             ``BenefitsInKind.total, ``BenefitsInKind.explain, ``BenefitsInKind.included_le,
             ``BenefitsInKind.excluded, ``BenefitsInKind.education_pay, ``BenefitsInKind.explain_sound],
+          uses := [] },
+        { id := "R642", kind := .law, title := "Employment expenses: travel, motor vehicles, dues, supplies and the home work space", citation := "ITA 8(1)(h), (h.1), (i), 8(2), (4), (10), (13)"
+          statement := "Employees deduct only what section 8 allows: travel and motor vehicle expenses if they must work away " ++
+            "and pay their own costs, with no tax-free allowance and no commission claim, counting meals only on " ++
+            "trips of twelve hours or more; dues; and rent, an assistant's salary and supplies the contract requires. " ++
+            "All but dues need the employer's form. A home work space counts only if it is the principal place of " ++
+            "work or used exclusively and regularly to meet clients, and only up to employment income, with the rest " ++
+            "carried forward. Proven: without the form only dues are deductible; a commission claimant deducts " ++
+            "nothing under (h) or (h.1); the work space never creates a loss; what it denies carries forward; and " ++
+            "short-trip meals are never deducted."
+          lean := [``EmploymentExpenses.WorkSpace, ``EmploymentExpenses.Employee,
+            ``EmploymentExpenses.travelDeduction, ``EmploymentExpenses.vehicleDeduction,
+            ``EmploymentExpenses.duesAndSupplies, ``EmploymentExpenses.otherDeductions,
+            ``EmploymentExpenses.workSpaceAvailable, ``EmploymentExpenses.workSpaceDeduction,
+            ``EmploymentExpenses.carryForward, ``EmploymentExpenses.total, ``EmploymentExpenses.explain,
+            ``EmploymentExpenses.uncertified, ``EmploymentExpenses.commission_excludes,
+            ``EmploymentExpenses.work_space_le, ``EmploymentExpenses.carried,
+            ``EmploymentExpenses.short_meals, ``EmploymentExpenses.explain_sound],
+          uses := [] },
+        { id := "R643", kind := .law, title := "Commissioned salespeople and employees' vehicles and aircraft", citation := "ITA 8(1)(f), (j)"
+          statement := "A commissioned salesperson who works away and pays their own expenses deducts the expenses of earning " ++
+            "the income, other than capital and recreational outlays, up to the year's commissions, in place of the " ++
+            "travel and motor vehicle deductions, and with either also deducts interest and capital cost allowance on " ++
+            "a car or aircraft. Proven: the commission claim never exceeds commissions; the employee is never worse " ++
+            "off than claiming either way alone; and without the employer's form nothing is deductible."
+          lean := [``CommissionExpenses.Salesperson, ``CommissionExpenses.eligibleF,
+            ``CommissionExpenses.eligibleH, ``CommissionExpenses.commissionClaim,
+            ``CommissionExpenses.travelClaim, ``CommissionExpenses.financingClaim,
+            ``CommissionExpenses.deduction, ``CommissionExpenses.explain, ``CommissionExpenses.commission_le,
+            ``CommissionExpenses.at_least_travel, ``CommissionExpenses.at_least_commission,
+            ``CommissionExpenses.uncertified, ``CommissionExpenses.explain_sound],
+          uses := [] },
+        { id := "R644", kind := .law, title := "Tradespeople's tools and the labour mobility deduction", citation := "ITA 8(1)(s), (t), 8(6.1), (14)"
+          statement := "A tradesperson deducts up to $1,000 of the cost of new certified tools above an indexed threshold, " ++
+            "limited to trade income and net apprenticeship grants; and a construction tradesperson who relocates " ++
+            "temporarily, at least 120 km farther from home than from the lodging, deducts the round trip, meals and " ++
+            "lodging up to half the income earned at those sites and $10,000 in all. Proven: the tool deduction is at " ++
+            "most $1,000; tools under the threshold give nothing; a relocation never deducts more than half its site " ++
+            "income; and the labour mobility deduction never exceeds its limit."
+          lean := [``Tradespeople.ToolYear, ``Tradespeople.toolDeduction, ``Tradespeople.Relocation,
+            ``Tradespeople.relocationDeduction, ``Tradespeople.mobilityDeduction, ``Tradespeople.explain,
+            ``Tradespeople.tool_le, ``Tradespeople.below_threshold, ``Tradespeople.relocation_le,
+            ``Tradespeople.mobility_le, ``Tradespeople.explain_sound],
+          uses := [] },
+        { id := "R645", kind := .law, title := "Clergy residences, legal costs, repaid salary, musicians and artists", citation := "ITA 8(1)(b), (c), (n), (p), (q)"
+          statement := "Employees also deduct legal costs to collect employment income; a minister's residence (the housing " ++
+            "benefit included, or rent or rental value up to the greater of $1,000 a month for ten months and a third " ++
+            "of pay); repayments of pay received for periods not worked; a musician's instrument costs up to the " ++
+            "employment income; and an artist's expenses up to the lesser of $1,000 and 20% of artistic income. " ++
+            "Proven: the clergy deduction never exceeds pay nor the rent or value; repayments never exceed what was " ++
+            "received; and the artist's deduction is at most $1,000."
+          lean := [``SpecialDeductions.Home, ``SpecialDeductions.Clergy, ``SpecialDeductions.clergyDeduction,
+            ``SpecialDeductions.repaymentDeduction, ``SpecialDeductions.instrumentDeduction,
+            ``SpecialDeductions.artistDeduction, ``SpecialDeductions.explain, ``SpecialDeductions.clergy_le,
+            ``SpecialDeductions.clergy_le_value, ``SpecialDeductions.repayment_le,
+            ``SpecialDeductions.artist_le, ``SpecialDeductions.explain_sound],
+          uses := [] },
+        { id := "R646", kind := .law, title := "Special work sites, remote locations and disability-related benefits", citation := "ITA 6(6), (16)"
+          statement := "Board and lodging, and transportation home, are not taxable when provided for at least 36 hours at a " ++
+            "temporary special work site too far to commute from a principal residence the employee keeps available " ++
+            "and unrented, or at a location too remote for a household; nor is transportation or parking for an " ++
+            "employee who is blind or has a qualifying mobility impairment, or an attendant for one eligible for the " ++
+            "disability tax credit. Proven: board at an ordinary workplace, stays under 36 hours and unreasonable " ++
+            "allowances are never excluded; and no benefit is included at more than its value."
+          lean := [``WorkSiteBenefits.Site, ``WorkSiteBenefits.Kind, ``WorkSiteBenefits.Benefit,
+            ``WorkSiteBenefits.qualifyingSite, ``WorkSiteBenefits.excluded, ``WorkSiteBenefits.included,
+            ``WorkSiteBenefits.total, ``WorkSiteBenefits.explain, ``WorkSiteBenefits.ordinary_site,
+            ``WorkSiteBenefits.short_stay, ``WorkSiteBenefits.unreasonable, ``WorkSiteBenefits.included_le,
+            ``WorkSiteBenefits.explain_sound],
           uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

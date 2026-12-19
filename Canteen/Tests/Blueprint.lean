@@ -738,6 +738,11 @@ R638: proven
 R639: proven
 R640: proven
 R641: proven
+R642: proven
+R643: proven
+R644: proven
+R645: proven
+R646: proven
 R70: proven
 R87: proven
 R94: proven

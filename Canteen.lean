@@ -669,6 +669,11 @@ import Canteen.ITA.S56.Scholarships
 import Canteen.ITA.S6.HousingLoss
 import Canteen.ITA.S6.WageLoss
 import Canteen.ITA.S6.BenefitsInKind
+import Canteen.ITA.S8.EmploymentExpenses
+import Canteen.ITA.S8.CommissionExpenses
+import Canteen.ITA.S8.Tradespeople
+import Canteen.ITA.S8.SpecialDeductions
+import Canteen.ITA.S6.WorkSiteBenefits
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1385,3 +1390,8 @@ import Canteen.Tests.Scholarships
 import Canteen.Tests.HousingLoss
 import Canteen.Tests.WageLoss
 import Canteen.Tests.BenefitsInKind
+import Canteen.Tests.EmploymentExpenses
+import Canteen.Tests.CommissionExpenses
+import Canteen.Tests.Tradespeople
+import Canteen.Tests.SpecialDeductions
+import Canteen.Tests.WorkSiteBenefits

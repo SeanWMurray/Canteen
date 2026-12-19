@@ -85,6 +85,16 @@ Wage loss replacement plans (`WageLoss`, R640): periodic benefits under an emplo
 
 Employment benefits, fees and reimbursements (`BenefitsInKind`, R641): benefits of any kind and their exclusions, director's fees, reimbursements of deductible expenses, group term life, 80.4 loan benefits and forgiven debts (6(1)(a), (c), (j), 6(4), (9), (15), (15.1)).
 
+Employment expenses (`EmploymentExpenses`, R642): travel and motor vehicle expenses, the twelve-hour meal rule, dues, rent, assistants and supplies, the employer's form, and the home work space with its income limit and carry-forward (8(1)(h), (h.1), (i), 8(2), (4), (10), (13)).
+
+Commissioned salespeople (`CommissionExpenses`, R643): the commission expense claim limited to commissions, the choice against travel and motor vehicle claims, and interest and capital cost allowance on a vehicle or aircraft (8(1)(f), (j)).
+
+Tradespeople (`Tradespeople`, R644): the tool deduction above the indexed threshold and its $1,000 cap, eligible tools, and the labour mobility deduction for temporary relocations (8(1)(s), (t), 8(6.1), (14)).
+
+Other employment deductions (`SpecialDeductions`, R645): legal costs, the clergy residence deduction, repayments of salary, musicians' instruments and artists' expenses (8(1)(b), (c), (n), (p), (q)).
+
+Special work sites and disability-related benefits (`WorkSiteBenefits`, R646): board, lodging and transportation at special work sites and remote locations, and transportation, parking and attendants for employees with disabilities (6(6), (16)).
+
 ## Still to encode
 
 | Area | Provisions |

@@ -638,6 +638,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S6/HousingLoss.lean`: Employer reimbursement of a housing loss (6(19) to (23))
 - `S6/WageLoss.lean`: Wage loss replacement plans (6(1)(e.1), (f))
 - `S6/BenefitsInKind.lean`: Employment benefits, fees and reimbursements (6(1)(a), (c), (j), 6(4), (9), (15), (15.1))
+- `S8/EmploymentExpenses.lean`: Employment expenses: travel, motor vehicles, dues, supplies and the home work space (8(1)(h), (h.1), (i), 8(2), (4), (10), (13))
+- `S8/CommissionExpenses.lean`: Commissioned salespeople and employees' vehicles and aircraft (8(1)(f), (j))
+- `S8/Tradespeople.lean`: Tradespeople's tools and the labour mobility deduction (8(1)(s), (t), 8(6.1), (14))
+- `S8/SpecialDeductions.lean`: Clergy residences, legal costs, repaid salary, musicians and artists (8(1)(b), (c), (n), (p), (q))
+- `S6/WorkSiteBenefits.lean`: Special work sites, remote locations and disability-related benefits (6(6), (16))
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

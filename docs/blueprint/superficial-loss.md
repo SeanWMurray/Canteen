@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 681 statements:** 662 proven, 16 encoded, 3 not formalized.
+**Status of the 686 statements:** 667 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -680,17 +680,22 @@ graph TD
   n667["R639 · Employer reimbursement of a housing loss"]:::proven
   n668["R640 · Wage loss replacement plans"]:::proven
   n669["R641 · Employment benefits, fees and reimbursements"]:::proven
-  n670["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n671["R87 · The student loan interest credit"]:::proven
-  n672["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n673["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
-  n674["R35 · An individual's year, to taxable income and tax"]:::proven
-  n675["R48 · The minimum tax"]:::proven
-  n676["R11 · The principal residence exemption"]:::proven
-  n677["R2 · Cost of the substituted property"]:::proven
-  n678["N1 · Inputs decided by other provisions"]:::notFormalized
-  n679["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n680["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n670["R642 · Employment expenses: travel, motor vehicles, dues, supplies and the home work space"]:::proven
+  n671["R643 · Commissioned salespeople and employees' vehicles and aircraft"]:::proven
+  n672["R644 · Tradespeople's tools and the labour mobility deduction"]:::proven
+  n673["R645 · Clergy residences, legal costs, repaid salary, musicians and artists"]:::proven
+  n674["R646 · Special work sites, remote locations and disability-related benefits"]:::proven
+  n675["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n676["R87 · The student loan interest credit"]:::proven
+  n677["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n678["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
+  n679["R35 · An individual's year, to taxable income and tax"]:::proven
+  n680["R48 · The minimum tax"]:::proven
+  n681["R11 · The principal residence exemption"]:::proven
+  n682["R2 · Cost of the substituted property"]:::proven
+  n683["N1 · Inputs decided by other provisions"]:::notFormalized
+  n684["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n685["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1828,60 +1833,60 @@ graph TD
   n238 --> n633
   n637 --> n640
   n129 --> n650
-  n44 --> n670
-  n45 --> n670
-  n57 --> n670
-  n60 --> n670
-  n77 --> n670
-  n78 --> n670
-  n80 --> n670
-  n101 --> n670
-  n102 --> n670
-  n103 --> n670
-  n672 --> n673
-  n44 --> n674
-  n45 --> n674
-  n53 --> n674
-  n55 --> n674
-  n56 --> n674
-  n58 --> n674
-  n73 --> n674
-  n74 --> n674
-  n75 --> n674
-  n76 --> n674
-  n81 --> n674
-  n82 --> n674
-  n83 --> n674
-  n84 --> n674
-  n85 --> n674
-  n87 --> n674
-  n88 --> n674
-  n89 --> n674
-  n90 --> n674
-  n91 --> n674
-  n92 --> n674
-  n93 --> n674
-  n94 --> n674
-  n97 --> n674
-  n100 --> n674
-  n671 --> n674
-  n672 --> n674
-  n674 --> n675
-  n44 --> n676
-  n50 --> n676
-  n11 --> n677
-  n1 --> n678
-  n5 --> n678
-  n6 --> n678
-  n8 --> n678
-  n37 --> n678
+  n44 --> n675
+  n45 --> n675
+  n57 --> n675
+  n60 --> n675
+  n77 --> n675
+  n78 --> n675
+  n80 --> n675
+  n101 --> n675
+  n102 --> n675
+  n103 --> n675
   n677 --> n678
-  n38 --> n678
-  n30 --> n679
-  n32 --> n680
-  n34 --> n680
-  n39 --> n680
-  n42 --> n680
+  n44 --> n679
+  n45 --> n679
+  n53 --> n679
+  n55 --> n679
+  n56 --> n679
+  n58 --> n679
+  n73 --> n679
+  n74 --> n679
+  n75 --> n679
+  n76 --> n679
+  n81 --> n679
+  n82 --> n679
+  n83 --> n679
+  n84 --> n679
+  n85 --> n679
+  n87 --> n679
+  n88 --> n679
+  n89 --> n679
+  n90 --> n679
+  n91 --> n679
+  n92 --> n679
+  n93 --> n679
+  n94 --> n679
+  n97 --> n679
+  n100 --> n679
+  n676 --> n679
+  n677 --> n679
+  n679 --> n680
+  n44 --> n681
+  n50 --> n681
+  n11 --> n682
+  n1 --> n683
+  n5 --> n683
+  n6 --> n683
+  n8 --> n683
+  n37 --> n683
+  n682 --> n683
+  n38 --> n683
+  n30 --> n684
+  n32 --> n685
+  n34 --> n685
+  n39 --> n685
+  n42 --> n685
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2568,17 +2573,22 @@ graph TD
   n667["R639"]:::proven
   n668["R640"]:::proven
   n669["R641"]:::proven
-  n670["R70"]:::proven
-  n671["R87"]:::proven
-  n672["R94"]:::proven
-  n673["R609"]:::proven
-  n674["R35"]:::proven
-  n675["R48"]:::proven
-  n676["R11"]:::proven
-  n677["R2"]:::proven
-  n678["N1"]:::notFormalized
-  n679["N2"]:::notFormalized
-  n680["N4"]:::notFormalized
+  n670["R642"]:::proven
+  n671["R643"]:::proven
+  n672["R644"]:::proven
+  n673["R645"]:::proven
+  n674["R646"]:::proven
+  n675["R70"]:::proven
+  n676["R87"]:::proven
+  n677["R94"]:::proven
+  n678["R609"]:::proven
+  n679["R35"]:::proven
+  n680["R48"]:::proven
+  n681["R11"]:::proven
+  n682["R2"]:::proven
+  n683["N1"]:::notFormalized
+  n684["N2"]:::notFormalized
+  n685["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3804,69 +3814,69 @@ graph TD
   n238 --> n633
   n637 --> n640
   n129 --> n650
-  n44 --> n670
-  n57 --> n670
-  n45 --> n670
-  n101 --> n670
-  n102 --> n670
-  n103 --> n670
-  n78 --> n670
-  n77 --> n670
-  n80 --> n670
-  n60 -.-> n670
-  n672 --> n673
-  n93 --> n674
-  n55 --> n674
-  n94 --> n674
-  n81 --> n674
-  n91 --> n674
-  n84 --> n674
-  n58 --> n674
-  n87 --> n674
-  n97 --> n674
-  n672 --> n674
-  n44 --> n674
-  n73 --> n674
-  n56 --> n674
-  n100 --> n674
-  n92 --> n674
-  n85 --> n674
-  n53 --> n674
-  n45 --> n674
-  n89 --> n674
-  n90 --> n674
-  n671 --> n674
-  n82 --> n674
-  n74 --> n674
-  n83 --> n674
-  n76 --> n674
-  n75 --> n674
-  n88 -.-> n674
-  n55 --> n675
-  n674 --> n675
-  n81 --> n675
-  n91 --> n675
-  n84 --> n675
-  n58 --> n675
-  n87 --> n675
-  n73 --> n675
+  n44 --> n675
+  n57 --> n675
   n45 --> n675
-  n100 --> n675
-  n44 -.-> n676
-  n50 -.-> n676
-  n11 -.-> n677
-  n1 -.-> n678
-  n5 -.-> n678
-  n6 -.-> n678
-  n8 -.-> n678
-  n37 -.-> n678
-  n677 -.-> n678
-  n38 -.-> n678
-  n30 -.-> n679
-  n32 -.-> n680
-  n34 -.-> n680
-  n39 -.-> n680
-  n42 -.-> n680
+  n101 --> n675
+  n102 --> n675
+  n103 --> n675
+  n78 --> n675
+  n77 --> n675
+  n80 --> n675
+  n60 -.-> n675
+  n677 --> n678
+  n93 --> n679
+  n55 --> n679
+  n94 --> n679
+  n81 --> n679
+  n91 --> n679
+  n84 --> n679
+  n58 --> n679
+  n87 --> n679
+  n97 --> n679
+  n677 --> n679
+  n44 --> n679
+  n73 --> n679
+  n56 --> n679
+  n100 --> n679
+  n92 --> n679
+  n85 --> n679
+  n53 --> n679
+  n45 --> n679
+  n89 --> n679
+  n90 --> n679
+  n676 --> n679
+  n82 --> n679
+  n74 --> n679
+  n83 --> n679
+  n76 --> n679
+  n75 --> n679
+  n88 -.-> n679
+  n55 --> n680
+  n679 --> n680
+  n81 --> n680
+  n91 --> n680
+  n84 --> n680
+  n58 --> n680
+  n87 --> n680
+  n73 --> n680
+  n45 --> n680
+  n100 --> n680
+  n44 -.-> n681
+  n50 -.-> n681
+  n11 -.-> n682
+  n1 -.-> n683
+  n5 -.-> n683
+  n6 -.-> n683
+  n8 -.-> n683
+  n37 -.-> n683
+  n682 -.-> n683
+  n38 -.-> n683
+  n30 -.-> n684
+  n32 -.-> n685
+  n34 -.-> n685
+  n39 -.-> n685
+  n42 -.-> n685
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -9245,6 +9255,46 @@ Periodic disability and income replacement benefits under a plan the employer co
 Benefits of any kind received because of employment are income, except employer contributions to listed registered and group plans, RCA and employee benefit plan benefits, automobile use (taxed separately), health and career counselling, salary deferral benefits not caught by 6(11), and arm's length education benefits for family members that do not replace pay; director's fees, reimbursements of deductible expenses not otherwise counted, group term life premiums, 80.4 loan benefits and forgiven debts are included. Proven: no benefit is included at more than its value; the plan, deferred plan, automobile and career counselling benefits are never taxed under (a); and an education benefit in lieu of pay is fully taxed.
 
 **Lean:** [`Canteen.ITA.BenefitsInKind.Kind`](../../Canteen/ITA/S6/BenefitsInKind.lean#L33), [`Canteen.ITA.BenefitsInKind.Benefit`](../../Canteen/ITA/S6/BenefitsInKind.lean#L63), [`Canteen.ITA.BenefitsInKind.included`](../../Canteen/ITA/S6/BenefitsInKind.lean#L68), [`Canteen.ITA.BenefitsInKind.total`](../../Canteen/ITA/S6/BenefitsInKind.lean#L78), [`Canteen.ITA.BenefitsInKind.explain`](../../Canteen/ITA/S6/BenefitsInKind.lean#L80), [`Canteen.ITA.BenefitsInKind.included_le`](../../Canteen/ITA/S6/BenefitsInKind.lean#L89), [`Canteen.ITA.BenefitsInKind.excluded`](../../Canteen/ITA/S6/BenefitsInKind.lean#L98), [`Canteen.ITA.BenefitsInKind.education_pay`](../../Canteen/ITA/S6/BenefitsInKind.lean#L104), [`Canteen.ITA.BenefitsInKind.explain_sound`](../../Canteen/ITA/S6/BenefitsInKind.lean#L108)
+
+### R642. Employment expenses: travel, motor vehicles, dues, supplies and the home work space
+
+**Status:** proven · **Citation:** ITA 8(1)(h), (h.1), (i), 8(2), (4), (10), (13)
+
+Employees deduct only what section 8 allows: travel and motor vehicle expenses if they must work away and pay their own costs, with no tax-free allowance and no commission claim, counting meals only on trips of twelve hours or more; dues; and rent, an assistant's salary and supplies the contract requires. All but dues need the employer's form. A home work space counts only if it is the principal place of work or used exclusively and regularly to meet clients, and only up to employment income, with the rest carried forward. Proven: without the form only dues are deductible; a commission claimant deducts nothing under (h) or (h.1); the work space never creates a loss; what it denies carries forward; and short-trip meals are never deducted.
+
+**Lean:** [`Canteen.ITA.EmploymentExpenses.WorkSpace`](../../Canteen/ITA/S8/EmploymentExpenses.lean#L33), [`Canteen.ITA.EmploymentExpenses.Employee`](../../Canteen/ITA/S8/EmploymentExpenses.lean#L44), [`Canteen.ITA.EmploymentExpenses.travelDeduction`](../../Canteen/ITA/S8/EmploymentExpenses.lean#L75), [`Canteen.ITA.EmploymentExpenses.vehicleDeduction`](../../Canteen/ITA/S8/EmploymentExpenses.lean#L79), [`Canteen.ITA.EmploymentExpenses.duesAndSupplies`](../../Canteen/ITA/S8/EmploymentExpenses.lean#L83), [`Canteen.ITA.EmploymentExpenses.otherDeductions`](../../Canteen/ITA/S8/EmploymentExpenses.lean#L86), [`Canteen.ITA.EmploymentExpenses.workSpaceAvailable`](../../Canteen/ITA/S8/EmploymentExpenses.lean#L89), [`Canteen.ITA.EmploymentExpenses.workSpaceDeduction`](../../Canteen/ITA/S8/EmploymentExpenses.lean#L95), [`Canteen.ITA.EmploymentExpenses.carryForward`](../../Canteen/ITA/S8/EmploymentExpenses.lean#L98), [`Canteen.ITA.EmploymentExpenses.total`](../../Canteen/ITA/S8/EmploymentExpenses.lean#L101), [`Canteen.ITA.EmploymentExpenses.explain`](../../Canteen/ITA/S8/EmploymentExpenses.lean#L103), [`Canteen.ITA.EmploymentExpenses.uncertified`](../../Canteen/ITA/S8/EmploymentExpenses.lean#L114), [`Canteen.ITA.EmploymentExpenses.commission_excludes`](../../Canteen/ITA/S8/EmploymentExpenses.lean#L120), [`Canteen.ITA.EmploymentExpenses.work_space_le`](../../Canteen/ITA/S8/EmploymentExpenses.lean#L125), [`Canteen.ITA.EmploymentExpenses.carried`](../../Canteen/ITA/S8/EmploymentExpenses.lean#L128), [`Canteen.ITA.EmploymentExpenses.short_meals`](../../Canteen/ITA/S8/EmploymentExpenses.lean#L133), [`Canteen.ITA.EmploymentExpenses.explain_sound`](../../Canteen/ITA/S8/EmploymentExpenses.lean#L136)
+
+### R643. Commissioned salespeople and employees' vehicles and aircraft
+
+**Status:** proven · **Citation:** ITA 8(1)(f), (j)
+
+A commissioned salesperson who works away and pays their own expenses deducts the expenses of earning the income, other than capital and recreational outlays, up to the year's commissions, in place of the travel and motor vehicle deductions, and with either also deducts interest and capital cost allowance on a car or aircraft. Proven: the commission claim never exceeds commissions; the employee is never worse off than claiming either way alone; and without the employer's form nothing is deductible.
+
+**Lean:** [`Canteen.ITA.CommissionExpenses.Salesperson`](../../Canteen/ITA/S8/CommissionExpenses.lean#L26), [`Canteen.ITA.CommissionExpenses.eligibleF`](../../Canteen/ITA/S8/CommissionExpenses.lean#L47), [`Canteen.ITA.CommissionExpenses.eligibleH`](../../Canteen/ITA/S8/CommissionExpenses.lean#L51), [`Canteen.ITA.CommissionExpenses.commissionClaim`](../../Canteen/ITA/S8/CommissionExpenses.lean#L54), [`Canteen.ITA.CommissionExpenses.travelClaim`](../../Canteen/ITA/S8/CommissionExpenses.lean#L57), [`Canteen.ITA.CommissionExpenses.financingClaim`](../../Canteen/ITA/S8/CommissionExpenses.lean#L60), [`Canteen.ITA.CommissionExpenses.deduction`](../../Canteen/ITA/S8/CommissionExpenses.lean#L63), [`Canteen.ITA.CommissionExpenses.explain`](../../Canteen/ITA/S8/CommissionExpenses.lean#L66), [`Canteen.ITA.CommissionExpenses.commission_le`](../../Canteen/ITA/S8/CommissionExpenses.lean#L77), [`Canteen.ITA.CommissionExpenses.at_least_travel`](../../Canteen/ITA/S8/CommissionExpenses.lean#L83), [`Canteen.ITA.CommissionExpenses.at_least_commission`](../../Canteen/ITA/S8/CommissionExpenses.lean#L87), [`Canteen.ITA.CommissionExpenses.uncertified`](../../Canteen/ITA/S8/CommissionExpenses.lean#L91), [`Canteen.ITA.CommissionExpenses.explain_sound`](../../Canteen/ITA/S8/CommissionExpenses.lean#L95)
+
+### R644. Tradespeople's tools and the labour mobility deduction
+
+**Status:** proven · **Citation:** ITA 8(1)(s), (t), 8(6.1), (14)
+
+A tradesperson deducts up to $1,000 of the cost of new certified tools above an indexed threshold, limited to trade income and net apprenticeship grants; and a construction tradesperson who relocates temporarily, at least 120 km farther from home than from the lodging, deducts the round trip, meals and lodging up to half the income earned at those sites and $10,000 in all. Proven: the tool deduction is at most $1,000; tools under the threshold give nothing; a relocation never deducts more than half its site income; and the labour mobility deduction never exceeds its limit.
+
+**Lean:** [`Canteen.ITA.Tradespeople.ToolYear`](../../Canteen/ITA/S8/Tradespeople.lean#L34), [`Canteen.ITA.Tradespeople.toolDeduction`](../../Canteen/ITA/S8/Tradespeople.lean#L47), [`Canteen.ITA.Tradespeople.Relocation`](../../Canteen/ITA/S8/Tradespeople.lean#L51), [`Canteen.ITA.Tradespeople.relocationDeduction`](../../Canteen/ITA/S8/Tradespeople.lean#L60), [`Canteen.ITA.Tradespeople.mobilityDeduction`](../../Canteen/ITA/S8/Tradespeople.lean#L63), [`Canteen.ITA.Tradespeople.explain`](../../Canteen/ITA/S8/Tradespeople.lean#L67), [`Canteen.ITA.Tradespeople.tool_le`](../../Canteen/ITA/S8/Tradespeople.lean#L77), [`Canteen.ITA.Tradespeople.below_threshold`](../../Canteen/ITA/S8/Tradespeople.lean#L83), [`Canteen.ITA.Tradespeople.relocation_le`](../../Canteen/ITA/S8/Tradespeople.lean#L90), [`Canteen.ITA.Tradespeople.mobility_le`](../../Canteen/ITA/S8/Tradespeople.lean#L96), [`Canteen.ITA.Tradespeople.explain_sound`](../../Canteen/ITA/S8/Tradespeople.lean#L102)
+
+### R645. Clergy residences, legal costs, repaid salary, musicians and artists
+
+**Status:** proven · **Citation:** ITA 8(1)(b), (c), (n), (p), (q)
+
+Employees also deduct legal costs to collect employment income; a minister's residence (the housing benefit included, or rent or rental value up to the greater of $1,000 a month for ten months and a third of pay); repayments of pay received for periods not worked; a musician's instrument costs up to the employment income; and an artist's expenses up to the lesser of $1,000 and 20% of artistic income. Proven: the clergy deduction never exceeds pay nor the rent or value; repayments never exceed what was received; and the artist's deduction is at most $1,000.
+
+**Lean:** [`Canteen.ITA.SpecialDeductions.Home`](../../Canteen/ITA/S8/SpecialDeductions.lean#L31), [`Canteen.ITA.SpecialDeductions.Clergy`](../../Canteen/ITA/S8/SpecialDeductions.lean#L39), [`Canteen.ITA.SpecialDeductions.clergyDeduction`](../../Canteen/ITA/S8/SpecialDeductions.lean#L50), [`Canteen.ITA.SpecialDeductions.repaymentDeduction`](../../Canteen/ITA/S8/SpecialDeductions.lean#L58), [`Canteen.ITA.SpecialDeductions.instrumentDeduction`](../../Canteen/ITA/S8/SpecialDeductions.lean#L61), [`Canteen.ITA.SpecialDeductions.artistDeduction`](../../Canteen/ITA/S8/SpecialDeductions.lean#L65), [`Canteen.ITA.SpecialDeductions.explain`](../../Canteen/ITA/S8/SpecialDeductions.lean#L69), [`Canteen.ITA.SpecialDeductions.clergy_le`](../../Canteen/ITA/S8/SpecialDeductions.lean#L79), [`Canteen.ITA.SpecialDeductions.clergy_le_value`](../../Canteen/ITA/S8/SpecialDeductions.lean#L87), [`Canteen.ITA.SpecialDeductions.repayment_le`](../../Canteen/ITA/S8/SpecialDeductions.lean#L93), [`Canteen.ITA.SpecialDeductions.artist_le`](../../Canteen/ITA/S8/SpecialDeductions.lean#L97), [`Canteen.ITA.SpecialDeductions.explain_sound`](../../Canteen/ITA/S8/SpecialDeductions.lean#L101)
+
+### R646. Special work sites, remote locations and disability-related benefits
+
+**Status:** proven · **Citation:** ITA 6(6), (16)
+
+Board and lodging, and transportation home, are not taxable when provided for at least 36 hours at a temporary special work site too far to commute from a principal residence the employee keeps available and unrented, or at a location too remote for a household; nor is transportation or parking for an employee who is blind or has a qualifying mobility impairment, or an attendant for one eligible for the disability tax credit. Proven: board at an ordinary workplace, stays under 36 hours and unreasonable allowances are never excluded; and no benefit is included at more than its value.
+
+**Lean:** [`Canteen.ITA.WorkSiteBenefits.Site`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L29), [`Canteen.ITA.WorkSiteBenefits.Kind`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L39), [`Canteen.ITA.WorkSiteBenefits.Benefit`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L54), [`Canteen.ITA.WorkSiteBenefits.qualifyingSite`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L61), [`Canteen.ITA.WorkSiteBenefits.excluded`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L66), [`Canteen.ITA.WorkSiteBenefits.included`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L76), [`Canteen.ITA.WorkSiteBenefits.total`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L78), [`Canteen.ITA.WorkSiteBenefits.explain`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L80), [`Canteen.ITA.WorkSiteBenefits.ordinary_site`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L89), [`Canteen.ITA.WorkSiteBenefits.short_stay`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L94), [`Canteen.ITA.WorkSiteBenefits.unreasonable`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L100), [`Canteen.ITA.WorkSiteBenefits.included_le`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L104), [`Canteen.ITA.WorkSiteBenefits.explain_sound`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L110)
 
 ### R70. A corporation's year, to taxable income and tax
 
