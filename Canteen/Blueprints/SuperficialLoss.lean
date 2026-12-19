@@ -645,6 +645,11 @@ import Canteen.ITA.S8.CommissionExpenses
 import Canteen.ITA.S8.Tradespeople
 import Canteen.ITA.S8.SpecialDeductions
 import Canteen.ITA.S6.WorkSiteBenefits
+import Canteen.ITA.S5.EmploymentIncome
+import Canteen.ITA.S147_2.EmployeePensionContributions
+import Canteen.ITA.S114.PartYearResidents
+import Canteen.ITA.S56.PensionIncome
+import Canteen.ITA.S110.SocialAssistance
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -10243,6 +10248,79 @@ def blueprint : Blueprint where
             ``WorkSiteBenefits.total, ``WorkSiteBenefits.explain, ``WorkSiteBenefits.ordinary_site,
             ``WorkSiteBenefits.short_stay, ``WorkSiteBenefits.unreasonable, ``WorkSiteBenefits.included_le,
             ``WorkSiteBenefits.explain_sound],
+          uses := [] },
+        { id := "R647", kind := .law, title := "Income and loss from an office or employment, and payments deemed remuneration", citation := "ITA 5, 6(3), (3.1)"
+          statement := "Employment income is the salary, wages, other remuneration and gratuities received in the year, plus " ++
+            "section 6 benefits, less section 8 deductions, with any excess a loss. Payments from an employer during " ++
+            "the employment, or under an agreement made around it, are remuneration unless shown not to be for " ++
+            "accepting the job, for services or for a covenant; a covenant payment agreed more than 36 months before " ++
+            "the year end and still receivable is income then. Proven: income and loss are never both positive; a " ++
+            "payment shown not to be for the employment is never deemed remuneration; and a covenant agreed within 36 " ++
+            "months adds nothing until received."
+          lean := [``EmploymentIncome.Receipt, ``EmploymentIncome.deemedRemuneration,
+            ``EmploymentIncome.Covenant, ``EmploymentIncome.covenantInclusion, ``EmploymentIncome.Year,
+            ``EmploymentIncome.gross, ``EmploymentIncome.income, ``EmploymentIncome.loss,
+            ``EmploymentIncome.explain, ``EmploymentIncome.not_both, ``EmploymentIncome.shown_not,
+            ``EmploymentIncome.recent_covenant, ``EmploymentIncome.explain_sound],
+          uses := [] },
+        { id := "R648", kind := .law, title := "An employee's contributions to a registered pension plan", citation := "ITA 147.2(4), (6), 8(1)(m)"
+          statement := "An employee deducts RPP contributions for current service in full; contributions to buy back pre-1990 " ++
+            "service while not a contributor up to $3,500 a year and $3,500 per year bought back; and other pre-1990 " ++
+            "service up to what is left of $3,500 after the first two; with the annual limits lifted in the year of " ++
+            "death and the year before. Proven: current service contributions are always fully deductible; while " ++
+            "living, at most $3,500 a year for non-contributor past service; other past service gives nothing once " ++
+            "current contributions reach $3,500; and death never reduces the deduction."
+          lean := [``EmployeePensionContributions.Contributions, ``EmployeePensionContributions.partB,
+            ``EmployeePensionContributions.partC, ``EmployeePensionContributions.deduction,
+            ``EmployeePensionContributions.explain, ``EmployeePensionContributions.current_ge,
+            ``EmployeePensionContributions.part_b_le, ``EmployeePensionContributions.part_c_zero,
+            ``EmployeePensionContributions.death_ge, ``EmployeePensionContributions.explain_sound],
+          uses := [] },
+        { id := "R649", kind := .law, title := "Part-year residents and non-residents: taxable income and personal credits", citation := "ITA 114, 118.91, 118.94"
+          statement := "An individual resident for part of a year is taxed on world income for the resident part and only " ++
+            "Canadian employment, business and taxable Canadian property income for the rest, less losses and " ++
+            "deductions applicable to the resident part (and to the non-resident part when substantially all of its " ++
+            "income is included). Credits for specific expenses are those of the resident period; personal credits " ++
+            "are prorated; neither exceeds a full-year resident's. A non-resident all year gets the personal credits " ++
+            "only if substantially all income is taxed in Canada. Proven: taxable income never exceeds resident and " ++
+            "Canadian-source income; a part-year resident never gets more than a full-year resident; a year-round " ++
+            "resident's personal credit is whole; and a non-resident with substantially all income taxed here gets " ++
+            "every credit."
+          lean := [``PartYearResidents.Year, ``PartYearResidents.income, ``PartYearResidents.taxableIncome,
+            ``PartYearResidents.CreditKind, ``PartYearResidents.Credit, ``PartYearResidents.partYearCredit,
+            ``PartYearResidents.nonResidentCredit, ``PartYearResidents.explain,
+            ``PartYearResidents.taxable_le, ``PartYearResidents.part_year_le, ``PartYearResidents.full_year,
+            ``PartYearResidents.substantially_all, ``PartYearResidents.explain_sound],
+          uses := [] },
+        { id := "R650", kind := .law, title := "Pensions, benefits, retiring allowances and death benefits", citation := "ITA 56(1)(a), 60(j.1), 248(1)"
+          statement := "Pensions, Old Age Security, CPP, foreign retirement payments a resident there would be taxed on, " ++
+            "retiring allowances, Employment Insurance and death benefits are income; the first $10,000 of death " ++
+            "benefits is exempt, to the surviving spouse first and the rest shared by other recipients; and a " ++
+            "retiring allowance can be rolled into an RPP or RRSP up to $2,000 for each year of service before 1996 " ++
+            "plus $1,500 for each year before 1989 without vested employer pension contributions. Proven: no receipt " ++
+            "is included at more than its amount; the spouse never shelters more than $10,000; a spouse's first " ++
+            "$10,000 is tax-free; the rollover never exceeds what was contributed; and no service before 1996 means " ++
+            "no rollover."
+          lean := [``PensionIncome.Kind, ``PensionIncome.Receipt, ``PensionIncome.included,
+            ``PensionIncome.spouseExemption, ``PensionIncome.otherExemption, ``PensionIncome.deathBenefit,
+            ``PensionIncome.Transfer, ``PensionIncome.eligible, ``PensionIncome.transferDeduction,
+            ``PensionIncome.explain, ``PensionIncome.included_le, ``PensionIncome.spouse_le,
+            ``PensionIncome.small_spouse, ``PensionIncome.transfer_le, ``PensionIncome.no_service,
+            ``PensionIncome.explain_sound],
+          uses := [] },
+        { id := "R651", kind := .law, title := "Social assistance, workers' compensation and other amounts included then deducted", citation := "ITA 56(1)(u), (v), 81(1)(h), 110(1)(f)"
+          statement := "Social assistance is income of the higher-income cohabiting partner, and workers' compensation of the " ++
+            "recipient, but both are deducted again in computing taxable income, as are treaty-exempt amounts, " ++
+            "international organization pay and deployed mission pay up to a Lieutenant-Colonel's; kinship and foster " ++
+            "care payments for an unrelated person living in the home are exempt outright. Proven: social assistance " ++
+            "and workers' compensation add nothing to taxable income; mission pay is deducted only to the " ++
+            "Lieutenant-Colonel cap; a single recipient always includes the payment; a lower-income cohabiting " ++
+            "recipient does not; and care for a relative is never exempt."
+          lean := [``SocialAssistance.recipientIncludes, ``SocialAssistance.Care,
+            ``SocialAssistance.careExempt, ``SocialAssistance.Year, ``SocialAssistance.deduction,
+            ``SocialAssistance.explain, ``SocialAssistance.washes, ``SocialAssistance.mission_le,
+            ``SocialAssistance.single, ``SocialAssistance.higher_income, ``SocialAssistance.relative,
+            ``SocialAssistance.explain_sound],
           uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

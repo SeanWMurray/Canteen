@@ -643,6 +643,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S8/Tradespeople.lean`: Tradespeople's tools and the labour mobility deduction (8(1)(s), (t), 8(6.1), (14))
 - `S8/SpecialDeductions.lean`: Clergy residences, legal costs, repaid salary, musicians and artists (8(1)(b), (c), (n), (p), (q))
 - `S6/WorkSiteBenefits.lean`: Special work sites, remote locations and disability-related benefits (6(6), (16))
+- `S5/EmploymentIncome.lean`: Income and loss from an office or employment, and payments deemed remuneration (5, 6(3), (3.1))
+- `S147_2/EmployeePensionContributions.lean`: An employee's contributions to a registered pension plan (147.2(4), (6), 8(1)(m))
+- `S114/PartYearResidents.lean`: Part-year residents and non-residents: taxable income and personal credits (114, 118.91, 118.94)
+- `S56/PensionIncome.lean`: Pensions, benefits, retiring allowances and death benefits (56(1)(a), 60(j.1), 248(1))
+- `S110/SocialAssistance.lean`: Social assistance, workers' compensation and other amounts included then deducted (56(1)(u), (v), 81(1)(h), 110(1)(f))
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

@@ -674,6 +674,11 @@ import Canteen.ITA.S8.CommissionExpenses
 import Canteen.ITA.S8.Tradespeople
 import Canteen.ITA.S8.SpecialDeductions
 import Canteen.ITA.S6.WorkSiteBenefits
+import Canteen.ITA.S5.EmploymentIncome
+import Canteen.ITA.S147_2.EmployeePensionContributions
+import Canteen.ITA.S114.PartYearResidents
+import Canteen.ITA.S56.PensionIncome
+import Canteen.ITA.S110.SocialAssistance
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1395,3 +1400,8 @@ import Canteen.Tests.CommissionExpenses
 import Canteen.Tests.Tradespeople
 import Canteen.Tests.SpecialDeductions
 import Canteen.Tests.WorkSiteBenefits
+import Canteen.Tests.EmploymentIncome
+import Canteen.Tests.EmployeePensionContributions
+import Canteen.Tests.PartYearResidents
+import Canteen.Tests.PensionIncome
+import Canteen.Tests.SocialAssistance

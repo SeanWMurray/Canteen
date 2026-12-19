@@ -712,6 +712,11 @@ Canteen/
     S8/Tradespeople.lean          ITA 8(1)(s), (t), 8(14): tradespeople
     S8/SpecialDeductions.lean     ITA 8(1)(b), (c), (n), (p), (q): clergy, musicians and artists
     S6/WorkSiteBenefits.lean      ITA 6(6), (16): special work sites
+    S5/EmploymentIncome.lean      ITA 5, 6(3), (3.1): employment income
+    S147_2/EmployeePensionContributions.leanITA 147.2(4), 8(1)(m): employee RPP contributions
+    S114/PartYearResidents.lean   ITA 114, 118.91, 118.94: part-year residents
+    S56/PensionIncome.lean        ITA 56(1)(a), 60(j.1): pensions and retiring allowances
+    S110/SocialAssistance.lean    ITA 56(1)(u), (v), 110(1)(f): social assistance
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

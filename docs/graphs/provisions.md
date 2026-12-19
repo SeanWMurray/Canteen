@@ -660,8 +660,13 @@ flowchart BT
   v651["Tradespeople"]:::prov
   v652["SpecialDeductions"]:::prov
   v653["WorkSiteBenefits"]:::prov
-  v654["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v655["50(2) bad personal-use debts"]:::prov
+  v654["EmploymentIncome"]:::prov
+  v655["EmployeePensionContributions"]:::prov
+  v656["PartYearResidents"]:::prov
+  v657["PensionIncome"]:::prov
+  v658["SocialAssistance"]:::prov
+  v659["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v660["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -913,13 +918,13 @@ flowchart BT
   v64 --> v616
   v615 --> v619
   v107 --> v629
-  v19 --> v654
-  v20 --> v654
-  v32 --> v654
-  v80 --> v654
-  v71 --> v654
-  v81 --> v654
-  v73 --> v654
-  v35 --> v654
+  v19 --> v659
+  v20 --> v659
+  v32 --> v659
+  v80 --> v659
+  v71 --> v659
+  v81 --> v659
+  v73 --> v659
+  v35 --> v659
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

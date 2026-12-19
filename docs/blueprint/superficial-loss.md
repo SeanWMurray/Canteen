@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 686 statements:** 667 proven, 16 encoded, 3 not formalized.
+**Status of the 691 statements:** 672 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -685,17 +685,22 @@ graph TD
   n672["R644 · Tradespeople's tools and the labour mobility deduction"]:::proven
   n673["R645 · Clergy residences, legal costs, repaid salary, musicians and artists"]:::proven
   n674["R646 · Special work sites, remote locations and disability-related benefits"]:::proven
-  n675["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n676["R87 · The student loan interest credit"]:::proven
-  n677["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n678["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
-  n679["R35 · An individual's year, to taxable income and tax"]:::proven
-  n680["R48 · The minimum tax"]:::proven
-  n681["R11 · The principal residence exemption"]:::proven
-  n682["R2 · Cost of the substituted property"]:::proven
-  n683["N1 · Inputs decided by other provisions"]:::notFormalized
-  n684["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n685["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n675["R647 · Income and loss from an office or employment, and payments deemed remuneration"]:::proven
+  n676["R648 · An employee's contributions to a registered pension plan"]:::proven
+  n677["R649 · Part-year residents and non-residents: taxable income and personal credits"]:::proven
+  n678["R650 · Pensions, benefits, retiring allowances and death benefits"]:::proven
+  n679["R651 · Social assistance, workers' compensation and other amounts included then deducted"]:::proven
+  n680["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n681["R87 · The student loan interest credit"]:::proven
+  n682["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n683["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
+  n684["R35 · An individual's year, to taxable income and tax"]:::proven
+  n685["R48 · The minimum tax"]:::proven
+  n686["R11 · The principal residence exemption"]:::proven
+  n687["R2 · Cost of the substituted property"]:::proven
+  n688["N1 · Inputs decided by other provisions"]:::notFormalized
+  n689["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n690["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1833,60 +1838,60 @@ graph TD
   n238 --> n633
   n637 --> n640
   n129 --> n650
-  n44 --> n675
-  n45 --> n675
-  n57 --> n675
-  n60 --> n675
-  n77 --> n675
-  n78 --> n675
-  n80 --> n675
-  n101 --> n675
-  n102 --> n675
-  n103 --> n675
-  n677 --> n678
-  n44 --> n679
-  n45 --> n679
-  n53 --> n679
-  n55 --> n679
-  n56 --> n679
-  n58 --> n679
-  n73 --> n679
-  n74 --> n679
-  n75 --> n679
-  n76 --> n679
-  n81 --> n679
-  n82 --> n679
-  n83 --> n679
-  n84 --> n679
-  n85 --> n679
-  n87 --> n679
-  n88 --> n679
-  n89 --> n679
-  n90 --> n679
-  n91 --> n679
-  n92 --> n679
-  n93 --> n679
-  n94 --> n679
-  n97 --> n679
-  n100 --> n679
-  n676 --> n679
-  n677 --> n679
-  n679 --> n680
-  n44 --> n681
-  n50 --> n681
-  n11 --> n682
-  n1 --> n683
-  n5 --> n683
-  n6 --> n683
-  n8 --> n683
-  n37 --> n683
+  n44 --> n680
+  n45 --> n680
+  n57 --> n680
+  n60 --> n680
+  n77 --> n680
+  n78 --> n680
+  n80 --> n680
+  n101 --> n680
+  n102 --> n680
+  n103 --> n680
   n682 --> n683
-  n38 --> n683
-  n30 --> n684
-  n32 --> n685
-  n34 --> n685
-  n39 --> n685
-  n42 --> n685
+  n44 --> n684
+  n45 --> n684
+  n53 --> n684
+  n55 --> n684
+  n56 --> n684
+  n58 --> n684
+  n73 --> n684
+  n74 --> n684
+  n75 --> n684
+  n76 --> n684
+  n81 --> n684
+  n82 --> n684
+  n83 --> n684
+  n84 --> n684
+  n85 --> n684
+  n87 --> n684
+  n88 --> n684
+  n89 --> n684
+  n90 --> n684
+  n91 --> n684
+  n92 --> n684
+  n93 --> n684
+  n94 --> n684
+  n97 --> n684
+  n100 --> n684
+  n681 --> n684
+  n682 --> n684
+  n684 --> n685
+  n44 --> n686
+  n50 --> n686
+  n11 --> n687
+  n1 --> n688
+  n5 --> n688
+  n6 --> n688
+  n8 --> n688
+  n37 --> n688
+  n687 --> n688
+  n38 --> n688
+  n30 --> n689
+  n32 --> n690
+  n34 --> n690
+  n39 --> n690
+  n42 --> n690
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2578,17 +2583,22 @@ graph TD
   n672["R644"]:::proven
   n673["R645"]:::proven
   n674["R646"]:::proven
-  n675["R70"]:::proven
-  n676["R87"]:::proven
-  n677["R94"]:::proven
-  n678["R609"]:::proven
-  n679["R35"]:::proven
-  n680["R48"]:::proven
-  n681["R11"]:::proven
-  n682["R2"]:::proven
-  n683["N1"]:::notFormalized
-  n684["N2"]:::notFormalized
-  n685["N4"]:::notFormalized
+  n675["R647"]:::proven
+  n676["R648"]:::proven
+  n677["R649"]:::proven
+  n678["R650"]:::proven
+  n679["R651"]:::proven
+  n680["R70"]:::proven
+  n681["R87"]:::proven
+  n682["R94"]:::proven
+  n683["R609"]:::proven
+  n684["R35"]:::proven
+  n685["R48"]:::proven
+  n686["R11"]:::proven
+  n687["R2"]:::proven
+  n688["N1"]:::notFormalized
+  n689["N2"]:::notFormalized
+  n690["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3814,69 +3824,69 @@ graph TD
   n238 --> n633
   n637 --> n640
   n129 --> n650
-  n44 --> n675
-  n57 --> n675
-  n45 --> n675
-  n101 --> n675
-  n102 --> n675
-  n103 --> n675
-  n78 --> n675
-  n77 --> n675
-  n80 --> n675
-  n60 -.-> n675
-  n677 --> n678
-  n93 --> n679
-  n55 --> n679
-  n94 --> n679
-  n81 --> n679
-  n91 --> n679
-  n84 --> n679
-  n58 --> n679
-  n87 --> n679
-  n97 --> n679
-  n677 --> n679
-  n44 --> n679
-  n73 --> n679
-  n56 --> n679
-  n100 --> n679
-  n92 --> n679
-  n85 --> n679
-  n53 --> n679
-  n45 --> n679
-  n89 --> n679
-  n90 --> n679
-  n676 --> n679
-  n82 --> n679
-  n74 --> n679
-  n83 --> n679
-  n76 --> n679
-  n75 --> n679
-  n88 -.-> n679
-  n55 --> n680
-  n679 --> n680
-  n81 --> n680
-  n91 --> n680
-  n84 --> n680
-  n58 --> n680
-  n87 --> n680
-  n73 --> n680
+  n44 --> n680
+  n57 --> n680
   n45 --> n680
-  n100 --> n680
-  n44 -.-> n681
-  n50 -.-> n681
-  n11 -.-> n682
-  n1 -.-> n683
-  n5 -.-> n683
-  n6 -.-> n683
-  n8 -.-> n683
-  n37 -.-> n683
-  n682 -.-> n683
-  n38 -.-> n683
-  n30 -.-> n684
-  n32 -.-> n685
-  n34 -.-> n685
-  n39 -.-> n685
-  n42 -.-> n685
+  n101 --> n680
+  n102 --> n680
+  n103 --> n680
+  n78 --> n680
+  n77 --> n680
+  n80 --> n680
+  n60 -.-> n680
+  n682 --> n683
+  n93 --> n684
+  n55 --> n684
+  n94 --> n684
+  n81 --> n684
+  n91 --> n684
+  n84 --> n684
+  n58 --> n684
+  n87 --> n684
+  n97 --> n684
+  n682 --> n684
+  n44 --> n684
+  n73 --> n684
+  n56 --> n684
+  n100 --> n684
+  n92 --> n684
+  n85 --> n684
+  n53 --> n684
+  n45 --> n684
+  n89 --> n684
+  n90 --> n684
+  n681 --> n684
+  n82 --> n684
+  n74 --> n684
+  n83 --> n684
+  n76 --> n684
+  n75 --> n684
+  n88 -.-> n684
+  n55 --> n685
+  n684 --> n685
+  n81 --> n685
+  n91 --> n685
+  n84 --> n685
+  n58 --> n685
+  n87 --> n685
+  n73 --> n685
+  n45 --> n685
+  n100 --> n685
+  n44 -.-> n686
+  n50 -.-> n686
+  n11 -.-> n687
+  n1 -.-> n688
+  n5 -.-> n688
+  n6 -.-> n688
+  n8 -.-> n688
+  n37 -.-> n688
+  n687 -.-> n688
+  n38 -.-> n688
+  n30 -.-> n689
+  n32 -.-> n690
+  n34 -.-> n690
+  n39 -.-> n690
+  n42 -.-> n690
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -9295,6 +9305,46 @@ Employees also deduct legal costs to collect employment income; a minister's res
 Board and lodging, and transportation home, are not taxable when provided for at least 36 hours at a temporary special work site too far to commute from a principal residence the employee keeps available and unrented, or at a location too remote for a household; nor is transportation or parking for an employee who is blind or has a qualifying mobility impairment, or an attendant for one eligible for the disability tax credit. Proven: board at an ordinary workplace, stays under 36 hours and unreasonable allowances are never excluded; and no benefit is included at more than its value.
 
 **Lean:** [`Canteen.ITA.WorkSiteBenefits.Site`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L29), [`Canteen.ITA.WorkSiteBenefits.Kind`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L39), [`Canteen.ITA.WorkSiteBenefits.Benefit`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L54), [`Canteen.ITA.WorkSiteBenefits.qualifyingSite`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L61), [`Canteen.ITA.WorkSiteBenefits.excluded`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L66), [`Canteen.ITA.WorkSiteBenefits.included`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L76), [`Canteen.ITA.WorkSiteBenefits.total`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L78), [`Canteen.ITA.WorkSiteBenefits.explain`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L80), [`Canteen.ITA.WorkSiteBenefits.ordinary_site`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L89), [`Canteen.ITA.WorkSiteBenefits.short_stay`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L94), [`Canteen.ITA.WorkSiteBenefits.unreasonable`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L100), [`Canteen.ITA.WorkSiteBenefits.included_le`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L104), [`Canteen.ITA.WorkSiteBenefits.explain_sound`](../../Canteen/ITA/S6/WorkSiteBenefits.lean#L110)
+
+### R647. Income and loss from an office or employment, and payments deemed remuneration
+
+**Status:** proven · **Citation:** ITA 5, 6(3), (3.1)
+
+Employment income is the salary, wages, other remuneration and gratuities received in the year, plus section 6 benefits, less section 8 deductions, with any excess a loss. Payments from an employer during the employment, or under an agreement made around it, are remuneration unless shown not to be for accepting the job, for services or for a covenant; a covenant payment agreed more than 36 months before the year end and still receivable is income then. Proven: income and loss are never both positive; a payment shown not to be for the employment is never deemed remuneration; and a covenant agreed within 36 months adds nothing until received.
+
+**Lean:** [`Canteen.ITA.EmploymentIncome.Receipt`](../../Canteen/ITA/S5/EmploymentIncome.lean#L26), [`Canteen.ITA.EmploymentIncome.deemedRemuneration`](../../Canteen/ITA/S5/EmploymentIncome.lean#L36), [`Canteen.ITA.EmploymentIncome.Covenant`](../../Canteen/ITA/S5/EmploymentIncome.lean#L39), [`Canteen.ITA.EmploymentIncome.covenantInclusion`](../../Canteen/ITA/S5/EmploymentIncome.lean#L46), [`Canteen.ITA.EmploymentIncome.Year`](../../Canteen/ITA/S5/EmploymentIncome.lean#L49), [`Canteen.ITA.EmploymentIncome.gross`](../../Canteen/ITA/S5/EmploymentIncome.lean#L61), [`Canteen.ITA.EmploymentIncome.income`](../../Canteen/ITA/S5/EmploymentIncome.lean#L65), [`Canteen.ITA.EmploymentIncome.loss`](../../Canteen/ITA/S5/EmploymentIncome.lean#L68), [`Canteen.ITA.EmploymentIncome.explain`](../../Canteen/ITA/S5/EmploymentIncome.lean#L71), [`Canteen.ITA.EmploymentIncome.not_both`](../../Canteen/ITA/S5/EmploymentIncome.lean#L82), [`Canteen.ITA.EmploymentIncome.shown_not`](../../Canteen/ITA/S5/EmploymentIncome.lean#L87), [`Canteen.ITA.EmploymentIncome.recent_covenant`](../../Canteen/ITA/S5/EmploymentIncome.lean#L91), [`Canteen.ITA.EmploymentIncome.explain_sound`](../../Canteen/ITA/S5/EmploymentIncome.lean#L96)
+
+### R648. An employee's contributions to a registered pension plan
+
+**Status:** proven · **Citation:** ITA 147.2(4), (6), 8(1)(m)
+
+An employee deducts RPP contributions for current service in full; contributions to buy back pre-1990 service while not a contributor up to $3,500 a year and $3,500 per year bought back; and other pre-1990 service up to what is left of $3,500 after the first two; with the annual limits lifted in the year of death and the year before. Proven: current service contributions are always fully deductible; while living, at most $3,500 a year for non-contributor past service; other past service gives nothing once current contributions reach $3,500; and death never reduces the deduction.
+
+**Lean:** [`Canteen.ITA.EmployeePensionContributions.Contributions`](../../Canteen/ITA/S147_2/EmployeePensionContributions.lean#L26), [`Canteen.ITA.EmployeePensionContributions.partB`](../../Canteen/ITA/S147_2/EmployeePensionContributions.lean#L41), [`Canteen.ITA.EmployeePensionContributions.partC`](../../Canteen/ITA/S147_2/EmployeePensionContributions.lean#L46), [`Canteen.ITA.EmployeePensionContributions.deduction`](../../Canteen/ITA/S147_2/EmployeePensionContributions.lean#L50), [`Canteen.ITA.EmployeePensionContributions.explain`](../../Canteen/ITA/S147_2/EmployeePensionContributions.lean#L53), [`Canteen.ITA.EmployeePensionContributions.current_ge`](../../Canteen/ITA/S147_2/EmployeePensionContributions.lean#L64), [`Canteen.ITA.EmployeePensionContributions.part_b_le`](../../Canteen/ITA/S147_2/EmployeePensionContributions.lean#L68), [`Canteen.ITA.EmployeePensionContributions.part_c_zero`](../../Canteen/ITA/S147_2/EmployeePensionContributions.lean#L73), [`Canteen.ITA.EmployeePensionContributions.death_ge`](../../Canteen/ITA/S147_2/EmployeePensionContributions.lean#L78), [`Canteen.ITA.EmployeePensionContributions.explain_sound`](../../Canteen/ITA/S147_2/EmployeePensionContributions.lean#L86)
+
+### R649. Part-year residents and non-residents: taxable income and personal credits
+
+**Status:** proven · **Citation:** ITA 114, 118.91, 118.94
+
+An individual resident for part of a year is taxed on world income for the resident part and only Canadian employment, business and taxable Canadian property income for the rest, less losses and deductions applicable to the resident part (and to the non-resident part when substantially all of its income is included). Credits for specific expenses are those of the resident period; personal credits are prorated; neither exceeds a full-year resident's. A non-resident all year gets the personal credits only if substantially all income is taxed in Canada. Proven: taxable income never exceeds resident and Canadian-source income; a part-year resident never gets more than a full-year resident; a year-round resident's personal credit is whole; and a non-resident with substantially all income taxed here gets every credit.
+
+**Lean:** [`Canteen.ITA.PartYearResidents.Year`](../../Canteen/ITA/S114/PartYearResidents.lean#L32), [`Canteen.ITA.PartYearResidents.income`](../../Canteen/ITA/S114/PartYearResidents.lean#L47), [`Canteen.ITA.PartYearResidents.taxableIncome`](../../Canteen/ITA/S114/PartYearResidents.lean#L50), [`Canteen.ITA.PartYearResidents.CreditKind`](../../Canteen/ITA/S114/PartYearResidents.lean#L54), [`Canteen.ITA.PartYearResidents.Credit`](../../Canteen/ITA/S114/PartYearResidents.lean#L61), [`Canteen.ITA.PartYearResidents.partYearCredit`](../../Canteen/ITA/S114/PartYearResidents.lean#L71), [`Canteen.ITA.PartYearResidents.nonResidentCredit`](../../Canteen/ITA/S114/PartYearResidents.lean#L77), [`Canteen.ITA.PartYearResidents.explain`](../../Canteen/ITA/S114/PartYearResidents.lean#L81), [`Canteen.ITA.PartYearResidents.taxable_le`](../../Canteen/ITA/S114/PartYearResidents.lean#L91), [`Canteen.ITA.PartYearResidents.part_year_le`](../../Canteen/ITA/S114/PartYearResidents.lean#L95), [`Canteen.ITA.PartYearResidents.full_year`](../../Canteen/ITA/S114/PartYearResidents.lean#L99), [`Canteen.ITA.PartYearResidents.substantially_all`](../../Canteen/ITA/S114/PartYearResidents.lean#L104), [`Canteen.ITA.PartYearResidents.explain_sound`](../../Canteen/ITA/S114/PartYearResidents.lean#L108)
+
+### R650. Pensions, benefits, retiring allowances and death benefits
+
+**Status:** proven · **Citation:** ITA 56(1)(a), 60(j.1), 248(1)
+
+Pensions, Old Age Security, CPP, foreign retirement payments a resident there would be taxed on, retiring allowances, Employment Insurance and death benefits are income; the first $10,000 of death benefits is exempt, to the surviving spouse first and the rest shared by other recipients; and a retiring allowance can be rolled into an RPP or RRSP up to $2,000 for each year of service before 1996 plus $1,500 for each year before 1989 without vested employer pension contributions. Proven: no receipt is included at more than its amount; the spouse never shelters more than $10,000; a spouse's first $10,000 is tax-free; the rollover never exceeds what was contributed; and no service before 1996 means no rollover.
+
+**Lean:** [`Canteen.ITA.PensionIncome.Kind`](../../Canteen/ITA/S56/PensionIncome.lean#L34), [`Canteen.ITA.PensionIncome.Receipt`](../../Canteen/ITA/S56/PensionIncome.lean#L48), [`Canteen.ITA.PensionIncome.included`](../../Canteen/ITA/S56/PensionIncome.lean#L53), [`Canteen.ITA.PensionIncome.spouseExemption`](../../Canteen/ITA/S56/PensionIncome.lean#L61), [`Canteen.ITA.PensionIncome.otherExemption`](../../Canteen/ITA/S56/PensionIncome.lean#L64), [`Canteen.ITA.PensionIncome.deathBenefit`](../../Canteen/ITA/S56/PensionIncome.lean#L69), [`Canteen.ITA.PensionIncome.Transfer`](../../Canteen/ITA/S56/PensionIncome.lean#L72), [`Canteen.ITA.PensionIncome.eligible`](../../Canteen/ITA/S56/PensionIncome.lean#L87), [`Canteen.ITA.PensionIncome.transferDeduction`](../../Canteen/ITA/S56/PensionIncome.lean#L91), [`Canteen.ITA.PensionIncome.explain`](../../Canteen/ITA/S56/PensionIncome.lean#L94), [`Canteen.ITA.PensionIncome.included_le`](../../Canteen/ITA/S56/PensionIncome.lean#L105), [`Canteen.ITA.PensionIncome.spouse_le`](../../Canteen/ITA/S56/PensionIncome.lean#L114), [`Canteen.ITA.PensionIncome.small_spouse`](../../Canteen/ITA/S56/PensionIncome.lean#L118), [`Canteen.ITA.PensionIncome.transfer_le`](../../Canteen/ITA/S56/PensionIncome.lean#L123), [`Canteen.ITA.PensionIncome.no_service`](../../Canteen/ITA/S56/PensionIncome.lean#L127), [`Canteen.ITA.PensionIncome.explain_sound`](../../Canteen/ITA/S56/PensionIncome.lean#L131)
+
+### R651. Social assistance, workers' compensation and other amounts included then deducted
+
+**Status:** proven · **Citation:** ITA 56(1)(u), (v), 81(1)(h), 110(1)(f)
+
+Social assistance is income of the higher-income cohabiting partner, and workers' compensation of the recipient, but both are deducted again in computing taxable income, as are treaty-exempt amounts, international organization pay and deployed mission pay up to a Lieutenant-Colonel's; kinship and foster care payments for an unrelated person living in the home are exempt outright. Proven: social assistance and workers' compensation add nothing to taxable income; mission pay is deducted only to the Lieutenant-Colonel cap; a single recipient always includes the payment; a lower-income cohabiting recipient does not; and care for a relative is never exempt.
+
+**Lean:** [`Canteen.ITA.SocialAssistance.recipientIncludes`](../../Canteen/ITA/S110/SocialAssistance.lean#L29), [`Canteen.ITA.SocialAssistance.Care`](../../Canteen/ITA/S110/SocialAssistance.lean#L33), [`Canteen.ITA.SocialAssistance.careExempt`](../../Canteen/ITA/S110/SocialAssistance.lean#L42), [`Canteen.ITA.SocialAssistance.Year`](../../Canteen/ITA/S110/SocialAssistance.lean#L45), [`Canteen.ITA.SocialAssistance.deduction`](../../Canteen/ITA/S110/SocialAssistance.lean#L58), [`Canteen.ITA.SocialAssistance.explain`](../../Canteen/ITA/S110/SocialAssistance.lean#L62), [`Canteen.ITA.SocialAssistance.washes`](../../Canteen/ITA/S110/SocialAssistance.lean#L72), [`Canteen.ITA.SocialAssistance.mission_le`](../../Canteen/ITA/S110/SocialAssistance.lean#L77), [`Canteen.ITA.SocialAssistance.single`](../../Canteen/ITA/S110/SocialAssistance.lean#L81), [`Canteen.ITA.SocialAssistance.higher_income`](../../Canteen/ITA/S110/SocialAssistance.lean#L84), [`Canteen.ITA.SocialAssistance.relative`](../../Canteen/ITA/S110/SocialAssistance.lean#L88), [`Canteen.ITA.SocialAssistance.explain_sound`](../../Canteen/ITA/S110/SocialAssistance.lean#L91)
 
 ### R70. A corporation's year, to taxable income and tax
 

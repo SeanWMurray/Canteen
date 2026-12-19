@@ -95,12 +95,23 @@ Other employment deductions (`SpecialDeductions`, R645): legal costs, the clergy
 
 Special work sites and disability-related benefits (`WorkSiteBenefits`, R646): board, lodging and transportation at special work sites and remote locations, and transportation, parking and attendants for employees with disabilities (6(6), (16)).
 
+Employment income (`EmploymentIncome`, R647): remuneration and gratuities, employment losses, payments deemed remuneration and long-outstanding covenant payments (5, 6(3), (3.1)).
+
+Employee RPP contributions (`EmployeePensionContributions`, R648): current service contributions, pre-1990 past service with its $3,500 limits, and the year of death (147.2(4), (6), 8(1)(m)).
+
+Part-year residents and non-residents (`PartYearResidents`, R649): taxable income for a year of arrival or departure, credits for the resident period, and the substantially-all test for non-residents (114, 118.91, 118.94).
+
+Pensions and retiring allowances (`PensionIncome`, R650): pension, OAS, CPP, foreign retirement, Employment Insurance and death benefit income, the $10,000 death benefit exemption, and the retiring allowance rollover (56(1)(a), 60(j.1), 248(1)).
+
+Social assistance and workers' compensation (`SocialAssistance`, R651): who includes social assistance, workers' compensation, the offsetting taxable income deduction for these, treaty-exempt, international organization and deployed mission pay, and kinship and foster care payments (56(1)(u), (v), 81(1)(h), 110(1)(f)).
+
 ## Still to encode
 
 | Area | Provisions |
 |---|---|
 | Registered plans | DPSP registration conditions (147(2)), PRPP registration, revocation and exempt-income contributions (147.5(2) to (7), (9), (12), (20), (23) to (35)), other transfers between plans (147.3(2), (3), (4.1), (6) to (8), (12) to (14.1)), the transitional rollover rules (60.02(3) to (6), 60.021, 60.022) |
 | Benefits and credits | The GST credit's one-time payments of 2020 and 2022-23 (122.5(3.001) to (3.03), (4.1) to (4.3)) |
+| Employment | Employee benefit plans and employee trusts (6(1)(g), (h)), GST in benefits and rebates (6(7), (8)), top-up disability payments (6(17), (18)), railway and transport employees (8(1)(e), (g)), the apprentice mechanic tool deduction (8(1)(r), 8(6), (7)), RCA contributions (8(1)(m.2)), dues limits (8(5)), aircraft costs (8(9)), forfeited employee securities (8(12)) |
 | Trusts | The remaining definitions (108(1)), the 1994 late designations (104(21.01) to (21.03)), trusts deemed resident (104(7.01)) |
 
 Section 58 (annuity contracts made before June 25, 1940) is obsolete and is left out.
