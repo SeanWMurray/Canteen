@@ -655,6 +655,11 @@ import Canteen.ITA.S118_8.SpousalTransfer
 import Canteen.ITA.S118_95.CreditOrder
 import Canteen.ITA.S104.DeemedResidentTrusts
 import Canteen.ITA.S108.TestamentaryTrust
+import Canteen.ITA.S8.ApprenticeMechanics
+import Canteen.ITA.S8.TransportAndDues
+import Canteen.ITA.S6.EmployeeBenefitPlans
+import Canteen.ITA.S8.GstAndForfeitures
+import Canteen.ITA.S60.LegalExpenses
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -10392,6 +10397,75 @@ def blueprint : Blueprint where
             ``TestamentaryTrust.beneficiary_loan, ``TestamentaryTrust.arms_length,
             ``TestamentaryTrust.entitlement_ok, ``TestamentaryTrust.gains_le,
             ``TestamentaryTrust.explain_sound],
+          uses := [] },
+        { id := "R657", kind := .law, title := "Apprentice mechanics' tools", citation := "ITA 8(1)(r), 8(6), (7)"
+          statement := "An eligible apprentice mechanic deducts the cost of new certified tools above a threshold (the greater " ++
+            "of $1,000 plus the Canada employment amount and 5% of apprentice income and grants), up to income, " ++
+            "carrying any unclaimed part forward even after the apprenticeship ends; the tools' cost for capital cost " ++
+            "allowance is reduced in proportion. Proven: the deduction and the carry-forward together equal what was " ++
+            "available; the deduction never creates a loss; tools under the threshold give nothing; and the adjusted " ++
+            "cost never exceeds the cost."
+          lean := [``ApprenticeMechanics.Year, ``ApprenticeMechanics.threshold,
+            ``ApprenticeMechanics.available, ``ApprenticeMechanics.deduction,
+            ``ApprenticeMechanics.carryForward, ``ApprenticeMechanics.adjustedCost,
+            ``ApprenticeMechanics.explain, ``ApprenticeMechanics.carried_exact,
+            ``ApprenticeMechanics.le_income, ``ApprenticeMechanics.small_tools,
+            ``ApprenticeMechanics.adjusted_le, ``ApprenticeMechanics.explain_sound],
+          uses := [] },
+        { id := "R658", kind := .law, title := "Railway and transport employees, RCA contributions, dues and aircraft", citation := "ITA 8(1)(e), (g), (m.2), 8(5), (9)"
+          statement := "Railway employees working away from home and transport employees regularly travelling on their " ++
+            "employer's vehicles deduct unreimbursed meals and lodging; employees deduct required contributions to a " ++
+            "prescribed public plan or a resident RCA up to what others contribute for them; dues are deductible only " ++
+            "to the extent they fund the body's ordinary operations; and travel in one's own aircraft only as far as " ++
+            "reasonable. Proven: reimbursed amounts are never deducted; an employee contributing more to an RCA than " ++
+            "others do deducts nothing; dues never exceed what goes to operations; and aircraft costs never exceed " ++
+            "the reasonable amount."
+          lean := [``TransportAndDues.travelDeduction, ``TransportAndDues.Plan,
+            ``TransportAndDues.rcaDeductible, ``TransportAndDues.Dues, ``TransportAndDues.deductibleDues,
+            ``TransportAndDues.aircraftDeduction, ``TransportAndDues.explain, ``TransportAndDues.reimbursed,
+            ``TransportAndDues.rca_more, ``TransportAndDues.dues_le, ``TransportAndDues.aircraft_le,
+            ``TransportAndDues.explain_sound],
+          uses := [] },
+        { id := "R659", kind := .law, title := "Employee benefit plans, employee trusts and top-up disability payments", citation := "ITA 6(1)(g), (h), 6(17), (18)"
+          statement := "Receipts from an employee benefit plan are employment income except death benefits, returned " ++
+            "contributions never deducted, pensions for non-resident service and designated employee benefits; " ++
+            "employee trust allocations are income; and an employer's top-up when a disability insurer fails is not a " ++
+            "benefit and does not make the plan employer-funded, but if paid to the employee is taxed as the plan's " ++
+            "payments would be. Proven: never more is included than received; a top-up never makes an " ++
+            "employee-pay-all plan taxable; and under an employer-funded plan a direct top-up is taxed with the " ++
+            "insurer's payments."
+          lean := [``EmployeeBenefitPlans.Receipt, ``EmployeeBenefitPlans.included,
+            ``EmployeeBenefitPlans.TopUp, ``EmployeeBenefitPlans.topUpBenefit,
+            ``EmployeeBenefitPlans.employerFunded, ``EmployeeBenefitPlans.planReceipts,
+            ``EmployeeBenefitPlans.wageLoss, ``EmployeeBenefitPlans.explain,
+            ``EmployeeBenefitPlans.included_le, ``EmployeeBenefitPlans.pay_all_stays,
+            ``EmployeeBenefitPlans.funded_top_up, ``EmployeeBenefitPlans.explain_sound],
+          uses := [] },
+        { id := "R660", kind := .law, title := "Sales tax in benefits, employee GST rebates and forfeited employee securities", citation := "ITA 6(7), (8), 8(11), (12)"
+          statement := "A benefit's value includes the GST or HST on it; an employee's GST rebate is income to the extent it " ++
+            "relates to deducted expenses and reduces capital cost to the extent it relates to a vehicle, aircraft or " ++
+            "instrument, but is not a reimbursement reducing section 8 deductions; and an employee whose unvested " ++
+            "shares held in trust go back to the issuer deducts the stock option benefit taxed, net of the 110(1) " ++
+            "deduction, with no gain or loss. Proven: tax never lowers a benefit; the rebate never reduces a section " ++
+            "8 deduction; and the forfeiture deduction with the 110(1) deduction undoes the benefit."
+          lean := [``GstAndForfeitures.benefitCost, ``GstAndForfeitures.Rebate,
+            ``GstAndForfeitures.rebateIncome, ``GstAndForfeitures.capitalCostAfter,
+            ``GstAndForfeitures.section8Deduction, ``GstAndForfeitures.Forfeiture,
+            ``GstAndForfeitures.forfeitureDeduction, ``GstAndForfeitures.explain,
+            ``GstAndForfeitures.tax_adds, ``GstAndForfeitures.rebate_not_reimbursement,
+            ``GstAndForfeitures.undoes, ``GstAndForfeitures.explain_sound],
+          uses := [] },
+        { id := "R661", kind := .law, title := "Legal expenses for objections, appeals, pensions and retiring allowances", citation := "ITA 56(1)(l), (l.1), 60(o), (o.1)"
+          statement := "Fees for objecting to or appealing a tax, EI, foreign tax or CPP assessment or decision are deductible, " ++
+            "and costs later awarded are income; legal fees to obtain a retiring allowance or employment pension are " ++
+            "deductible, over eight years, up to the amounts obtained and taxed (less what was rolled into an RRSP or " ++
+            "RPP), and awards of such fees are income. Proven: the pension and retiring allowance deduction never " ++
+            "exceeds the expenses nor what was obtained and taxed; nothing is deductible if everything was rolled " ++
+            "over; and awards are income only where the expenses were deductible."
+          lean := [``LegalExpenses.Dispute, ``LegalExpenses.objectionDeductible,
+            ``LegalExpenses.awardIncluded, ``LegalExpenses.PensionClaim, ``LegalExpenses.pensionDeduction,
+            ``LegalExpenses.explain, ``LegalExpenses.le_expenses, ``LegalExpenses.le_obtained,
+            ``LegalExpenses.all_rolled, ``LegalExpenses.award_matches, ``LegalExpenses.explain_sound],
           uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

@@ -653,6 +653,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S118_95/CreditOrder.lean`: The order of the personal credits, and credits in the year of bankruptcy (118.92, 118.95)
 - `S104/DeemedResidentTrusts.lean`: The trust deduction of a trust deemed resident in Canada (104(7.01))
 - `S108/TestamentaryTrust.lean`: Testamentary and inter vivos trusts, and a trust's eligible taxable capital gains (108(1))
+- `S8/ApprenticeMechanics.lean`: Apprentice mechanics' tools (8(1)(r), 8(6), (7))
+- `S8/TransportAndDues.lean`: Railway and transport employees, RCA contributions, dues and aircraft (8(1)(e), (g), (m.2), 8(5), (9))
+- `S6/EmployeeBenefitPlans.lean`: Employee benefit plans, employee trusts and top-up disability payments (6(1)(g), (h), 6(17), (18))
+- `S8/GstAndForfeitures.lean`: Sales tax in benefits, employee GST rebates and forfeited employee securities (6(7), (8), 8(11), (12))
+- `S60/LegalExpenses.lean`: Legal expenses for objections, appeals, pensions and retiring allowances (56(1)(l), (l.1), 60(o), (o.1))
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

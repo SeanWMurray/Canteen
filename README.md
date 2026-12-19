@@ -722,6 +722,11 @@ Canteen/
     S118_95/CreditOrder.lean      ITA 118.92, 118.95: credit order and bankruptcy
     S104/DeemedResidentTrusts.leanITA 104(7.01): deemed resident trusts
     S108/TestamentaryTrust.lean   ITA 108(1): testamentary trusts
+    S8/ApprenticeMechanics.lean   ITA 8(1)(r): apprentice mechanics' tools
+    S8/TransportAndDues.lean      ITA 8(1)(e), (g), (m.2), 8(5), (9): transport employees and dues
+    S6/EmployeeBenefitPlans.lean  ITA 6(1)(g), (h), 6(17), (18): employee benefit plans
+    S8/GstAndForfeitures.lean     ITA 6(7), (8), 8(11), (12): GST rebates and forfeited securities
+    S60/LegalExpenses.lean        ITA 60(o), (o.1): legal expenses
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

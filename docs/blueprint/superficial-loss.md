@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 696 statements:** 677 proven, 16 encoded, 3 not formalized.
+**Status of the 701 statements:** 682 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -695,17 +695,22 @@ graph TD
   n682["R654 · The order of the personal credits, and credits in the year of bankruptcy"]:::proven
   n683["R655 · The trust deduction of a trust deemed resident in Canada"]:::proven
   n684["R656 · Testamentary and inter vivos trusts, and a trust's eligible taxable capital gains"]:::proven
-  n685["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n686["R87 · The student loan interest credit"]:::proven
-  n687["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n688["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
-  n689["R35 · An individual's year, to taxable income and tax"]:::proven
-  n690["R48 · The minimum tax"]:::proven
-  n691["R11 · The principal residence exemption"]:::proven
-  n692["R2 · Cost of the substituted property"]:::proven
-  n693["N1 · Inputs decided by other provisions"]:::notFormalized
-  n694["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n695["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n685["R657 · Apprentice mechanics' tools"]:::proven
+  n686["R658 · Railway and transport employees, RCA contributions, dues and aircraft"]:::proven
+  n687["R659 · Employee benefit plans, employee trusts and top-up disability payments"]:::proven
+  n688["R660 · Sales tax in benefits, employee GST rebates and forfeited employee securities"]:::proven
+  n689["R661 · Legal expenses for objections, appeals, pensions and retiring allowances"]:::proven
+  n690["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n691["R87 · The student loan interest credit"]:::proven
+  n692["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n693["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
+  n694["R35 · An individual's year, to taxable income and tax"]:::proven
+  n695["R48 · The minimum tax"]:::proven
+  n696["R11 · The principal residence exemption"]:::proven
+  n697["R2 · Cost of the substituted property"]:::proven
+  n698["N1 · Inputs decided by other provisions"]:::notFormalized
+  n699["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n700["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1843,60 +1848,60 @@ graph TD
   n238 --> n633
   n637 --> n640
   n129 --> n650
-  n44 --> n685
-  n45 --> n685
-  n57 --> n685
-  n60 --> n685
-  n77 --> n685
-  n78 --> n685
-  n80 --> n685
-  n101 --> n685
-  n102 --> n685
-  n103 --> n685
-  n687 --> n688
-  n44 --> n689
-  n45 --> n689
-  n53 --> n689
-  n55 --> n689
-  n56 --> n689
-  n58 --> n689
-  n73 --> n689
-  n74 --> n689
-  n75 --> n689
-  n76 --> n689
-  n81 --> n689
-  n82 --> n689
-  n83 --> n689
-  n84 --> n689
-  n85 --> n689
-  n87 --> n689
-  n88 --> n689
-  n89 --> n689
-  n90 --> n689
-  n91 --> n689
-  n92 --> n689
-  n93 --> n689
-  n94 --> n689
-  n97 --> n689
-  n100 --> n689
-  n686 --> n689
-  n687 --> n689
-  n689 --> n690
-  n44 --> n691
-  n50 --> n691
-  n11 --> n692
-  n1 --> n693
-  n5 --> n693
-  n6 --> n693
-  n8 --> n693
-  n37 --> n693
+  n44 --> n690
+  n45 --> n690
+  n57 --> n690
+  n60 --> n690
+  n77 --> n690
+  n78 --> n690
+  n80 --> n690
+  n101 --> n690
+  n102 --> n690
+  n103 --> n690
   n692 --> n693
-  n38 --> n693
-  n30 --> n694
-  n32 --> n695
-  n34 --> n695
-  n39 --> n695
-  n42 --> n695
+  n44 --> n694
+  n45 --> n694
+  n53 --> n694
+  n55 --> n694
+  n56 --> n694
+  n58 --> n694
+  n73 --> n694
+  n74 --> n694
+  n75 --> n694
+  n76 --> n694
+  n81 --> n694
+  n82 --> n694
+  n83 --> n694
+  n84 --> n694
+  n85 --> n694
+  n87 --> n694
+  n88 --> n694
+  n89 --> n694
+  n90 --> n694
+  n91 --> n694
+  n92 --> n694
+  n93 --> n694
+  n94 --> n694
+  n97 --> n694
+  n100 --> n694
+  n691 --> n694
+  n692 --> n694
+  n694 --> n695
+  n44 --> n696
+  n50 --> n696
+  n11 --> n697
+  n1 --> n698
+  n5 --> n698
+  n6 --> n698
+  n8 --> n698
+  n37 --> n698
+  n697 --> n698
+  n38 --> n698
+  n30 --> n699
+  n32 --> n700
+  n34 --> n700
+  n39 --> n700
+  n42 --> n700
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2598,17 +2603,22 @@ graph TD
   n682["R654"]:::proven
   n683["R655"]:::proven
   n684["R656"]:::proven
-  n685["R70"]:::proven
-  n686["R87"]:::proven
-  n687["R94"]:::proven
-  n688["R609"]:::proven
-  n689["R35"]:::proven
-  n690["R48"]:::proven
-  n691["R11"]:::proven
-  n692["R2"]:::proven
-  n693["N1"]:::notFormalized
-  n694["N2"]:::notFormalized
-  n695["N4"]:::notFormalized
+  n685["R657"]:::proven
+  n686["R658"]:::proven
+  n687["R659"]:::proven
+  n688["R660"]:::proven
+  n689["R661"]:::proven
+  n690["R70"]:::proven
+  n691["R87"]:::proven
+  n692["R94"]:::proven
+  n693["R609"]:::proven
+  n694["R35"]:::proven
+  n695["R48"]:::proven
+  n696["R11"]:::proven
+  n697["R2"]:::proven
+  n698["N1"]:::notFormalized
+  n699["N2"]:::notFormalized
+  n700["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3834,69 +3844,69 @@ graph TD
   n238 --> n633
   n637 --> n640
   n129 --> n650
-  n44 --> n685
-  n57 --> n685
-  n45 --> n685
-  n101 --> n685
-  n102 --> n685
-  n103 --> n685
-  n78 --> n685
-  n77 --> n685
-  n80 --> n685
-  n60 -.-> n685
-  n687 --> n688
-  n93 --> n689
-  n55 --> n689
-  n94 --> n689
-  n81 --> n689
-  n91 --> n689
-  n84 --> n689
-  n58 --> n689
-  n87 --> n689
-  n97 --> n689
-  n687 --> n689
-  n44 --> n689
-  n73 --> n689
-  n56 --> n689
-  n100 --> n689
-  n92 --> n689
-  n85 --> n689
-  n53 --> n689
-  n45 --> n689
-  n89 --> n689
-  n90 --> n689
-  n686 --> n689
-  n82 --> n689
-  n74 --> n689
-  n83 --> n689
-  n76 --> n689
-  n75 --> n689
-  n88 -.-> n689
-  n55 --> n690
-  n689 --> n690
-  n81 --> n690
-  n91 --> n690
-  n84 --> n690
-  n58 --> n690
-  n87 --> n690
-  n73 --> n690
+  n44 --> n690
+  n57 --> n690
   n45 --> n690
-  n100 --> n690
-  n44 -.-> n691
-  n50 -.-> n691
-  n11 -.-> n692
-  n1 -.-> n693
-  n5 -.-> n693
-  n6 -.-> n693
-  n8 -.-> n693
-  n37 -.-> n693
-  n692 -.-> n693
-  n38 -.-> n693
-  n30 -.-> n694
-  n32 -.-> n695
-  n34 -.-> n695
-  n39 -.-> n695
-  n42 -.-> n695
+  n101 --> n690
+  n102 --> n690
+  n103 --> n690
+  n78 --> n690
+  n77 --> n690
+  n80 --> n690
+  n60 -.-> n690
+  n692 --> n693
+  n93 --> n694
+  n55 --> n694
+  n94 --> n694
+  n81 --> n694
+  n91 --> n694
+  n84 --> n694
+  n58 --> n694
+  n87 --> n694
+  n97 --> n694
+  n692 --> n694
+  n44 --> n694
+  n73 --> n694
+  n56 --> n694
+  n100 --> n694
+  n92 --> n694
+  n85 --> n694
+  n53 --> n694
+  n45 --> n694
+  n89 --> n694
+  n90 --> n694
+  n691 --> n694
+  n82 --> n694
+  n74 --> n694
+  n83 --> n694
+  n76 --> n694
+  n75 --> n694
+  n88 -.-> n694
+  n55 --> n695
+  n694 --> n695
+  n81 --> n695
+  n91 --> n695
+  n84 --> n695
+  n58 --> n695
+  n87 --> n695
+  n73 --> n695
+  n45 --> n695
+  n100 --> n695
+  n44 -.-> n696
+  n50 -.-> n696
+  n11 -.-> n697
+  n1 -.-> n698
+  n5 -.-> n698
+  n6 -.-> n698
+  n8 -.-> n698
+  n37 -.-> n698
+  n697 -.-> n698
+  n38 -.-> n698
+  n30 -.-> n699
+  n32 -.-> n700
+  n34 -.-> n700
+  n39 -.-> n700
+  n42 -.-> n700
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -9395,6 +9405,46 @@ A foreign trust deemed resident in Canada by 94(3) cannot fully deduct income pa
 A trust is testamentary only if it arose on an individual's death from that individual's property alone: a trust created by someone else, one that receives other contributions, a pre-1981 trust whose later property outweighs the death property, or one that borrows from or has debts guaranteed by a beneficiary or a person not at arm's length with one (other than for distributions, services or promptly repaid payments) is inter vivos. A trust's eligible taxable capital gains are the lesser of its annual gains limit and its cumulative gains limit less earlier designations. Proven: a trust not arising on a death is inter vivos; a loan from a beneficiary taints the trust; arm's length debts and distributions owed never taint; and eligible gains never exceed the annual gains limit.
 
 **Lean:** [`Canteen.ITA.TestamentaryTrust.DebtKind`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L31), [`Canteen.ITA.TestamentaryTrust.Debt`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L46), [`Canteen.ITA.TestamentaryTrust.taints`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L52), [`Canteen.ITA.TestamentaryTrust.Trust`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L60), [`Canteen.ITA.TestamentaryTrust.testamentary`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L77), [`Canteen.ITA.TestamentaryTrust.interVivos`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L82), [`Canteen.ITA.TestamentaryTrust.eligibleGains`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L85), [`Canteen.ITA.TestamentaryTrust.explain`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L89), [`Canteen.ITA.TestamentaryTrust.not_on_death`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L101), [`Canteen.ITA.TestamentaryTrust.beneficiary_loan`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L105), [`Canteen.ITA.TestamentaryTrust.arms_length`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L110), [`Canteen.ITA.TestamentaryTrust.entitlement_ok`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L113), [`Canteen.ITA.TestamentaryTrust.gains_le`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L116), [`Canteen.ITA.TestamentaryTrust.explain_sound`](../../Canteen/ITA/S108/TestamentaryTrust.lean#L119)
+
+### R657. Apprentice mechanics' tools
+
+**Status:** proven · **Citation:** ITA 8(1)(r), 8(6), (7)
+
+An eligible apprentice mechanic deducts the cost of new certified tools above a threshold (the greater of $1,000 plus the Canada employment amount and 5% of apprentice income and grants), up to income, carrying any unclaimed part forward even after the apprenticeship ends; the tools' cost for capital cost allowance is reduced in proportion. Proven: the deduction and the carry-forward together equal what was available; the deduction never creates a loss; tools under the threshold give nothing; and the adjusted cost never exceeds the cost.
+
+**Lean:** [`Canteen.ITA.ApprenticeMechanics.Year`](../../Canteen/ITA/S8/ApprenticeMechanics.lean#L29), [`Canteen.ITA.ApprenticeMechanics.threshold`](../../Canteen/ITA/S8/ApprenticeMechanics.lean#L46), [`Canteen.ITA.ApprenticeMechanics.available`](../../Canteen/ITA/S8/ApprenticeMechanics.lean#L50), [`Canteen.ITA.ApprenticeMechanics.deduction`](../../Canteen/ITA/S8/ApprenticeMechanics.lean#L53), [`Canteen.ITA.ApprenticeMechanics.carryForward`](../../Canteen/ITA/S8/ApprenticeMechanics.lean#L56), [`Canteen.ITA.ApprenticeMechanics.adjustedCost`](../../Canteen/ITA/S8/ApprenticeMechanics.lean#L59), [`Canteen.ITA.ApprenticeMechanics.explain`](../../Canteen/ITA/S8/ApprenticeMechanics.lean#L62), [`Canteen.ITA.ApprenticeMechanics.carried_exact`](../../Canteen/ITA/S8/ApprenticeMechanics.lean#L72), [`Canteen.ITA.ApprenticeMechanics.le_income`](../../Canteen/ITA/S8/ApprenticeMechanics.lean#L77), [`Canteen.ITA.ApprenticeMechanics.small_tools`](../../Canteen/ITA/S8/ApprenticeMechanics.lean#L81), [`Canteen.ITA.ApprenticeMechanics.adjusted_le`](../../Canteen/ITA/S8/ApprenticeMechanics.lean#L88), [`Canteen.ITA.ApprenticeMechanics.explain_sound`](../../Canteen/ITA/S8/ApprenticeMechanics.lean#L94)
+
+### R658. Railway and transport employees, RCA contributions, dues and aircraft
+
+**Status:** proven · **Citation:** ITA 8(1)(e), (g), (m.2), 8(5), (9)
+
+Railway employees working away from home and transport employees regularly travelling on their employer's vehicles deduct unreimbursed meals and lodging; employees deduct required contributions to a prescribed public plan or a resident RCA up to what others contribute for them; dues are deductible only to the extent they fund the body's ordinary operations; and travel in one's own aircraft only as far as reasonable. Proven: reimbursed amounts are never deducted; an employee contributing more to an RCA than others do deducts nothing; dues never exceed what goes to operations; and aircraft costs never exceed the reasonable amount.
+
+**Lean:** [`Canteen.ITA.TransportAndDues.travelDeduction`](../../Canteen/ITA/S8/TransportAndDues.lean#L31), [`Canteen.ITA.TransportAndDues.Plan`](../../Canteen/ITA/S8/TransportAndDues.lean#L34), [`Canteen.ITA.TransportAndDues.rcaDeductible`](../../Canteen/ITA/S8/TransportAndDues.lean#L43), [`Canteen.ITA.TransportAndDues.Dues`](../../Canteen/ITA/S8/TransportAndDues.lean#L49), [`Canteen.ITA.TransportAndDues.deductibleDues`](../../Canteen/ITA/S8/TransportAndDues.lean#L56), [`Canteen.ITA.TransportAndDues.aircraftDeduction`](../../Canteen/ITA/S8/TransportAndDues.lean#L59), [`Canteen.ITA.TransportAndDues.explain`](../../Canteen/ITA/S8/TransportAndDues.lean#L62), [`Canteen.ITA.TransportAndDues.reimbursed`](../../Canteen/ITA/S8/TransportAndDues.lean#L71), [`Canteen.ITA.TransportAndDues.rca_more`](../../Canteen/ITA/S8/TransportAndDues.lean#L75), [`Canteen.ITA.TransportAndDues.dues_le`](../../Canteen/ITA/S8/TransportAndDues.lean#L80), [`Canteen.ITA.TransportAndDues.aircraft_le`](../../Canteen/ITA/S8/TransportAndDues.lean#L83), [`Canteen.ITA.TransportAndDues.explain_sound`](../../Canteen/ITA/S8/TransportAndDues.lean#L86)
+
+### R659. Employee benefit plans, employee trusts and top-up disability payments
+
+**Status:** proven · **Citation:** ITA 6(1)(g), (h), 6(17), (18)
+
+Receipts from an employee benefit plan are employment income except death benefits, returned contributions never deducted, pensions for non-resident service and designated employee benefits; employee trust allocations are income; and an employer's top-up when a disability insurer fails is not a benefit and does not make the plan employer-funded, but if paid to the employee is taxed as the plan's payments would be. Proven: never more is included than received; a top-up never makes an employee-pay-all plan taxable; and under an employer-funded plan a direct top-up is taxed with the insurer's payments.
+
+**Lean:** [`Canteen.ITA.EmployeeBenefitPlans.Receipt`](../../Canteen/ITA/S6/EmployeeBenefitPlans.lean#L27), [`Canteen.ITA.EmployeeBenefitPlans.included`](../../Canteen/ITA/S6/EmployeeBenefitPlans.lean#L39), [`Canteen.ITA.EmployeeBenefitPlans.TopUp`](../../Canteen/ITA/S6/EmployeeBenefitPlans.lean#L43), [`Canteen.ITA.EmployeeBenefitPlans.topUpBenefit`](../../Canteen/ITA/S6/EmployeeBenefitPlans.lean#L49), [`Canteen.ITA.EmployeeBenefitPlans.employerFunded`](../../Canteen/ITA/S6/EmployeeBenefitPlans.lean#L52), [`Canteen.ITA.EmployeeBenefitPlans.planReceipts`](../../Canteen/ITA/S6/EmployeeBenefitPlans.lean#L55), [`Canteen.ITA.EmployeeBenefitPlans.wageLoss`](../../Canteen/ITA/S6/EmployeeBenefitPlans.lean#L58), [`Canteen.ITA.EmployeeBenefitPlans.explain`](../../Canteen/ITA/S6/EmployeeBenefitPlans.lean#L62), [`Canteen.ITA.EmployeeBenefitPlans.included_le`](../../Canteen/ITA/S6/EmployeeBenefitPlans.lean#L70), [`Canteen.ITA.EmployeeBenefitPlans.pay_all_stays`](../../Canteen/ITA/S6/EmployeeBenefitPlans.lean#L73), [`Canteen.ITA.EmployeeBenefitPlans.funded_top_up`](../../Canteen/ITA/S6/EmployeeBenefitPlans.lean#L76), [`Canteen.ITA.EmployeeBenefitPlans.explain_sound`](../../Canteen/ITA/S6/EmployeeBenefitPlans.lean#L80)
+
+### R660. Sales tax in benefits, employee GST rebates and forfeited employee securities
+
+**Status:** proven · **Citation:** ITA 6(7), (8), 8(11), (12)
+
+A benefit's value includes the GST or HST on it; an employee's GST rebate is income to the extent it relates to deducted expenses and reduces capital cost to the extent it relates to a vehicle, aircraft or instrument, but is not a reimbursement reducing section 8 deductions; and an employee whose unvested shares held in trust go back to the issuer deducts the stock option benefit taxed, net of the 110(1) deduction, with no gain or loss. Proven: tax never lowers a benefit; the rebate never reduces a section 8 deduction; and the forfeiture deduction with the 110(1) deduction undoes the benefit.
+
+**Lean:** [`Canteen.ITA.GstAndForfeitures.benefitCost`](../../Canteen/ITA/S8/GstAndForfeitures.lean#L26), [`Canteen.ITA.GstAndForfeitures.Rebate`](../../Canteen/ITA/S8/GstAndForfeitures.lean#L29), [`Canteen.ITA.GstAndForfeitures.rebateIncome`](../../Canteen/ITA/S8/GstAndForfeitures.lean#L36), [`Canteen.ITA.GstAndForfeitures.capitalCostAfter`](../../Canteen/ITA/S8/GstAndForfeitures.lean#L39), [`Canteen.ITA.GstAndForfeitures.section8Deduction`](../../Canteen/ITA/S8/GstAndForfeitures.lean#L42), [`Canteen.ITA.GstAndForfeitures.Forfeiture`](../../Canteen/ITA/S8/GstAndForfeitures.lean#L45), [`Canteen.ITA.GstAndForfeitures.forfeitureDeduction`](../../Canteen/ITA/S8/GstAndForfeitures.lean#L54), [`Canteen.ITA.GstAndForfeitures.explain`](../../Canteen/ITA/S8/GstAndForfeitures.lean#L57), [`Canteen.ITA.GstAndForfeitures.tax_adds`](../../Canteen/ITA/S8/GstAndForfeitures.lean#L67), [`Canteen.ITA.GstAndForfeitures.rebate_not_reimbursement`](../../Canteen/ITA/S8/GstAndForfeitures.lean#L70), [`Canteen.ITA.GstAndForfeitures.undoes`](../../Canteen/ITA/S8/GstAndForfeitures.lean#L73), [`Canteen.ITA.GstAndForfeitures.explain_sound`](../../Canteen/ITA/S8/GstAndForfeitures.lean#L78)
+
+### R661. Legal expenses for objections, appeals, pensions and retiring allowances
+
+**Status:** proven · **Citation:** ITA 56(1)(l), (l.1), 60(o), (o.1)
+
+Fees for objecting to or appealing a tax, EI, foreign tax or CPP assessment or decision are deductible, and costs later awarded are income; legal fees to obtain a retiring allowance or employment pension are deductible, over eight years, up to the amounts obtained and taxed (less what was rolled into an RRSP or RPP), and awards of such fees are income. Proven: the pension and retiring allowance deduction never exceeds the expenses nor what was obtained and taxed; nothing is deductible if everything was rolled over; and awards are income only where the expenses were deductible.
+
+**Lean:** [`Canteen.ITA.LegalExpenses.Dispute`](../../Canteen/ITA/S60/LegalExpenses.lean#L28), [`Canteen.ITA.LegalExpenses.objectionDeductible`](../../Canteen/ITA/S60/LegalExpenses.lean#L41), [`Canteen.ITA.LegalExpenses.awardIncluded`](../../Canteen/ITA/S60/LegalExpenses.lean#L46), [`Canteen.ITA.LegalExpenses.PensionClaim`](../../Canteen/ITA/S60/LegalExpenses.lean#L49), [`Canteen.ITA.LegalExpenses.pensionDeduction`](../../Canteen/ITA/S60/LegalExpenses.lean#L62), [`Canteen.ITA.LegalExpenses.explain`](../../Canteen/ITA/S60/LegalExpenses.lean#L66), [`Canteen.ITA.LegalExpenses.le_expenses`](../../Canteen/ITA/S60/LegalExpenses.lean#L76), [`Canteen.ITA.LegalExpenses.le_obtained`](../../Canteen/ITA/S60/LegalExpenses.lean#L80), [`Canteen.ITA.LegalExpenses.all_rolled`](../../Canteen/ITA/S60/LegalExpenses.lean#L84), [`Canteen.ITA.LegalExpenses.award_matches`](../../Canteen/ITA/S60/LegalExpenses.lean#L89), [`Canteen.ITA.LegalExpenses.explain_sound`](../../Canteen/ITA/S60/LegalExpenses.lean#L93)
 
 ### R70. A corporation's year, to taxable income and tax
 

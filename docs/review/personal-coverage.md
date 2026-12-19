@@ -115,12 +115,21 @@ Deemed resident trusts (`DeemedResidentTrusts`, R655): the limit on the trust de
 
 Testamentary and inter vivos trusts (`TestamentaryTrust`, R656): the testamentary trust tests on creation, contributions and non-arm's length debts, and a trust's eligible taxable capital gains (108(1)).
 
+Apprentice mechanics' tools (`ApprenticeMechanics`, R657): the deduction above the threshold, its carry-forward and the reduced cost of the tools (8(1)(r), 8(6), (7)).
+
+Transport employees, RCA contributions, dues and aircraft (`TransportAndDues`, R658): meals and lodging of railway and transport employees, RCA and prescribed plan contributions, the limit on dues and on aircraft costs (8(1)(e), (g), (m.2), 8(5), (9)).
+
+Employee benefit plans and top-up disability payments (`EmployeeBenefitPlans`, R659): receipts from employee benefit plans and employee trusts, and employers' top-ups when a disability insurer fails (6(1)(g), (h), 6(17), (18)).
+
+GST in benefits and rebates, and forfeited securities (`GstAndForfeitures`, R660): sales tax in a benefit's value, the employee GST rebate, and the deduction when unvested shares held in trust are forfeited (6(7), (8), 8(11), (12)).
+
+Legal expenses (`LegalExpenses`, R661): objection and appeal fees and the awards that follow, and legal fees to obtain a retiring allowance or pension with their eight-year limit (56(1)(l), (l.1), 60(o), (o.1)).
+
 ## Still to encode
 
 | Area | Provisions |
 |---|---|
 | Registered plans | DPSP registration conditions (147(2)), PRPP registration, revocation and exempt-income contributions (147.5(2) to (7), (9), (12), (20), (23) to (35)), other transfers between plans (147.3(2), (3), (4.1), (6) to (8), (12) to (14.1)), the transitional rollover rules (60.02(3) to (6), 60.021, 60.022) |
 | Benefits and credits | The GST credit's one-time payments of 2020 and 2022-23 (122.5(3.001) to (3.03), (4.1) to (4.3)) |
-| Employment | Employee benefit plans and employee trusts (6(1)(g), (h)), GST in benefits and rebates (6(7), (8)), top-up disability payments (6(17), (18)), railway and transport employees (8(1)(e), (g)), the apprentice mechanic tool deduction (8(1)(r), 8(6), (7)), RCA contributions (8(1)(m.2)), dues limits (8(5)), aircraft costs (8(9)), forfeited employee securities (8(12)) |
 
 Section 58 (annuity contracts made before June 25, 1940) is obsolete and is left out, as are the late designations for trusts' 1994 capital gains elections (104(21.01) to (21.03)), whose filing deadlines have long passed.

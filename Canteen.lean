@@ -684,6 +684,11 @@ import Canteen.ITA.S118_8.SpousalTransfer
 import Canteen.ITA.S118_95.CreditOrder
 import Canteen.ITA.S104.DeemedResidentTrusts
 import Canteen.ITA.S108.TestamentaryTrust
+import Canteen.ITA.S8.ApprenticeMechanics
+import Canteen.ITA.S8.TransportAndDues
+import Canteen.ITA.S6.EmployeeBenefitPlans
+import Canteen.ITA.S8.GstAndForfeitures
+import Canteen.ITA.S60.LegalExpenses
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1415,3 +1420,8 @@ import Canteen.Tests.SpousalTransfer
 import Canteen.Tests.CreditOrder
 import Canteen.Tests.DeemedResidentTrusts
 import Canteen.Tests.TestamentaryTrust
+import Canteen.Tests.ApprenticeMechanics
+import Canteen.Tests.TransportAndDues
+import Canteen.Tests.EmployeeBenefitPlans
+import Canteen.Tests.GstAndForfeitures
+import Canteen.Tests.LegalExpenses

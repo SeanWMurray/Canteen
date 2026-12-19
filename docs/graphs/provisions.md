@@ -670,8 +670,13 @@ flowchart BT
   v661["CreditOrder"]:::prov
   v662["DeemedResidentTrusts"]:::prov
   v663["TestamentaryTrust"]:::prov
-  v664["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v665["50(2) bad personal-use debts"]:::prov
+  v664["ApprenticeMechanics"]:::prov
+  v665["TransportAndDues"]:::prov
+  v666["EmployeeBenefitPlans"]:::prov
+  v667["GstAndForfeitures"]:::prov
+  v668["LegalExpenses"]:::prov
+  v669["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v670["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -923,13 +928,13 @@ flowchart BT
   v64 --> v616
   v615 --> v619
   v107 --> v629
-  v19 --> v664
-  v20 --> v664
-  v32 --> v664
-  v80 --> v664
-  v71 --> v664
-  v81 --> v664
-  v73 --> v664
-  v35 --> v664
+  v19 --> v669
+  v20 --> v669
+  v32 --> v669
+  v80 --> v669
+  v71 --> v669
+  v81 --> v669
+  v73 --> v669
+  v35 --> v669
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
