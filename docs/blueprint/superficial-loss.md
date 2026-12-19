@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 671 statements:** 652 proven, 16 encoded, 3 not formalized.
+**Status of the 676 statements:** 657 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -670,17 +670,22 @@ graph TD
   n657["R629 · Deferred profit sharing plans: limits, deductions, receipts and transfers"]:::proven
   n658["R630 · Pooled registered pension plans: contributions, distributions, death and transfers"]:::proven
   n659["R631 · The overseas employment tax credit"]:::proven
-  n660["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n661["R87 · The student loan interest credit"]:::proven
-  n662["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n663["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
-  n664["R35 · An individual's year, to taxable income and tax"]:::proven
-  n665["R48 · The minimum tax"]:::proven
-  n666["R11 · The principal residence exemption"]:::proven
-  n667["R2 · Cost of the substituted property"]:::proven
-  n668["N1 · Inputs decided by other provisions"]:::notFormalized
-  n669["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n670["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n660["R632 · Retroactive lump-sum averaging"]:::proven
+  n661["R633 · Personal credit eligibility: support payers, fertility and surrogacy, therapy time, cross-border child care"]:::proven
+  n662["R634 · Pension, DPSP and death benefits through an estate, and limits on the trust deduction"]:::proven
+  n663["R635 · Trust interests: variations, consideration, residence distributions and vested values"]:::proven
+  n664["R636 · When a trust is a unit trust"]:::proven
+  n665["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n666["R87 · The student loan interest credit"]:::proven
+  n667["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n668["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
+  n669["R35 · An individual's year, to taxable income and tax"]:::proven
+  n670["R48 · The minimum tax"]:::proven
+  n671["R11 · The principal residence exemption"]:::proven
+  n672["R2 · Cost of the substituted property"]:::proven
+  n673["N1 · Inputs decided by other provisions"]:::notFormalized
+  n674["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n675["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1818,60 +1823,60 @@ graph TD
   n238 --> n633
   n637 --> n640
   n129 --> n650
-  n44 --> n660
-  n45 --> n660
-  n57 --> n660
-  n60 --> n660
-  n77 --> n660
-  n78 --> n660
-  n80 --> n660
-  n101 --> n660
-  n102 --> n660
-  n103 --> n660
-  n662 --> n663
-  n44 --> n664
-  n45 --> n664
-  n53 --> n664
-  n55 --> n664
-  n56 --> n664
-  n58 --> n664
-  n73 --> n664
-  n74 --> n664
-  n75 --> n664
-  n76 --> n664
-  n81 --> n664
-  n82 --> n664
-  n83 --> n664
-  n84 --> n664
-  n85 --> n664
-  n87 --> n664
-  n88 --> n664
-  n89 --> n664
-  n90 --> n664
-  n91 --> n664
-  n92 --> n664
-  n93 --> n664
-  n94 --> n664
-  n97 --> n664
-  n100 --> n664
-  n661 --> n664
-  n662 --> n664
-  n664 --> n665
-  n44 --> n666
-  n50 --> n666
-  n11 --> n667
-  n1 --> n668
-  n5 --> n668
-  n6 --> n668
-  n8 --> n668
-  n37 --> n668
+  n44 --> n665
+  n45 --> n665
+  n57 --> n665
+  n60 --> n665
+  n77 --> n665
+  n78 --> n665
+  n80 --> n665
+  n101 --> n665
+  n102 --> n665
+  n103 --> n665
   n667 --> n668
-  n38 --> n668
-  n30 --> n669
-  n32 --> n670
-  n34 --> n670
-  n39 --> n670
-  n42 --> n670
+  n44 --> n669
+  n45 --> n669
+  n53 --> n669
+  n55 --> n669
+  n56 --> n669
+  n58 --> n669
+  n73 --> n669
+  n74 --> n669
+  n75 --> n669
+  n76 --> n669
+  n81 --> n669
+  n82 --> n669
+  n83 --> n669
+  n84 --> n669
+  n85 --> n669
+  n87 --> n669
+  n88 --> n669
+  n89 --> n669
+  n90 --> n669
+  n91 --> n669
+  n92 --> n669
+  n93 --> n669
+  n94 --> n669
+  n97 --> n669
+  n100 --> n669
+  n666 --> n669
+  n667 --> n669
+  n669 --> n670
+  n44 --> n671
+  n50 --> n671
+  n11 --> n672
+  n1 --> n673
+  n5 --> n673
+  n6 --> n673
+  n8 --> n673
+  n37 --> n673
+  n672 --> n673
+  n38 --> n673
+  n30 --> n674
+  n32 --> n675
+  n34 --> n675
+  n39 --> n675
+  n42 --> n675
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2548,17 +2553,22 @@ graph TD
   n657["R629"]:::proven
   n658["R630"]:::proven
   n659["R631"]:::proven
-  n660["R70"]:::proven
-  n661["R87"]:::proven
-  n662["R94"]:::proven
-  n663["R609"]:::proven
-  n664["R35"]:::proven
-  n665["R48"]:::proven
-  n666["R11"]:::proven
-  n667["R2"]:::proven
-  n668["N1"]:::notFormalized
-  n669["N2"]:::notFormalized
-  n670["N4"]:::notFormalized
+  n660["R632"]:::proven
+  n661["R633"]:::proven
+  n662["R634"]:::proven
+  n663["R635"]:::proven
+  n664["R636"]:::proven
+  n665["R70"]:::proven
+  n666["R87"]:::proven
+  n667["R94"]:::proven
+  n668["R609"]:::proven
+  n669["R35"]:::proven
+  n670["R48"]:::proven
+  n671["R11"]:::proven
+  n672["R2"]:::proven
+  n673["N1"]:::notFormalized
+  n674["N2"]:::notFormalized
+  n675["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3784,69 +3794,69 @@ graph TD
   n238 --> n633
   n637 --> n640
   n129 --> n650
-  n44 --> n660
-  n57 --> n660
-  n45 --> n660
-  n101 --> n660
-  n102 --> n660
-  n103 --> n660
-  n78 --> n660
-  n77 --> n660
-  n80 --> n660
-  n60 -.-> n660
-  n662 --> n663
-  n93 --> n664
-  n55 --> n664
-  n94 --> n664
-  n81 --> n664
-  n91 --> n664
-  n84 --> n664
-  n58 --> n664
-  n87 --> n664
-  n97 --> n664
-  n662 --> n664
-  n44 --> n664
-  n73 --> n664
-  n56 --> n664
-  n100 --> n664
-  n92 --> n664
-  n85 --> n664
-  n53 --> n664
-  n45 --> n664
-  n89 --> n664
-  n90 --> n664
-  n661 --> n664
-  n82 --> n664
-  n74 --> n664
-  n83 --> n664
-  n76 --> n664
-  n75 --> n664
-  n88 -.-> n664
-  n55 --> n665
-  n664 --> n665
-  n81 --> n665
-  n91 --> n665
-  n84 --> n665
-  n58 --> n665
-  n87 --> n665
-  n73 --> n665
+  n44 --> n665
+  n57 --> n665
   n45 --> n665
-  n100 --> n665
-  n44 -.-> n666
-  n50 -.-> n666
-  n11 -.-> n667
-  n1 -.-> n668
-  n5 -.-> n668
-  n6 -.-> n668
-  n8 -.-> n668
-  n37 -.-> n668
-  n667 -.-> n668
-  n38 -.-> n668
-  n30 -.-> n669
-  n32 -.-> n670
-  n34 -.-> n670
-  n39 -.-> n670
-  n42 -.-> n670
+  n101 --> n665
+  n102 --> n665
+  n103 --> n665
+  n78 --> n665
+  n77 --> n665
+  n80 --> n665
+  n60 -.-> n665
+  n667 --> n668
+  n93 --> n669
+  n55 --> n669
+  n94 --> n669
+  n81 --> n669
+  n91 --> n669
+  n84 --> n669
+  n58 --> n669
+  n87 --> n669
+  n97 --> n669
+  n667 --> n669
+  n44 --> n669
+  n73 --> n669
+  n56 --> n669
+  n100 --> n669
+  n92 --> n669
+  n85 --> n669
+  n53 --> n669
+  n45 --> n669
+  n89 --> n669
+  n90 --> n669
+  n666 --> n669
+  n82 --> n669
+  n74 --> n669
+  n83 --> n669
+  n76 --> n669
+  n75 --> n669
+  n88 -.-> n669
+  n55 --> n670
+  n669 --> n670
+  n81 --> n670
+  n91 --> n670
+  n84 --> n670
+  n58 --> n670
+  n87 --> n670
+  n73 --> n670
+  n45 --> n670
+  n100 --> n670
+  n44 -.-> n671
+  n50 -.-> n671
+  n11 -.-> n672
+  n1 -.-> n673
+  n5 -.-> n673
+  n6 -.-> n673
+  n8 -.-> n673
+  n37 -.-> n673
+  n672 -.-> n673
+  n38 -.-> n673
+  n30 -.-> n674
+  n32 -.-> n675
+  n34 -.-> n675
+  n39 -.-> n675
+  n42 -.-> n675
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -9145,6 +9155,46 @@ A PRPP's trust is exempt; employers deduct contributions made within 120 days of
 A resident employed for more than six months by a specified employer on a foreign resource, construction, installation, agricultural or engineering contract deducts the proportion of tax that the lesser of the specified amount prorated by qualifying days and the specified percentage of the employment income is of net income. For 2013 to 2015 the amount and percentage blend $80,000 and 80% for contracts committed before March 29, 2012 with $60,000 and 60%, $40,000 and 40%, or $20,000 and 20%; from 2016 they are nil. Proven: from 2016 there is no credit, and the credit never exceeds the tax.
 
 **Lean:** [`Canteen.ITA.OverseasEmployment.Facts`](../../Canteen/ITA/S122_3/OverseasEmployment.lean#L32), [`Canteen.ITA.OverseasEmployment.phase`](../../Canteen/ITA/S122_3/OverseasEmployment.lean#L47), [`Canteen.ITA.OverseasEmployment.employment`](../../Canteen/ITA/S122_3/OverseasEmployment.lean#L52), [`Canteen.ITA.OverseasEmployment.specifiedAmount`](../../Canteen/ITA/S122_3/OverseasEmployment.lean#L54), [`Canteen.ITA.OverseasEmployment.specifiedBp`](../../Canteen/ITA/S122_3/OverseasEmployment.lean#L60), [`Canteen.ITA.OverseasEmployment.eligible`](../../Canteen/ITA/S122_3/OverseasEmployment.lean#L66), [`Canteen.ITA.OverseasEmployment.credit`](../../Canteen/ITA/S122_3/OverseasEmployment.lean#L69), [`Canteen.ITA.OverseasEmployment.explain`](../../Canteen/ITA/S122_3/OverseasEmployment.lean#L73), [`Canteen.ITA.OverseasEmployment.after_2015`](../../Canteen/ITA/S122_3/OverseasEmployment.lean#L82), [`Canteen.ITA.OverseasEmployment.credit_le`](../../Canteen/ITA/S122_3/OverseasEmployment.lean#L88), [`Canteen.ITA.OverseasEmployment.explain_sound`](../../Canteen/ITA/S122_3/OverseasEmployment.lean#L94)
+
+### R632. Retroactive lump-sum averaging
+
+**Status:** proven · **Citation:** ITA 110.2, 120.31
+
+An individual receiving a qualifying amount (an employment award or settlement, pension arrears, wage loss, disability or support arrears, but not interest) may deduct the portions relating to earlier eligible years, if they total at least $3,000, and instead adds to tax, for each such year, the tax recomputed with the portion plus notional interest less the tax payable for it. Proven: under $3,000 there is no deduction; trusts cannot average; interest is never a qualifying amount; and the year of receipt itself cannot be averaged back.
+
+**Lean:** [`Canteen.ITA.LumpSumAveraging.Kind`](../../Canteen/ITA/S110_2/LumpSumAveraging.lean#L29), [`Canteen.ITA.LumpSumAveraging.Portion`](../../Canteen/ITA/S110_2/LumpSumAveraging.lean#L33), [`Canteen.ITA.LumpSumAveraging.specified`](../../Canteen/ITA/S110_2/LumpSumAveraging.lean#L48), [`Canteen.ITA.LumpSumAveraging.total`](../../Canteen/ITA/S110_2/LumpSumAveraging.lean#L52), [`Canteen.ITA.LumpSumAveraging.deduction`](../../Canteen/ITA/S110_2/LumpSumAveraging.lean#L54), [`Canteen.ITA.LumpSumAveraging.addition`](../../Canteen/ITA/S110_2/LumpSumAveraging.lean#L58), [`Canteen.ITA.LumpSumAveraging.added`](../../Canteen/ITA/S110_2/LumpSumAveraging.lean#L61), [`Canteen.ITA.LumpSumAveraging.worthwhile`](../../Canteen/ITA/S110_2/LumpSumAveraging.lean#L65), [`Canteen.ITA.LumpSumAveraging.explain`](../../Canteen/ITA/S110_2/LumpSumAveraging.lean#L69), [`Canteen.ITA.LumpSumAveraging.under_threshold`](../../Canteen/ITA/S110_2/LumpSumAveraging.lean#L78), [`Canteen.ITA.LumpSumAveraging.no_trusts`](../../Canteen/ITA/S110_2/LumpSumAveraging.lean#L83), [`Canteen.ITA.LumpSumAveraging.interest_out`](../../Canteen/ITA/S110_2/LumpSumAveraging.lean#L86), [`Canteen.ITA.LumpSumAveraging.same_year`](../../Canteen/ITA/S110_2/LumpSumAveraging.lean#L89), [`Canteen.ITA.LumpSumAveraging.explain_sound`](../../Canteen/ITA/S110_2/LumpSumAveraging.lean#L93)
+
+### R633. Personal credit eligibility: support payers, fertility and surrogacy, therapy time, cross-border child care
+
+**Status:** proven · **Citation:** ITA 118(5), (5.1), (9.1); 118.2(2.2), (2.21); 118.3(1.1), (1.2); 63(4)
+
+A support payer separated all year, or deducting support, cannot claim personal credits for the person supported, unless that leaves no one able to claim for a child. Fertility treatment counts as a medical expense as if the patient were medically infertile, and reimbursable surrogacy and donor expenses paid in Canada to become a parent count too. Therapy time for the disability credit counts administering, dosing and assistance but not diet, travel, appointments, shopping or recuperation, and type 1 diabetes qualifies outright. Child care just across the United States border counts if closer than any in Canada. Proven: no support means no block; an eligible unblocked claimant may claim; type 1 diabetes meets the therapy test; travel never counts; and surrogacy expenses abroad do not qualify.
+
+**Lean:** [`Canteen.ITA.CreditEligibility.Claimant`](../../Canteen/ITA/S118/CreditEligibility.lean#L30), [`Canteen.ITA.CreditEligibility.blocked`](../../Canteen/ITA/S118/CreditEligibility.lean#L39), [`Canteen.ITA.CreditEligibility.mayClaim`](../../Canteen/ITA/S118/CreditEligibility.lean#L42), [`Canteen.ITA.CreditEligibility.daysInYear`](../../Canteen/ITA/S118/CreditEligibility.lean#L46), [`Canteen.ITA.CreditEligibility.fertilityExpense`](../../Canteen/ITA/S118/CreditEligibility.lean#L49), [`Canteen.ITA.CreditEligibility.Surrogacy`](../../Canteen/ITA/S118/CreditEligibility.lean#L52), [`Canteen.ITA.CreditEligibility.surrogacyExpense`](../../Canteen/ITA/S118/CreditEligibility.lean#L61), [`Canteen.ITA.CreditEligibility.Activity`](../../Canteen/ITA/S118/CreditEligibility.lean#L64), [`Canteen.ITA.CreditEligibility.counts`](../../Canteen/ITA/S118/CreditEligibility.lean#L69), [`Canteen.ITA.CreditEligibility.weekMinutes`](../../Canteen/ITA/S118/CreditEligibility.lean#L73), [`Canteen.ITA.CreditEligibility.therapyTest`](../../Canteen/ITA/S118/CreditEligibility.lean#L76), [`Canteen.ITA.CreditEligibility.crossBorderCare`](../../Canteen/ITA/S118/CreditEligibility.lean#L82), [`Canteen.ITA.CreditEligibility.explain`](../../Canteen/ITA/S118/CreditEligibility.lean#L86), [`Canteen.ITA.CreditEligibility.no_support`](../../Canteen/ITA/S118/CreditEligibility.lean#L94), [`Canteen.ITA.CreditEligibility.unblocked`](../../Canteen/ITA/S118/CreditEligibility.lean#L97), [`Canteen.ITA.CreditEligibility.type1`](../../Canteen/ITA/S118/CreditEligibility.lean#L101), [`Canteen.ITA.CreditEligibility.travel_out`](../../Canteen/ITA/S118/CreditEligibility.lean#L104), [`Canteen.ITA.CreditEligibility.abroad`](../../Canteen/ITA/S118/CreditEligibility.lean#L108), [`Canteen.ITA.CreditEligibility.explain_sound`](../../Canteen/ITA/S118/CreditEligibility.lean#L111)
+
+### R634. Pension, DPSP and death benefits through an estate, and limits on the trust deduction
+
+**Status:** proven · **Citation:** ITA 104(7.02), (7.1), (7.2), (27), (27.1), (28)
+
+When a resident graduated rate estate designates a beneficiary's share of a pension benefit, a surviving spouse's share of annuity payments is pension income for the credit and of an RPP or DPSP lump sum may be rolled to an RRSP; a dependent infirm child's or grandchild's share of an RPP lump sum qualifies for the 60(l) rollover, and a minor's for an annuity to 18. A death benefit payable through the estate is the beneficiary's. An estate cannot also deduct payments that are gifts credited to the deceased; a non-personal trust aiming to give a larger share of capital than income loses its 104(6)(b) deduction, and disposing of a right acquired to avoid that is income. Proven: a spouse's RPP lump sum can be rolled over; without the designation only a death benefit flows through; a death benefit always does; a personal trust is never caught by 104(7.1); and credited gifts only reduce the deduction.
+
+**Lean:** [`Canteen.ITA.EstateBenefits.Benefit`](../../Canteen/ITA/S104/EstateBenefits.lean#L31), [`Canteen.ITA.EstateBenefits.Beneficiary`](../../Canteen/ITA/S104/EstateBenefits.lean#L43), [`Canteen.ITA.EstateBenefits.Treatment`](../../Canteen/ITA/S104/EstateBenefits.lean#L47), [`Canteen.ITA.EstateBenefits.treatment`](../../Canteen/ITA/S104/EstateBenefits.lean#L57), [`Canteen.ITA.EstateBenefits.applies`](../../Canteen/ITA/S104/EstateBenefits.lean#L68), [`Canteen.ITA.EstateBenefits.deduction7_02`](../../Canteen/ITA/S104/EstateBenefits.lean#L72), [`Canteen.ITA.EstateBenefits.deduction7_1`](../../Canteen/ITA/S104/EstateBenefits.lean#L75), [`Canteen.ITA.EstateBenefits.inclusion7_2`](../../Canteen/ITA/S104/EstateBenefits.lean#L79), [`Canteen.ITA.EstateBenefits.explain`](../../Canteen/ITA/S104/EstateBenefits.lean#L83), [`Canteen.ITA.EstateBenefits.spouse_rollover`](../../Canteen/ITA/S104/EstateBenefits.lean#L90), [`Canteen.ITA.EstateBenefits.undesignated`](../../Canteen/ITA/S104/EstateBenefits.lean#L93), [`Canteen.ITA.EstateBenefits.death_benefit`](../../Canteen/ITA/S104/EstateBenefits.lean#L97), [`Canteen.ITA.EstateBenefits.personal_trust`](../../Canteen/ITA/S104/EstateBenefits.lean#L101), [`Canteen.ITA.EstateBenefits.gifts_reduce`](../../Canteen/ITA/S104/EstateBenefits.lean#L104), [`Canteen.ITA.EstateBenefits.explain_sound`](../../Canteen/ITA/S104/EstateBenefits.lean#L107)
+
+### R635. Trust interests: variations, consideration, residence distributions and vested values
+
+**Status:** proven · **Citation:** ITA 107(2.01), 107.4(2), (4), 108(6), (7)
+
+A personal trust distributing what would be its principal residence may elect to dispose of it at fair market value first, so its exemption shelters the gain and the beneficiary takes value as cost. Splitting a trust within a day for no consideration with each beneficiary's value unchanged is no change in beneficial ownership, nor is a move between one's own RRSP, RRIF or FHSA trusts. A vested interest not ordinarily sold at net asset value is worth at least its share of net assets. Varying a trust continues it for the 21-year rule, and interests taken by enforcing a beneficiary's right, or by a settlor group holding all interests, are acquired for no consideration. Proven: with the election the beneficiary's cost is stepped up; the vested value is never less than the interest's value and a sole interest is worth at least the net assets; consideration defeats the no-change rule; and a variation keeps the 21-year date.
+
+**Lean:** [`Canteen.ITA.TrustInterests.ResidenceDistribution`](../../Canteen/ITA/S107/TrustInterests.lean#L29), [`Canteen.ITA.TrustInterests.trustGain`](../../Canteen/ITA/S107/TrustInterests.lean#L37), [`Canteen.ITA.TrustInterests.beneficiaryCost`](../../Canteen/ITA/S107/TrustInterests.lean#L40), [`Canteen.ITA.TrustInterests.noChange`](../../Canteen/ITA/S107/TrustInterests.lean#L43), [`Canteen.ITA.TrustInterests.vestedFloor`](../../Canteen/ITA/S107/TrustInterests.lean#L47), [`Canteen.ITA.TrustInterests.vestedValue`](../../Canteen/ITA/S107/TrustInterests.lean#L51), [`Canteen.ITA.TrustInterests.twentyOneYearDate`](../../Canteen/ITA/S107/TrustInterests.lean#L55), [`Canteen.ITA.TrustInterests.noConsideration`](../../Canteen/ITA/S107/TrustInterests.lean#L58), [`Canteen.ITA.TrustInterests.explain`](../../Canteen/ITA/S107/TrustInterests.lean#L61), [`Canteen.ITA.TrustInterests.stepped_up`](../../Canteen/ITA/S107/TrustInterests.lean#L69), [`Canteen.ITA.TrustInterests.vested_ge`](../../Canteen/ITA/S107/TrustInterests.lean#L73), [`Canteen.ITA.TrustInterests.sole_interest`](../../Canteen/ITA/S107/TrustInterests.lean#L79), [`Canteen.ITA.TrustInterests.consideration_defeats`](../../Canteen/ITA/S107/TrustInterests.lean#L83), [`Canteen.ITA.TrustInterests.variation_continues`](../../Canteen/ITA/S107/TrustInterests.lean#L86), [`Canteen.ITA.TrustInterests.explain_sound`](../../Canteen/ITA/S107/TrustInterests.lean#L89)
+
+### R636. When a trust is a unit trust
+
+**Status:** proven · **Citation:** ITA 108(2), (2.1)
+
+An inter vivos trust whose interests are units is a unit trust if units redeemable on demand are at least 95% of the value of all units; or if, resident throughout the year and only investing or holding capital real property, at least 80% of its property is shares, debt, cash, marketable securities, Canadian real property or resource royalties, at least 95% of its income comes from them (interest rate hedges included), no more than 10% is in one non-government issuer, and, if it relies on real property, its units are listed; or if it is a grandfathered pre-1994 real estate trust. Proven: a testamentary trust never is one; an open-end trust with only redeemable units is; and a trust not resident throughout the year cannot meet the closed-end tests.
+
+**Lean:** [`Canteen.ITA.UnitTrust.Facts`](../../Canteen/ITA/S108/UnitTrust.lean#L28), [`Canteen.ITA.UnitTrust.redeemable`](../../Canteen/ITA/S108/UnitTrust.lean#L51), [`Canteen.ITA.UnitTrust.investmentTests`](../../Canteen/ITA/S108/UnitTrust.lean#L54), [`Canteen.ITA.UnitTrust.closedEnd`](../../Canteen/ITA/S108/UnitTrust.lean#L60), [`Canteen.ITA.UnitTrust.unitTrust`](../../Canteen/ITA/S108/UnitTrust.lean#L65), [`Canteen.ITA.UnitTrust.explain`](../../Canteen/ITA/S108/UnitTrust.lean#L69), [`Canteen.ITA.UnitTrust.testamentary`](../../Canteen/ITA/S108/UnitTrust.lean#L78), [`Canteen.ITA.UnitTrust.open_end`](../../Canteen/ITA/S108/UnitTrust.lean#L81), [`Canteen.ITA.UnitTrust.non_resident`](../../Canteen/ITA/S108/UnitTrust.lean#L88), [`Canteen.ITA.UnitTrust.explain_sound`](../../Canteen/ITA/S108/UnitTrust.lean#L91)
 
 ### R70. A corporation's year, to taxable income and tax
 

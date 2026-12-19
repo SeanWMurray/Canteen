@@ -630,6 +630,11 @@ import Canteen.ITA.S147_3.PensionTransfers
 import Canteen.ITA.S147.DeferredProfitSharing
 import Canteen.ITA.S147_5.PooledPension
 import Canteen.ITA.S122_3.OverseasEmployment
+import Canteen.ITA.S110_2.LumpSumAveraging
+import Canteen.ITA.S118.CreditEligibility
+import Canteen.ITA.S104.EstateBenefits
+import Canteen.ITA.S107.TrustInterests
+import Canteen.ITA.S108.UnitTrust
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -10022,6 +10027,84 @@ def blueprint : Blueprint where
             ``OverseasEmployment.eligible, ``OverseasEmployment.credit, ``OverseasEmployment.explain,
             ``OverseasEmployment.after_2015, ``OverseasEmployment.credit_le,
             ``OverseasEmployment.explain_sound],
+          uses := [] },
+        { id := "R632", kind := .law, title := "Retroactive lump-sum averaging", citation := "ITA 110.2, 120.31"
+          statement := "An individual receiving a qualifying amount (an employment award or settlement, pension arrears, wage " ++
+            "loss, disability or support arrears, but not interest) may deduct the portions relating to earlier " ++
+            "eligible years, if they total at least $3,000, and instead adds to tax, for each such year, the tax " ++
+            "recomputed with the portion plus notional interest less the tax payable for it. Proven: under $3,000 " ++
+            "there is no deduction; trusts cannot average; interest is never a qualifying amount; and the year of " ++
+            "receipt itself cannot be averaged back."
+          lean := [``LumpSumAveraging.Kind, ``LumpSumAveraging.Portion, ``LumpSumAveraging.specified,
+            ``LumpSumAveraging.total, ``LumpSumAveraging.deduction, ``LumpSumAveraging.addition,
+            ``LumpSumAveraging.added, ``LumpSumAveraging.worthwhile, ``LumpSumAveraging.explain,
+            ``LumpSumAveraging.under_threshold, ``LumpSumAveraging.no_trusts, ``LumpSumAveraging.interest_out,
+            ``LumpSumAveraging.same_year, ``LumpSumAveraging.explain_sound],
+          uses := [] },
+        { id := "R633", kind := .law, title := "Personal credit eligibility: support payers, fertility and surrogacy, therapy time, cross-border child care", citation := "ITA 118(5), (5.1), (9.1); 118.2(2.2), (2.21); 118.3(1.1), (1.2); 63(4)"
+          statement := "A support payer separated all year, or deducting support, cannot claim personal credits for the person " ++
+            "supported, unless that leaves no one able to claim for a child. Fertility treatment counts as a medical " ++
+            "expense as if the patient were medically infertile, and reimbursable surrogacy and donor expenses paid " ++
+            "in Canada to become a parent count too. Therapy time for the disability credit counts administering, " ++
+            "dosing and assistance but not diet, travel, appointments, shopping or recuperation, and type 1 diabetes " ++
+            "qualifies outright. Child care just across the United States border counts if closer than any in Canada. " ++
+            "Proven: no support means no block; an eligible unblocked claimant may claim; type 1 diabetes meets the " ++
+            "therapy test; travel never counts; and surrogacy expenses abroad do not qualify."
+          lean := [``CreditEligibility.Claimant, ``CreditEligibility.blocked, ``CreditEligibility.mayClaim,
+            ``CreditEligibility.daysInYear, ``CreditEligibility.fertilityExpense,
+            ``CreditEligibility.Surrogacy, ``CreditEligibility.surrogacyExpense, ``CreditEligibility.Activity,
+            ``CreditEligibility.counts, ``CreditEligibility.weekMinutes, ``CreditEligibility.therapyTest,
+            ``CreditEligibility.crossBorderCare, ``CreditEligibility.explain, ``CreditEligibility.no_support,
+            ``CreditEligibility.unblocked, ``CreditEligibility.type1, ``CreditEligibility.travel_out,
+            ``CreditEligibility.abroad, ``CreditEligibility.explain_sound],
+          uses := [] },
+        { id := "R634", kind := .law, title := "Pension, DPSP and death benefits through an estate, and limits on the trust deduction", citation := "ITA 104(7.02), (7.1), (7.2), (27), (27.1), (28)"
+          statement := "When a resident graduated rate estate designates a beneficiary's share of a pension benefit, a surviving " ++
+            "spouse's share of annuity payments is pension income for the credit and of an RPP or DPSP lump sum may " ++
+            "be rolled to an RRSP; a dependent infirm child's or grandchild's share of an RPP lump sum qualifies for " ++
+            "the 60(l) rollover, and a minor's for an annuity to 18. A death benefit payable through the estate is " ++
+            "the beneficiary's. An estate cannot also deduct payments that are gifts credited to the deceased; a " ++
+            "non-personal trust aiming to give a larger share of capital than income loses its 104(6)(b) deduction, " ++
+            "and disposing of a right acquired to avoid that is income. Proven: a spouse's RPP lump sum can be rolled " ++
+            "over; without the designation only a death benefit flows through; a death benefit always does; a " ++
+            "personal trust is never caught by 104(7.1); and credited gifts only reduce the deduction."
+          lean := [``EstateBenefits.Benefit, ``EstateBenefits.Beneficiary, ``EstateBenefits.Treatment,
+            ``EstateBenefits.treatment, ``EstateBenefits.applies, ``EstateBenefits.deduction7_02,
+            ``EstateBenefits.deduction7_1, ``EstateBenefits.inclusion7_2, ``EstateBenefits.explain,
+            ``EstateBenefits.spouse_rollover, ``EstateBenefits.undesignated, ``EstateBenefits.death_benefit,
+            ``EstateBenefits.personal_trust, ``EstateBenefits.gifts_reduce, ``EstateBenefits.explain_sound],
+          uses := [] },
+        { id := "R635", kind := .law, title := "Trust interests: variations, consideration, residence distributions and vested values", citation := "ITA 107(2.01), 107.4(2), (4), 108(6), (7)"
+          statement := "A personal trust distributing what would be its principal residence may elect to dispose of it at fair " ++
+            "market value first, so its exemption shelters the gain and the beneficiary takes value as cost. " ++
+            "Splitting a trust within a day for no consideration with each beneficiary's value unchanged is no change " ++
+            "in beneficial ownership, nor is a move between one's own RRSP, RRIF or FHSA trusts. A vested interest " ++
+            "not ordinarily sold at net asset value is worth at least its share of net assets. Varying a trust " ++
+            "continues it for the 21-year rule, and interests taken by enforcing a beneficiary's right, or by a " ++
+            "settlor group holding all interests, are acquired for no consideration. Proven: with the election the " ++
+            "beneficiary's cost is stepped up; the vested value is never less than the interest's value and a sole " ++
+            "interest is worth at least the net assets; consideration defeats the no-change rule; and a variation " ++
+            "keeps the 21-year date."
+          lean := [``TrustInterests.ResidenceDistribution, ``TrustInterests.trustGain,
+            ``TrustInterests.beneficiaryCost, ``TrustInterests.noChange, ``TrustInterests.vestedFloor,
+            ``TrustInterests.vestedValue, ``TrustInterests.twentyOneYearDate,
+            ``TrustInterests.noConsideration, ``TrustInterests.explain, ``TrustInterests.stepped_up,
+            ``TrustInterests.vested_ge, ``TrustInterests.sole_interest,
+            ``TrustInterests.consideration_defeats, ``TrustInterests.variation_continues,
+            ``TrustInterests.explain_sound],
+          uses := [] },
+        { id := "R636", kind := .law, title := "When a trust is a unit trust", citation := "ITA 108(2), (2.1)"
+          statement := "An inter vivos trust whose interests are units is a unit trust if units redeemable on demand are at " ++
+            "least 95% of the value of all units; or if, resident throughout the year and only investing or holding " ++
+            "capital real property, at least 80% of its property is shares, debt, cash, marketable securities, " ++
+            "Canadian real property or resource royalties, at least 95% of its income comes from them (interest rate " ++
+            "hedges included), no more than 10% is in one non-government issuer, and, if it relies on real property, " ++
+            "its units are listed; or if it is a grandfathered pre-1994 real estate trust. Proven: a testamentary " ++
+            "trust never is one; an open-end trust with only redeemable units is; and a trust not resident throughout " ++
+            "the year cannot meet the closed-end tests."
+          lean := [``UnitTrust.Facts, ``UnitTrust.redeemable, ``UnitTrust.investmentTests,
+            ``UnitTrust.closedEnd, ``UnitTrust.unitTrust, ``UnitTrust.explain, ``UnitTrust.testamentary,
+            ``UnitTrust.open_end, ``UnitTrust.non_resident, ``UnitTrust.explain_sound],
           uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

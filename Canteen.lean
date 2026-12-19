@@ -659,6 +659,11 @@ import Canteen.ITA.S147_3.PensionTransfers
 import Canteen.ITA.S147.DeferredProfitSharing
 import Canteen.ITA.S147_5.PooledPension
 import Canteen.ITA.S122_3.OverseasEmployment
+import Canteen.ITA.S110_2.LumpSumAveraging
+import Canteen.ITA.S118.CreditEligibility
+import Canteen.ITA.S104.EstateBenefits
+import Canteen.ITA.S107.TrustInterests
+import Canteen.ITA.S108.UnitTrust
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1365,3 +1370,8 @@ import Canteen.Tests.PensionTransfers
 import Canteen.Tests.DeferredProfitSharing
 import Canteen.Tests.PooledPension
 import Canteen.Tests.OverseasEmployment
+import Canteen.Tests.LumpSumAveraging
+import Canteen.Tests.CreditEligibility
+import Canteen.Tests.EstateBenefits
+import Canteen.Tests.TrustInterests
+import Canteen.Tests.UnitTrust

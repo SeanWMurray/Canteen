@@ -617,6 +617,11 @@ import Canteen.ITA.S147_3.PensionTransfers
 import Canteen.ITA.S147.DeferredProfitSharing
 import Canteen.ITA.S147_5.PooledPension
 import Canteen.ITA.S122_3.OverseasEmployment
+import Canteen.ITA.S110_2.LumpSumAveraging
+import Canteen.ITA.S118.CreditEligibility
+import Canteen.ITA.S104.EstateBenefits
+import Canteen.ITA.S107.TrustInterests
+import Canteen.ITA.S108.UnitTrust
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1350,6 +1355,11 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S147.DeferredProfitSharing, "Deferred profit sharing plans"),
    (`Canteen.ITA.S147_5.PooledPension, "Pooled pension plans"),
    (`Canteen.ITA.S122_3.OverseasEmployment, "Overseas employment credit"),
+   (`Canteen.ITA.S110_2.LumpSumAveraging, "Lump-sum averaging"),
+   (`Canteen.ITA.S118.CreditEligibility, "Credit eligibility rules"),
+   (`Canteen.ITA.S104.EstateBenefits, "Estate benefit flow-throughs"),
+   (`Canteen.ITA.S107.TrustInterests, "Trust interests"),
+   (`Canteen.ITA.S108.UnitTrust, "Unit trusts"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

@@ -65,11 +65,22 @@ Pooled registered pension plans (`PooledPension`, R630): the exempt trust, emplo
 
 The overseas employment tax credit (`OverseasEmployment`, R631): qualifying employment abroad, the specified amount and percentage and their 2013 to 2015 phase-out, and the credit as a proportion of tax (122.3).
 
+Retroactive lump-sum averaging (`LumpSumAveraging`, R632): qualifying amounts, eligible years and specified portions, the $3,000 threshold, and the notional tax with interest (110.2, 120.31).
+
+Personal credit eligibility (`CreditEligibility`, R633): the support payer restriction and its child exception, part-year children, fertility and surrogacy medical expenses, therapy time and type 1 diabetes, and cross-border child care (118(5), (5.1), (9.1), 118.2(2.2), (2.21), 118.3(1.1), (1.2), 63(4)).
+
+Benefits through an estate (`EstateBenefits`, R634): spouse, dependent child and minor treatment of designated pension and DPSP benefits, death benefits, and the limits on the trust deduction for credited gifts and disproportionate capital interests (104(7.02) to (7.2), (27) to (28)).
+
+Trust interests (`TrustInterests`, R635): the principal residence distribution election, same-day splits and transfers between one's own plans, the vested interest value floor, variations and interests acquired for no consideration (107(2.01), 107.4(2), (4), 108(6), (7)).
+
+Unit trusts (`UnitTrust`, R636): the 95% redemption test, the closed-end investment, income, diversification and listing tests, and pre-1994 real estate trusts (108(2), (2.1)).
+
 ## Still to encode
 
 | Area | Provisions |
 |---|---|
 | Registered plans | DPSP registration conditions (147(2)), PRPP registration, revocation and exempt-income contributions (147.5(2) to (7), (9), (12), (20), (23) to (35)), other transfers between plans (147.3(2), (3), (4.1), (6) to (8), (12) to (14.1)), the transitional rollover rules (60.02(3) to (6), 60.021, 60.022) |
 | Benefits and credits | The GST credit's one-time payments of 2020 and 2022-23 (122.5(3.001) to (3.03), (4.1) to (4.3)) |
-| Trusts | Definitions (108) |
-| Income and deductions | Annuity capital elements (58), retroactive lump-sum averaging (110.2, 120.31), commuter child care (63(4)), the support restriction on personal credits (118(5), (5.1)), fertility and surrogacy medical expenses (118.2(2.2), (2.21)), therapy time for the disability credit (118.3(1.1), (1.2)) |
+| Trusts | The remaining definitions (108(1)), the 1994 late designations (104(21.01) to (21.03)), trusts deemed resident (104(7.01)) |
+
+Section 58 (annuity contracts made before June 25, 1940) is obsolete and is left out.

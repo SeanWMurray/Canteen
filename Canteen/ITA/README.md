@@ -628,6 +628,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S147/DeferredProfitSharing.lean`: Deferred profit sharing plans: limits, deductions, receipts and transfers (147(5.1), (8), (10) to (10.2), (19) to (22))
 - `S147_5/PooledPension.lean`: Pooled registered pension plans: contributions, distributions, death and transfers (147.5(8), (10), (11), (13) to (22))
 - `S122_3/OverseasEmployment.lean`: The overseas employment tax credit (122.3)
+- `S110_2/LumpSumAveraging.lean`: Retroactive lump-sum averaging (110.2, 120.31)
+- `S118/CreditEligibility.lean`: Personal credit eligibility: support payers, fertility and surrogacy, therapy time, cross-border child care
+- `S104/EstateBenefits.lean`: Pension, DPSP and death benefits through an estate, and limits on the trust deduction (104(7.02) to (7.2), (27) to (28))
+- `S107/TrustInterests.lean`: Trust interests: variations, consideration, residence distributions and vested values (107(2.01), 107.4(2), (4), 108(6), (7))
+- `S108/UnitTrust.lean`: When a trust is a unit trust (108(2), (2.1))
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)
