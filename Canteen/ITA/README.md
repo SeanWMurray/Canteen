@@ -658,6 +658,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S6/EmployeeBenefitPlans.lean`: Employee benefit plans, employee trusts and top-up disability payments (6(1)(g), (h), 6(17), (18))
 - `S8/GstAndForfeitures.lean`: Sales tax in benefits, employee GST rebates and forfeited employee securities (6(7), (8), 8(11), (12))
 - `S60/LegalExpenses.lean`: Legal expenses for objections, appeals, pensions and retiring allowances (56(1)(l), (l.1), 60(o), (o.1))
+- `S56/ResearchGrants.lean`: Research grants and repayments of scholarships and grants (56(1)(o), (p), 60(q))
+- `S56/RetirementCompensation.lean`: Retirement compensation arrangements: the employee's side (56(1)(x), (y), (z), 56(10) to (12), 60(t), (u))
+- `S207_5/RcaRefundableTax.lean`: The refundable tax on retirement compensation arrangements (207.5(1), (2), 207.6(1), (7), 207.7(1) to (3))
+- `S207_8/ExcessEpsp.lean`: The tax on excess employees profit sharing plan amounts (207.8, 8(1)(o.2))
+- `S60/PensionRepayments.lean`: Repayments of pension benefits and pre-1988 past service contributions (60(j.02) to (j.04))
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

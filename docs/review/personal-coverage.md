@@ -125,11 +125,21 @@ GST in benefits and rebates, and forfeited securities (`GstAndForfeitures`, R660
 
 Legal expenses (`LegalExpenses`, R661): objection and appeal fees and the awards that follow, and legal fees to obtain a retiring allowance or pension with their eight-year limit (56(1)(l), (l.1), 60(o), (o.1)).
 
+Research grants and repayments (`ResearchGrants`, R662): research grants net of research expenses, and repayments of education awards for a failed condition (56(1)(o), (p), 60(q)).
+
+Retirement compensation arrangements, the employee's side (`RetirementCompensation`, R663): RCA payments and dispositions, deemed receipts from the RCA trust, RCAs within broader plans, foreign retirement arrangements and the deduction for the employee's own contributions (56(1)(x), (y), (z), 56(10) to (12), 60(t), (u)).
+
+The RCA refundable tax (`RcaRefundableTax`, R664): half of contributions and net income less half of distributions, the elective amount, the yearly tax and refund, and transfers between RCAs (207.5(1), (2), 207.6(1), (7), 207.7(1) to (3)).
+
+Excess EPSP amounts (`ExcessEpsp`, R665): the excess over 20% of employment income for specified employees, the tax at top rates, waivers and the offsetting deduction (207.8, 8(1)(o.2)).
+
+Pension repayments (`PensionRepayments`, R666): repayments of pre-1990 and post-1989 pension benefits and grandfathered past service contributions (60(j.02) to (j.04)).
+
 ## Still to encode
 
 | Area | Provisions |
 |---|---|
-| Registered plans | DPSP registration conditions (147(2)), PRPP registration, revocation and exempt-income contributions (147.5(2) to (7), (9), (12), (20), (23) to (35)), other transfers between plans (147.3(2), (3), (4.1), (6) to (8), (12) to (14.1)), the transitional rollover rules (60.02(3) to (6), 60.021, 60.022) |
+| Registered plans | DPSP registration conditions (147(2)), PRPP registration, revocation and exempt-income contributions (147.5(2) to (7), (9), (12), (20), (23) to (35)), other transfers between plans (147.3(2), (3), (4.1), (6) to (8), (12) to (14.1)), the transitional rollover rules (60.02(3) to (6), 60.021, 60.022), the RCA advantage, prohibited investment and strip taxes (207.61 to 207.65) |
 | Benefits and credits | The GST credit's one-time payments of 2020 and 2022-23 (122.5(3.001) to (3.03), (4.1) to (4.3)) |
 
 Section 58 (annuity contracts made before June 25, 1940) is obsolete and is left out, as are the late designations for trusts' 1994 capital gains elections (104(21.01) to (21.03)), whose filing deadlines have long passed.

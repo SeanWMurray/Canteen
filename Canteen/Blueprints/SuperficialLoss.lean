@@ -660,6 +660,11 @@ import Canteen.ITA.S8.TransportAndDues
 import Canteen.ITA.S6.EmployeeBenefitPlans
 import Canteen.ITA.S8.GstAndForfeitures
 import Canteen.ITA.S60.LegalExpenses
+import Canteen.ITA.S56.ResearchGrants
+import Canteen.ITA.S56.RetirementCompensation
+import Canteen.ITA.S207_5.RcaRefundableTax
+import Canteen.ITA.S207_8.ExcessEpsp
+import Canteen.ITA.S60.PensionRepayments
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -10466,6 +10471,64 @@ def blueprint : Blueprint where
             ``LegalExpenses.awardIncluded, ``LegalExpenses.PensionClaim, ``LegalExpenses.pensionDeduction,
             ``LegalExpenses.explain, ``LegalExpenses.le_expenses, ``LegalExpenses.le_obtained,
             ``LegalExpenses.all_rolled, ``LegalExpenses.award_matches, ``LegalExpenses.explain_sound],
+          uses := [] },
+        { id := "R662", kind := .law, title := "Research grants and repayments of scholarships and grants", citation := "ITA 56(1)(o), (p), 60(q)"
+          statement := "A research grant is income only to the extent it exceeds the year's research expenses, which include " ++
+            "travel, meals and lodging away from home but not living costs at home or reimbursed or otherwise " ++
+            "deducted expenses; and a student who repays an education scholarship, bursary or grant to an arm's " ++
+            "length payer for failing its condition deducts the repayment, which the recipient includes. Proven: " ++
+            "never more than the grant is included; a grant spent wholly on the work is not income; and a repayment " ++
+            "to a non-arm's length payer is never deducted."
+          lean := [``ResearchGrants.Grant, ``ResearchGrants.included, ``ResearchGrants.Repayment,
+            ``ResearchGrants.repaymentDeduction, ``ResearchGrants.explain, ``ResearchGrants.included_le,
+            ``ResearchGrants.spent, ``ResearchGrants.related_payer, ``ResearchGrants.explain_sound],
+          uses := [] },
+        { id := "R663", kind := .law, title := "Retirement compensation arrangements: the employee's side", citation := "ITA 56(1)(x), (y), (z), 56(10)-(12), 60(t), (u)"
+          statement := "Amounts paid out of a retirement compensation arrangement, and proceeds of selling an interest in one, " ++
+            "are income, as are below-value dealings with the RCA trust; an RCA inside a broader plan is separate and " ++
+            "paid out first; and the recipient deducts their own non-deductible contributions and cost of the " ++
+            "interest, once. Proven: the deduction never exceeds the inclusion; employer-funded RCA benefits are " ++
+            "fully taxed; own contributions are recovered only once; and a sale by the trust at value is no receipt."
+          lean := [``RetirementCompensation.Basis, ``RetirementCompensation.distributionDeduction,
+            ``RetirementCompensation.dispositionDeduction, ``RetirementCompensation.deemedReceipt,
+            ``RetirementCompensation.fromRca, ``RetirementCompensation.explain, ``RetirementCompensation.t_le,
+            ``RetirementCompensation.employer_funded, ``RetirementCompensation.recovered_once,
+            ``RetirementCompensation.at_value, ``RetirementCompensation.explain_sound],
+          uses := [] },
+        { id := "R664", kind := .law, title := "The refundable tax on retirement compensation arrangements", citation := "ITA 207.5(1), (2), 207.6(1), (7), 207.7(1)-(3)"
+          statement := "An RCA's custodian holds a refundable tax account of half of contributions and of the trust's net income " ++
+            "and gains, less half of distributions (or, by election, the value of its cash, debt and listed " ++
+            "securities); it pays the account's rise each year and gets back its fall if the return is filed within " ++
+            "three years; transfers between RCAs are neither income nor deductible. Proven: tax and refund are never " ++
+            "both positive; paying rises and recovering falls keeps the account at the refundable tax; the refundable " ++
+            "tax never exceeds half of contributions and net income; and a late return forfeits the refund."
+          lean := [``RcaRefundableTax.Totals, ``RcaRefundableTax.refundableTax,
+            ``RcaRefundableTax.electedRefundableTax, ``RcaRefundableTax.tax, ``RcaRefundableTax.refund,
+            ``RcaRefundableTax.explain, ``RcaRefundableTax.not_both, ``RcaRefundableTax.tracks,
+            ``RcaRefundableTax.le_half, ``RcaRefundableTax.late, ``RcaRefundableTax.explain_sound],
+          uses := [] },
+        { id := "R665", kind := .law, title := "The tax on excess employees profit sharing plan amounts", citation := "ITA 207.8, 8(1)(o.2)"
+          statement := "A specified employee (a significant shareholder or non-arm's length employee) allocated EPSP amounts " ++
+            "above 20% of their employment income from the employer pays tax on the excess at the top federal and " ++
+            "provincial rates (or the federal rate grossed up by the 48% surtax outside the provinces), and deducts " ++
+            "the excess from income, except as the Minister waives. Proven: allocations within 20% of employment " ++
+            "income are never excess; a waiver removes both the tax and the deduction; and outside the provinces the " ++
+            "added rate on a 33% federal rate is 16%."
+          lean := [``ExcessEpsp.excess, ``ExcessEpsp.Residence, ``ExcessEpsp.provincialRate, ``ExcessEpsp.tax,
+            ``ExcessEpsp.deduction, ``ExcessEpsp.explain, ``ExcessEpsp.within_20, ``ExcessEpsp.waived_all,
+            ``ExcessEpsp.outside_33, ``ExcessEpsp.explain_sound],
+          uses := [] },
+        { id := "R666", kind := .law, title := "Repayments of pension benefits and pre-1988 past service contributions", citation := "ITA 60(j.02)-(j.04)"
+          statement := "Repayments to an RPP of post-1989 pension benefits previously taxed (for example on re-employment) are " ++
+            "deductible in full with their interest; repayments of pre-1990 benefits share a $3,500 annual limit with " ++
+            "current contributions; and past service payments under agreements made before March 28, 1988 are " ++
+            "deductible against the year's pension income. Proven: grandfathered payments are deducted only against " ++
+            "pension income; pre-1990 repayments share the $3,500 with current contributions; and post-1989 " ++
+            "repayments are deducted in full."
+          lean := [``PensionRepayments.Year, ``PensionRepayments.j02, ``PensionRepayments.j03,
+            ``PensionRepayments.j04, ``PensionRepayments.total, ``PensionRepayments.explain,
+            ``PensionRepayments.j02_le, ``PensionRepayments.j03_shared, ``PensionRepayments.j04_full,
+            ``PensionRepayments.explain_sound],
           uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 701 statements:** 682 proven, 16 encoded, 3 not formalized.
+**Status of the 706 statements:** 687 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -700,17 +700,22 @@ graph TD
   n687["R659 · Employee benefit plans, employee trusts and top-up disability payments"]:::proven
   n688["R660 · Sales tax in benefits, employee GST rebates and forfeited employee securities"]:::proven
   n689["R661 · Legal expenses for objections, appeals, pensions and retiring allowances"]:::proven
-  n690["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n691["R87 · The student loan interest credit"]:::proven
-  n692["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n693["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
-  n694["R35 · An individual's year, to taxable income and tax"]:::proven
-  n695["R48 · The minimum tax"]:::proven
-  n696["R11 · The principal residence exemption"]:::proven
-  n697["R2 · Cost of the substituted property"]:::proven
-  n698["N1 · Inputs decided by other provisions"]:::notFormalized
-  n699["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n700["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n690["R662 · Research grants and repayments of scholarships and grants"]:::proven
+  n691["R663 · Retirement compensation arrangements: the employee's side"]:::proven
+  n692["R664 · The refundable tax on retirement compensation arrangements"]:::proven
+  n693["R665 · The tax on excess employees profit sharing plan amounts"]:::proven
+  n694["R666 · Repayments of pension benefits and pre-1988 past service contributions"]:::proven
+  n695["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n696["R87 · The student loan interest credit"]:::proven
+  n697["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n698["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
+  n699["R35 · An individual's year, to taxable income and tax"]:::proven
+  n700["R48 · The minimum tax"]:::proven
+  n701["R11 · The principal residence exemption"]:::proven
+  n702["R2 · Cost of the substituted property"]:::proven
+  n703["N1 · Inputs decided by other provisions"]:::notFormalized
+  n704["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n705["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1848,60 +1853,60 @@ graph TD
   n238 --> n633
   n637 --> n640
   n129 --> n650
-  n44 --> n690
-  n45 --> n690
-  n57 --> n690
-  n60 --> n690
-  n77 --> n690
-  n78 --> n690
-  n80 --> n690
-  n101 --> n690
-  n102 --> n690
-  n103 --> n690
-  n692 --> n693
-  n44 --> n694
-  n45 --> n694
-  n53 --> n694
-  n55 --> n694
-  n56 --> n694
-  n58 --> n694
-  n73 --> n694
-  n74 --> n694
-  n75 --> n694
-  n76 --> n694
-  n81 --> n694
-  n82 --> n694
-  n83 --> n694
-  n84 --> n694
-  n85 --> n694
-  n87 --> n694
-  n88 --> n694
-  n89 --> n694
-  n90 --> n694
-  n91 --> n694
-  n92 --> n694
-  n93 --> n694
-  n94 --> n694
-  n97 --> n694
-  n100 --> n694
-  n691 --> n694
-  n692 --> n694
-  n694 --> n695
-  n44 --> n696
-  n50 --> n696
-  n11 --> n697
-  n1 --> n698
-  n5 --> n698
-  n6 --> n698
-  n8 --> n698
-  n37 --> n698
+  n44 --> n695
+  n45 --> n695
+  n57 --> n695
+  n60 --> n695
+  n77 --> n695
+  n78 --> n695
+  n80 --> n695
+  n101 --> n695
+  n102 --> n695
+  n103 --> n695
   n697 --> n698
-  n38 --> n698
-  n30 --> n699
-  n32 --> n700
-  n34 --> n700
-  n39 --> n700
-  n42 --> n700
+  n44 --> n699
+  n45 --> n699
+  n53 --> n699
+  n55 --> n699
+  n56 --> n699
+  n58 --> n699
+  n73 --> n699
+  n74 --> n699
+  n75 --> n699
+  n76 --> n699
+  n81 --> n699
+  n82 --> n699
+  n83 --> n699
+  n84 --> n699
+  n85 --> n699
+  n87 --> n699
+  n88 --> n699
+  n89 --> n699
+  n90 --> n699
+  n91 --> n699
+  n92 --> n699
+  n93 --> n699
+  n94 --> n699
+  n97 --> n699
+  n100 --> n699
+  n696 --> n699
+  n697 --> n699
+  n699 --> n700
+  n44 --> n701
+  n50 --> n701
+  n11 --> n702
+  n1 --> n703
+  n5 --> n703
+  n6 --> n703
+  n8 --> n703
+  n37 --> n703
+  n702 --> n703
+  n38 --> n703
+  n30 --> n704
+  n32 --> n705
+  n34 --> n705
+  n39 --> n705
+  n42 --> n705
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2608,17 +2613,22 @@ graph TD
   n687["R659"]:::proven
   n688["R660"]:::proven
   n689["R661"]:::proven
-  n690["R70"]:::proven
-  n691["R87"]:::proven
-  n692["R94"]:::proven
-  n693["R609"]:::proven
-  n694["R35"]:::proven
-  n695["R48"]:::proven
-  n696["R11"]:::proven
-  n697["R2"]:::proven
-  n698["N1"]:::notFormalized
-  n699["N2"]:::notFormalized
-  n700["N4"]:::notFormalized
+  n690["R662"]:::proven
+  n691["R663"]:::proven
+  n692["R664"]:::proven
+  n693["R665"]:::proven
+  n694["R666"]:::proven
+  n695["R70"]:::proven
+  n696["R87"]:::proven
+  n697["R94"]:::proven
+  n698["R609"]:::proven
+  n699["R35"]:::proven
+  n700["R48"]:::proven
+  n701["R11"]:::proven
+  n702["R2"]:::proven
+  n703["N1"]:::notFormalized
+  n704["N2"]:::notFormalized
+  n705["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3844,69 +3854,69 @@ graph TD
   n238 --> n633
   n637 --> n640
   n129 --> n650
-  n44 --> n690
-  n57 --> n690
-  n45 --> n690
-  n101 --> n690
-  n102 --> n690
-  n103 --> n690
-  n78 --> n690
-  n77 --> n690
-  n80 --> n690
-  n60 -.-> n690
-  n692 --> n693
-  n93 --> n694
-  n55 --> n694
-  n94 --> n694
-  n81 --> n694
-  n91 --> n694
-  n84 --> n694
-  n58 --> n694
-  n87 --> n694
-  n97 --> n694
-  n692 --> n694
-  n44 --> n694
-  n73 --> n694
-  n56 --> n694
-  n100 --> n694
-  n92 --> n694
-  n85 --> n694
-  n53 --> n694
-  n45 --> n694
-  n89 --> n694
-  n90 --> n694
-  n691 --> n694
-  n82 --> n694
-  n74 --> n694
-  n83 --> n694
-  n76 --> n694
-  n75 --> n694
-  n88 -.-> n694
-  n55 --> n695
-  n694 --> n695
-  n81 --> n695
-  n91 --> n695
-  n84 --> n695
-  n58 --> n695
-  n87 --> n695
-  n73 --> n695
+  n44 --> n695
+  n57 --> n695
   n45 --> n695
-  n100 --> n695
-  n44 -.-> n696
-  n50 -.-> n696
-  n11 -.-> n697
-  n1 -.-> n698
-  n5 -.-> n698
-  n6 -.-> n698
-  n8 -.-> n698
-  n37 -.-> n698
-  n697 -.-> n698
-  n38 -.-> n698
-  n30 -.-> n699
-  n32 -.-> n700
-  n34 -.-> n700
-  n39 -.-> n700
-  n42 -.-> n700
+  n101 --> n695
+  n102 --> n695
+  n103 --> n695
+  n78 --> n695
+  n77 --> n695
+  n80 --> n695
+  n60 -.-> n695
+  n697 --> n698
+  n93 --> n699
+  n55 --> n699
+  n94 --> n699
+  n81 --> n699
+  n91 --> n699
+  n84 --> n699
+  n58 --> n699
+  n87 --> n699
+  n97 --> n699
+  n697 --> n699
+  n44 --> n699
+  n73 --> n699
+  n56 --> n699
+  n100 --> n699
+  n92 --> n699
+  n85 --> n699
+  n53 --> n699
+  n45 --> n699
+  n89 --> n699
+  n90 --> n699
+  n696 --> n699
+  n82 --> n699
+  n74 --> n699
+  n83 --> n699
+  n76 --> n699
+  n75 --> n699
+  n88 -.-> n699
+  n55 --> n700
+  n699 --> n700
+  n81 --> n700
+  n91 --> n700
+  n84 --> n700
+  n58 --> n700
+  n87 --> n700
+  n73 --> n700
+  n45 --> n700
+  n100 --> n700
+  n44 -.-> n701
+  n50 -.-> n701
+  n11 -.-> n702
+  n1 -.-> n703
+  n5 -.-> n703
+  n6 -.-> n703
+  n8 -.-> n703
+  n37 -.-> n703
+  n702 -.-> n703
+  n38 -.-> n703
+  n30 -.-> n704
+  n32 -.-> n705
+  n34 -.-> n705
+  n39 -.-> n705
+  n42 -.-> n705
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -9445,6 +9455,46 @@ A benefit's value includes the GST or HST on it; an employee's GST rebate is inc
 Fees for objecting to or appealing a tax, EI, foreign tax or CPP assessment or decision are deductible, and costs later awarded are income; legal fees to obtain a retiring allowance or employment pension are deductible, over eight years, up to the amounts obtained and taxed (less what was rolled into an RRSP or RPP), and awards of such fees are income. Proven: the pension and retiring allowance deduction never exceeds the expenses nor what was obtained and taxed; nothing is deductible if everything was rolled over; and awards are income only where the expenses were deductible.
 
 **Lean:** [`Canteen.ITA.LegalExpenses.Dispute`](../../Canteen/ITA/S60/LegalExpenses.lean#L28), [`Canteen.ITA.LegalExpenses.objectionDeductible`](../../Canteen/ITA/S60/LegalExpenses.lean#L41), [`Canteen.ITA.LegalExpenses.awardIncluded`](../../Canteen/ITA/S60/LegalExpenses.lean#L46), [`Canteen.ITA.LegalExpenses.PensionClaim`](../../Canteen/ITA/S60/LegalExpenses.lean#L49), [`Canteen.ITA.LegalExpenses.pensionDeduction`](../../Canteen/ITA/S60/LegalExpenses.lean#L62), [`Canteen.ITA.LegalExpenses.explain`](../../Canteen/ITA/S60/LegalExpenses.lean#L66), [`Canteen.ITA.LegalExpenses.le_expenses`](../../Canteen/ITA/S60/LegalExpenses.lean#L76), [`Canteen.ITA.LegalExpenses.le_obtained`](../../Canteen/ITA/S60/LegalExpenses.lean#L80), [`Canteen.ITA.LegalExpenses.all_rolled`](../../Canteen/ITA/S60/LegalExpenses.lean#L84), [`Canteen.ITA.LegalExpenses.award_matches`](../../Canteen/ITA/S60/LegalExpenses.lean#L89), [`Canteen.ITA.LegalExpenses.explain_sound`](../../Canteen/ITA/S60/LegalExpenses.lean#L93)
+
+### R662. Research grants and repayments of scholarships and grants
+
+**Status:** proven · **Citation:** ITA 56(1)(o), (p), 60(q)
+
+A research grant is income only to the extent it exceeds the year's research expenses, which include travel, meals and lodging away from home but not living costs at home or reimbursed or otherwise deducted expenses; and a student who repays an education scholarship, bursary or grant to an arm's length payer for failing its condition deducts the repayment, which the recipient includes. Proven: never more than the grant is included; a grant spent wholly on the work is not income; and a repayment to a non-arm's length payer is never deducted.
+
+**Lean:** [`Canteen.ITA.ResearchGrants.Grant`](../../Canteen/ITA/S56/ResearchGrants.lean#L25), [`Canteen.ITA.ResearchGrants.included`](../../Canteen/ITA/S56/ResearchGrants.lean#L35), [`Canteen.ITA.ResearchGrants.Repayment`](../../Canteen/ITA/S56/ResearchGrants.lean#L38), [`Canteen.ITA.ResearchGrants.repaymentDeduction`](../../Canteen/ITA/S56/ResearchGrants.lean#L51), [`Canteen.ITA.ResearchGrants.explain`](../../Canteen/ITA/S56/ResearchGrants.lean#L55), [`Canteen.ITA.ResearchGrants.included_le`](../../Canteen/ITA/S56/ResearchGrants.lean#L64), [`Canteen.ITA.ResearchGrants.spent`](../../Canteen/ITA/S56/ResearchGrants.lean#L67), [`Canteen.ITA.ResearchGrants.related_payer`](../../Canteen/ITA/S56/ResearchGrants.lean#L72), [`Canteen.ITA.ResearchGrants.explain_sound`](../../Canteen/ITA/S56/ResearchGrants.lean#L76)
+
+### R663. Retirement compensation arrangements: the employee's side
+
+**Status:** proven · **Citation:** ITA 56(1)(x), (y), (z), 56(10)-(12), 60(t), (u)
+
+Amounts paid out of a retirement compensation arrangement, and proceeds of selling an interest in one, are income, as are below-value dealings with the RCA trust; an RCA inside a broader plan is separate and paid out first; and the recipient deducts their own non-deductible contributions and cost of the interest, once. Proven: the deduction never exceeds the inclusion; employer-funded RCA benefits are fully taxed; own contributions are recovered only once; and a sale by the trust at value is no receipt.
+
+**Lean:** [`Canteen.ITA.RetirementCompensation.Basis`](../../Canteen/ITA/S56/RetirementCompensation.lean#L29), [`Canteen.ITA.RetirementCompensation.distributionDeduction`](../../Canteen/ITA/S56/RetirementCompensation.lean#L44), [`Canteen.ITA.RetirementCompensation.dispositionDeduction`](../../Canteen/ITA/S56/RetirementCompensation.lean#L49), [`Canteen.ITA.RetirementCompensation.deemedReceipt`](../../Canteen/ITA/S56/RetirementCompensation.lean#L53), [`Canteen.ITA.RetirementCompensation.fromRca`](../../Canteen/ITA/S56/RetirementCompensation.lean#L56), [`Canteen.ITA.RetirementCompensation.explain`](../../Canteen/ITA/S56/RetirementCompensation.lean#L60), [`Canteen.ITA.RetirementCompensation.t_le`](../../Canteen/ITA/S56/RetirementCompensation.lean#L70), [`Canteen.ITA.RetirementCompensation.employer_funded`](../../Canteen/ITA/S56/RetirementCompensation.lean#L73), [`Canteen.ITA.RetirementCompensation.recovered_once`](../../Canteen/ITA/S56/RetirementCompensation.lean#L78), [`Canteen.ITA.RetirementCompensation.at_value`](../../Canteen/ITA/S56/RetirementCompensation.lean#L84), [`Canteen.ITA.RetirementCompensation.explain_sound`](../../Canteen/ITA/S56/RetirementCompensation.lean#L87)
+
+### R664. The refundable tax on retirement compensation arrangements
+
+**Status:** proven · **Citation:** ITA 207.5(1), (2), 207.6(1), (7), 207.7(1)-(3)
+
+An RCA's custodian holds a refundable tax account of half of contributions and of the trust's net income and gains, less half of distributions (or, by election, the value of its cash, debt and listed securities); it pays the account's rise each year and gets back its fall if the return is filed within three years; transfers between RCAs are neither income nor deductible. Proven: tax and refund are never both positive; paying rises and recovering falls keeps the account at the refundable tax; the refundable tax never exceeds half of contributions and net income; and a late return forfeits the refund.
+
+**Lean:** [`Canteen.ITA.RcaRefundableTax.Totals`](../../Canteen/ITA/S207_5/RcaRefundableTax.lean#L29), [`Canteen.ITA.RcaRefundableTax.refundableTax`](../../Canteen/ITA/S207_5/RcaRefundableTax.lean#L40), [`Canteen.ITA.RcaRefundableTax.electedRefundableTax`](../../Canteen/ITA/S207_5/RcaRefundableTax.lean#L44), [`Canteen.ITA.RcaRefundableTax.tax`](../../Canteen/ITA/S207_5/RcaRefundableTax.lean#L48), [`Canteen.ITA.RcaRefundableTax.refund`](../../Canteen/ITA/S207_5/RcaRefundableTax.lean#L51), [`Canteen.ITA.RcaRefundableTax.explain`](../../Canteen/ITA/S207_5/RcaRefundableTax.lean#L54), [`Canteen.ITA.RcaRefundableTax.not_both`](../../Canteen/ITA/S207_5/RcaRefundableTax.lean#L65), [`Canteen.ITA.RcaRefundableTax.tracks`](../../Canteen/ITA/S207_5/RcaRefundableTax.lean#L70), [`Canteen.ITA.RcaRefundableTax.le_half`](../../Canteen/ITA/S207_5/RcaRefundableTax.lean#L76), [`Canteen.ITA.RcaRefundableTax.late`](../../Canteen/ITA/S207_5/RcaRefundableTax.lean#L79), [`Canteen.ITA.RcaRefundableTax.explain_sound`](../../Canteen/ITA/S207_5/RcaRefundableTax.lean#L82)
+
+### R665. The tax on excess employees profit sharing plan amounts
+
+**Status:** proven · **Citation:** ITA 207.8, 8(1)(o.2)
+
+A specified employee (a significant shareholder or non-arm's length employee) allocated EPSP amounts above 20% of their employment income from the employer pays tax on the excess at the top federal and provincial rates (or the federal rate grossed up by the 48% surtax outside the provinces), and deducts the excess from income, except as the Minister waives. Proven: allocations within 20% of employment income are never excess; a waiver removes both the tax and the deduction; and outside the provinces the added rate on a 33% federal rate is 16%.
+
+**Lean:** [`Canteen.ITA.ExcessEpsp.excess`](../../Canteen/ITA/S207_8/ExcessEpsp.lean#L26), [`Canteen.ITA.ExcessEpsp.Residence`](../../Canteen/ITA/S207_8/ExcessEpsp.lean#L29), [`Canteen.ITA.ExcessEpsp.provincialRate`](../../Canteen/ITA/S207_8/ExcessEpsp.lean#L37), [`Canteen.ITA.ExcessEpsp.tax`](../../Canteen/ITA/S207_8/ExcessEpsp.lean#L43), [`Canteen.ITA.ExcessEpsp.deduction`](../../Canteen/ITA/S207_8/ExcessEpsp.lean#L47), [`Canteen.ITA.ExcessEpsp.explain`](../../Canteen/ITA/S207_8/ExcessEpsp.lean#L50), [`Canteen.ITA.ExcessEpsp.within_20`](../../Canteen/ITA/S207_8/ExcessEpsp.lean#L60), [`Canteen.ITA.ExcessEpsp.waived_all`](../../Canteen/ITA/S207_8/ExcessEpsp.lean#L63), [`Canteen.ITA.ExcessEpsp.outside_33`](../../Canteen/ITA/S207_8/ExcessEpsp.lean#L67), [`Canteen.ITA.ExcessEpsp.explain_sound`](../../Canteen/ITA/S207_8/ExcessEpsp.lean#L70)
+
+### R666. Repayments of pension benefits and pre-1988 past service contributions
+
+**Status:** proven · **Citation:** ITA 60(j.02)-(j.04)
+
+Repayments to an RPP of post-1989 pension benefits previously taxed (for example on re-employment) are deductible in full with their interest; repayments of pre-1990 benefits share a $3,500 annual limit with current contributions; and past service payments under agreements made before March 28, 1988 are deductible against the year's pension income. Proven: grandfathered payments are deducted only against pension income; pre-1990 repayments share the $3,500 with current contributions; and post-1989 repayments are deducted in full.
+
+**Lean:** [`Canteen.ITA.PensionRepayments.Year`](../../Canteen/ITA/S60/PensionRepayments.lean#L26), [`Canteen.ITA.PensionRepayments.j02`](../../Canteen/ITA/S60/PensionRepayments.lean#L43), [`Canteen.ITA.PensionRepayments.j03`](../../Canteen/ITA/S60/PensionRepayments.lean#L46), [`Canteen.ITA.PensionRepayments.j04`](../../Canteen/ITA/S60/PensionRepayments.lean#L49), [`Canteen.ITA.PensionRepayments.total`](../../Canteen/ITA/S60/PensionRepayments.lean#L52), [`Canteen.ITA.PensionRepayments.explain`](../../Canteen/ITA/S60/PensionRepayments.lean#L54), [`Canteen.ITA.PensionRepayments.j02_le`](../../Canteen/ITA/S60/PensionRepayments.lean#L63), [`Canteen.ITA.PensionRepayments.j03_shared`](../../Canteen/ITA/S60/PensionRepayments.lean#L66), [`Canteen.ITA.PensionRepayments.j04_full`](../../Canteen/ITA/S60/PensionRepayments.lean#L71), [`Canteen.ITA.PensionRepayments.explain_sound`](../../Canteen/ITA/S60/PensionRepayments.lean#L75)
 
 ### R70. A corporation's year, to taxable income and tax
 

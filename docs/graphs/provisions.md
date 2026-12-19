@@ -675,8 +675,13 @@ flowchart BT
   v666["EmployeeBenefitPlans"]:::prov
   v667["GstAndForfeitures"]:::prov
   v668["LegalExpenses"]:::prov
-  v669["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v670["50(2) bad personal-use debts"]:::prov
+  v669["ResearchGrants"]:::prov
+  v670["RetirementCompensation"]:::prov
+  v671["RcaRefundableTax"]:::prov
+  v672["ExcessEpsp"]:::prov
+  v673["PensionRepayments"]:::prov
+  v674["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v675["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -928,13 +933,13 @@ flowchart BT
   v64 --> v616
   v615 --> v619
   v107 --> v629
-  v19 --> v669
-  v20 --> v669
-  v32 --> v669
-  v80 --> v669
-  v71 --> v669
-  v81 --> v669
-  v73 --> v669
-  v35 --> v669
+  v19 --> v674
+  v20 --> v674
+  v32 --> v674
+  v80 --> v674
+  v71 --> v674
+  v81 --> v674
+  v73 --> v674
+  v35 --> v674
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
