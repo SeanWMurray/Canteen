@@ -702,6 +702,11 @@ Canteen/
     S104/EstateBenefits.lean      ITA 104(27) to (28), (7.02) to (7.2): estate benefit flow-throughs
     S107/TrustInterests.lean      ITA 107(2.01), 107.4, 108(6), (7): trust interests
     S108/UnitTrust.lean           ITA 108(2): unit trusts
+    S118/TopUpCredit.lean         ITA 118(11): the top-up tax credit
+    S56/Scholarships.lean         ITA 56(1)(n), (3), (3.1): scholarships and bursaries
+    S6/HousingLoss.lean           ITA 6(19)-(23): housing loss reimbursements
+    S6/WageLoss.lean              ITA 6(1)(e.1), (f): wage loss replacement plans
+    S6/BenefitsInKind.lean        ITA 6(1)(a), (c), (j), 6(4), (9), (15): employment benefits
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

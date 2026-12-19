@@ -664,6 +664,11 @@ import Canteen.ITA.S118.CreditEligibility
 import Canteen.ITA.S104.EstateBenefits
 import Canteen.ITA.S107.TrustInterests
 import Canteen.ITA.S108.UnitTrust
+import Canteen.ITA.S118.TopUpCredit
+import Canteen.ITA.S56.Scholarships
+import Canteen.ITA.S6.HousingLoss
+import Canteen.ITA.S6.WageLoss
+import Canteen.ITA.S6.BenefitsInKind
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1375,3 +1380,8 @@ import Canteen.Tests.CreditEligibility
 import Canteen.Tests.EstateBenefits
 import Canteen.Tests.TrustInterests
 import Canteen.Tests.UnitTrust
+import Canteen.Tests.TopUpCredit
+import Canteen.Tests.Scholarships
+import Canteen.Tests.HousingLoss
+import Canteen.Tests.WageLoss
+import Canteen.Tests.BenefitsInKind

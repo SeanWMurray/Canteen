@@ -1,0 +1,7 @@
+Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.), subsection 118(11)
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+118(11) For the purpose of computing the tax payable under this Part by an individual for a taxation year that is after 2024 and before 2031, there may be deducted the amount determined by the formula(A − B × C) × DwhereAis the amount determined by the formulaE + FwhereEis the total of all amounts each of which is an amount deducted by the individual in computing the individual’s tax payable for the year under this Part under any of subsections (1), (2), (3) and (10) or any of sections 118.01, 118.041, 118.05, 118.06, 118.07, 118.2, 118.3, 118.5, 118.61, 118.62, 118.7, 118.8 and 118.9, andFis the lesser of(a)the amount deducted by the individual in computing the individual’s tax payable for the year under this Part under section 118.1, and(b)$200 multiplied by the appropriate percentage for the year;Bis the appropriate percentage for the year;Cis the first dollar amount for the year referred to in paragraph 117(2)(b); andDis,(a)if the taxation year is 2025, 3.45%, and(b)in any other case, 7.14%.

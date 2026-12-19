@@ -633,6 +633,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S104/EstateBenefits.lean`: Pension, DPSP and death benefits through an estate, and limits on the trust deduction (104(7.02) to (7.2), (27) to (28))
 - `S107/TrustInterests.lean`: Trust interests: variations, consideration, residence distributions and vested values (107(2.01), 107.4(2), (4), 108(6), (7))
 - `S108/UnitTrust.lean`: When a trust is a unit trust (108(2), (2.1))
+- `S118/TopUpCredit.lean`: The top-up tax credit (118(11))
+- `S56/Scholarships.lean`: Scholarships, fellowships, bursaries and prizes (56(1)(n), (3), (3.1))
+- `S6/HousingLoss.lean`: Employer reimbursement of a housing loss (6(19) to (23))
+- `S6/WageLoss.lean`: Wage loss replacement plans (6(1)(e.1), (f))
+- `S6/BenefitsInKind.lean`: Employment benefits, fees and reimbursements (6(1)(a), (c), (j), 6(4), (9), (15), (15.1))
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

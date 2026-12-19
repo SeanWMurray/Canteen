@@ -635,6 +635,11 @@ import Canteen.ITA.S118.CreditEligibility
 import Canteen.ITA.S104.EstateBenefits
 import Canteen.ITA.S107.TrustInterests
 import Canteen.ITA.S108.UnitTrust
+import Canteen.ITA.S118.TopUpCredit
+import Canteen.ITA.S56.Scholarships
+import Canteen.ITA.S6.HousingLoss
+import Canteen.ITA.S6.WageLoss
+import Canteen.ITA.S6.BenefitsInKind
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -10105,6 +10110,65 @@ def blueprint : Blueprint where
           lean := [``UnitTrust.Facts, ``UnitTrust.redeemable, ``UnitTrust.investmentTests,
             ``UnitTrust.closedEnd, ``UnitTrust.unitTrust, ``UnitTrust.explain, ``UnitTrust.testamentary,
             ``UnitTrust.open_end, ``UnitTrust.non_resident, ``UnitTrust.explain_sound],
+          uses := [] },
+        { id := "R637", kind := .law, title := "The top-up tax credit", citation := "ITA 118(11)"
+          statement := "For 2025 to 2030 an individual deducts (A − B × C) × D: A the personal, medical, disability, tuition and " ++
+            "other listed credits plus the donation credit on up to $200, less the appropriate percentage of the " ++
+            "first bracket threshold, times 3.45% for 2025 and 7.14% after, restoring the 15% value of credits beyond " ++
+            "what first-bracket tax could absorb after the rate cut. Proven: outside 2025 to 2030 there is nothing; " ++
+            "credits within first-bracket tax get no top-up; and at most $200 of donations counts."
+          lean := [``TopUpCredit.appropriate, ``TopUpCredit.factor, ``TopUpCredit.Facts,
+            ``TopUpCredit.donationPart, ``TopUpCredit.creditTotal, ``TopUpCredit.bracketTax,
+            ``TopUpCredit.topUp, ``TopUpCredit.explain, ``TopUpCredit.outside, ``TopUpCredit.within_bracket,
+            ``TopUpCredit.donation_cap, ``TopUpCredit.explain_sound],
+          uses := [] },
+        { id := "R638", kind := .law, title := "Scholarships, fellowships, bursaries and prizes", citation := "ITA 56(1)(n), (3), (3.1)"
+          statement := "Scholarships, bursaries and achievement prizes are income beyond the scholarship exemption: awards " ++
+            "reasonably intended to support enrolment as a full-time qualifying student or in school are wholly " ++
+            "exempt, those of a part-time student up to the program's tuition and materials; awards to produce an " ++
+            "artistic work are exempt to the expenses of fulfilling them; and $500 more of the rest is exempt. " ++
+            "Proven: no award's exempt part exceeds it; $500 or less in all is never taxed; and a full-time student's " ++
+            "supporting scholarships are entirely exempt."
+          lean := [``Scholarships.Kind, ``Scholarships.Award, ``Scholarships.specificExemption,
+            ``Scholarships.total, ``Scholarships.exemption, ``Scholarships.inclusion, ``Scholarships.explain,
+            ``Scholarships.specific_le, ``Scholarships.small, ``Scholarships.full_time,
+            ``Scholarships.explain_sound],
+          uses := [] },
+        { id := "R639", kind := .law, title := "Employer reimbursement of a housing loss", citation := "ITA 6(19)-(23)"
+          statement := "An employer's payment for an employee's loss on selling a home is a taxable benefit, except that on an " ++
+            "eligible relocation only half of the total paid over $15,000 is taxed, less what earlier years included; " ++
+            "the loss is the greater of cost and the highest value in the last six months over the value or sale " ++
+            "price. Proven: the benefit never exceeds what was paid in the year; on an eligible relocation the first " ++
+            "$15,000 is never taxed; an eligible loss is never taxed more than an ineligible one; and the loss never " ++
+            "exceeds the greater of cost and recent value."
+          lean := [``HousingLoss.Residence, ``HousingLoss.housingLoss, ``HousingLoss.Reimbursement,
+            ``HousingLoss.benefit, ``HousingLoss.explain, ``HousingLoss.benefit_le, ``HousingLoss.first_15000,
+            ``HousingLoss.eligible_le, ``HousingLoss.loss_le, ``HousingLoss.explain_sound],
+          uses := [] },
+        { id := "R640", kind := .law, title := "Wage loss replacement plans", citation := "ITA 6(1)(e.1), (f)"
+          statement := "Periodic disability and income replacement benefits under a plan the employer contributed to are " ++
+            "employment income, less the employee's own contributions since the last year benefits were taxed; the " ++
+            "employer's group sickness or accident premiums are a benefit except the part funding such taxable " ++
+            "benefits. Proven: the inclusion never exceeds what was received; an employee-paid plan is never taxed; " ++
+            "benefits up to the employee's contributions come back tax-free; and premiums funding taxable benefits " ++
+            "are not taxed again."
+          lean := [``WageLoss.Plan, ``WageLoss.wageLossInclusion, ``WageLoss.GroupPlanContribution,
+            ``WageLoss.contributionInclusion, ``WageLoss.explain, ``WageLoss.inclusion_le,
+            ``WageLoss.employee_paid, ``WageLoss.contributions_first, ``WageLoss.no_double,
+            ``WageLoss.explain_sound],
+          uses := [] },
+        { id := "R641", kind := .law, title := "Employment benefits, fees and reimbursements", citation := "ITA 6(1)(a), (c), (j), 6(4), (9), (15), (15.1)"
+          statement := "Benefits of any kind received because of employment are income, except employer contributions to listed " ++
+            "registered and group plans, RCA and employee benefit plan benefits, automobile use (taxed separately), " ++
+            "health and career counselling, salary deferral benefits not caught by 6(11), and arm's length education " ++
+            "benefits for family members that do not replace pay; director's fees, reimbursements of deductible " ++
+            "expenses not otherwise counted, group term life premiums, 80.4 loan benefits and forgiven debts are " ++
+            "included. Proven: no benefit is included at more than its value; the plan, deferred plan, automobile and " ++
+            "career counselling benefits are never taxed under (a); and an education benefit in lieu of pay is fully " ++
+            "taxed."
+          lean := [``BenefitsInKind.Kind, ``BenefitsInKind.Benefit, ``BenefitsInKind.included,
+            ``BenefitsInKind.total, ``BenefitsInKind.explain, ``BenefitsInKind.included_le,
+            ``BenefitsInKind.excluded, ``BenefitsInKind.education_pay, ``BenefitsInKind.explain_sound],
           uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

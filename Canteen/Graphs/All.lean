@@ -622,6 +622,11 @@ import Canteen.ITA.S118.CreditEligibility
 import Canteen.ITA.S104.EstateBenefits
 import Canteen.ITA.S107.TrustInterests
 import Canteen.ITA.S108.UnitTrust
+import Canteen.ITA.S118.TopUpCredit
+import Canteen.ITA.S56.Scholarships
+import Canteen.ITA.S6.HousingLoss
+import Canteen.ITA.S6.WageLoss
+import Canteen.ITA.S6.BenefitsInKind
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1360,6 +1365,11 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S104.EstateBenefits, "Estate benefit flow-throughs"),
    (`Canteen.ITA.S107.TrustInterests, "Trust interests"),
    (`Canteen.ITA.S108.UnitTrust, "Unit trusts"),
+   (`Canteen.ITA.S118.TopUpCredit, "Top-up tax credit"),
+   (`Canteen.ITA.S56.Scholarships, "Scholarships"),
+   (`Canteen.ITA.S6.HousingLoss, "HousingLoss"),
+   (`Canteen.ITA.S6.WageLoss, "WageLoss"),
+   (`Canteen.ITA.S6.BenefitsInKind, "BenefitsInKind"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

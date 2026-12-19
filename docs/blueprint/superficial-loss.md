@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 676 statements:** 657 proven, 16 encoded, 3 not formalized.
+**Status of the 681 statements:** 662 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -675,17 +675,22 @@ graph TD
   n662["R634 · Pension, DPSP and death benefits through an estate, and limits on the trust deduction"]:::proven
   n663["R635 · Trust interests: variations, consideration, residence distributions and vested values"]:::proven
   n664["R636 · When a trust is a unit trust"]:::proven
-  n665["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n666["R87 · The student loan interest credit"]:::proven
-  n667["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n668["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
-  n669["R35 · An individual's year, to taxable income and tax"]:::proven
-  n670["R48 · The minimum tax"]:::proven
-  n671["R11 · The principal residence exemption"]:::proven
-  n672["R2 · Cost of the substituted property"]:::proven
-  n673["N1 · Inputs decided by other provisions"]:::notFormalized
-  n674["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n675["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n665["R637 · The top-up tax credit"]:::proven
+  n666["R638 · Scholarships, fellowships, bursaries and prizes"]:::proven
+  n667["R639 · Employer reimbursement of a housing loss"]:::proven
+  n668["R640 · Wage loss replacement plans"]:::proven
+  n669["R641 · Employment benefits, fees and reimbursements"]:::proven
+  n670["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n671["R87 · The student loan interest credit"]:::proven
+  n672["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n673["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
+  n674["R35 · An individual's year, to taxable income and tax"]:::proven
+  n675["R48 · The minimum tax"]:::proven
+  n676["R11 · The principal residence exemption"]:::proven
+  n677["R2 · Cost of the substituted property"]:::proven
+  n678["N1 · Inputs decided by other provisions"]:::notFormalized
+  n679["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n680["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1823,60 +1828,60 @@ graph TD
   n238 --> n633
   n637 --> n640
   n129 --> n650
-  n44 --> n665
-  n45 --> n665
-  n57 --> n665
-  n60 --> n665
-  n77 --> n665
-  n78 --> n665
-  n80 --> n665
-  n101 --> n665
-  n102 --> n665
-  n103 --> n665
-  n667 --> n668
-  n44 --> n669
-  n45 --> n669
-  n53 --> n669
-  n55 --> n669
-  n56 --> n669
-  n58 --> n669
-  n73 --> n669
-  n74 --> n669
-  n75 --> n669
-  n76 --> n669
-  n81 --> n669
-  n82 --> n669
-  n83 --> n669
-  n84 --> n669
-  n85 --> n669
-  n87 --> n669
-  n88 --> n669
-  n89 --> n669
-  n90 --> n669
-  n91 --> n669
-  n92 --> n669
-  n93 --> n669
-  n94 --> n669
-  n97 --> n669
-  n100 --> n669
-  n666 --> n669
-  n667 --> n669
-  n669 --> n670
-  n44 --> n671
-  n50 --> n671
-  n11 --> n672
-  n1 --> n673
-  n5 --> n673
-  n6 --> n673
-  n8 --> n673
-  n37 --> n673
+  n44 --> n670
+  n45 --> n670
+  n57 --> n670
+  n60 --> n670
+  n77 --> n670
+  n78 --> n670
+  n80 --> n670
+  n101 --> n670
+  n102 --> n670
+  n103 --> n670
   n672 --> n673
-  n38 --> n673
-  n30 --> n674
-  n32 --> n675
-  n34 --> n675
-  n39 --> n675
-  n42 --> n675
+  n44 --> n674
+  n45 --> n674
+  n53 --> n674
+  n55 --> n674
+  n56 --> n674
+  n58 --> n674
+  n73 --> n674
+  n74 --> n674
+  n75 --> n674
+  n76 --> n674
+  n81 --> n674
+  n82 --> n674
+  n83 --> n674
+  n84 --> n674
+  n85 --> n674
+  n87 --> n674
+  n88 --> n674
+  n89 --> n674
+  n90 --> n674
+  n91 --> n674
+  n92 --> n674
+  n93 --> n674
+  n94 --> n674
+  n97 --> n674
+  n100 --> n674
+  n671 --> n674
+  n672 --> n674
+  n674 --> n675
+  n44 --> n676
+  n50 --> n676
+  n11 --> n677
+  n1 --> n678
+  n5 --> n678
+  n6 --> n678
+  n8 --> n678
+  n37 --> n678
+  n677 --> n678
+  n38 --> n678
+  n30 --> n679
+  n32 --> n680
+  n34 --> n680
+  n39 --> n680
+  n42 --> n680
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2558,17 +2563,22 @@ graph TD
   n662["R634"]:::proven
   n663["R635"]:::proven
   n664["R636"]:::proven
-  n665["R70"]:::proven
-  n666["R87"]:::proven
-  n667["R94"]:::proven
-  n668["R609"]:::proven
-  n669["R35"]:::proven
-  n670["R48"]:::proven
-  n671["R11"]:::proven
-  n672["R2"]:::proven
-  n673["N1"]:::notFormalized
-  n674["N2"]:::notFormalized
-  n675["N4"]:::notFormalized
+  n665["R637"]:::proven
+  n666["R638"]:::proven
+  n667["R639"]:::proven
+  n668["R640"]:::proven
+  n669["R641"]:::proven
+  n670["R70"]:::proven
+  n671["R87"]:::proven
+  n672["R94"]:::proven
+  n673["R609"]:::proven
+  n674["R35"]:::proven
+  n675["R48"]:::proven
+  n676["R11"]:::proven
+  n677["R2"]:::proven
+  n678["N1"]:::notFormalized
+  n679["N2"]:::notFormalized
+  n680["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3794,69 +3804,69 @@ graph TD
   n238 --> n633
   n637 --> n640
   n129 --> n650
-  n44 --> n665
-  n57 --> n665
-  n45 --> n665
-  n101 --> n665
-  n102 --> n665
-  n103 --> n665
-  n78 --> n665
-  n77 --> n665
-  n80 --> n665
-  n60 -.-> n665
-  n667 --> n668
-  n93 --> n669
-  n55 --> n669
-  n94 --> n669
-  n81 --> n669
-  n91 --> n669
-  n84 --> n669
-  n58 --> n669
-  n87 --> n669
-  n97 --> n669
-  n667 --> n669
-  n44 --> n669
-  n73 --> n669
-  n56 --> n669
-  n100 --> n669
-  n92 --> n669
-  n85 --> n669
-  n53 --> n669
-  n45 --> n669
-  n89 --> n669
-  n90 --> n669
-  n666 --> n669
-  n82 --> n669
-  n74 --> n669
-  n83 --> n669
-  n76 --> n669
-  n75 --> n669
-  n88 -.-> n669
-  n55 --> n670
-  n669 --> n670
-  n81 --> n670
-  n91 --> n670
-  n84 --> n670
-  n58 --> n670
-  n87 --> n670
-  n73 --> n670
+  n44 --> n670
+  n57 --> n670
   n45 --> n670
-  n100 --> n670
-  n44 -.-> n671
-  n50 -.-> n671
-  n11 -.-> n672
-  n1 -.-> n673
-  n5 -.-> n673
-  n6 -.-> n673
-  n8 -.-> n673
-  n37 -.-> n673
-  n672 -.-> n673
-  n38 -.-> n673
-  n30 -.-> n674
-  n32 -.-> n675
-  n34 -.-> n675
-  n39 -.-> n675
-  n42 -.-> n675
+  n101 --> n670
+  n102 --> n670
+  n103 --> n670
+  n78 --> n670
+  n77 --> n670
+  n80 --> n670
+  n60 -.-> n670
+  n672 --> n673
+  n93 --> n674
+  n55 --> n674
+  n94 --> n674
+  n81 --> n674
+  n91 --> n674
+  n84 --> n674
+  n58 --> n674
+  n87 --> n674
+  n97 --> n674
+  n672 --> n674
+  n44 --> n674
+  n73 --> n674
+  n56 --> n674
+  n100 --> n674
+  n92 --> n674
+  n85 --> n674
+  n53 --> n674
+  n45 --> n674
+  n89 --> n674
+  n90 --> n674
+  n671 --> n674
+  n82 --> n674
+  n74 --> n674
+  n83 --> n674
+  n76 --> n674
+  n75 --> n674
+  n88 -.-> n674
+  n55 --> n675
+  n674 --> n675
+  n81 --> n675
+  n91 --> n675
+  n84 --> n675
+  n58 --> n675
+  n87 --> n675
+  n73 --> n675
+  n45 --> n675
+  n100 --> n675
+  n44 -.-> n676
+  n50 -.-> n676
+  n11 -.-> n677
+  n1 -.-> n678
+  n5 -.-> n678
+  n6 -.-> n678
+  n8 -.-> n678
+  n37 -.-> n678
+  n677 -.-> n678
+  n38 -.-> n678
+  n30 -.-> n679
+  n32 -.-> n680
+  n34 -.-> n680
+  n39 -.-> n680
+  n42 -.-> n680
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -9195,6 +9205,46 @@ A personal trust distributing what would be its principal residence may elect to
 An inter vivos trust whose interests are units is a unit trust if units redeemable on demand are at least 95% of the value of all units; or if, resident throughout the year and only investing or holding capital real property, at least 80% of its property is shares, debt, cash, marketable securities, Canadian real property or resource royalties, at least 95% of its income comes from them (interest rate hedges included), no more than 10% is in one non-government issuer, and, if it relies on real property, its units are listed; or if it is a grandfathered pre-1994 real estate trust. Proven: a testamentary trust never is one; an open-end trust with only redeemable units is; and a trust not resident throughout the year cannot meet the closed-end tests.
 
 **Lean:** [`Canteen.ITA.UnitTrust.Facts`](../../Canteen/ITA/S108/UnitTrust.lean#L28), [`Canteen.ITA.UnitTrust.redeemable`](../../Canteen/ITA/S108/UnitTrust.lean#L51), [`Canteen.ITA.UnitTrust.investmentTests`](../../Canteen/ITA/S108/UnitTrust.lean#L54), [`Canteen.ITA.UnitTrust.closedEnd`](../../Canteen/ITA/S108/UnitTrust.lean#L60), [`Canteen.ITA.UnitTrust.unitTrust`](../../Canteen/ITA/S108/UnitTrust.lean#L65), [`Canteen.ITA.UnitTrust.explain`](../../Canteen/ITA/S108/UnitTrust.lean#L69), [`Canteen.ITA.UnitTrust.testamentary`](../../Canteen/ITA/S108/UnitTrust.lean#L78), [`Canteen.ITA.UnitTrust.open_end`](../../Canteen/ITA/S108/UnitTrust.lean#L81), [`Canteen.ITA.UnitTrust.non_resident`](../../Canteen/ITA/S108/UnitTrust.lean#L88), [`Canteen.ITA.UnitTrust.explain_sound`](../../Canteen/ITA/S108/UnitTrust.lean#L91)
+
+### R637. The top-up tax credit
+
+**Status:** proven · **Citation:** ITA 118(11)
+
+For 2025 to 2030 an individual deducts (A − B × C) × D: A the personal, medical, disability, tuition and other listed credits plus the donation credit on up to $200, less the appropriate percentage of the first bracket threshold, times 3.45% for 2025 and 7.14% after, restoring the 15% value of credits beyond what first-bracket tax could absorb after the rate cut. Proven: outside 2025 to 2030 there is nothing; credits within first-bracket tax get no top-up; and at most $200 of donations counts.
+
+**Lean:** [`Canteen.ITA.TopUpCredit.appropriate`](../../Canteen/ITA/S118/TopUpCredit.lean#L23), [`Canteen.ITA.TopUpCredit.factor`](../../Canteen/ITA/S118/TopUpCredit.lean#L26), [`Canteen.ITA.TopUpCredit.Facts`](../../Canteen/ITA/S118/TopUpCredit.lean#L29), [`Canteen.ITA.TopUpCredit.donationPart`](../../Canteen/ITA/S118/TopUpCredit.lean#L39), [`Canteen.ITA.TopUpCredit.creditTotal`](../../Canteen/ITA/S118/TopUpCredit.lean#L42), [`Canteen.ITA.TopUpCredit.bracketTax`](../../Canteen/ITA/S118/TopUpCredit.lean#L45), [`Canteen.ITA.TopUpCredit.topUp`](../../Canteen/ITA/S118/TopUpCredit.lean#L48), [`Canteen.ITA.TopUpCredit.explain`](../../Canteen/ITA/S118/TopUpCredit.lean#L52), [`Canteen.ITA.TopUpCredit.outside`](../../Canteen/ITA/S118/TopUpCredit.lean#L61), [`Canteen.ITA.TopUpCredit.within_bracket`](../../Canteen/ITA/S118/TopUpCredit.lean#L67), [`Canteen.ITA.TopUpCredit.donation_cap`](../../Canteen/ITA/S118/TopUpCredit.lean#L71), [`Canteen.ITA.TopUpCredit.explain_sound`](../../Canteen/ITA/S118/TopUpCredit.lean#L74)
+
+### R638. Scholarships, fellowships, bursaries and prizes
+
+**Status:** proven · **Citation:** ITA 56(1)(n), (3), (3.1)
+
+Scholarships, bursaries and achievement prizes are income beyond the scholarship exemption: awards reasonably intended to support enrolment as a full-time qualifying student or in school are wholly exempt, those of a part-time student up to the program's tuition and materials; awards to produce an artistic work are exempt to the expenses of fulfilling them; and $500 more of the rest is exempt. Proven: no award's exempt part exceeds it; $500 or less in all is never taxed; and a full-time student's supporting scholarships are entirely exempt.
+
+**Lean:** [`Canteen.ITA.Scholarships.Kind`](../../Canteen/ITA/S56/Scholarships.lean#L27), [`Canteen.ITA.Scholarships.Award`](../../Canteen/ITA/S56/Scholarships.lean#L38), [`Canteen.ITA.Scholarships.specificExemption`](../../Canteen/ITA/S56/Scholarships.lean#L49), [`Canteen.ITA.Scholarships.total`](../../Canteen/ITA/S56/Scholarships.lean#L57), [`Canteen.ITA.Scholarships.exemption`](../../Canteen/ITA/S56/Scholarships.lean#L59), [`Canteen.ITA.Scholarships.inclusion`](../../Canteen/ITA/S56/Scholarships.lean#L64), [`Canteen.ITA.Scholarships.explain`](../../Canteen/ITA/S56/Scholarships.lean#L67), [`Canteen.ITA.Scholarships.specific_le`](../../Canteen/ITA/S56/Scholarships.lean#L76), [`Canteen.ITA.Scholarships.small`](../../Canteen/ITA/S56/Scholarships.lean#L84), [`Canteen.ITA.Scholarships.full_time`](../../Canteen/ITA/S56/Scholarships.lean#L89), [`Canteen.ITA.Scholarships.explain_sound`](../../Canteen/ITA/S56/Scholarships.lean#L93)
+
+### R639. Employer reimbursement of a housing loss
+
+**Status:** proven · **Citation:** ITA 6(19)-(23)
+
+An employer's payment for an employee's loss on selling a home is a taxable benefit, except that on an eligible relocation only half of the total paid over $15,000 is taxed, less what earlier years included; the loss is the greater of cost and the highest value in the last six months over the value or sale price. Proven: the benefit never exceeds what was paid in the year; on an eligible relocation the first $15,000 is never taxed; an eligible loss is never taxed more than an ineligible one; and the loss never exceeds the greater of cost and recent value.
+
+**Lean:** [`Canteen.ITA.HousingLoss.Residence`](../../Canteen/ITA/S6/HousingLoss.lean#L28), [`Canteen.ITA.HousingLoss.housingLoss`](../../Canteen/ITA/S6/HousingLoss.lean#L38), [`Canteen.ITA.HousingLoss.Reimbursement`](../../Canteen/ITA/S6/HousingLoss.lean#L45), [`Canteen.ITA.HousingLoss.benefit`](../../Canteen/ITA/S6/HousingLoss.lean#L56), [`Canteen.ITA.HousingLoss.explain`](../../Canteen/ITA/S6/HousingLoss.lean#L61), [`Canteen.ITA.HousingLoss.benefit_le`](../../Canteen/ITA/S6/HousingLoss.lean#L73), [`Canteen.ITA.HousingLoss.first_15000`](../../Canteen/ITA/S6/HousingLoss.lean#L79), [`Canteen.ITA.HousingLoss.eligible_le`](../../Canteen/ITA/S6/HousingLoss.lean#L85), [`Canteen.ITA.HousingLoss.loss_le`](../../Canteen/ITA/S6/HousingLoss.lean#L89), [`Canteen.ITA.HousingLoss.explain_sound`](../../Canteen/ITA/S6/HousingLoss.lean#L93)
+
+### R640. Wage loss replacement plans
+
+**Status:** proven · **Citation:** ITA 6(1)(e.1), (f)
+
+Periodic disability and income replacement benefits under a plan the employer contributed to are employment income, less the employee's own contributions since the last year benefits were taxed; the employer's group sickness or accident premiums are a benefit except the part funding such taxable benefits. Proven: the inclusion never exceeds what was received; an employee-paid plan is never taxed; benefits up to the employee's contributions come back tax-free; and premiums funding taxable benefits are not taxed again.
+
+**Lean:** [`Canteen.ITA.WageLoss.Plan`](../../Canteen/ITA/S6/WageLoss.lean#L24), [`Canteen.ITA.WageLoss.wageLossInclusion`](../../Canteen/ITA/S6/WageLoss.lean#L33), [`Canteen.ITA.WageLoss.GroupPlanContribution`](../../Canteen/ITA/S6/WageLoss.lean#L37), [`Canteen.ITA.WageLoss.contributionInclusion`](../../Canteen/ITA/S6/WageLoss.lean#L44), [`Canteen.ITA.WageLoss.explain`](../../Canteen/ITA/S6/WageLoss.lean#L47), [`Canteen.ITA.WageLoss.inclusion_le`](../../Canteen/ITA/S6/WageLoss.lean#L58), [`Canteen.ITA.WageLoss.employee_paid`](../../Canteen/ITA/S6/WageLoss.lean#L64), [`Canteen.ITA.WageLoss.contributions_first`](../../Canteen/ITA/S6/WageLoss.lean#L68), [`Canteen.ITA.WageLoss.no_double`](../../Canteen/ITA/S6/WageLoss.lean#L74), [`Canteen.ITA.WageLoss.explain_sound`](../../Canteen/ITA/S6/WageLoss.lean#L78)
+
+### R641. Employment benefits, fees and reimbursements
+
+**Status:** proven · **Citation:** ITA 6(1)(a), (c), (j), 6(4), (9), (15), (15.1)
+
+Benefits of any kind received because of employment are income, except employer contributions to listed registered and group plans, RCA and employee benefit plan benefits, automobile use (taxed separately), health and career counselling, salary deferral benefits not caught by 6(11), and arm's length education benefits for family members that do not replace pay; director's fees, reimbursements of deductible expenses not otherwise counted, group term life premiums, 80.4 loan benefits and forgiven debts are included. Proven: no benefit is included at more than its value; the plan, deferred plan, automobile and career counselling benefits are never taxed under (a); and an education benefit in lieu of pay is fully taxed.
+
+**Lean:** [`Canteen.ITA.BenefitsInKind.Kind`](../../Canteen/ITA/S6/BenefitsInKind.lean#L33), [`Canteen.ITA.BenefitsInKind.Benefit`](../../Canteen/ITA/S6/BenefitsInKind.lean#L63), [`Canteen.ITA.BenefitsInKind.included`](../../Canteen/ITA/S6/BenefitsInKind.lean#L68), [`Canteen.ITA.BenefitsInKind.total`](../../Canteen/ITA/S6/BenefitsInKind.lean#L78), [`Canteen.ITA.BenefitsInKind.explain`](../../Canteen/ITA/S6/BenefitsInKind.lean#L80), [`Canteen.ITA.BenefitsInKind.included_le`](../../Canteen/ITA/S6/BenefitsInKind.lean#L89), [`Canteen.ITA.BenefitsInKind.excluded`](../../Canteen/ITA/S6/BenefitsInKind.lean#L98), [`Canteen.ITA.BenefitsInKind.education_pay`](../../Canteen/ITA/S6/BenefitsInKind.lean#L104), [`Canteen.ITA.BenefitsInKind.explain_sound`](../../Canteen/ITA/S6/BenefitsInKind.lean#L108)
 
 ### R70. A corporation's year, to taxable income and tax
 

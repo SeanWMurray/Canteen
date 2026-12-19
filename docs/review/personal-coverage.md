@@ -75,6 +75,16 @@ Trust interests (`TrustInterests`, R635): the principal residence distribution e
 
 Unit trusts (`UnitTrust`, R636): the 95% redemption test, the closed-end investment, income, diversification and listing tests, and pre-1994 real estate trusts (108(2), (2.1)).
 
+The top-up tax credit (`TopUpCredit`, R637): the 2025 to 2030 top-up of credits beyond first-bracket tax at 3.45% and 7.14% (118(11)).
+
+Scholarships, bursaries and prizes (`Scholarships`, R638): the full-time and part-time enrolment exemptions, artistic project awards and the $500 basic exemption (56(1)(n), (3), (3.1)).
+
+Employer reimbursement of a housing loss (`HousingLoss`, R639): the housing loss, eligible housing losses on an eligible relocation, half of the amount over $15,000, and housing subsidies (6(19) to (23)).
+
+Wage loss replacement plans (`WageLoss`, R640): periodic benefits under an employer-funded sickness, disability or income maintenance plan less the employee's contributions, and the employer's group plan premiums (6(1)(e.1), (f)).
+
+Employment benefits, fees and reimbursements (`BenefitsInKind`, R641): benefits of any kind and their exclusions, director's fees, reimbursements of deductible expenses, group term life, 80.4 loan benefits and forgiven debts (6(1)(a), (c), (j), 6(4), (9), (15), (15.1)).
+
 ## Still to encode
 
 | Area | Provisions |
