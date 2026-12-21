@@ -145,11 +145,24 @@ PRPP exempt-income contributions (`PrppExemptIncome`, R670): contributions out o
 
 Designated PRPPs and restricted investments (`PrppInvestments`, R671): the designated plan tests with related employers counted as one, restricted investments and significant interests, the deemed RRSP purposes, the post-death loss deadline and qualifying annuity income (147.5(1), (12), (20), (23), (29), (30)); 147.5(35) only authorizes regulations.
 
+Other RPP transfers (`PlanToPlanTransfers`, R672): transfers to fund defined benefits, plan mergers, surplus allocations and conversions, pre-1991 refunds and surviving spouses, when a transfer makes the plan revocable, and tainted excess allocations (147.3(2), (3), (4.1), (6) to (8), (12) to (14.1)).
+
+GST credit one-time payments (`GstOneTime`, R673): the May 2020 payment on the 2018 return and the October 2022 and January 2023 payments on the 2021 return (122.5(3.001) to (3.003), (4.1) to (4.3)).
+
+RCA prohibited investment and advantage taxes (`RcaAdvantage`, R674): the 50% prohibited investment tax and its refund, the advantage and RCA strip tax, the beneficiary's joint liability, waivers and the deemed distribution (207.61 to 207.65).
+
+Climate action incentive (`ClimateActionIncentive`, R675): the quarterly rebate of the federal fuel charge for individuals, spouses and children, the rural supplement, shared custody and exclusions (122.8).
+
+Personal support worker credit (`PersonalSupportWorker`, R676): the refundable credit of 5% of certified remuneration up to $1,100 for 2026 to 2030, outside Newfoundland and Labrador, the Northwest Territories and British Columbia (122.93).
+
 ## Still to encode
 
 | Area | Provisions |
 |---|---|
-| Registered plans | other transfers between plans (147.3(2), (3), (4.1), (6) to (8), (12) to (14.1)), the transitional rollover rules (60.02(3) to (6), 60.021, 60.022), the RCA advantage, prohibited investment and strip taxes (207.61 to 207.65) |
-| Benefits and credits | The GST credit's one-time payments of 2020 and 2022-23 (122.5(3.001) to (3.03), (4.1) to (4.3)) |
+| RRSPs and RRIFs | registration, trust taxation, security, amendments and transfers: 146(2), (3), (4), (5.201), (5.21), (6.1), (7), (8.01), (8.1), (8.5), (8.93), (9), (10.1), (12) to (15), (20), (21.1) to (21.3), (22); 146.3(2) to (4), (6.4), (7), (9) to (12), (14.1), (14.2), (15) |
+| Other registered plans | FHSA administration (146.6(2) to (4), (8) to (18)); the remaining DPSP rules (147(1), (1.1), (5) to (7), (9), (9.1), (10.3) to (10.5), (13) to (18)); RPP registration and revocation (147.1(2) to (6), (11) to (17)); advanced life deferred annuities (146.5); amended RPP annuity contracts (147.4); TFSA remnants (146.2(6.1), (10) to (13)) |
+| Registered plan taxes | over-contributions and non-qualified investments of RRSPs, RRIFs, DPSPs and RESPs (204.1 to 204.7, 207.1 to 207.4); the Part XI.01 rules on advantages and prohibited investments (207.01(2) to (13)); RCA remnants (207.6(2) to (6), 207.71); prohibited investments of PRPPs and RPPs (207.9) |
+| Benefits and credits | Canada child benefit special rules (122.61(1.2), (3), (3.1), (4), (6), (6.1), (7), 122.62, 122.63); Canada workers benefit advances (122.7(1.1), (1.2), (10) to (12), 122.72); GST credit administration (122.5(2), (6.1), (6.2), (7)); the Canada training credit's bankruptcy rule (122.91(3)) |
+| Liability and other | joint liability for registered plan amounts (160.1(2), 160.2, 160.21, 160.3); eligible funeral arrangements (148.1); gift and tuition remnants (118.1(2), (2.1), (28), (29), 118.5(1.1) to (4)); trust remnants (108(1.1), (3) to (4.1)) |
 
-Section 58 (annuity contracts made before June 25, 1940) is obsolete and is left out, as are the late designations for trusts' 1994 capital gains elections (104(21.01) to (21.03)), whose filing deadlines have long passed.
+Section 58 (annuity contracts made before June 25, 1940) is obsolete and is left out, as are the late designations for trusts' 1994 capital gains elections (104(21.01) to (21.03)), whose filing deadlines have long passed. So are the transitional rules for RDSP rollovers on deaths from 2008 to 2010 (60.02(3) to (6)) and the RRIF and variable benefit recontribution deductions for 2008 and 2015 (60.021, 60.022).

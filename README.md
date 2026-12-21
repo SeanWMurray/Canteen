@@ -737,6 +737,11 @@ Canteen/
     S147_5/PrppRegistration.lean  ITA 147.5(2)-(7), (9), (24)-(28): PRPP registration and revocation
     S147_5/PrppExemptIncome.lean  ITA 147.5(1), (31)-(34): PRPP exempt-income contributions
     S147_5/PrppInvestments.lean   ITA 147.5(1), (12), (20), (23), (29), (30): designated PRPPs and restricted investments
+    S147_3/PlanToPlanTransfers.leanITA 147.3(2), (3), (4.1), (6)-(8), (12)-(14.1): other RPP transfers and revocation
+    S122_5/GstOneTime.lean        ITA 122.5(3.001)-(3.003), (4.1)-(4.3): GST credit one-time payments
+    S207_5/RcaAdvantage.lean      ITA 207.61-207.65: RCA prohibited investment, advantage and strip taxes
+    S122_8/ClimateActionIncentive.leanITA 122.8: climate action incentive
+    S122_93/PersonalSupportWorker.leanITA 122.93: personal support worker credit
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

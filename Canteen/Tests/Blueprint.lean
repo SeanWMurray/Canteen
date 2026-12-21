@@ -768,6 +768,11 @@ R668: proven
 R669: proven
 R670: proven
 R671: proven
+R672: proven
+R673: proven
+R674: proven
+R675: proven
+R676: proven
 R70: proven
 R87: proven
 R94: proven

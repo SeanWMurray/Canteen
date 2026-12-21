@@ -670,6 +670,11 @@ import Canteen.ITA.S147.DpspRegistration
 import Canteen.ITA.S147_5.PrppRegistration
 import Canteen.ITA.S147_5.PrppExemptIncome
 import Canteen.ITA.S147_5.PrppInvestments
+import Canteen.ITA.S147_3.PlanToPlanTransfers
+import Canteen.ITA.S122_5.GstOneTime
+import Canteen.ITA.S207_5.RcaAdvantage
+import Canteen.ITA.S122_8.ClimateActionIncentive
+import Canteen.ITA.S122_93.PersonalSupportWorker
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -10611,6 +10616,73 @@ def blueprint : Blueprint where
             ``PrppInvestments.not_in_registration_year, ``PrppInvestments.member_debt,
             ``PrppInvestments.ten_percent_trust, ``PrppInvestments.prompt_payout,
             ``PrppInvestments.explain_sound],
+          uses := [] },
+        { id := "R672", kind := .law, title := "Other transfers between registered plans, and when an RPP transfer makes the plan revocable", citation := "ITA 147.3(2), (3), (4.1), (6)-(8), (12)-(14.1)"
+          statement := "Transfers from an RPP are in accordance with 147.3 when they move money purchase balances to fund " ++
+            "defined benefits, move defined benefit assets with the benefits to another plan, allocate surplus to " ++
+            "members' money purchase accounts, refund pre-1991 contributions or pay a surviving spouse into an RPP, " ++
+            "RRSP or RRIF, or convert a defined benefit plan with the Minister's acceptance; any other transfer to a " ++
+            "registered plan makes the RPP revocable unless deductible under 60(j) or (j.2) or locked in; and a " ++
+            "transfer derived from a year's excess allocations is tainted. Proven: a transfer in accordance never " ++
+            "makes the plan revocable; only a single amount qualifies under (2); and the tainted part never exceeds " ++
+            "the transfer."
+          lean := [``PlanToPlanTransfers.Provision, ``PlanToPlanTransfers.Dest,
+            ``PlanToPlanTransfers.Transfer, ``PlanToPlanTransfers.isRpp, ``PlanToPlanTransfers.isRegistered,
+            ``PlanToPlanTransfers.accordingTo, ``PlanToPlanTransfers.makesRevocable,
+            ``PlanToPlanTransfers.taintedPart, ``PlanToPlanTransfers.explain,
+            ``PlanToPlanTransfers.accordance_safe, ``PlanToPlanTransfers.not_single,
+            ``PlanToPlanTransfers.tainted_le, ``PlanToPlanTransfers.explain_sound],
+          uses := [] },
+        { id := "R673", kind := .law, title := "The GST/HST credit's one-time payments of 2020 and 2022-23", citation := "ITA 122.5(3.001)-(3.003), (4.1)-(4.3)"
+          statement := "In May 2020 eligible individuals received, on their 2018 return, the credit formula with $580 and $306 " ++
+            "amounts less the regular payments from July 2019 to April 2020; in October 2022 and January 2023 they " ++
+            "received, on their 2021 return, a quarter of the formula with $918 and $483 amounts less that month's " ++
+            "regular payment. Proven: the 2020 payment is on the 2018 return only; the 2022-23 payments are on the " ++
+            "2021 return only; and each 2022-23 payment is at most a quarter of the special annual amount."
+          lean := [``GstOneTime.amounts2020, ``GstOneTime.amounts2022, ``GstOneTime.may2020,
+            ``GstOneTime.payment2022, ``GstOneTime.total2022, ``GstOneTime.explain, ``GstOneTime.may2020_only,
+            ``GstOneTime.payment2022_only, ``GstOneTime.payment2022_le, ``GstOneTime.explain_sound],
+          uses := ["R622"] },
+        { id := "R674", kind := .law, title := "Retirement compensation arrangements: prohibited investment, advantage and strip taxes", citation := "ITA 207.61-207.65"
+          statement := "An RCA custodian pays 50% of the value of a prohibited investment, refunded on a timely disposition " ++
+            "unless the custodian or beneficiary knew, and a tax equal to any advantage (benefit, loan or RCA strip) " ++
+            "extended to the trust, a specified beneficiary or a non-arm's-length person; the beneficiary is jointly " ++
+            "liable to the extent they took part; the Minister may waive; and tax paid out of the arrangement is a " ++
+            "distribution for the refundable tax. Proven: the refund never exceeds the tax; knowledge forfeits the " ++
+            "refund; and joint liability never exceeds the tax."
+          lean := [``RcaAdvantage.Prohibited, ``RcaAdvantage.prohibitedTax, ``RcaAdvantage.refund,
+            ``RcaAdvantage.Advantage, ``RcaAdvantage.advantageTax, ``RcaAdvantage.jointLiability,
+            ``RcaAdvantage.deemedDistribution, ``RcaAdvantage.explain, ``RcaAdvantage.refund_le,
+            ``RcaAdvantage.knew_no_refund, ``RcaAdvantage.joint_le, ``RcaAdvantage.explain_sound],
+          uses := [] },
+        { id := "R675", kind := .law, title := "The climate action incentive (Canada Carbon Rebate) for individuals", citation := "ITA 122.8"
+          statement := "An eligible individual who files a return is deemed to have paid, in April, July and October of the next " ++
+            "year and January of the year after, the amounts the Minister of Finance specifies for the province of " ++
+            "residence for the individual, a spouse or a single parent's first child, and each other child, increased " ++
+            "by 20% for those living outside a census metropolitan area; shared-custody parents receive half of the " ++
+            "amounts with and without the shared children. Proven: the rural supplement never reduces the payment; no " ++
+            "return means no payment; the shared formula without shared children gives the ordinary payment; and " ++
+            "there are four payments per year."
+          lean := [``ClimateActionIncentive.Specified, ``ClimateActionIncentive.Facts,
+            ``ClimateActionIncentive.payment, ``ClimateActionIncentive.without,
+            ``ClimateActionIncentive.sharedPayment, ``ClimateActionIncentive.months,
+            ``ClimateActionIncentive.Status, ``ClimateActionIncentive.excluded,
+            ``ClimateActionIncentive.explain, ``ClimateActionIncentive.rural_ge,
+            ``ClimateActionIncentive.no_return, ``ClimateActionIncentive.shared_none,
+            ``ClimateActionIncentive.four_months, ``ClimateActionIncentive.explain_sound],
+          uses := [] },
+        { id := "R676", kind := .law, title := "The personal support worker tax credit", citation := "ITA 122.93"
+          statement := "For taxation years beginning after 2025 and ending before 2031, an eligible personal support worker who " ++
+            "files and claims is deemed to have paid the lesser of $1,100 and 5% of employer-certified remuneration " ++
+            "from personal support work at an eligible health care establishment outside Newfoundland and Labrador, " ++
+            "the Northwest Territories and British Columbia. Proven: the credit never exceeds $1,100; there is none " ++
+            "for years ending after 2030; and work in British Columbia never counts."
+          lean := [``PersonalSupportWorker.Province, ``PersonalSupportWorker.Earnings,
+            ``PersonalSupportWorker.Facts, ``PersonalSupportWorker.excludedProvince,
+            ``PersonalSupportWorker.yearlyEligible, ``PersonalSupportWorker.credit,
+            ``PersonalSupportWorker.explain, ``PersonalSupportWorker.credit_le,
+            ``PersonalSupportWorker.sunset, ``PersonalSupportWorker.bc_excluded,
+            ``PersonalSupportWorker.explain_sound],
           uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 711 statements:** 692 proven, 16 encoded, 3 not formalized.
+**Status of the 716 statements:** 697 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -710,17 +710,22 @@ graph TD
   n697["R669 · Pooled registered pension plans: registration, revocable plans and revocation"]:::proven
   n698["R670 · Pooled registered pension plans: contributions from income exempt under the Indian Act"]:::proven
   n699["R671 · Pooled registered pension plans: designated plans, restricted investments and other rules"]:::proven
-  n700["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n701["R87 · The student loan interest credit"]:::proven
-  n702["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n703["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
-  n704["R35 · An individual's year, to taxable income and tax"]:::proven
-  n705["R48 · The minimum tax"]:::proven
-  n706["R11 · The principal residence exemption"]:::proven
-  n707["R2 · Cost of the substituted property"]:::proven
-  n708["N1 · Inputs decided by other provisions"]:::notFormalized
-  n709["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n710["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n700["R672 · Other transfers between registered plans, and when an RPP transfer makes the plan revocable"]:::proven
+  n701["R673 · The GST/HST credit's one-time payments of 2020 and 2022-23"]:::proven
+  n702["R674 · Retirement compensation arrangements: prohibited investment, advantage and strip taxes"]:::proven
+  n703["R675 · The climate action incentive (Canada Carbon Rebate) for individuals"]:::proven
+  n704["R676 · The personal support worker tax credit"]:::proven
+  n705["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n706["R87 · The student loan interest credit"]:::proven
+  n707["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n708["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
+  n709["R35 · An individual's year, to taxable income and tax"]:::proven
+  n710["R48 · The minimum tax"]:::proven
+  n711["R11 · The principal residence exemption"]:::proven
+  n712["R2 · Cost of the substituted property"]:::proven
+  n713["N1 · Inputs decided by other provisions"]:::notFormalized
+  n714["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n715["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1858,60 +1863,61 @@ graph TD
   n238 --> n633
   n637 --> n640
   n129 --> n650
-  n44 --> n700
-  n45 --> n700
-  n57 --> n700
-  n60 --> n700
-  n77 --> n700
-  n78 --> n700
-  n80 --> n700
-  n101 --> n700
-  n102 --> n700
-  n103 --> n700
-  n702 --> n703
-  n44 --> n704
-  n45 --> n704
-  n53 --> n704
-  n55 --> n704
-  n56 --> n704
-  n58 --> n704
-  n73 --> n704
-  n74 --> n704
-  n75 --> n704
-  n76 --> n704
-  n81 --> n704
-  n82 --> n704
-  n83 --> n704
-  n84 --> n704
-  n85 --> n704
-  n87 --> n704
-  n88 --> n704
-  n89 --> n704
-  n90 --> n704
-  n91 --> n704
-  n92 --> n704
-  n93 --> n704
-  n94 --> n704
-  n97 --> n704
-  n100 --> n704
-  n701 --> n704
-  n702 --> n704
-  n704 --> n705
-  n44 --> n706
-  n50 --> n706
-  n11 --> n707
-  n1 --> n708
-  n5 --> n708
-  n6 --> n708
-  n8 --> n708
-  n37 --> n708
+  n650 --> n701
+  n44 --> n705
+  n45 --> n705
+  n57 --> n705
+  n60 --> n705
+  n77 --> n705
+  n78 --> n705
+  n80 --> n705
+  n101 --> n705
+  n102 --> n705
+  n103 --> n705
   n707 --> n708
-  n38 --> n708
-  n30 --> n709
-  n32 --> n710
-  n34 --> n710
-  n39 --> n710
-  n42 --> n710
+  n44 --> n709
+  n45 --> n709
+  n53 --> n709
+  n55 --> n709
+  n56 --> n709
+  n58 --> n709
+  n73 --> n709
+  n74 --> n709
+  n75 --> n709
+  n76 --> n709
+  n81 --> n709
+  n82 --> n709
+  n83 --> n709
+  n84 --> n709
+  n85 --> n709
+  n87 --> n709
+  n88 --> n709
+  n89 --> n709
+  n90 --> n709
+  n91 --> n709
+  n92 --> n709
+  n93 --> n709
+  n94 --> n709
+  n97 --> n709
+  n100 --> n709
+  n706 --> n709
+  n707 --> n709
+  n709 --> n710
+  n44 --> n711
+  n50 --> n711
+  n11 --> n712
+  n1 --> n713
+  n5 --> n713
+  n6 --> n713
+  n8 --> n713
+  n37 --> n713
+  n712 --> n713
+  n38 --> n713
+  n30 --> n714
+  n32 --> n715
+  n34 --> n715
+  n39 --> n715
+  n42 --> n715
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2628,17 +2634,22 @@ graph TD
   n697["R669"]:::proven
   n698["R670"]:::proven
   n699["R671"]:::proven
-  n700["R70"]:::proven
-  n701["R87"]:::proven
-  n702["R94"]:::proven
-  n703["R609"]:::proven
-  n704["R35"]:::proven
-  n705["R48"]:::proven
-  n706["R11"]:::proven
-  n707["R2"]:::proven
-  n708["N1"]:::notFormalized
-  n709["N2"]:::notFormalized
-  n710["N4"]:::notFormalized
+  n700["R672"]:::proven
+  n701["R673"]:::proven
+  n702["R674"]:::proven
+  n703["R675"]:::proven
+  n704["R676"]:::proven
+  n705["R70"]:::proven
+  n706["R87"]:::proven
+  n707["R94"]:::proven
+  n708["R609"]:::proven
+  n709["R35"]:::proven
+  n710["R48"]:::proven
+  n711["R11"]:::proven
+  n712["R2"]:::proven
+  n713["N1"]:::notFormalized
+  n714["N2"]:::notFormalized
+  n715["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3864,69 +3875,70 @@ graph TD
   n238 --> n633
   n637 --> n640
   n129 --> n650
-  n44 --> n700
-  n57 --> n700
-  n45 --> n700
-  n101 --> n700
-  n102 --> n700
-  n103 --> n700
-  n78 --> n700
-  n77 --> n700
-  n80 --> n700
-  n60 -.-> n700
-  n702 --> n703
-  n93 --> n704
-  n55 --> n704
-  n94 --> n704
-  n81 --> n704
-  n91 --> n704
-  n84 --> n704
-  n58 --> n704
-  n87 --> n704
-  n97 --> n704
-  n702 --> n704
-  n44 --> n704
-  n73 --> n704
-  n56 --> n704
-  n100 --> n704
-  n92 --> n704
-  n85 --> n704
-  n53 --> n704
-  n45 --> n704
-  n89 --> n704
-  n90 --> n704
-  n701 --> n704
-  n82 --> n704
-  n74 --> n704
-  n83 --> n704
-  n76 --> n704
-  n75 --> n704
-  n88 -.-> n704
-  n55 --> n705
-  n704 --> n705
-  n81 --> n705
-  n91 --> n705
-  n84 --> n705
-  n58 --> n705
-  n87 --> n705
-  n73 --> n705
+  n650 --> n701
+  n44 --> n705
+  n57 --> n705
   n45 --> n705
-  n100 --> n705
-  n44 -.-> n706
-  n50 -.-> n706
-  n11 -.-> n707
-  n1 -.-> n708
-  n5 -.-> n708
-  n6 -.-> n708
-  n8 -.-> n708
-  n37 -.-> n708
-  n707 -.-> n708
-  n38 -.-> n708
-  n30 -.-> n709
-  n32 -.-> n710
-  n34 -.-> n710
-  n39 -.-> n710
-  n42 -.-> n710
+  n101 --> n705
+  n102 --> n705
+  n103 --> n705
+  n78 --> n705
+  n77 --> n705
+  n80 --> n705
+  n60 -.-> n705
+  n707 --> n708
+  n93 --> n709
+  n55 --> n709
+  n94 --> n709
+  n81 --> n709
+  n91 --> n709
+  n84 --> n709
+  n58 --> n709
+  n87 --> n709
+  n97 --> n709
+  n707 --> n709
+  n44 --> n709
+  n73 --> n709
+  n56 --> n709
+  n100 --> n709
+  n92 --> n709
+  n85 --> n709
+  n53 --> n709
+  n45 --> n709
+  n89 --> n709
+  n90 --> n709
+  n706 --> n709
+  n82 --> n709
+  n74 --> n709
+  n83 --> n709
+  n76 --> n709
+  n75 --> n709
+  n88 -.-> n709
+  n55 --> n710
+  n709 --> n710
+  n81 --> n710
+  n91 --> n710
+  n84 --> n710
+  n58 --> n710
+  n87 --> n710
+  n73 --> n710
+  n45 --> n710
+  n100 --> n710
+  n44 -.-> n711
+  n50 -.-> n711
+  n11 -.-> n712
+  n1 -.-> n713
+  n5 -.-> n713
+  n6 -.-> n713
+  n8 -.-> n713
+  n37 -.-> n713
+  n712 -.-> n713
+  n38 -.-> n713
+  n30 -.-> n714
+  n32 -.-> n715
+  n34 -.-> n715
+  n39 -.-> n715
+  n42 -.-> n715
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -9545,6 +9557,46 @@ Members may contribute to a PRPP as if their earned income included reported exe
 A pooled pension plan is designated for a year (outside its registration year) if it has fewer than 10 participating employers, counting related employers and union units as one, or one employer accounts for more than half its value or members, or participation is designed to avoid those tests; a restricted investment is a member's debt or an interest in an entity in which a member has a significant interest (a specified shareholder or unitholder, or a 10% family stake in a partnership or trust) or that is not at arm's length; a member's account is an RRSP for listed purposes; and the post-death loss needs payout by the end of the year after death or a waiver. Proven: no plan is designated in its year of registration; a member's debt is always restricted; a 10% family stake in a trust is significant; and a prompt payout keeps the post-death loss.
 
 **Lean:** [`Canteen.ITA.PrppInvestments.Employer`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L33), [`Canteen.ITA.PrppInvestments.groups`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L40), [`Canteen.ITA.PrppInvestments.groupMembers`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L42), [`Canteen.ITA.PrppInvestments.groupValue`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L44), [`Canteen.ITA.PrppInvestments.designated`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L46), [`Canteen.ITA.PrppInvestments.Investment`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L56), [`Canteen.ITA.PrppInvestments.significantInterest`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L70), [`Canteen.ITA.PrppInvestments.restricted`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L75), [`Canteen.ITA.PrppInvestments.rrspPurposes`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L78), [`Canteen.ITA.PrppInvestments.deemedRrspFor`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L83), [`Canteen.ITA.PrppInvestments.postDeathLossAvailable`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L85), [`Canteen.ITA.PrppInvestments.explain`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L89), [`Canteen.ITA.PrppInvestments.not_in_registration_year`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L104), [`Canteen.ITA.PrppInvestments.member_debt`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L108), [`Canteen.ITA.PrppInvestments.ten_percent_trust`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L112), [`Canteen.ITA.PrppInvestments.prompt_payout`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L117), [`Canteen.ITA.PrppInvestments.explain_sound`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L121)
+
+### R672. Other transfers between registered plans, and when an RPP transfer makes the plan revocable
+
+**Status:** proven · **Citation:** ITA 147.3(2), (3), (4.1), (6)-(8), (12)-(14.1)
+
+Transfers from an RPP are in accordance with 147.3 when they move money purchase balances to fund defined benefits, move defined benefit assets with the benefits to another plan, allocate surplus to members' money purchase accounts, refund pre-1991 contributions or pay a surviving spouse into an RPP, RRSP or RRIF, or convert a defined benefit plan with the Minister's acceptance; any other transfer to a registered plan makes the RPP revocable unless deductible under 60(j) or (j.2) or locked in; and a transfer derived from a year's excess allocations is tainted. Proven: a transfer in accordance never makes the plan revocable; only a single amount qualifies under (2); and the tainted part never exceeds the transfer.
+
+**Lean:** [`Canteen.ITA.PlanToPlanTransfers.Provision`](../../Canteen/ITA/S147_3/PlanToPlanTransfers.lean#L35), [`Canteen.ITA.PlanToPlanTransfers.Dest`](../../Canteen/ITA/S147_3/PlanToPlanTransfers.lean#L40), [`Canteen.ITA.PlanToPlanTransfers.Transfer`](../../Canteen/ITA/S147_3/PlanToPlanTransfers.lean#L48), [`Canteen.ITA.PlanToPlanTransfers.isRpp`](../../Canteen/ITA/S147_3/PlanToPlanTransfers.lean#L73), [`Canteen.ITA.PlanToPlanTransfers.isRegistered`](../../Canteen/ITA/S147_3/PlanToPlanTransfers.lean#L77), [`Canteen.ITA.PlanToPlanTransfers.accordingTo`](../../Canteen/ITA/S147_3/PlanToPlanTransfers.lean#L81), [`Canteen.ITA.PlanToPlanTransfers.makesRevocable`](../../Canteen/ITA/S147_3/PlanToPlanTransfers.lean#L95), [`Canteen.ITA.PlanToPlanTransfers.taintedPart`](../../Canteen/ITA/S147_3/PlanToPlanTransfers.lean#L99), [`Canteen.ITA.PlanToPlanTransfers.explain`](../../Canteen/ITA/S147_3/PlanToPlanTransfers.lean#L105), [`Canteen.ITA.PlanToPlanTransfers.accordance_safe`](../../Canteen/ITA/S147_3/PlanToPlanTransfers.lean#L117), [`Canteen.ITA.PlanToPlanTransfers.not_single`](../../Canteen/ITA/S147_3/PlanToPlanTransfers.lean#L123), [`Canteen.ITA.PlanToPlanTransfers.tainted_le`](../../Canteen/ITA/S147_3/PlanToPlanTransfers.lean#L127), [`Canteen.ITA.PlanToPlanTransfers.explain_sound`](../../Canteen/ITA/S147_3/PlanToPlanTransfers.lean#L134)
+
+### R673. The GST/HST credit's one-time payments of 2020 and 2022-23
+
+**Status:** proven · **Citation:** ITA 122.5(3.001)-(3.003), (4.1)-(4.3) · **Uses:** R622
+
+In May 2020 eligible individuals received, on their 2018 return, the credit formula with $580 and $306 amounts less the regular payments from July 2019 to April 2020; in October 2022 and January 2023 they received, on their 2021 return, a quarter of the formula with $918 and $483 amounts less that month's regular payment. Proven: the 2020 payment is on the 2018 return only; the 2022-23 payments are on the 2021 return only; and each 2022-23 payment is at most a quarter of the special annual amount.
+
+**Lean:** [`Canteen.ITA.GstOneTime.amounts2020`](../../Canteen/ITA/S122_5/GstOneTime.lean#L25), [`Canteen.ITA.GstOneTime.amounts2022`](../../Canteen/ITA/S122_5/GstOneTime.lean#L28), [`Canteen.ITA.GstOneTime.may2020`](../../Canteen/ITA/S122_5/GstOneTime.lean#L31), [`Canteen.ITA.GstOneTime.payment2022`](../../Canteen/ITA/S122_5/GstOneTime.lean#L35), [`Canteen.ITA.GstOneTime.total2022`](../../Canteen/ITA/S122_5/GstOneTime.lean#L40), [`Canteen.ITA.GstOneTime.explain`](../../Canteen/ITA/S122_5/GstOneTime.lean#L43), [`Canteen.ITA.GstOneTime.may2020_only`](../../Canteen/ITA/S122_5/GstOneTime.lean#L53), [`Canteen.ITA.GstOneTime.payment2022_only`](../../Canteen/ITA/S122_5/GstOneTime.lean#L57), [`Canteen.ITA.GstOneTime.payment2022_le`](../../Canteen/ITA/S122_5/GstOneTime.lean#L61), [`Canteen.ITA.GstOneTime.explain_sound`](../../Canteen/ITA/S122_5/GstOneTime.lean#L68)
+
+### R674. Retirement compensation arrangements: prohibited investment, advantage and strip taxes
+
+**Status:** proven · **Citation:** ITA 207.61-207.65
+
+An RCA custodian pays 50% of the value of a prohibited investment, refunded on a timely disposition unless the custodian or beneficiary knew, and a tax equal to any advantage (benefit, loan or RCA strip) extended to the trust, a specified beneficiary or a non-arm's-length person; the beneficiary is jointly liable to the extent they took part; the Minister may waive; and tax paid out of the arrangement is a distribution for the refundable tax. Proven: the refund never exceeds the tax; knowledge forfeits the refund; and joint liability never exceeds the tax.
+
+**Lean:** [`Canteen.ITA.RcaAdvantage.Prohibited`](../../Canteen/ITA/S207_5/RcaAdvantage.lean#L30), [`Canteen.ITA.RcaAdvantage.prohibitedTax`](../../Canteen/ITA/S207_5/RcaAdvantage.lean#L42), [`Canteen.ITA.RcaAdvantage.refund`](../../Canteen/ITA/S207_5/RcaAdvantage.lean#L45), [`Canteen.ITA.RcaAdvantage.Advantage`](../../Canteen/ITA/S207_5/RcaAdvantage.lean#L51), [`Canteen.ITA.RcaAdvantage.advantageTax`](../../Canteen/ITA/S207_5/RcaAdvantage.lean#L57), [`Canteen.ITA.RcaAdvantage.jointLiability`](../../Canteen/ITA/S207_5/RcaAdvantage.lean#L63), [`Canteen.ITA.RcaAdvantage.deemedDistribution`](../../Canteen/ITA/S207_5/RcaAdvantage.lean#L67), [`Canteen.ITA.RcaAdvantage.explain`](../../Canteen/ITA/S207_5/RcaAdvantage.lean#L70), [`Canteen.ITA.RcaAdvantage.refund_le`](../../Canteen/ITA/S207_5/RcaAdvantage.lean#L81), [`Canteen.ITA.RcaAdvantage.knew_no_refund`](../../Canteen/ITA/S207_5/RcaAdvantage.lean#L90), [`Canteen.ITA.RcaAdvantage.joint_le`](../../Canteen/ITA/S207_5/RcaAdvantage.lean#L97), [`Canteen.ITA.RcaAdvantage.explain_sound`](../../Canteen/ITA/S207_5/RcaAdvantage.lean#L100)
+
+### R675. The climate action incentive (Canada Carbon Rebate) for individuals
+
+**Status:** proven · **Citation:** ITA 122.8
+
+An eligible individual who files a return is deemed to have paid, in April, July and October of the next year and January of the year after, the amounts the Minister of Finance specifies for the province of residence for the individual, a spouse or a single parent's first child, and each other child, increased by 20% for those living outside a census metropolitan area; shared-custody parents receive half of the amounts with and without the shared children. Proven: the rural supplement never reduces the payment; no return means no payment; the shared formula without shared children gives the ordinary payment; and there are four payments per year.
+
+**Lean:** [`Canteen.ITA.ClimateActionIncentive.Specified`](../../Canteen/ITA/S122_8/ClimateActionIncentive.lean#L34), [`Canteen.ITA.ClimateActionIncentive.Facts`](../../Canteen/ITA/S122_8/ClimateActionIncentive.lean#L41), [`Canteen.ITA.ClimateActionIncentive.payment`](../../Canteen/ITA/S122_8/ClimateActionIncentive.lean#L51), [`Canteen.ITA.ClimateActionIncentive.without`](../../Canteen/ITA/S122_8/ClimateActionIncentive.lean#L60), [`Canteen.ITA.ClimateActionIncentive.sharedPayment`](../../Canteen/ITA/S122_8/ClimateActionIncentive.lean#L63), [`Canteen.ITA.ClimateActionIncentive.months`](../../Canteen/ITA/S122_8/ClimateActionIncentive.lean#L66), [`Canteen.ITA.ClimateActionIncentive.Status`](../../Canteen/ITA/S122_8/ClimateActionIncentive.lean#L70), [`Canteen.ITA.ClimateActionIncentive.excluded`](../../Canteen/ITA/S122_8/ClimateActionIncentive.lean#L81), [`Canteen.ITA.ClimateActionIncentive.explain`](../../Canteen/ITA/S122_8/ClimateActionIncentive.lean#L84), [`Canteen.ITA.ClimateActionIncentive.rural_ge`](../../Canteen/ITA/S122_8/ClimateActionIncentive.lean#L95), [`Canteen.ITA.ClimateActionIncentive.no_return`](../../Canteen/ITA/S122_8/ClimateActionIncentive.lean#L105), [`Canteen.ITA.ClimateActionIncentive.shared_none`](../../Canteen/ITA/S122_8/ClimateActionIncentive.lean#L109), [`Canteen.ITA.ClimateActionIncentive.four_months`](../../Canteen/ITA/S122_8/ClimateActionIncentive.lean#L114), [`Canteen.ITA.ClimateActionIncentive.explain_sound`](../../Canteen/ITA/S122_8/ClimateActionIncentive.lean#L117)
+
+### R676. The personal support worker tax credit
+
+**Status:** proven · **Citation:** ITA 122.93
+
+For taxation years beginning after 2025 and ending before 2031, an eligible personal support worker who files and claims is deemed to have paid the lesser of $1,100 and 5% of employer-certified remuneration from personal support work at an eligible health care establishment outside Newfoundland and Labrador, the Northwest Territories and British Columbia. Proven: the credit never exceeds $1,100; there is none for years ending after 2030; and work in British Columbia never counts.
+
+**Lean:** [`Canteen.ITA.PersonalSupportWorker.Province`](../../Canteen/ITA/S122_93/PersonalSupportWorker.lean#L27), [`Canteen.ITA.PersonalSupportWorker.Earnings`](../../Canteen/ITA/S122_93/PersonalSupportWorker.lean#L34), [`Canteen.ITA.PersonalSupportWorker.Facts`](../../Canteen/ITA/S122_93/PersonalSupportWorker.lean#L41), [`Canteen.ITA.PersonalSupportWorker.excludedProvince`](../../Canteen/ITA/S122_93/PersonalSupportWorker.lean#L51), [`Canteen.ITA.PersonalSupportWorker.yearlyEligible`](../../Canteen/ITA/S122_93/PersonalSupportWorker.lean#L55), [`Canteen.ITA.PersonalSupportWorker.credit`](../../Canteen/ITA/S122_93/PersonalSupportWorker.lean#L59), [`Canteen.ITA.PersonalSupportWorker.explain`](../../Canteen/ITA/S122_93/PersonalSupportWorker.lean#L65), [`Canteen.ITA.PersonalSupportWorker.credit_le`](../../Canteen/ITA/S122_93/PersonalSupportWorker.lean#L74), [`Canteen.ITA.PersonalSupportWorker.sunset`](../../Canteen/ITA/S122_93/PersonalSupportWorker.lean#L81), [`Canteen.ITA.PersonalSupportWorker.bc_excluded`](../../Canteen/ITA/S122_93/PersonalSupportWorker.lean#L86), [`Canteen.ITA.PersonalSupportWorker.explain_sound`](../../Canteen/ITA/S122_93/PersonalSupportWorker.lean#L91)
 
 ### R70. A corporation's year, to taxable income and tax
 

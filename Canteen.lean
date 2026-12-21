@@ -699,6 +699,11 @@ import Canteen.ITA.S147.DpspRegistration
 import Canteen.ITA.S147_5.PrppRegistration
 import Canteen.ITA.S147_5.PrppExemptIncome
 import Canteen.ITA.S147_5.PrppInvestments
+import Canteen.ITA.S147_3.PlanToPlanTransfers
+import Canteen.ITA.S122_5.GstOneTime
+import Canteen.ITA.S207_5.RcaAdvantage
+import Canteen.ITA.S122_8.ClimateActionIncentive
+import Canteen.ITA.S122_93.PersonalSupportWorker
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1445,3 +1450,8 @@ import Canteen.Tests.DpspRegistration
 import Canteen.Tests.PrppRegistration
 import Canteen.Tests.PrppExemptIncome
 import Canteen.Tests.PrppInvestments
+import Canteen.Tests.PlanToPlanTransfers
+import Canteen.Tests.GstOneTime
+import Canteen.Tests.RcaAdvantage
+import Canteen.Tests.ClimateActionIncentive
+import Canteen.Tests.PersonalSupportWorker

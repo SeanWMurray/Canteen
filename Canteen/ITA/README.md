@@ -668,6 +668,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S147_5/PrppRegistration.lean`: Pooled registered pension plans: registration, revocable plans and revocation (147.5(2) to (7), (9), (24) to (28))
 - `S147_5/PrppExemptIncome.lean`: Pooled registered pension plans: contributions from income exempt under the Indian Act (147.5(1), (31) to (34))
 - `S147_5/PrppInvestments.lean`: Pooled registered pension plans: designated plans, restricted investments and other rules (147.5(1), (12), (20), (23), (29), (30))
+- `S147_3/PlanToPlanTransfers.lean`: Other transfers between registered plans, and when an RPP transfer makes the plan revocable (147.3(2), (3), (4.1), (6) to (8), (12) to (14.1))
+- `S122_5/GstOneTime.lean`: The GST/HST credit's one-time payments of 2020 and 2022-23 (122.5(3.001) to (3.003), (4.1) to (4.3))
+- `S207_5/RcaAdvantage.lean`: Retirement compensation arrangements: prohibited investment, advantage and strip taxes (207.61 to 207.65)
+- `S122_8/ClimateActionIncentive.lean`: The climate action incentive (Canada Carbon Rebate) for individuals (122.8)
+- `S122_93/PersonalSupportWorker.lean`: The personal support worker tax credit (122.93)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

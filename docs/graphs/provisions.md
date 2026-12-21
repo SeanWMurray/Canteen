@@ -685,8 +685,13 @@ flowchart BT
   v676["PrppRegistration"]:::prov
   v677["PrppExemptIncome"]:::prov
   v678["PrppInvestments"]:::prov
-  v679["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v680["50(2) bad personal-use debts"]:::prov
+  v679["PlanToPlanTransfers"]:::prov
+  v680["GstOneTime"]:::prov
+  v681["RcaAdvantage"]:::prov
+  v682["ClimateActionIncentive"]:::prov
+  v683["PersonalSupportWorker"]:::prov
+  v684["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v685["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -938,13 +943,14 @@ flowchart BT
   v64 --> v616
   v615 --> v619
   v107 --> v629
-  v19 --> v679
-  v20 --> v679
-  v32 --> v679
-  v80 --> v679
-  v71 --> v679
-  v81 --> v679
-  v73 --> v679
-  v35 --> v679
+  v629 --> v680
+  v19 --> v684
+  v20 --> v684
+  v32 --> v684
+  v80 --> v684
+  v71 --> v684
+  v81 --> v684
+  v73 --> v684
+  v35 --> v684
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

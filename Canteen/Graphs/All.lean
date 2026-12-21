@@ -657,6 +657,11 @@ import Canteen.ITA.S147.DpspRegistration
 import Canteen.ITA.S147_5.PrppRegistration
 import Canteen.ITA.S147_5.PrppExemptIncome
 import Canteen.ITA.S147_5.PrppInvestments
+import Canteen.ITA.S147_3.PlanToPlanTransfers
+import Canteen.ITA.S122_5.GstOneTime
+import Canteen.ITA.S207_5.RcaAdvantage
+import Canteen.ITA.S122_8.ClimateActionIncentive
+import Canteen.ITA.S122_93.PersonalSupportWorker
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1430,6 +1435,11 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S147_5.PrppRegistration, "PrppRegistration"),
    (`Canteen.ITA.S147_5.PrppExemptIncome, "PrppExemptIncome"),
    (`Canteen.ITA.S147_5.PrppInvestments, "PrppInvestments"),
+   (`Canteen.ITA.S147_3.PlanToPlanTransfers, "PlanToPlanTransfers"),
+   (`Canteen.ITA.S122_5.GstOneTime, "GstOneTime"),
+   (`Canteen.ITA.S207_5.RcaAdvantage, "RcaAdvantage"),
+   (`Canteen.ITA.S122_8.ClimateActionIncentive, "ClimateActionIncentive"),
+   (`Canteen.ITA.S122_93.PersonalSupportWorker, "PersonalSupportWorker"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/
