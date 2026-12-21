@@ -688,6 +688,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S146/RrspOtherRules.lean`: RRSPs: security, non-arm's-length trades, estate designations and other rules (146(5.201) to (22))
 - `S146_3/RrifRules.lean`: RRIFs: registration, the fund trust's tax, security, amendments and transfers (146.3(2) to (15))
 - `S146_6/FhsaAdministration.lean`: FHSAs: the arrangement's conditions, the trust's tax, transfers, death and cessation (146.6(2) to (18))
+- `S146_2/TfsaCessation.lean`: TFSAs: the issuer's capped liability, ceasing contracts and deposits, and exclusivity (146.2(6.1), (10) to (13))
+- `S147_4/RppAnnuityContracts.lean`: Annuity contracts bought with RPP benefits: purchase, amendment, substitution and transfers (147.4)
+- `S147/DpspRemnants.lean`: DPSPs: definitions, registration date, deductions, connected beneficiaries, appropriations and revocation (147)
+- `S147_1/RppRegistration.lean`: RPPs: registration, interim status, amendments, administrators and revocation (147.1(2) to (17))
+- `S148_1/FuneralArrangements.lean`: Eligible funeral arrangements (148.1)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

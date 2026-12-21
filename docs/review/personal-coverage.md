@@ -185,13 +185,22 @@ RRIF registration and the fund trust (`RrifRules`, R690): the registration condi
 
 FHSA administration (`FhsaAdministration`, R691): the arrangement's conditions, the trust's tax and the issuer's limited liability, split transfers, pledges, successor holders and death distributions, and when an FHSA ceases (146.6(2) to (4), (8) to (18)).
 
+TFSA remnants (`TfsaCessation`, R692): the holder's joint liability and the issuer's cap for business tax, annuity contracts and deposits that cease to be TFSAs, and the exclusivity rule (146.2(6.1), (10) to (13)).
+
+RPP annuity contracts (`RppAnnuityContracts`, R693): buying an annuity with pension benefits, material amendments and substitutions, and breakdown and commutation transfers (147.4(1) to (5)).
+
+The remaining DPSP rules (`DpspRemnants`, R694): the definitions, the registration date, the employer's deduction limits, connected beneficiaries, elected shares, appropriations, revocation and off-market trades (147(1), (1.1), (5) to (7), (9), (9.1), (10.3) to (10.5), (13) to (18)).
+
+RPP registration and revocation (`RppRegistration`, R695): registration conditions and effective dates, interim status pending a decision, amendments, resident administrators, the notices of intent and revocation, and the plan as registered (147.1(2) to (6), (11) to (17)).
+
+Eligible funeral arrangements (`FuneralArrangements`, R696): the definition and contribution limits, the exemption for growth and services, refunds and transfers (148.1).
+
 ## Still to encode
 
 | Area | Provisions |
 |---|---|
-| Other registered plans | the remaining DPSP rules (147(1), (1.1), (5) to (7), (9), (9.1), (10.3) to (10.5), (13) to (18)); RPP registration and revocation (147.1(2) to (6), (11) to (17)); amended RPP annuity contracts (147.4); TFSA remnants (146.2(6.1), (10) to (13)) |
 | Registered plan taxes | over-contributions and non-qualified investments of RRSPs, RRIFs, DPSPs and RESPs (204.1 to 204.7, 207.1 to 207.4); the Part XI.01 rules on advantages and prohibited investments (207.01(2) to (13)); RCA remnants (207.6(2) to (6), 207.71); prohibited investments of PRPPs and RPPs (207.9) |
 | Benefits and credits | Canada child benefit special rules (122.61(1.2), (3), (3.1), (4), (6), (6.1), (7), 122.62, 122.63); Canada workers benefit advances (122.7(1.1), (1.2), (10) to (12), 122.72); GST credit administration (122.5(2), (6.1), (6.2), (7)); the Canada training credit's bankruptcy rule (122.91(3)) |
-| Liability and other | eligible funeral arrangements (148.1); gift and tuition remnants (118.1(2), (2.1), (28), (29), 118.5(1.1) to (4)); trust remnants (108(1.1), (3) to (4.1)) |
+| Liability and other | gift and tuition remnants (118.1(2), (2.1), (28), (29), 118.5(1.1) to (4)); trust remnants (108(1.1), (3) to (4.1)) |
 
 Section 58 (annuity contracts made before June 25, 1940) is obsolete and is left out, as are the late designations for trusts' 1994 capital gains elections (104(21.01) to (21.03)), whose filing deadlines have long passed. So are the transitional rules for RDSP rollovers on deaths from 2008 to 2010 (60.02(3) to (6)) and the RRIF and variable benefit recontribution deductions for 2008 and 2015 (60.021, 60.022). The exempt capital gains balance exists only for years ending before 2005, so 39.1(2) and (7) are spent too.

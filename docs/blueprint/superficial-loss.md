@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 731 statements:** 712 proven, 16 encoded, 3 not formalized.
+**Status of the 736 statements:** 717 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -730,17 +730,22 @@ graph TD
   n717["R689 · RRSPs: security, non-arm's-length trades, estate designations and other rules"]:::proven
   n718["R690 · RRIFs: registration, the fund trust's tax, security, amendments and transfers"]:::proven
   n719["R691 · FHSAs: the arrangement's conditions, the trust's tax, transfers, death and cessation"]:::proven
-  n720["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n721["R87 · The student loan interest credit"]:::proven
-  n722["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n723["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
-  n724["R35 · An individual's year, to taxable income and tax"]:::proven
-  n725["R48 · The minimum tax"]:::proven
-  n726["R11 · The principal residence exemption"]:::proven
-  n727["R2 · Cost of the substituted property"]:::proven
-  n728["N1 · Inputs decided by other provisions"]:::notFormalized
-  n729["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n730["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n720["R692 · TFSAs: the issuer's capped liability, contracts and deposits that cease to be TFSAs, and exclusivity"]:::proven
+  n721["R693 · Annuity contracts bought with RPP benefits: purchase, amendment, substitution and transfers"]:::proven
+  n722["R694 · DPSPs: definitions, registration date, deductions, connected beneficiaries, appropriations and revocation"]:::proven
+  n723["R695 · RPPs: registration, interim status, amendments, administrators and revocation"]:::proven
+  n724["R696 · Eligible funeral arrangements"]:::proven
+  n725["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n726["R87 · The student loan interest credit"]:::proven
+  n727["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n728["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
+  n729["R35 · An individual's year, to taxable income and tax"]:::proven
+  n730["R48 · The minimum tax"]:::proven
+  n731["R11 · The principal residence exemption"]:::proven
+  n732["R2 · Cost of the substituted property"]:::proven
+  n733["N1 · Inputs decided by other provisions"]:::notFormalized
+  n734["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n735["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1880,60 +1885,60 @@ graph TD
   n129 --> n650
   n650 --> n701
   n717 --> n718
-  n44 --> n720
-  n45 --> n720
-  n57 --> n720
-  n60 --> n720
-  n77 --> n720
-  n78 --> n720
-  n80 --> n720
-  n101 --> n720
-  n102 --> n720
-  n103 --> n720
-  n722 --> n723
-  n44 --> n724
-  n45 --> n724
-  n53 --> n724
-  n55 --> n724
-  n56 --> n724
-  n58 --> n724
-  n73 --> n724
-  n74 --> n724
-  n75 --> n724
-  n76 --> n724
-  n81 --> n724
-  n82 --> n724
-  n83 --> n724
-  n84 --> n724
-  n85 --> n724
-  n87 --> n724
-  n88 --> n724
-  n89 --> n724
-  n90 --> n724
-  n91 --> n724
-  n92 --> n724
-  n93 --> n724
-  n94 --> n724
-  n97 --> n724
-  n100 --> n724
-  n721 --> n724
-  n722 --> n724
-  n724 --> n725
-  n44 --> n726
-  n50 --> n726
-  n11 --> n727
-  n1 --> n728
-  n5 --> n728
-  n6 --> n728
-  n8 --> n728
-  n37 --> n728
+  n44 --> n725
+  n45 --> n725
+  n57 --> n725
+  n60 --> n725
+  n77 --> n725
+  n78 --> n725
+  n80 --> n725
+  n101 --> n725
+  n102 --> n725
+  n103 --> n725
   n727 --> n728
-  n38 --> n728
-  n30 --> n729
-  n32 --> n730
-  n34 --> n730
-  n39 --> n730
-  n42 --> n730
+  n44 --> n729
+  n45 --> n729
+  n53 --> n729
+  n55 --> n729
+  n56 --> n729
+  n58 --> n729
+  n73 --> n729
+  n74 --> n729
+  n75 --> n729
+  n76 --> n729
+  n81 --> n729
+  n82 --> n729
+  n83 --> n729
+  n84 --> n729
+  n85 --> n729
+  n87 --> n729
+  n88 --> n729
+  n89 --> n729
+  n90 --> n729
+  n91 --> n729
+  n92 --> n729
+  n93 --> n729
+  n94 --> n729
+  n97 --> n729
+  n100 --> n729
+  n726 --> n729
+  n727 --> n729
+  n729 --> n730
+  n44 --> n731
+  n50 --> n731
+  n11 --> n732
+  n1 --> n733
+  n5 --> n733
+  n6 --> n733
+  n8 --> n733
+  n37 --> n733
+  n732 --> n733
+  n38 --> n733
+  n30 --> n734
+  n32 --> n735
+  n34 --> n735
+  n39 --> n735
+  n42 --> n735
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2670,17 +2675,22 @@ graph TD
   n717["R689"]:::proven
   n718["R690"]:::proven
   n719["R691"]:::proven
-  n720["R70"]:::proven
-  n721["R87"]:::proven
-  n722["R94"]:::proven
-  n723["R609"]:::proven
-  n724["R35"]:::proven
-  n725["R48"]:::proven
-  n726["R11"]:::proven
-  n727["R2"]:::proven
-  n728["N1"]:::notFormalized
-  n729["N2"]:::notFormalized
-  n730["N4"]:::notFormalized
+  n720["R692"]:::proven
+  n721["R693"]:::proven
+  n722["R694"]:::proven
+  n723["R695"]:::proven
+  n724["R696"]:::proven
+  n725["R70"]:::proven
+  n726["R87"]:::proven
+  n727["R94"]:::proven
+  n728["R609"]:::proven
+  n729["R35"]:::proven
+  n730["R48"]:::proven
+  n731["R11"]:::proven
+  n732["R2"]:::proven
+  n733["N1"]:::notFormalized
+  n734["N2"]:::notFormalized
+  n735["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3908,69 +3918,69 @@ graph TD
   n129 --> n650
   n650 --> n701
   n717 --> n718
-  n44 --> n720
-  n57 --> n720
-  n45 --> n720
-  n101 --> n720
-  n102 --> n720
-  n103 --> n720
-  n78 --> n720
-  n77 --> n720
-  n80 --> n720
-  n60 -.-> n720
-  n722 --> n723
-  n93 --> n724
-  n55 --> n724
-  n94 --> n724
-  n81 --> n724
-  n91 --> n724
-  n84 --> n724
-  n58 --> n724
-  n87 --> n724
-  n97 --> n724
-  n722 --> n724
-  n44 --> n724
-  n73 --> n724
-  n56 --> n724
-  n100 --> n724
-  n92 --> n724
-  n85 --> n724
-  n53 --> n724
-  n45 --> n724
-  n89 --> n724
-  n90 --> n724
-  n721 --> n724
-  n82 --> n724
-  n74 --> n724
-  n83 --> n724
-  n76 --> n724
-  n75 --> n724
-  n88 -.-> n724
-  n55 --> n725
-  n724 --> n725
-  n81 --> n725
-  n91 --> n725
-  n84 --> n725
-  n58 --> n725
-  n87 --> n725
-  n73 --> n725
+  n44 --> n725
+  n57 --> n725
   n45 --> n725
-  n100 --> n725
-  n44 -.-> n726
-  n50 -.-> n726
-  n11 -.-> n727
-  n1 -.-> n728
-  n5 -.-> n728
-  n6 -.-> n728
-  n8 -.-> n728
-  n37 -.-> n728
-  n727 -.-> n728
-  n38 -.-> n728
-  n30 -.-> n729
-  n32 -.-> n730
-  n34 -.-> n730
-  n39 -.-> n730
-  n42 -.-> n730
+  n101 --> n725
+  n102 --> n725
+  n103 --> n725
+  n78 --> n725
+  n77 --> n725
+  n80 --> n725
+  n60 -.-> n725
+  n727 --> n728
+  n93 --> n729
+  n55 --> n729
+  n94 --> n729
+  n81 --> n729
+  n91 --> n729
+  n84 --> n729
+  n58 --> n729
+  n87 --> n729
+  n97 --> n729
+  n727 --> n729
+  n44 --> n729
+  n73 --> n729
+  n56 --> n729
+  n100 --> n729
+  n92 --> n729
+  n85 --> n729
+  n53 --> n729
+  n45 --> n729
+  n89 --> n729
+  n90 --> n729
+  n726 --> n729
+  n82 --> n729
+  n74 --> n729
+  n83 --> n729
+  n76 --> n729
+  n75 --> n729
+  n88 -.-> n729
+  n55 --> n730
+  n729 --> n730
+  n81 --> n730
+  n91 --> n730
+  n84 --> n730
+  n58 --> n730
+  n87 --> n730
+  n73 --> n730
+  n45 --> n730
+  n100 --> n730
+  n44 -.-> n731
+  n50 -.-> n731
+  n11 -.-> n732
+  n1 -.-> n733
+  n5 -.-> n733
+  n6 -.-> n733
+  n8 -.-> n733
+  n37 -.-> n733
+  n732 -.-> n733
+  n38 -.-> n733
+  n30 -.-> n734
+  n32 -.-> n735
+  n34 -.-> n735
+  n39 -.-> n735
+  n42 -.-> n735
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -9749,6 +9759,46 @@ A retirement income fund is registered only if its terms meet 146.3(2)(a) to (h)
 An FHSA must meet the conditions in 146.6(2); its trust pays tax only on business and non-qualified investment income, the holder sharing liability for the business part and the issuer capped at the property it controls plus later distributions; transfers are split between the (7) part and the rest; pledges are included and released; a qualifying surviving successor holder carries on the FHSA unless it is moved out untouched in time; death distributions are the beneficiaries' income, with survivor designations through the estate; and the arrangement ends at the earliest of its end dates, or a later ministerial date, with a deemed receipt of its value. Proven: a transfer's two parts add up to it; the issuer's liability is capped; a survivor who is not a qualifying individual never carries on the FHSA; and without an extension the FHSA ends by the end of the participation period.
 
 **Lean:** [`Canteen.ITA.FhsaAdministration.Terms`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L37), [`Canteen.ITA.FhsaAdministration.conditions`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L50), [`Canteen.ITA.FhsaAdministration.qualifying`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L57), [`Canteen.ITA.FhsaAdministration.trustTaxable`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L59), [`Canteen.ITA.FhsaAdministration.issuerLiability`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L62), [`Canteen.ITA.FhsaAdministration.splitTransfer`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L66), [`Canteen.ITA.FhsaAdministration.pledgeInclusion`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L70), [`Canteen.ITA.FhsaAdministration.releaseDeduction`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L72), [`Canteen.ITA.FhsaAdministration.Survivor`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L74), [`Canteen.ITA.FhsaAdministration.newArrangement`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L83), [`Canteen.ITA.FhsaAdministration.designated`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L87), [`Canteen.ITA.FhsaAdministration.representativeIncluded`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L90), [`Canteen.ITA.FhsaAdministration.ceaseYear`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L92), [`Canteen.ITA.FhsaAdministration.Recipient`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L101), [`Canteen.ITA.FhsaAdministration.cessationRecipient`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L106), [`Canteen.ITA.FhsaAdministration.explain`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L108), [`Canteen.ITA.FhsaAdministration.split_adds`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L116), [`Canteen.ITA.FhsaAdministration.issuer_capped`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L121), [`Canteen.ITA.FhsaAdministration.nonqualifying_survivor`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L124), [`Canteen.ITA.FhsaAdministration.cease_le`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L128), [`Canteen.ITA.FhsaAdministration.explain_sound`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L133)
+
+### R692. TFSAs: the issuer's capped liability, contracts and deposits that cease to be TFSAs, and exclusivity
+
+**Status:** proven · **Citation:** ITA 146.2(6.1), (10) to (13)
+
+When a TFSA trust owes tax on business income, the holder is jointly liable and the issuer's liability is capped at the trust's property it controls plus distributions after the assessment; an annuity contract or deposit that ceases to be a TFSA is disposed of and reacquired at fair market value, a contract becoming a separate contract; and a qualifying arrangement is never an RRSP, RESP, RRIF or RDSP. Proven: the issuer's liability is capped; proceeds equal the new cost; and a qualifying arrangement is never an RRSP.
+
+**Lean:** [`Canteen.ITA.TfsaCessation.issuerLiability`](../../Canteen/ITA/S146_2/TfsaCessation.lean#L25), [`Canteen.ITA.TfsaCessation.holderLiability`](../../Canteen/ITA/S146_2/TfsaCessation.lean#L29), [`Canteen.ITA.TfsaCessation.Kind`](../../Canteen/ITA/S146_2/TfsaCessation.lean#L32), [`Canteen.ITA.TfsaCessation.Cessation`](../../Canteen/ITA/S146_2/TfsaCessation.lean#L37), [`Canteen.ITA.TfsaCessation.cease`](../../Canteen/ITA/S146_2/TfsaCessation.lean#L44), [`Canteen.ITA.TfsaCessation.Plan`](../../Canteen/ITA/S146_2/TfsaCessation.lean#L47), [`Canteen.ITA.TfsaCessation.canBe`](../../Canteen/ITA/S146_2/TfsaCessation.lean#L52), [`Canteen.ITA.TfsaCessation.explain`](../../Canteen/ITA/S146_2/TfsaCessation.lean#L55), [`Canteen.ITA.TfsaCessation.issuer_capped`](../../Canteen/ITA/S146_2/TfsaCessation.lean#L64), [`Canteen.ITA.TfsaCessation.proceeds_eq_cost`](../../Canteen/ITA/S146_2/TfsaCessation.lean#L67), [`Canteen.ITA.TfsaCessation.not_rrsp`](../../Canteen/ITA/S146_2/TfsaCessation.lean#L70), [`Canteen.ITA.TfsaCessation.explain_sound`](../../Canteen/ITA/S146_2/TfsaCessation.lean#L73)
+
+### R693. Annuity contracts bought with RPP benefits: purchase, amendment, substitution and transfers
+
+**Status:** proven · **Citation:** ITA 147.4(1) to (5)
+
+An annuity contract bought from a licensed provider in satisfaction of RPP benefits, with rights not materially different from the plan's, no further premiums, a plan in good standing and no RRSP or RRIF route, is not a receipt from the plan, and its payments are RPP payments; a material amendment (other than deferring to 71 or a demutualization enhancement) is a pension receipt of the interest's value and creates a separate contract; a substitution continues the contract unless its rights differ materially; and transfers on a breakdown or under pension law commutation are treated as from the RPP. Proven: a deferral to 71 never triggers income; a contract bought through an RRSP or RRIF is outside (1); and a substitution with the same rights is a continuation.
+
+**Lean:** [`Canteen.ITA.RppAnnuityContracts.Purchase`](../../Canteen/ITA/S147_4/RppAnnuityContracts.lean#L30), [`Canteen.ITA.RppAnnuityContracts.conditions`](../../Canteen/ITA/S147_4/RppAnnuityContracts.lean#L40), [`Canteen.ITA.RppAnnuityContracts.applies`](../../Canteen/ITA/S147_4/RppAnnuityContracts.lean#L45), [`Canteen.ITA.RppAnnuityContracts.receivedOnPurchase`](../../Canteen/ITA/S147_4/RppAnnuityContracts.lean#L47), [`Canteen.ITA.RppAnnuityContracts.Amendment`](../../Canteen/ITA/S147_4/RppAnnuityContracts.lean#L50), [`Canteen.ITA.RppAnnuityContracts.Outcome`](../../Canteen/ITA/S147_4/RppAnnuityContracts.lean#L55), [`Canteen.ITA.RppAnnuityContracts.amend`](../../Canteen/ITA/S147_4/RppAnnuityContracts.lean#L61), [`Canteen.ITA.RppAnnuityContracts.substitute`](../../Canteen/ITA/S147_4/RppAnnuityContracts.lean#L65), [`Canteen.ITA.RppAnnuityContracts.Reason`](../../Canteen/ITA/S147_4/RppAnnuityContracts.lean#L71), [`Canteen.ITA.RppAnnuityContracts.treatedAsFromPlan`](../../Canteen/ITA/S147_4/RppAnnuityContracts.lean#L76), [`Canteen.ITA.RppAnnuityContracts.explain`](../../Canteen/ITA/S147_4/RppAnnuityContracts.lean#L78), [`Canteen.ITA.RppAnnuityContracts.defer_free`](../../Canteen/ITA/S147_4/RppAnnuityContracts.lean#L85), [`Canteen.ITA.RppAnnuityContracts.via_rrsp`](../../Canteen/ITA/S147_4/RppAnnuityContracts.lean#L89), [`Canteen.ITA.RppAnnuityContracts.same_rights`](../../Canteen/ITA/S147_4/RppAnnuityContracts.lean#L93), [`Canteen.ITA.RppAnnuityContracts.explain_sound`](../../Canteen/ITA/S147_4/RppAnnuityContracts.lean#L97)
+
+### R694. DPSPs: definitions, registration date, deductions, connected beneficiaries, appropriations and revocation
+
+**Status:** proven · **Citation:** ITA 147(1), (1.1), (5) to (7), (9), (9.1), (10.3) to (10.5), (13) to (18)
+
+A profit sharing plan is one whose payments are computed by reference to, or made out of, profits; a DPSP is registered from its application or a later commencement date, is not an employees profit sharing plan, and its trust is exempt; the employer deducts nothing paid for a connected beneficiary or to a revoked plan, and only what the Minister permits if the (5.1) limits fail; a connected beneficiary includes allocations from contributions and forfeitures; elected shares give income on disposal or emigration; appropriations to the employer are its income unless repaid in time outside a series; a revoked plan waits a year, loses the exemption and deductions; and off-market trades are amounts received from the plan. Proven: nothing is deductible for a connected beneficiary; the deduction never exceeds the payment; registration never precedes the application; and a timely repayment avoids the appropriation inclusion.
+
+**Lean:** [`Canteen.ITA.DpspRemnants.profitSharing`](../../Canteen/ITA/S147/DpspRemnants.lean#L37), [`Canteen.ITA.DpspRemnants.registeredFrom`](../../Canteen/ITA/S147/DpspRemnants.lean#L41), [`Canteen.ITA.DpspRemnants.paymentYear`](../../Canteen/ITA/S147/DpspRemnants.lean#L47), [`Canteen.ITA.DpspRemnants.Payment`](../../Canteen/ITA/S147/DpspRemnants.lean#L51), [`Canteen.ITA.DpspRemnants.employerDeduction`](../../Canteen/ITA/S147/DpspRemnants.lean#L64), [`Canteen.ITA.DpspRemnants.connectedInclusion`](../../Canteen/ITA/S147/DpspRemnants.lean#L69), [`Canteen.ITA.DpspRemnants.electedShareInclusion`](../../Canteen/ITA/S147/DpspRemnants.lean#L73), [`Canteen.ITA.DpspRemnants.appropriationIncluded`](../../Canteen/ITA/S147/DpspRemnants.lean#L76), [`Canteen.ITA.DpspRemnants.reRegistrable`](../../Canteen/ITA/S147/DpspRemnants.lean#L80), [`Canteen.ITA.DpspRemnants.trustExempt`](../../Canteen/ITA/S147/DpspRemnants.lean#L83), [`Canteen.ITA.DpspRemnants.offMarketReceived`](../../Canteen/ITA/S147/DpspRemnants.lean#L86), [`Canteen.ITA.DpspRemnants.explain`](../../Canteen/ITA/S147/DpspRemnants.lean#L90), [`Canteen.ITA.DpspRemnants.connected_none`](../../Canteen/ITA/S147/DpspRemnants.lean#L102), [`Canteen.ITA.DpspRemnants.deduction_le`](../../Canteen/ITA/S147/DpspRemnants.lean#L106), [`Canteen.ITA.DpspRemnants.registered_after`](../../Canteen/ITA/S147/DpspRemnants.lean#L115), [`Canteen.ITA.DpspRemnants.repaid_free`](../../Canteen/ITA/S147/DpspRemnants.lean#L121), [`Canteen.ITA.DpspRemnants.explain_sound`](../../Canteen/ITA/S147/DpspRemnants.lean#L125)
+
+### R695. RPPs: registration, interim status, amendments, administrators and revocation
+
+**Status:** proven · **Citation:** ITA 147.1(2) to (6), (11) to (17)
+
+A pension plan is registered on the administrator's prescribed application if it meets the prescribed conditions and any required pension standards application has been made, from the later of January 1 of the application year and the plan's start; pending a decision it is deemed registered, and if refused, never was; amendments need acceptance; a majority of the administrators must be resident unless permitted; and the Minister may give a notice of intent on listed grounds, then a notice of revocation 30 days later (or on the administrator's application) from a date no earlier than the failure, effective unless the Federal Court of Appeal orders otherwise. Proven: registration never precedes January 1 of the application year; a refused plan is never treated as registered; revocation without the administrator's application waits 30 days; and a court order stops it.
+
+**Lean:** [`Canteen.ITA.RppRegistration.jan1`](../../Canteen/ITA/S147_1/RppRegistration.lean#L34), [`Canteen.ITA.RppRegistration.effectiveFrom`](../../Canteen/ITA/S147_1/RppRegistration.lean#L37), [`Canteen.ITA.RppRegistration.registrable`](../../Canteen/ITA/S147_1/RppRegistration.lean#L40), [`Canteen.ITA.RppRegistration.interimFrom`](../../Canteen/ITA/S147_1/RppRegistration.lean#L44), [`Canteen.ITA.RppRegistration.treatedRegistered`](../../Canteen/ITA/S147_1/RppRegistration.lean#L47), [`Canteen.ITA.RppRegistration.amendmentAcceptable`](../../Canteen/ITA/S147_1/RppRegistration.lean#L55), [`Canteen.ITA.RppRegistration.administratorOk`](../../Canteen/ITA/S147_1/RppRegistration.lean#L58), [`Canteen.ITA.RppRegistration.Ground`](../../Canteen/ITA/S147_1/RppRegistration.lean#L62), [`Canteen.ITA.RppRegistration.revocationDateOk`](../../Canteen/ITA/S147_1/RppRegistration.lean#L68), [`Canteen.ITA.RppRegistration.earliestRevocationNotice`](../../Canteen/ITA/S147_1/RppRegistration.lean#L72), [`Canteen.ITA.RppRegistration.revoked`](../../Canteen/ITA/S147_1/RppRegistration.lean#L76), [`Canteen.ITA.RppRegistration.asRegistered`](../../Canteen/ITA/S147_1/RppRegistration.lean#L79), [`Canteen.ITA.RppRegistration.explain`](../../Canteen/ITA/S147_1/RppRegistration.lean#L82), [`Canteen.ITA.RppRegistration.not_before_year`](../../Canteen/ITA/S147_1/RppRegistration.lean#L90), [`Canteen.ITA.RppRegistration.refused_never`](../../Canteen/ITA/S147_1/RppRegistration.lean#L93), [`Canteen.ITA.RppRegistration.thirty_days`](../../Canteen/ITA/S147_1/RppRegistration.lean#L96), [`Canteen.ITA.RppRegistration.court_stops`](../../Canteen/ITA/S147_1/RppRegistration.lean#L99), [`Canteen.ITA.RppRegistration.explain_sound`](../../Canteen/ITA/S147_1/RppRegistration.lean#L102)
+
+### R696. Eligible funeral arrangements
+
+**Status:** proven · **Citation:** ITA 148.1(1) to (5)
+
+An arrangement kept by a licensed provider, with resident custodians, solely to fund that provider's funeral or cemetery services, with contributions per individual of at most $15,000 (funeral), $20,000 (cemetery) or $35,000 (both), is an eligible funeral arrangement; its growth and the services it pays for are not income; a refund is income from property up to the balance plus services paid less net contributions; and a transfer is a deemed distribution and new contribution unless the whole balance of the same individual moves and the old arrangement ends. Proven: the income never exceeds the refund; a refund with nothing earned is not income; and a whole-balance rollover is not a distribution.
+
+**Lean:** [`Canteen.ITA.FuneralArrangements.Coverage`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L29), [`Canteen.ITA.FuneralArrangements.limit`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L33), [`Canteen.ITA.FuneralArrangements.Arrangement`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L39), [`Canteen.ITA.FuneralArrangements.conditions`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L48), [`Canteen.ITA.FuneralArrangements.eligible`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L53), [`Canteen.ITA.FuneralArrangements.Refund`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L55), [`Canteen.ITA.FuneralArrangements.Refund.c`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L68), [`Canteen.ITA.FuneralArrangements.Refund.income`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L70), [`Canteen.ITA.FuneralArrangements.deemedDistribution`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L73), [`Canteen.ITA.FuneralArrangements.deemedRecipientIsTransferor`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L77), [`Canteen.ITA.FuneralArrangements.explain`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L80), [`Canteen.ITA.FuneralArrangements.income_le`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L91), [`Canteen.ITA.FuneralArrangements.return_of_capital`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L94), [`Canteen.ITA.FuneralArrangements.rollover`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L99), [`Canteen.ITA.FuneralArrangements.explain_sound`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L102)
 
 ### R70. A corporation's year, to taxable income and tax
 

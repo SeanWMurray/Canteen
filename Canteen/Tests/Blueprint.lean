@@ -788,6 +788,11 @@ R688: proven
 R689: proven
 R690: proven
 R691: proven
+R692: proven
+R693: proven
+R694: proven
+R695: proven
+R696: proven
 R70: proven
 R87: proven
 R94: proven

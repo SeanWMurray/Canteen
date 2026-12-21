@@ -719,6 +719,11 @@ import Canteen.ITA.S146.RrspRegistration
 import Canteen.ITA.S146.RrspOtherRules
 import Canteen.ITA.S146_3.RrifRules
 import Canteen.ITA.S146_6.FhsaAdministration
+import Canteen.ITA.S146_2.TfsaCessation
+import Canteen.ITA.S147_4.RppAnnuityContracts
+import Canteen.ITA.S147.DpspRemnants
+import Canteen.ITA.S147_1.RppRegistration
+import Canteen.ITA.S148_1.FuneralArrangements
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1485,3 +1490,8 @@ import Canteen.Tests.RrspRegistration
 import Canteen.Tests.RrspOtherRules
 import Canteen.Tests.RrifRules
 import Canteen.Tests.FhsaAdministration
+import Canteen.Tests.TfsaCessation
+import Canteen.Tests.RppAnnuityContracts
+import Canteen.Tests.DpspRemnants
+import Canteen.Tests.RppRegistration
+import Canteen.Tests.FuneralArrangements

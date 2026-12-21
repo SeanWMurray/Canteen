@@ -690,6 +690,11 @@ import Canteen.ITA.S146.RrspRegistration
 import Canteen.ITA.S146.RrspOtherRules
 import Canteen.ITA.S146_3.RrifRules
 import Canteen.ITA.S146_6.FhsaAdministration
+import Canteen.ITA.S146_2.TfsaCessation
+import Canteen.ITA.S147_4.RppAnnuityContracts
+import Canteen.ITA.S147.DpspRemnants
+import Canteen.ITA.S147_1.RppRegistration
+import Canteen.ITA.S148_1.FuneralArrangements
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -10918,6 +10923,88 @@ def blueprint : Blueprint where
             ``FhsaAdministration.split_adds, ``FhsaAdministration.issuer_capped,
             ``FhsaAdministration.nonqualifying_survivor, ``FhsaAdministration.cease_le,
             ``FhsaAdministration.explain_sound],
+          uses := [] },
+        { id := "R692", kind := .law, title := "TFSAs: the issuer's capped liability, contracts and deposits that cease to be TFSAs, and exclusivity", citation := "ITA 146.2(6.1), (10) to (13)"
+          statement := "When a TFSA trust owes tax on business income, the holder is jointly liable and the issuer's liability " ++
+            "is capped at the trust's property it controls plus distributions after the assessment; an annuity " ++
+            "contract or deposit that ceases to be a TFSA is disposed of and reacquired at fair market value, a " ++
+            "contract becoming a separate contract; and a qualifying arrangement is never an RRSP, RESP, RRIF or " ++
+            "RDSP. Proven: the issuer's liability is capped; proceeds equal the new cost; and a qualifying " ++
+            "arrangement is never an RRSP."
+          lean := [``TfsaCessation.issuerLiability, ``TfsaCessation.holderLiability, ``TfsaCessation.Kind,
+            ``TfsaCessation.Cessation, ``TfsaCessation.cease, ``TfsaCessation.Plan, ``TfsaCessation.canBe,
+            ``TfsaCessation.explain, ``TfsaCessation.issuer_capped, ``TfsaCessation.proceeds_eq_cost,
+            ``TfsaCessation.not_rrsp, ``TfsaCessation.explain_sound],
+          uses := [] },
+        { id := "R693", kind := .law, title := "Annuity contracts bought with RPP benefits: purchase, amendment, substitution and transfers", citation := "ITA 147.4(1) to (5)"
+          statement := "An annuity contract bought from a licensed provider in satisfaction of RPP benefits, with rights not " ++
+            "materially different from the plan's, no further premiums, a plan in good standing and no RRSP or RRIF " ++
+            "route, is not a receipt from the plan, and its payments are RPP payments; a material amendment (other " ++
+            "than deferring to 71 or a demutualization enhancement) is a pension receipt of the interest's value and " ++
+            "creates a separate contract; a substitution continues the contract unless its rights differ materially; " ++
+            "and transfers on a breakdown or under pension law commutation are treated as from the RPP. Proven: a " ++
+            "deferral to 71 never triggers income; a contract bought through an RRSP or RRIF is outside (1); and a " ++
+            "substitution with the same rights is a continuation."
+          lean := [``RppAnnuityContracts.Purchase, ``RppAnnuityContracts.conditions,
+            ``RppAnnuityContracts.applies, ``RppAnnuityContracts.receivedOnPurchase,
+            ``RppAnnuityContracts.Amendment, ``RppAnnuityContracts.Outcome, ``RppAnnuityContracts.amend,
+            ``RppAnnuityContracts.substitute, ``RppAnnuityContracts.Reason,
+            ``RppAnnuityContracts.treatedAsFromPlan, ``RppAnnuityContracts.explain,
+            ``RppAnnuityContracts.defer_free, ``RppAnnuityContracts.via_rrsp,
+            ``RppAnnuityContracts.same_rights, ``RppAnnuityContracts.explain_sound],
+          uses := [] },
+        { id := "R694", kind := .law, title := "DPSPs: definitions, registration date, deductions, connected beneficiaries, appropriations and revocation", citation := "ITA 147(1), (1.1), (5) to (7), (9), (9.1), (10.3) to (10.5), (13) to (18)"
+          statement := "A profit sharing plan is one whose payments are computed by reference to, or made out of, profits; a " ++
+            "DPSP is registered from its application or a later commencement date, is not an employees profit sharing " ++
+            "plan, and its trust is exempt; the employer deducts nothing paid for a connected beneficiary or to a " ++
+            "revoked plan, and only what the Minister permits if the (5.1) limits fail; a connected beneficiary " ++
+            "includes allocations from contributions and forfeitures; elected shares give income on disposal or " ++
+            "emigration; appropriations to the employer are its income unless repaid in time outside a series; a " ++
+            "revoked plan waits a year, loses the exemption and deductions; and off-market trades are amounts " ++
+            "received from the plan. Proven: nothing is deductible for a connected beneficiary; the deduction never " ++
+            "exceeds the payment; registration never precedes the application; and a timely repayment avoids the " ++
+            "appropriation inclusion."
+          lean := [``DpspRemnants.profitSharing, ``DpspRemnants.registeredFrom, ``DpspRemnants.paymentYear,
+            ``DpspRemnants.Payment, ``DpspRemnants.employerDeduction, ``DpspRemnants.connectedInclusion,
+            ``DpspRemnants.electedShareInclusion, ``DpspRemnants.appropriationIncluded,
+            ``DpspRemnants.reRegistrable, ``DpspRemnants.trustExempt, ``DpspRemnants.offMarketReceived,
+            ``DpspRemnants.explain, ``DpspRemnants.connected_none, ``DpspRemnants.deduction_le,
+            ``DpspRemnants.registered_after, ``DpspRemnants.repaid_free, ``DpspRemnants.explain_sound],
+          uses := [] },
+        { id := "R695", kind := .law, title := "RPPs: registration, interim status, amendments, administrators and revocation", citation := "ITA 147.1(2) to (6), (11) to (17)"
+          statement := "A pension plan is registered on the administrator's prescribed application if it meets the prescribed " ++
+            "conditions and any required pension standards application has been made, from the later of January 1 of " ++
+            "the application year and the plan's start; pending a decision it is deemed registered, and if refused, " ++
+            "never was; amendments need acceptance; a majority of the administrators must be resident unless " ++
+            "permitted; and the Minister may give a notice of intent on listed grounds, then a notice of revocation " ++
+            "30 days later (or on the administrator's application) from a date no earlier than the failure, effective " ++
+            "unless the Federal Court of Appeal orders otherwise. Proven: registration never precedes January 1 of " ++
+            "the application year; a refused plan is never treated as registered; revocation without the " ++
+            "administrator's application waits 30 days; and a court order stops it."
+          lean := [``RppRegistration.jan1, ``RppRegistration.effectiveFrom, ``RppRegistration.registrable,
+            ``RppRegistration.interimFrom, ``RppRegistration.treatedRegistered,
+            ``RppRegistration.amendmentAcceptable, ``RppRegistration.administratorOk,
+            ``RppRegistration.Ground, ``RppRegistration.revocationDateOk,
+            ``RppRegistration.earliestRevocationNotice, ``RppRegistration.revoked,
+            ``RppRegistration.asRegistered, ``RppRegistration.explain, ``RppRegistration.not_before_year,
+            ``RppRegistration.refused_never, ``RppRegistration.thirty_days, ``RppRegistration.court_stops,
+            ``RppRegistration.explain_sound],
+          uses := [] },
+        { id := "R696", kind := .law, title := "Eligible funeral arrangements", citation := "ITA 148.1(1) to (5)"
+          statement := "An arrangement kept by a licensed provider, with resident custodians, solely to fund that provider's " ++
+            "funeral or cemetery services, with contributions per individual of at most $15,000 (funeral), $20,000 " ++
+            "(cemetery) or $35,000 (both), is an eligible funeral arrangement; its growth and the services it pays " ++
+            "for are not income; a refund is income from property up to the balance plus services paid less net " ++
+            "contributions; and a transfer is a deemed distribution and new contribution unless the whole balance of " ++
+            "the same individual moves and the old arrangement ends. Proven: the income never exceeds the refund; a " ++
+            "refund with nothing earned is not income; and a whole-balance rollover is not a distribution."
+          lean := [``FuneralArrangements.Coverage, ``FuneralArrangements.limit,
+            ``FuneralArrangements.Arrangement, ``FuneralArrangements.conditions,
+            ``FuneralArrangements.eligible, ``FuneralArrangements.Refund, ``FuneralArrangements.Refund.c,
+            ``FuneralArrangements.Refund.income, ``FuneralArrangements.deemedDistribution,
+            ``FuneralArrangements.deemedRecipientIsTransferor, ``FuneralArrangements.explain,
+            ``FuneralArrangements.income_le, ``FuneralArrangements.return_of_capital,
+            ``FuneralArrangements.rollover, ``FuneralArrangements.explain_sound],
           uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

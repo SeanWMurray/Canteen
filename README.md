@@ -757,6 +757,11 @@ Canteen/
     S146/RrspOtherRules.lean      ITA 146(5.201) to (22): other RRSP rules
     S146_3/RrifRules.lean         ITA 146.3(2) to (15): RRIF registration and the fund trust
     S146_6/FhsaAdministration.leanITA 146.6(2) to (18): FHSA administration
+    S146_2/TfsaCessation.lean     ITA 146.2(6.1), (10) to (13): TFSA remnants
+    S147_4/RppAnnuityContracts.leanITA 147.4: annuity contracts bought with RPP benefits
+    S147/DpspRemnants.lean        ITA 147(1) to (18): the remaining DPSP rules
+    S147_1/RppRegistration.lean   ITA 147.1(2) to (17): RPP registration and revocation
+    S148_1/FuneralArrangements.leanITA 148.1: eligible funeral arrangements
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not
