@@ -752,6 +752,11 @@ Canteen/
     S54_1/JobRelocation.lean      ITA 54.1: principal residence during a job relocation
     S127_4/LabourSponsoredCredit.leanITA 127.4: labour-sponsored funds tax credit
     S127_52/MinimumTaxAdjustments.leanITA 127.52(1)(b)-(c.3), (e), (e.1), (g), (2), (2.1), (3): minimum tax adjustments
+    S212/PartXIIIExceptions.lean  ITA 212(10), (12), (17), (17.1): Part XIII exceptions
+    S146/RrspRegistration.lean    ITA 146(2) to (4), (10.1), (12) to (15): RRSP registration and the plan trust
+    S146/RrspOtherRules.lean      ITA 146(5.201) to (22): other RRSP rules
+    S146_3/RrifRules.lean         ITA 146.3(2) to (15): RRIF registration and the fund trust
+    S146_6/FhsaAdministration.leanITA 146.6(2) to (18): FHSA administration
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

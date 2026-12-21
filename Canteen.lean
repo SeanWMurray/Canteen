@@ -714,6 +714,11 @@ import Canteen.ITA.S159.DeathInstalments
 import Canteen.ITA.S54_1.JobRelocation
 import Canteen.ITA.S127_4.LabourSponsoredCredit
 import Canteen.ITA.S127_52.MinimumTaxAdjustments
+import Canteen.ITA.S212.PartXIIIExceptions
+import Canteen.ITA.S146.RrspRegistration
+import Canteen.ITA.S146.RrspOtherRules
+import Canteen.ITA.S146_3.RrifRules
+import Canteen.ITA.S146_6.FhsaAdministration
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1475,3 +1480,8 @@ import Canteen.Tests.DeathInstalments
 import Canteen.Tests.JobRelocation
 import Canteen.Tests.LabourSponsoredCredit
 import Canteen.Tests.MinimumTaxAdjustments
+import Canteen.Tests.PartXIIIExceptions
+import Canteen.Tests.RrspRegistration
+import Canteen.Tests.RrspOtherRules
+import Canteen.Tests.RrifRules
+import Canteen.Tests.FhsaAdministration

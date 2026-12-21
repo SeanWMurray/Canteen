@@ -1,0 +1,10 @@
+Part XIII exceptions
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+212(10) Where all the beneficiaries of a trust established before 1949 reside, during a taxation year, in one country other than Canada and all amounts included in computing the income of the trust for the taxation year were received from persons resident in that country, no tax is payable under paragraph 212(1)(c) on an amount paid or credited in the taxation year to a beneficiary as income of or from the trust.
+212(12) Where by reason of subsection 56(4) or 56(4.1) or any of sections 74.1 to 75 of this Act or section 74 of the Income Tax Act, chapter 148 of the Revised Statutes of Canada, 1952, there is included in computing a taxpayer’s income under Part I for a taxation year an amount paid or credited to a non-resident person in the year, no tax is payable under this section on that amount.
+212(17) This section is not applicable to payments out of or under an employee benefit plan or employee trust.
+212(17.1) Notwithstanding subsections (1) and (2),(a)the International Olympic Committee is not taxable under this Part on any amount paid or credited to it, after 2005 and before 2011, in respect of the 2010 Olympic Winter Games, and(b)the International Paralympic Committee is not taxable under this Part on any amount paid or credited to it, after 2005 and before 2011, in respect of the 2010 Paralympic Winter Games.

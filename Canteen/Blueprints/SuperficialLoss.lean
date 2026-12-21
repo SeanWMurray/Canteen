@@ -685,6 +685,11 @@ import Canteen.ITA.S159.DeathInstalments
 import Canteen.ITA.S54_1.JobRelocation
 import Canteen.ITA.S127_4.LabourSponsoredCredit
 import Canteen.ITA.S127_52.MinimumTaxAdjustments
+import Canteen.ITA.S212.PartXIIIExceptions
+import Canteen.ITA.S146.RrspRegistration
+import Canteen.ITA.S146.RrspOtherRules
+import Canteen.ITA.S146_3.RrifRules
+import Canteen.ITA.S146_6.FhsaAdministration
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -10828,6 +10833,91 @@ def blueprint : Blueprint where
             ``MinimumTaxAdjustments.explain, ``MinimumTaxAdjustments.rental_le,
             ``MinimumTaxAdjustments.rental_no_addback, ``MinimumTaxAdjustments.uncovered_full,
             ``MinimumTaxAdjustments.avoidance_covers, ``MinimumTaxAdjustments.explain_sound],
+          uses := [] },
+        { id := "R687", kind := .law, title := "Part XIII exceptions: old foreign trusts, attributed income and employee benefit plans", citation := "ITA 212(10), (12), (17), (17.1)"
+          statement := "No Part XIII tax applies to income paid by a pre-1949 trust whose beneficiaries all live in one foreign " ++
+            "country and whose income all comes from that country, to amounts attributed to a Canadian taxpayer under " ++
+            "56(4), (4.1) or 74.1 to 75, or to payments from employee benefit plans and employee trusts; the 2010 " ++
+            "Olympic exemption is spent. Proven: attributed income is never taxed again under Part XIII; and a " ++
+            "post-1948 trust gets no 212(10) relief."
+          lean := [``PartXIIIExceptions.Payment, ``PartXIIIExceptions.exceptions, ``PartXIIIExceptions.exempt,
+            ``PartXIIIExceptions.tax, ``PartXIIIExceptions.explain, ``PartXIIIExceptions.attributed_exempt,
+            ``PartXIIIExceptions.modern_trust, ``PartXIIIExceptions.explain_sound],
+          uses := [] },
+        { id := "R688", kind := .law, title := "RRSPs: registration, the plan trust's tax, and amended plans", citation := "ITA 146(2) to (4), (10.1), (12) to (15)"
+          statement := "A retirement savings plan is registered only if its terms meet 146(2)(a) to (d), including maturity by " ++
+            "the end of the year the annuitant turns 71, with annuities indexed at no more than 4%; the plan trust " ++
+            "pays no tax except on all its income if it has borrowed or is still held after the year following the " ++
+            "last annuitant's death, and otherwise on business income outside qualified investments and on " ++
+            "non-qualified investment income; an amendment or substitution (including a loan on the plan's security) " ++
+            "that disqualifies the plan puts its fair market value in the annuitant's income. Proven: a registrable " ++
+            "plan matures by 71; a trust that has borrowed is taxed on all its income; and a substituted plan whose " ++
+            "property is pledged puts its full value in income."
+          lean := [``RrspRegistration.Terms, ``RrspRegistration.conditions, ``RrspRegistration.registrable,
+            ``RrspRegistration.TrustYear, ``RrspRegistration.trustTaxable,
+            ``RrspRegistration.amendmentInclusion, ``RrspRegistration.rrspPremium, ``RrspRegistration.explain,
+            ``RrspRegistration.matures_by_71, ``RrspRegistration.borrowed_all,
+            ``RrspRegistration.pledge_included, ``RrspRegistration.explain_sound],
+          uses := [] },
+        { id := "R689", kind := .law, title := "RRSPs: security, non-arm's-length trades, estate designations and other rules", citation := "ITA 146(5.201), (5.21), (6.1), (7), (8.01), (8.1), (8.5), (8.93), (9), (20), (21.1) to (21.3), (22)"
+          statement := "A pre-2013 premium may be elected into the year of a (5.2) transfer; a pension change made mainly to cut " ++
+            "the pension adjustment caps the RRSP deduction; when a loan secured by the plan trust's property ends, " ++
+            "the inclusion less the trust's net loss is deductible; an estate payment can be designated a refund of " ++
+            "premiums up to what the estate pays the individual; spousal premiums are attributed earliest first; the " ++
+            "post-death deduction is lost for non-qualified investments or late payouts unless waived; off-market " ++
+            "trades by the trust are the annuitant's income; and credited deposit interest, specified pension plans " ++
+            "and minister-directed premium timing follow 146(20) to (22). Proven: the attributed parts never exceed " ++
+            "the included amount; trading at fair market value includes nothing; credited interest is not received " ++
+            "while the annuitant lives; and the (5.21) cap only lowers the deduction."
+          lean := [``RrspOtherRules.premiumYear, ``RrspOtherRules.capByAvoidance,
+            ``RrspOtherRules.prescribedDeduction, ``RrspOtherRules.loanEndDeduction,
+            ``RrspOtherRules.assessable, ``RrspOtherRules.Designation, ``RrspOtherRules.Designation.valid,
+            ``RrspOtherRules.Designation.shifted, ``RrspOtherRules.attributeInOrder,
+            ``RrspOtherRules.postDeathAllowed, ``RrspOtherRules.offMarketInclusion,
+            ``RrspOtherRules.creditedReceived, ``RrspOtherRules.premiums, ``RrspOtherRules.movedToYearStart,
+            ``RrspOtherRules.explain, ``RrspOtherRules.attribute_sum_le, ``RrspOtherRules.at_fmv,
+            ``RrspOtherRules.alive_not_received, ``RrspOtherRules.cap_le, ``RrspOtherRules.explain_sound],
+          uses := [] },
+        { id := "R690", kind := .law, title := "RRIFs: registration, the fund trust's tax, security, amendments and transfers", citation := "ITA 146.3(2) to (4), (6.4), (7), (9) to (12), (14.1), (14.2), (15)"
+          statement := "A retirement income fund is registered only if its terms meet 146.3(2)(a) to (h), including retaining " ++
+            "the year's minimum on a transfer and accepting property only from listed sources; the fund trust pays no " ++
+            "tax except on all its income if it has borrowed, holds a gift or is still held after the year following " ++
+            "the last annuitant's death, and otherwise on business income outside qualified investments and " ++
+            "non-qualified investment income; off-market trades put twice the difference in the annuitant's income; " ++
+            "pledging trust property, or an amendment that disqualifies the fund, puts its value in income; and " ++
+            "direct transfers to a PRPP, an RPP or specified pension plan money purchase account, or an ALDA are " ++
+            "neither included nor deducted. Proven: the off-market inclusion is twice the RRSP rule; what is retained " ++
+            "never exceeds the property; a fund accepting property from an unlisted source cannot be registered; and " ++
+            "a transfer to an ALDA is never included."
+          lean := [``RrifRules.Source, ``RrifRules.acceptable, ``RrifRules.Terms, ``RrifRules.conditions,
+            ``RrifRules.registrable, ``RrifRules.retainOnTransfer, ``RrifRules.TrustYear,
+            ``RrifRules.trustTaxable, ``RrifRules.offMarketInclusion, ``RrifRules.pledgeInclusion,
+            ``RrifRules.loanEndDeduction, ``RrifRules.amendmentInclusion, ``RrifRules.postDeathAllowed,
+            ``RrifRules.Destination, ``RrifRules.qualifyingTransfer, ``RrifRules.transferIncluded,
+            ``RrifRules.creditedReceived, ``RrifRules.explain, ``RrifRules.double_rrsp, ``RrifRules.retain_le,
+            ``RrifRules.other_source, ``RrifRules.alda_free, ``RrifRules.explain_sound],
+          uses := ["R689"] },
+        { id := "R691", kind := .law, title := "FHSAs: the arrangement's conditions, the trust's tax, transfers, death and cessation", citation := "ITA 146.6(2) to (4), (8) to (18)"
+          statement := "An FHSA must meet the conditions in 146.6(2); its trust pays tax only on business and non-qualified " ++
+            "investment income, the holder sharing liability for the business part and the issuer capped at the " ++
+            "property it controls plus later distributions; transfers are split between the (7) part and the rest; " ++
+            "pledges are included and released; a qualifying surviving successor holder carries on the FHSA unless it " ++
+            "is moved out untouched in time; death distributions are the beneficiaries' income, with survivor " ++
+            "designations through the estate; and the arrangement ends at the earliest of its end dates, or a later " ++
+            "ministerial date, with a deemed receipt of its value. Proven: a transfer's two parts add up to it; the " ++
+            "issuer's liability is capped; a survivor who is not a qualifying individual never carries on the FHSA; " ++
+            "and without an extension the FHSA ends by the end of the participation period."
+          lean := [``FhsaAdministration.Terms, ``FhsaAdministration.conditions,
+            ``FhsaAdministration.qualifying, ``FhsaAdministration.trustTaxable,
+            ``FhsaAdministration.issuerLiability, ``FhsaAdministration.splitTransfer,
+            ``FhsaAdministration.pledgeInclusion, ``FhsaAdministration.releaseDeduction,
+            ``FhsaAdministration.Survivor, ``FhsaAdministration.newArrangement,
+            ``FhsaAdministration.designated, ``FhsaAdministration.representativeIncluded,
+            ``FhsaAdministration.ceaseYear, ``FhsaAdministration.Recipient,
+            ``FhsaAdministration.cessationRecipient, ``FhsaAdministration.explain,
+            ``FhsaAdministration.split_adds, ``FhsaAdministration.issuer_capped,
+            ``FhsaAdministration.nonqualifying_survivor, ``FhsaAdministration.cease_le,
+            ``FhsaAdministration.explain_sound],
           uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 726 statements:** 707 proven, 16 encoded, 3 not formalized.
+**Status of the 731 statements:** 712 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -725,17 +725,22 @@ graph TD
   n712["R684 · Principal residence: years away because of a job relocation"]:::proven
   n713["R685 · The labour-sponsored funds tax credit"]:::proven
   n714["R686 · The minimum tax: rental, film, shelter, partnership, resource and trust adjustments"]:::proven
-  n715["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n716["R87 · The student loan interest credit"]:::proven
-  n717["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n718["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
-  n719["R35 · An individual's year, to taxable income and tax"]:::proven
-  n720["R48 · The minimum tax"]:::proven
-  n721["R11 · The principal residence exemption"]:::proven
-  n722["R2 · Cost of the substituted property"]:::proven
-  n723["N1 · Inputs decided by other provisions"]:::notFormalized
-  n724["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n725["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n715["R687 · Part XIII exceptions: old foreign trusts, attributed income and employee benefit plans"]:::proven
+  n716["R688 · RRSPs: registration, the plan trust's tax, and amended plans"]:::proven
+  n717["R689 · RRSPs: security, non-arm's-length trades, estate designations and other rules"]:::proven
+  n718["R690 · RRIFs: registration, the fund trust's tax, security, amendments and transfers"]:::proven
+  n719["R691 · FHSAs: the arrangement's conditions, the trust's tax, transfers, death and cessation"]:::proven
+  n720["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n721["R87 · The student loan interest credit"]:::proven
+  n722["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n723["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
+  n724["R35 · An individual's year, to taxable income and tax"]:::proven
+  n725["R48 · The minimum tax"]:::proven
+  n726["R11 · The principal residence exemption"]:::proven
+  n727["R2 · Cost of the substituted property"]:::proven
+  n728["N1 · Inputs decided by other provisions"]:::notFormalized
+  n729["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n730["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1874,60 +1879,61 @@ graph TD
   n637 --> n640
   n129 --> n650
   n650 --> n701
-  n44 --> n715
-  n45 --> n715
-  n57 --> n715
-  n60 --> n715
-  n77 --> n715
-  n78 --> n715
-  n80 --> n715
-  n101 --> n715
-  n102 --> n715
-  n103 --> n715
   n717 --> n718
-  n44 --> n719
-  n45 --> n719
-  n53 --> n719
-  n55 --> n719
-  n56 --> n719
-  n58 --> n719
-  n73 --> n719
-  n74 --> n719
-  n75 --> n719
-  n76 --> n719
-  n81 --> n719
-  n82 --> n719
-  n83 --> n719
-  n84 --> n719
-  n85 --> n719
-  n87 --> n719
-  n88 --> n719
-  n89 --> n719
-  n90 --> n719
-  n91 --> n719
-  n92 --> n719
-  n93 --> n719
-  n94 --> n719
-  n97 --> n719
-  n100 --> n719
-  n716 --> n719
-  n717 --> n719
-  n719 --> n720
-  n44 --> n721
-  n50 --> n721
-  n11 --> n722
-  n1 --> n723
-  n5 --> n723
-  n6 --> n723
-  n8 --> n723
-  n37 --> n723
+  n44 --> n720
+  n45 --> n720
+  n57 --> n720
+  n60 --> n720
+  n77 --> n720
+  n78 --> n720
+  n80 --> n720
+  n101 --> n720
+  n102 --> n720
+  n103 --> n720
   n722 --> n723
-  n38 --> n723
-  n30 --> n724
-  n32 --> n725
-  n34 --> n725
-  n39 --> n725
-  n42 --> n725
+  n44 --> n724
+  n45 --> n724
+  n53 --> n724
+  n55 --> n724
+  n56 --> n724
+  n58 --> n724
+  n73 --> n724
+  n74 --> n724
+  n75 --> n724
+  n76 --> n724
+  n81 --> n724
+  n82 --> n724
+  n83 --> n724
+  n84 --> n724
+  n85 --> n724
+  n87 --> n724
+  n88 --> n724
+  n89 --> n724
+  n90 --> n724
+  n91 --> n724
+  n92 --> n724
+  n93 --> n724
+  n94 --> n724
+  n97 --> n724
+  n100 --> n724
+  n721 --> n724
+  n722 --> n724
+  n724 --> n725
+  n44 --> n726
+  n50 --> n726
+  n11 --> n727
+  n1 --> n728
+  n5 --> n728
+  n6 --> n728
+  n8 --> n728
+  n37 --> n728
+  n727 --> n728
+  n38 --> n728
+  n30 --> n729
+  n32 --> n730
+  n34 --> n730
+  n39 --> n730
+  n42 --> n730
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2659,17 +2665,22 @@ graph TD
   n712["R684"]:::proven
   n713["R685"]:::proven
   n714["R686"]:::proven
-  n715["R70"]:::proven
-  n716["R87"]:::proven
-  n717["R94"]:::proven
-  n718["R609"]:::proven
-  n719["R35"]:::proven
-  n720["R48"]:::proven
-  n721["R11"]:::proven
-  n722["R2"]:::proven
-  n723["N1"]:::notFormalized
-  n724["N2"]:::notFormalized
-  n725["N4"]:::notFormalized
+  n715["R687"]:::proven
+  n716["R688"]:::proven
+  n717["R689"]:::proven
+  n718["R690"]:::proven
+  n719["R691"]:::proven
+  n720["R70"]:::proven
+  n721["R87"]:::proven
+  n722["R94"]:::proven
+  n723["R609"]:::proven
+  n724["R35"]:::proven
+  n725["R48"]:::proven
+  n726["R11"]:::proven
+  n727["R2"]:::proven
+  n728["N1"]:::notFormalized
+  n729["N2"]:::notFormalized
+  n730["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3896,69 +3907,70 @@ graph TD
   n637 --> n640
   n129 --> n650
   n650 --> n701
-  n44 --> n715
-  n57 --> n715
-  n45 --> n715
-  n101 --> n715
-  n102 --> n715
-  n103 --> n715
-  n78 --> n715
-  n77 --> n715
-  n80 --> n715
-  n60 -.-> n715
   n717 --> n718
-  n93 --> n719
-  n55 --> n719
-  n94 --> n719
-  n81 --> n719
-  n91 --> n719
-  n84 --> n719
-  n58 --> n719
-  n87 --> n719
-  n97 --> n719
-  n717 --> n719
-  n44 --> n719
-  n73 --> n719
-  n56 --> n719
-  n100 --> n719
-  n92 --> n719
-  n85 --> n719
-  n53 --> n719
-  n45 --> n719
-  n89 --> n719
-  n90 --> n719
-  n716 --> n719
-  n82 --> n719
-  n74 --> n719
-  n83 --> n719
-  n76 --> n719
-  n75 --> n719
-  n88 -.-> n719
-  n55 --> n720
-  n719 --> n720
-  n81 --> n720
-  n91 --> n720
-  n84 --> n720
-  n58 --> n720
-  n87 --> n720
-  n73 --> n720
+  n44 --> n720
+  n57 --> n720
   n45 --> n720
-  n100 --> n720
-  n44 -.-> n721
-  n50 -.-> n721
-  n11 -.-> n722
-  n1 -.-> n723
-  n5 -.-> n723
-  n6 -.-> n723
-  n8 -.-> n723
-  n37 -.-> n723
-  n722 -.-> n723
-  n38 -.-> n723
-  n30 -.-> n724
-  n32 -.-> n725
-  n34 -.-> n725
-  n39 -.-> n725
-  n42 -.-> n725
+  n101 --> n720
+  n102 --> n720
+  n103 --> n720
+  n78 --> n720
+  n77 --> n720
+  n80 --> n720
+  n60 -.-> n720
+  n722 --> n723
+  n93 --> n724
+  n55 --> n724
+  n94 --> n724
+  n81 --> n724
+  n91 --> n724
+  n84 --> n724
+  n58 --> n724
+  n87 --> n724
+  n97 --> n724
+  n722 --> n724
+  n44 --> n724
+  n73 --> n724
+  n56 --> n724
+  n100 --> n724
+  n92 --> n724
+  n85 --> n724
+  n53 --> n724
+  n45 --> n724
+  n89 --> n724
+  n90 --> n724
+  n721 --> n724
+  n82 --> n724
+  n74 --> n724
+  n83 --> n724
+  n76 --> n724
+  n75 --> n724
+  n88 -.-> n724
+  n55 --> n725
+  n724 --> n725
+  n81 --> n725
+  n91 --> n725
+  n84 --> n725
+  n58 --> n725
+  n87 --> n725
+  n73 --> n725
+  n45 --> n725
+  n100 --> n725
+  n44 -.-> n726
+  n50 -.-> n726
+  n11 -.-> n727
+  n1 -.-> n728
+  n5 -.-> n728
+  n6 -.-> n728
+  n8 -.-> n728
+  n37 -.-> n728
+  n727 -.-> n728
+  n38 -.-> n728
+  n30 -.-> n729
+  n32 -.-> n730
+  n34 -.-> n730
+  n39 -.-> n730
+  n42 -.-> n730
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -9697,6 +9709,46 @@ An individual deducts 15% of the net cost of original acquisitions of shares of 
 For the minimum tax, CCA and carrying charges on rental, leasing and film property are limited to the income and net gains from such property; tax shelter partnership losses to the related gains; carrying charges on limited partnership interests to the share of income; other tax shelter deductions are nil; resource deductions to resource income and section 59 inclusions, and carrying charges on flow-through shares to what is left; and a trust's section 104 deduction includes its designated gains. Proven: a capped rental deduction never exceeds the deduction; with enough rental income nothing is added back; uncovered members keep their carrying charges; and the avoidance rule covers a member.
 
 **Lean:** [`Canteen.ITA.MinimumTaxAdjustments.rentalCap`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L32), [`Canteen.ITA.MinimumTaxAdjustments.shelterLossCap`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L37), [`Canteen.ITA.MinimumTaxAdjustments.partnershipInterestCap`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L40), [`Canteen.ITA.MinimumTaxAdjustments.covered`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L44), [`Canteen.ITA.MinimumTaxAdjustments.resourceCap`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L49), [`Canteen.ITA.MinimumTaxAdjustments.flowThroughChargesCap`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L53), [`Canteen.ITA.MinimumTaxAdjustments.trustDeduction`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L58), [`Canteen.ITA.MinimumTaxAdjustments.addBack`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L61), [`Canteen.ITA.MinimumTaxAdjustments.explain`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L64), [`Canteen.ITA.MinimumTaxAdjustments.rental_le`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L74), [`Canteen.ITA.MinimumTaxAdjustments.rental_no_addback`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L77), [`Canteen.ITA.MinimumTaxAdjustments.uncovered_full`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L82), [`Canteen.ITA.MinimumTaxAdjustments.avoidance_covers`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L85), [`Canteen.ITA.MinimumTaxAdjustments.explain_sound`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L89)
+
+### R687. Part XIII exceptions: old foreign trusts, attributed income and employee benefit plans
+
+**Status:** proven · **Citation:** ITA 212(10), (12), (17), (17.1)
+
+No Part XIII tax applies to income paid by a pre-1949 trust whose beneficiaries all live in one foreign country and whose income all comes from that country, to amounts attributed to a Canadian taxpayer under 56(4), (4.1) or 74.1 to 75, or to payments from employee benefit plans and employee trusts; the 2010 Olympic exemption is spent. Proven: attributed income is never taxed again under Part XIII; and a post-1948 trust gets no 212(10) relief.
+
+**Lean:** [`Canteen.ITA.PartXIIIExceptions.Payment`](../../Canteen/ITA/S212/PartXIIIExceptions.lean#L23), [`Canteen.ITA.PartXIIIExceptions.exceptions`](../../Canteen/ITA/S212/PartXIIIExceptions.lean#L36), [`Canteen.ITA.PartXIIIExceptions.exempt`](../../Canteen/ITA/S212/PartXIIIExceptions.lean#L42), [`Canteen.ITA.PartXIIIExceptions.tax`](../../Canteen/ITA/S212/PartXIIIExceptions.lean#L44), [`Canteen.ITA.PartXIIIExceptions.explain`](../../Canteen/ITA/S212/PartXIIIExceptions.lean#L47), [`Canteen.ITA.PartXIIIExceptions.attributed_exempt`](../../Canteen/ITA/S212/PartXIIIExceptions.lean#L57), [`Canteen.ITA.PartXIIIExceptions.modern_trust`](../../Canteen/ITA/S212/PartXIIIExceptions.lean#L61), [`Canteen.ITA.PartXIIIExceptions.explain_sound`](../../Canteen/ITA/S212/PartXIIIExceptions.lean#L65)
+
+### R688. RRSPs: registration, the plan trust's tax, and amended plans
+
+**Status:** proven · **Citation:** ITA 146(2) to (4), (10.1), (12) to (15)
+
+A retirement savings plan is registered only if its terms meet 146(2)(a) to (d), including maturity by the end of the year the annuitant turns 71, with annuities indexed at no more than 4%; the plan trust pays no tax except on all its income if it has borrowed or is still held after the year following the last annuitant's death, and otherwise on business income outside qualified investments and on non-qualified investment income; an amendment or substitution (including a loan on the plan's security) that disqualifies the plan puts its fair market value in the annuitant's income. Proven: a registrable plan matures by 71; a trust that has borrowed is taxed on all its income; and a substituted plan whose property is pledged puts its full value in income.
+
+**Lean:** [`Canteen.ITA.RrspRegistration.Terms`](../../Canteen/ITA/S146/RrspRegistration.lean#L33), [`Canteen.ITA.RrspRegistration.conditions`](../../Canteen/ITA/S146/RrspRegistration.lean#L49), [`Canteen.ITA.RrspRegistration.registrable`](../../Canteen/ITA/S146/RrspRegistration.lean#L63), [`Canteen.ITA.RrspRegistration.TrustYear`](../../Canteen/ITA/S146/RrspRegistration.lean#L65), [`Canteen.ITA.RrspRegistration.trustTaxable`](../../Canteen/ITA/S146/RrspRegistration.lean#L79), [`Canteen.ITA.RrspRegistration.amendmentInclusion`](../../Canteen/ITA/S146/RrspRegistration.lean#L87), [`Canteen.ITA.RrspRegistration.rrspPremium`](../../Canteen/ITA/S146/RrspRegistration.lean#L92), [`Canteen.ITA.RrspRegistration.explain`](../../Canteen/ITA/S146/RrspRegistration.lean#L95), [`Canteen.ITA.RrspRegistration.matures_by_71`](../../Canteen/ITA/S146/RrspRegistration.lean#L103), [`Canteen.ITA.RrspRegistration.borrowed_all`](../../Canteen/ITA/S146/RrspRegistration.lean#L108), [`Canteen.ITA.RrspRegistration.pledge_included`](../../Canteen/ITA/S146/RrspRegistration.lean#L112), [`Canteen.ITA.RrspRegistration.explain_sound`](../../Canteen/ITA/S146/RrspRegistration.lean#L116)
+
+### R689. RRSPs: security, non-arm's-length trades, estate designations and other rules
+
+**Status:** proven · **Citation:** ITA 146(5.201), (5.21), (6.1), (7), (8.01), (8.1), (8.5), (8.93), (9), (20), (21.1) to (21.3), (22)
+
+A pre-2013 premium may be elected into the year of a (5.2) transfer; a pension change made mainly to cut the pension adjustment caps the RRSP deduction; when a loan secured by the plan trust's property ends, the inclusion less the trust's net loss is deductible; an estate payment can be designated a refund of premiums up to what the estate pays the individual; spousal premiums are attributed earliest first; the post-death deduction is lost for non-qualified investments or late payouts unless waived; off-market trades by the trust are the annuitant's income; and credited deposit interest, specified pension plans and minister-directed premium timing follow 146(20) to (22). Proven: the attributed parts never exceed the included amount; trading at fair market value includes nothing; credited interest is not received while the annuitant lives; and the (5.21) cap only lowers the deduction.
+
+**Lean:** [`Canteen.ITA.RrspOtherRules.premiumYear`](../../Canteen/ITA/S146/RrspOtherRules.lean#L36), [`Canteen.ITA.RrspOtherRules.capByAvoidance`](../../Canteen/ITA/S146/RrspOtherRules.lean#L40), [`Canteen.ITA.RrspOtherRules.prescribedDeduction`](../../Canteen/ITA/S146/RrspOtherRules.lean#L45), [`Canteen.ITA.RrspOtherRules.loanEndDeduction`](../../Canteen/ITA/S146/RrspOtherRules.lean#L48), [`Canteen.ITA.RrspOtherRules.assessable`](../../Canteen/ITA/S146/RrspOtherRules.lean#L51), [`Canteen.ITA.RrspOtherRules.Designation`](../../Canteen/ITA/S146/RrspOtherRules.lean#L55), [`Canteen.ITA.RrspOtherRules.Designation.valid`](../../Canteen/ITA/S146/RrspOtherRules.lean#L64), [`Canteen.ITA.RrspOtherRules.Designation.shifted`](../../Canteen/ITA/S146/RrspOtherRules.lean#L66), [`Canteen.ITA.RrspOtherRules.attributeInOrder`](../../Canteen/ITA/S146/RrspOtherRules.lean#L69), [`Canteen.ITA.RrspOtherRules.postDeathAllowed`](../../Canteen/ITA/S146/RrspOtherRules.lean#L74), [`Canteen.ITA.RrspOtherRules.offMarketInclusion`](../../Canteen/ITA/S146/RrspOtherRules.lean#L78), [`Canteen.ITA.RrspOtherRules.creditedReceived`](../../Canteen/ITA/S146/RrspOtherRules.lean#L82), [`Canteen.ITA.RrspOtherRules.premiums`](../../Canteen/ITA/S146/RrspOtherRules.lean#L86), [`Canteen.ITA.RrspOtherRules.movedToYearStart`](../../Canteen/ITA/S146/RrspOtherRules.lean#L89), [`Canteen.ITA.RrspOtherRules.explain`](../../Canteen/ITA/S146/RrspOtherRules.lean#L92), [`Canteen.ITA.RrspOtherRules.attribute_sum_le`](../../Canteen/ITA/S146/RrspOtherRules.lean#L102), [`Canteen.ITA.RrspOtherRules.at_fmv`](../../Canteen/ITA/S146/RrspOtherRules.lean#L112), [`Canteen.ITA.RrspOtherRules.alive_not_received`](../../Canteen/ITA/S146/RrspOtherRules.lean#L116), [`Canteen.ITA.RrspOtherRules.cap_le`](../../Canteen/ITA/S146/RrspOtherRules.lean#L119), [`Canteen.ITA.RrspOtherRules.explain_sound`](../../Canteen/ITA/S146/RrspOtherRules.lean#L123)
+
+### R690. RRIFs: registration, the fund trust's tax, security, amendments and transfers
+
+**Status:** proven · **Citation:** ITA 146.3(2) to (4), (6.4), (7), (9) to (12), (14.1), (14.2), (15) · **Uses:** R689
+
+A retirement income fund is registered only if its terms meet 146.3(2)(a) to (h), including retaining the year's minimum on a transfer and accepting property only from listed sources; the fund trust pays no tax except on all its income if it has borrowed, holds a gift or is still held after the year following the last annuitant's death, and otherwise on business income outside qualified investments and non-qualified investment income; off-market trades put twice the difference in the annuitant's income; pledging trust property, or an amendment that disqualifies the fund, puts its value in income; and direct transfers to a PRPP, an RPP or specified pension plan money purchase account, or an ALDA are neither included nor deducted. Proven: the off-market inclusion is twice the RRSP rule; what is retained never exceeds the property; a fund accepting property from an unlisted source cannot be registered; and a transfer to an ALDA is never included.
+
+**Lean:** [`Canteen.ITA.RrifRules.Source`](../../Canteen/ITA/S146_3/RrifRules.lean#L38), [`Canteen.ITA.RrifRules.acceptable`](../../Canteen/ITA/S146_3/RrifRules.lean#L44), [`Canteen.ITA.RrifRules.Terms`](../../Canteen/ITA/S146_3/RrifRules.lean#L48), [`Canteen.ITA.RrifRules.conditions`](../../Canteen/ITA/S146_3/RrifRules.lean#L59), [`Canteen.ITA.RrifRules.registrable`](../../Canteen/ITA/S146_3/RrifRules.lean#L65), [`Canteen.ITA.RrifRules.retainOnTransfer`](../../Canteen/ITA/S146_3/RrifRules.lean#L67), [`Canteen.ITA.RrifRules.TrustYear`](../../Canteen/ITA/S146_3/RrifRules.lean#L71), [`Canteen.ITA.RrifRules.trustTaxable`](../../Canteen/ITA/S146_3/RrifRules.lean#L83), [`Canteen.ITA.RrifRules.offMarketInclusion`](../../Canteen/ITA/S146_3/RrifRules.lean#L91), [`Canteen.ITA.RrifRules.pledgeInclusion`](../../Canteen/ITA/S146_3/RrifRules.lean#L95), [`Canteen.ITA.RrifRules.loanEndDeduction`](../../Canteen/ITA/S146_3/RrifRules.lean#L98), [`Canteen.ITA.RrifRules.amendmentInclusion`](../../Canteen/ITA/S146_3/RrifRules.lean#L101), [`Canteen.ITA.RrifRules.postDeathAllowed`](../../Canteen/ITA/S146_3/RrifRules.lean#L104), [`Canteen.ITA.RrifRules.Destination`](../../Canteen/ITA/S146_3/RrifRules.lean#L108), [`Canteen.ITA.RrifRules.qualifyingTransfer`](../../Canteen/ITA/S146_3/RrifRules.lean#L113), [`Canteen.ITA.RrifRules.transferIncluded`](../../Canteen/ITA/S146_3/RrifRules.lean#L120), [`Canteen.ITA.RrifRules.creditedReceived`](../../Canteen/ITA/S146_3/RrifRules.lean#L123), [`Canteen.ITA.RrifRules.explain`](../../Canteen/ITA/S146_3/RrifRules.lean#L127), [`Canteen.ITA.RrifRules.double_rrsp`](../../Canteen/ITA/S146_3/RrifRules.lean#L135), [`Canteen.ITA.RrifRules.retain_le`](../../Canteen/ITA/S146_3/RrifRules.lean#L139), [`Canteen.ITA.RrifRules.other_source`](../../Canteen/ITA/S146_3/RrifRules.lean#L142), [`Canteen.ITA.RrifRules.alda_free`](../../Canteen/ITA/S146_3/RrifRules.lean#L148), [`Canteen.ITA.RrifRules.explain_sound`](../../Canteen/ITA/S146_3/RrifRules.lean#L151)
+
+### R691. FHSAs: the arrangement's conditions, the trust's tax, transfers, death and cessation
+
+**Status:** proven · **Citation:** ITA 146.6(2) to (4), (8) to (18)
+
+An FHSA must meet the conditions in 146.6(2); its trust pays tax only on business and non-qualified investment income, the holder sharing liability for the business part and the issuer capped at the property it controls plus later distributions; transfers are split between the (7) part and the rest; pledges are included and released; a qualifying surviving successor holder carries on the FHSA unless it is moved out untouched in time; death distributions are the beneficiaries' income, with survivor designations through the estate; and the arrangement ends at the earliest of its end dates, or a later ministerial date, with a deemed receipt of its value. Proven: a transfer's two parts add up to it; the issuer's liability is capped; a survivor who is not a qualifying individual never carries on the FHSA; and without an extension the FHSA ends by the end of the participation period.
+
+**Lean:** [`Canteen.ITA.FhsaAdministration.Terms`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L37), [`Canteen.ITA.FhsaAdministration.conditions`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L50), [`Canteen.ITA.FhsaAdministration.qualifying`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L57), [`Canteen.ITA.FhsaAdministration.trustTaxable`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L59), [`Canteen.ITA.FhsaAdministration.issuerLiability`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L62), [`Canteen.ITA.FhsaAdministration.splitTransfer`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L66), [`Canteen.ITA.FhsaAdministration.pledgeInclusion`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L70), [`Canteen.ITA.FhsaAdministration.releaseDeduction`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L72), [`Canteen.ITA.FhsaAdministration.Survivor`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L74), [`Canteen.ITA.FhsaAdministration.newArrangement`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L83), [`Canteen.ITA.FhsaAdministration.designated`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L87), [`Canteen.ITA.FhsaAdministration.representativeIncluded`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L90), [`Canteen.ITA.FhsaAdministration.ceaseYear`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L92), [`Canteen.ITA.FhsaAdministration.Recipient`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L101), [`Canteen.ITA.FhsaAdministration.cessationRecipient`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L106), [`Canteen.ITA.FhsaAdministration.explain`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L108), [`Canteen.ITA.FhsaAdministration.split_adds`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L116), [`Canteen.ITA.FhsaAdministration.issuer_capped`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L121), [`Canteen.ITA.FhsaAdministration.nonqualifying_survivor`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L124), [`Canteen.ITA.FhsaAdministration.cease_le`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L128), [`Canteen.ITA.FhsaAdministration.explain_sound`](../../Canteen/ITA/S146_6/FhsaAdministration.lean#L133)
 
 ### R70. A corporation's year, to taxable income and tax
 

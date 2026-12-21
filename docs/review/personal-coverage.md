@@ -175,15 +175,23 @@ Labour-sponsored funds credit (`LabourSponsoredCredit`, R685): the 15% credit on
 
 Minimum tax adjustments (`MinimumTaxAdjustments`, R686): the limits on rental, film, tax shelter, partnership and resource deductions and the trust deduction for the minimum tax (127.52(1)(b) to (c.3), (e), (e.1), (g), (2), (2.1), (3)).
 
+Part XIII exceptions (`PartXIIIExceptions`, R687): pre-1949 foreign trusts, attributed income and employee benefit plans, with the spent 2010 Olympic exemption (212(10), (12), (17), (17.1)).
+
+RRSP registration and the plan trust (`RrspRegistration`, R688): the registration conditions and permitted terms, the plan trust's exemption and its exceptions, non-qualified investment income, amended or substituted plans, and premiums and benefits of plans registered late (146(2) to (4), (10.1), (12) to (15)).
+
+Other RRSP rules (`RrspOtherRules`, R689): the pre-2013 premium election, the pension adjustment anti-avoidance cap, prescribed premiums, loans secured by plan property, late reassessment of home buyers' and lifelong learning withdrawals, estate designations, the order of spousal attribution, the post-death deduction's exceptions, off-market trades, credited deposit interest, specified pension plans and directed premium timing (146(5.201), (5.21), (6.1), (7), (8.01), (8.1), (8.5), (8.93), (9), (20), (21.1) to (21.3), (22)).
+
+RRIF registration and the fund trust (`RrifRules`, R690): the registration conditions and permitted sources, retaining the minimum on a transfer, the fund trust's exemption and its exceptions, doubled off-market inclusions, pledges and amendments, the post-death deduction's exceptions, direct transfers to pension plans and ALDAs, and credited deposit interest (146.3(2) to (4), (6.4), (7), (9) to (12), (14.1), (14.2), (15)).
+
+FHSA administration (`FhsaAdministration`, R691): the arrangement's conditions, the trust's tax and the issuer's limited liability, split transfers, pledges, successor holders and death distributions, and when an FHSA ceases (146.6(2) to (4), (8) to (18)).
+
 ## Still to encode
 
 | Area | Provisions |
 |---|---|
-| RRSPs and RRIFs | registration, trust taxation, security, amendments and transfers: 146(2), (3), (4), (5.201), (5.21), (6.1), (7), (8.01), (8.1), (8.5), (8.93), (9), (10.1), (12) to (15), (20), (21.1) to (21.3), (22); 146.3(2) to (4), (6.4), (7), (9) to (12), (14.1), (14.2), (15) |
-| Other registered plans | FHSA administration (146.6(2) to (4), (8) to (18)); the remaining DPSP rules (147(1), (1.1), (5) to (7), (9), (9.1), (10.3) to (10.5), (13) to (18)); RPP registration and revocation (147.1(2) to (6), (11) to (17)); amended RPP annuity contracts (147.4); TFSA remnants (146.2(6.1), (10) to (13)) |
+| Other registered plans | the remaining DPSP rules (147(1), (1.1), (5) to (7), (9), (9.1), (10.3) to (10.5), (13) to (18)); RPP registration and revocation (147.1(2) to (6), (11) to (17)); amended RPP annuity contracts (147.4); TFSA remnants (146.2(6.1), (10) to (13)) |
 | Registered plan taxes | over-contributions and non-qualified investments of RRSPs, RRIFs, DPSPs and RESPs (204.1 to 204.7, 207.1 to 207.4); the Part XI.01 rules on advantages and prohibited investments (207.01(2) to (13)); RCA remnants (207.6(2) to (6), 207.71); prohibited investments of PRPPs and RPPs (207.9) |
 | Benefits and credits | Canada child benefit special rules (122.61(1.2), (3), (3.1), (4), (6), (6.1), (7), 122.62, 122.63); Canada workers benefit advances (122.7(1.1), (1.2), (10) to (12), 122.72); GST credit administration (122.5(2), (6.1), (6.2), (7)); the Canada training credit's bankruptcy rule (122.91(3)) |
-| Individuals, other | Part XIII remnants for individuals and trusts (212(10), (12), (17), (17.1)) |
 | Liability and other | eligible funeral arrangements (148.1); gift and tuition remnants (118.1(2), (2.1), (28), (29), 118.5(1.1) to (4)); trust remnants (108(1.1), (3) to (4.1)) |
 
 Section 58 (annuity contracts made before June 25, 1940) is obsolete and is left out, as are the late designations for trusts' 1994 capital gains elections (104(21.01) to (21.03)), whose filing deadlines have long passed. So are the transitional rules for RDSP rollovers on deaths from 2008 to 2010 (60.02(3) to (6)) and the RRIF and variable benefit recontribution deductions for 2008 and 2015 (60.021, 60.022). The exempt capital gains balance exists only for years ending before 2005, so 39.1(2) and (7) are spent too.
