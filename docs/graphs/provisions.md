@@ -710,8 +710,13 @@ flowchart BT
   v701["DpspRemnants"]:::prov
   v702["RppRegistration"]:::prov
   v703["FuneralArrangements"]:::prov
-  v704["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v705["50(2) bad personal-use debts"]:::prov
+  v704["GiftReceipts"]:::prov
+  v705["TuitionFees"]:::prov
+  v706["TrustInterpretation"]:::prov
+  v707["GstCreditAdministration"]:::prov
+  v708["CwbAdvances"]:::prov
+  v709["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v710["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -965,13 +970,13 @@ flowchart BT
   v107 --> v629
   v629 --> v680
   v696 --> v697
-  v19 --> v704
-  v20 --> v704
-  v32 --> v704
-  v80 --> v704
-  v71 --> v704
-  v81 --> v704
-  v73 --> v704
-  v35 --> v704
+  v19 --> v709
+  v20 --> v709
+  v32 --> v709
+  v80 --> v709
+  v71 --> v709
+  v81 --> v709
+  v73 --> v709
+  v35 --> v709
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

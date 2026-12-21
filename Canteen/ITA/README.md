@@ -693,6 +693,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S147/DpspRemnants.lean`: DPSPs: definitions, registration date, deductions, connected beneficiaries, appropriations and revocation (147)
 - `S147_1/RppRegistration.lean`: RPPs: registration, interim status, amendments, administrators and revocation (147.1(2) to (17))
 - `S148_1/FuneralArrangements.lean`: Eligible funeral arrangements (148.1)
+- `S118_1/GiftReceipts.lean`: Gifts: receipts and certificates, the order of carried-forward gifts, reassessment, and the 2025 extension (118.1(2), (2.1), (28), (29))
+- `S118_5/TuitionFees.lean`: Tuition: the $100 minimum, deemed residents, and ancillary and examination fees (118.5(1.1) to (4))
+- `S108/TrustInterpretation.lean`: Trusts: contributions to testamentary trusts, trust income for spousal tests, and uses of a spousal trust (108(1.1), (3) to (4.1))
+- `S122_5/GstCreditAdministration.lean`: The GST credit's exclusions, notices, non-residents' income and bankruptcy, and the training credit's bankruptcy rule (122.5(2), (6.1), (6.2), (7); 122.91(3))
+- `S122_7/CwbAdvances.lean`: The Canada workers benefit: exempt income, shared dependants, bankruptcy, death, and advance payments (122.7(1.1), (1.2), (10) to (12); 122.72)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

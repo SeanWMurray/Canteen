@@ -724,6 +724,11 @@ import Canteen.ITA.S147_4.RppAnnuityContracts
 import Canteen.ITA.S147.DpspRemnants
 import Canteen.ITA.S147_1.RppRegistration
 import Canteen.ITA.S148_1.FuneralArrangements
+import Canteen.ITA.S118_1.GiftReceipts
+import Canteen.ITA.S118_5.TuitionFees
+import Canteen.ITA.S108.TrustInterpretation
+import Canteen.ITA.S122_5.GstCreditAdministration
+import Canteen.ITA.S122_7.CwbAdvances
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1495,3 +1500,8 @@ import Canteen.Tests.RppAnnuityContracts
 import Canteen.Tests.DpspRemnants
 import Canteen.Tests.RppRegistration
 import Canteen.Tests.FuneralArrangements
+import Canteen.Tests.GiftReceipts
+import Canteen.Tests.TuitionFees
+import Canteen.Tests.TrustInterpretation
+import Canteen.Tests.GstCreditAdministration
+import Canteen.Tests.CwbAdvances

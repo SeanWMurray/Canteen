@@ -695,6 +695,11 @@ import Canteen.ITA.S147_4.RppAnnuityContracts
 import Canteen.ITA.S147.DpspRemnants
 import Canteen.ITA.S147_1.RppRegistration
 import Canteen.ITA.S148_1.FuneralArrangements
+import Canteen.ITA.S118_1.GiftReceipts
+import Canteen.ITA.S118_5.TuitionFees
+import Canteen.ITA.S108.TrustInterpretation
+import Canteen.ITA.S122_5.GstCreditAdministration
+import Canteen.ITA.S122_7.CwbAdvances
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -11005,6 +11010,79 @@ def blueprint : Blueprint where
             ``FuneralArrangements.deemedRecipientIsTransferor, ``FuneralArrangements.explain,
             ``FuneralArrangements.income_le, ``FuneralArrangements.return_of_capital,
             ``FuneralArrangements.rollover, ``FuneralArrangements.explain_sound],
+          uses := [] },
+        { id := "R697", kind := .law, title := "Gifts: receipts and certificates, the order of carried-forward gifts, reassessment, and the 2025 extension", citation := "ITA 118.1(2), (2.1), (28), (29)"
+          statement := "A gift counts only with a prescribed receipt, plus the cultural property certificate or both ecological " ++
+            "certificates where needed; carried-forward gifts are claimed oldest first; a return may be reassessed " ++
+            "for a returned gift; and a cash-like gift made after a taxation year ending after November 14, 2024 and " ++
+            "before 2025, and before March 2025, is deemed made in that year if creditable and claimed for it, unless " ++
+            "made by payroll deduction or by will. Proven: without a receipt nothing counts; claims applied to " ++
+            "carried-forward gifts never exceed the claim; and a gift of shares is never moved back."
+          lean := [``GiftReceipts.Kind, ``GiftReceipts.Evidence, ``GiftReceipts.counts,
+            ``GiftReceipts.applyOldestFirst, ``GiftReceipts.reassessable, ``GiftReceipts.Payment,
+            ``GiftReceipts.cashLike, ``GiftReceipts.LateGift, ``GiftReceipts.LateGift.inWindow,
+            ``GiftReceipts.LateGift.deemedEarlier, ``GiftReceipts.explain, ``GiftReceipts.no_receipt,
+            ``GiftReceipts.applied_le, ``GiftReceipts.securities_not, ``GiftReceipts.explain_sound],
+          uses := [] },
+        { id := "R698", kind := .law, title := "Tuition: the $100 minimum, deemed residents, and ancillary and examination fees", citation := "ITA 118.5(1.1) to (4)"
+          statement := "Fees paid to an institution give a tuition credit only if they total more than $100 for the year; a " ++
+            "deemed resident may claim fees paid to an institution outside Canada; and ancillary fees for enrolment, " ++
+            "or for an occupational, trade or professional examination, are included unless levied for excluded " ++
+            "purposes, with fees not required of everyone included only up to $250. Proven: fees of $100 or less give " ++
+            "nothing; at most $250 of non-universal fees is included; and excluded fees never count."
+          lean := [``TuitionFees.claimable, ``TuitionFees.outsideCanadaOk, ``TuitionFees.Ancillary,
+            ``TuitionFees.Ancillary.included, ``TuitionFees.eligibleFees, ``TuitionFees.explain,
+            ``TuitionFees.small_none, ``TuitionFees.cap_250, ``TuitionFees.excluded_irrelevant,
+            ``TuitionFees.explain_sound],
+          uses := [] },
+        { id := "R699", kind := .law, title := "Trusts: contributions to testamentary trusts, trust income for spousal tests, and what is not a use of a spousal trust", citation := "ITA 108(1.1), (3), (4), (4.1)"
+          statement := "A beneficiary's qualifying accessibility or similar expenditure, and another trust's payment of the " ++
+            "deceased's year-of-death tax up to the extra tax caused by a joint 104(13.4) election, are not " ++
+            "contributions to a testamentary trust; a trust's income for the spousal trust tests is its accounting " ++
+            "income less capital dividends and capital gains dividends; paying death duties or income tax, or the " ++
+            "settlor, a spouse, former spouse or child living in the trust's principal residence, is not a use of the " ++
+            "trust's income or capital; and sections 63 and 64 do not apply to monetary contributions before 2007. " ++
+            "Proven: spousal test income never exceeds accounting income; a child living in the trust's principal " ++
+            "residence does not taint it; and an election tax payment above the extra tax is a contribution."
+          lean := [``TrustInterpretation.Payment, ``TrustInterpretation.isContribution,
+            ``TrustInterpretation.spousalTestIncome, ``TrustInterpretation.Occupant,
+            ``TrustInterpretation.Use, ``TrustInterpretation.countsAsUse,
+            ``TrustInterpretation.sections63And64Apply, ``TrustInterpretation.explain,
+            ``TrustInterpretation.income_le, ``TrustInterpretation.child_home,
+            ``TrustInterpretation.excess_payment, ``TrustInterpretation.explain_sound],
+          uses := [] },
+        { id := "R700", kind := .law, title := "The GST credit's exclusions, notices, non-residents' income and bankruptcy, and the training credit's bankruptcy rule", citation := "ITA 122.5(2), (6.1), (6.2), (7); 122.91(3)"
+          statement := "For a month, a person who died, is serving 90 days or more in prison, is non-resident (other than the " ++
+            "spouse of a deemed resident who lived in Canada before), is a diplomat or has a Children's Special " ++
+            "Allowance is not an eligible individual, qualified relation or dependant for the GST credit; changes " ++
+            "must be reported by the end of the following month (a dependant turning 19 excepted); a non-resident's " ++
+            "income is computed as if resident; and in a bankruptcy year, income for the GST credit and the Canada " ++
+            "training credit includes the pre-bankruptcy year. Proven: a person with no exclusion facts is not " ++
+            "excluded; the non-resident spouse of a deemed resident is not excluded; a dependant turning 19 needs no " ++
+            "notice; and bankruptcy-year income includes the later part."
+          lean := [``GstCreditAdministration.Status, ``GstCreditAdministration.exclusions,
+            ``GstCreditAdministration.excluded, ``GstCreditAdministration.Event,
+            ``GstCreditAdministration.mustNotify, ``GstCreditAdministration.notifyBy,
+            ``GstCreditAdministration.incomeForCredit, ``GstCreditAdministration.bankruptcyYearIncome,
+            ``GstCreditAdministration.explain, ``GstCreditAdministration.default_ok,
+            ``GstCreditAdministration.diplomat_spouse, ``GstCreditAdministration.nineteen_no_notice,
+            ``GstCreditAdministration.bankruptcy_ge, ``GstCreditAdministration.explain_sound],
+          uses := [] },
+        { id := "R701", kind := .law, title := "The Canada workers benefit: exempt income, parents on social assistance, shared dependants, bankruptcy, death, and advance payments", citation := "ITA 122.7(1.1), (1.2), (10) to (12); 122.72"
+          statement := "An individual may count income exempt under 81(1)(a) and 81(4) in both working income and adjusted net " ++
+            "income; social assistance for a child (other than a Children's Special Allowance) does not end " ++
+            "parenthood; a shared dependant belongs to the agreed or designated individual; a bankruptcy year " ++
+            "includes the pre-bankruptcy year; a death after June 30 keeps the individual in the benefit to year end; " ++
+            "and an eligible individual who filed the preceding year's return by November 1 receives 1/6 of that " ++
+            "year's benefit in each of July, October and January, lumped into the first month if each is under $33, " ++
+            "unless the individual died before July, or was jailed or emigrated by the month's first day. Proven: the " ++
+            "advances total three-sixths of the preceding year's benefit, lumped or not; a June death gives nothing; " ++
+            "and without the election exempt income is ignored."
+          lean := [``CwbAdvances.withExempt, ``CwbAdvances.remainsParent, ``CwbAdvances.claimant,
+            ``CwbAdvances.bankruptcyYearIncome, ``CwbAdvances.treatedAliveAtYearEnd, ``CwbAdvances.Facts,
+            ``CwbAdvances.Facts.entitled, ``CwbAdvances.advances, ``CwbAdvances.reportBy,
+            ``CwbAdvances.explain, ``CwbAdvances.total_half, ``CwbAdvances.june_death,
+            ``CwbAdvances.no_election, ``CwbAdvances.explain_sound],
           uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 736 statements:** 717 proven, 16 encoded, 3 not formalized.
+**Status of the 741 statements:** 722 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -735,17 +735,22 @@ graph TD
   n722["R694 · DPSPs: definitions, registration date, deductions, connected beneficiaries, appropriations and revocation"]:::proven
   n723["R695 · RPPs: registration, interim status, amendments, administrators and revocation"]:::proven
   n724["R696 · Eligible funeral arrangements"]:::proven
-  n725["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n726["R87 · The student loan interest credit"]:::proven
-  n727["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n728["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
-  n729["R35 · An individual's year, to taxable income and tax"]:::proven
-  n730["R48 · The minimum tax"]:::proven
-  n731["R11 · The principal residence exemption"]:::proven
-  n732["R2 · Cost of the substituted property"]:::proven
-  n733["N1 · Inputs decided by other provisions"]:::notFormalized
-  n734["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n735["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n725["R697 · Gifts: receipts and certificates, the order of carried-forward gifts, reassessment, and the 2025 extension"]:::proven
+  n726["R698 · Tuition: the $100 minimum, deemed residents, and ancillary and examination fees"]:::proven
+  n727["R699 · Trusts: contributions to testamentary trusts, trust income for spousal tests, and what is not a use of a spousal trust"]:::proven
+  n728["R700 · The GST credit's exclusions, notices, non-residents' income and bankruptcy, and the training credit's bankruptcy rule"]:::proven
+  n729["R701 · The Canada workers benefit: exempt income, parents on social assistance, shared dependants, bankruptcy, death, and advance payments"]:::proven
+  n730["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n731["R87 · The student loan interest credit"]:::proven
+  n732["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n733["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
+  n734["R35 · An individual's year, to taxable income and tax"]:::proven
+  n735["R48 · The minimum tax"]:::proven
+  n736["R11 · The principal residence exemption"]:::proven
+  n737["R2 · Cost of the substituted property"]:::proven
+  n738["N1 · Inputs decided by other provisions"]:::notFormalized
+  n739["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n740["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1885,60 +1890,60 @@ graph TD
   n129 --> n650
   n650 --> n701
   n717 --> n718
-  n44 --> n725
-  n45 --> n725
-  n57 --> n725
-  n60 --> n725
-  n77 --> n725
-  n78 --> n725
-  n80 --> n725
-  n101 --> n725
-  n102 --> n725
-  n103 --> n725
-  n727 --> n728
-  n44 --> n729
-  n45 --> n729
-  n53 --> n729
-  n55 --> n729
-  n56 --> n729
-  n58 --> n729
-  n73 --> n729
-  n74 --> n729
-  n75 --> n729
-  n76 --> n729
-  n81 --> n729
-  n82 --> n729
-  n83 --> n729
-  n84 --> n729
-  n85 --> n729
-  n87 --> n729
-  n88 --> n729
-  n89 --> n729
-  n90 --> n729
-  n91 --> n729
-  n92 --> n729
-  n93 --> n729
-  n94 --> n729
-  n97 --> n729
-  n100 --> n729
-  n726 --> n729
-  n727 --> n729
-  n729 --> n730
-  n44 --> n731
-  n50 --> n731
-  n11 --> n732
-  n1 --> n733
-  n5 --> n733
-  n6 --> n733
-  n8 --> n733
-  n37 --> n733
+  n44 --> n730
+  n45 --> n730
+  n57 --> n730
+  n60 --> n730
+  n77 --> n730
+  n78 --> n730
+  n80 --> n730
+  n101 --> n730
+  n102 --> n730
+  n103 --> n730
   n732 --> n733
-  n38 --> n733
-  n30 --> n734
-  n32 --> n735
-  n34 --> n735
-  n39 --> n735
-  n42 --> n735
+  n44 --> n734
+  n45 --> n734
+  n53 --> n734
+  n55 --> n734
+  n56 --> n734
+  n58 --> n734
+  n73 --> n734
+  n74 --> n734
+  n75 --> n734
+  n76 --> n734
+  n81 --> n734
+  n82 --> n734
+  n83 --> n734
+  n84 --> n734
+  n85 --> n734
+  n87 --> n734
+  n88 --> n734
+  n89 --> n734
+  n90 --> n734
+  n91 --> n734
+  n92 --> n734
+  n93 --> n734
+  n94 --> n734
+  n97 --> n734
+  n100 --> n734
+  n731 --> n734
+  n732 --> n734
+  n734 --> n735
+  n44 --> n736
+  n50 --> n736
+  n11 --> n737
+  n1 --> n738
+  n5 --> n738
+  n6 --> n738
+  n8 --> n738
+  n37 --> n738
+  n737 --> n738
+  n38 --> n738
+  n30 --> n739
+  n32 --> n740
+  n34 --> n740
+  n39 --> n740
+  n42 --> n740
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2680,17 +2685,22 @@ graph TD
   n722["R694"]:::proven
   n723["R695"]:::proven
   n724["R696"]:::proven
-  n725["R70"]:::proven
-  n726["R87"]:::proven
-  n727["R94"]:::proven
-  n728["R609"]:::proven
-  n729["R35"]:::proven
-  n730["R48"]:::proven
-  n731["R11"]:::proven
-  n732["R2"]:::proven
-  n733["N1"]:::notFormalized
-  n734["N2"]:::notFormalized
-  n735["N4"]:::notFormalized
+  n725["R697"]:::proven
+  n726["R698"]:::proven
+  n727["R699"]:::proven
+  n728["R700"]:::proven
+  n729["R701"]:::proven
+  n730["R70"]:::proven
+  n731["R87"]:::proven
+  n732["R94"]:::proven
+  n733["R609"]:::proven
+  n734["R35"]:::proven
+  n735["R48"]:::proven
+  n736["R11"]:::proven
+  n737["R2"]:::proven
+  n738["N1"]:::notFormalized
+  n739["N2"]:::notFormalized
+  n740["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3918,69 +3928,69 @@ graph TD
   n129 --> n650
   n650 --> n701
   n717 --> n718
-  n44 --> n725
-  n57 --> n725
-  n45 --> n725
-  n101 --> n725
-  n102 --> n725
-  n103 --> n725
-  n78 --> n725
-  n77 --> n725
-  n80 --> n725
-  n60 -.-> n725
-  n727 --> n728
-  n93 --> n729
-  n55 --> n729
-  n94 --> n729
-  n81 --> n729
-  n91 --> n729
-  n84 --> n729
-  n58 --> n729
-  n87 --> n729
-  n97 --> n729
-  n727 --> n729
-  n44 --> n729
-  n73 --> n729
-  n56 --> n729
-  n100 --> n729
-  n92 --> n729
-  n85 --> n729
-  n53 --> n729
-  n45 --> n729
-  n89 --> n729
-  n90 --> n729
-  n726 --> n729
-  n82 --> n729
-  n74 --> n729
-  n83 --> n729
-  n76 --> n729
-  n75 --> n729
-  n88 -.-> n729
-  n55 --> n730
-  n729 --> n730
-  n81 --> n730
-  n91 --> n730
-  n84 --> n730
-  n58 --> n730
-  n87 --> n730
-  n73 --> n730
+  n44 --> n730
+  n57 --> n730
   n45 --> n730
-  n100 --> n730
-  n44 -.-> n731
-  n50 -.-> n731
-  n11 -.-> n732
-  n1 -.-> n733
-  n5 -.-> n733
-  n6 -.-> n733
-  n8 -.-> n733
-  n37 -.-> n733
-  n732 -.-> n733
-  n38 -.-> n733
-  n30 -.-> n734
-  n32 -.-> n735
-  n34 -.-> n735
-  n39 -.-> n735
-  n42 -.-> n735
+  n101 --> n730
+  n102 --> n730
+  n103 --> n730
+  n78 --> n730
+  n77 --> n730
+  n80 --> n730
+  n60 -.-> n730
+  n732 --> n733
+  n93 --> n734
+  n55 --> n734
+  n94 --> n734
+  n81 --> n734
+  n91 --> n734
+  n84 --> n734
+  n58 --> n734
+  n87 --> n734
+  n97 --> n734
+  n732 --> n734
+  n44 --> n734
+  n73 --> n734
+  n56 --> n734
+  n100 --> n734
+  n92 --> n734
+  n85 --> n734
+  n53 --> n734
+  n45 --> n734
+  n89 --> n734
+  n90 --> n734
+  n731 --> n734
+  n82 --> n734
+  n74 --> n734
+  n83 --> n734
+  n76 --> n734
+  n75 --> n734
+  n88 -.-> n734
+  n55 --> n735
+  n734 --> n735
+  n81 --> n735
+  n91 --> n735
+  n84 --> n735
+  n58 --> n735
+  n87 --> n735
+  n73 --> n735
+  n45 --> n735
+  n100 --> n735
+  n44 -.-> n736
+  n50 -.-> n736
+  n11 -.-> n737
+  n1 -.-> n738
+  n5 -.-> n738
+  n6 -.-> n738
+  n8 -.-> n738
+  n37 -.-> n738
+  n737 -.-> n738
+  n38 -.-> n738
+  n30 -.-> n739
+  n32 -.-> n740
+  n34 -.-> n740
+  n39 -.-> n740
+  n42 -.-> n740
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -9799,6 +9809,46 @@ A pension plan is registered on the administrator's prescribed application if it
 An arrangement kept by a licensed provider, with resident custodians, solely to fund that provider's funeral or cemetery services, with contributions per individual of at most $15,000 (funeral), $20,000 (cemetery) or $35,000 (both), is an eligible funeral arrangement; its growth and the services it pays for are not income; a refund is income from property up to the balance plus services paid less net contributions; and a transfer is a deemed distribution and new contribution unless the whole balance of the same individual moves and the old arrangement ends. Proven: the income never exceeds the refund; a refund with nothing earned is not income; and a whole-balance rollover is not a distribution.
 
 **Lean:** [`Canteen.ITA.FuneralArrangements.Coverage`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L29), [`Canteen.ITA.FuneralArrangements.limit`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L33), [`Canteen.ITA.FuneralArrangements.Arrangement`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L39), [`Canteen.ITA.FuneralArrangements.conditions`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L48), [`Canteen.ITA.FuneralArrangements.eligible`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L53), [`Canteen.ITA.FuneralArrangements.Refund`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L55), [`Canteen.ITA.FuneralArrangements.Refund.c`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L68), [`Canteen.ITA.FuneralArrangements.Refund.income`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L70), [`Canteen.ITA.FuneralArrangements.deemedDistribution`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L73), [`Canteen.ITA.FuneralArrangements.deemedRecipientIsTransferor`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L77), [`Canteen.ITA.FuneralArrangements.explain`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L80), [`Canteen.ITA.FuneralArrangements.income_le`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L91), [`Canteen.ITA.FuneralArrangements.return_of_capital`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L94), [`Canteen.ITA.FuneralArrangements.rollover`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L99), [`Canteen.ITA.FuneralArrangements.explain_sound`](../../Canteen/ITA/S148_1/FuneralArrangements.lean#L102)
+
+### R697. Gifts: receipts and certificates, the order of carried-forward gifts, reassessment, and the 2025 extension
+
+**Status:** proven · **Citation:** ITA 118.1(2), (2.1), (28), (29)
+
+A gift counts only with a prescribed receipt, plus the cultural property certificate or both ecological certificates where needed; carried-forward gifts are claimed oldest first; a return may be reassessed for a returned gift; and a cash-like gift made after a taxation year ending after November 14, 2024 and before 2025, and before March 2025, is deemed made in that year if creditable and claimed for it, unless made by payroll deduction or by will. Proven: without a receipt nothing counts; claims applied to carried-forward gifts never exceed the claim; and a gift of shares is never moved back.
+
+**Lean:** [`Canteen.ITA.GiftReceipts.Kind`](../../Canteen/ITA/S118_1/GiftReceipts.lean#L25), [`Canteen.ITA.GiftReceipts.Evidence`](../../Canteen/ITA/S118_1/GiftReceipts.lean#L29), [`Canteen.ITA.GiftReceipts.counts`](../../Canteen/ITA/S118_1/GiftReceipts.lean#L36), [`Canteen.ITA.GiftReceipts.applyOldestFirst`](../../Canteen/ITA/S118_1/GiftReceipts.lean#L42), [`Canteen.ITA.GiftReceipts.reassessable`](../../Canteen/ITA/S118_1/GiftReceipts.lean#L47), [`Canteen.ITA.GiftReceipts.Payment`](../../Canteen/ITA/S118_1/GiftReceipts.lean#L50), [`Canteen.ITA.GiftReceipts.cashLike`](../../Canteen/ITA/S118_1/GiftReceipts.lean#L54), [`Canteen.ITA.GiftReceipts.LateGift`](../../Canteen/ITA/S118_1/GiftReceipts.lean#L58), [`Canteen.ITA.GiftReceipts.LateGift.inWindow`](../../Canteen/ITA/S118_1/GiftReceipts.lean#L71), [`Canteen.ITA.GiftReceipts.LateGift.deemedEarlier`](../../Canteen/ITA/S118_1/GiftReceipts.lean#L75), [`Canteen.ITA.GiftReceipts.explain`](../../Canteen/ITA/S118_1/GiftReceipts.lean#L79), [`Canteen.ITA.GiftReceipts.no_receipt`](../../Canteen/ITA/S118_1/GiftReceipts.lean#L93), [`Canteen.ITA.GiftReceipts.applied_le`](../../Canteen/ITA/S118_1/GiftReceipts.lean#L97), [`Canteen.ITA.GiftReceipts.securities_not`](../../Canteen/ITA/S118_1/GiftReceipts.lean#L107), [`Canteen.ITA.GiftReceipts.explain_sound`](../../Canteen/ITA/S118_1/GiftReceipts.lean#L111)
+
+### R698. Tuition: the $100 minimum, deemed residents, and ancillary and examination fees
+
+**Status:** proven · **Citation:** ITA 118.5(1.1) to (4)
+
+Fees paid to an institution give a tuition credit only if they total more than $100 for the year; a deemed resident may claim fees paid to an institution outside Canada; and ancillary fees for enrolment, or for an occupational, trade or professional examination, are included unless levied for excluded purposes, with fees not required of everyone included only up to $250. Proven: fees of $100 or less give nothing; at most $250 of non-universal fees is included; and excluded fees never count.
+
+**Lean:** [`Canteen.ITA.TuitionFees.claimable`](../../Canteen/ITA/S118_5/TuitionFees.lean#L26), [`Canteen.ITA.TuitionFees.outsideCanadaOk`](../../Canteen/ITA/S118_5/TuitionFees.lean#L29), [`Canteen.ITA.TuitionFees.Ancillary`](../../Canteen/ITA/S118_5/TuitionFees.lean#L32), [`Canteen.ITA.TuitionFees.Ancillary.included`](../../Canteen/ITA/S118_5/TuitionFees.lean#L42), [`Canteen.ITA.TuitionFees.eligibleFees`](../../Canteen/ITA/S118_5/TuitionFees.lean#L45), [`Canteen.ITA.TuitionFees.explain`](../../Canteen/ITA/S118_5/TuitionFees.lean#L48), [`Canteen.ITA.TuitionFees.small_none`](../../Canteen/ITA/S118_5/TuitionFees.lean#L58), [`Canteen.ITA.TuitionFees.cap_250`](../../Canteen/ITA/S118_5/TuitionFees.lean#L62), [`Canteen.ITA.TuitionFees.excluded_irrelevant`](../../Canteen/ITA/S118_5/TuitionFees.lean#L66), [`Canteen.ITA.TuitionFees.explain_sound`](../../Canteen/ITA/S118_5/TuitionFees.lean#L69)
+
+### R699. Trusts: contributions to testamentary trusts, trust income for spousal tests, and what is not a use of a spousal trust
+
+**Status:** proven · **Citation:** ITA 108(1.1), (3), (4), (4.1)
+
+A beneficiary's qualifying accessibility or similar expenditure, and another trust's payment of the deceased's year-of-death tax up to the extra tax caused by a joint 104(13.4) election, are not contributions to a testamentary trust; a trust's income for the spousal trust tests is its accounting income less capital dividends and capital gains dividends; paying death duties or income tax, or the settlor, a spouse, former spouse or child living in the trust's principal residence, is not a use of the trust's income or capital; and sections 63 and 64 do not apply to monetary contributions before 2007. Proven: spousal test income never exceeds accounting income; a child living in the trust's principal residence does not taint it; and an election tax payment above the extra tax is a contribution.
+
+**Lean:** [`Canteen.ITA.TrustInterpretation.Payment`](../../Canteen/ITA/S108/TrustInterpretation.lean#L28), [`Canteen.ITA.TrustInterpretation.isContribution`](../../Canteen/ITA/S108/TrustInterpretation.lean#L37), [`Canteen.ITA.TrustInterpretation.spousalTestIncome`](../../Canteen/ITA/S108/TrustInterpretation.lean#L42), [`Canteen.ITA.TrustInterpretation.Occupant`](../../Canteen/ITA/S108/TrustInterpretation.lean#L46), [`Canteen.ITA.TrustInterpretation.Use`](../../Canteen/ITA/S108/TrustInterpretation.lean#L51), [`Canteen.ITA.TrustInterpretation.countsAsUse`](../../Canteen/ITA/S108/TrustInterpretation.lean#L58), [`Canteen.ITA.TrustInterpretation.sections63And64Apply`](../../Canteen/ITA/S108/TrustInterpretation.lean#L64), [`Canteen.ITA.TrustInterpretation.explain`](../../Canteen/ITA/S108/TrustInterpretation.lean#L67), [`Canteen.ITA.TrustInterpretation.income_le`](../../Canteen/ITA/S108/TrustInterpretation.lean#L78), [`Canteen.ITA.TrustInterpretation.child_home`](../../Canteen/ITA/S108/TrustInterpretation.lean#L83), [`Canteen.ITA.TrustInterpretation.excess_payment`](../../Canteen/ITA/S108/TrustInterpretation.lean#L86), [`Canteen.ITA.TrustInterpretation.explain_sound`](../../Canteen/ITA/S108/TrustInterpretation.lean#L90)
+
+### R700. The GST credit's exclusions, notices, non-residents' income and bankruptcy, and the training credit's bankruptcy rule
+
+**Status:** proven · **Citation:** ITA 122.5(2), (6.1), (6.2), (7); 122.91(3)
+
+For a month, a person who died, is serving 90 days or more in prison, is non-resident (other than the spouse of a deemed resident who lived in Canada before), is a diplomat or has a Children's Special Allowance is not an eligible individual, qualified relation or dependant for the GST credit; changes must be reported by the end of the following month (a dependant turning 19 excepted); a non-resident's income is computed as if resident; and in a bankruptcy year, income for the GST credit and the Canada training credit includes the pre-bankruptcy year. Proven: a person with no exclusion facts is not excluded; the non-resident spouse of a deemed resident is not excluded; a dependant turning 19 needs no notice; and bankruptcy-year income includes the later part.
+
+**Lean:** [`Canteen.ITA.GstCreditAdministration.Status`](../../Canteen/ITA/S122_5/GstCreditAdministration.lean#L28), [`Canteen.ITA.GstCreditAdministration.exclusions`](../../Canteen/ITA/S122_5/GstCreditAdministration.lean#L41), [`Canteen.ITA.GstCreditAdministration.excluded`](../../Canteen/ITA/S122_5/GstCreditAdministration.lean#L46), [`Canteen.ITA.GstCreditAdministration.Event`](../../Canteen/ITA/S122_5/GstCreditAdministration.lean#L48), [`Canteen.ITA.GstCreditAdministration.mustNotify`](../../Canteen/ITA/S122_5/GstCreditAdministration.lean#L53), [`Canteen.ITA.GstCreditAdministration.notifyBy`](../../Canteen/ITA/S122_5/GstCreditAdministration.lean#L57), [`Canteen.ITA.GstCreditAdministration.incomeForCredit`](../../Canteen/ITA/S122_5/GstCreditAdministration.lean#L60), [`Canteen.ITA.GstCreditAdministration.bankruptcyYearIncome`](../../Canteen/ITA/S122_5/GstCreditAdministration.lean#L64), [`Canteen.ITA.GstCreditAdministration.explain`](../../Canteen/ITA/S122_5/GstCreditAdministration.lean#L67), [`Canteen.ITA.GstCreditAdministration.default_ok`](../../Canteen/ITA/S122_5/GstCreditAdministration.lean#L74), [`Canteen.ITA.GstCreditAdministration.diplomat_spouse`](../../Canteen/ITA/S122_5/GstCreditAdministration.lean#L77), [`Canteen.ITA.GstCreditAdministration.nineteen_no_notice`](../../Canteen/ITA/S122_5/GstCreditAdministration.lean#L81), [`Canteen.ITA.GstCreditAdministration.bankruptcy_ge`](../../Canteen/ITA/S122_5/GstCreditAdministration.lean#L84), [`Canteen.ITA.GstCreditAdministration.explain_sound`](../../Canteen/ITA/S122_5/GstCreditAdministration.lean#L87)
+
+### R701. The Canada workers benefit: exempt income, parents on social assistance, shared dependants, bankruptcy, death, and advance payments
+
+**Status:** proven · **Citation:** ITA 122.7(1.1), (1.2), (10) to (12); 122.72
+
+An individual may count income exempt under 81(1)(a) and 81(4) in both working income and adjusted net income; social assistance for a child (other than a Children's Special Allowance) does not end parenthood; a shared dependant belongs to the agreed or designated individual; a bankruptcy year includes the pre-bankruptcy year; a death after June 30 keeps the individual in the benefit to year end; and an eligible individual who filed the preceding year's return by November 1 receives 1/6 of that year's benefit in each of July, October and January, lumped into the first month if each is under $33, unless the individual died before July, or was jailed or emigrated by the month's first day. Proven: the advances total three-sixths of the preceding year's benefit, lumped or not; a June death gives nothing; and without the election exempt income is ignored.
+
+**Lean:** [`Canteen.ITA.CwbAdvances.withExempt`](../../Canteen/ITA/S122_7/CwbAdvances.lean#L34), [`Canteen.ITA.CwbAdvances.remainsParent`](../../Canteen/ITA/S122_7/CwbAdvances.lean#L37), [`Canteen.ITA.CwbAdvances.claimant`](../../Canteen/ITA/S122_7/CwbAdvances.lean#L41), [`Canteen.ITA.CwbAdvances.bankruptcyYearIncome`](../../Canteen/ITA/S122_7/CwbAdvances.lean#L44), [`Canteen.ITA.CwbAdvances.treatedAliveAtYearEnd`](../../Canteen/ITA/S122_7/CwbAdvances.lean#L47), [`Canteen.ITA.CwbAdvances.Facts`](../../Canteen/ITA/S122_7/CwbAdvances.lean#L50), [`Canteen.ITA.CwbAdvances.Facts.entitled`](../../Canteen/ITA/S122_7/CwbAdvances.lean#L62), [`Canteen.ITA.CwbAdvances.advances`](../../Canteen/ITA/S122_7/CwbAdvances.lean#L68), [`Canteen.ITA.CwbAdvances.reportBy`](../../Canteen/ITA/S122_7/CwbAdvances.lean#L74), [`Canteen.ITA.CwbAdvances.explain`](../../Canteen/ITA/S122_7/CwbAdvances.lean#L77), [`Canteen.ITA.CwbAdvances.total_half`](../../Canteen/ITA/S122_7/CwbAdvances.lean#L88), [`Canteen.ITA.CwbAdvances.june_death`](../../Canteen/ITA/S122_7/CwbAdvances.lean#L97), [`Canteen.ITA.CwbAdvances.no_election`](../../Canteen/ITA/S122_7/CwbAdvances.lean#L101), [`Canteen.ITA.CwbAdvances.explain_sound`](../../Canteen/ITA/S122_7/CwbAdvances.lean#L104)
 
 ### R70. A corporation's year, to taxable income and tax
 

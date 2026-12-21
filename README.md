@@ -762,6 +762,11 @@ Canteen/
     S147/DpspRemnants.lean        ITA 147(1) to (18): the remaining DPSP rules
     S147_1/RppRegistration.lean   ITA 147.1(2) to (17): RPP registration and revocation
     S148_1/FuneralArrangements.leanITA 148.1: eligible funeral arrangements
+    S118_1/GiftReceipts.lean      ITA 118.1(2), (2.1), (28), (29): gift receipts, ordering and the 2025 extension
+    S118_5/TuitionFees.lean       ITA 118.5(1.1) to (4): tuition minimum and ancillary fees
+    S108/TrustInterpretation.lean ITA 108(1.1), (3), (4), (4.1): trust interpretation rules
+    S122_5/GstCreditAdministration.leanITA 122.5(2) to (7), 122.91(3): GST credit administration and bankruptcy
+    S122_7/CwbAdvances.lean       ITA 122.7(1.1) to (12), 122.72: Canada workers benefit special rules and advances
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

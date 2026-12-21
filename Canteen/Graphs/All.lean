@@ -682,6 +682,11 @@ import Canteen.ITA.S147_4.RppAnnuityContracts
 import Canteen.ITA.S147.DpspRemnants
 import Canteen.ITA.S147_1.RppRegistration
 import Canteen.ITA.S148_1.FuneralArrangements
+import Canteen.ITA.S118_1.GiftReceipts
+import Canteen.ITA.S118_5.TuitionFees
+import Canteen.ITA.S108.TrustInterpretation
+import Canteen.ITA.S122_5.GstCreditAdministration
+import Canteen.ITA.S122_7.CwbAdvances
 import Canteen.ITA.S3.CorporateYear
 import Canteen.Transactions.DebtSwap
 import Canteen.ITA.S87.Amalgamation
@@ -1480,6 +1485,11 @@ def provisions : List (Lean.Name × String) :=
    (`Canteen.ITA.S147.DpspRemnants, "DpspRemnants"),
    (`Canteen.ITA.S147_1.RppRegistration, "RppRegistration"),
    (`Canteen.ITA.S148_1.FuneralArrangements, "FuneralArrangements"),
+   (`Canteen.ITA.S118_1.GiftReceipts, "GiftReceipts"),
+   (`Canteen.ITA.S118_5.TuitionFees, "TuitionFees"),
+   (`Canteen.ITA.S108.TrustInterpretation, "TrustInterpretation"),
+   (`Canteen.ITA.S122_5.GstCreditAdministration, "GstCreditAdministration"),
+   (`Canteen.ITA.S122_7.CwbAdvances, "CwbAdvances"),
    (`Canteen.ITA.S3.CorporateYear, "2(2), 3, 129(4) a corporation's year, to taxable income and tax")]
 
 /-! ## The dashboard -/

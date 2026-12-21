@@ -195,12 +195,21 @@ RPP registration and revocation (`RppRegistration`, R695): registration conditio
 
 Eligible funeral arrangements (`FuneralArrangements`, R696): the definition and contribution limits, the exemption for growth and services, refunds and transfers (148.1).
 
+Gift receipts, ordering and the 2025 extension (`GiftReceipts`, R697): receipts and certificates, oldest-first carryforward, reassessment for returned gifts, and gifts made before March 2025 claimed for 2024 (118.1(2), (2.1), (28), (29)).
+
+Tuition minimum and ancillary fees (`TuitionFees`, R698): the $100 minimum per institution, deemed residents studying abroad, and ancillary and examination fees with the $250 cap (118.5(1.1) to (4)).
+
+Trust interpretation rules (`TrustInterpretation`, R699): what is not a contribution to a testamentary trust, trust income for the spousal trust tests, what is not a use of a spousal trust, and the start date for sections 63 and 64 (108(1.1), (3), (4), (4.1)).
+
+GST credit administration (`GstCreditAdministration`, R700): who is excluded for a month, the notice of changes, non-residents' income, and income in a bankruptcy year for the GST credit and the Canada training credit (122.5(2), (6.1), (6.2), (7); 122.91(3)).
+
+Canada workers benefit special rules and advances (`CwbAdvances`, R701): the exempt income election, parents on social assistance, shared dependants, bankruptcy and death, and the July, October and January advances (122.7(1.1), (1.2), (10) to (12); 122.72).
+
 ## Still to encode
 
 | Area | Provisions |
 |---|---|
 | Registered plan taxes | over-contributions and non-qualified investments of RRSPs, RRIFs, DPSPs and RESPs (204.1 to 204.7, 207.1 to 207.4); the Part XI.01 rules on advantages and prohibited investments (207.01(2) to (13)); RCA remnants (207.6(2) to (6), 207.71); prohibited investments of PRPPs and RPPs (207.9) |
-| Benefits and credits | Canada child benefit special rules (122.61(1.2), (3), (3.1), (4), (6), (6.1), (7), 122.62, 122.63); Canada workers benefit advances (122.7(1.1), (1.2), (10) to (12), 122.72); GST credit administration (122.5(2), (6.1), (6.2), (7)); the Canada training credit's bankruptcy rule (122.91(3)) |
-| Liability and other | gift and tuition remnants (118.1(2), (2.1), (28), (29), 118.5(1.1) to (4)); trust remnants (108(1.1), (3) to (4.1)) |
+| Benefits and credits | Canada child benefit special rules (122.61(1.2), (3), (3.1), (4), (6), (6.1), (7), 122.62, 122.63) |
 
 Section 58 (annuity contracts made before June 25, 1940) is obsolete and is left out, as are the late designations for trusts' 1994 capital gains elections (104(21.01) to (21.03)), whose filing deadlines have long passed. So are the transitional rules for RDSP rollovers on deaths from 2008 to 2010 (60.02(3) to (6)) and the RRIF and variable benefit recontribution deductions for 2008 and 2015 (60.021, 60.022). The exempt capital gains balance exists only for years ending before 2005, so 39.1(2) and (7) are spent too.
