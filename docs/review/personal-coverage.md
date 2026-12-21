@@ -135,11 +135,21 @@ Excess EPSP amounts (`ExcessEpsp`, R665): the excess over 20% of employment inco
 
 Pension repayments (`PensionRepayments`, R666): repayments of pre-1990 and post-1989 pension benefits and grandfathered past service contributions (60(j.02) to (j.04)).
 
+Other inclusions and repayments (`OtherIncomeItems`, R667): parents of murdered or missing children payments, SUB plan receipts, arts training benefits and tax informant awards, interest on death duties, bad covenant debts, and repayments of those benefits, the Canada Recovery Benefit and education and disability savings grants (56(1)(a.3), (g), (z.1), (z.4), 60(d), (f), (v), (v.2), (x), (z)).
+
+DPSP registration (`DpspRegistration`, R668): the conditions the Minister applies to register a deferred profit sharing plan, and the conversion of an employees profit sharing plan (147(2) to (4)).
+
+PRPP registration and revocation (`PrppRegistration`, R669): the registration conditions, the events that make a plan revocable, amendments, and the notice of intent and revocation timing (147.5(2) to (7), (9), (24) to (28)).
+
+PRPP exempt-income contributions (`PrppExemptIncome`, R670): contributions out of earned income exempt under the Indian Act, the designation of exempt-income contribution amounts, their treatment under the over-contribution tax, and returned contributions (147.5(1), (31) to (34)).
+
+Designated PRPPs and restricted investments (`PrppInvestments`, R671): the designated plan tests with related employers counted as one, restricted investments and significant interests, the deemed RRSP purposes, the post-death loss deadline and qualifying annuity income (147.5(1), (12), (20), (23), (29), (30)); 147.5(35) only authorizes regulations.
+
 ## Still to encode
 
 | Area | Provisions |
 |---|---|
-| Registered plans | DPSP registration conditions (147(2)), PRPP registration, revocation and exempt-income contributions (147.5(2) to (7), (9), (12), (20), (23) to (35)), other transfers between plans (147.3(2), (3), (4.1), (6) to (8), (12) to (14.1)), the transitional rollover rules (60.02(3) to (6), 60.021, 60.022), the RCA advantage, prohibited investment and strip taxes (207.61 to 207.65) |
+| Registered plans | other transfers between plans (147.3(2), (3), (4.1), (6) to (8), (12) to (14.1)), the transitional rollover rules (60.02(3) to (6), 60.021, 60.022), the RCA advantage, prohibited investment and strip taxes (207.61 to 207.65) |
 | Benefits and credits | The GST credit's one-time payments of 2020 and 2022-23 (122.5(3.001) to (3.03), (4.1) to (4.3)) |
 
 Section 58 (annuity contracts made before June 25, 1940) is obsolete and is left out, as are the late designations for trusts' 1994 capital gains elections (104(21.01) to (21.03)), whose filing deadlines have long passed.

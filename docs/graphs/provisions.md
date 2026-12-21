@@ -680,8 +680,13 @@ flowchart BT
   v671["RcaRefundableTax"]:::prov
   v672["ExcessEpsp"]:::prov
   v673["PensionRepayments"]:::prov
-  v674["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v675["50(2) bad personal-use debts"]:::prov
+  v674["OtherIncomeItems"]:::prov
+  v675["DpspRegistration"]:::prov
+  v676["PrppRegistration"]:::prov
+  v677["PrppExemptIncome"]:::prov
+  v678["PrppInvestments"]:::prov
+  v679["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v680["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -933,13 +938,13 @@ flowchart BT
   v64 --> v616
   v615 --> v619
   v107 --> v629
-  v19 --> v674
-  v20 --> v674
-  v32 --> v674
-  v80 --> v674
-  v71 --> v674
-  v81 --> v674
-  v73 --> v674
-  v35 --> v674
+  v19 --> v679
+  v20 --> v679
+  v32 --> v679
+  v80 --> v679
+  v71 --> v679
+  v81 --> v679
+  v73 --> v679
+  v35 --> v679
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

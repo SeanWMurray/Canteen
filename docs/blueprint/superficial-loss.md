@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 706 statements:** 687 proven, 16 encoded, 3 not formalized.
+**Status of the 711 statements:** 692 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -705,17 +705,22 @@ graph TD
   n692["R664 · The refundable tax on retirement compensation arrangements"]:::proven
   n693["R665 · The tax on excess employees profit sharing plan amounts"]:::proven
   n694["R666 · Repayments of pension benefits and pre-1988 past service contributions"]:::proven
-  n695["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n696["R87 · The student loan interest credit"]:::proven
-  n697["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n698["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
-  n699["R35 · An individual's year, to taxable income and tax"]:::proven
-  n700["R48 · The minimum tax"]:::proven
-  n701["R11 · The principal residence exemption"]:::proven
-  n702["R2 · Cost of the substituted property"]:::proven
-  n703["N1 · Inputs decided by other provisions"]:::notFormalized
-  n704["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n705["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n695["R667 · Other income inclusions and the repayment deductions that undo them"]:::proven
+  n696["R668 · Deferred profit sharing plans: conditions for registration"]:::proven
+  n697["R669 · Pooled registered pension plans: registration, revocable plans and revocation"]:::proven
+  n698["R670 · Pooled registered pension plans: contributions from income exempt under the Indian Act"]:::proven
+  n699["R671 · Pooled registered pension plans: designated plans, restricted investments and other rules"]:::proven
+  n700["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n701["R87 · The student loan interest credit"]:::proven
+  n702["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n703["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
+  n704["R35 · An individual's year, to taxable income and tax"]:::proven
+  n705["R48 · The minimum tax"]:::proven
+  n706["R11 · The principal residence exemption"]:::proven
+  n707["R2 · Cost of the substituted property"]:::proven
+  n708["N1 · Inputs decided by other provisions"]:::notFormalized
+  n709["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n710["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1853,60 +1858,60 @@ graph TD
   n238 --> n633
   n637 --> n640
   n129 --> n650
-  n44 --> n695
-  n45 --> n695
-  n57 --> n695
-  n60 --> n695
-  n77 --> n695
-  n78 --> n695
-  n80 --> n695
-  n101 --> n695
-  n102 --> n695
-  n103 --> n695
-  n697 --> n698
-  n44 --> n699
-  n45 --> n699
-  n53 --> n699
-  n55 --> n699
-  n56 --> n699
-  n58 --> n699
-  n73 --> n699
-  n74 --> n699
-  n75 --> n699
-  n76 --> n699
-  n81 --> n699
-  n82 --> n699
-  n83 --> n699
-  n84 --> n699
-  n85 --> n699
-  n87 --> n699
-  n88 --> n699
-  n89 --> n699
-  n90 --> n699
-  n91 --> n699
-  n92 --> n699
-  n93 --> n699
-  n94 --> n699
-  n97 --> n699
-  n100 --> n699
-  n696 --> n699
-  n697 --> n699
-  n699 --> n700
-  n44 --> n701
-  n50 --> n701
-  n11 --> n702
-  n1 --> n703
-  n5 --> n703
-  n6 --> n703
-  n8 --> n703
-  n37 --> n703
+  n44 --> n700
+  n45 --> n700
+  n57 --> n700
+  n60 --> n700
+  n77 --> n700
+  n78 --> n700
+  n80 --> n700
+  n101 --> n700
+  n102 --> n700
+  n103 --> n700
   n702 --> n703
-  n38 --> n703
-  n30 --> n704
-  n32 --> n705
-  n34 --> n705
-  n39 --> n705
-  n42 --> n705
+  n44 --> n704
+  n45 --> n704
+  n53 --> n704
+  n55 --> n704
+  n56 --> n704
+  n58 --> n704
+  n73 --> n704
+  n74 --> n704
+  n75 --> n704
+  n76 --> n704
+  n81 --> n704
+  n82 --> n704
+  n83 --> n704
+  n84 --> n704
+  n85 --> n704
+  n87 --> n704
+  n88 --> n704
+  n89 --> n704
+  n90 --> n704
+  n91 --> n704
+  n92 --> n704
+  n93 --> n704
+  n94 --> n704
+  n97 --> n704
+  n100 --> n704
+  n701 --> n704
+  n702 --> n704
+  n704 --> n705
+  n44 --> n706
+  n50 --> n706
+  n11 --> n707
+  n1 --> n708
+  n5 --> n708
+  n6 --> n708
+  n8 --> n708
+  n37 --> n708
+  n707 --> n708
+  n38 --> n708
+  n30 --> n709
+  n32 --> n710
+  n34 --> n710
+  n39 --> n710
+  n42 --> n710
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2618,17 +2623,22 @@ graph TD
   n692["R664"]:::proven
   n693["R665"]:::proven
   n694["R666"]:::proven
-  n695["R70"]:::proven
-  n696["R87"]:::proven
-  n697["R94"]:::proven
-  n698["R609"]:::proven
-  n699["R35"]:::proven
-  n700["R48"]:::proven
-  n701["R11"]:::proven
-  n702["R2"]:::proven
-  n703["N1"]:::notFormalized
-  n704["N2"]:::notFormalized
-  n705["N4"]:::notFormalized
+  n695["R667"]:::proven
+  n696["R668"]:::proven
+  n697["R669"]:::proven
+  n698["R670"]:::proven
+  n699["R671"]:::proven
+  n700["R70"]:::proven
+  n701["R87"]:::proven
+  n702["R94"]:::proven
+  n703["R609"]:::proven
+  n704["R35"]:::proven
+  n705["R48"]:::proven
+  n706["R11"]:::proven
+  n707["R2"]:::proven
+  n708["N1"]:::notFormalized
+  n709["N2"]:::notFormalized
+  n710["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3854,69 +3864,69 @@ graph TD
   n238 --> n633
   n637 --> n640
   n129 --> n650
-  n44 --> n695
-  n57 --> n695
-  n45 --> n695
-  n101 --> n695
-  n102 --> n695
-  n103 --> n695
-  n78 --> n695
-  n77 --> n695
-  n80 --> n695
-  n60 -.-> n695
-  n697 --> n698
-  n93 --> n699
-  n55 --> n699
-  n94 --> n699
-  n81 --> n699
-  n91 --> n699
-  n84 --> n699
-  n58 --> n699
-  n87 --> n699
-  n97 --> n699
-  n697 --> n699
-  n44 --> n699
-  n73 --> n699
-  n56 --> n699
-  n100 --> n699
-  n92 --> n699
-  n85 --> n699
-  n53 --> n699
-  n45 --> n699
-  n89 --> n699
-  n90 --> n699
-  n696 --> n699
-  n82 --> n699
-  n74 --> n699
-  n83 --> n699
-  n76 --> n699
-  n75 --> n699
-  n88 -.-> n699
-  n55 --> n700
-  n699 --> n700
-  n81 --> n700
-  n91 --> n700
-  n84 --> n700
-  n58 --> n700
-  n87 --> n700
-  n73 --> n700
+  n44 --> n700
+  n57 --> n700
   n45 --> n700
-  n100 --> n700
-  n44 -.-> n701
-  n50 -.-> n701
-  n11 -.-> n702
-  n1 -.-> n703
-  n5 -.-> n703
-  n6 -.-> n703
-  n8 -.-> n703
-  n37 -.-> n703
-  n702 -.-> n703
-  n38 -.-> n703
-  n30 -.-> n704
-  n32 -.-> n705
-  n34 -.-> n705
-  n39 -.-> n705
-  n42 -.-> n705
+  n101 --> n700
+  n102 --> n700
+  n103 --> n700
+  n78 --> n700
+  n77 --> n700
+  n80 --> n700
+  n60 -.-> n700
+  n702 --> n703
+  n93 --> n704
+  n55 --> n704
+  n94 --> n704
+  n81 --> n704
+  n91 --> n704
+  n84 --> n704
+  n58 --> n704
+  n87 --> n704
+  n97 --> n704
+  n702 --> n704
+  n44 --> n704
+  n73 --> n704
+  n56 --> n704
+  n100 --> n704
+  n92 --> n704
+  n85 --> n704
+  n53 --> n704
+  n45 --> n704
+  n89 --> n704
+  n90 --> n704
+  n701 --> n704
+  n82 --> n704
+  n74 --> n704
+  n83 --> n704
+  n76 --> n704
+  n75 --> n704
+  n88 -.-> n704
+  n55 --> n705
+  n704 --> n705
+  n81 --> n705
+  n91 --> n705
+  n84 --> n705
+  n58 --> n705
+  n87 --> n705
+  n73 --> n705
+  n45 --> n705
+  n100 --> n705
+  n44 -.-> n706
+  n50 -.-> n706
+  n11 -.-> n707
+  n1 -.-> n708
+  n5 -.-> n708
+  n6 -.-> n708
+  n8 -.-> n708
+  n37 -.-> n708
+  n707 -.-> n708
+  n38 -.-> n708
+  n30 -.-> n709
+  n32 -.-> n710
+  n34 -.-> n710
+  n39 -.-> n710
+  n42 -.-> n710
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -9495,6 +9505,46 @@ A specified employee (a significant shareholder or non-arm's length employee) al
 Repayments to an RPP of post-1989 pension benefits previously taxed (for example on re-employment) are deductible in full with their interest; repayments of pre-1990 benefits share a $3,500 annual limit with current contributions; and past service payments under agreements made before March 28, 1988 are deductible against the year's pension income. Proven: grandfathered payments are deducted only against pension income; pre-1990 repayments share the $3,500 with current contributions; and post-1989 repayments are deducted in full.
 
 **Lean:** [`Canteen.ITA.PensionRepayments.Year`](../../Canteen/ITA/S60/PensionRepayments.lean#L26), [`Canteen.ITA.PensionRepayments.j02`](../../Canteen/ITA/S60/PensionRepayments.lean#L43), [`Canteen.ITA.PensionRepayments.j03`](../../Canteen/ITA/S60/PensionRepayments.lean#L46), [`Canteen.ITA.PensionRepayments.j04`](../../Canteen/ITA/S60/PensionRepayments.lean#L49), [`Canteen.ITA.PensionRepayments.total`](../../Canteen/ITA/S60/PensionRepayments.lean#L52), [`Canteen.ITA.PensionRepayments.explain`](../../Canteen/ITA/S60/PensionRepayments.lean#L54), [`Canteen.ITA.PensionRepayments.j02_le`](../../Canteen/ITA/S60/PensionRepayments.lean#L63), [`Canteen.ITA.PensionRepayments.j03_shared`](../../Canteen/ITA/S60/PensionRepayments.lean#L66), [`Canteen.ITA.PensionRepayments.j04_full`](../../Canteen/ITA/S60/PensionRepayments.lean#L71), [`Canteen.ITA.PensionRepayments.explain_sound`](../../Canteen/ITA/S60/PensionRepayments.lean#L75)
+
+### R667. Other income inclusions and the repayment deductions that undo them
+
+**Status:** proven · **Citation:** ITA 56(1)(a.3), (g), (z.1), (z.4); 60(d), (f), (v), (v.2), (x), (z)
+
+Income includes federal payments to parents of murdered or missing children, supplementary unemployment benefit plan receipts, arts service organization training benefits and CRA tax informant awards; a taxpayer deducts interest on death duties, bad debts on covenant amounts taxed earlier, and repayments of parents-of-victims benefits, the Canada Recovery Benefit, education savings grants and disability savings grants and bonds. Proven: a benefit repaid in full leaves nothing in income, and the 60(v) deduction reverses the 56(1)(a.3) inclusion.
+
+**Lean:** [`Canteen.ITA.OtherIncomeItems.Inclusion`](../../Canteen/ITA/S60/OtherIncomeItems.lean#L26), [`Canteen.ITA.OtherIncomeItems.Deduction`](../../Canteen/ITA/S60/OtherIncomeItems.lean#L37), [`Canteen.ITA.OtherIncomeItems.reverses`](../../Canteen/ITA/S60/OtherIncomeItems.lean#L52), [`Canteen.ITA.OtherIncomeItems.included`](../../Canteen/ITA/S60/OtherIncomeItems.lean#L71), [`Canteen.ITA.OtherIncomeItems.deducted`](../../Canteen/ITA/S60/OtherIncomeItems.lean#L73), [`Canteen.ITA.OtherIncomeItems.net`](../../Canteen/ITA/S60/OtherIncomeItems.lean#L75), [`Canteen.ITA.OtherIncomeItems.explain`](../../Canteen/ITA/S60/OtherIncomeItems.lean#L78), [`Canteen.ITA.OtherIncomeItems.repaid_in_full`](../../Canteen/ITA/S60/OtherIncomeItems.lean#L87), [`Canteen.ITA.OtherIncomeItems.v_reverses`](../../Canteen/ITA/S60/OtherIncomeItems.lean#L91), [`Canteen.ITA.OtherIncomeItems.explain_sound`](../../Canteen/ITA/S60/OtherIncomeItems.lean#L94)
+
+### R668. Deferred profit sharing plans: conditions for registration
+
+**Status:** proven · **Citation:** ITA 147(2)-(4)
+
+The Minister registers a profit sharing plan as a DPSP only if it meets the conditions of 147(2): employer contributions allocated in the year, no loans, no investment in the employer's debt, non-assignable rights, resident trustees (a trust company or at least three individuals), 24-month vesting, timely payout with limited instalment and annuity options, no related or specified shareholder beneficiaries; a converting employees profit sharing plan must first allocate its past gains and losses. Proven: a registrable plan has resident trustees and vests within 24 months; two individual trustees without a trust company are not enough; and a plan is registrable exactly when it fails no condition.
+
+**Lean:** [`Canteen.ITA.DpspRegistration.Plan`](../../Canteen/ITA/S147/DpspRegistration.lean#L34), [`Canteen.ITA.DpspRegistration.conditions`](../../Canteen/ITA/S147/DpspRegistration.lean#L63), [`Canteen.ITA.DpspRegistration.failures`](../../Canteen/ITA/S147/DpspRegistration.lean#L84), [`Canteen.ITA.DpspRegistration.registrable`](../../Canteen/ITA/S147/DpspRegistration.lean#L87), [`Canteen.ITA.DpspRegistration.explain`](../../Canteen/ITA/S147/DpspRegistration.lean#L90), [`Canteen.ITA.DpspRegistration.resident_trustees`](../../Canteen/ITA/S147/DpspRegistration.lean#L98), [`Canteen.ITA.DpspRegistration.vests_within_24`](../../Canteen/ITA/S147/DpspRegistration.lean#L103), [`Canteen.ITA.DpspRegistration.two_trustees_fail`](../../Canteen/ITA/S147/DpspRegistration.lean#L108), [`Canteen.ITA.DpspRegistration.registrable_iff`](../../Canteen/ITA/S147/DpspRegistration.lean#L113), [`Canteen.ITA.DpspRegistration.explain_sound`](../../Canteen/ITA/S147/DpspRegistration.lean#L117)
+
+### R669. Pooled registered pension plans: registration, revocable plans and revocation
+
+**Status:** proven · **Citation:** ITA 147.5(2)-(7), (9), (24)-(28)
+
+A pooled pension plan is registered only if it meets 147.5(2) (separate accounts, account-based benefits, immediate vesting, non-assignable rights and the rest); it becomes revocable on an improper contribution, a member contribution after 71, an undirected employer contribution over the RRSP dollar limit, an improper distribution, a restricted investment, borrowing, a prescribed breach, or a shortfall from the minimum distribution; and the Minister revokes after a notice of intent, more than 30 days later, effective no earlier than the notice's date. Proven: a registrable plan vests immediately; employer contributions within the limit never trigger 147.5(3)(c); and a notice of revocation within 30 days is invalid.
+
+**Lean:** [`Canteen.ITA.PrppRegistration.Terms`](../../Canteen/ITA/S147_5/PrppRegistration.lean#L38), [`Canteen.ITA.PrppRegistration.registrationConditions`](../../Canteen/ITA/S147_5/PrppRegistration.lean#L54), [`Canteen.ITA.PrppRegistration.registrable`](../../Canteen/ITA/S147_5/PrppRegistration.lean#L68), [`Canteen.ITA.PrppRegistration.amendmentAccepted`](../../Canteen/ITA/S147_5/PrppRegistration.lean#L70), [`Canteen.ITA.PrppRegistration.Source`](../../Canteen/ITA/S147_5/PrppRegistration.lean#L73), [`Canteen.ITA.PrppRegistration.Year`](../../Canteen/ITA/S147_5/PrppRegistration.lean#L81), [`Canteen.ITA.PrppRegistration.revocableEvents`](../../Canteen/ITA/S147_5/PrppRegistration.lean#L101), [`Canteen.ITA.PrppRegistration.revocable`](../../Canteen/ITA/S147_5/PrppRegistration.lean#L113), [`Canteen.ITA.PrppRegistration.revocationValid`](../../Canteen/ITA/S147_5/PrppRegistration.lean#L115), [`Canteen.ITA.PrppRegistration.requestedRevocationValid`](../../Canteen/ITA/S147_5/PrppRegistration.lean#L122), [`Canteen.ITA.PrppRegistration.explain`](../../Canteen/ITA/S147_5/PrppRegistration.lean#L125), [`Canteen.ITA.PrppRegistration.registrable_vests`](../../Canteen/ITA/S147_5/PrppRegistration.lean#L133), [`Canteen.ITA.PrppRegistration.within_limit`](../../Canteen/ITA/S147_5/PrppRegistration.lean#L138), [`Canteen.ITA.PrppRegistration.too_soon`](../../Canteen/ITA/S147_5/PrppRegistration.lean#L144), [`Canteen.ITA.PrppRegistration.explain_sound`](../../Canteen/ITA/S147_5/PrppRegistration.lean#L149)
+
+### R670. Pooled registered pension plans: contributions from income exempt under the Indian Act
+
+**Status:** proven · **Citation:** ITA 147.5(1), (31)-(34)
+
+Members may contribute to a PRPP as if their earned income included reported exempt earned income under the Indian Act; contributions out of that income are not deductible; up to the lesser of the unused non-deductible PRPP room and the other contributions may be designated as exempt-income contributions; those amounts are deemed deducted for the over-contribution tax; and contributions returned for error or to avoid revocation are deemed not made. Proven: the designation never exceeds the unused non-deductible PRPP room; the exempt-income contribution amount never exceeds net contributions; and unreported exempt income adds nothing to earned income.
+
+**Lean:** [`Canteen.ITA.PrppExemptIncome.Facts`](../../Canteen/ITA/S147_5/PrppExemptIncome.lean#L29), [`Canteen.ITA.PrppExemptIncome.exemptEarnedIncome`](../../Canteen/ITA/S147_5/PrppExemptIncome.lean#L49), [`Canteen.ITA.PrppExemptIncome.earnedForPrpp`](../../Canteen/ITA/S147_5/PrppExemptIncome.lean#L52), [`Canteen.ITA.PrppExemptIncome.netContributions`](../../Canteen/ITA/S147_5/PrppExemptIncome.lean#L55), [`Canteen.ITA.PrppExemptIncome.nonDeductible`](../../Canteen/ITA/S147_5/PrppExemptIncome.lean#L58), [`Canteen.ITA.PrppExemptIncome.unusedNonDeductibleRoom`](../../Canteen/ITA/S147_5/PrppExemptIncome.lean#L61), [`Canteen.ITA.PrppExemptIncome.designationCap`](../../Canteen/ITA/S147_5/PrppExemptIncome.lean#L64), [`Canteen.ITA.PrppExemptIncome.designated`](../../Canteen/ITA/S147_5/PrppExemptIncome.lean#L67), [`Canteen.ITA.PrppExemptIncome.exemptIncomeContributionAmount`](../../Canteen/ITA/S147_5/PrppExemptIncome.lean#L69), [`Canteen.ITA.PrppExemptIncome.deductibleContributions`](../../Canteen/ITA/S147_5/PrppExemptIncome.lean#L72), [`Canteen.ITA.PrppExemptIncome.explain`](../../Canteen/ITA/S147_5/PrppExemptIncome.lean#L75), [`Canteen.ITA.PrppExemptIncome.designation_le_room`](../../Canteen/ITA/S147_5/PrppExemptIncome.lean#L90), [`Canteen.ITA.PrppExemptIncome.amount_le_contributions`](../../Canteen/ITA/S147_5/PrppExemptIncome.lean#L94), [`Canteen.ITA.PrppExemptIncome.unreported`](../../Canteen/ITA/S147_5/PrppExemptIncome.lean#L104), [`Canteen.ITA.PrppExemptIncome.explain_sound`](../../Canteen/ITA/S147_5/PrppExemptIncome.lean#L108)
+
+### R671. Pooled registered pension plans: designated plans, restricted investments and other rules
+
+**Status:** proven · **Citation:** ITA 147.5(1), (12), (20), (23), (29), (30)
+
+A pooled pension plan is designated for a year (outside its registration year) if it has fewer than 10 participating employers, counting related employers and union units as one, or one employer accounts for more than half its value or members, or participation is designed to avoid those tests; a restricted investment is a member's debt or an interest in an entity in which a member has a significant interest (a specified shareholder or unitholder, or a 10% family stake in a partnership or trust) or that is not at arm's length; a member's account is an RRSP for listed purposes; and the post-death loss needs payout by the end of the year after death or a waiver. Proven: no plan is designated in its year of registration; a member's debt is always restricted; a 10% family stake in a trust is significant; and a prompt payout keeps the post-death loss.
+
+**Lean:** [`Canteen.ITA.PrppInvestments.Employer`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L33), [`Canteen.ITA.PrppInvestments.groups`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L40), [`Canteen.ITA.PrppInvestments.groupMembers`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L42), [`Canteen.ITA.PrppInvestments.groupValue`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L44), [`Canteen.ITA.PrppInvestments.designated`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L46), [`Canteen.ITA.PrppInvestments.Investment`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L56), [`Canteen.ITA.PrppInvestments.significantInterest`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L70), [`Canteen.ITA.PrppInvestments.restricted`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L75), [`Canteen.ITA.PrppInvestments.rrspPurposes`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L78), [`Canteen.ITA.PrppInvestments.deemedRrspFor`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L83), [`Canteen.ITA.PrppInvestments.postDeathLossAvailable`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L85), [`Canteen.ITA.PrppInvestments.explain`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L89), [`Canteen.ITA.PrppInvestments.not_in_registration_year`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L104), [`Canteen.ITA.PrppInvestments.member_debt`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L108), [`Canteen.ITA.PrppInvestments.ten_percent_trust`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L112), [`Canteen.ITA.PrppInvestments.prompt_payout`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L117), [`Canteen.ITA.PrppInvestments.explain_sound`](../../Canteen/ITA/S147_5/PrppInvestments.lean#L121)
 
 ### R70. A corporation's year, to taxable income and tax
 

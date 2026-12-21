@@ -665,6 +665,11 @@ import Canteen.ITA.S56.RetirementCompensation
 import Canteen.ITA.S207_5.RcaRefundableTax
 import Canteen.ITA.S207_8.ExcessEpsp
 import Canteen.ITA.S60.PensionRepayments
+import Canteen.ITA.S60.OtherIncomeItems
+import Canteen.ITA.S147.DpspRegistration
+import Canteen.ITA.S147_5.PrppRegistration
+import Canteen.ITA.S147_5.PrppExemptIncome
+import Canteen.ITA.S147_5.PrppInvestments
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -10529,6 +10534,83 @@ def blueprint : Blueprint where
             ``PensionRepayments.j04, ``PensionRepayments.total, ``PensionRepayments.explain,
             ``PensionRepayments.j02_le, ``PensionRepayments.j03_shared, ``PensionRepayments.j04_full,
             ``PensionRepayments.explain_sound],
+          uses := [] },
+        { id := "R667", kind := .law, title := "Other income inclusions and the repayment deductions that undo them", citation := "ITA 56(1)(a.3), (g), (z.1), (z.4); 60(d), (f), (v), (v.2), (x), (z)"
+          statement := "Income includes federal payments to parents of murdered or missing children, supplementary unemployment " ++
+            "benefit plan receipts, arts service organization training benefits and CRA tax informant awards; a " ++
+            "taxpayer deducts interest on death duties, bad debts on covenant amounts taxed earlier, and repayments " ++
+            "of parents-of-victims benefits, the Canada Recovery Benefit, education savings grants and disability " ++
+            "savings grants and bonds. Proven: a benefit repaid in full leaves nothing in income, and the 60(v) " ++
+            "deduction reverses the 56(1)(a.3) inclusion."
+          lean := [``OtherIncomeItems.Inclusion, ``OtherIncomeItems.Deduction, ``OtherIncomeItems.reverses,
+            ``OtherIncomeItems.included, ``OtherIncomeItems.deducted, ``OtherIncomeItems.net,
+            ``OtherIncomeItems.explain, ``OtherIncomeItems.repaid_in_full, ``OtherIncomeItems.v_reverses,
+            ``OtherIncomeItems.explain_sound],
+          uses := [] },
+        { id := "R668", kind := .law, title := "Deferred profit sharing plans: conditions for registration", citation := "ITA 147(2)-(4)"
+          statement := "The Minister registers a profit sharing plan as a DPSP only if it meets the conditions of 147(2): " ++
+            "employer contributions allocated in the year, no loans, no investment in the employer's debt, " ++
+            "non-assignable rights, resident trustees (a trust company or at least three individuals), 24-month " ++
+            "vesting, timely payout with limited instalment and annuity options, no related or specified shareholder " ++
+            "beneficiaries; a converting employees profit sharing plan must first allocate its past gains and losses. " ++
+            "Proven: a registrable plan has resident trustees and vests within 24 months; two individual trustees " ++
+            "without a trust company are not enough; and a plan is registrable exactly when it fails no condition."
+          lean := [``DpspRegistration.Plan, ``DpspRegistration.conditions, ``DpspRegistration.failures,
+            ``DpspRegistration.registrable, ``DpspRegistration.explain, ``DpspRegistration.resident_trustees,
+            ``DpspRegistration.vests_within_24, ``DpspRegistration.two_trustees_fail,
+            ``DpspRegistration.registrable_iff, ``DpspRegistration.explain_sound],
+          uses := [] },
+        { id := "R669", kind := .law, title := "Pooled registered pension plans: registration, revocable plans and revocation", citation := "ITA 147.5(2)-(7), (9), (24)-(28)"
+          statement := "A pooled pension plan is registered only if it meets 147.5(2) (separate accounts, account-based " ++
+            "benefits, immediate vesting, non-assignable rights and the rest); it becomes revocable on an improper " ++
+            "contribution, a member contribution after 71, an undirected employer contribution over the RRSP dollar " ++
+            "limit, an improper distribution, a restricted investment, borrowing, a prescribed breach, or a shortfall " ++
+            "from the minimum distribution; and the Minister revokes after a notice of intent, more than 30 days " ++
+            "later, effective no earlier than the notice's date. Proven: a registrable plan vests immediately; " ++
+            "employer contributions within the limit never trigger 147.5(3)(c); and a notice of revocation within 30 " ++
+            "days is invalid."
+          lean := [``PrppRegistration.Terms, ``PrppRegistration.registrationConditions,
+            ``PrppRegistration.registrable, ``PrppRegistration.amendmentAccepted, ``PrppRegistration.Source,
+            ``PrppRegistration.Year, ``PrppRegistration.revocableEvents, ``PrppRegistration.revocable,
+            ``PrppRegistration.revocationValid, ``PrppRegistration.requestedRevocationValid,
+            ``PrppRegistration.explain, ``PrppRegistration.registrable_vests, ``PrppRegistration.within_limit,
+            ``PrppRegistration.too_soon, ``PrppRegistration.explain_sound],
+          uses := [] },
+        { id := "R670", kind := .law, title := "Pooled registered pension plans: contributions from income exempt under the Indian Act", citation := "ITA 147.5(1), (31)-(34)"
+          statement := "Members may contribute to a PRPP as if their earned income included reported exempt earned income under " ++
+            "the Indian Act; contributions out of that income are not deductible; up to the lesser of the unused " ++
+            "non-deductible PRPP room and the other contributions may be designated as exempt-income contributions; " ++
+            "those amounts are deemed deducted for the over-contribution tax; and contributions returned for error or " ++
+            "to avoid revocation are deemed not made. Proven: the designation never exceeds the unused non-deductible " ++
+            "PRPP room; the exempt-income contribution amount never exceeds net contributions; and unreported exempt " ++
+            "income adds nothing to earned income."
+          lean := [``PrppExemptIncome.Facts, ``PrppExemptIncome.exemptEarnedIncome,
+            ``PrppExemptIncome.earnedForPrpp, ``PrppExemptIncome.netContributions,
+            ``PrppExemptIncome.nonDeductible, ``PrppExemptIncome.unusedNonDeductibleRoom,
+            ``PrppExemptIncome.designationCap, ``PrppExemptIncome.designated,
+            ``PrppExemptIncome.exemptIncomeContributionAmount, ``PrppExemptIncome.deductibleContributions,
+            ``PrppExemptIncome.explain, ``PrppExemptIncome.designation_le_room,
+            ``PrppExemptIncome.amount_le_contributions, ``PrppExemptIncome.unreported,
+            ``PrppExemptIncome.explain_sound],
+          uses := [] },
+        { id := "R671", kind := .law, title := "Pooled registered pension plans: designated plans, restricted investments and other rules", citation := "ITA 147.5(1), (12), (20), (23), (29), (30)"
+          statement := "A pooled pension plan is designated for a year (outside its registration year) if it has fewer than 10 " ++
+            "participating employers, counting related employers and union units as one, or one employer accounts for " ++
+            "more than half its value or members, or participation is designed to avoid those tests; a restricted " ++
+            "investment is a member's debt or an interest in an entity in which a member has a significant interest " ++
+            "(a specified shareholder or unitholder, or a 10% family stake in a partnership or trust) or that is not " ++
+            "at arm's length; a member's account is an RRSP for listed purposes; and the post-death loss needs payout " ++
+            "by the end of the year after death or a waiver. Proven: no plan is designated in its year of " ++
+            "registration; a member's debt is always restricted; a 10% family stake in a trust is significant; and a " ++
+            "prompt payout keeps the post-death loss."
+          lean := [``PrppInvestments.Employer, ``PrppInvestments.groups, ``PrppInvestments.groupMembers,
+            ``PrppInvestments.groupValue, ``PrppInvestments.designated, ``PrppInvestments.Investment,
+            ``PrppInvestments.significantInterest, ``PrppInvestments.restricted,
+            ``PrppInvestments.rrspPurposes, ``PrppInvestments.deemedRrspFor,
+            ``PrppInvestments.postDeathLossAvailable, ``PrppInvestments.explain,
+            ``PrppInvestments.not_in_registration_year, ``PrppInvestments.member_debt,
+            ``PrppInvestments.ten_percent_trust, ``PrppInvestments.prompt_payout,
+            ``PrppInvestments.explain_sound],
           uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

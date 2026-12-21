@@ -663,6 +663,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S207_5/RcaRefundableTax.lean`: The refundable tax on retirement compensation arrangements (207.5(1), (2), 207.6(1), (7), 207.7(1) to (3))
 - `S207_8/ExcessEpsp.lean`: The tax on excess employees profit sharing plan amounts (207.8, 8(1)(o.2))
 - `S60/PensionRepayments.lean`: Repayments of pension benefits and pre-1988 past service contributions (60(j.02) to (j.04))
+- `S60/OtherIncomeItems.lean`: Other income inclusions and the repayment deductions that undo them (56(1) and 60 remainders)
+- `S147/DpspRegistration.lean`: Deferred profit sharing plans: conditions for registration (147(2) to (4))
+- `S147_5/PrppRegistration.lean`: Pooled registered pension plans: registration, revocable plans and revocation (147.5(2) to (7), (9), (24) to (28))
+- `S147_5/PrppExemptIncome.lean`: Pooled registered pension plans: contributions from income exempt under the Indian Act (147.5(1), (31) to (34))
+- `S147_5/PrppInvestments.lean`: Pooled registered pension plans: designated plans, restricted investments and other rules (147.5(1), (12), (20), (23), (29), (30))
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

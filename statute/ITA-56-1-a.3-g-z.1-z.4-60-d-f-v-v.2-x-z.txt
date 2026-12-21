@@ -1,0 +1,16 @@
+Other income inclusions and repayment deductions
+
+Source: Justice Canada consolidated Acts (XML), https://github.com/justicecanada/laws-lois-xml, file eng/acts/I-3.3.xml
+Current to: 2026-10-29. Last amended: 2026-06-18.
+Extracted verbatim; whitespace normalized; each provision on one line.
+
+56(1)(a.3) amounts received by the taxpayer in the year under a program established under the authority of the Department of Employment and Social Development Act in respect of children who are deceased or missing as a result of an offence, or a probable offence, under the Criminal Code;
+56(1)(g) amounts received by the taxpayer in the year from a trustee under a supplementary unemployment benefit plan as provided by section 145;
+56(1)(z.1) the value of benefits received or enjoyed by any person in the year in respect of workshops, seminars, training programs and similar development programs because of the taxpayer’s membership in a registered national arts service organization;
+56(1)(z.4) any amount received in the year by the taxpayer under a contract, to provide information to the Canada Revenue Agency, entered into by the taxpayer under a program administered by the Canada Revenue Agency to obtain information relating to tax non-compliance;
+60(d) an amount equal to annual interest accruing within the taxation year in respect of succession duties, inheritance taxes or estate taxes;
+60(f) all debts owing to a taxpayer that are established by the taxpayer to have become bad debts in the taxation year and that are in respect of an amount included because of the operation of subsection 6(3.1) or 56.4(2) in computing the taxpayer’s income in a preceding taxation year;
+60(v) the total of all amounts each of which is an amount paid in the year as a repayment of a benefit that was included because of paragraph 56(1)(a.3) in computing the taxpayer’s income for the year or a preceding taxation year;
+60(v.2) any benefit repayment payable by the taxpayer under section 8 of the Canada Recovery Benefits Act on or before the taxpayer’s balance-due day for the taxation year, to the extent that the amount was not deductible in computing the taxpayer’s income for any preceding taxation year;
+60(x) the total of all amounts each of which is an amount paid by the taxpayer in the year as a repayment, under the Canada Education Savings Act or under a designated provincial program (as defined in subsection 146.1(1)), of an amount that was included because of subsection 146.1(7) in computing the taxpayer’s income for the year or a preceding taxation year;
+60(z) the total of all amounts each of which is an amount paid in the taxation year as a repayment, under or because of the Canada Disability Savings Act or a designated provincial program as defined in subsection 146.4(1), of an amount that was included because of section 146.4 in computing the taxpayer’s income for the taxation year or a preceding taxation year; and

@@ -694,6 +694,11 @@ import Canteen.ITA.S56.RetirementCompensation
 import Canteen.ITA.S207_5.RcaRefundableTax
 import Canteen.ITA.S207_8.ExcessEpsp
 import Canteen.ITA.S60.PensionRepayments
+import Canteen.ITA.S60.OtherIncomeItems
+import Canteen.ITA.S147.DpspRegistration
+import Canteen.ITA.S147_5.PrppRegistration
+import Canteen.ITA.S147_5.PrppExemptIncome
+import Canteen.ITA.S147_5.PrppInvestments
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1435,3 +1440,8 @@ import Canteen.Tests.RetirementCompensation
 import Canteen.Tests.RcaRefundableTax
 import Canteen.Tests.ExcessEpsp
 import Canteen.Tests.PensionRepayments
+import Canteen.Tests.OtherIncomeItems
+import Canteen.Tests.DpspRegistration
+import Canteen.Tests.PrppRegistration
+import Canteen.Tests.PrppExemptIncome
+import Canteen.Tests.PrppInvestments

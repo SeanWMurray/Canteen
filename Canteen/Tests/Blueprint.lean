@@ -763,6 +763,11 @@ R663: proven
 R664: proven
 R665: proven
 R666: proven
+R667: proven
+R668: proven
+R669: proven
+R670: proven
+R671: proven
 R70: proven
 R87: proven
 R94: proven
