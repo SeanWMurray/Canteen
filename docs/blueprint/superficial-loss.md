@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 721 statements:** 702 proven, 16 encoded, 3 not formalized.
+**Status of the 726 statements:** 707 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -720,17 +720,22 @@ graph TD
   n707["R679 · The tax on excess transfers to advanced life deferred annuities"]:::proven
   n708["R680 · The section 217 election for non-residents receiving Canadian pensions and benefits"]:::proven
   n709["R681 · Amateur athlete trusts"]:::proven
-  n710["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n711["R87 · The student loan interest credit"]:::proven
-  n712["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n713["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
-  n714["R35 · An individual's year, to taxable income and tax"]:::proven
-  n715["R48 · The minimum tax"]:::proven
-  n716["R11 · The principal residence exemption"]:::proven
-  n717["R2 · Cost of the substituted property"]:::proven
-  n718["N1 · Inputs decided by other provisions"]:::notFormalized
-  n719["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n720["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n710["R682 · Supplementary unemployment benefit plans"]:::proven
+  n711["R683 · Paying tax from death and trust deemed dispositions in instalments"]:::proven
+  n712["R684 · Principal residence: years away because of a job relocation"]:::proven
+  n713["R685 · The labour-sponsored funds tax credit"]:::proven
+  n714["R686 · The minimum tax: rental, film, shelter, partnership, resource and trust adjustments"]:::proven
+  n715["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n716["R87 · The student loan interest credit"]:::proven
+  n717["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n718["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
+  n719["R35 · An individual's year, to taxable income and tax"]:::proven
+  n720["R48 · The minimum tax"]:::proven
+  n721["R11 · The principal residence exemption"]:::proven
+  n722["R2 · Cost of the substituted property"]:::proven
+  n723["N1 · Inputs decided by other provisions"]:::notFormalized
+  n724["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n725["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1869,60 +1874,60 @@ graph TD
   n637 --> n640
   n129 --> n650
   n650 --> n701
-  n44 --> n710
-  n45 --> n710
-  n57 --> n710
-  n60 --> n710
-  n77 --> n710
-  n78 --> n710
-  n80 --> n710
-  n101 --> n710
-  n102 --> n710
-  n103 --> n710
-  n712 --> n713
-  n44 --> n714
-  n45 --> n714
-  n53 --> n714
-  n55 --> n714
-  n56 --> n714
-  n58 --> n714
-  n73 --> n714
-  n74 --> n714
-  n75 --> n714
-  n76 --> n714
-  n81 --> n714
-  n82 --> n714
-  n83 --> n714
-  n84 --> n714
-  n85 --> n714
-  n87 --> n714
-  n88 --> n714
-  n89 --> n714
-  n90 --> n714
-  n91 --> n714
-  n92 --> n714
-  n93 --> n714
-  n94 --> n714
-  n97 --> n714
-  n100 --> n714
-  n711 --> n714
-  n712 --> n714
-  n714 --> n715
-  n44 --> n716
-  n50 --> n716
-  n11 --> n717
-  n1 --> n718
-  n5 --> n718
-  n6 --> n718
-  n8 --> n718
-  n37 --> n718
+  n44 --> n715
+  n45 --> n715
+  n57 --> n715
+  n60 --> n715
+  n77 --> n715
+  n78 --> n715
+  n80 --> n715
+  n101 --> n715
+  n102 --> n715
+  n103 --> n715
   n717 --> n718
-  n38 --> n718
-  n30 --> n719
-  n32 --> n720
-  n34 --> n720
-  n39 --> n720
-  n42 --> n720
+  n44 --> n719
+  n45 --> n719
+  n53 --> n719
+  n55 --> n719
+  n56 --> n719
+  n58 --> n719
+  n73 --> n719
+  n74 --> n719
+  n75 --> n719
+  n76 --> n719
+  n81 --> n719
+  n82 --> n719
+  n83 --> n719
+  n84 --> n719
+  n85 --> n719
+  n87 --> n719
+  n88 --> n719
+  n89 --> n719
+  n90 --> n719
+  n91 --> n719
+  n92 --> n719
+  n93 --> n719
+  n94 --> n719
+  n97 --> n719
+  n100 --> n719
+  n716 --> n719
+  n717 --> n719
+  n719 --> n720
+  n44 --> n721
+  n50 --> n721
+  n11 --> n722
+  n1 --> n723
+  n5 --> n723
+  n6 --> n723
+  n8 --> n723
+  n37 --> n723
+  n722 --> n723
+  n38 --> n723
+  n30 --> n724
+  n32 --> n725
+  n34 --> n725
+  n39 --> n725
+  n42 --> n725
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2649,17 +2654,22 @@ graph TD
   n707["R679"]:::proven
   n708["R680"]:::proven
   n709["R681"]:::proven
-  n710["R70"]:::proven
-  n711["R87"]:::proven
-  n712["R94"]:::proven
-  n713["R609"]:::proven
-  n714["R35"]:::proven
-  n715["R48"]:::proven
-  n716["R11"]:::proven
-  n717["R2"]:::proven
-  n718["N1"]:::notFormalized
-  n719["N2"]:::notFormalized
-  n720["N4"]:::notFormalized
+  n710["R682"]:::proven
+  n711["R683"]:::proven
+  n712["R684"]:::proven
+  n713["R685"]:::proven
+  n714["R686"]:::proven
+  n715["R70"]:::proven
+  n716["R87"]:::proven
+  n717["R94"]:::proven
+  n718["R609"]:::proven
+  n719["R35"]:::proven
+  n720["R48"]:::proven
+  n721["R11"]:::proven
+  n722["R2"]:::proven
+  n723["N1"]:::notFormalized
+  n724["N2"]:::notFormalized
+  n725["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3886,69 +3896,69 @@ graph TD
   n637 --> n640
   n129 --> n650
   n650 --> n701
-  n44 --> n710
-  n57 --> n710
-  n45 --> n710
-  n101 --> n710
-  n102 --> n710
-  n103 --> n710
-  n78 --> n710
-  n77 --> n710
-  n80 --> n710
-  n60 -.-> n710
-  n712 --> n713
-  n93 --> n714
-  n55 --> n714
-  n94 --> n714
-  n81 --> n714
-  n91 --> n714
-  n84 --> n714
-  n58 --> n714
-  n87 --> n714
-  n97 --> n714
-  n712 --> n714
-  n44 --> n714
-  n73 --> n714
-  n56 --> n714
-  n100 --> n714
-  n92 --> n714
-  n85 --> n714
-  n53 --> n714
-  n45 --> n714
-  n89 --> n714
-  n90 --> n714
-  n711 --> n714
-  n82 --> n714
-  n74 --> n714
-  n83 --> n714
-  n76 --> n714
-  n75 --> n714
-  n88 -.-> n714
-  n55 --> n715
-  n714 --> n715
-  n81 --> n715
-  n91 --> n715
-  n84 --> n715
-  n58 --> n715
-  n87 --> n715
-  n73 --> n715
+  n44 --> n715
+  n57 --> n715
   n45 --> n715
-  n100 --> n715
-  n44 -.-> n716
-  n50 -.-> n716
-  n11 -.-> n717
-  n1 -.-> n718
-  n5 -.-> n718
-  n6 -.-> n718
-  n8 -.-> n718
-  n37 -.-> n718
-  n717 -.-> n718
-  n38 -.-> n718
-  n30 -.-> n719
-  n32 -.-> n720
-  n34 -.-> n720
-  n39 -.-> n720
-  n42 -.-> n720
+  n101 --> n715
+  n102 --> n715
+  n103 --> n715
+  n78 --> n715
+  n77 --> n715
+  n80 --> n715
+  n60 -.-> n715
+  n717 --> n718
+  n93 --> n719
+  n55 --> n719
+  n94 --> n719
+  n81 --> n719
+  n91 --> n719
+  n84 --> n719
+  n58 --> n719
+  n87 --> n719
+  n97 --> n719
+  n717 --> n719
+  n44 --> n719
+  n73 --> n719
+  n56 --> n719
+  n100 --> n719
+  n92 --> n719
+  n85 --> n719
+  n53 --> n719
+  n45 --> n719
+  n89 --> n719
+  n90 --> n719
+  n716 --> n719
+  n82 --> n719
+  n74 --> n719
+  n83 --> n719
+  n76 --> n719
+  n75 --> n719
+  n88 -.-> n719
+  n55 --> n720
+  n719 --> n720
+  n81 --> n720
+  n91 --> n720
+  n84 --> n720
+  n58 --> n720
+  n87 --> n720
+  n73 --> n720
+  n45 --> n720
+  n100 --> n720
+  n44 -.-> n721
+  n50 -.-> n721
+  n11 -.-> n722
+  n1 -.-> n723
+  n5 -.-> n723
+  n6 -.-> n723
+  n8 -.-> n723
+  n37 -.-> n723
+  n722 -.-> n723
+  n38 -.-> n723
+  n30 -.-> n724
+  n32 -.-> n725
+  n34 -.-> n725
+  n39 -.-> n725
+  n42 -.-> n725
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -9647,6 +9657,46 @@ A non-resident who files a Part I return within six months after the year and el
 Endorsement, prize and appearance income an amateur athlete earns from international competition, held by a national sport organization or in a third-party-controlled account, is held in a deemed amateur athlete trust that pays no Part I tax; distributions are the athlete's income, and everything is deemed distributed eight years after the athlete last competed for Canada or on death (60% of value if Part XII.2 tax applies). Proven: a professional is never an amateur; an RRSP or TFSA is never such a trust; the deemed distribution never exceeds the value; and the wrap-up comes at least eight years after creation.
 
 **Lean:** [`Canteen.ITA.AmateurAthleteTrust.Athlete`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L30), [`Canteen.ITA.AmateurAthleteTrust.amateur`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L36), [`Canteen.ITA.AmateurAthleteTrust.IncomeKind`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L38), [`Canteen.ITA.AmateurAthleteTrust.qualifying`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L45), [`Canteen.ITA.AmateurAthleteTrust.Account`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L50), [`Canteen.ITA.AmateurAthleteTrust.deemedTrust`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L60), [`Canteen.ITA.AmateurAthleteTrust.wrapUpYear`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L64), [`Canteen.ITA.AmateurAthleteTrust.deemedDistribution`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L67), [`Canteen.ITA.AmateurAthleteTrust.athleteIncome`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L70), [`Canteen.ITA.AmateurAthleteTrust.explain`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L74), [`Canteen.ITA.AmateurAthleteTrust.pro_not_amateur`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L84), [`Canteen.ITA.AmateurAthleteTrust.rrsp_not_trust`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L88), [`Canteen.ITA.AmateurAthleteTrust.deemed_le`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L93), [`Canteen.ITA.AmateurAthleteTrust.eight_years`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L101), [`Canteen.ITA.AmateurAthleteTrust.explain_sound`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L105)
+
+### R682. Supplementary unemployment benefit plans
+
+**Status:** proven · **Citation:** ITA 145
+
+A supplementary unemployment benefit plan is an employer-funded trust paying only periodic amounts to laid-off employees; if registered, its trust pays no Part I tax and the employer deducts contributions made in the year or within 30 days after; recipients include the payments, and the employer includes amounts recovered on amendment or winding-up. Proven: a pension plan is never a SUB plan; and an unregistered plan gives the employer no deduction.
+
+**Lean:** [`Canteen.ITA.SubPlans.Plan`](../../Canteen/ITA/S145/SubPlans.lean#L23), [`Canteen.ITA.SubPlans.isSubPlan`](../../Canteen/ITA/S145/SubPlans.lean#L30), [`Canteen.ITA.SubPlans.trustExempt`](../../Canteen/ITA/S145/SubPlans.lean#L33), [`Canteen.ITA.SubPlans.Payment`](../../Canteen/ITA/S145/SubPlans.lean#L36), [`Canteen.ITA.SubPlans.employerDeduction`](../../Canteen/ITA/S145/SubPlans.lean#L44), [`Canteen.ITA.SubPlans.employeeIncome`](../../Canteen/ITA/S145/SubPlans.lean#L49), [`Canteen.ITA.SubPlans.employerRecovery`](../../Canteen/ITA/S145/SubPlans.lean#L52), [`Canteen.ITA.SubPlans.explain`](../../Canteen/ITA/S145/SubPlans.lean#L55), [`Canteen.ITA.SubPlans.pension_not_sub`](../../Canteen/ITA/S145/SubPlans.lean#L67), [`Canteen.ITA.SubPlans.unregistered_no_deduction`](../../Canteen/ITA/S145/SubPlans.lean#L71), [`Canteen.ITA.SubPlans.explain_sound`](../../Canteen/ITA/S145/SubPlans.lean#L76)
+
+### R683. Paying tax from death and trust deemed dispositions in instalments
+
+**Status:** proven · **Citation:** ITA 159(5)-(7)
+
+A deceased's legal representative, or a trust with a deemed disposition under 104(4), may give security and elect to pay the tax attributable to the deemed dispositions on death (70(2), (5), (5.2)) or under 104(4) in up to ten equal annual instalments starting on the original due date, with interest at the prescribed rate fixed at the election. Proven: the instalments add up to the deferred amount; there are at most ten; and without security there is no deferral.
+
+**Lean:** [`Canteen.ITA.DeathInstalments.deferrable`](../../Canteen/ITA/S159/DeathInstalments.lean#L27), [`Canteen.ITA.DeathInstalments.validElection`](../../Canteen/ITA/S159/DeathInstalments.lean#L30), [`Canteen.ITA.DeathInstalments.schedule`](../../Canteen/ITA/S159/DeathInstalments.lean#L33), [`Canteen.ITA.DeathInstalments.dueNow`](../../Canteen/ITA/S159/DeathInstalments.lean#L39), [`Canteen.ITA.DeathInstalments.explain`](../../Canteen/ITA/S159/DeathInstalments.lean#L45), [`Canteen.ITA.DeathInstalments.schedule_sum_aux`](../../Canteen/ITA/S159/DeathInstalments.lean#L56), [`Canteen.ITA.DeathInstalments.schedule_sum`](../../Canteen/ITA/S159/DeathInstalments.lean#L66), [`Canteen.ITA.DeathInstalments.at_most_ten`](../../Canteen/ITA/S159/DeathInstalments.lean#L75), [`Canteen.ITA.DeathInstalments.no_security`](../../Canteen/ITA/S159/DeathInstalments.lean#L80), [`Canteen.ITA.DeathInstalments.explain_sound`](../../Canteen/ITA/S159/DeathInstalments.lean#L84)
+
+### R684. Principal residence: years away because of a job relocation
+
+**Status:** proven · **Citation:** ITA 54.1
+
+Years in which a taxpayer lives away from a home at least 40 km farther from a new workplace, because an unrelated employer relocated them or their spouse, do not count toward the four-year limit on a 45(2) election, if they move back during that employment or by the end of the following year, or die while so employed. Proven: with a related employer the years always count; four years away are always covered; and death while employed meets the return condition.
+
+**Lean:** [`Canteen.ITA.JobRelocation.Facts`](../../Canteen/ITA/S54_1/JobRelocation.lean#L24), [`Canteen.ITA.JobRelocation.farEnough`](../../Canteen/ITA/S54_1/JobRelocation.lean#L35), [`Canteen.ITA.JobRelocation.returnCondition`](../../Canteen/ITA/S54_1/JobRelocation.lean#L38), [`Canteen.ITA.JobRelocation.excluded`](../../Canteen/ITA/S54_1/JobRelocation.lean#L46), [`Canteen.ITA.JobRelocation.countedYears`](../../Canteen/ITA/S54_1/JobRelocation.lean#L49), [`Canteen.ITA.JobRelocation.fullyCovered`](../../Canteen/ITA/S54_1/JobRelocation.lean#L52), [`Canteen.ITA.JobRelocation.explain`](../../Canteen/ITA/S54_1/JobRelocation.lean#L55), [`Canteen.ITA.JobRelocation.related_counts`](../../Canteen/ITA/S54_1/JobRelocation.lean#L65), [`Canteen.ITA.JobRelocation.four_ok`](../../Canteen/ITA/S54_1/JobRelocation.lean#L69), [`Canteen.ITA.JobRelocation.death_ok`](../../Canteen/ITA/S54_1/JobRelocation.lean#L76), [`Canteen.ITA.JobRelocation.explain_sound`](../../Canteen/ITA/S54_1/JobRelocation.lean#L80)
+
+### R685. The labour-sponsored funds tax credit
+
+**Status:** proven · **Citation:** ITA 127.4
+
+An individual deducts 15% of the net cost of original acquisitions of shares of provincially prescribed labour-sponsored venture capital corporations made in the year or the first 60 days after, up to $750 a year and less what was claimed for the previous year; shares of corporations prescribed only because federally registered gave 5% for 2016 and nothing after; and no credit is allowed for exchanged shares, 211.9 payments or acquisitions after death. Proven: the limit never exceeds $750; federally registered funds give nothing after 2016; and a credit never exceeds 15% of net cost.
+
+**Lean:** [`Canteen.ITA.LabourSponsoredCredit.Acquisition`](../../Canteen/ITA/S127_4/LabourSponsoredCredit.lean#L29), [`Canteen.ITA.LabourSponsoredCredit.credit`](../../Canteen/ITA/S127_4/LabourSponsoredCredit.lean#L42), [`Canteen.ITA.LabourSponsoredCredit.limit`](../../Canteen/ITA/S127_4/LabourSponsoredCredit.lean#L51), [`Canteen.ITA.LabourSponsoredCredit.explain`](../../Canteen/ITA/S127_4/LabourSponsoredCredit.lean#L55), [`Canteen.ITA.LabourSponsoredCredit.limit_le`](../../Canteen/ITA/S127_4/LabourSponsoredCredit.lean#L64), [`Canteen.ITA.LabourSponsoredCredit.federal_after_2016`](../../Canteen/ITA/S127_4/LabourSponsoredCredit.lean#L67), [`Canteen.ITA.LabourSponsoredCredit.credit_le`](../../Canteen/ITA/S127_4/LabourSponsoredCredit.lean#L73), [`Canteen.ITA.LabourSponsoredCredit.explain_sound`](../../Canteen/ITA/S127_4/LabourSponsoredCredit.lean#L81)
+
+### R686. The minimum tax: rental, film, shelter, partnership, resource and trust adjustments
+
+**Status:** proven · **Citation:** ITA 127.52(1)(b)-(c.3), (e), (e.1), (g), (2), (2.1), (3)
+
+For the minimum tax, CCA and carrying charges on rental, leasing and film property are limited to the income and net gains from such property; tax shelter partnership losses to the related gains; carrying charges on limited partnership interests to the share of income; other tax shelter deductions are nil; resource deductions to resource income and section 59 inclusions, and carrying charges on flow-through shares to what is left; and a trust's section 104 deduction includes its designated gains. Proven: a capped rental deduction never exceeds the deduction; with enough rental income nothing is added back; uncovered members keep their carrying charges; and the avoidance rule covers a member.
+
+**Lean:** [`Canteen.ITA.MinimumTaxAdjustments.rentalCap`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L32), [`Canteen.ITA.MinimumTaxAdjustments.shelterLossCap`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L37), [`Canteen.ITA.MinimumTaxAdjustments.partnershipInterestCap`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L40), [`Canteen.ITA.MinimumTaxAdjustments.covered`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L44), [`Canteen.ITA.MinimumTaxAdjustments.resourceCap`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L49), [`Canteen.ITA.MinimumTaxAdjustments.flowThroughChargesCap`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L53), [`Canteen.ITA.MinimumTaxAdjustments.trustDeduction`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L58), [`Canteen.ITA.MinimumTaxAdjustments.addBack`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L61), [`Canteen.ITA.MinimumTaxAdjustments.explain`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L64), [`Canteen.ITA.MinimumTaxAdjustments.rental_le`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L74), [`Canteen.ITA.MinimumTaxAdjustments.rental_no_addback`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L77), [`Canteen.ITA.MinimumTaxAdjustments.uncovered_full`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L82), [`Canteen.ITA.MinimumTaxAdjustments.avoidance_covers`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L85), [`Canteen.ITA.MinimumTaxAdjustments.explain_sound`](../../Canteen/ITA/S127_52/MinimumTaxAdjustments.lean#L89)
 
 ### R70. A corporation's year, to taxable income and tax
 

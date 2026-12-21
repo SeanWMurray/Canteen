@@ -747,6 +747,11 @@ Canteen/
     S205/AldaExcessTax.lean       ITA 205, 206: excess ALDA transfer tax
     S217/NonResidentBenefits.lean ITA 217: non-resident election on Canadian benefits
     S143_1/AmateurAthleteTrust.leanITA 143.1: amateur athlete trusts
+    S145/SubPlans.lean            ITA 145: SUB plans
+    S159/DeathInstalments.lean    ITA 159(5)-(7): instalments for tax on death and trust deemed dispositions
+    S54_1/JobRelocation.lean      ITA 54.1: principal residence during a job relocation
+    S127_4/LabourSponsoredCredit.leanITA 127.4: labour-sponsored funds tax credit
+    S127_52/MinimumTaxAdjustments.leanITA 127.52(1)(b)-(c.3), (e), (e.1), (g), (2), (2.1), (3): minimum tax adjustments
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

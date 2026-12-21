@@ -695,8 +695,13 @@ flowchart BT
   v686["AldaExcessTax"]:::prov
   v687["NonResidentBenefits"]:::prov
   v688["AmateurAthleteTrust"]:::prov
-  v689["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v690["50(2) bad personal-use debts"]:::prov
+  v689["SubPlans"]:::prov
+  v690["DeathInstalments"]:::prov
+  v691["JobRelocation"]:::prov
+  v692["LabourSponsoredCredit"]:::prov
+  v693["MinimumTaxAdjustments"]:::prov
+  v694["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v695["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -949,13 +954,13 @@ flowchart BT
   v615 --> v619
   v107 --> v629
   v629 --> v680
-  v19 --> v689
-  v20 --> v689
-  v32 --> v689
-  v80 --> v689
-  v71 --> v689
-  v81 --> v689
-  v73 --> v689
-  v35 --> v689
+  v19 --> v694
+  v20 --> v694
+  v32 --> v694
+  v80 --> v694
+  v71 --> v694
+  v81 --> v694
+  v73 --> v694
+  v35 --> v694
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```

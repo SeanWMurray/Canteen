@@ -680,6 +680,11 @@ import Canteen.ITA.S146_5.AdvancedLifeAnnuity
 import Canteen.ITA.S205.AldaExcessTax
 import Canteen.ITA.S217.NonResidentBenefits
 import Canteen.ITA.S143_1.AmateurAthleteTrust
+import Canteen.ITA.S145.SubPlans
+import Canteen.ITA.S159.DeathInstalments
+import Canteen.ITA.S54_1.JobRelocation
+import Canteen.ITA.S127_4.LabourSponsoredCredit
+import Canteen.ITA.S127_52.MinimumTaxAdjustments
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -10762,6 +10767,67 @@ def blueprint : Blueprint where
             ``AmateurAthleteTrust.explain, ``AmateurAthleteTrust.pro_not_amateur,
             ``AmateurAthleteTrust.rrsp_not_trust, ``AmateurAthleteTrust.deemed_le,
             ``AmateurAthleteTrust.eight_years, ``AmateurAthleteTrust.explain_sound],
+          uses := [] },
+        { id := "R682", kind := .law, title := "Supplementary unemployment benefit plans", citation := "ITA 145"
+          statement := "A supplementary unemployment benefit plan is an employer-funded trust paying only periodic amounts to " ++
+            "laid-off employees; if registered, its trust pays no Part I tax and the employer deducts contributions " ++
+            "made in the year or within 30 days after; recipients include the payments, and the employer includes " ++
+            "amounts recovered on amendment or winding-up. Proven: a pension plan is never a SUB plan; and an " ++
+            "unregistered plan gives the employer no deduction."
+          lean := [``SubPlans.Plan, ``SubPlans.isSubPlan, ``SubPlans.trustExempt, ``SubPlans.Payment,
+            ``SubPlans.employerDeduction, ``SubPlans.employeeIncome, ``SubPlans.employerRecovery,
+            ``SubPlans.explain, ``SubPlans.pension_not_sub, ``SubPlans.unregistered_no_deduction,
+            ``SubPlans.explain_sound],
+          uses := [] },
+        { id := "R683", kind := .law, title := "Paying tax from death and trust deemed dispositions in instalments", citation := "ITA 159(5)-(7)"
+          statement := "A deceased's legal representative, or a trust with a deemed disposition under 104(4), may give security " ++
+            "and elect to pay the tax attributable to the deemed dispositions on death (70(2), (5), (5.2)) or under " ++
+            "104(4) in up to ten equal annual instalments starting on the original due date, with interest at the " ++
+            "prescribed rate fixed at the election. Proven: the instalments add up to the deferred amount; there are " ++
+            "at most ten; and without security there is no deferral."
+          lean := [``DeathInstalments.deferrable, ``DeathInstalments.validElection,
+            ``DeathInstalments.schedule, ``DeathInstalments.dueNow, ``DeathInstalments.explain,
+            ``DeathInstalments.schedule_sum_aux, ``DeathInstalments.schedule_sum,
+            ``DeathInstalments.at_most_ten, ``DeathInstalments.no_security, ``DeathInstalments.explain_sound],
+          uses := [] },
+        { id := "R684", kind := .law, title := "Principal residence: years away because of a job relocation", citation := "ITA 54.1"
+          statement := "Years in which a taxpayer lives away from a home at least 40 km farther from a new workplace, because an " ++
+            "unrelated employer relocated them or their spouse, do not count toward the four-year limit on a 45(2) " ++
+            "election, if they move back during that employment or by the end of the following year, or die while so " ++
+            "employed. Proven: with a related employer the years always count; four years away are always covered; " ++
+            "and death while employed meets the return condition."
+          lean := [``JobRelocation.Facts, ``JobRelocation.farEnough, ``JobRelocation.returnCondition,
+            ``JobRelocation.excluded, ``JobRelocation.countedYears, ``JobRelocation.fullyCovered,
+            ``JobRelocation.explain, ``JobRelocation.related_counts, ``JobRelocation.four_ok,
+            ``JobRelocation.death_ok, ``JobRelocation.explain_sound],
+          uses := [] },
+        { id := "R685", kind := .law, title := "The labour-sponsored funds tax credit", citation := "ITA 127.4"
+          statement := "An individual deducts 15% of the net cost of original acquisitions of shares of provincially prescribed " ++
+            "labour-sponsored venture capital corporations made in the year or the first 60 days after, up to $750 a " ++
+            "year and less what was claimed for the previous year; shares of corporations prescribed only because " ++
+            "federally registered gave 5% for 2016 and nothing after; and no credit is allowed for exchanged shares, " ++
+            "211.9 payments or acquisitions after death. Proven: the limit never exceeds $750; federally registered " ++
+            "funds give nothing after 2016; and a credit never exceeds 15% of net cost."
+          lean := [``LabourSponsoredCredit.Acquisition, ``LabourSponsoredCredit.credit,
+            ``LabourSponsoredCredit.limit, ``LabourSponsoredCredit.explain, ``LabourSponsoredCredit.limit_le,
+            ``LabourSponsoredCredit.federal_after_2016, ``LabourSponsoredCredit.credit_le,
+            ``LabourSponsoredCredit.explain_sound],
+          uses := [] },
+        { id := "R686", kind := .law, title := "The minimum tax: rental, film, shelter, partnership, resource and trust adjustments", citation := "ITA 127.52(1)(b)-(c.3), (e), (e.1), (g), (2), (2.1), (3)"
+          statement := "For the minimum tax, CCA and carrying charges on rental, leasing and film property are limited to the " ++
+            "income and net gains from such property; tax shelter partnership losses to the related gains; carrying " ++
+            "charges on limited partnership interests to the share of income; other tax shelter deductions are nil; " ++
+            "resource deductions to resource income and section 59 inclusions, and carrying charges on flow-through " ++
+            "shares to what is left; and a trust's section 104 deduction includes its designated gains. Proven: a " ++
+            "capped rental deduction never exceeds the deduction; with enough rental income nothing is added back; " ++
+            "uncovered members keep their carrying charges; and the avoidance rule covers a member."
+          lean := [``MinimumTaxAdjustments.rentalCap, ``MinimumTaxAdjustments.shelterLossCap,
+            ``MinimumTaxAdjustments.partnershipInterestCap, ``MinimumTaxAdjustments.covered,
+            ``MinimumTaxAdjustments.resourceCap, ``MinimumTaxAdjustments.flowThroughChargesCap,
+            ``MinimumTaxAdjustments.trustDeduction, ``MinimumTaxAdjustments.addBack,
+            ``MinimumTaxAdjustments.explain, ``MinimumTaxAdjustments.rental_le,
+            ``MinimumTaxAdjustments.rental_no_addback, ``MinimumTaxAdjustments.uncovered_full,
+            ``MinimumTaxAdjustments.avoidance_covers, ``MinimumTaxAdjustments.explain_sound],
           uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

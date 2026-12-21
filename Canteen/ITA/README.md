@@ -678,6 +678,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S205/AldaExcessTax.lean`: The tax on excess transfers to advanced life deferred annuities (205, 206)
 - `S217/NonResidentBenefits.lean`: The section 217 election for non-residents receiving Canadian pensions and benefits (217)
 - `S143_1/AmateurAthleteTrust.lean`: Amateur athlete trusts (143.1)
+- `S145/SubPlans.lean`: Supplementary unemployment benefit plans (145)
+- `S159/DeathInstalments.lean`: Paying tax from death and trust deemed dispositions in instalments (159(5) to (7))
+- `S54_1/JobRelocation.lean`: Principal residence: years away because of a job relocation (54.1)
+- `S127_4/LabourSponsoredCredit.lean`: The labour-sponsored funds tax credit (127.4)
+- `S127_52/MinimumTaxAdjustments.lean`: The minimum tax: rental, film, shelter, partnership, resource and trust adjustments (127.52(1)(b) to (c.3), (e), (e.1), (g), (2), (2.1), (3))
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

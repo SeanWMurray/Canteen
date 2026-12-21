@@ -709,6 +709,11 @@ import Canteen.ITA.S146_5.AdvancedLifeAnnuity
 import Canteen.ITA.S205.AldaExcessTax
 import Canteen.ITA.S217.NonResidentBenefits
 import Canteen.ITA.S143_1.AmateurAthleteTrust
+import Canteen.ITA.S145.SubPlans
+import Canteen.ITA.S159.DeathInstalments
+import Canteen.ITA.S54_1.JobRelocation
+import Canteen.ITA.S127_4.LabourSponsoredCredit
+import Canteen.ITA.S127_52.MinimumTaxAdjustments
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1465,3 +1470,8 @@ import Canteen.Tests.AdvancedLifeAnnuity
 import Canteen.Tests.AldaExcessTax
 import Canteen.Tests.NonResidentBenefits
 import Canteen.Tests.AmateurAthleteTrust
+import Canteen.Tests.SubPlans
+import Canteen.Tests.DeathInstalments
+import Canteen.Tests.JobRelocation
+import Canteen.Tests.LabourSponsoredCredit
+import Canteen.Tests.MinimumTaxAdjustments

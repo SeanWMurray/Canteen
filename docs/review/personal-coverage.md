@@ -165,6 +165,16 @@ Section 217 election (`NonResidentBenefits`, R680): Part I tax instead of Part X
 
 Amateur athlete trusts (`AmateurAthleteTrust`, R681): when performance income held for a national team athlete is in a deemed trust, the athlete's inclusion of distributions, and the deemed distribution after eight years or on death (143.1).
 
+SUB plans (`SubPlans`, R682): what a supplementary unemployment benefit plan is, the exempt trust, the employer's deduction within 30 days after the year, and the inclusions (145).
+
+Instalments for tax on death (`DeathInstalments`, R683): the election to pay tax from deemed dispositions on death or under 104(4) in up to ten annual instalments (159(5) to (7)).
+
+Principal residence during a job relocation (`JobRelocation`, R684): years away for an unrelated employer that do not count toward the four-year limit on a 45(2) election (54.1).
+
+Labour-sponsored funds credit (`LabourSponsoredCredit`, R685): the 15% credit on original acquisitions of approved shares up to $750 a year, the 60-day rule and the end of the federal credit after 2016 (127.4).
+
+Minimum tax adjustments (`MinimumTaxAdjustments`, R686): the limits on rental, film, tax shelter, partnership and resource deductions and the trust deduction for the minimum tax (127.52(1)(b) to (c.3), (e), (e.1), (g), (2), (2.1), (3)).
+
 ## Still to encode
 
 | Area | Provisions |
@@ -173,7 +183,7 @@ Amateur athlete trusts (`AmateurAthleteTrust`, R681): when performance income he
 | Other registered plans | FHSA administration (146.6(2) to (4), (8) to (18)); the remaining DPSP rules (147(1), (1.1), (5) to (7), (9), (9.1), (10.3) to (10.5), (13) to (18)); RPP registration and revocation (147.1(2) to (6), (11) to (17)); amended RPP annuity contracts (147.4); TFSA remnants (146.2(6.1), (10) to (13)) |
 | Registered plan taxes | over-contributions and non-qualified investments of RRSPs, RRIFs, DPSPs and RESPs (204.1 to 204.7, 207.1 to 207.4); the Part XI.01 rules on advantages and prohibited investments (207.01(2) to (13)); RCA remnants (207.6(2) to (6), 207.71); prohibited investments of PRPPs and RPPs (207.9) |
 | Benefits and credits | Canada child benefit special rules (122.61(1.2), (3), (3.1), (4), (6), (6.1), (7), 122.62, 122.63); Canada workers benefit advances (122.7(1.1), (1.2), (10) to (12), 122.72); GST credit administration (122.5(2), (6.1), (6.2), (7)); the Canada training credit's bankruptcy rule (122.91(3)) |
-| Individuals, other | principal residence for a year away (54.1); the exempt gains balance remnants (39.1(2), (7)); the labour-sponsored funds credit (127.4); the minimum tax partnership rules (127.52(2) to (3)); supplementary unemployment benefit plans (145); elections to pay tax on death in instalments (159(5) to (7)); Part XIII remnants for individuals and trusts (212(10), (12), (17), (17.1)) |
+| Individuals, other | Part XIII remnants for individuals and trusts (212(10), (12), (17), (17.1)) |
 | Liability and other | eligible funeral arrangements (148.1); gift and tuition remnants (118.1(2), (2.1), (28), (29), 118.5(1.1) to (4)); trust remnants (108(1.1), (3) to (4.1)) |
 
-Section 58 (annuity contracts made before June 25, 1940) is obsolete and is left out, as are the late designations for trusts' 1994 capital gains elections (104(21.01) to (21.03)), whose filing deadlines have long passed. So are the transitional rules for RDSP rollovers on deaths from 2008 to 2010 (60.02(3) to (6)) and the RRIF and variable benefit recontribution deductions for 2008 and 2015 (60.021, 60.022).
+Section 58 (annuity contracts made before June 25, 1940) is obsolete and is left out, as are the late designations for trusts' 1994 capital gains elections (104(21.01) to (21.03)), whose filing deadlines have long passed. So are the transitional rules for RDSP rollovers on deaths from 2008 to 2010 (60.02(3) to (6)) and the RRIF and variable benefit recontribution deductions for 2008 and 2015 (60.021, 60.022). The exempt capital gains balance exists only for years ending before 2005, so 39.1(2) and (7) are spent too.
