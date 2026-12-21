@@ -675,6 +675,11 @@ import Canteen.ITA.S122_5.GstOneTime
 import Canteen.ITA.S207_5.RcaAdvantage
 import Canteen.ITA.S122_8.ClimateActionIncentive
 import Canteen.ITA.S122_93.PersonalSupportWorker
+import Canteen.ITA.S160_2.PlanJointLiability
+import Canteen.ITA.S146_5.AdvancedLifeAnnuity
+import Canteen.ITA.S205.AldaExcessTax
+import Canteen.ITA.S217.NonResidentBenefits
+import Canteen.ITA.S143_1.AmateurAthleteTrust
 import Canteen.ITA.S55.SafeIncome
 import Canteen.ITA.S55.Butterfly
 import Canteen.ITA.S3.CorporateYear
@@ -10683,6 +10688,80 @@ def blueprint : Blueprint where
             ``PersonalSupportWorker.explain, ``PersonalSupportWorker.credit_le,
             ``PersonalSupportWorker.sunset, ``PersonalSupportWorker.bc_excluded,
             ``PersonalSupportWorker.explain_sound],
+          uses := [] },
+        { id := "R677", kind := .law, title := "Joint liability for tax on registered plan amounts", citation := "ITA 160.1(2), 160.2, 160.21, 160.3"
+          statement := "Recipients of a deceased annuitant's RRSP or RRIF are jointly liable for the extra tax the deemed " ++
+            "inclusion causes on the final return, in proportion to what they received; annuitants and policyholders " ++
+            "of a qualifying trust annuity, RDSP holders and non-arm's-length recipients of RCA amounts are jointly " ++
+            "liable for the extra tax those amounts cause; and the primary taxpayer's payments discharge the other " ++
+            "person's liability only once the primary liability falls below the joint amount. Proven: a recipient's " ++
+            "share never exceeds the extra tax; the remaining joint liability never exceeds the joint amount; and a " ++
+            "primary payment that leaves at least the joint amount owing gives no relief."
+          lean := [``PlanJointLiability.extraTax, ``PlanJointLiability.recipientShare,
+            ``PlanJointLiability.wholeShare, ``PlanJointLiability.otherRemaining,
+            ``PlanJointLiability.explain, ``PlanJointLiability.share_le, ``PlanJointLiability.remaining_le,
+            ``PlanJointLiability.primary_payment_no_relief, ``PlanJointLiability.explain_sound],
+          uses := [] },
+        { id := "R678", kind := .law, title := "Advanced life deferred annuities", citation := "ITA 146.5"
+          statement := "An advanced life deferred annuity is a life annuity from a licensed provider beginning by 85, level or " ++
+            "indexed to the CPI or at most 2% a year, with a death benefit limited to the premium less payments made, " ++
+            "refunds only to reduce Part XI tax, and no assignment or other payments. Payments are income; a death " ++
+            "benefit is income of a spouse or dependent child or grandchild, otherwise of the deceased, with a " ++
+            "designation for amounts paid through the estate; a refund is income unless transferred to a plan; and a " ++
+            "disqualifying amendment is a deemed receipt at fair market value. Proven: a qualifying contract starts " ++
+            "by 85; the death benefit never exceeds the premium; a transferred refund is never income; a death " ++
+            "benefit for anyone else is taxed to the deceased; and an already failed contract triggers nothing on " ++
+            "amendment."
+          lean := [``AdvancedLifeAnnuity.Indexing, ``AdvancedLifeAnnuity.Contract,
+            ``AdvancedLifeAnnuity.conditions, ``AdvancedLifeAnnuity.qualifies,
+            ``AdvancedLifeAnnuity.maxDeathBenefit, ``AdvancedLifeAnnuity.Recipient,
+            ``AdvancedLifeAnnuity.deathBenefitToRecipient, ``AdvancedLifeAnnuity.refundIncome,
+            ``AdvancedLifeAnnuity.amendmentInclusion, ``AdvancedLifeAnnuity.explain,
+            ``AdvancedLifeAnnuity.starts_by_85, ``AdvancedLifeAnnuity.death_benefit_le,
+            ``AdvancedLifeAnnuity.transfer_not_income, ``AdvancedLifeAnnuity.other_to_deceased,
+            ``AdvancedLifeAnnuity.no_double, ``AdvancedLifeAnnuity.explain_sound],
+          uses := [] },
+        { id := "R679", kind := .law, title := "The tax on excess transfers to advanced life deferred annuities", citation := "ITA 205, 206"
+          statement := "Transfers to an ALDA from a plan may not exceed 25% of the plan's value at the end of the previous year " ++
+            "plus earlier years' ALDA transfers, less earlier transfers, and all ALDA transfers may not exceed the " ++
+            "indexed ALDA dollar limit; an individual pays 1% a month on the cumulative excess, less refunds, unless " ++
+            "the Minister waives it for reasonable error. Proven: a transfer within 25% of the prior value is never " ++
+            "excess; refunds covering both measures eliminate the excess; and a waived month has no tax."
+          lean := [``AldaExcessTax.Transfer, ``AldaExcessTax.room, ``AldaExcessTax.excessTransfer,
+            ``AldaExcessTax.cumulativeExcess, ``AldaExcessTax.monthlyTax, ``AldaExcessTax.explain,
+            ``AldaExcessTax.within_quarter, ``AldaExcessTax.refunded, ``AldaExcessTax.waived_none,
+            ``AldaExcessTax.explain_sound],
+          uses := [] },
+        { id := "R680", kind := .law, title := "The section 217 election for non-residents receiving Canadian pensions and benefits", citation := "ITA 217"
+          statement := "A non-resident who files a Part I return within six months after the year and elects pays no Part XIII " ++
+            "tax on Canadian pensions, retirement plan and benefit payments; taxable income earned in Canada becomes " ++
+            "the greater of the Canadian amount with those benefits and world income less applicable deductions; " ++
+            "personal credits are allowed in full only if all or substantially all income is Canadian, otherwise up " ++
+            "to the lowest rate on the benefits; and the tax is reduced in proportion to foreign income. Proven: a " ++
+            "late return invalidates the election; taxable income earned in Canada is at least the Canadian amount; " ++
+            "credits never exceed the resident credits; and with no foreign income there is no proration."
+          lean := [``NonResidentBenefits.Facts, ``NonResidentBenefits.validElection,
+            ``NonResidentBenefits.taxableIncomeEarnedInCanada, ``NonResidentBenefits.substantiallyAll,
+            ``NonResidentBenefits.credits, ``NonResidentBenefits.proration, ``NonResidentBenefits.electedTax,
+            ``NonResidentBenefits.partXIII, ``NonResidentBenefits.explain, ``NonResidentBenefits.late_invalid,
+            ``NonResidentBenefits.tiec_ge, ``NonResidentBenefits.credits_le, ``NonResidentBenefits.no_foreign,
+            ``NonResidentBenefits.explain_sound],
+          uses := [] },
+        { id := "R681", kind := .law, title := "Amateur athlete trusts", citation := "ITA 143.1"
+          statement := "Endorsement, prize and appearance income an amateur athlete earns from international competition, held " ++
+            "by a national sport organization or in a third-party-controlled account, is held in a deemed amateur " ++
+            "athlete trust that pays no Part I tax; distributions are the athlete's income, and everything is deemed " ++
+            "distributed eight years after the athlete last competed for Canada or on death (60% of value if Part " ++
+            "XII.2 tax applies). Proven: a professional is never an amateur; an RRSP or TFSA is never such a trust; " ++
+            "the deemed distribution never exceeds the value; and the wrap-up comes at least eight years after " ++
+            "creation."
+          lean := [``AmateurAthleteTrust.Athlete, ``AmateurAthleteTrust.amateur,
+            ``AmateurAthleteTrust.IncomeKind, ``AmateurAthleteTrust.qualifying, ``AmateurAthleteTrust.Account,
+            ``AmateurAthleteTrust.deemedTrust, ``AmateurAthleteTrust.wrapUpYear,
+            ``AmateurAthleteTrust.deemedDistribution, ``AmateurAthleteTrust.athleteIncome,
+            ``AmateurAthleteTrust.explain, ``AmateurAthleteTrust.pro_not_amateur,
+            ``AmateurAthleteTrust.rrsp_not_trust, ``AmateurAthleteTrust.deemed_le,
+            ``AmateurAthleteTrust.eight_years, ``AmateurAthleteTrust.explain_sound],
           uses := [] },
         { id := "R70", kind := .law, title := "A corporation's year, to taxable income and tax", citation := "ITA 2(2); 3; 110.1; 111(1), (8); 112(1); 125(7); 129(4)"
           statement := "A corporation's income from active business, personal services business, property and dividends " ++

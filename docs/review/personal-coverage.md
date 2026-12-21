@@ -155,14 +155,25 @@ Climate action incentive (`ClimateActionIncentive`, R675): the quarterly rebate 
 
 Personal support worker credit (`PersonalSupportWorker`, R676): the refundable credit of 5% of certified remuneration up to $1,100 for 2026 to 2030, outside Newfoundland and Labrador, the Northwest Territories and British Columbia (122.93).
 
+Joint liability for registered plan amounts (`PlanJointLiability`, R677): recipients of a deceased annuitant's RRSP or RRIF, qualifying trust annuities, RDSP holders and non-arm's-length RCA recipients, and how payments discharge the joint liability (160.1(2), 160.2, 160.21, 160.3).
+
+Advanced life deferred annuities (`AdvancedLifeAnnuity`, R678): the conditions for an ALDA, the taxation of payments, death benefits and refunds, and disqualifying amendments (146.5).
+
+Excess ALDA transfer tax (`AldaExcessTax`, R679): the 25% and dollar limits on transfers to ALDAs and the 1% monthly tax on the cumulative excess (205, 206).
+
+Section 217 election (`NonResidentBenefits`, R680): Part I tax instead of Part XIII withholding for non-residents on Canadian pensions and benefits, taxable income earned in Canada, limited credits and the proration deduction (217).
+
+Amateur athlete trusts (`AmateurAthleteTrust`, R681): when performance income held for a national team athlete is in a deemed trust, the athlete's inclusion of distributions, and the deemed distribution after eight years or on death (143.1).
+
 ## Still to encode
 
 | Area | Provisions |
 |---|---|
 | RRSPs and RRIFs | registration, trust taxation, security, amendments and transfers: 146(2), (3), (4), (5.201), (5.21), (6.1), (7), (8.01), (8.1), (8.5), (8.93), (9), (10.1), (12) to (15), (20), (21.1) to (21.3), (22); 146.3(2) to (4), (6.4), (7), (9) to (12), (14.1), (14.2), (15) |
-| Other registered plans | FHSA administration (146.6(2) to (4), (8) to (18)); the remaining DPSP rules (147(1), (1.1), (5) to (7), (9), (9.1), (10.3) to (10.5), (13) to (18)); RPP registration and revocation (147.1(2) to (6), (11) to (17)); advanced life deferred annuities (146.5); amended RPP annuity contracts (147.4); TFSA remnants (146.2(6.1), (10) to (13)) |
+| Other registered plans | FHSA administration (146.6(2) to (4), (8) to (18)); the remaining DPSP rules (147(1), (1.1), (5) to (7), (9), (9.1), (10.3) to (10.5), (13) to (18)); RPP registration and revocation (147.1(2) to (6), (11) to (17)); amended RPP annuity contracts (147.4); TFSA remnants (146.2(6.1), (10) to (13)) |
 | Registered plan taxes | over-contributions and non-qualified investments of RRSPs, RRIFs, DPSPs and RESPs (204.1 to 204.7, 207.1 to 207.4); the Part XI.01 rules on advantages and prohibited investments (207.01(2) to (13)); RCA remnants (207.6(2) to (6), 207.71); prohibited investments of PRPPs and RPPs (207.9) |
 | Benefits and credits | Canada child benefit special rules (122.61(1.2), (3), (3.1), (4), (6), (6.1), (7), 122.62, 122.63); Canada workers benefit advances (122.7(1.1), (1.2), (10) to (12), 122.72); GST credit administration (122.5(2), (6.1), (6.2), (7)); the Canada training credit's bankruptcy rule (122.91(3)) |
-| Liability and other | joint liability for registered plan amounts (160.1(2), 160.2, 160.21, 160.3); eligible funeral arrangements (148.1); gift and tuition remnants (118.1(2), (2.1), (28), (29), 118.5(1.1) to (4)); trust remnants (108(1.1), (3) to (4.1)) |
+| Individuals, other | principal residence for a year away (54.1); the exempt gains balance remnants (39.1(2), (7)); the labour-sponsored funds credit (127.4); the minimum tax partnership rules (127.52(2) to (3)); supplementary unemployment benefit plans (145); elections to pay tax on death in instalments (159(5) to (7)); Part XIII remnants for individuals and trusts (212(10), (12), (17), (17.1)) |
+| Liability and other | eligible funeral arrangements (148.1); gift and tuition remnants (118.1(2), (2.1), (28), (29), 118.5(1.1) to (4)); trust remnants (108(1.1), (3) to (4.1)) |
 
 Section 58 (annuity contracts made before June 25, 1940) is obsolete and is left out, as are the late designations for trusts' 1994 capital gains elections (104(21.01) to (21.03)), whose filing deadlines have long passed. So are the transitional rules for RDSP rollovers on deaths from 2008 to 2010 (60.02(3) to (6)) and the RRIF and variable benefit recontribution deductions for 2008 and 2015 (60.021, 60.022).

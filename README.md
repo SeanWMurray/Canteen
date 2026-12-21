@@ -742,6 +742,11 @@ Canteen/
     S207_5/RcaAdvantage.lean      ITA 207.61-207.65: RCA prohibited investment, advantage and strip taxes
     S122_8/ClimateActionIncentive.leanITA 122.8: climate action incentive
     S122_93/PersonalSupportWorker.leanITA 122.93: personal support worker credit
+    S160_2/PlanJointLiability.leanITA 160.1(2), 160.2, 160.21, 160.3: joint liability for registered plan amounts
+    S146_5/AdvancedLifeAnnuity.leanITA 146.5: advanced life deferred annuities
+    S205/AldaExcessTax.lean       ITA 205, 206: excess ALDA transfer tax
+    S217/NonResidentBenefits.lean ITA 217: non-resident election on Canadian benefits
+    S143_1/AmateurAthleteTrust.leanITA 143.1: amateur athlete trusts
     S3/CorporateYear.lean      2(2), 3, 129(4): a corporation's year, to taxable income, investment income and tax
     S110_6/CapitalGainsDeduction.lean   110.6: qualified small business corporation shares, the gains limits, the deduction
     S251_2/LossRestrictionEvent.lean   251.2(2)(a), 256(7)(a): acquisitions of control, and when they are not

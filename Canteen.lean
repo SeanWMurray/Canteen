@@ -704,6 +704,11 @@ import Canteen.ITA.S122_5.GstOneTime
 import Canteen.ITA.S207_5.RcaAdvantage
 import Canteen.ITA.S122_8.ClimateActionIncentive
 import Canteen.ITA.S122_93.PersonalSupportWorker
+import Canteen.ITA.S160_2.PlanJointLiability
+import Canteen.ITA.S146_5.AdvancedLifeAnnuity
+import Canteen.ITA.S205.AldaExcessTax
+import Canteen.ITA.S217.NonResidentBenefits
+import Canteen.ITA.S143_1.AmateurAthleteTrust
 import Canteen.ITA.S3.CorporateYear
 import Canteen.ITA.S50.BadDebtPersonalUse
 import Canteen.ITA.S40.SuspendedLoss
@@ -1455,3 +1460,8 @@ import Canteen.Tests.GstOneTime
 import Canteen.Tests.RcaAdvantage
 import Canteen.Tests.ClimateActionIncentive
 import Canteen.Tests.PersonalSupportWorker
+import Canteen.Tests.PlanJointLiability
+import Canteen.Tests.AdvancedLifeAnnuity
+import Canteen.Tests.AldaExcessTax
+import Canteen.Tests.NonResidentBenefits
+import Canteen.Tests.AmateurAthleteTrust

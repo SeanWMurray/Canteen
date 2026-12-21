@@ -673,6 +673,11 @@ The verbatim statute text for each is in `statute/`. Review notes are in `docs/r
 - `S207_5/RcaAdvantage.lean`: Retirement compensation arrangements: prohibited investment, advantage and strip taxes (207.61 to 207.65)
 - `S122_8/ClimateActionIncentive.lean`: The climate action incentive (Canada Carbon Rebate) for individuals (122.8)
 - `S122_93/PersonalSupportWorker.lean`: The personal support worker tax credit (122.93)
+- `S160_2/PlanJointLiability.lean`: Joint liability for tax on registered plan amounts (160.1(2), 160.2, 160.21, 160.3)
+- `S146_5/AdvancedLifeAnnuity.lean`: Advanced life deferred annuities (146.5)
+- `S205/AldaExcessTax.lean`: The tax on excess transfers to advanced life deferred annuities (205, 206)
+- `S217/NonResidentBenefits.lean`: The section 217 election for non-residents receiving Canadian pensions and benefits (217)
+- `S143_1/AmateurAthleteTrust.lean`: Amateur athlete trusts (143.1)
 - `S3/CorporateYear.lean`: a corporation's year, from its sources to taxable income and tax (2(2), 3), and the 129(4) definitions "aggregate investment income", "eligible portion" and "income or loss"
 - `S112/StopLoss.lean`: subsections 112(3) to (4.22), (5.5), (5.6) and (6.1)
 - `S7/StockOptions.lean`: paragraph 7(1)(a), subsection 7(1.1), and paragraphs 110(1)(d) and (d.1)

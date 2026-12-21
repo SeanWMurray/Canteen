@@ -4,7 +4,7 @@
 
 Each paragraph of the definition is quoted from the *Income Tax Act* (consolidation current to 2026-10-29; verbatim in `statute/`) and linked to the Lean definition that encodes it. Lean cannot check that an encoding matches the statute; that is what [`docs/review/superficial-loss.md`](../review/superficial-loss.md) is for. Everything built on the encoding is proven.
 
-**Status of the 716 statements:** 697 proven, 16 encoded, 3 not formalized.
+**Status of the 721 statements:** 702 proven, 16 encoded, 3 not formalized.
 
 ## Dependency graph
 
@@ -715,17 +715,22 @@ graph TD
   n702["R674 · Retirement compensation arrangements: prohibited investment, advantage and strip taxes"]:::proven
   n703["R675 · The climate action incentive (Canada Carbon Rebate) for individuals"]:::proven
   n704["R676 · The personal support worker tax credit"]:::proven
-  n705["R70 · A corporation's year, to taxable income and tax"]:::proven
-  n706["R87 · The student loan interest credit"]:::proven
-  n707["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
-  n708["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
-  n709["R35 · An individual's year, to taxable income and tax"]:::proven
-  n710["R48 · The minimum tax"]:::proven
-  n711["R11 · The principal residence exemption"]:::proven
-  n712["R2 · Cost of the substituted property"]:::proven
-  n713["N1 · Inputs decided by other provisions"]:::notFormalized
-  n714["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
-  n715["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
+  n705["R677 · Joint liability for tax on registered plan amounts"]:::proven
+  n706["R678 · Advanced life deferred annuities"]:::proven
+  n707["R679 · The tax on excess transfers to advanced life deferred annuities"]:::proven
+  n708["R680 · The section 217 election for non-residents receiving Canadian pensions and benefits"]:::proven
+  n709["R681 · Amateur athlete trusts"]:::proven
+  n710["R70 · A corporation's year, to taxable income and tax"]:::proven
+  n711["R87 · The student loan interest credit"]:::proven
+  n712["R94 · RRSPs: the deduction, earned income, withdrawals"]:::proven
+  n713["R609 · RRSP over-contributions: the cumulative excess amount and the Part X.1 tax"]:::proven
+  n714["R35 · An individual's year, to taxable income and tax"]:::proven
+  n715["R48 · The minimum tax"]:::proven
+  n716["R11 · The principal residence exemption"]:::proven
+  n717["R2 · Cost of the substituted property"]:::proven
+  n718["N1 · Inputs decided by other provisions"]:::notFormalized
+  n719["N2 · How much is #quot;to the extent that#quot;"]:::notFormalized
+  n720["N4 · Inputs for subparagraphs (ii) to (iv)"]:::notFormalized
   n1 --> n11
   n9 --> n11
   n10 --> n11
@@ -1864,60 +1869,60 @@ graph TD
   n637 --> n640
   n129 --> n650
   n650 --> n701
-  n44 --> n705
-  n45 --> n705
-  n57 --> n705
-  n60 --> n705
-  n77 --> n705
-  n78 --> n705
-  n80 --> n705
-  n101 --> n705
-  n102 --> n705
-  n103 --> n705
-  n707 --> n708
-  n44 --> n709
-  n45 --> n709
-  n53 --> n709
-  n55 --> n709
-  n56 --> n709
-  n58 --> n709
-  n73 --> n709
-  n74 --> n709
-  n75 --> n709
-  n76 --> n709
-  n81 --> n709
-  n82 --> n709
-  n83 --> n709
-  n84 --> n709
-  n85 --> n709
-  n87 --> n709
-  n88 --> n709
-  n89 --> n709
-  n90 --> n709
-  n91 --> n709
-  n92 --> n709
-  n93 --> n709
-  n94 --> n709
-  n97 --> n709
-  n100 --> n709
-  n706 --> n709
-  n707 --> n709
-  n709 --> n710
-  n44 --> n711
-  n50 --> n711
-  n11 --> n712
-  n1 --> n713
-  n5 --> n713
-  n6 --> n713
-  n8 --> n713
-  n37 --> n713
+  n44 --> n710
+  n45 --> n710
+  n57 --> n710
+  n60 --> n710
+  n77 --> n710
+  n78 --> n710
+  n80 --> n710
+  n101 --> n710
+  n102 --> n710
+  n103 --> n710
   n712 --> n713
-  n38 --> n713
-  n30 --> n714
-  n32 --> n715
-  n34 --> n715
-  n39 --> n715
-  n42 --> n715
+  n44 --> n714
+  n45 --> n714
+  n53 --> n714
+  n55 --> n714
+  n56 --> n714
+  n58 --> n714
+  n73 --> n714
+  n74 --> n714
+  n75 --> n714
+  n76 --> n714
+  n81 --> n714
+  n82 --> n714
+  n83 --> n714
+  n84 --> n714
+  n85 --> n714
+  n87 --> n714
+  n88 --> n714
+  n89 --> n714
+  n90 --> n714
+  n91 --> n714
+  n92 --> n714
+  n93 --> n714
+  n94 --> n714
+  n97 --> n714
+  n100 --> n714
+  n711 --> n714
+  n712 --> n714
+  n714 --> n715
+  n44 --> n716
+  n50 --> n716
+  n11 --> n717
+  n1 --> n718
+  n5 --> n718
+  n6 --> n718
+  n8 --> n718
+  n37 --> n718
+  n717 --> n718
+  n38 --> n718
+  n30 --> n719
+  n32 --> n720
+  n34 --> n720
+  n39 --> n720
+  n42 --> n720
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -2639,17 +2644,22 @@ graph TD
   n702["R674"]:::proven
   n703["R675"]:::proven
   n704["R676"]:::proven
-  n705["R70"]:::proven
-  n706["R87"]:::proven
-  n707["R94"]:::proven
-  n708["R609"]:::proven
-  n709["R35"]:::proven
-  n710["R48"]:::proven
-  n711["R11"]:::proven
-  n712["R2"]:::proven
-  n713["N1"]:::notFormalized
-  n714["N2"]:::notFormalized
-  n715["N4"]:::notFormalized
+  n705["R677"]:::proven
+  n706["R678"]:::proven
+  n707["R679"]:::proven
+  n708["R680"]:::proven
+  n709["R681"]:::proven
+  n710["R70"]:::proven
+  n711["R87"]:::proven
+  n712["R94"]:::proven
+  n713["R609"]:::proven
+  n714["R35"]:::proven
+  n715["R48"]:::proven
+  n716["R11"]:::proven
+  n717["R2"]:::proven
+  n718["N1"]:::notFormalized
+  n719["N2"]:::notFormalized
+  n720["N4"]:::notFormalized
   n10 --> n11
   n1 --> n11
   n9 -.-> n11
@@ -3876,69 +3886,69 @@ graph TD
   n637 --> n640
   n129 --> n650
   n650 --> n701
-  n44 --> n705
-  n57 --> n705
-  n45 --> n705
-  n101 --> n705
-  n102 --> n705
-  n103 --> n705
-  n78 --> n705
-  n77 --> n705
-  n80 --> n705
-  n60 -.-> n705
-  n707 --> n708
-  n93 --> n709
-  n55 --> n709
-  n94 --> n709
-  n81 --> n709
-  n91 --> n709
-  n84 --> n709
-  n58 --> n709
-  n87 --> n709
-  n97 --> n709
-  n707 --> n709
-  n44 --> n709
-  n73 --> n709
-  n56 --> n709
-  n100 --> n709
-  n92 --> n709
-  n85 --> n709
-  n53 --> n709
-  n45 --> n709
-  n89 --> n709
-  n90 --> n709
-  n706 --> n709
-  n82 --> n709
-  n74 --> n709
-  n83 --> n709
-  n76 --> n709
-  n75 --> n709
-  n88 -.-> n709
-  n55 --> n710
-  n709 --> n710
-  n81 --> n710
-  n91 --> n710
-  n84 --> n710
-  n58 --> n710
-  n87 --> n710
-  n73 --> n710
+  n44 --> n710
+  n57 --> n710
   n45 --> n710
-  n100 --> n710
-  n44 -.-> n711
-  n50 -.-> n711
-  n11 -.-> n712
-  n1 -.-> n713
-  n5 -.-> n713
-  n6 -.-> n713
-  n8 -.-> n713
-  n37 -.-> n713
-  n712 -.-> n713
-  n38 -.-> n713
-  n30 -.-> n714
-  n32 -.-> n715
-  n34 -.-> n715
-  n39 -.-> n715
-  n42 -.-> n715
+  n101 --> n710
+  n102 --> n710
+  n103 --> n710
+  n78 --> n710
+  n77 --> n710
+  n80 --> n710
+  n60 -.-> n710
+  n712 --> n713
+  n93 --> n714
+  n55 --> n714
+  n94 --> n714
+  n81 --> n714
+  n91 --> n714
+  n84 --> n714
+  n58 --> n714
+  n87 --> n714
+  n97 --> n714
+  n712 --> n714
+  n44 --> n714
+  n73 --> n714
+  n56 --> n714
+  n100 --> n714
+  n92 --> n714
+  n85 --> n714
+  n53 --> n714
+  n45 --> n714
+  n89 --> n714
+  n90 --> n714
+  n711 --> n714
+  n82 --> n714
+  n74 --> n714
+  n83 --> n714
+  n76 --> n714
+  n75 --> n714
+  n88 -.-> n714
+  n55 --> n715
+  n714 --> n715
+  n81 --> n715
+  n91 --> n715
+  n84 --> n715
+  n58 --> n715
+  n87 --> n715
+  n73 --> n715
+  n45 --> n715
+  n100 --> n715
+  n44 -.-> n716
+  n50 -.-> n716
+  n11 -.-> n717
+  n1 -.-> n718
+  n5 -.-> n718
+  n6 -.-> n718
+  n8 -.-> n718
+  n37 -.-> n718
+  n717 -.-> n718
+  n38 -.-> n718
+  n30 -.-> n719
+  n32 -.-> n720
+  n34 -.-> n720
+  n39 -.-> n720
+  n42 -.-> n720
   classDef proven fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20
   classDef encoded fill:#bbdefb,stroke:#1565c0,color:#0d47a1
   classDef fact fill:#eeeeee,stroke:#616161,color:#212121
@@ -9597,6 +9607,46 @@ An eligible individual who files a return is deemed to have paid, in April, July
 For taxation years beginning after 2025 and ending before 2031, an eligible personal support worker who files and claims is deemed to have paid the lesser of $1,100 and 5% of employer-certified remuneration from personal support work at an eligible health care establishment outside Newfoundland and Labrador, the Northwest Territories and British Columbia. Proven: the credit never exceeds $1,100; there is none for years ending after 2030; and work in British Columbia never counts.
 
 **Lean:** [`Canteen.ITA.PersonalSupportWorker.Province`](../../Canteen/ITA/S122_93/PersonalSupportWorker.lean#L27), [`Canteen.ITA.PersonalSupportWorker.Earnings`](../../Canteen/ITA/S122_93/PersonalSupportWorker.lean#L34), [`Canteen.ITA.PersonalSupportWorker.Facts`](../../Canteen/ITA/S122_93/PersonalSupportWorker.lean#L41), [`Canteen.ITA.PersonalSupportWorker.excludedProvince`](../../Canteen/ITA/S122_93/PersonalSupportWorker.lean#L51), [`Canteen.ITA.PersonalSupportWorker.yearlyEligible`](../../Canteen/ITA/S122_93/PersonalSupportWorker.lean#L55), [`Canteen.ITA.PersonalSupportWorker.credit`](../../Canteen/ITA/S122_93/PersonalSupportWorker.lean#L59), [`Canteen.ITA.PersonalSupportWorker.explain`](../../Canteen/ITA/S122_93/PersonalSupportWorker.lean#L65), [`Canteen.ITA.PersonalSupportWorker.credit_le`](../../Canteen/ITA/S122_93/PersonalSupportWorker.lean#L74), [`Canteen.ITA.PersonalSupportWorker.sunset`](../../Canteen/ITA/S122_93/PersonalSupportWorker.lean#L81), [`Canteen.ITA.PersonalSupportWorker.bc_excluded`](../../Canteen/ITA/S122_93/PersonalSupportWorker.lean#L86), [`Canteen.ITA.PersonalSupportWorker.explain_sound`](../../Canteen/ITA/S122_93/PersonalSupportWorker.lean#L91)
+
+### R677. Joint liability for tax on registered plan amounts
+
+**Status:** proven · **Citation:** ITA 160.1(2), 160.2, 160.21, 160.3
+
+Recipients of a deceased annuitant's RRSP or RRIF are jointly liable for the extra tax the deemed inclusion causes on the final return, in proportion to what they received; annuitants and policyholders of a qualifying trust annuity, RDSP holders and non-arm's-length recipients of RCA amounts are jointly liable for the extra tax those amounts cause; and the primary taxpayer's payments discharge the other person's liability only once the primary liability falls below the joint amount. Proven: a recipient's share never exceeds the extra tax; the remaining joint liability never exceeds the joint amount; and a primary payment that leaves at least the joint amount owing gives no relief.
+
+**Lean:** [`Canteen.ITA.PlanJointLiability.extraTax`](../../Canteen/ITA/S160_2/PlanJointLiability.lean#L30), [`Canteen.ITA.PlanJointLiability.recipientShare`](../../Canteen/ITA/S160_2/PlanJointLiability.lean#L33), [`Canteen.ITA.PlanJointLiability.wholeShare`](../../Canteen/ITA/S160_2/PlanJointLiability.lean#L37), [`Canteen.ITA.PlanJointLiability.otherRemaining`](../../Canteen/ITA/S160_2/PlanJointLiability.lean#L40), [`Canteen.ITA.PlanJointLiability.explain`](../../Canteen/ITA/S160_2/PlanJointLiability.lean#L45), [`Canteen.ITA.PlanJointLiability.share_le`](../../Canteen/ITA/S160_2/PlanJointLiability.lean#L55), [`Canteen.ITA.PlanJointLiability.remaining_le`](../../Canteen/ITA/S160_2/PlanJointLiability.lean#L66), [`Canteen.ITA.PlanJointLiability.primary_payment_no_relief`](../../Canteen/ITA/S160_2/PlanJointLiability.lean#L70), [`Canteen.ITA.PlanJointLiability.explain_sound`](../../Canteen/ITA/S160_2/PlanJointLiability.lean#L77)
+
+### R678. Advanced life deferred annuities
+
+**Status:** proven · **Citation:** ITA 146.5
+
+An advanced life deferred annuity is a life annuity from a licensed provider beginning by 85, level or indexed to the CPI or at most 2% a year, with a death benefit limited to the premium less payments made, refunds only to reduce Part XI tax, and no assignment or other payments. Payments are income; a death benefit is income of a spouse or dependent child or grandchild, otherwise of the deceased, with a designation for amounts paid through the estate; a refund is income unless transferred to a plan; and a disqualifying amendment is a deemed receipt at fair market value. Proven: a qualifying contract starts by 85; the death benefit never exceeds the premium; a transferred refund is never income; a death benefit for anyone else is taxed to the deceased; and an already failed contract triggers nothing on amendment.
+
+**Lean:** [`Canteen.ITA.AdvancedLifeAnnuity.Indexing`](../../Canteen/ITA/S146_5/AdvancedLifeAnnuity.lean#L31), [`Canteen.ITA.AdvancedLifeAnnuity.Contract`](../../Canteen/ITA/S146_5/AdvancedLifeAnnuity.lean#L38), [`Canteen.ITA.AdvancedLifeAnnuity.conditions`](../../Canteen/ITA/S146_5/AdvancedLifeAnnuity.lean#L53), [`Canteen.ITA.AdvancedLifeAnnuity.qualifies`](../../Canteen/ITA/S146_5/AdvancedLifeAnnuity.lean#L67), [`Canteen.ITA.AdvancedLifeAnnuity.maxDeathBenefit`](../../Canteen/ITA/S146_5/AdvancedLifeAnnuity.lean#L69), [`Canteen.ITA.AdvancedLifeAnnuity.Recipient`](../../Canteen/ITA/S146_5/AdvancedLifeAnnuity.lean#L72), [`Canteen.ITA.AdvancedLifeAnnuity.deathBenefitToRecipient`](../../Canteen/ITA/S146_5/AdvancedLifeAnnuity.lean#L78), [`Canteen.ITA.AdvancedLifeAnnuity.refundIncome`](../../Canteen/ITA/S146_5/AdvancedLifeAnnuity.lean#L86), [`Canteen.ITA.AdvancedLifeAnnuity.amendmentInclusion`](../../Canteen/ITA/S146_5/AdvancedLifeAnnuity.lean#L89), [`Canteen.ITA.AdvancedLifeAnnuity.explain`](../../Canteen/ITA/S146_5/AdvancedLifeAnnuity.lean#L93), [`Canteen.ITA.AdvancedLifeAnnuity.starts_by_85`](../../Canteen/ITA/S146_5/AdvancedLifeAnnuity.lean#L101), [`Canteen.ITA.AdvancedLifeAnnuity.death_benefit_le`](../../Canteen/ITA/S146_5/AdvancedLifeAnnuity.lean#L106), [`Canteen.ITA.AdvancedLifeAnnuity.transfer_not_income`](../../Canteen/ITA/S146_5/AdvancedLifeAnnuity.lean#L109), [`Canteen.ITA.AdvancedLifeAnnuity.other_to_deceased`](../../Canteen/ITA/S146_5/AdvancedLifeAnnuity.lean#L112), [`Canteen.ITA.AdvancedLifeAnnuity.no_double`](../../Canteen/ITA/S146_5/AdvancedLifeAnnuity.lean#L115), [`Canteen.ITA.AdvancedLifeAnnuity.explain_sound`](../../Canteen/ITA/S146_5/AdvancedLifeAnnuity.lean#L119)
+
+### R679. The tax on excess transfers to advanced life deferred annuities
+
+**Status:** proven · **Citation:** ITA 205, 206
+
+Transfers to an ALDA from a plan may not exceed 25% of the plan's value at the end of the previous year plus earlier years' ALDA transfers, less earlier transfers, and all ALDA transfers may not exceed the indexed ALDA dollar limit; an individual pays 1% a month on the cumulative excess, less refunds, unless the Minister waives it for reasonable error. Proven: a transfer within 25% of the prior value is never excess; refunds covering both measures eliminate the excess; and a waived month has no tax.
+
+**Lean:** [`Canteen.ITA.AldaExcessTax.Transfer`](../../Canteen/ITA/S205/AldaExcessTax.lean#L26), [`Canteen.ITA.AldaExcessTax.room`](../../Canteen/ITA/S205/AldaExcessTax.lean#L37), [`Canteen.ITA.AldaExcessTax.excessTransfer`](../../Canteen/ITA/S205/AldaExcessTax.lean#L40), [`Canteen.ITA.AldaExcessTax.cumulativeExcess`](../../Canteen/ITA/S205/AldaExcessTax.lean#L43), [`Canteen.ITA.AldaExcessTax.monthlyTax`](../../Canteen/ITA/S205/AldaExcessTax.lean#L47), [`Canteen.ITA.AldaExcessTax.explain`](../../Canteen/ITA/S205/AldaExcessTax.lean#L51), [`Canteen.ITA.AldaExcessTax.within_quarter`](../../Canteen/ITA/S205/AldaExcessTax.lean#L62), [`Canteen.ITA.AldaExcessTax.refunded`](../../Canteen/ITA/S205/AldaExcessTax.lean#L69), [`Canteen.ITA.AldaExcessTax.waived_none`](../../Canteen/ITA/S205/AldaExcessTax.lean#L74), [`Canteen.ITA.AldaExcessTax.explain_sound`](../../Canteen/ITA/S205/AldaExcessTax.lean#L77)
+
+### R680. The section 217 election for non-residents receiving Canadian pensions and benefits
+
+**Status:** proven · **Citation:** ITA 217
+
+A non-resident who files a Part I return within six months after the year and elects pays no Part XIII tax on Canadian pensions, retirement plan and benefit payments; taxable income earned in Canada becomes the greater of the Canadian amount with those benefits and world income less applicable deductions; personal credits are allowed in full only if all or substantially all income is Canadian, otherwise up to the lowest rate on the benefits; and the tax is reduced in proportion to foreign income. Proven: a late return invalidates the election; taxable income earned in Canada is at least the Canadian amount; credits never exceed the resident credits; and with no foreign income there is no proration.
+
+**Lean:** [`Canteen.ITA.NonResidentBenefits.Facts`](../../Canteen/ITA/S217/NonResidentBenefits.lean#L26), [`Canteen.ITA.NonResidentBenefits.validElection`](../../Canteen/ITA/S217/NonResidentBenefits.lean#L41), [`Canteen.ITA.NonResidentBenefits.taxableIncomeEarnedInCanada`](../../Canteen/ITA/S217/NonResidentBenefits.lean#L44), [`Canteen.ITA.NonResidentBenefits.substantiallyAll`](../../Canteen/ITA/S217/NonResidentBenefits.lean#L47), [`Canteen.ITA.NonResidentBenefits.credits`](../../Canteen/ITA/S217/NonResidentBenefits.lean#L50), [`Canteen.ITA.NonResidentBenefits.proration`](../../Canteen/ITA/S217/NonResidentBenefits.lean#L55), [`Canteen.ITA.NonResidentBenefits.electedTax`](../../Canteen/ITA/S217/NonResidentBenefits.lean#L59), [`Canteen.ITA.NonResidentBenefits.partXIII`](../../Canteen/ITA/S217/NonResidentBenefits.lean#L62), [`Canteen.ITA.NonResidentBenefits.explain`](../../Canteen/ITA/S217/NonResidentBenefits.lean#L65), [`Canteen.ITA.NonResidentBenefits.late_invalid`](../../Canteen/ITA/S217/NonResidentBenefits.lean#L77), [`Canteen.ITA.NonResidentBenefits.tiec_ge`](../../Canteen/ITA/S217/NonResidentBenefits.lean#L82), [`Canteen.ITA.NonResidentBenefits.credits_le`](../../Canteen/ITA/S217/NonResidentBenefits.lean#L85), [`Canteen.ITA.NonResidentBenefits.no_foreign`](../../Canteen/ITA/S217/NonResidentBenefits.lean#L92), [`Canteen.ITA.NonResidentBenefits.explain_sound`](../../Canteen/ITA/S217/NonResidentBenefits.lean#L99)
+
+### R681. Amateur athlete trusts
+
+**Status:** proven · **Citation:** ITA 143.1
+
+Endorsement, prize and appearance income an amateur athlete earns from international competition, held by a national sport organization or in a third-party-controlled account, is held in a deemed amateur athlete trust that pays no Part I tax; distributions are the athlete's income, and everything is deemed distributed eight years after the athlete last competed for Canada or on death (60% of value if Part XII.2 tax applies). Proven: a professional is never an amateur; an RRSP or TFSA is never such a trust; the deemed distribution never exceeds the value; and the wrap-up comes at least eight years after creation.
+
+**Lean:** [`Canteen.ITA.AmateurAthleteTrust.Athlete`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L30), [`Canteen.ITA.AmateurAthleteTrust.amateur`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L36), [`Canteen.ITA.AmateurAthleteTrust.IncomeKind`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L38), [`Canteen.ITA.AmateurAthleteTrust.qualifying`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L45), [`Canteen.ITA.AmateurAthleteTrust.Account`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L50), [`Canteen.ITA.AmateurAthleteTrust.deemedTrust`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L60), [`Canteen.ITA.AmateurAthleteTrust.wrapUpYear`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L64), [`Canteen.ITA.AmateurAthleteTrust.deemedDistribution`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L67), [`Canteen.ITA.AmateurAthleteTrust.athleteIncome`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L70), [`Canteen.ITA.AmateurAthleteTrust.explain`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L74), [`Canteen.ITA.AmateurAthleteTrust.pro_not_amateur`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L84), [`Canteen.ITA.AmateurAthleteTrust.rrsp_not_trust`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L88), [`Canteen.ITA.AmateurAthleteTrust.deemed_le`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L93), [`Canteen.ITA.AmateurAthleteTrust.eight_years`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L101), [`Canteen.ITA.AmateurAthleteTrust.explain_sound`](../../Canteen/ITA/S143_1/AmateurAthleteTrust.lean#L105)
 
 ### R70. A corporation's year, to taxable income and tax
 

@@ -690,8 +690,13 @@ flowchart BT
   v681["RcaAdvantage"]:::prov
   v682["ClimateActionIncentive"]:::prov
   v683["PersonalSupportWorker"]:::prov
-  v684["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
-  v685["50(2) bad personal-use debts"]:::prov
+  v684["PlanJointLiability"]:::prov
+  v685["AdvancedLifeAnnuity"]:::prov
+  v686["AldaExcessTax"]:::prov
+  v687["NonResidentBenefits"]:::prov
+  v688["AmateurAthleteTrust"]:::prov
+  v689["2(2), 3, 129(4) a corporation's year, to taxable income and tax"]:::prov
+  v690["50(2) bad personal-use debts"]:::prov
   v0 --> v1
   v0 --> v2
   v0 --> v3
@@ -944,13 +949,13 @@ flowchart BT
   v615 --> v619
   v107 --> v629
   v629 --> v680
-  v19 --> v684
-  v20 --> v684
-  v32 --> v684
-  v80 --> v684
-  v71 --> v684
-  v81 --> v684
-  v73 --> v684
-  v35 --> v684
+  v19 --> v689
+  v20 --> v689
+  v32 --> v689
+  v80 --> v689
+  v71 --> v689
+  v81 --> v689
+  v73 --> v689
+  v35 --> v689
   classDef prov fill:#bbdefb,stroke:#1565c0,color:#0d47a1
 ```
